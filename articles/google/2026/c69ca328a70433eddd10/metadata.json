@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T08:38:28+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "Gemini 4 Argon comes to the Gemini app.",
   "published_at": "2026-10-13",
   "feed_published_at": "2026-10-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:55+00:00",
+  "last_attempt_at": "2026-11-16T11:13:56+00:00",
   "modified_at": "2026-10-13",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability",
   "description": "Gemini 4 Argon brings frontier reasoning and agentic coding to the Google Gemini app. Google AI Pro and Ultra subscribers can now access Gemini 4 Argon.",
@@ -26,7 +27,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability",
-  "last_checked_at": "2026-11-16T08:38:57+00:00",
+  "last_checked_at": "2026-11-16T11:13:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +43,7 @@
   "first_archived_at": "2026-11-16T08:38:57+00:00",
   "content_updated_at": "2026-11-16T08:38:57+00:00",
   "path": "articles/google/2026/c69ca328a70433eddd10",
-  "classification_input_hash": "ecce84a685b79b10a94d0859a2ad2605a3b83a2bc105604a219135b14de35606"
+  "classification_input_hash": "ecce84a685b79b10a94d0859a2ad2605a3b83a2bc105604a219135b14de35606",
+  "aliases": [],
+  "sitemap_lastmod": "2026-10-13"
 }

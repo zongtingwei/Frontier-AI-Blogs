@@ -1,0 +1,47 @@
+{
+  "id": "8d1bf86604d40b7a24cb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/granular-controls-google-forms-responses.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "All Google Forms will now have granular controls over who can respond",
+  "published_at": "2026-01-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1249794266030588923",
+  "aliases": [],
+  "feed_published_at": "2026-01-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/granular-controls-google-forms-responses.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-29",
+  "content_hash": "101d45027462eba61924e9985ccb5fb3de5f6c188701662d82e201305b1c44fd",
+  "word_count": 256,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/granular-controls-google-forms-responses.html",
+  "last_checked_at": "2026-11-16T11:06:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Once the upgrade is complete, form creators can make changes to who can respond using the new granular controls, if desired."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:33+00:00",
+  "content_updated_at": "2026-11-16T11:06:33+00:00",
+  "path": "articles/google/2026/8d1bf86604d40b7a24cb",
+  "classification_input_hash": "e069fb4149f8b52a7a9b9ccc79d9206282875d90c3aebe73e08807c515461e6a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cead9b855a6b99a30170",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/context-aware-access-controls-are-available-for-Gemini-Enterprise-in-the-Admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Context-aware access controls are available for Gemini Enterprise in the Admin console",
+  "published_at": "2026-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2738135821109724170",
+  "aliases": [],
+  "feed_published_at": "2026-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/context-aware-access-controls-are-available-for-Gemini-Enterprise-in-the-Admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-08",
+  "content_hash": "5a0de00ba8878e693ab58683cc79f128afcfa04a4e02ca3e85d7b04bb2136155",
+  "word_count": 304,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/context-aware-access-controls-are-available-for-Gemini-Enterprise-in-the-Admin-console.html",
+  "last_checked_at": "2026-11-16T11:02:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Workspace administrators can select granular security attributes for Gemini Enterprise access, including device security and location settings that can be applied to personal and managed devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:46+00:00",
+  "content_updated_at": "2026-11-16T11:02:46+00:00",
+  "path": "articles/google/2026/cead9b855a6b99a30170",
+  "classification_input_hash": "3995167f212969fdd8207a2191013293c241d2e308a99a72ceb020d50960e049"
+}

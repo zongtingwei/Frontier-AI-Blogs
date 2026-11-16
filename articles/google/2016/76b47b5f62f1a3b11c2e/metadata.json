@@ -1,0 +1,47 @@
+{
+  "id": "76b47b5f62f1a3b11c2e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/updated-version-v421-of-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Updated version (v4.2.1) of Google Apps Directory Sync",
+  "published_at": "2016-03-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5153083419887487592",
+  "aliases": [],
+  "feed_published_at": "2016-03-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/updated-version-v421-of-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-31",
+  "content_hash": "dd60b02d99ea9013d9ca5fb7d1cab21e73ef67ea77fa37d3abddd1406cf422e4",
+  "word_count": 150,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/updated-version-v421-of-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Fixed an issue where GADS wasn't updating the a user’s primary organization value"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:14+00:00",
+  "content_updated_at": "2026-11-16T11:13:14+00:00",
+  "path": "articles/google/2016/76b47b5f62f1a3b11c2e",
+  "classification_input_hash": "7505561fe06720183c5eb94eda179fafb4b7d5354f0bc94073ac482f5ecbecde"
+}

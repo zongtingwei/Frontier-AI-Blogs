@@ -1,0 +1,47 @@
+{
+  "id": "d5bd55bacd0c9b4f13a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/enhanced-chat-interoperability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Introducing enhanced  interoperability between Google Chat and Microsoft Teams — powered by NextPlane",
+  "published_at": "2025-08-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2478380460980364715",
+  "aliases": [],
+  "feed_published_at": "2025-08-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/enhanced-chat-interoperability.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-01",
+  "content_hash": "cfb9f1dc7d6dc2faeeef4ae375ccd6aa5904f7ada132fd61680e52440ce932bf",
+  "word_count": 176,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/enhanced-chat-interoperability.html",
+  "last_checked_at": "2026-11-16T11:09:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This solution enables real-time, cross-platform messaging and collaboration, allowing Chat and Teams users to communicate using their preferred platform."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:38+00:00",
+  "content_updated_at": "2026-11-16T11:09:38+00:00",
+  "path": "articles/google/2025/d5bd55bacd0c9b4f13a6",
+  "classification_input_hash": "80bba9f288bd5f65db509ddc321642fc8d4f1419e6e9b2238c31308556492f1f"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "9bc9fcdb8e96be412ad2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/most-calculated-digits-pi",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-03-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:33+00:00",
+  "title": "A recipe for beating the record of most-calculated digits of pi",
+  "published_at": "2019-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-03-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/most-calculated-digits-pi",
+  "description": "Googler Emma Haruka Iwao recently beat the world record for most-calculated digits of pi. Here’s how she used Google Cloud to do it.",
+  "author": {
+    "@type": "Person",
+    "name": "Mia Neagle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "47290284eaf2d224e8850f0d9b0dc9299a9410548308d7e65b2fba8e0d1fa447",
+  "word_count": 892,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/most-calculated-digits-pi",
+  "last_checked_at": "2026-11-16T11:20:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:44+00:00",
+  "content_updated_at": "2026-11-16T11:20:44+00:00",
+  "path": "articles/google/2019/9bc9fcdb8e96be412ad2",
+  "classification_input_hash": "ccd7c530de8af9fea55780f9ae77c5abfa70f3274911b411ae27e44ad7beb261"
+}

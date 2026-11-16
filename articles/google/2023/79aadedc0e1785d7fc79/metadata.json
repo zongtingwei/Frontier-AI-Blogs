@@ -1,0 +1,47 @@
+{
+  "id": "79aadedc0e1785d7fc79",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/new-view-in-google-drive-shows-recent-activity.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "New view in Google Drive shows recent activity in one place   ",
+  "published_at": "2023-10-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5862853099341172051",
+  "aliases": [],
+  "feed_published_at": "2023-10-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/new-view-in-google-drive-shows-recent-activity.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-05",
+  "content_hash": "dd94728dd0d94417b89c135bf01b30237f3825373c046edd208a7f35b7c8f31b",
+  "word_count": 252,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/new-view-in-google-drive-shows-recent-activity.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "shows all pending access requests, recent comments, and approvals for files to help you quickly see recent activity and take action"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/79aadedc0e1785d7fc79",
+  "classification_input_hash": "fefc531c31ef8bffd9a37fa540d785e2df19bdc76c288116ecd7a30148e23ff9"
+}

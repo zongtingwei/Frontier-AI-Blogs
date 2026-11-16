@@ -1,0 +1,47 @@
+{
+  "id": "4ac4f3bbcc8a0b480417",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/are-all-clouds-created-equal",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:24+00:00",
+  "title": "Are all clouds created equal?",
+  "published_at": "2016-02-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/are-all-clouds-created-equal",
+  "description": "Independent market research firm Forrester Consulting found 213% ROI and $1M in productivity and collaboration gains for G Suite customers in their Total Economic Impact (TEI) study.",
+  "author": {
+    "@type": "Person",
+    "name": "Sebastien Marotte"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "247eb052ec1663ce464d306fcb3af95b7b02db25b16c2fbc15453041bb092144",
+  "word_count": 685,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/are-all-clouds-created-equal",
+  "last_checked_at": "2026-11-16T11:21:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Forrester found that productivity increased by 20% due to the ease and mobility of real-time collaboration offered by G Suite"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:35+00:00",
+  "content_updated_at": "2026-11-16T11:21:35+00:00",
+  "path": "articles/google/2016/4ac4f3bbcc8a0b480417",
+  "classification_input_hash": "e23244a9d93775420861c308cc5f6d846825261268846dabe667bd02a23761c8"
+}

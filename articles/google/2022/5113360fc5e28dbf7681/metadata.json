@@ -1,0 +1,54 @@
+{
+  "id": "5113360fc5e28dbf7681",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/fighting-osteoporosis-before-it-starts",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:22+00:00",
+  "title": "Fighting osteoporosis before it starts",
+  "published_at": "2022-09-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/fighting-osteoporosis-before-it-starts",
+  "description": "Right now, medicine is too dependent on radiographic imaging techniques for diagnosing osteoporosis. It can be a debilitating disease that develops slowly over several years, weakening bones and rend…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "040383d97e4d4724cc2126947d2964e06ad469fc7ee1cc85aac5df923aef98d5",
+  "word_count": 726,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/fighting-osteoporosis-before-it-starts",
+  "last_checked_at": "2026-11-16T11:06:28+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Ultimately, we’re aiming to develop simple blood tests for young adults to help predict disease, and to find new genes and proteins associated with the disease so we can develop better drugs to treat it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:28+00:00",
+  "content_updated_at": "2026-11-16T11:06:28+00:00",
+  "path": "articles/google/2022/5113360fc5e28dbf7681",
+  "classification_input_hash": "f7b4f8f13bbe92f3d514f5485960fd9eb8809faf537a2a1e7f75d3532e528a8c"
+}

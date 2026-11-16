@@ -1,0 +1,43 @@
+{
+  "id": "097a0dc2b1bc40913a17",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-rolls-out-data-processing-terms-addressing-gdpr-changes",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-10-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:02+00:00",
+  "title": "Google Cloud rolls out data processing terms addressing GDPR changes",
+  "published_at": "2017-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-10-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-rolls-out-data-processing-terms-addressing-gdpr-changes",
+  "description": "On May 25, 2018, the most significant piece of European data protection legislation to be introduced in 20 years will come into force when the EU’s General Data Protection Regulation (GDPR) replaces its 1995 Data Protection Directive. We know that preparing for this regulatory change is a priority for the millions of organizations who rely on our cloud services to run their businesses, and it’s equally a priority for us.Yesterday we rolled out the Data Processing Amendment (Version 2.0) for G Suite and the Data Processing and Security Terms (Version 2.0) for Google Cloud Platform (GCP), both of which have been specifically updated to reflect the GDPR. We’re making these terms available well in advance of the entry into force of the GDPR to facilitate our customers’ compliance assessments and GDPR readiness when using Google Cloud services. Our customers can opt in now to these updated versions within the admin consoles for G Suite and GCP (as applicable).Google is committed to GDPR compliance and to helping our customers with their own compliance journeys. Further information regarding Google Cloud and the GDPR is available on our Cloud GDPR website.",
+  "author": {
+    "@type": "Person",
+    "name": "Nathaly Rey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c3bd0d5da3fde2f3af04296ef95b16dd16898def372be7d852ac5a7466540990",
+  "word_count": 279,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-rolls-out-data-processing-terms-addressing-gdpr-changes",
+  "last_checked_at": "2026-11-16T11:21:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:13+00:00",
+  "content_updated_at": "2026-11-16T11:21:13+00:00",
+  "path": "articles/google/2017/097a0dc2b1bc40913a17",
+  "classification_input_hash": "26804054790f6173826d51f3f53166f5aa5a53a37f7251aad2f3d05252e7abb5"
+}

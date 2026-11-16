@@ -1,0 +1,47 @@
+{
+  "id": "fa86730ab97d81019ccc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/03/connected-sheets-looker-available-all-looker-hosted-instances.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Connected Sheets for Looker now available for all Looker-hosted instances",
+  "published_at": "2023-03-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7917038421196612026",
+  "aliases": [],
+  "feed_published_at": "2023-03-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/03/connected-sheets-looker-available-all-looker-hosted-instances.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-03-27",
+  "content_hash": "09af4a42c534824e7d5911d5f01ec339c6fc47053ade75220a4dbc5098b48c9c",
+  "word_count": 282,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/03/connected-sheets-looker-available-all-looker-hosted-instances.html",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "After you connect to an Explore, you can see the available data and continue your analysis in Google Sheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/fa86730ab97d81019ccc",
+  "classification_input_hash": "89c7f8ebc84d8678e5cdec2ed3f92ba98af67a130725c102ef57ab633484887a"
+}

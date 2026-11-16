@@ -1,0 +1,49 @@
+{
+  "id": "0ad3ebc1702327af8fa1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/ad-grants-samaritans",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-05-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:54+00:00",
+  "title": "Google Ad Grants help a U.K. nonprofit save lives",
+  "published_at": "2019-10-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-05-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/ad-grants-samaritans",
+  "description": "For World Mental Health Day, a suicide-prevention nonprofit highlights how Ad Grants drove donations and volunteers for their crisis hotline.",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Keating"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "24c53fa70a30eb2b97239b6a2ecc65477a50841a77b074e70152dc403da3d5c3",
+  "word_count": 550,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/ad-grants-samaritans",
+  "last_checked_at": "2026-11-16T11:12:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Our free Search ads have incredible reach and help us drive measurable results in the real world, such as raising awareness of our helpline, driving donations and increasing volunteer signups.",
+    "life-sciences": "For some searches with intent to self-harm, Google has a feature that surfaces our help line at the top of results to provide people with resources in their time of need."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:02+00:00",
+  "content_updated_at": "2026-11-16T11:12:02+00:00",
+  "path": "articles/google/2019/0ad3ebc1702327af8fa1",
+  "classification_input_hash": "632c632acbeea7eaf2bdd060aaeb97070d599a6b2817640dbd1a9753f69b3eb5"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "36266d3f9617ed2f3647",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Publish interactive apps from the Gemini app to Google Sites",
+  "published_at": "2026-10-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3846225038304440650",
+  "aliases": [],
+  "feed_published_at": "2026-10-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-19",
+  "content_hash": "a341c8c1184454269ca11f66a1e798cc4468f5934bf620a0a91803ee052014b3",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/publish-interactive-apps-from-gemini-app-to-Google-Sites.html",
+  "last_checked_at": "2026-11-16T11:02:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With one click, your app is added to a new, private site draft — fully interactive and ready to customize."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:26+00:00",
+  "content_updated_at": "2026-11-16T11:02:26+00:00",
+  "path": "articles/google/2026/36266d3f9617ed2f3647",
+  "classification_input_hash": "17ca32876a6dd0eff0a0d8b00b3d4ddff79132473ad80b6a915d468399fabf7e"
+}

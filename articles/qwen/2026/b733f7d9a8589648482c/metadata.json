@@ -8,7 +8,8 @@
   "title": "Qwen3.6-Plus: Towards Real World Agents",
   "published_at": "2026-04-02",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-04-02",
   "date_source": "official_feed",
@@ -42,5 +43,8 @@
   "first_archived_at": "2026-11-16T08:39:07+00:00",
   "content_updated_at": "2026-11-16T08:39:07+00:00",
   "path": "articles/qwen/2026/b733f7d9a8589648482c",
-  "classification_input_hash": "abe02de695347cc5dbe74a47c55195789810e04765c0dd795c71f1fbc89d5041"
+  "classification_input_hash": "abe02de695347cc5dbe74a47c55195789810e04765c0dd795c71f1fbc89d5041",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.6",
+  "source_language": "en-US"
 }

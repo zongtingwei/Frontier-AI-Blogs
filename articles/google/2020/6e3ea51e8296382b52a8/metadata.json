@@ -1,0 +1,47 @@
+{
+  "id": "6e3ea51e8296382b52a8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/lock-files-using-the-google-drive-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Lock files via the Google Drive API to prevent content edits",
+  "published_at": "2020-10-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3141112313734489988",
+  "aliases": [],
+  "feed_published_at": "2020-10-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/lock-files-using-the-google-drive-api.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-08",
+  "content_hash": "cf9a72fecd5ef8dad1e35f9c953c85d79cf5e875013ba3b03208c571e6de12bb",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/lock-files-using-the-google-drive-api.html",
+  "last_checked_at": "2026-11-16T11:11:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Prevent changes to documents that are involved in a workflow, automation, or business process."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:44+00:00",
+  "content_updated_at": "2026-11-16T11:11:44+00:00",
+  "path": "articles/google/2020/6e3ea51e8296382b52a8",
+  "classification_input_hash": "e2f181f90bf182a2c597bc3081fed932a9de7b36447bdd7b37eb30d6c981b8f3"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "7b8b5a43d3a438f7f00d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/04/google-chat-apps-event-notifications.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": " Google Chat apps can now subscribe to event notifications",
+  "published_at": "2024-04-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4640217733924737290",
+  "aliases": [],
+  "feed_published_at": "2024-04-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/04/google-chat-apps-event-notifications.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-04-18",
+  "content_hash": "816a0481e843200c0cfa6e64b64562d465fcff2d0d7f0953c7a9346407e4e008",
+  "word_count": 199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/04/google-chat-apps-event-notifications.html",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Subscribing to these notifications allows Chat apps to respond to important actions in real-time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/7b8b5a43d3a438f7f00d",
+  "classification_input_hash": "a90e6fffbe6cc13c61ffc2fb6367dfb80bca0d6027000729029b55123f3099fd"
+}

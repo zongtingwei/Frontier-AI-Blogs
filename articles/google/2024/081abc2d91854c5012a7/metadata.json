@@ -1,0 +1,52 @@
+{
+  "id": "081abc2d91854c5012a7",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "HeAR - Health Acoustic Representations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2403.02522",
+  "canonical_url": "https://arxiv.org/pdf/2403.02522",
+  "final_url": "https://arxiv.org/pdf/2403.02522",
+  "aliases": [
+    "https://arxiv.org/pdf/2403.02522"
+  ],
+  "published_at": "2024-03-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/081abc2d91854c5012a7",
+  "content_hash": "ed794265e9198fdeaecba661cf3d43ca82c9618aa5d8c6793b4ff1017b984c4e",
+  "file_hash": "7232eb80ee17d2b2186ea1627bcfa1d7e2695a58debbce80a90ea2fec97d28c7",
+  "file_path": "files/7232eb80ee17d2b2186ea1627bcfa1d7e2695a58debbce80a90ea2fec97d28c7.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7232eb80ee17d2b2186ea1627bcfa1d7e2695a58debbce80a90ea2fec97d28c7",
+      "content_hash": "ed794265e9198fdeaecba661cf3d43ca82c9618aa5d8c6793b4ff1017b984c4e",
+      "path": "files/7232eb80ee17d2b2186ea1627bcfa1d7e2695a58debbce80a90ea2fec97d28c7.pdf",
+      "archived_at": "2026-11-16T15:33:28+00:00"
+    }
+  ],
+  "word_count": 9396,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:28+00:00",
+  "last_checked_at": "2026-11-16T15:33:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people",
+    "https://blog.google/innovation-and-ai/technology/health/ai-model-cough-disease-detection"
+  ],
+  "content_updated_at": "2026-11-16T15:33:28+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:28+00:00"
+}

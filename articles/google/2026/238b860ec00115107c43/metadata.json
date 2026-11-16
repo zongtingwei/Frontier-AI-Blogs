@@ -1,0 +1,47 @@
+{
+  "id": "238b860ec00115107c43",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/gemini-in-chrome-expands-to-more-countries-and-languages.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Gemini in Chrome expands to more countries and languages, including Canada, New Zealand, and India",
+  "published_at": "2026-03-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-270060783056477948",
+  "aliases": [],
+  "feed_published_at": "2026-03-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/gemini-in-chrome-expands-to-more-countries-and-languages.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-03-13",
+  "content_hash": "d90c18f1532df0b28fced1ffa8f3a01b88978f4c1692296bb73ab0f4b1ccda4e",
+  "word_count": 345,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/gemini-in-chrome-expands-to-more-countries-and-languages.html",
+  "last_checked_at": "2026-11-16T11:06:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Summarize articles, clarify complex concepts, or find specific information based on the context of open tabs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:13+00:00",
+  "content_updated_at": "2026-11-16T11:06:13+00:00",
+  "path": "articles/google/2026/238b860ec00115107c43",
+  "classification_input_hash": "a0d9d36b3d6f9f1cd2a0784c8c162183c0b9b77eabe6df63ae6d2cd49a2a24b7"
+}

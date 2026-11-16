@@ -1,0 +1,67 @@
+{
+  "id": "8cf2968ba3b7370646f8",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/building-safer-dialogue-agents",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:21+00:00",
+  "title": "Building safer dialogue agents",
+  "published_at": "2022-09-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/building-safer-dialogue-agents",
+  "description": "In our latest paper, we introduce Sparrow – a dialogue agent that’s useful and reduces the risk of unsafe and inappropriate answers. Our agent is designed to talk with a user, answer questions, and s…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Sparrow team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2209.14375",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2209.14375",
+      "label": "latest paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1eacd3ad8ccf97fd46d2e5b36ec779bdf7cf1f4cb1e32ed4dde963700c0172db",
+  "word_count": 917,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/building-safer-dialogue-agents",
+  "last_checked_at": "2026-11-16T11:03:28+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "using the study participants’ preference feedback to train a model of how useful an answer is."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:28+00:00",
+  "content_updated_at": "2026-11-16T11:03:28+00:00",
+  "path": "articles/google/2022/8cf2968ba3b7370646f8",
+  "classification_input_hash": "ae6073184e73e3583a7746bab4791dcd5c158dc060ea805147bb6dfcc78ca64d"
+}

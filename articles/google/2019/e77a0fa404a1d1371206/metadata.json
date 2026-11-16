@@ -1,0 +1,50 @@
+{
+  "id": "e77a0fa404a1d1371206",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-podcast-episode-2-go-to-zero",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:51+00:00",
+  "title": "The Podcast: Episode 2: Go to Zero",
+  "published_at": "2019-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/the-podcast-episode-2-go-to-zero",
+  "description": "In March 2016, more than 200 million people watched AlphaGo become first computer program to defeat a professional human player at the game of Go, a milestone in AI research that was considered to be…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4a93ec62fe2871fff15b1c501ba5652c26443da40930cb5f0ad0152de702c056",
+  "word_count": 234,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-podcast-episode-2-go-to-zero",
+  "last_checked_at": "2026-11-16T11:03:58+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:58+00:00",
+  "content_updated_at": "2026-11-16T11:03:58+00:00",
+  "path": "articles/google/2019/e77a0fa404a1d1371206",
+  "classification_input_hash": "9c418373400e02a4a8ec03ba54d539871b7a2c7c27f8bf8ebf398a90f06e9c7f"
+}

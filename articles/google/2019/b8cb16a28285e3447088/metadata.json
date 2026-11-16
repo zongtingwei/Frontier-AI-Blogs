@@ -1,0 +1,47 @@
+{
+  "id": "b8cb16a28285e3447088",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/create-3d-games-friends-no-experience-required",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-06-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:13+00:00",
+  "title": "Create 3D games with friends, no experience required",
+  "published_at": "2019-06-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-06-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/create-3d-games-friends-no-experience-required",
+  "description": "Game Builder is an experimental game-building sandbox available now for free on Steam for PC and Mac.",
+  "author": {
+    "@type": "Person",
+    "name": "Logan Olson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4c554941b2465c847221076e0fbba1c4fdd6cc12950fd550f561a43d3c0f0ef9",
+  "word_count": 357,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/create-3d-games-friends-no-experience-required",
+  "last_checked_at": "2026-11-16T11:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Game Builder comes with an extensive API that allows you to script almost everything in the game. All the code is live, so just make a change and save it, no compiling required."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:20+00:00",
+  "content_updated_at": "2026-11-16T11:12:20+00:00",
+  "path": "articles/google/2019/b8cb16a28285e3447088",
+  "classification_input_hash": "79fddea44371442c91e31990c2fe103f0108cb28545064cbec9a8aa8c38d7e9c"
+}

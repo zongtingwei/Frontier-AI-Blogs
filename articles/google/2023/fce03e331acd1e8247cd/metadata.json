@@ -1,0 +1,47 @@
+{
+  "id": "fce03e331acd1e8247cd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/how-ai-can-improve-health-for-everyone-everywhere",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-10-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "title": "How AI can improve health for everyone, everywhere",
+  "published_at": "2023-10-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-10-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/how-ai-can-improve-health-for-everyone-everywhere",
+  "description": "Dr. Karen DeSalvo on AI’s potential to improve health for everyone, everywhere. Along with how to approach it so it can benefit everyone.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c9a4c6c3f10707e351f8abffd914b4a61637334dd0fa4cf93fdff1c2b4f85d65",
+  "word_count": 776,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/how-ai-can-improve-health-for-everyone-everywhere",
+  "last_checked_at": "2026-11-16T11:10:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Health requires human judgment and contextual understanding — such as a care provider's ability to read between the lines or understand the health burdens associated with patients living in a certain postcode."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:35+00:00",
+  "content_updated_at": "2026-11-16T11:10:35+00:00",
+  "path": "articles/google/2023/fce03e331acd1e8247cd",
+  "classification_input_hash": "64ff7766039618aabed56c4ff0971f6a9131d1a3418bc9e73a2b7daab71596c3"
+}

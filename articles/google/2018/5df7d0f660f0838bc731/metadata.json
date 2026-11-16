@@ -1,0 +1,55 @@
+{
+  "id": "5df7d0f660f0838bc731",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bringing-intelligence-to-the-edge-with-cloud-iot",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:40+00:00",
+  "title": "Bringing intelligence to the edge with Cloud IoT",
+  "published_at": "2018-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bringing-intelligence-to-the-edge-with-cloud-iot",
+  "description": "Today, we’re announcing two new products aimed at helping customers develop and deploy intelligent connected devices at scale: Edge TPU and Cloud IoT Edge.",
+  "author": {
+    "@type": "Person",
+    "name": "Injong Rhee"
+  },
+  "resources": [
+    "https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet_v1.md",
+    "https://github.com/tensorflow/models/tree/master/research/inception"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet_v1.md",
+      "label": "MobileNet"
+    },
+    {
+      "url": "https://github.com/tensorflow/models/tree/master/research/inception",
+      "label": "Inception V3"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "b5c1aa41517012e6cb4cb9a6e0edf9f1cd2fe5989f36aca175a46726d439abf1",
+  "word_count": 1674,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bringing-intelligence-to-the-edge-with-cloud-iot",
+  "last_checked_at": "2026-11-16T11:20:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:51+00:00",
+  "content_updated_at": "2026-11-16T11:20:51+00:00",
+  "path": "articles/google/2018/5df7d0f660f0838bc731",
+  "classification_input_hash": "34061e48cbd144b0d5e21a1523dee4190911391497e19769978fe3177b5fc200"
+}

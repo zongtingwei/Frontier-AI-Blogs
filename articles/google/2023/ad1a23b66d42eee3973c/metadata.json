@@ -1,0 +1,47 @@
+{
+  "id": "ad1a23b66d42eee3973c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/communicate-better-modernized-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Communicate better with a modernized Google Chat",
+  "published_at": "2023-04-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7051187184098360216",
+  "aliases": [],
+  "feed_published_at": "2023-04-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/communicate-better-modernized-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-13",
+  "content_hash": "399965a9c65d73a4f57949a7a820ee6599ecb9e08ceab0e36a7be61348672893",
+  "word_count": 197,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/communicate-better-modernized-google-chat.html",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We hope this modernized product experience increases collaboration and enables you to more easily complete tasks within your workflow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/ad1a23b66d42eee3973c",
+  "classification_input_hash": "598a3aec965f59765c2e70c6906fec32d5402d375be721b67296eebffa1f210a"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "bd71c4b90a72f4029f27",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/muzeros-first-step-from-research-into-the-real-world",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:59+00:00",
+  "title": "MuZero’s first step from research into the real world",
+  "published_at": "2022-02-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/muzeros-first-step-from-research-into-the-real-world",
+  "description": "Collaborating with YouTube to optimise video compression in the open source VP9 codec.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "MuZero Applied team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2202.06626",
+    "https://github.com/google-deepmind",
+    "https://github.com/webmproject/libvpx",
+    "https://www.cisco.com/c/dam/m/en_us/solutions/service-provider/vni-forecast-highlights/pdf/Global_2021_Forecast_Highlights.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2202.06626",
+      "label": "preprint published on arXiv"
+    },
+    {
+      "url": "https://www.cisco.com/c/dam/m/en_us/solutions/service-provider/vni-forecast-highlights/pdf/Global_2021_Forecast_Highlights.pdf",
+      "label": "Analysts predicted"
+    },
+    {
+      "url": "https://github.com/webmproject/libvpx",
+      "label": "libvpx"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "9b7a8fb72f7ffe65d13fa76e8719699778eecfacce6fd795045a0eebb0f153d0",
+  "word_count": 1186,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/muzeros-first-step-from-research-into-the-real-world",
+  "last_checked_at": "2026-11-16T11:04:06+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Since launching to production on a portion of YouTube’s live traffic, we’ve demonstrated an average 4% bitrate reduction across a large, diverse set of videos."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:06+00:00",
+  "content_updated_at": "2026-11-16T11:04:06+00:00",
+  "path": "articles/google/2022/bd71c4b90a72f4029f27",
+  "classification_input_hash": "7820cdc3a1649db032d8e338f25df7c74908c37296848b0638b9e6d1ee72d296"
+}

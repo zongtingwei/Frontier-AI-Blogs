@@ -14,9 +14,9 @@
     "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
     "https://www.anthropic.com/claude-sonnet-5-system-card"
   ],
-  "published_at": null,
+  "published_at": "2026-06-30",
   "publication_label": "June 2026",
-  "date_source": null,
+  "date_source": "official_report",
   "path": "articles/anthropic/undated/9e7091939d4986c91f78",
   "content_hash": "2d6da642c68266184df168d92e436f2e93489514b3409021110b2f0d8d9e52e5",
   "file_hash": "33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed",
@@ -41,9 +41,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:52:36+00:00",
-  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "last_checked_at": "2026-11-16T15:20:35+00:00",
   "resources": [],
   "discovered_via": [
+    "https://www.anthropic.com/research/building-strong-safety-evaluations",
     "https://www.anthropic.com/system-cards"
   ],
   "content_updated_at": "2026-11-13T14:52:36+00:00",

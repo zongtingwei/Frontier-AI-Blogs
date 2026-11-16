@@ -1,0 +1,70 @@
+{
+  "id": "c7402f3a5978dd06a538",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/trust-confidence-and-verifiable-data-audit",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:23+00:00",
+  "title": "Trust, confidence and Verifiable Data Audit",
+  "published_at": "2017-03-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-26",
+  "canonical_url": "https://deepmind.google/blog/trust-confidence-and-verifiable-data-audit",
+  "description": "Data can be a powerful force for social progress, helping our most important institutions to improve how they serve their communities. As cities, hospitals, and transport systems find new ways to und…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    },
+    {
+      "@type": "Person",
+      "name": "Ben Laurie"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google/trillian",
+    "https://github.com/google/trillian/blob/master/docs/papers/VerifiableDataStructures.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/trillian",
+      "label": "Trillian"
+    },
+    {
+      "url": "https://github.com/google/trillian/blob/master/docs/papers/VerifiableDataStructures.pdf",
+      "label": "paper explaining how it works"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "fca9ab3fd11bc523a72e716fca0c161cb9a4bbb55988d120f4b9bdc697e71028",
+  "word_count": 1788,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/trust-confidence-and-verifiable-data-audit",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "our effort to provide the health service with technology that can help clinicians predict, diagnose and prevent serious illnesses"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2017/c7402f3a5978dd06a538",
+  "classification_input_hash": "d5d86cfd10b9389b6ab38f9ed7b956b69d644fcc507dff8ba18c2ff5b4f7bf6c"
+}

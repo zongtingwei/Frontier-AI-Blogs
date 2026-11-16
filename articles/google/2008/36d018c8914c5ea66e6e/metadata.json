@@ -1,0 +1,47 @@
+{
+  "id": "36d018c8914c5ea66e6e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/07/google-sites-adds-layout-customization.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Google Sites adds layout customization options and Google Docs integration",
+  "published_at": "2008-07-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5260536014765847477",
+  "aliases": [],
+  "feed_published_at": "2008-07-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/07/google-sites-adds-layout-customization.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-07-31",
+  "content_hash": "81ea66b353017b4dc61d4657d1de3bba1056f31663d78f05d1c135c489115c94",
+  "word_count": 146,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/07/google-sites-adds-layout-customization.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "embed a document, spreadsheet or presentation into a page"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/36d018c8914c5ea66e6e",
+  "classification_input_hash": "c5fa44158863322707e88951fb29e1524ce6c173b473470c77837a002d0ece65"
+}

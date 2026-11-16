@@ -1,0 +1,47 @@
+{
+  "id": "e98ce45ac20e90927556",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/10/new-features-in-googles-contacts-app-on.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "New features in Google’s Contacts app on Android",
+  "published_at": "2017-10-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2291524614390981446",
+  "aliases": [],
+  "feed_published_at": "2017-10-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/10/new-features-in-googles-contacts-app-on.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-10-02",
+  "content_hash": "2488cb7add56e0cf0a1585347571f0355dd963623a50b09fbe9ccaaf5d7a273d",
+  "word_count": 307,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/10/new-features-in-googles-contacts-app-on.html",
+  "last_checked_at": "2026-11-16T11:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Under the contact’s name, you’ll now see new buttons to call, text, video chat or email that contact."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:52+00:00",
+  "content_updated_at": "2026-11-16T11:12:52+00:00",
+  "path": "articles/google/2017/e98ce45ac20e90927556",
+  "classification_input_hash": "92672d5da271d0919a82e17b1908d180e591e82199386eb149b6acbb74f897b1"
+}

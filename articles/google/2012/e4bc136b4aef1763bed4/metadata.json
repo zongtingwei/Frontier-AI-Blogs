@@ -1,0 +1,43 @@
+{
+  "id": "e4bc136b4aef1763bed4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/supporting-israels-start-up-nation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-07-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "title": "Supporting Israel’s “start-up nation”",
+  "published_at": "2012-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-07-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/supporting-israels-start-up-nation",
+  "description": "Today, we’re launching Campus Tel Aviv—a one-floor event & community space in downtown Tel Aviv.",
+  "author": {
+    "@type": "Person",
+    "name": "Amir Shevat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "63f6f9ae4e7507720d8eb37a8f40cf85b61de49f8b4a37c42f3edce381daa0ea",
+  "word_count": 293,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/supporting-israels-start-up-nation",
+  "last_checked_at": "2026-11-16T11:13:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:09+00:00",
+  "content_updated_at": "2026-11-16T11:13:09+00:00",
+  "path": "articles/google/2012/e4bc136b4aef1763bed4",
+  "classification_input_hash": "21d8f36eee9355a75bdeddcbad3b13b3665ffa1e480121aa01f60d7cd8e6f8aa"
+}

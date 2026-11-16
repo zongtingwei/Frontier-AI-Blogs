@@ -1,0 +1,47 @@
+{
+  "id": "d93b2227251c265f8488",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/01/scheduled-release-track-features-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Scheduled Release track features update 1/5/12",
+  "published_at": "2012-01-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6350207807004174012",
+  "aliases": [],
+  "feed_published_at": "2012-01-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/01/scheduled-release-track-features-update.html",
+  "language": "en",
+  "page_published_at": "2012-01-05",
+  "content_hash": "6ea220c90ee7ed71e3e38d76f552bd3df332272e5d73e2f7fa896a8f0a11df97",
+  "word_count": 263,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/01/scheduled-release-track-features-update.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Share image attachments to Google+: If you receive an image as an attachment, you can share it to Google+ directly from your inbox."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/d93b2227251c265f8488",
+  "classification_input_hash": "62306bf637e3b5ccb412a43cdc8d928a72842199db20ee4061cc78f9fd784fb5"
+}

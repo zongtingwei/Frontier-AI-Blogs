@@ -1,0 +1,47 @@
+{
+  "id": "1ea781bccdc820def4d1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/adjust-the-visual-density-setting-in-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Adjust spacing between content in Sites using new density theme setting",
+  "published_at": "2022-06-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6881864523576718949",
+  "aliases": [],
+  "feed_published_at": "2022-06-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/adjust-the-visual-density-setting-in-google-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-22",
+  "content_hash": "6cb36d57bfcae223b139b5c3a0606f53ed9cec361b96948a8c9bb9ba8d534c75",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/adjust-the-visual-density-setting-in-google-sites.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "provides you with more visual control over your site, especially for complex sites with a lot of content"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/1ea781bccdc820def4d1",
+  "classification_input_hash": "aa2bf759162148f7d118ad8d704538b845b067711b60afdd585499a88b066924"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5eaa11a7d62861381fff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-british-charity-comic-relief-processed-millions-uk-pounds-seven-hours-red-nose-day",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-04-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:11+00:00",
+  "title": "How British charity Comic Relief processed millions of UK pounds in seven hours on Red Nose Day",
+  "published_at": "2017-04-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-04-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-british-charity-comic-relief-processed-millions-uk-pounds-seven-hours-red-nose-day",
+  "description": "David Laing, director of software engineering at Pivotal discusses running Pivotal Cloud Foundry on GCP to help process £73 million in donations on Comic Relief's Red Nose Day.",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Massey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "faadb954b565545bd8ecbec439aa0de8abe4f220c8bc7f1cfbeeb9302b705ea7",
+  "word_count": 1425,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-british-charity-comic-relief-processed-millions-uk-pounds-seven-hours-red-nose-day",
+  "last_checked_at": "2026-11-16T11:21:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These were cloud-native applications, authored by consultancy Armakuni, in conjunction with Comic Relief. The apps used horizontally scalable, stateless microservices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:22+00:00",
+  "content_updated_at": "2026-11-16T11:21:22+00:00",
+  "path": "articles/google/2017/5eaa11a7d62861381fff",
+  "classification_input_hash": "a3284ef719c9ce8e40abcb97b46386a2047653382b19c1f1c0c1eb8fc94519c3"
+}

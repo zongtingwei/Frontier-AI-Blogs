@@ -1,0 +1,47 @@
+{
+  "id": "70ec7ba1f52edd963c64",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/do-more-with-charts-in-google-sheets-on.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Do more with charts in Google Sheets on your Android device",
+  "published_at": "2016-04-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3014683130901426089",
+  "aliases": [],
+  "feed_published_at": "2016-04-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/do-more-with-charts-in-google-sheets-on.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-20",
+  "content_hash": "876477a955383cde5ed0920860053b8bf7298cd1fc45c4fc53f4d457dbc437fd",
+  "word_count": 166,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/do-more-with-charts-in-google-sheets-on.html",
+  "last_checked_at": "2026-11-16T11:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can insert charts, change their types, and move, resize, and delete them"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:10+00:00",
+  "content_updated_at": "2026-11-16T11:13:10+00:00",
+  "path": "articles/google/2016/70ec7ba1f52edd963c64",
+  "classification_input_hash": "77a955636debc0cc740e00724f19324c9360e8d6e4b09730e06aa8ab7577fbfc"
+}

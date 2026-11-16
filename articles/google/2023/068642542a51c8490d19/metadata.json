@@ -1,0 +1,47 @@
+{
+  "id": "068642542a51c8490d19",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/11/more-insights-into-google-meet-hardware-issues.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "More insights to help admins troubleshoot Google Meet hardware issues",
+  "published_at": "2023-11-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8692783853813435838",
+  "aliases": [],
+  "feed_published_at": "2023-11-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/11/more-insights-into-google-meet-hardware-issues.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-11-29",
+  "content_hash": "37b0572f68ea3c370537f07e85dd4f5c418a82c4f55a14ed0b232b2f20ff9368",
+  "word_count": 377,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/11/more-insights-into-google-meet-hardware-issues.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins will have even greater insight and context into issues, allowing them to troubleshoot and resolve them faster"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/068642542a51c8490d19",
+  "classification_input_hash": "146cd17eff72040f527c8fcf5012e25867e7c2f16021c186611ad79b5eec49a6"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "0c3aa3e4b480b5fd5c3d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/veo-3-1-powered-avatars-google-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Our best avatars in Google Vids yet, now powered by Veo 3.1",
+  "published_at": "2025-12-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3286484160308662017",
+  "aliases": [],
+  "feed_published_at": "2025-12-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/veo-3-1-powered-avatars-google-vids.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-18",
+  "content_hash": "d26bff374dfc97b7bee59b50b8705cc35e9b6f65bda9a45bf58991d698df0405",
+  "word_count": 352,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/veo-3-1-powered-avatars-google-vids.html",
+  "last_checked_at": "2026-11-16T11:09:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Avatars deliver heightened expression, smoother lip-syncing, and steadier framing, resulting in a truly professional look.",
+    "productivity": "Avatars help improve viewer watch time and engagement without the need for cameras or re-recording."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:16+00:00",
+  "content_updated_at": "2026-11-16T11:09:16+00:00",
+  "path": "articles/google/2025/0c3aa3e4b480b5fd5c3d",
+  "classification_input_hash": "b73acc1c2edba0e58d9d3afde9b39947af0cf0e1060cb58f0b469923044f2250"
+}

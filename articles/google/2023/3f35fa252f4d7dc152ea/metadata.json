@@ -1,0 +1,43 @@
+{
+  "id": "3f35fa252f4d7dc152ea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/ai-web-publisher-controls-sign-up",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:42+00:00",
+  "title": "A principled approach to evolving choice and control for web content",
+  "published_at": "2023-07-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/ai-web-publisher-controls-sign-up",
+  "description": "We’re kicking off a public discussion across the web and AI communities to develop new machine-readable means to provide web publisher choice and control.",
+  "author": {
+    "@type": "Person",
+    "name": "Danielle Romain"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "15a27f2aa2d36f0ff15930849a0a8ac2ff3e5f228b19b1f102a53658def536b5",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/ai-web-publisher-controls-sign-up",
+  "last_checked_at": "2026-11-16T11:08:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:50+00:00",
+  "content_updated_at": "2026-11-16T11:08:50+00:00",
+  "path": "articles/google/2023/3f35fa252f4d7dc152ea",
+  "classification_input_hash": "21b604cc97b5e856e07fdb7f7e8b4f39f421c95165c93563256587b37564fba9"
+}

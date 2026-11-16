@@ -1,0 +1,49 @@
+{
+  "id": "53e770f7ec27af6ec9a3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/pattern-radio-whale-songs",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:28+00:00",
+  "title": "Whale songs and AI, for everyone to explore",
+  "published_at": "2019-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/pattern-radio-whale-songs",
+  "description": "Pattern Radio: Whale Songs lets anyone use AI to explore thousands of hours of humpback whale songs and make their own discoveries",
+  "author": {
+    "@type": "Person",
+    "name": "Julie Cattiau"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2f71194e0085e93cb8cd443af798990256e577fb7e2517079b72a292708b8cfd",
+  "word_count": 484,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/pattern-radio-whale-songs",
+  "last_checked_at": "2026-11-16T11:08:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "An AI heat map helps you find whale calls, and visualizations help you see repetitions and patterns of the sounds within the songs.",
+    "life-sciences": "This project is helping scientists better understand whales’ behavioral and migratory patterns, so scientists can better protect whales."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:36+00:00",
+  "content_updated_at": "2026-11-16T11:08:36+00:00",
+  "path": "articles/google/2019/53e770f7ec27af6ec9a3",
+  "classification_input_hash": "f717e89d7d1a8fdb503918fa254c13270672c6039c39a8d67d274a3a7ef70b16"
+}

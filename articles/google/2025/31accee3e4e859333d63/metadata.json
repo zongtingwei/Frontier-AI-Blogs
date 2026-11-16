@@ -1,0 +1,50 @@
+{
+  "id": "31accee3e4e859333d63",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/new-10m-funding-to-promote-teen-safety-and-wellbeing-in-europe",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:04+00:00",
+  "title": "New €10m funding to promote teen safety and wellbeing in Europe",
+  "published_at": "2025-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/new-10m-funding-to-promote-teen-safety-and-wellbeing-in-europe",
+  "description": "This week Google gathered experts together in Dublin at the “Growing Up in the Digital Age Summit” to discuss keeping children and young people safe online.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/eu_family_safety_survey_november_2024.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/eu_family_safety_survey_november_2024.pdf",
+      "label": "survey"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "06cd74cec3d42f289f67ab039846d0415a0eb8c4164e5df08612ff1393035ca2",
+  "word_count": 911,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/new-10m-funding-to-promote-teen-safety-and-wellbeing-in-europe",
+  "last_checked_at": "2026-11-16T11:06:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:11+00:00",
+  "content_updated_at": "2026-11-16T11:06:11+00:00",
+  "path": "articles/google/2025/31accee3e4e859333d63",
+  "classification_input_hash": "ecfbae9c984a6eeb60843af8dda0215f89afce328e6411585d274505aa0718de"
+}

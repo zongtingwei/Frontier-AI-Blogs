@@ -1,0 +1,47 @@
+{
+  "id": "d6e814ad2d3b10574fb7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:25+00:00",
+  "title": "4 tips for styling outfits with Gemini",
+  "published_at": "2026-10-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini",
+  "description": "Here’s how athlete stylist Sydney Bordonaro uses Gemini to build looks for clients — and how you can build your own, too.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Armstrong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b2d1dc49d88d9d15d040870664c7e7b0495e04a3cb0262bb632204e5d6e3bf53",
+  "word_count": 411,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/stylist-outfit-tips-gemini",
+  "last_checked_at": "2026-11-16T11:02:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Sydney uploads pictures of the clothes she sources to visualize them on her client directly in Gemini."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:32+00:00",
+  "content_updated_at": "2026-11-16T11:02:32+00:00",
+  "path": "articles/google/2026/d6e814ad2d3b10574fb7",
+  "classification_input_hash": "0ecce0d55b2b8aa2769a565054cb1cac92e055085e6818d78b9539a9cda1c055"
+}

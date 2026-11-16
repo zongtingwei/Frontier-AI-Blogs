@@ -1,0 +1,47 @@
+{
+  "id": "3d2e04ee33c2225dcede",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/weekly-recap-09-18-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Workspace Weekly Recap - September 18, 2026",
+  "published_at": "2026-09-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7402848307981848379",
+  "aliases": [],
+  "feed_published_at": "2026-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/weekly-recap-09-18-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-18",
+  "content_hash": "d7ec3c73d54139e003d3ddfdfc12117d098cd2a78c3c253e29dabcbf566b5365",
+  "word_count": 654,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/weekly-recap-09-18-2026.html",
+  "last_checked_at": "2026-11-16T11:02:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These new capabilities empower users to seamlessly connect custom Google Apps Script functions, integrate third-party services, and trigger external webhooks directly within flows in Workspace Studio."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:39+00:00",
+  "content_updated_at": "2026-11-16T11:02:39+00:00",
+  "path": "articles/google/2026/3d2e04ee33c2225dcede",
+  "classification_input_hash": "6056f7249b7f1ae7fef0acbef5a7f6184a652610a7a9e2606fdef77242108cd9"
+}

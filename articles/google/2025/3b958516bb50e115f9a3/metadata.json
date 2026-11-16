@@ -1,0 +1,49 @@
+{
+  "id": "3b958516bb50e115f9a3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/video-overviews-studio-panel-updates-notebooklm.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Introducing Video Overviews and upgrades to the Studio panel in NotebookLM",
+  "published_at": "2025-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7065159925029744955",
+  "aliases": [],
+  "feed_published_at": "2025-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/video-overviews-studio-panel-updates-notebooklm.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-29",
+  "content_hash": "133eb9702f184929fd80bd2e1f404e6122619a54550015cce97a1c4b27548213",
+  "word_count": 338,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/video-overviews-studio-panel-updates-notebooklm.html",
+  "last_checked_at": "2026-11-16T11:09:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Video Overviews are expertly-crafted visual walkthroughs of the content you provide, pulling in images, diagrams, quotes, and numbers from your source material.",
+    "productivity": "Generate multiple Audio Overviews in a single notebook. This means you can now create versions in different languages from the same source material, or generate a set of Audio Overviews that each focus on different subsections of your sources."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:38+00:00",
+  "content_updated_at": "2026-11-16T11:09:38+00:00",
+  "path": "articles/google/2025/3b958516bb50e115f9a3",
+  "classification_input_hash": "ae79d42716dea7e881ce84315f04131a0ef01df9bc06481862c09d2d5ddaa8f6"
+}

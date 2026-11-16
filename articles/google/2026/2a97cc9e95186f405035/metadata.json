@@ -1,0 +1,49 @@
+{
+  "id": "2a97cc9e95186f405035",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/ask-gemini-in-drive-now-available-on-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Ask Gemini in Drive now available on mobile",
+  "published_at": "2026-06-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7015415777071587664",
+  "aliases": [],
+  "feed_published_at": "2026-06-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/ask-gemini-in-drive-now-available-on-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-06-30",
+  "content_hash": "d00e981e7080c60dd3baa52684c71a85345b8a680361b2288cd3e7a80694a755",
+  "word_count": 304,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/ask-gemini-in-drive-now-available-on-mobile.html",
+  "last_checked_at": "2026-11-16T11:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can now engage in high-context, multi-turn conversations to efficiently explore and understand content across Drive, other Workspace apps, and the web.",
+    "productivity": "Your past chats are saved, allowing you to quickly revisit previous insights about specific folders or projects without starting over."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:53+00:00",
+  "content_updated_at": "2026-11-16T11:04:53+00:00",
+  "path": "articles/google/2026/2a97cc9e95186f405035",
+  "classification_input_hash": "9228a76b779e8207a63349b13407f14dfbc486893950d0c3d263e78c6c0e51e9"
+}

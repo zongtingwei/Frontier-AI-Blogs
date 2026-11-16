@@ -1,0 +1,44 @@
+{
+  "id": "7e69e097d74fa8417044",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-robotics",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:19+00:00",
+  "title": "Gemini Robotics and Gemini Robotics-ER are two new Gemini models designed for robotics.",
+  "published_at": "2025-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-12",
+  "canonical_url": "https://blog.google/feed/gemini-robotics",
+  "description": "Google DeepMind is announcing two new models, based on Gemini 2.0, that are designed for robotics.Gemini Robotics is our most advanced vision-language-action model, whic…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "77b9e937e20f8ac706ada594521d2d7e5dc370ede8493a8b17afcc364b9b6e37",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/feed/gemini-robotics",
+  "last_checked_at": "2026-11-16T11:35:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "two new models, based on Gemini 2.0, that are designed for robotics."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:29+00:00",
+  "content_updated_at": "2026-11-16T11:35:29+00:00",
+  "path": "articles/google/2025/7e69e097d74fa8417044",
+  "classification_input_hash": "2e165bebe15e1ca5f1e1a102a97c173f686ab1c26e4bb77c104ece002d4dd331"
+}

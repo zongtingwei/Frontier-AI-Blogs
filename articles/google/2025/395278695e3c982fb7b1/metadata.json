@@ -1,0 +1,47 @@
+{
+  "id": "395278695e3c982fb7b1",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-ai-veo-2",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:34+00:00",
+  "title": "Gemini：你的 AI 助理變得更強大，現在已經支援 Veo 2 影片生成功能",
+  "published_at": "2025-04-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-17",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-ai-veo-2",
+  "description": "Gemini 現已支援 Veo 2 影片生成功能！探索 Gemini 如何成為更強大的創意夥伴與個人化 AI 助理，帶來多項新功能。",
+  "author": {
+    "@type": "Person",
+    "name": "Google Gemini 團隊"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "64a0254a835893d2b99e79eea65207022b538365ab215f9e8507215031da36c0",
+  "word_count": 645,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-ai-veo-2",
+  "last_checked_at": "2026-11-16T11:19:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Advanced 的訂閱者可以使用我們最先進的影片模型 Veo 2 來生成影片。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:43+00:00",
+  "content_updated_at": "2026-11-16T11:19:43+00:00",
+  "path": "articles/google/2025/395278695e3c982fb7b1",
+  "classification_input_hash": "5c75f810086038c340ecfdb85b87dbe7d8c14a1c216ea063658c428f72cdc6b0"
+}

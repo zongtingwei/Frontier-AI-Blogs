@@ -1,0 +1,65 @@
+{
+  "id": "b81312713215b7fb66f5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:00+00:00",
+  "title": "Millions of new materials discovered with deep learning",
+  "published_at": "2023-11-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning",
+  "description": "We share the discovery of 2.2 million new crystals  –  equivalent to nearly 800 years’ worth of knowledge. We introduce Graph Networks for Materials Exploration (GNoME), our new deep learning tool th…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Amil Merchant"
+    },
+    {
+      "@type": "Person",
+      "name": "Ekin Dogus Cubuk"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/materials_discovery"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/materials_discovery",
+      "label": "Download the dataset"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "bbb8e23d922a516a6b4c6b0342e43ce683cedc4a93e11f4a83a365565c7935fc",
+  "word_count": 1373,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning",
+  "last_checked_at": "2026-11-16T11:04:07+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using materials from the Materials Project and insights on stability from GNoME, the autonomous lab created new recipes for crystal structures and successfully synthesized more than 41 new materials"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:07+00:00",
+  "content_updated_at": "2026-11-16T11:04:07+00:00",
+  "path": "articles/google/2023/b81312713215b7fb66f5",
+  "classification_input_hash": "57431d54c8259d2bb00f47e8d8082a7c61c63b27329aa32f7d970db5760c0dc2"
+}

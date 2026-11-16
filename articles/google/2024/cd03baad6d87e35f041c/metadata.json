@@ -1,0 +1,47 @@
+{
+  "id": "cd03baad6d87e35f041c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/gemini-for-workspace-usage-reports-open-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Gemini for Workspace usage reports are now available in Admin console",
+  "published_at": "2024-05-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-579534766697956412",
+  "aliases": [],
+  "feed_published_at": "2024-05-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/gemini-for-workspace-usage-reports-open-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-29",
+  "content_hash": "ecd169ccf30a169387e0dc99b6b9986f703daf5a2099c81c5b1d6c456a8814e1",
+  "word_count": 237,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/gemini-for-workspace-usage-reports-open-beta.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These reports will help admins understand how many users are using Gemini features and make informed decisions about expanding Gemini further within their organizations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/cd03baad6d87e35f041c",
+  "classification_input_hash": "cc82e05c2ff5b1c9fb9ed0a199140fc79f41c0e8ee73149be2181d1fa3c03ad8"
+}

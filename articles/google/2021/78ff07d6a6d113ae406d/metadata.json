@@ -1,0 +1,47 @@
+{
+  "id": "78ff07d6a6d113ae406d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/release-notes-02-19-21.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - February 19, 2021",
+  "published_at": "2021-02-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5528728573884112622",
+  "aliases": [],
+  "feed_published_at": "2021-02-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/release-notes-02-19-21.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-19",
+  "content_hash": "4af9a8dfe8622f36a9b050d91895e5435e94b7f8bcb894ef673b1215c7bddc65",
+  "word_count": 392,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/release-notes-02-19-21.html",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now define specific audiences with whom their users can link-share Google Drive files."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/78ff07d6a6d113ae406d",
+  "classification_input_hash": "32b8b10329c0edd771f7a9781434fa65d7e20186924b3dbc6933c8d211642392"
+}

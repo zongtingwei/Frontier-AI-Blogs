@@ -1,0 +1,43 @@
+{
+  "id": "4424ff2b65011c8482cd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/android/gemini-for-cars",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:14+00:00",
+  "title": "Driving just got more productive — and fun — with Gemini and more",
+  "published_at": "2025-05-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-15",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/android/gemini-for-cars",
+  "description": "We’re bringing Gemini and other improvements to Android Auto and cars with Google built-in.",
+  "author": {
+    "@type": "Person",
+    "name": "Patrick Brady"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "905e80cf38434c987f0ea2db4a583fc01b3de182a60516b479444e469c0f0034",
+  "word_count": 637,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/android/gemini-for-cars",
+  "last_checked_at": "2026-11-16T11:35:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:29+00:00",
+  "content_updated_at": "2026-11-16T11:35:29+00:00",
+  "path": "articles/google/2025/4424ff2b65011c8482cd",
+  "classification_input_hash": "f8fffe6a0b06a30f301f5959881620efb2761a6ac6d2bd7fe0efbc09221d4452"
+}

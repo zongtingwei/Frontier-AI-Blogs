@@ -1,0 +1,47 @@
+{
+  "id": "18b4eb469e09cc270ffb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/05/present-to-google-meet-directly-from-google-docs-sheets-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Present from Google Docs, Sheets, and Slides directly to Google Meet",
+  "published_at": "2021-05-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6507054545564853588",
+  "aliases": [],
+  "feed_published_at": "2021-05-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/05/present-to-google-meet-directly-from-google-docs-sheets-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-05-18",
+  "content_hash": "c520a41d90844956bccd7e0bb7649856e08fe83c3b7a50032007f4fe78e7e61a",
+  "word_count": 268,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/05/present-to-google-meet-directly-from-google-docs-sheets-slides.html",
+  "last_checked_at": "2026-11-16T11:11:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now present content from Google Docs, Sheets, or Slides directly to an active Google Meet call."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:26+00:00",
+  "content_updated_at": "2026-11-16T11:11:26+00:00",
+  "path": "articles/google/2021/18b4eb469e09cc270ffb",
+  "classification_input_hash": "7f5958b1475deeabac8f8fa2a6bd87f903efc2df2c32f2e55efce58f7a3bb9a1"
+}

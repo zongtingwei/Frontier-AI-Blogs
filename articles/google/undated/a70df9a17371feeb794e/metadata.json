@@ -1,0 +1,52 @@
+{
+  "id": "a70df9a17371feeb794e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Android Security 2016 Year In Review",
+  "description": null,
+  "url": "https://static.googleusercontent.com/media/source.android.com/en//security/reports/Google_Android_Security_2016_Report_Final.pdf",
+  "canonical_url": "https://source.android.com/static/docs/security/overview/reports/Google_Android_Security_2016_Report_Final.pdf",
+  "final_url": "https://source.android.com/static/docs/security/overview/reports/Google_Android_Security_2016_Report_Final.pdf",
+  "aliases": [
+    "https://source.android.com/static/docs/security/overview/reports/Google_Android_Security_2016_Report_Final.pdf",
+    "https://static.googleusercontent.com/media/source.android.com/en//security/reports/Google_Android_Security_2016_Report_Final.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/a70df9a17371feeb794e",
+  "content_hash": "2a6927afdc1caad651d4d7e6a771a2be1b007f0ae5f7b687fb15665129f2fc8a",
+  "file_hash": "2ce9433d8501684b314130f0cde3a1dd41ed47a4a40b1b08ac1756ff4782169d",
+  "file_path": "files/2ce9433d8501684b314130f0cde3a1dd41ed47a4a40b1b08ac1756ff4782169d.pdf",
+  "pages": 71,
+  "extraction_quality": {
+    "pages": 71,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2ce9433d8501684b314130f0cde3a1dd41ed47a4a40b1b08ac1756ff4782169d",
+      "content_hash": "2a6927afdc1caad651d4d7e6a771a2be1b007f0ae5f7b687fb15665129f2fc8a",
+      "path": "files/2ce9433d8501684b314130f0cde3a1dd41ed47a4a40b1b08ac1756ff4782169d.pdf",
+      "archived_at": "2026-11-16T15:36:11+00:00"
+    }
+  ],
+  "word_count": 18440,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:11+00:00",
+  "last_checked_at": "2026-11-16T15:36:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/securing-your-devices-android-security-year-review"
+  ],
+  "content_updated_at": "2026-11-16T15:36:11+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:11+00:00"
+}

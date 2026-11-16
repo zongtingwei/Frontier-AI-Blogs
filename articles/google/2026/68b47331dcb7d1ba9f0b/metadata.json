@@ -1,0 +1,44 @@
+{
+  "id": "68b47331dcb7d1ba9f0b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-in-europe",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:15+00:00",
+  "title": "Google brings Pomelli in English to small businesses in Europe.",
+  "published_at": "2026-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-in-europe",
+  "description": "Small businesses across the EEA, U.K. and Switzerland can now use Pomelli in English to create custom, on-brand campaigns.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "870993f7242c20ffe3e420cfe598513f7a19d971342e3c79c65be2a31e67c03f",
+  "word_count": 201,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-in-europe",
+  "last_checked_at": "2026-11-16T11:18:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Pomelli scans your website to understand your business’s identity, including your brand’s unique voice, fonts and colors."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:25+00:00",
+  "content_updated_at": "2026-11-16T11:18:25+00:00",
+  "path": "articles/google/2026/68b47331dcb7d1ba9f0b",
+  "classification_input_hash": "572b11e8098dc2701e0f850fe21aa1a14c2becda3da37564c248f09a1ca53681"
+}

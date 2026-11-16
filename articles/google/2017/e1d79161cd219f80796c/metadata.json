@@ -1,0 +1,51 @@
+{
+  "id": "e1d79161cd219f80796c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Neural Episodic Control",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.01988",
+  "canonical_url": "https://arxiv.org/pdf/1703.01988",
+  "final_url": "https://arxiv.org/pdf/1703.01988",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.01988"
+  ],
+  "published_at": "2017-03-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/e1d79161cd219f80796c",
+  "content_hash": "6e2773933bd10bd9419b0fef75b13634355b3ab6354510828334563aa9782421",
+  "file_hash": "c361bf9b2da337893a5072143127b74904178e79d14a430471fb26ca2a1e09e5",
+  "file_path": "files/c361bf9b2da337893a5072143127b74904178e79d14a430471fb26ca2a1e09e5.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c361bf9b2da337893a5072143127b74904178e79d14a430471fb26ca2a1e09e5",
+      "content_hash": "6e2773933bd10bd9419b0fef75b13634355b3ab6354510828334563aa9782421",
+      "path": "files/c361bf9b2da337893a5072143127b74904178e79d14a430471fb26ca2a1e09e5.pdf",
+      "archived_at": "2026-11-16T15:27:32+00:00"
+    }
+  ],
+  "word_count": 7240,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:32+00:00",
+  "last_checked_at": "2026-11-16T15:27:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
+  ],
+  "content_updated_at": "2026-11-16T15:27:32+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:32+00:00"
+}

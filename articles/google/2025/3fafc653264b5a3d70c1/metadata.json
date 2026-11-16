@@ -1,0 +1,49 @@
+{
+  "id": "3fafc653264b5a3d70c1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/11/gemini-deep-research-integrates-workspace-content.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Gemini Deep Research now integrates with your Workspace content",
+  "published_at": "2025-11-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8015271393074403654",
+  "aliases": [],
+  "feed_published_at": "2025-11-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/11/gemini-deep-research-integrates-workspace-content.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-06",
+  "content_hash": "f7805a090378bcc8198e25a723eb104a8785fa1d8bdbf5bc4b787c1f3fff9a55",
+  "word_count": 536,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/11/gemini-deep-research-integrates-workspace-content.html",
+  "last_checked_at": "2026-11-16T11:09:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Now, Deep Research can pull securely from your Workspace content, including emails and even chats, informing reports with relevant context.",
+    "productivity": "Students and faculty can ask Deep Research to review their existing notes and research papers on a topic and combine that with web research"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:25+00:00",
+  "content_updated_at": "2026-11-16T11:09:25+00:00",
+  "path": "articles/google/2025/3fafc653264b5a3d70c1",
+  "classification_input_hash": "cc3fdd5b9b32205dfae52b1b629f37b76463706cb76e13e317d327cddf9fb2dd"
+}

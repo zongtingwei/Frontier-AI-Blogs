@@ -1,0 +1,47 @@
+{
+  "id": "2f1acb52d11520ed32f5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/now-available-refreshed-user-interface-for-Google-Meet-hardware-touch-controllers-on-Neat-and-Poly-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Now available: A refreshed user interface for Google Meet hardware touch controllers on Neat and Poly devices",
+  "published_at": "2026-08-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5787850975307252504",
+  "aliases": [],
+  "feed_published_at": "2026-08-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/now-available-refreshed-user-interface-for-Google-Meet-hardware-touch-controllers-on-Neat-and-Poly-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-24",
+  "content_hash": "cffe22aa9c1e282dcd03d7d051873b3de1c1d8ae8052196786ea10784d581247",
+  "word_count": 477,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/now-available-refreshed-user-interface-for-Google-Meet-hardware-touch-controllers-on-Neat-and-Poly-devices.html",
+  "last_checked_at": "2026-11-16T11:02:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If you need to access more advanced features, like camera controls or the meeting layout, you can find them under the “More actions” menu."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:50+00:00",
+  "content_updated_at": "2026-11-16T11:02:50+00:00",
+  "path": "articles/google/2026/2f1acb52d11520ed32f5",
+  "classification_input_hash": "1211075845bd3d3cbc9fc96fef298333dc678ef317b64f7e1adcc74ee5c8505d"
+}

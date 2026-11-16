@@ -1,0 +1,47 @@
+{
+  "id": "a8a44ac29bcb4c194632",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/google-classroom-activity-audit-logs-and-big-query-activity-logs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "View Google Classroom activity with new audit logs, view adoption and other metrics with BigQuery activity logs",
+  "published_at": "2021-09-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4972218219983508908",
+  "aliases": [],
+  "feed_published_at": "2021-09-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/google-classroom-activity-audit-logs-and-big-query-activity-logs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-09",
+  "content_hash": "b469826d553a16cdf8119ed22800f772c2baf88414287c410a8db26e9d9aacc2",
+  "word_count": 359,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/google-classroom-activity-audit-logs-and-big-query-activity-logs.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can copy this template and further customize it using Data Studio."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/a8a44ac29bcb4c194632",
+  "classification_input_hash": "c885281dab2077eca68fc0d7e05774408a9f7fb15a89e6d1444a07f63cec5eb2"
+}

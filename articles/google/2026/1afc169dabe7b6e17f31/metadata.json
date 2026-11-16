@@ -1,0 +1,47 @@
+{
+  "id": "1afc169dabe7b6e17f31",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:50+00:00",
+  "title": "Gmail is entering the Gemini era",
+  "published_at": "2026-01-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-12",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era",
+  "description": "Learn more about the next era of Gmail, now using Gemini 3 and Personal Intelligence.",
+  "author": {
+    "@type": "Person",
+    "name": "Blake Barnes"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f2bd058855157f41cd3ca32385b5e402fede9fd20a32a88dc4e60d90ddb46250",
+  "word_count": 783,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era",
+  "last_checked_at": "2026-11-16T11:35:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail synthesizes the entire conversation into a concise summary of key points."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:02+00:00",
+  "content_updated_at": "2026-11-16T11:35:02+00:00",
+  "path": "articles/google/2026/1afc169dabe7b6e17f31",
+  "classification_input_hash": "986ee966d04dc601b5d02c88ecd9c983094a82c1a9a2d2a044d56a606a383e25"
+}

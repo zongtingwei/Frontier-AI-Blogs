@@ -1,0 +1,47 @@
+{
+  "id": "3e2b52ff6240f7f4260e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/office-building-support-for-working-location-in-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Office Building support for Working Locations ",
+  "published_at": "2022-08-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4785962631277842542",
+  "aliases": [],
+  "feed_published_at": "2022-08-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/office-building-support-for-working-location-in-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-08",
+  "content_hash": "248b09655372717875126e84bbaeb81215519feae132cd54538fafde97c5ca2a",
+  "word_count": 376,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/office-building-support-for-working-location-in-calendar.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Whether you’re suggesting a meeting room to your colleagues or want to know where someone might be working for the day, we hope this update makes planning in-person collaboration easier."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/3e2b52ff6240f7f4260e",
+  "classification_input_hash": "a3ef0c0898effc622bacc4294f0ab068aaa57ffafd4f4d4d08cad981d4f6ba5d"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2a2fe60d7e772c61653c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/03/easier-guest-access-to-hangouts-video.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Easier guest access to Hangouts video calls on the Hangouts Android app and Chromebox for Meetings devices",
+  "published_at": "2015-03-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5126650710209920389",
+  "aliases": [],
+  "feed_published_at": "2015-03-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/03/easier-guest-access-to-hangouts-video.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-03-05",
+  "content_hash": "ae144ede887600c53d2f4170f57084006c8f3a00ded6818ebde20d82a0b9dd36",
+  "word_count": 277,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/03/easier-guest-access-to-hangouts-video.html",
+  "last_checked_at": "2026-11-16T11:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "external guests using the app to join Hangouts video calls from their mobile device with a meeting link provided by the organizer"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:27+00:00",
+  "content_updated_at": "2026-11-16T11:13:27+00:00",
+  "path": "articles/google/2015/2a2fe60d7e772c61653c",
+  "classification_input_hash": "7828058470bbe24360047aed6b32dca4c7592f806693ca0e4df92fc229597727"
+}

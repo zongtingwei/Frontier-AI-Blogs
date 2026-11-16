@@ -1,0 +1,80 @@
+{
+  "id": "0e4c37808e39d73f013e",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:06+00:00",
+  "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad",
+  "published_at": "2025-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad",
+  "description": "The International Mathematical Olympiad (“IMO”) is the world’s most prestigious competition for young mathematicians, and has been held annually since 1959. Each country taking part is represented by…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Thang Luong"
+    },
+    {
+      "@type": "Person",
+      "name": "Edward Lockhart"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2511.01846",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+    "https://imo2025.au/wp-content/uploads/2025/07/IMO-2025_ClosingDayStatement-19072025.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/IMO_2025.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/IMO_2025.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.01846",
+      "label": "Read more about the IMO-Bench paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind/superhuman/tree/main/imobench",
+      "label": "Access the IMO-Bench datasets"
+    },
+    {
+      "url": "https://imo2025.au/wp-content/uploads/2025/07/IMO-2025_ClosingDayStatement-19072025.pdf",
+      "label": "more"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6ba8a69b642dd24baf5a5ad9d1137686680cc186da4285aa15c32b9fcf45230f",
+  "word_count": 1167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad",
+  "last_checked_at": "2026-11-16T11:03:10+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This setup enables the model to simultaneously explore and combine multiple possible solutions before giving a final answer, rather than pursuing a single, linear chain of thought."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:10+00:00",
+  "content_updated_at": "2026-11-16T11:03:10+00:00",
+  "path": "articles/google/2025/0e4c37808e39d73f013e",
+  "classification_input_hash": "92de9045904efd9bebd0c2796535601e22f0c7ca84583634074ba870f81ccb9a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2a95f2ee837b3046416c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/05/monitor-abuse-in-the-alert-center.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Monitor abuse related events in the Alert Center",
+  "published_at": "2023-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1041863945367161633",
+  "aliases": [],
+  "feed_published_at": "2023-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/05/monitor-abuse-in-the-alert-center.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-05-16",
+  "content_hash": "23d0bcb9bf0d291bd039eb908d6a665ba57fcbeb650ab83a08f389b8ed144cf4",
+  "word_count": 169,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/05/monitor-abuse-in-the-alert-center.html",
+  "last_checked_at": "2026-11-16T11:10:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update makes it easier for admins to stay on top of abuse within their accounts, and easily take necessary action such as suspending users or restricting access to certain services."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:34+00:00",
+  "content_updated_at": "2026-11-16T11:10:34+00:00",
+  "path": "articles/google/2023/2a95f2ee837b3046416c",
+  "classification_input_hash": "ee71380d9dd37746b62a428694aea02aeae5b6efc08d69592bc7912357006ac3"
+}

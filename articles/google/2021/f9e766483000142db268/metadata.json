@@ -1,0 +1,47 @@
+{
+  "id": "f9e766483000142db268",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/dynamic-groups-custom-user-attributes-orgunit-.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Making dynamic groups more powerful with custom user attributes and OrgUnit queries",
+  "published_at": "2021-12-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1773418597030885827",
+  "aliases": [],
+  "feed_published_at": "2021-12-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/dynamic-groups-custom-user-attributes-orgunit-.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-16",
+  "content_hash": "0da09fc7b54452657636fc2aca2a5383f5f47b46139ad88e3434db297dedd2de",
+  "word_count": 433,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/dynamic-groups-custom-user-attributes-orgunit-.html",
+  "last_checked_at": "2026-11-16T11:11:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Automating membership management increases security, reduces errors, and alleviates user frustration while minimizing the burden on admins."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:15+00:00",
+  "content_updated_at": "2026-11-16T11:11:15+00:00",
+  "path": "articles/google/2021/f9e766483000142db268",
+  "classification_input_hash": "18e3d5017f73cc62ebb43b3dac5646aed42eb355138064b1263556d0972ca2ca"
+}

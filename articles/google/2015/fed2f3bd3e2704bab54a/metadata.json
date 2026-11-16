@@ -1,0 +1,47 @@
+{
+  "id": "fed2f3bd3e2704bab54a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/going-google-just-got-easier",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:22+00:00",
+  "title": "Going Google just got easier",
+  "published_at": "2015-10-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/going-google-just-got-easier",
+  "description": "If you have an enterprise agreement (EA) with another provider, we'll cover the fees of G Suite until your contract runs out. We'll even chip in on some of the deployment costs and help set you up for success.",
+  "author": {
+    "@type": "Person",
+    "name": "Rich Rao"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "161ddacf6b59492b541564a1bc7fc8093a5c7c26b915f4123b34f091092f02ee",
+  "word_count": 451,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/going-google-just-got-easier",
+  "last_checked_at": "2026-11-16T11:21:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Word processing and spreadsheet programs are the mainstay of office productivity software."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:33+00:00",
+  "content_updated_at": "2026-11-16T11:21:33+00:00",
+  "path": "articles/google/2015/fed2f3bd3e2704bab54a",
+  "classification_input_hash": "dfd8ad6e01e4e7e171d7a0b6c094e3859745410c6f312dec0d05c84c3f29321c"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "40fafbf09d7813424cc5",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini Robotics: Bringing AI into the Physical World",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2503.20020",
+  "canonical_url": "https://arxiv.org/pdf/2503.20020",
+  "final_url": "https://arxiv.org/pdf/2503.20020",
+  "aliases": [
+    "https://arxiv.org/pdf/2503.20020"
+  ],
+  "published_at": "2025-03-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/40fafbf09d7813424cc5",
+  "content_hash": "d5a6abb94e904397ec326be04795bc6b5eebccd1c51f2c51544dce339fe6a61e",
+  "file_hash": "f2c1ab4e73a76013b9ebf5a4ff90bb3d291eee0730304d3ebf4531256a204b78",
+  "file_path": "files/f2c1ab4e73a76013b9ebf5a4ff90bb3d291eee0730304d3ebf4531256a204b78.pdf",
+  "pages": 64,
+  "extraction_quality": {
+    "pages": 64,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f2c1ab4e73a76013b9ebf5a4ff90bb3d291eee0730304d3ebf4531256a204b78",
+      "content_hash": "d5a6abb94e904397ec326be04795bc6b5eebccd1c51f2c51544dce339fe6a61e",
+      "path": "files/f2c1ab4e73a76013b9ebf5a4ff90bb3d291eee0730304d3ebf4531256a204b78.pdf",
+      "archived_at": "2026-11-16T15:23:46+00:00"
+    }
+  ],
+  "word_count": 25726,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:46+00:00",
+  "last_checked_at": "2026-11-16T15:23:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world",
+    "https://deepmind.google/blog/gemini-robotics-on-device-brings-ai-to-local-robotic-devices"
+  ],
+  "content_updated_at": "2026-11-16T15:23:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:46+00:00"
+}

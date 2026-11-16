@@ -29,6 +29,18 @@ def test_anthropic_hub_preserves_month_precision_and_redirect_url():
         m.hub_items('openai','<html>Site changed</html>')
 
 
+def test_google_model_card_hub_collects_pdf_and_html_cards():
+    html = '''<table>
+      <tr><th>Gemini Example</th><th>Updated 12 November 2026</th><th><a href="https://storage.googleapis.com/deepmind-media/Model-Cards/example.pdf">View model card</a></th></tr>
+      <tr><td>Gemma Example</td><td>Updated 1 October 2026</td><td><a href="https://ai.google.dev/gemma/docs/core/model_card_example">View model card</a></td></tr>
+    </table>'''
+    rows = m.hub_items('google', html)
+    assert len(rows) == 2
+    assert rows[0]['report_kind'] == 'model_card'
+    assert rows[0]['publication_label'] == 'Updated 12 November 2026'
+    assert rows[1]['url'] == 'https://ai.google.dev/gemma/docs/core/model_card_example'
+
+
 def test_pdf_validator_rejects_html_and_image_only_documents():
     with pytest.raises(ValueError,match='not a PDF'):
         m.extract_pdf(b'<html>Access denied</html>')

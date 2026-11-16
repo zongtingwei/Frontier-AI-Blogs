@@ -1,0 +1,47 @@
+{
+  "id": "c95827de7caae8a15ed6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/automatic picture-in-picture in Meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Meet now automatically opens picture-in-picture when screen sharing",
+  "published_at": "2025-12-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3544384663718371984",
+  "aliases": [],
+  "feed_published_at": "2025-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/automatic picture-in-picture in Meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-08",
+  "content_hash": "3b4677c00807b2b4ed819f8e443d0d8867e2b3fb13eec7502815e2e85eda0d70",
+  "word_count": 215,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/automatic picture-in-picture in Meet.html",
+  "last_checked_at": "2026-11-16T11:09:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Meet now supports automatically opening picture-in-picture when starting a screen share. This will allow you to see your audience while focusing on your presentation content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:20+00:00",
+  "content_updated_at": "2026-11-16T11:09:20+00:00",
+  "path": "articles/google/2025/c95827de7caae8a15ed6",
+  "classification_input_hash": "e64bf3307a979ec23fe15d9f3f4d654375e75e121cbae99d7e796ebe8d43fc77"
+}

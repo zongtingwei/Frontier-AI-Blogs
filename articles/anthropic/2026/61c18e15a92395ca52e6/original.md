@@ -1,4 +1,4 @@
-# Appendix to “Measuring AI agent autonomy in practice”
+# Appendix to 'Measuring AI agent autonomy in practice'
 
 Source: https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf
 

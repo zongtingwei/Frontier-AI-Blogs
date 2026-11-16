@@ -1,0 +1,43 @@
+{
+  "id": "f25e127a2018fa643129",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/4-historic-buildings-became-google-workspaces-adaptive-reuse",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:41+00:00",
+  "title": "How 4 historic buildings became Google workspaces",
+  "published_at": "2023-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/4-historic-buildings-became-google-workspaces-adaptive-reuse",
+  "description": "Google has reimagined four historic landmarks as sustainable new workplaces.",
+  "author": {
+    "@type": "Person",
+    "name": "Harriet Mansergh"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dda0bbee9a015e448c87a487d0c89807793b33963e18eef1f99cda8bf6b55c5b",
+  "word_count": 1896,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/4-historic-buildings-became-google-workspaces-adaptive-reuse",
+  "last_checked_at": "2026-11-16T11:34:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:51+00:00",
+  "content_updated_at": "2026-11-16T11:34:51+00:00",
+  "path": "articles/google/2023/f25e127a2018fa643129",
+  "classification_input_hash": "f7471b5f75a4e5d4da899ee8fa6cac311fb868574d960ac64582185ba01ca07b"
+}

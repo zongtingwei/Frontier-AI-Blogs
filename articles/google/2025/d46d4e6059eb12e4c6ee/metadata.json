@@ -1,0 +1,69 @@
+{
+  "id": "d46d4e6059eb12e4c6ee",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:55+00:00",
+  "title": "Gemini Robotics brings AI into the physical world",
+  "published_at": "2025-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world",
+  "description": "Introducing Gemini Robotics and Gemini Robotics-ER, AI models designed for robots to understand, act and react to the physical world.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Carolina Parada"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2503.20020",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2503.20020",
+      "label": "our tech report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.20020",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.20020",
+      "label": "our technical report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "09d33af9bb03089ba733ed5fd65814c13629fa0a0915a2182dbc9ddbaa59d607",
+  "word_count": 1374,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gemini-robotics-brings-ai-into-the-physical-world",
+  "last_checked_at": "2026-11-16T11:04:02+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an advanced vision-language-action (VLA) model that was built on Gemini 2.0 with the addition of physical actions as a new output modality"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:02+00:00",
+  "content_updated_at": "2026-11-16T11:04:02+00:00",
+  "path": "articles/google/2025/d46d4e6059eb12e4c6ee",
+  "classification_input_hash": "0ca86ab895bad088caca7c30f87f2875eca7879c513843e7dbd8e42ac35c9086"
+}

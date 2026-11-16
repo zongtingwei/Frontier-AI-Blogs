@@ -1,0 +1,47 @@
+{
+  "id": "882579e830d81f146e78",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/02/offline-access-to-google-calendar-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Offline access to Google Calendar now available",
+  "published_at": "2009-02-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1734045363434001747",
+  "aliases": [],
+  "feed_published_at": "2009-02-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/02/offline-access-to-google-calendar-now.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-02-05",
+  "content_hash": "aacd6a3f5fd0cc56fb96ebde146037ec5f080a51aa9b49383747699d2ede9fc4",
+  "word_count": 123,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/02/offline-access-to-google-calendar-now.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Calendar is now available offline. Read-only access allows you to view your account even when you don't have an internet connection."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/882579e830d81f146e78",
+  "classification_input_hash": "d6bc52f0f4431ecc44e559c730a82c104315c71f276c51f9cf6937ca33ee6bab"
+}

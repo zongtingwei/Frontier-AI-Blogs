@@ -1,0 +1,51 @@
+{
+  "id": "30a8e6d1578ca17fe98e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1612.01474",
+  "canonical_url": "https://arxiv.org/pdf/1612.01474",
+  "final_url": "https://arxiv.org/pdf/1612.01474",
+  "aliases": [
+    "https://arxiv.org/pdf/1612.01474"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/30a8e6d1578ca17fe98e",
+  "content_hash": "0b66d7babe795af84f8072ab59d6413c85dea2548751101c99323f7753bdc42e",
+  "file_hash": "185b16b3530d9c886b3c3811581a815b4dccee3b31b8705177ce8a3a31c259e5",
+  "file_path": "files/185b16b3530d9c886b3c3811581a815b4dccee3b31b8705177ce8a3a31c259e5.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "185b16b3530d9c886b3c3811581a815b4dccee3b31b8705177ce8a3a31c259e5",
+      "content_hash": "0b66d7babe795af84f8072ab59d6413c85dea2548751101c99323f7753bdc42e",
+      "path": "files/185b16b3530d9c886b3c3811581a815b4dccee3b31b8705177ce8a3a31c259e5.pdf",
+      "archived_at": "2026-11-16T15:26:21+00:00"
+    }
+  ],
+  "word_count": 9345,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:21+00:00",
+  "last_checked_at": "2026-11-16T15:26:21+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:21+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:21+00:00"
+}

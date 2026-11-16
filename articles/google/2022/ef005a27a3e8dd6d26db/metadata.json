@@ -1,0 +1,54 @@
+{
+  "id": "ef005a27a3e8dd6d26db",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepminds-latest-research-at-iclr-2022",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:18+00:00",
+  "title": "DeepMind’s latest research at ICLR 2022",
+  "published_at": "2022-04-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/deepminds-latest-research-at-iclr-2022",
+  "description": "Beyond supporting the event as sponsors and regular workshop organisers, our research teams are presenting 29 papers, including 10 collaborations this year. Here’s a brief glimpse into our upcoming o…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3d1ae2f64390210a4780a11f121b5690fd5ff9bd4c9fb3e6d0010c5dad6c8844",
+  "word_count": 634,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepminds-latest-research-at-iclr-2022",
+  "last_checked_at": "2026-11-16T11:06:21+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "because building better representations of language in AI is so vital to understanding emergent communication, we also investigate the importance of scaling up the dataset, task complexity, and population size as independent aspects."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:21+00:00",
+  "content_updated_at": "2026-11-16T11:06:21+00:00",
+  "path": "articles/google/2022/ef005a27a3e8dd6d26db",
+  "classification_input_hash": "6fd17a29de8b4b43d389b444ceed1760ec6a45a331dcce34507a9bcc3cb0a79c"
+}

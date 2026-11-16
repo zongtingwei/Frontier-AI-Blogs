@@ -1,0 +1,17 @@
+# Google Apps Directory Sync 工具新版本发布
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2011.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2011-11-15
+
+博客介绍 Google Apps Directory Sync 工具当时发布的新版本改进：支持仅同步自上次同步后变更的密码、可阻止同步挂起/删除 LDAP 服务器中不存在的管理员账户、改进同步模拟 UI 性能、支持 Base64 编码密码、日志默认 UTF-8 编码以支持非 ISO 字符、日志级别菜单按详细程度降序显示，以及新增对因当前配置未被删除的挂起账户的日志记录。
+
+### 用途
+
+管理员在配置 LDAP 同步时，可据此了解新工具的密码增量同步、管理员账户保护和日志改进，帮助减少误删账户并提升同步效率。
+
+### 证据与限制
+
+信息为 2011 年工具版本公告，功能状态以当时发布说明为准；适用版本为 Google Apps、Business、Government 和 Education。
+
+[原文](https://workspaceupdates.googleblog.com/2011/11/new-version-of-google-apps-directory.html)

@@ -1,0 +1,47 @@
+{
+  "id": "b5c4b79c87b2842f81bc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/06/google-workspace-colab-pro-and-colab-pro-plus.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Introducing Colab Pro and Colab Pro+ for Google Workspace",
+  "published_at": "2024-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7652851559987573518",
+  "aliases": [],
+  "feed_published_at": "2024-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/06/google-workspace-colab-pro-and-colab-pro-plus.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-06-25",
+  "content_hash": "7f5017e80f377c958904c750817e5a0a30cce47ae05c07f4aad10a0e3cb5c70f",
+  "word_count": 496,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/06/google-workspace-colab-pro-and-colab-pro-plus.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By managing subscriptions at the group level, organizations can more effectively support collaborative workflows and ensure that all team members have access to the resources they need."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/b5c4b79c87b2842f81bc",
+  "classification_input_hash": "6cc27ab0fc7a49ff0e450e907f5f28c8dd43bbc4e6afb7542f20b9fe080bc412"
+}

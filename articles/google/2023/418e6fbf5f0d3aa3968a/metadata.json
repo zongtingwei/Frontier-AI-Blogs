@@ -1,0 +1,56 @@
+{
+  "id": "418e6fbf5f0d3aa3968a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-card-game-io-flip-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:40+00:00",
+  "title": "Play I/O FLIP, our AI-designed card game",
+  "published_at": "2023-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-card-game-io-flip-ai",
+  "description": "Just in time for Google I/O 2023, try out I/O FLIP, an online card game built with generative AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Glenn Cameron"
+  },
+  "resources": [
+    "https://github.com/flutter/io_flip"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/flutter/io_flip",
+      "label": "take a look"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c7cb080e5f4d7451d1d3e7aa0591977a8af6dac784057d01aa87c0b8ba1b534c",
+  "word_count": 305,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-card-game-io-flip-ai",
+  "last_checked_at": "2026-11-16T11:08:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a technique running on top of Muse that allows you to personalize text-to-image models to generate novel images of a specific subject.",
+    "productivity": "Then we pre-generated hundreds of thousands of unique text descriptions using the [PaLM API](https://developers.googleblog.com/2023/03/announcing-palm-api-and-makersuite.html)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:47+00:00",
+  "content_updated_at": "2026-11-16T11:08:47+00:00",
+  "path": "articles/google/2023/418e6fbf5f0d3aa3968a",
+  "classification_input_hash": "3b4b798e4f47978819836ac5fdc1617ef061dd79331b5a0989e050a01d9b302f"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "48b5ae869cbeda6fe58e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/help-me-schedule-gmail-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:06+00:00",
+  "title": "Gemini can now help you schedule time with others in Gmail.",
+  "published_at": "2025-10-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-14",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/help-me-schedule-gmail-gemini",
+  "description": "A new Gemini-powered feature for Gmail helps you quickly and easily find time on your calendar.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8f6d229cd37df540fcaa0188e598434518535d9b0bd22ffb51f5c2cf94901010",
+  "word_count": 129,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/help-me-schedule-gmail-gemini",
+  "last_checked_at": "2026-11-16T11:35:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini suggests meeting times based on your Google Calendar and the context of the email."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:15+00:00",
+  "content_updated_at": "2026-11-16T11:35:15+00:00",
+  "path": "articles/google/2025/48b5ae869cbeda6fe58e",
+  "classification_input_hash": "4ba60fc6015e8dc9c56e1f1144fe308ea31d7c01092264284d9959f7a82f24e9"
+}

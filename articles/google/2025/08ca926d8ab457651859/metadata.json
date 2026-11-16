@@ -1,0 +1,49 @@
+{
+  "id": "08ca926d8ab457651859",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-search-gemini-api",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:02+00:00",
+  "title": "Introducing the File Search Tool in Gemini API",
+  "published_at": "2025-11-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-search-gemini-api",
+  "description": "File Search is a fully managed Retrieval Augmented Generation (RAG) system built directly into the Gemini API.",
+  "author": {
+    "@type": "Person",
+    "name": "Ivan Solovyev"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f8d9008a0048d24ab0409b43dec674cd36e4f40377afb7c485796400458d3365",
+  "word_count": 615,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-search-gemini-api",
+  "last_checked_at": "2026-11-16T11:09:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "File Search automatically manages file storage, optimal chunking strategies, embeddings and the dynamic injection of retrieved context into your prompts.",
+    "productivity": "File Search routinely handles parallel queries across all corpora, combining results in under 2 seconds, a significant improvement over manual cross-referencing that previously took hours."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:09+00:00",
+  "content_updated_at": "2026-11-16T11:09:09+00:00",
+  "path": "articles/google/2025/08ca926d8ab457651859",
+  "classification_input_hash": "5bf5cc0575a9bb1bdac8f3dc578af877cc11ba45cbd01d6f226d7315290e61b6"
+}

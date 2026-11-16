@@ -1,0 +1,51 @@
+{
+  "id": "fca16f4336a3fd17946c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Ανακαλύπτοντας το παρελθόν με την «Ιθάκη» (Predicting the past with Ithaca – Greek companion report)",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/restoring-and-attributing-ancient-texts-using-deep-neural-networks/Ancient_Texts_(Greek).pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/restoring-and-attributing-ancient-texts-using-deep-neural-networks/Ancient_Texts_(Greek).pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/restoring-and-attributing-ancient-texts-using-deep-neural-networks/Ancient_Texts_(Greek).pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/restoring-and-attributing-ancient-texts-using-deep-neural-networks/Ancient_Texts_(Greek).pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/fca16f4336a3fd17946c",
+  "content_hash": "d503cf3c40852b75b57b1285c0a3e831cd94dfe0c2cbfb04a330deeb7c5c710e",
+  "file_hash": "e95c63122c9e8ec402226c9adb02fe602da58a7cf57129db9fb92125869c15db",
+  "file_path": "files/e95c63122c9e8ec402226c9adb02fe602da58a7cf57129db9fb92125869c15db.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e95c63122c9e8ec402226c9adb02fe602da58a7cf57129db9fb92125869c15db",
+      "content_hash": "d503cf3c40852b75b57b1285c0a3e831cd94dfe0c2cbfb04a330deeb7c5c710e",
+      "path": "files/e95c63122c9e8ec402226c9adb02fe602da58a7cf57129db9fb92125869c15db.pdf",
+      "archived_at": "2026-11-16T15:29:54+00:00"
+    }
+  ],
+  "word_count": 1529,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:54+00:00",
+  "last_checked_at": "2026-11-16T15:29:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/predicting-the-past-with-ithaca"
+  ],
+  "content_updated_at": "2026-11-16T15:29:54+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:54+00:00"
+}

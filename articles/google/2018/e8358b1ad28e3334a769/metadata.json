@@ -1,0 +1,47 @@
+{
+  "id": "e8358b1ad28e3334a769",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/10/vertical-ruler-table-header-size-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Vertical ruler improves table management in Google Docs",
+  "published_at": "2018-10-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2187520258556275915",
+  "aliases": [],
+  "feed_published_at": "2018-10-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/10/vertical-ruler-table-header-size-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-10-15",
+  "content_hash": "36616fa0eac44dbd9c5d0c8f334d7ef7c6c8a7f52b8492bfdb2abbc93b9a187c",
+  "word_count": 272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/10/vertical-ruler-table-header-size-google-docs.html",
+  "last_checked_at": "2026-11-16T11:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "use the ruler to change the height of rows in the table"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:30+00:00",
+  "content_updated_at": "2026-11-16T11:12:30+00:00",
+  "path": "articles/google/2018/e8358b1ad28e3334a769",
+  "classification_input_hash": "fdf84d1ea2a66a81d4a7683b046cb2afbd792f991a3c7714b235704234d49786"
+}

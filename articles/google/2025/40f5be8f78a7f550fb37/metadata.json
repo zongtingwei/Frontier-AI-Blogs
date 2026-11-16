@@ -1,0 +1,43 @@
+{
+  "id": "40f5be8f78a7f550fb37",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/doppl",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-06-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:27+00:00",
+  "title": "Try on looks and discover your style with Doppl",
+  "published_at": "2025-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-06-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/doppl",
+  "description": "Doppl, a new Google Labs app, uses AI to create personalized outfit try-on images and videos.",
+  "author": {
+    "@type": "Person",
+    "name": "Sakshi Rambhia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "58a672e90d7af2c309439f5a49818f57da9cc4c50ab198a4afce898a54e77082",
+  "word_count": 322,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/doppl",
+  "last_checked_at": "2026-11-16T11:19:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:38+00:00",
+  "content_updated_at": "2026-11-16T11:19:38+00:00",
+  "path": "articles/google/2025/40f5be8f78a7f550fb37",
+  "classification_input_hash": "9d58e26c6287dfd8de119395ec96099392210005cff337a8bb102bb4a547530d"
+}

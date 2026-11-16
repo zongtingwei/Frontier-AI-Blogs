@@ -1,0 +1,89 @@
+{
+  "id": "44d582d0967f8f2b30d4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:32+00:00",
+  "title": "AlphaGenome: AI for better understanding the genome",
+  "published_at": "2025-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome",
+  "description": "Introducing a new, unifying DNA sequence model that advances regulatory variant-effect prediction and promises to shed new light on genome function — now available via API.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Žiga Avsec"
+    },
+    {
+      "@type": "Person",
+      "name": "Natasha Latysheva"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/alphagenome",
+    "https://github.com/google-deepmind/alphagenome_research",
+    "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/alphagenome_research",
+      "label": "here"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "label": "AlphaGenome"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome",
+      "label": "AlphaGenome API"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "label": "our preprint"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome",
+      "label": "AlphaGenome API"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome",
+      "label": "Use the AlphaGenome API"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7a6dd27f71dd5f208087322c69721d403a65a67e18c1da0189b4f28813de5155",
+  "word_count": 1857,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome",
+  "last_checked_at": "2026-11-16T11:03:39+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "AlphaGenome’s generality allows scientists to simultaneously explore a variant's impact on a number of modalities with a single API call.",
+    "life-sciences": "For the first time, AlphaGenome can explicitly model the location and expression level of these junctions directly from sequence, offering deeper insights about the consequences of genetic variants on RNA splicing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:39+00:00",
+  "content_updated_at": "2026-11-16T11:03:39+00:00",
+  "path": "articles/google/2025/44d582d0967f8f2b30d4",
+  "classification_input_hash": "7a163717403dd1c5bb5d7ac39a5c1055a18fbaf4d196d6cd6ca6eeabe00ee92b"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "2893f99ff09019ad3ff9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/developers-changing-lives-with-gemma-3n",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:51+00:00",
+  "title": "These developers are changing lives with Gemma 3n",
+  "published_at": "2025-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/developers-changing-lives-with-gemma-3n",
+  "description": "From enhancing assistive technology to addressing the digital divide, developers built mobile-first solutions to address real-world problems in the Gemma 3n Impact Challenge.",
+  "author": {
+    "@type": "Person",
+    "name": "Glenn Cameron"
+  },
+  "resources": [
+    "https://github.com/huggingface/lerobot"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/huggingface/lerobot",
+      "label": "LeRobot"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "bf1d02a3a928bfbcf62896ad200cbe72c67388975bd3b2d083c89ddab2c7c096",
+  "word_count": 646,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/developers-changing-lives-with-gemma-3n",
+  "last_checked_at": "2026-11-16T11:08:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "It deployed Gemma 3n using the MediaPipe LLM Inference API and leveraged features like streamed responses in the [flutter\\_gemma](https://pub.dev/packages/flutter_gemma) package to make the experience fluid.",
+    "life-sciences": "The team trained the model locally using Apple’s MLX framework, demonstrating a cost-effective way to develop personalized Augmentative and Alternative Communication (AAC) technology."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:58+00:00",
+  "content_updated_at": "2026-11-16T11:08:58+00:00",
+  "path": "articles/google/2025/2893f99ff09019ad3ff9",
+  "classification_input_hash": "02937f06dd3e74d55384d5a8be55107eb6a2320dc9a8af10908669d463c13965"
+}

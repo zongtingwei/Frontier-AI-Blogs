@@ -1,0 +1,64 @@
+{
+  "id": "1b7352a2b2d824820f00",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/multi-token-prediction-gemma-4",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:07+00:00",
+  "title": "Accelerating Gemma 4: faster inference with  multi-token prediction drafters",
+  "published_at": "2026-05-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/multi-token-prediction-gemma-4",
+  "description": "An overview of how Multi-Token Prediction (MTP) drafters are making Gemma 4 models up to 3x faster at inference.",
+  "author": {
+    "@type": "Person",
+    "name": "Olivier Lacombe"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2211.17192",
+    "https://huggingface.co/collections/google/gemma-4",
+    "https://huggingface.co/collections/mlx-community/gemma-4-assistant-mtp"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2211.17192",
+      "label": "Fast Inference from Transformers via Speculative Decoding"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/gemma-4",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/collections/mlx-community/gemma-4-assistant-mtp",
+      "label": "MLX"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0da5561e1d6886d08fe0db7c2ed08dcc01c834ba5563ae34596109c3b5c4f4b5",
+  "word_count": 812,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/multi-token-prediction-gemma-4",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The draft models seamlessly utilize the target model's activations and share its KV cache, meaning they don't have to waste time recalculating context the larger model has already figured out."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/1b7352a2b2d824820f00",
+  "classification_input_hash": "7be8bebc2cdfd8751c635532dd02806a37bdc74f6fca6ada51ae3d3681e4a2ff"
+}

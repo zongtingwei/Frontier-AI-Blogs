@@ -1,0 +1,54 @@
+{
+  "id": "547ff61bcb14d1664331",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/making-ai-work-for-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:00+00:00",
+  "title": "Making AI work for everyone",
+  "published_at": "2017-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/making-ai-work-for-everyone",
+  "description": "Google has always looked to solve complex problems using deep computer science and insights, even as the technology around us forces dramatic change. We're now witnessing a new shift in computing: the move from a mobile-first to an AI-first world.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "http://biorxiv.org/content/biorxiv/early/2016/12/21/092890.full.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://biorxiv.org/content/biorxiv/early/2016/12/21/092890.full.pdf",
+      "label": "human genome"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "f25a04240a16c52608691423610b96535347d45cda1b6e89fa0775a2255e7201",
+  "word_count": 1114,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/making-ai-work-for-everyone",
+  "last_checked_at": "2026-11-16T11:06:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we will be launching a new feature in Search in the coming weeks that helps people look for jobs across experience and wage levels"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:07+00:00",
+  "content_updated_at": "2026-11-16T11:06:07+00:00",
+  "path": "articles/google/2017/547ff61bcb14d1664331",
+  "classification_input_hash": "9c28be4c5a5781d8d34037dc5d30a7a9c6ac99e8102efecb3409102ed0405def"
+}

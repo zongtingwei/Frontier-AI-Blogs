@@ -1,0 +1,67 @@
+{
+  "id": "c25e5e3934c79af4db36",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/exploring-the-context-of-online-images-with-backstory",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:11+00:00",
+  "title": "Exploring the context of online images with Backstory",
+  "published_at": "2025-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/exploring-the-context-of-online-images-with-backstory",
+  "description": "New experimental AI tool helps people explore the context and origin of images seen online.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Avneesh Sud"
+    },
+    {
+      "@type": "Person",
+      "name": "Chris Bregler"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/determining_trustworthiness_en.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/determining_trustworthiness_en.pdf",
+      "label": "determining trustworthiness through context and provenance"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f46e7204483725423baba0a8466ade60fd1328bcb561e539eb1557a34f471e50",
+  "word_count": 582,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/exploring-the-context-of-online-images-with-backstory",
+  "last_checked_at": "2026-11-16T11:03:18+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Backstory then combines this with a more holistic assessment of the context of the image. It surfaces how the image has been used on the internet and other information like metadata to help answer the user's written prompt.",
+    "productivity": "When given an image and a written prompt, Backstory investigates whether an image was AI-generated, when and where it’s previously been used online, and whether it’s been digitally altered."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:18+00:00",
+  "content_updated_at": "2026-11-16T11:03:18+00:00",
+  "path": "articles/google/2025/c25e5e3934c79af4db36",
+  "classification_input_hash": "8dd2ae5538c1a5794e569ab1b5b9552feee1d7010ce7c09b910659fe3de561a6"
+}

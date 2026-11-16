@@ -1,0 +1,51 @@
+{
+  "id": "69fcaf4f477f9858c298",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Robust Imitation of Diverse Behaviors",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1707.02747",
+  "canonical_url": "https://arxiv.org/pdf/1707.02747",
+  "final_url": "https://arxiv.org/pdf/1707.02747",
+  "aliases": [
+    "https://arxiv.org/pdf/1707.02747"
+  ],
+  "published_at": "2017-07-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/69fcaf4f477f9858c298",
+  "content_hash": "e169a7e08fdc8585dea0e4a0c0e168a1d82c74b4a85208abf12d85e6a9d1d4f1",
+  "file_hash": "ab19b17787b553a3ef7f23c0b2eb5ecbbd8b218b719ac747c9c4429db3d6484a",
+  "file_path": "files/ab19b17787b553a3ef7f23c0b2eb5ecbbd8b218b719ac747c9c4429db3d6484a.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ab19b17787b553a3ef7f23c0b2eb5ecbbd8b218b719ac747c9c4429db3d6484a",
+      "content_hash": "e169a7e08fdc8585dea0e4a0c0e168a1d82c74b4a85208abf12d85e6a9d1d4f1",
+      "path": "files/ab19b17787b553a3ef7f23c0b2eb5ecbbd8b218b719ac747c9c4429db3d6484a.pdf",
+      "archived_at": "2026-11-16T15:26:06+00:00"
+    }
+  ],
+  "word_count": 6186,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:06+00:00",
+  "last_checked_at": "2026-11-16T15:26:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:06+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:06+00:00"
+}

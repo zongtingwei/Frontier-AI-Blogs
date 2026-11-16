@@ -1,0 +1,90 @@
+{
+  "id": "4606c8869e887acedc95",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/ai-co-clinician",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:30+00:00",
+  "title": "Enabling a new model for healthcare with AI co-clinician",
+  "published_at": "2026-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/ai-co-clinician",
+  "description": "Google DeepMind is researching the path toward an AI co-clinician that could work under physician authority to assist doctors and patients, enabling new models for AI-augmented care.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Alan Karthikesalingam"
+    },
+    {
+      "@type": "Person",
+      "name": "Vivek Natarajan",
+      "url": "https://moma.corp.google.com/person/natviv?q=Vivek%20Natarajan",
+      "jobTitle": "Research Scientist"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2503.06074",
+    "https://arxiv.org/abs/2512.01241",
+    "https://arxiv.org/abs/2603.08448",
+    "https://github.com/google-deepmind",
+    "https://www.gstatic.com/vesper/ai_coclinician_technical_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2603.08448",
+      "label": "real-world feasibility"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.01241",
+      "label": "NOHARM"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.06074",
+      "label": "OpenFDA set of RxQA"
+    },
+    {
+      "url": "https://www.gstatic.com/vesper/ai_coclinician_technical_report.pdf",
+      "label": "Towards Conversational Medical AI with Eyes, Ears and a Voice"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ace19b1dd60b5dbb378734e715b350d477b80ff5c75079b5a4c758db203521a8",
+  "word_count": 1681,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/ai-co-clinician",
+  "last_checked_at": "2026-11-16T11:03:37+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "AI co-clinician uses a dual-agent architecture: a \"Planner\" module continuously monitors the conversation, verifying that the \"Talker\" agent stays within safe clinical boundaries.",
+    "productivity": "We therefore researched how well AI co-clinician might support clinicians by surfacing high-quality evidence.",
+    "life-sciences": "In objective analysis of 98 realistic primary care queries, our system recorded zero critical errors in 97 cases, improving over two AI systems widely used by physicians."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:37+00:00",
+  "content_updated_at": "2026-11-16T11:03:37+00:00",
+  "path": "articles/google/2026/4606c8869e887acedc95",
+  "classification_input_hash": "be356c8de9510d7fd0a2aa10317fb93f74f4066e8e72838b1cb18fcc86b81cf3"
+}

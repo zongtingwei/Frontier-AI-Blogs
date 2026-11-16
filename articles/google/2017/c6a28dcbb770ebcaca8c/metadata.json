@@ -1,0 +1,117 @@
+{
+  "id": "c6a28dcbb770ebcaca8c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:10+00:00",
+  "title": "DeepMind and Blizzard open StarCraft II as an AI research environment",
+  "published_at": "2017-08-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/deepmind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment",
+  "description": "DeepMind's scientific mission is to push the boundaries of AI by developing systems that can learn to solve complex problems. To do this, we design agents and test their ability in a wide range of en…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Oriol Vinyals"
+    },
+    {
+      "@type": "Person",
+      "name": "Stephen Gaffney"
+    },
+    {
+      "@type": "Person",
+      "name": "Timo Ewalds"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1602.01783",
+    "https://arxiv.org/abs/1609.02993",
+    "https://arxiv.org/abs/1703.10069",
+    "https://arxiv.org/pdf/1612.03801.pdf",
+    "https://github.com/Blizzard/s2client-proto",
+    "https://github.com/Blizzard/s2client-proto#replay-packs",
+    "https://github.com/deepmind/pysc2",
+    "https://github.com/google-deepmind",
+    "https://github.com/mgbellemare/Arcade-Learning-Environment",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepMind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment/sc2le.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1612.03801.pdf",
+      "label": "DeepMind Lab"
+    },
+    {
+      "url": "https://github.com/mgbellemare/Arcade-Learning-Environment",
+      "label": "Atari"
+    },
+    {
+      "url": "https://github.com/Blizzard/s2client-proto",
+      "label": "Machine Learning API"
+    },
+    {
+      "url": "https://github.com/Blizzard/s2client-proto#replay-packs",
+      "label": "dataset of anonymised game replays"
+    },
+    {
+      "url": "https://github.com/deepmind/pysc2",
+      "label": "PySC2"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepMind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment/sc2le.pdf",
+      "label": "joint paper"
+    },
+    {
+      "url": "https://github.com/deepmind/pysc2",
+      "label": "PySC2"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.10069",
+      "label": "specific"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.02993",
+      "label": "tasks"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.01783",
+      "label": "A3C"
+    },
+    {
+      "url": "https://github.com/deepmind/pysc2",
+      "label": "DeepMind’s github page"
+    },
+    {
+      "url": "https://github.com/Blizzard/s2client-proto",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1b8f67cebb816cb32ee60f5dd60f57f7f3b10a90b54ea42c76609bfba801e86a",
+  "word_count": 978,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment",
+  "last_checked_at": "2026-11-16T11:03:18+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:18+00:00",
+  "content_updated_at": "2026-11-16T11:03:18+00:00",
+  "path": "articles/google/2017/c6a28dcbb770ebcaca8c",
+  "classification_input_hash": "1cb1d2cd056f00900c1064c97dd569104d470589eae00ed97c0b5616cc4defdf"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3d13affa7f18c69cc9a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/11/admin-controls-and-global-address-list.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Admin controls and global address list support for Hangouts",
+  "published_at": "2013-11-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5841472710314693114",
+  "aliases": [],
+  "feed_published_at": "2013-11-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/11/admin-controls-and-global-address-list.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-11-21",
+  "content_hash": "29f366acdba501582b974d4d8c2c864db45c50346465e8ae9bb3d75a511e0c19",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/11/admin-controls-and-global-address-list.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins now have the ability to customize which Hangouts features are available to which employees."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/3d13affa7f18c69cc9a6",
+  "classification_input_hash": "38ea10f10fa7e6a32cb01721be54355a0a6a6b7b36649113dcc40f2e1c87bc9b"
+}

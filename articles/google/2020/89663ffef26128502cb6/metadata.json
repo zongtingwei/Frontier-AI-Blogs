@@ -1,0 +1,129 @@
+{
+  "id": "89663ffef26128502cb6",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/a-new-model-and-dataset-for-long-range-memory",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:21+00:00",
+  "title": "A new model and dataset for long-range memory",
+  "published_at": "2020-02-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/a-new-model-and-dataset-for-long-range-memory",
+  "description": "Throughout our lives, we build up memories that are retained over a diverse array of timescales, from minutes to months to years to decades. When reading a book, we can recall characters who were int…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1409.0473",
+    "https://arxiv.org/abs/1410.3916",
+    "https://arxiv.org/abs/1609.07843",
+    "https://arxiv.org/abs/1702.04521",
+    "https://arxiv.org/abs/1706.03762",
+    "https://arxiv.org/abs/1810.04805",
+    "https://arxiv.org/abs/1901.02860",
+    "https://arxiv.org/abs/1911.05507",
+    "https://github.com/deepmind/pg19",
+    "https://github.com/google-deepmind",
+    "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/41880.pdf",
+    "https://www.bioinf.jku.at/publications/older/2604.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1911.05507",
+      "label": "Compressive Transformer"
+    },
+    {
+      "url": "https://github.com/deepmind/pg19",
+      "label": "PG19"
+    },
+    {
+      "url": "https://www.bioinf.jku.at/publications/older/2604.pdf",
+      "label": "Long Short-Term-Memory"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.0473",
+      "label": "translation"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.3916",
+      "label": "question answering"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "information across time"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.04521",
+      "label": "Dailuk et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.04805",
+      "label": "BERT"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.07843",
+      "label": "Salesforce AI"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.02860",
+      "label": "one thousand words"
+    },
+    {
+      "url": "https://github.com/deepmind/pg19",
+      "label": "PG-19"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/41880.pdf",
+      "label": "Billion Word Benchmark"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.05507",
+      "label": "Compressive Transformer"
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.02860",
+      "label": "TransformerXL"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.05507",
+      "label": "Compressive Transformer paper"
+    },
+    {
+      "url": "https://github.com/deepmind/pg19",
+      "label": "PG-19 Benchmark"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e1b9768803f7d1acdfdeb0943da436552e97397305252b0d5a5f59230c6ba30d",
+  "word_count": 3052,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/a-new-model-and-dataset-for-long-range-memory",
+  "last_checked_at": "2026-11-16T11:03:28+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We find the Compressive Transformer has state-of-the-art performance in the modelling of natural language for two widely-used long-range benchmarks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:28+00:00",
+  "content_updated_at": "2026-11-16T11:03:28+00:00",
+  "path": "articles/google/2020/89663ffef26128502cb6",
+  "classification_input_hash": "c81bf506cce3e2eeac2763a4010d0e2c61066fd720b62e5766c97f1fdff6c8fd"
+}

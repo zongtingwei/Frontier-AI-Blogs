@@ -1,0 +1,47 @@
+{
+  "id": "348b704d47f92c8dcaa1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/create-and-import-scatter-charts-with-multiple-x-series-in-Google-Sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Create and import scatter charts with multiple x-series in Google Sheets",
+  "published_at": "2026-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5566671009248599937",
+  "aliases": [],
+  "feed_published_at": "2026-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/create-and-import-scatter-charts-with-multiple-x-series-in-Google-Sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-29",
+  "content_hash": "59ca6e0b43645b949a4cb4ef1e321f9c4cb901586c1bd1a43f3d7b880ced11f8",
+  "word_count": 204,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/create-and-import-scatter-charts-with-multiple-x-series-in-Google-Sheets.html",
+  "last_checked_at": "2026-11-16T11:02:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Sheets now supports creating and editing scatter charts with multiple independent x-series."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:57+00:00",
+  "content_updated_at": "2026-11-16T11:02:57+00:00",
+  "path": "articles/google/2026/348b704d47f92c8dcaa1",
+  "classification_input_hash": "f18b04cfc258949bd86c0caa5a2c1a0eb2a01553fa07f4d3fad277121e59ad63"
+}

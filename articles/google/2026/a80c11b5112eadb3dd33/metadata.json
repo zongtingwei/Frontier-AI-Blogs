@@ -1,0 +1,49 @@
+{
+  "id": "a80c11b5112eadb3dd33",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/introducing-nano-banana-2-in-gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Introducing Nano Banana 2 in the Gemini app",
+  "published_at": "2026-02-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8969927054671572693",
+  "aliases": [],
+  "feed_published_at": "2026-02-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/introducing-nano-banana-2-in-gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-02-26",
+  "content_hash": "7b5556ed8fed42746db813d4b3df61c0dab54877270a17da7ed1e863760a8566",
+  "word_count": 449,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/introducing-nano-banana-2-in-gemini-app.html",
+  "last_checked_at": "2026-11-16T11:06:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With enhanced instruction following, the model adheres more strictly to your complex requests, capturing the specific nuances of your idea so the image you get is the image you asked for.",
+    "productivity": "Generate accurate, legible text for infographics or marketing mockups. Users can even translate and localize text within an image to share your ideas globally."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:24+00:00",
+  "content_updated_at": "2026-11-16T11:06:24+00:00",
+  "path": "articles/google/2026/a80c11b5112eadb3dd33",
+  "classification_input_hash": "671619feef4991ad2324d2b0ddd130ab517b05d941f078f7817b557713e338e3"
+}

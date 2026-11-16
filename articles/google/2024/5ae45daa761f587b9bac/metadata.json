@@ -1,0 +1,47 @@
+{
+  "id": "5ae45daa761f587b9bac",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/03/import-data-from-other-messaging-platforms-with-google-chat-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Import data from other messaging platforms using the Google Chat API is now generally available",
+  "published_at": "2024-03-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8061559800094118404",
+  "aliases": [],
+  "feed_published_at": "2024-03-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/03/import-data-from-other-messaging-platforms-with-google-chat-api.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-03-13",
+  "content_hash": "1361b3b62eaa4c3c00e3ebf5a0c049f2ee687b49da138fc8e818e04adb5223c6",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/03/import-data-from-other-messaging-platforms-with-google-chat-api.html",
+  "last_checked_at": "2026-11-16T11:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In order to import data, you can create a Chat app and “import mode” Chat space."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:21+00:00",
+  "content_updated_at": "2026-11-16T11:10:21+00:00",
+  "path": "articles/google/2024/5ae45daa761f587b9bac",
+  "classification_input_hash": "d866fce0745c0e97afa33ddba46314ffc4d37ac7190f7b790b83c354aec2da6e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ccc36b648b6617748153",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-health-strategy-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-11-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:59+00:00",
+  "title": "Google’s vision for a healthier future",
+  "published_at": "2024-11-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-11-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-health-strategy-ai",
+  "description": "Learn about Google's four-pillar health strategy aimed at improving global health.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f2be62f72f9719d62ae8ff7e737d8c665e38385669b9c69487fbd37b9b305eda",
+  "word_count": 589,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-health-strategy-ai",
+  "last_checked_at": "2026-11-16T11:10:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we provide personalized insights on health metrics like sleep, body temperature and heart rate through our hardware"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:07+00:00",
+  "content_updated_at": "2026-11-16T11:10:07+00:00",
+  "path": "articles/google/2024/ccc36b648b6617748153",
+  "classification_input_hash": "fb4f01c7d9e41451ea949389336a035ff1912b30176ec0c86b5cddb97e6c97ea"
+}

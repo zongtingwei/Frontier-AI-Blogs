@@ -1,0 +1,59 @@
+{
+  "id": "798ae6ef5163a3aacec1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/tuberculosis-screening-ai-io-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:04+00:00",
+  "title": "Tackling tuberculosis screening with AI",
+  "published_at": "2021-05-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/tuberculosis-screening-ai-io-2021",
+  "description": "We’re sharing new AI research that aims to improve screening for tuberculosis.",
+  "author": {
+    "@type": "Person",
+    "name": "Rory Pilgrim"
+  },
+  "resources": [
+    "https://apps.who.int/iris/bitstream/handle/10665/340255/9789240022676-eng.pdf",
+    "https://arxiv.org/abs/2105.07540"
+  ],
+  "resource_links": [
+    {
+      "url": "https://apps.who.int/iris/bitstream/handle/10665/340255/9789240022676-eng.pdf",
+      "label": "recommended the use of computer-aided detection (CAD) for screening and triaging"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.07540",
+      "label": "In a new study released this week"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1575809f71868d61fcebef2afd875dd2372cc7dfed6168d571f8e39b852a0d07",
+  "word_count": 612,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/tuberculosis-screening-ai-io-2021",
+  "last_checked_at": "2026-11-16T11:08:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Our AI-based tool was able to accurately detect active pulmonary TB cases with false-negative and false-positive detection rates that were similar to 14 radiologists."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:11+00:00",
+  "content_updated_at": "2026-11-16T11:08:11+00:00",
+  "path": "articles/google/2021/798ae6ef5163a3aacec1",
+  "classification_input_hash": "bce2235269d8734adc974265c350be89b17739271ad3de226af5047070ebf835"
+}

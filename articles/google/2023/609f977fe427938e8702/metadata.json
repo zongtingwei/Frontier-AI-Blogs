@@ -1,0 +1,43 @@
+{
+  "id": "609f977fe427938e8702",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/katie-couric-future-ready-youtube-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:20+00:00",
+  "title": "Watch Katie Couric and Think with Google’s new interview series",
+  "published_at": "2023-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/katie-couric-future-ready-youtube-google",
+  "description": "Katie Couric hosts Future Ready by Think with Google, a new interview series featuring experts in AI, cybersecurity and psychology.",
+  "author": {
+    "@type": "Person",
+    "name": "Natalie Zmuda"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7212b3f272c2b0169a207b33e98a5060eca49b36cfdf27b0a9127c595e5dd19a",
+  "word_count": 355,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/katie-couric-future-ready-youtube-google",
+  "last_checked_at": "2026-11-16T11:08:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:27+00:00",
+  "content_updated_at": "2026-11-16T11:08:27+00:00",
+  "path": "articles/google/2023/609f977fe427938e8702",
+  "classification_input_hash": "73a4406956bbeed03c010bffa5d2e1d31c3c683f32200727ee9907a556a5e369"
+}

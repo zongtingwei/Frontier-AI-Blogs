@@ -1,0 +1,47 @@
+{
+  "id": "9e1a6be181b224c8a3cf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/control-take-notes-for-me-directly-from-Google-Meet-hardware-touch-controllers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Control “Take notes for me” directly from Google Meet hardware touch controllers",
+  "published_at": "2026-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4128259874749923741",
+  "aliases": [],
+  "feed_published_at": "2026-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/control-take-notes-for-me-directly-from-Google-Meet-hardware-touch-controllers.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-25",
+  "content_hash": "220d08202e5e9330084d5a805a785a5ab73820d351b7690226055488a475a490",
+  "word_count": 450,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/control-take-notes-for-me-directly-from-Google-Meet-hardware-touch-controllers.html",
+  "last_checked_at": "2026-11-16T11:02:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "During a meeting on a Google Meet hardware device, tap the “Take notes for me” icon on the touch controller to start or stop taking notes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:50+00:00",
+  "content_updated_at": "2026-11-16T11:02:50+00:00",
+  "path": "articles/google/2026/9e1a6be181b224c8a3cf",
+  "classification_input_hash": "406303876fd1db91b9ae67c2fdaebe3e7e7fa7f0b041feb5847f1b2689354e69"
+}

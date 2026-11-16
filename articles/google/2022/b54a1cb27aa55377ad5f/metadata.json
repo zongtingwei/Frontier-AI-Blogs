@@ -1,0 +1,51 @@
+{
+  "id": "b54a1cb27aa55377ad5f",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Data Cards: Purposeful and Transparent Dataset Documentation for Responsible AI",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2204.01075",
+  "canonical_url": "https://arxiv.org/pdf/2204.01075",
+  "final_url": "https://arxiv.org/pdf/2204.01075",
+  "aliases": [
+    "https://arxiv.org/pdf/2204.01075"
+  ],
+  "published_at": "2022-04-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/b54a1cb27aa55377ad5f",
+  "content_hash": "6cf2ee174b20ea55e4ef412e582f1b9eb6a6d8918b80b8886a10e9991d173b58",
+  "file_hash": "ffe747c69935602e9a721480310f0ab8d70a590e4f7fc9ab3edaa2ab10b18118",
+  "file_path": "files/ffe747c69935602e9a721480310f0ab8d70a590e4f7fc9ab3edaa2ab10b18118.pdf",
+  "pages": 51,
+  "extraction_quality": {
+    "pages": 51,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ffe747c69935602e9a721480310f0ab8d70a590e4f7fc9ab3edaa2ab10b18118",
+      "content_hash": "6cf2ee174b20ea55e4ef412e582f1b9eb6a6d8918b80b8886a10e9991d173b58",
+      "path": "files/ffe747c69935602e9a721480310f0ab8d70a590e4f7fc9ab3edaa2ab10b18118.pdf",
+      "archived_at": "2026-11-16T15:33:57+00:00"
+    }
+  ],
+  "word_count": 12000,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:57+00:00",
+  "last_checked_at": "2026-11-16T15:33:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/research/mahima-pushkarna-interview"
+  ],
+  "content_updated_at": "2026-11-16T15:33:57+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:57+00:00"
+}

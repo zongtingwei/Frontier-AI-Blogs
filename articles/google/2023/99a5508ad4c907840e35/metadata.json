@@ -1,0 +1,47 @@
+{
+  "id": "99a5508ad4c907840e35",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/release-notes-09-08-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - September 8, 2023",
+  "published_at": "2023-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8742992471431781952",
+  "aliases": [],
+  "feed_published_at": "2023-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/release-notes-09-08-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-08",
+  "content_hash": "04decad7008d38f1ac67e5fb8da86e13ad654cddbee01e6d8e3acf74401fedbb",
+  "word_count": 943,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/release-notes-09-08-2023.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Chat on web will now automatically correct misspelled words, making it easier to send messages without typos."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/99a5508ad4c907840e35",
+  "classification_input_hash": "874530d2a737868a240c3e24f7a8b413827c2a37e48e98304eea5a99861300d2"
+}

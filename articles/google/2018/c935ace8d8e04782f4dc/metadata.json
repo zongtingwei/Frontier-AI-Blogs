@@ -1,0 +1,47 @@
+{
+  "id": "c935ace8d8e04782f4dc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/05/export-all-your-g-suite-data-in-one-step.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Export all your G Suite data in one step",
+  "published_at": "2018-05-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9010067552170315224",
+  "aliases": [],
+  "feed_published_at": "2018-05-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/export-all-your-g-suite-data-in-one-step.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-05-11",
+  "content_hash": "d4f8af5fd9660d6bd43f8d35b4456af965b4b3afb48a4a5baa3d4eb1e53551d4",
+  "word_count": 354,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/05/export-all-your-g-suite-data-in-one-step.html",
+  "last_checked_at": "2026-11-16T11:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Data from G Suite core services (for example, Gmail, Google Contacts, and Google Docs) will be exported for all users in your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:43+00:00",
+  "content_updated_at": "2026-11-16T11:12:43+00:00",
+  "path": "articles/google/2018/c935ace8d8e04782f4dc",
+  "classification_input_hash": "d536fd8c3e72ab33d8ac1887b55c1baf3f26a9b7841b4f23ecc4a1751b1ec505"
+}

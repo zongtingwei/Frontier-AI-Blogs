@@ -1,0 +1,67 @@
+{
+  "id": "969044f63ea6bfa4b049",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:58+00:00",
+  "title": "Introducing Gemini 3.5 Flash Cyber",
+  "published_at": "2026-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-23",
+  "canonical_url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber",
+  "description": "Google introduces Gemini 3.5 Flash Cyber to help defenders find, validate, and patch software vulnerabilities quickly and efficiently.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Raluca Ada Popa"
+    },
+    {
+      "@type": "Person",
+      "name": "Four Flynn"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google/oss-fuzz"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/oss-fuzz",
+      "label": "OSS-Fuzz"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "b8c3e740cf8cab22a79ba96bfbe6219cbed22afc4d58865c77c788335288be52",
+  "word_count": 973,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber",
+  "last_checked_at": "2026-11-16T11:03:00+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "CodeMender invokes 3.5 Flash Cyber multiple times, so agents can analyze vastly more code paths to discover and validate vulnerabilities.",
+    "productivity": "Thanks to its speed and affordability, 3.5 Flash Cyber can be easily integrated into frequent scans, time-sensitive launch processes or commit scanning pipelines at scale."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:00+00:00",
+  "content_updated_at": "2026-11-16T11:03:00+00:00",
+  "path": "articles/google/2026/969044f63ea6bfa4b049",
+  "classification_input_hash": "3046b178b8bdd6ac028254491c5df7ca166df75025ef6644f8ae1ca5b3e77454"
+}

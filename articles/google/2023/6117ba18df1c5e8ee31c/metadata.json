@@ -1,0 +1,59 @@
+{
+  "id": "6117ba18df1c5e8ee31c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/mental-health-awareness-month-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-05-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:34+00:00",
+  "title": "More mental health resources for the moments you need them",
+  "published_at": "2023-05-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-05-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/mental-health-awareness-month-2023",
+  "description": "We’re expanding helpful features and partnerships to support the mental health of as many people as possible.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Megan Jones Bell"
+  },
+  "resources": [
+    "https://s3.documentcloud.org/documents/23125161/kffcnn-mental-health-in-america.pdf",
+    "https://www.cdc.gov/nchs/data/vsrr/vsrr024.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://s3.documentcloud.org/documents/23125161/kffcnn-mental-health-in-america.pdf",
+      "label": "crisis"
+    },
+    {
+      "url": "https://www.cdc.gov/nchs/data/vsrr/vsrr024.pdf",
+      "label": "CDC"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6b64a2ec9e3eeaa81b964ffd97415cf7b5ccb64888159897441cb645db16cafc",
+  "word_count": 868,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/mental-health-awareness-month-2023",
+  "last_checked_at": "2026-11-16T11:10:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "On YouTube, [crisis support resource panels](https://blog.youtube/news-and-events/you-are-not-alone/) help young people connect with live support from crisis service partners for suicide, self harm and eating disorders."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:40+00:00",
+  "content_updated_at": "2026-11-16T11:10:40+00:00",
+  "path": "articles/google/2023/6117ba18df1c5e8ee31c",
+  "classification_input_hash": "d93860469dece511950061bed600284005cd4e4e7f8e60030ebf36ee31231f3a"
+}

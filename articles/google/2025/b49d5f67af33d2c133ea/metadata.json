@@ -1,0 +1,51 @@
+{
+  "id": "b49d5f67af33d2c133ea",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Discovery of Unstable Singularities",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2509.14185",
+  "canonical_url": "https://arxiv.org/pdf/2509.14185",
+  "final_url": "https://arxiv.org/pdf/2509.14185",
+  "aliases": [
+    "https://arxiv.org/pdf/2509.14185"
+  ],
+  "published_at": "2025-09-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/b49d5f67af33d2c133ea",
+  "content_hash": "c51537d5b81676181fc7a6577ab2ee02c5cf82702bf0b56465939a27651c0bf4",
+  "file_hash": "ade2c449cbbc9314504fcf715f91f33d706960c93dea5cb2c6133cf8a5772613",
+  "file_path": "files/ade2c449cbbc9314504fcf715f91f33d706960c93dea5cb2c6133cf8a5772613.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ade2c449cbbc9314504fcf715f91f33d706960c93dea5cb2c6133cf8a5772613",
+      "content_hash": "c51537d5b81676181fc7a6577ab2ee02c5cf82702bf0b56465939a27651c0bf4",
+      "path": "files/ade2c449cbbc9314504fcf715f91f33d706960c93dea5cb2c6133cf8a5772613.pdf",
+      "archived_at": "2026-11-16T15:30:59+00:00"
+    }
+  ],
+  "word_count": 11518,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:59+00:00",
+  "last_checked_at": "2026-11-16T15:30:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/discovering-new-solutions-to-century-old-problems-in-fluid-dynamics"
+  ],
+  "content_updated_at": "2026-11-16T15:30:59+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:59+00:00"
+}

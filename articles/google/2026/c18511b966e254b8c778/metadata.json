@@ -1,0 +1,47 @@
+{
+  "id": "c18511b966e254b8c778",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/add-co-presenters-in-google-meet-with-one-click.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Add co-presenters in Google Meet with one click",
+  "published_at": "2026-09-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1595209042076519900",
+  "aliases": [],
+  "feed_published_at": "2026-09-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/add-co-presenters-in-google-meet-with-one-click.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-01",
+  "content_hash": "bb5fbbefd9e4a54cb95b41b3e8b6f8417a3a7040ea62cdd9d134a88ae6b641b4",
+  "word_count": 271,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/add-co-presenters-in-google-meet-with-one-click.html",
+  "last_checked_at": "2026-11-16T11:02:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "with just one click, a user can allow another user to co-present their Google Slides presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:47+00:00",
+  "content_updated_at": "2026-11-16T11:02:47+00:00",
+  "path": "articles/google/2026/c18511b966e254b8c778",
+  "classification_input_hash": "91b0980e1b58c412f50d1d5d8424016947fe27a2ec4c9f40f3b2ed2a2d76ea91"
+}

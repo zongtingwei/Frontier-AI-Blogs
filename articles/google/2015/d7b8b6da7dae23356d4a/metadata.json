@@ -1,0 +1,47 @@
+{
+  "id": "d7b8b6da7dae23356d4a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/09/block-and-unsubscribe-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Block and Unsubscribe in Gmail",
+  "published_at": "2015-09-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4124651382219494165",
+  "aliases": [],
+  "feed_published_at": "2015-09-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/09/block-and-unsubscribe-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-09-22",
+  "content_hash": "f5df7fd84d01275f7b2d6e7afd4ef56790d3720b3b9626aff21d689747e488f8",
+  "word_count": 185,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/09/block-and-unsubscribe-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To avoid disruptive emails and help people using Gmail stay in control of their inboxes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/d7b8b6da7dae23356d4a",
+  "classification_input_hash": "57701a04027cbb762380824de7e7bdcb7d2a90142529b95cf90b3d7df6ccbce9"
+}

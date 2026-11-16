@@ -1,0 +1,43 @@
+{
+  "id": "72a7707aaabf5684f9a6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/kids-summer-screen-time-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:56+00:00",
+  "title": "How the Head of YouTube Health handles screen time with his kids",
+  "published_at": "2026-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/kids-summer-screen-time-tips",
+  "description": "Hear from Dr. Garth Graham on how he sets rules in his own home and helpful approaches for communicating about screen time.",
+  "author": {
+    "@type": "Person",
+    "name": "Joel Meares"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a15d81fe51e9bd312e12638d396558cde3a25cc2bba6129d4bb15400272bfbd",
+  "word_count": 975,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/kids-summer-screen-time-tips",
+  "last_checked_at": "2026-11-16T11:03:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:04+00:00",
+  "content_updated_at": "2026-11-16T11:03:04+00:00",
+  "path": "articles/google/2026/72a7707aaabf5684f9a6",
+  "classification_input_hash": "87a4068ab13df87396d99ce8698f3b9ac5a410b54f623f4122c8ebd2067b3ebc"
+}

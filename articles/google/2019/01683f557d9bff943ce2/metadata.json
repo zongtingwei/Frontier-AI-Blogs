@@ -1,0 +1,47 @@
+{
+  "id": "01683f557d9bff943ce2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/alert-center-update-new-emails.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "New email alerts and location for easier alert center management",
+  "published_at": "2019-04-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8928336321070596192",
+  "aliases": [],
+  "feed_published_at": "2019-04-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:18+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/alert-center-update-new-emails.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-19",
+  "content_hash": "d208d8cebe18b29ac1dcccc27dd650733e08d47546d25538dbf6db55c5bcc9dd",
+  "word_count": 480,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/alert-center-update-new-emails.html",
+  "last_checked_at": "2026-11-16T11:12:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help you identify and take action to resolve potential issues affecting your domain"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:18+00:00",
+  "content_updated_at": "2026-11-16T11:12:18+00:00",
+  "path": "articles/google/2019/01683f557d9bff943ce2",
+  "classification_input_hash": "7ffd1b5bef56fc507349c23505d10ba8682081629ad0e7e0149361a64fccab94"
+}

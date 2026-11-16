@@ -1,0 +1,49 @@
+{
+  "id": "6591c9ccd472bcc545ef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-arts-culture-gemini-orchestra",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "title": "How Gemini co-composed this contemporary classical music piece",
+  "published_at": "2025-01-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-28",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-arts-culture-gemini-orchestra",
+  "description": "Learn how Google Gemini collaborated with German composers to create “The Twin Paradox: A Symphonic Discourse,” first performed by the Munich Symphony Orchestra in October.",
+  "author": {
+    "@type": "Person",
+    "name": "Joel Meares"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3ddb354038b0b9b4f54c7582c01c0c3e9b6c977f0c9803f957f8dc4e32783412",
+  "word_count": 1074,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-arts-culture-gemini-orchestra",
+  "last_checked_at": "2026-11-16T11:10:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "They also leaned into something they call “metaphorical prompting,” providing concepts, images or videos to inspire musical ideas rather than directly asking for specific musical elements.",
+    "productivity": "Over several months, Jakob interacted with the Gemini API via Google AI Studio on his laptop, sending its suggestions to Adrian, who would translate them into sheet music and play them on piano."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:03+00:00",
+  "content_updated_at": "2026-11-16T11:10:03+00:00",
+  "path": "articles/google/2025/6591c9ccd472bcc545ef",
+  "classification_input_hash": "ba94dba064859bbb55acec61c8f7f5ef67982239877f22cd33349ab032f83f3c"
+}

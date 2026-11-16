@@ -1,0 +1,50 @@
+{
+  "id": "115edd38e3249f56dc14",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/new-action-combat-cyber-crime",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-12-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "title": "New action to combat cyber crime",
+  "published_at": "2021-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-12-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-action-combat-cyber-crime",
+  "description": "Google disrupts Glupteba,  a sophisticated botnet which targets Windows machines and protects itself using blockchain technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/1_Complaint.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/1_Complaint.pdf",
+      "label": "launch litigation"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "42316935f4708c69d72e91091aa2e9430fad6ca72f6f1b742c80dad53bbbaf07",
+  "word_count": 624,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-action-combat-cyber-crime",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/115edd38e3249f56dc14",
+  "classification_input_hash": "b6a54e332655e9d25105a30a57effb4f6a7bd7edddefe671529b0bfed5577dfb"
+}

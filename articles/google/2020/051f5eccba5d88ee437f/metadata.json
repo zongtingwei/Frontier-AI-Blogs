@@ -1,0 +1,47 @@
+{
+  "id": "051f5eccba5d88ee437f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/more-inclusive-global-digital-economy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-12-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:39+00:00",
+  "title": "A more inclusive global digital economy",
+  "published_at": "2020-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-12-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/more-inclusive-global-digital-economy",
+  "description": "Sundar Pichai delivers remarks at the Singapore Fintech Festival on the need and opportunity to build a more inclusive global digital economy.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "54b56b8c01ce4d446b08f4656346b557017f0fd810c6000b54f0187133d61a8a",
+  "word_count": 1303,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/more-inclusive-global-digital-economy",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Today, with Google Pay, and a little help from his daughter, Vijay is able to keep better track of his transactions, accept payments remotely, and build relationships with his customers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/051f5eccba5d88ee437f",
+  "classification_input_hash": "319329c19d18bcf6fea61b9219501394bd3b48e931dc486deff202fb0582470c"
+}

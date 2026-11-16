@@ -1,0 +1,49 @@
+{
+  "id": "f7dac595779f5af5e246",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/ground-ai-prompts-in-google-docs-on-existing-sources-from-Gemini-Notebook.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Ground AI prompts in Google Docs on existing sources from Gemini Notebook",
+  "published_at": "2026-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4423870047176462705",
+  "aliases": [],
+  "feed_published_at": "2026-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/ground-ai-prompts-in-google-docs-on-existing-sources-from-Gemini-Notebook.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-23",
+  "content_hash": "2a1ebff81dbbf8a050094798ee38a2b7529e2d960c715a4966cec5accc8f18f2",
+  "word_count": 293,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/ground-ai-prompts-in-google-docs-on-existing-sources-from-Gemini-Notebook.html",
+  "last_checked_at": "2026-11-16T11:02:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini will ground its output in your sources and provide inline citations, making it easy to verify facts while staying in the flow of your work.",
+    "productivity": "If you’ve organized research in Gemini Notebook, you can now seamlessly tap into that library right where you write in Google Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:37+00:00",
+  "content_updated_at": "2026-11-16T11:02:37+00:00",
+  "path": "articles/google/2026/f7dac595779f5af5e246",
+  "classification_input_hash": "d2b123d530bb9ae20a8ecde60586be0424f267202adb20232f58925e8cfcd9bb"
+}

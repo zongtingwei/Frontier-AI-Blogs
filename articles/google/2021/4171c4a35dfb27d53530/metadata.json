@@ -1,0 +1,47 @@
+{
+  "id": "4171c4a35dfb27d53530",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/snooze-google-calendar-desktop.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Snooze Google Calendar desktop notifications",
+  "published_at": "2021-03-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-378908210884041245",
+  "aliases": [],
+  "feed_published_at": "2021-03-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/snooze-google-calendar-desktop.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-16",
+  "content_hash": "de0772950e61a6b3fb69c167fdabb77cb6fe6d3ecd56364e2b472726ced8863f",
+  "word_count": 264,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/snooze-google-calendar-desktop.html",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now snooze Google Calendar desktop notifications directly from the notification itself."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/4171c4a35dfb27d53530",
+  "classification_input_hash": "4e02e5f8cfd5b401fca3a6c7cf39fb51e30dcad34a5f2954861d979238a5fe1e"
+}

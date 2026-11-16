@@ -1,0 +1,47 @@
+{
+  "id": "532ee7b63f88d9cdff20",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/02/currents-spaces-migration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "The future of Currents and the next generation of collaboration in Spaces",
+  "published_at": "2022-02-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7175516723556673648",
+  "aliases": [],
+  "feed_published_at": "2022-02-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/02/currents-spaces-migration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-02-10",
+  "content_hash": "8561142cdd6acdc8a6984fc2cf2b49a865e8fbc3981c62a6b28cc71834e3a317",
+  "word_count": 371,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/02/currents-spaces-migration.html",
+  "last_checked_at": "2026-11-16T11:11:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Spaces provide a central place for teams to engage in topic-based discussions, share knowledge and ideas, move projects forward, and build communities and team culture."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:12+00:00",
+  "content_updated_at": "2026-11-16T11:11:12+00:00",
+  "path": "articles/google/2022/532ee7b63f88d9cdff20",
+  "classification_input_hash": "2f8b34610992444e0cbb1f2aa945ceb6110fc09fff7640ddcacb59b2806a7586"
+}

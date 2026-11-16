@@ -1,0 +1,49 @@
+{
+  "id": "6884ab4218e2cf3f5842",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/04/create-dynamic-groups-by-querying-custom-user-attributes.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Create dynamic groups by querying custom user attributes",
+  "published_at": "2022-04-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6048847949543124935",
+  "aliases": [],
+  "feed_published_at": "2022-04-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/04/create-dynamic-groups-by-querying-custom-user-attributes.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-04-21",
+  "content_hash": "b6c4c29238d8e05bf660b9f650e77b6359c8e369e5ee5a3efdc4430301f57adc",
+  "word_count": 141,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/04/create-dynamic-groups-by-querying-custom-user-attributes.html",
+  "last_checked_at": "2026-11-16T11:11:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Dynamic groupscan now be defined by querying custom user attributes, allowing for more definitive group definitions based on user directory",
+    "productivity": "Dynamic groupscan now be defined by querying custom user attributes, allowing for more definitive group definitions based on user directory"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:05+00:00",
+  "content_updated_at": "2026-11-16T11:11:05+00:00",
+  "path": "articles/google/2022/6884ab4218e2cf3f5842",
+  "classification_input_hash": "89b8c9c331a4e749ce2e492e56b6af3a6637751d456b15d5cddeb897972cf3f5"
+}

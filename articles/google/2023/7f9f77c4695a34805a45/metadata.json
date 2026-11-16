@@ -1,0 +1,47 @@
+{
+  "id": "7f9f77c4695a34805a45",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/assign-admin-roles-specific-groups.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Assign admin roles to specific groups",
+  "published_at": "2023-04-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8659352927164305101",
+  "aliases": [],
+  "feed_published_at": "2023-04-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/assign-admin-roles-specific-groups.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-18",
+  "content_hash": "3ff30acf19c4c1d78c56d2519eddabe9eba8c37d9f95ec3d69b87e67795f9536",
+  "word_count": 235,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/assign-admin-roles-specific-groups.html",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now assign admin roles to groups in addition to or instead of individual users."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/7f9f77c4695a34805a45",
+  "classification_input_hash": "47a2b397d016f858ef073d87b7bf2a2d5fa246641e28493fa5ac962fa7a8245d"
+}

@@ -1,0 +1,17 @@
+# A breakthrough to better represent human genetic diversity
+
+Source: https://blog.google/innovation-and-ai/technology/health/first-pangenome-reference-nature-paper-ai
+
+# A breakthrough to better represent human genetic diversity
+
+![A rendering of a DNA double helix, just above a schematic diagram showing the bases that compose it.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Researchers_Human_Pangenom.width-200.format-webp.webp) 
+
+Today, a group of researchers reached a breakthrough in our understanding and representation of human genomics, helping create more inclusive and equitable genetic testing and treatment. A consortium of 119 scientists from 60 institutions — including engineers from Google Research — announced the first draft [human pangenome](https://www.genome.gov/about-genomics/new-human-pangenome-reference) reference in a [Nature paper](https://www.nature.com/articles/s41586-023-05896-x).
+
+This new human pangenome — “pan” from the Greek word for “involving *all* members” — combines assembled genomes from 47 people from diverse ancestries around the world. Unlike the current human reference genome, which represents data from just one person at each point along the DNA, the pangenome reference includes data from many individuals at each position. This creates a new resource that better represents human genetic diversity, allowing scientists and doctors to more accurately [diagnose and treat diseases](https://blog.google/technology/health/advancing-genomics-better-understand-and-treat-disease/) and develop new therapeutics.
+
+To contribute to the consortium’s efforts, Google engineers helped develop and apply deep learning approaches to solve genomics challenges. Engineers adapted their open-source tool [DeepVariant](https://github.com/google/deepvariant), which uses [convolutional neural networks](https://ai.googleblog.com/2016/03/train-your-own-image-classifier-with.html) to identify genetic variants. The consortium then used the adapted methods to [improve pangenome analysis techniques](https://www.science.org/doi/abs/10.1126/science.abg8871) and [eliminate sequencing errors](https://www.science.org/doi/10.1126/science.abj6987) from the long, particularly hard-to-decode stretches of the human genome.
+
+Google’s [DeepConsensus](https://www.nature.com/articles/s41587-022-01435-7), which uses [transformers](https://ai.googleblog.com/2017/08/transformer-novel-neural-network.html) to correct errors in [sequencing instrument data](https://blog.google/technology/health/a-new-genome-sequencing-tool-powered-with-our-technology/), helped to improve the accuracy of the data used to construct the pangenome. High accuracy is critical for a reference pangenome to ensure that it isn’t a source of error in genome analysis. Using DeepConsensus data, the consortium was able to develop a long-read assembler that achieved a [final accuracy of more than 99.999%](https://www.nature.com/articles/s41587-023-01662-6). You can learn even more about these deep learning approaches on our [Google Research blog](http://ai.googleblog.com/2023/05/building-better-pangenomes-to-improve.html).
+
+This breakthrough was only made possible through the collaboration of an international community of experts, including geneticists, engineers and ethicists. This demonstrates the progress made through diverse contributions — just like the pangenome itself.

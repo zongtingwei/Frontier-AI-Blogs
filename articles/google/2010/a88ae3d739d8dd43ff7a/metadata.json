@@ -1,0 +1,47 @@
+{
+  "id": "a88ae3d739d8dd43ff7a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/03/migrating-from-microsoft-exchange-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Migrating from Microsoft Exchange now even easier with new Google Apps Migration for Microsoft Exchange tool",
+  "published_at": "2010-03-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1806478367229271421",
+  "aliases": [],
+  "feed_published_at": "2010-03-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/03/migrating-from-microsoft-exchange-now.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-03-18",
+  "content_hash": "4256e1705c4b5a5e7a0809ba7e82068e243156f69dce0f2e0b6b1d5094af69ec",
+  "word_count": 134,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/03/migrating-from-microsoft-exchange-now.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new Google Apps Migration for Microsoft Exchange tool simplifies migration of email, calendar and contacts from both hosted and on-premise Microsoft Exchange to Google Apps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/a88ae3d739d8dd43ff7a",
+  "classification_input_hash": "2854e63eac1a3e7c21e8d4d571f08a0d8de93b347540bfec4f2ef3f281232c52"
+}

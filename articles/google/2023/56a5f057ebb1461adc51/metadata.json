@@ -1,0 +1,51 @@
+{
+  "id": "56a5f057ebb1461adc51",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/cloud-next-generative-ai-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:26+00:00",
+  "title": "How 3 healthcare organizations are using generative AI",
+  "published_at": "2023-08-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/cloud-next-generative-ai-health",
+  "description": "We’re introducing Google Cloud healthcare customers using Med-PaLM 2 and other generative AI solutions.",
+  "author": {
+    "@type": "Person",
+    "name": "Aashima Gupta"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3669c3ba36b860068531dc873ad5ad1013101c20f403eda601567342e4576958",
+  "word_count": 787,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/cloud-next-generative-ai-health",
+  "last_checked_at": "2026-11-16T11:08:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "MEDITECH is already working to power the search and summarization experience within their EHR, MEDITECH Expanse, with our AI technology.",
+    "productivity": "Physicians then review and finalize the notes before they are transferred in real-time to the electronic health record (EHR).",
+    "life-sciences": "Bayer Pharmaceuticals is exploring how generative AI solutions, like Google Cloud’s Vertex AI and Med-PaLM 2, can help bring drugs to market."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:33+00:00",
+  "content_updated_at": "2026-11-16T11:08:33+00:00",
+  "path": "articles/google/2023/56a5f057ebb1461adc51",
+  "classification_input_hash": "d9682dff89aa7ace525471188731ebe8bee1875dd0fb9342ef19b7519f7de6dc"
+}

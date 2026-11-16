@@ -1,0 +1,47 @@
+{
+  "id": "c6a6c0f3b7d21ac6c58c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/fundo",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-09-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:46+00:00",
+  "title": "Fundo: a virtual experiences platform for creators",
+  "published_at": "2020-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-09-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/fundo",
+  "description": "Fundo from Area 120 launches a new virtual experiences platform designed for creators to engage with their audiences.",
+  "author": {
+    "@type": "Person",
+    "name": "John Gregg"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5c8424da4589dc857efb8528e3d1d62bfe783fb293df556898c20eb806ae0825",
+  "word_count": 606,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/fundo",
+  "last_checked_at": "2026-11-16T11:11:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "From scheduling to sign-ups, payment processing, communication and live streaming, there’s a lot to manage. Fundo makes it easy by providing a single end-to-end solution."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:53+00:00",
+  "content_updated_at": "2026-11-16T11:11:53+00:00",
+  "path": "articles/google/2020/c6a6c0f3b7d21ac6c58c",
+  "classification_input_hash": "ecfc831ddc433365249a72281a7250ac825ab7c5411c850ebc1d83d5d7af2752"
+}

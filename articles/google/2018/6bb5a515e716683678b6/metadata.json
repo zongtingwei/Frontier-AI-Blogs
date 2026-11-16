@@ -1,0 +1,47 @@
+{
+  "id": "6bb5a515e716683678b6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/introducing-new-transparency-report-political-ads",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-06-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:52+00:00",
+  "title": "Introducing a new transparency report for political ads",
+  "published_at": "2018-08-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-06-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/introducing-new-transparency-report-political-ads",
+  "description": "We're taking more steps to increase transparency in political advertising with a new Political Advertising report as well as a new political Ad Library.",
+  "author": {
+    "@type": "Person",
+    "name": "Michee Smith"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "202bd0ad9fdc0957ec0c763a42b931795f7cc406d6d7b65f1b70f9730d94944c",
+  "word_count": 531,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/introducing-new-transparency-report-political-ads",
+  "last_checked_at": "2026-11-16T11:11:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using BigQuery’s API, anyone can write code and run their own unique queries on this data set."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:59+00:00",
+  "content_updated_at": "2026-11-16T11:11:59+00:00",
+  "path": "articles/google/2018/6bb5a515e716683678b6",
+  "classification_input_hash": "e04286752408147b61eecc949481350e0b435c025ce7a74f157bc66d1513dde3"
+}

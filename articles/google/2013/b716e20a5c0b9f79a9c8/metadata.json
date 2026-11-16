@@ -1,0 +1,43 @@
+{
+  "id": "b716e20a5c0b9f79a9c8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/an-update-on-our-war-against-account",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:12+00:00",
+  "title": "An update on our war against account hijackers",
+  "published_at": "2013-02-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/an-update-on-our-war-against-account",
+  "description": "Our security team has developed new ways to keep you safe.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Hearn"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "32ab059b0f90e81a741297eb2d7ebda5d9359738b1e16926fb44ca80bf39aaf4",
+  "word_count": 588,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/an-update-on-our-war-against-account",
+  "last_checked_at": "2026-11-16T11:13:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:19+00:00",
+  "content_updated_at": "2026-11-16T11:13:19+00:00",
+  "path": "articles/google/2013/b716e20a5c0b9f79a9c8",
+  "classification_input_hash": "a3fa45750cb7cfbb50153f07491df9a112305c2fc461e8e9ef6c33ac6f3b3485"
+}

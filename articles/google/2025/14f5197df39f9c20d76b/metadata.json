@@ -1,0 +1,47 @@
+{
+  "id": "14f5197df39f9c20d76b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-app-experimental-models",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:22+00:00",
+  "title": "Access the latest 2.0 experimental models in the Gemini app.",
+  "published_at": "2025-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-05",
+  "canonical_url": "https://blog.google/feed/gemini-app-experimental-models",
+  "description": "Starting today, Gemini app users can try 2.0 Flash Thinking Experimental. It’s currently ranked as the world’s best model, and it’s available at no cost. Built on the sp…",
+  "author": {
+    "@type": "Person",
+    "name": "Patrick Kane"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "993777a44ec5a2dab63777b5c6d2f16e34f4e46e72844903f7c9575ed1230e89",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/feed/gemini-app-experimental-models",
+  "last_checked_at": "2026-11-16T11:35:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "this model is trained to break down prompts into a series of steps to strengthen its reasoning capabilities and deliver better responses"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:33+00:00",
+  "content_updated_at": "2026-11-16T11:35:33+00:00",
+  "path": "articles/google/2025/14f5197df39f9c20d76b",
+  "classification_input_hash": "49a50b40193c060e9789e56e29059e270af88df3bb584dec43a6053589b73589"
+}

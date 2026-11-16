@@ -1,0 +1,46 @@
+{
+  "id": "41c67fbc57089a0b554e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/create-music-production-plugins-google-flow",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:30+00:00",
+  "title": "Producers can now vibe code their own music production tools using Google Flow Music.",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/create-music-production-plugins-google-flow",
+  "description": "Every artist, producer, and songwriter works differently. To match those individual creative workflows, Spaces in Google Flow Music lets creators build custom instrument…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "52e9b6a229f9b94398e27b41814239b89ed2361cf3dca7d63e13ed506e7341c9",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/create-music-production-plugins-google-flow",
+  "last_checked_at": "2026-11-16T11:17:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Spaces in Google Flow Music lets creators build custom instruments or effects using natural language — no coding experience required.",
+    "productivity": "Producers can now export their custom Spaces as VST3/AU plugins, to run inside their Digital Audio Workstations (DAWs)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:40+00:00",
+  "content_updated_at": "2026-11-16T11:17:40+00:00",
+  "path": "articles/google/2026/41c67fbc57089a0b554e",
+  "classification_input_hash": "83a3202361e15181e8e118c83128a91b09a12d4ecd56ffd5607efa170a7d0b38"
+}

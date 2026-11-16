@@ -1,0 +1,51 @@
+{
+  "id": "acc0d4dca5e6e239d000",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning Human Objectives by Evaluating Hypothetical Behavior",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1912.05652",
+  "canonical_url": "https://arxiv.org/pdf/1912.05652",
+  "final_url": "https://arxiv.org/pdf/1912.05652",
+  "aliases": [
+    "https://arxiv.org/pdf/1912.05652"
+  ],
+  "published_at": "2021-03-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/acc0d4dca5e6e239d000",
+  "content_hash": "b53b380e8f2cb016feb01fcc05d0132d49ad3bfd438719efb5150da4642b4d40",
+  "file_hash": "d1734a19d6f8dcd11b4b351afde63c6027493f054b0a2b6c1b842cc803d2de83",
+  "file_path": "files/d1734a19d6f8dcd11b4b351afde63c6027493f054b0a2b6c1b842cc803d2de83.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d1734a19d6f8dcd11b4b351afde63c6027493f054b0a2b6c1b842cc803d2de83",
+      "content_hash": "b53b380e8f2cb016feb01fcc05d0132d49ad3bfd438719efb5150da4642b4d40",
+      "path": "files/d1734a19d6f8dcd11b4b351afde63c6027493f054b0a2b6c1b842cc803d2de83.pdf",
+      "archived_at": "2026-11-16T15:28:54+00:00"
+    }
+  ],
+  "word_count": 12066,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:54+00:00",
+  "last_checked_at": "2026-11-16T15:28:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/learning-human-objectives-by-evaluating-hypothetical-behaviours"
+  ],
+  "content_updated_at": "2026-11-16T15:28:54+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:54+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "7359c9bb4052aeb40e82",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:55+00:00",
+  "title": "Inside our 353,000-person vibe coding course",
+  "published_at": "2026-08-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap-2026",
+  "description": "Kaggle’s AI Agents Intensive with Google brought learners together in a no-cost course to build and deploy the next frontier of AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Anant Nawalgaria"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d8a3a67e0bb15749b0492488ee2765d5a465323b1d33c1c6d07b4c443d2a3da9",
+  "word_count": 335,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap-2026",
+  "last_checked_at": "2026-11-16T11:03:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Together, we explored the frontier of vibe coding, where people program through natural language."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:02+00:00",
+  "content_updated_at": "2026-11-16T11:03:02+00:00",
+  "path": "articles/google/2026/7359c9bb4052aeb40e82",
+  "classification_input_hash": "315f5242e9232d587108672400f9417e4db2ffbb318cfa0efbf8a5bbbc886b1f"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "7e780c3f5b2b2196fa94",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Now generally available: extract and categorize data in AppSheet with the power of Gemini",
+  "published_at": "2025-07-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2617305833381901217",
+  "aliases": [],
+  "feed_published_at": "2025-07-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-16",
+  "content_hash": "6e9cd8dfa1385c75c64bee8c7f45c9b55a728efa55860ce08d7685435580d6a0",
+  "word_count": 347,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/appsheet-extract-and-categorize-with-gemini-generally-available.html",
+  "last_checked_at": "2026-11-16T11:09:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can now extract information not just from images and PDF files, but also from unstructured text data hosted in your data sources.",
+    "productivity": "This allows AppSheet to automatically extract key information from uploaded photos, parse complex PDFs, and categorize, route, and prioritize incoming requests based on their content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:40+00:00",
+  "content_updated_at": "2026-11-16T11:09:40+00:00",
+  "path": "articles/google/2025/7e780c3f5b2b2196fa94",
+  "classification_input_hash": "59db3fe4c51590c4f396bbc55c15a9d69ef721f9db19845dd4c421997814f612"
+}

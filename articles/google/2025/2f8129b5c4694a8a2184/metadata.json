@@ -1,0 +1,47 @@
+{
+  "id": "2f8129b5c4694a8a2184",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/pdf-summary-cards-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Introducing PDF summary cards in Google Drive",
+  "published_at": "2025-06-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2048025413727881034",
+  "aliases": [],
+  "feed_published_at": "2025-06-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/pdf-summary-cards-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-12",
+  "content_hash": "d1215c634ef1d40d1e1db2436df930976461327963a026cdba83ca8660ad3a30",
+  "word_count": 474,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/pdf-summary-cards-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "PDF summary cards save you time by giving you the gist of your files and help you get started using Gemini faster by surfacing relevant clickable action options."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/2f8129b5c4694a8a2184",
+  "classification_input_hash": "747c450f94309e5a5e05414c4739002d3167159ebb092a4df04c7dafe63380b2"
+}

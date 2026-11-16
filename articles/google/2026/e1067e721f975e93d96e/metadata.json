@@ -1,0 +1,51 @@
+{
+  "id": "e1067e721f975e93d96e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/winning-entries-gemma-4-good-challenge",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:49+00:00",
+  "title": "How developers build AI for good with Gemma 4",
+  "published_at": "2026-08-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/winning-entries-gemma-4-good-challenge",
+  "description": "A look at the winning entries from the Gemma 4 Good Challenge.",
+  "author": {
+    "@type": "Person",
+    "name": "Glenn Cameron"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9f7c406fe0885378f5c89dea600e472d29ec76f24093fa3f51423957709beade",
+  "word_count": 1310,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/winning-entries-gemma-4-good-challenge",
+  "last_checked_at": "2026-11-16T11:02:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Gem-Care fine-tuned Gemma 4 E2B to perform multimodal clinical-context adaptation, translating and reconstructing non-normative speech inputs.",
+    "productivity": "Since many schools lack internet-connected computers, students write Python code in physical paper notebooks, snap a picture, and let Gemma 4 E4B transcribe, compile, and debug their code entirely offline.",
+    "life-sciences": "Using offline camera feeds and haptic feedback, Gemma 4 E2B helps caregivers monitor behavioral patterns and assists with daily memory retrieval."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:55+00:00",
+  "content_updated_at": "2026-11-16T11:02:55+00:00",
+  "path": "articles/google/2026/e1067e721f975e93d96e",
+  "classification_input_hash": "15fc18dcafbdb6c7d52be63b60a49bcf844b604ef991803ee79e3ee69c615898"
+}

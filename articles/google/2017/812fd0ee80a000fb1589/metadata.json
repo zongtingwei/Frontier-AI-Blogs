@@ -1,0 +1,79 @@
+{
+  "id": "812fd0ee80a000fb1589",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/ai-and-neuroscience-a-virtuous-circle",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:22+00:00",
+  "title": "AI and Neuroscience: A virtuous circle",
+  "published_at": "2017-08-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/ai-and-neuroscience-a-virtuous-circle",
+  "description": "Recent progress in AI has been remarkable. Artificial systems now outperform expert humans at Atari video games, the ancient board game Go, and high-stakes matches of heads-up poker. They can also pr…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Christopher Summerfield"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1606.04671",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/ai-and-neuroscience-a-virtuous-circle/Neuron.pdf",
+    "https://web.mit.edu/cocosci/Papers/Science-2015-Lake-1332-8.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://web.mit.edu/cocosci/Papers/Science-2015-Lake-1332-8.pdf",
+      "label": "handwriting"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.04671",
+      "label": "progressive network"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/ai-and-neuroscience-a-virtuous-circle/Neuron.pdf",
+      "label": "Neuroscience-Inspired Artificial Intelligence"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5345e6bc77cbc15646a0366020c73c9b97c5adcf88ccc77303df45f5f8aff2b5",
+  "word_count": 1202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/ai-and-neuroscience-a-virtuous-circle",
+  "last_checked_at": "2026-11-16T11:03:29+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "During sleep or quiet resting, biological brains “replay” temporal patterns of neuronal activity that were produced in an earlier active period."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:29+00:00",
+  "content_updated_at": "2026-11-16T11:03:29+00:00",
+  "path": "articles/google/2017/812fd0ee80a000fb1589",
+  "classification_input_hash": "f8b348aae898ade8b0110ab952f5cc6551eeb618d60acb777070ad5a43a976ac"
+}

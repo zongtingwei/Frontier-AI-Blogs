@@ -1,0 +1,79 @@
+{
+  "id": "16ebc66bb55148176377",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-automl-making-ai-accessible-every-business",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:09+00:00",
+  "title": "Cloud AutoML: Making AI accessible to every business",
+  "published_at": "2018-01-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-automl-making-ai-accessible-every-business",
+  "description": "To make AI accessible to every business, we’re introducing Cloud AutoML, which helps businesses with limited ML expertise start building their own high-quality custom models with advanced techniques like learning2learn and transfer learning from Google.",
+  "author": {
+    "@type": "Person",
+    "name": "Fei-Fei Li"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1602.07261",
+    "https://arxiv.org/abs/1611.01578",
+    "https://arxiv.org/abs/1703.01041",
+    "https://arxiv.org/abs/1712.00559",
+    "https://arxiv.org/pdf/1707.07012.pdf",
+    "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46507.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1707.07012.pdf",
+      "label": "Learning Transferable Architectures for Scalable Image Recognition"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.00559",
+      "label": "Progressive Neural Architecture Search"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01041",
+      "label": "Large-Scale Evolution of Image Classifiers"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.01578",
+      "label": "Neural Architecture Search with Reinforcement Learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.07261",
+      "label": "Inception-v4, Inception-ResNet and the Impact of Residual Connections on Learning"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46507.pdf",
+      "label": "Bayesian Optimization for a Better Dessert"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "08c9435ba800beb204f034f76f112367fbd3c8d47659afe830e4cd9626e3595e",
+  "word_count": 1408,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-automl-making-ai-accessible-every-business",
+  "last_checked_at": "2026-11-16T11:19:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "our team has been evaluating Cloud AutoML to automate the product attribution process by recognizing nuanced product characteristics like patterns and neckline styles"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:20+00:00",
+  "content_updated_at": "2026-11-16T11:19:20+00:00",
+  "path": "articles/google/2018/16ebc66bb55148176377",
+  "classification_input_hash": "660fc0509d90d08338907513dbbfd5bdb3dfd3bde98a4566584be076ac54567d"
+}

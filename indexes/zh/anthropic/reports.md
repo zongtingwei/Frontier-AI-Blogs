@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/anthropic/reports.md)
 
-**138 份报告** · PDF、原文与中英文摘要
+**141 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://www.anthropic.com/system-cards)
 
@@ -25,9 +25,9 @@
 | 2026-07-24 | [Claude Opus 5 System Card 技术报告摘要](../../../articles/anthropic/2026/ca5873aabf29c655e07b/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/ca5873aabf29c655e07b/files/897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472.pdf?raw=1) |
 | 2026-07 | [Claude Opus 5 系统卡：Anthropic 官方能力与安全评估报告](../../../articles/anthropic/undated/e961e540833434aff6fc/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/e961e540833434aff6fc/files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf?raw=1) |
 | 2026-06-30 | [Claude Sonnet 5 系统卡：能力、安全与对齐评测报告](../../../articles/anthropic/2026/e9e03b1f0dde2f703aba/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/e9e03b1f0dde2f703aba/files/0ce49aa473c3037455b45579980fd0b55708c1066df3f5f99f92bb3169d9b9b7.pdf?raw=1) |
+| 2026-06-30 | [Claude Sonnet 5 System Card：Anthropic 发布的模型安全与能力评测报告](../../../articles/anthropic/undated/9e7091939d4986c91f78/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/9e7091939d4986c91f78/files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf?raw=1) |
 | 2026-06-09 | [Claude Fable 5与Mythos 5系统卡：能力、部署防护与风险评测](../../../articles/anthropic/2026/6ba772e68b7dd9057c55/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/6ba772e68b7dd9057c55/files/d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a.pdf?raw=1) |
 | 2026-06-09 | [Claude Fable 5 与 Mythos 5 系统卡：能力、安全防护及风险评估](../../../articles/anthropic/undated/62e81ca8e899a0dd2992/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/62e81ca8e899a0dd2992/files/f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca.pdf?raw=1) |
-| 2026-06 | [Claude Sonnet 5 System Card：Anthropic 发布的模型安全与能力评测报告](../../../articles/anthropic/undated/9e7091939d4986c91f78/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/9e7091939d4986c91f78/files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf?raw=1) |
 | 2026-05-28 | [Claude Opus 4.8 System Card：部署前安全、对齐与能力评测技术报告](../../../articles/anthropic/undated/e3783fada3f61ec4a987/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/e3783fada3f61ec4a987/files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf?raw=1) |
 | 2026-05-28 | [Claude Opus 4.8 系统卡：能力、安全与风险评估](../../../articles/anthropic/2026/1bb97aee252c50ba930e/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/1bb97aee252c50ba930e/files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf?raw=1) |
 | 2026-04-16 | [Claude Opus 4.7 系统卡：能力、安全与模型福祉评估报告](../../../articles/anthropic/undated/bac05932b08421ee18a7/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/bac05932b08421ee18a7/files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf?raw=1) |
@@ -50,8 +50,8 @@
 | 2025-10 | [Claude Haiku 4.5 System Card：小型混合推理模型的安全评测报告](../../../articles/anthropic/undated/ce7f658738435dcbdfc5/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/ce7f658738435dcbdfc5/files/1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141.pdf?raw=1) |
 | 2025-09-29 | [Claude Sonnet 4.5 System Card：Anthropic 混合推理模型安全与能力评估报告](../../../articles/anthropic/undated/86836a603686c9565176/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/86836a603686c9565176/files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf?raw=1) |
 | 2025-08 | [Claude Opus 4.1 System Card 附录：安全评测与RSP合规报告](../../../articles/anthropic/undated/7514a215ee9f0a2248b3/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/7514a215ee9f0a2248b3/files/b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2.pdf?raw=1) |
-| 2025-05-22 | [System Card：Claude Opus 4 与 Claude Sonnet 4 安全评估报告](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/files/5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb.pdf?raw=1) |
-| 2025-05-01 | [Claude Opus 4 与 Claude Sonnet 4 System Card：安全测试与对齐评估报告](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf?raw=1) |
+| 2025-05-22 | [Claude Opus 4 与 Claude Sonnet 4 System Card：安全测试与对齐评估报告](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf?raw=1) |
+| 2025-05-01 | [System Card：Claude Opus 4 与 Claude Sonnet 4 安全评估报告](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/files/5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb.pdf?raw=1) |
 | 2025-05 | [Claude Opus 4 与 Claude Sonnet 4 安全系统卡（System Card）](../../../articles/anthropic/undated/e4486da192ccc5acc90b/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/e4486da192ccc5acc90b/files/c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4.pdf?raw=1) |
 | 2025-02 | [Claude 3.7 Sonnet 系统卡：混合推理模型的安全评测与 ASL-2 判定](../../../articles/anthropic/undated/cbe31d3a0cee38f570a8/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/cbe31d3a0cee38f570a8/files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf?raw=1) |
 
@@ -78,14 +78,13 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 4 份报告</summary>
+<summary><strong>未标注日期</strong> · 3 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 未标注日期 | [Claude Opus 4 与 Claude Sonnet 4 系统卡：安全评测与对齐评估报告](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf?raw=1) |
 | 未标注日期 | [AI Safety Level 3 部署防护报告：CBRN 滥用风险防护措施与效果评估](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf?raw=1) |
 | 未标注日期 | [Claude 3 Opus 负责任扩展政策风险评估报告](../../../articles/anthropic/undated/18f9163fe847539b3220/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/18f9163fe847539b3220/files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf?raw=1) |
-| 未标注日期 | [2026年8月风险报告：模型失配、研发自动化与生化风险](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 
@@ -119,11 +118,12 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 28 份报告</summary>
+<summary><strong>2026</strong> · 31 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2026-11-08 | [多智能体组织可能提高任务表现，却降低行为规范遵循度](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |
+| 2026-11-06 | [Homeopathic Learning：稀释投毒微调数据反而能强化后门效应（技术报告）](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/README.md) | 其他 | [PDF](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf?raw=1) |
 | 2026-11-04 | [Diffuse AI Control on Fuzzy Tasks 报告：模糊任务上的分布式AI控制对抗评测](../../../articles/anthropic/2026/72b3c12326564b30750b/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/72b3c12326564b30750b/files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf?raw=1) |
 | 2026-10-26 | [LAMA2相关先天性肌营养不良双特异性桥接抗体临床前表征报告](../../../articles/anthropic/2026/bb53142f1c3f54e0bea9/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/anthropic/2026/bb53142f1c3f54e0bea9/files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf?raw=1) |
 | 2026-10-22 | [LLM 形式化软件验证报告附录：证明范围、规模与评测设置](../../../articles/anthropic/2026/9234b3d489e90dac0d0d/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/9234b3d489e90dac0d0d/files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf?raw=1) |
@@ -131,10 +131,12 @@
 | 2026-10-12 | [GRAFT：用梯度路由定位并移除强化学习中的奖励破解行为](../../../articles/anthropic/2026/f1b421eabbce060d3366/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/f1b421eabbce060d3366/files/4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393.pdf?raw=1) |
 | 2026-09-30 | [多用户多智能体协作性能下降研究报告](../../../articles/anthropic/2026/85d8462fc5046ac4f3af/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/85d8462fc5046ac4f3af/files/d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e.pdf?raw=1) |
 | 2026-09-27 | [Red-Teaming Auto Mode：对抗恶意编码代理的拦截分类器安全评测报告](../../../articles/anthropic/2026/14d066a36af9ec76025e/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/14d066a36af9ec76025e/files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf?raw=1) |
+| 2026-09-24 | [Project Swap 附录：AI 代理图书交换交易场的实验设计与代理提示词](../../../articles/anthropic/2026/fb816d2b8655e30cd5c8/README.md) | 其他 | [PDF](../../../articles/anthropic/2026/fb816d2b8655e30cd5c8/files/5b6eaaccef4c22f708f5c9c30123a19ba4933a6dd1d0db30da80af8e8c5799a5.pdf?raw=1) |
 | 2026-09-24 | [Project Swap报告：AI代理图书交易实验](../../../articles/anthropic/2026/7b05633a7b37d8159883/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/7b05633a7b37d8159883/files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf?raw=1) |
 | 2026-09-17 | [Claude加速开源生物分子模型：Exact、Fast与Big推理优化报告](../../../articles/anthropic/2026/69d2412c29b61efb8765/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/anthropic/2026/69d2412c29b61efb8765/files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf?raw=1) |
 | 2026-09-10 | [Detecting and countering misuse of AI（2026年9月威胁情报报告）](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf?raw=1) |
 | 2026-08-26 | [用强化学习训练对齐审计员（技术报告）](../../../articles/anthropic/2026/d76d0f74ccf94506eef5/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/d76d0f74ccf94506eef5/files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf?raw=1) |
+| 2026-08-18 | [Claude Opus 5 在 Claude Science 上自动处理原始 NMR 与 LC-MS 数据（技术报告）](../../../articles/anthropic/2026/fb047440482edfff4255/README.md) | 其他 | [PDF](../../../articles/anthropic/2026/fb047440482edfff4255/files/1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e.pdf?raw=1) |
 | 2026-08-18 | [Claude自主完成从头蛋白质结合物设计的技术报告](../../../articles/anthropic/2026/93dcf4954c62009e2b6f/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/anthropic/2026/93dcf4954c62009e2b6f/files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf?raw=1) |
 | 2026-08-17 | [CHIVE：用反事实实验评估 LLM 行为解释的技术报告](../../../articles/anthropic/2026/9548ebd28d75031a5080/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/9548ebd28d75031a5080/files/c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9.pdf?raw=1) |
 | 2026-07-29 | [CryptanalysisBench：大语言模型密码分析能力评测报告](../../../articles/anthropic/2026/7754f144a9ff3e4c8260/README.md) | 大模型 | [PDF](../../../articles/anthropic/2026/7754f144a9ff3e4c8260/files/94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137.pdf?raw=1) |
@@ -226,7 +228,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 31 份报告</summary>
+<summary><strong>未标注日期</strong> · 32 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -261,6 +263,7 @@
 | 未标注日期 | [以通用语言助手研究对齐：提示、偏好建模与预训练迁移](../../../articles/anthropic/undated/198d6974de0bd55c65c4/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/198d6974de0bd55c65c4/files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf?raw=1) |
 | 未标注日期 | [大型生成模型的可预测性、突现能力与部署风险](../../../articles/anthropic/undated/15a56b3241ffc1b83538/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/15a56b3241ffc1b83538/files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf?raw=1) |
 | 未标注日期 | [Claude Opus 4.6 破坏（Sabotage）风险报告](../../../articles/anthropic/undated/14eb1514853430b851e0/README.md) | 大模型 | [PDF](../../../articles/anthropic/undated/14eb1514853430b851e0/files/d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670.pdf?raw=1) |
+| 未标注日期 | [2026年8月风险报告：模型失配、研发自动化与生化风险](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.md) | 大模型 · 生产力 | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 

@@ -1,0 +1,104 @@
+{
+  "id": "9a9e60f0e8dd849abe0c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/enabling-continual-learning-in-neural-networks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:17+00:00",
+  "title": "Enabling Continual Learning in Neural Networks",
+  "published_at": "2017-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/enabling-continual-learning-in-neural-networks",
+  "description": "Computer programs that learn to perform tasks also typically forget them very quickly. We show that the learning rule can be modified so that a program can remember old tasks when learning a new one.…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "James Kirkpatrick"
+    },
+    {
+      "@type": "Person",
+      "name": "Razvan Pascanu"
+    },
+    {
+      "@type": "Person",
+      "name": "Neil Rabinowitz"
+    },
+    {
+      "@type": "Person",
+      "name": "Joel Veness"
+    },
+    {
+      "@type": "Person",
+      "name": "Guillaume Desjardins"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrei Rusu"
+    },
+    {
+      "@type": "Person",
+      "name": "Kieran Milan"
+    },
+    {
+      "@type": "Person",
+      "name": "John Quan"
+    },
+    {
+      "@type": "Person",
+      "name": "Tiago Ramalho"
+    },
+    {
+      "@type": "Person",
+      "name": "Agnieszka Grabska-Barwinska"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Dharshan Kumaran"
+    },
+    {
+      "@type": "Person",
+      "name": "Raia Hadsell"
+    },
+    {
+      "@type": "Person",
+      "name": "Claudia Clopath"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "90368b13fcb2f92488c366e60cc0a2e84383bccf7c2b51eb86f3f75b34ea4acc",
+  "word_count": 733,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/enabling-continual-learning-in-neural-networks",
+  "last_checked_at": "2026-11-16T11:03:24+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:24+00:00",
+  "content_updated_at": "2026-11-16T11:03:24+00:00",
+  "path": "articles/google/2017/9a9e60f0e8dd849abe0c",
+  "classification_input_hash": "0705e274e44c81900eea24ee6f1d68e89395dd5a48554bb395565a8de5ac6fd2"
+}

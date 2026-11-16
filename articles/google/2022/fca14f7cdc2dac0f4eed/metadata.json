@@ -1,0 +1,92 @@
+{
+  "id": "fca14f7cdc2dac0f4eed",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/human-centred-mechanism-design-with-democratic-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:10+00:00",
+  "title": "Human-centred mechanism design with Democratic AI",
+  "published_at": "2022-07-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-18",
+  "canonical_url": "https://deepmind.google/blog/human-centred-mechanism-design-with-democratic-ai",
+  "description": "In our recent paper, published in Nature Human Behaviour, we provide a proof-of-concept demonstration that deep reinforcement learning (RL) can be used to find economic policies that people will vote…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Raphael Koster"
+    },
+    {
+      "@type": "Person",
+      "name": "Jan Balaguer"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrea Tacchetti"
+    },
+    {
+      "@type": "Person",
+      "name": "Ari Weinstein"
+    },
+    {
+      "@type": "Person",
+      "name": "Tina Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Oliver Hauser"
+    },
+    {
+      "@type": "Person",
+      "name": "Duncan Williams"
+    },
+    {
+      "@type": "Person",
+      "name": "Lucy Campbell-Gillingham"
+    },
+    {
+      "@type": "Person",
+      "name": "Phoebe Thacker"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    },
+    {
+      "@type": "Person",
+      "name": "Christopher Summerfield"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "353696959b3f01b3640324afae8fb38d8cb3398dd8c96faff5e12dfcc12db658",
+  "word_count": 840,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/human-centred-mechanism-design-with-democratic-ai",
+  "last_checked_at": "2026-11-16T11:06:12+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:12+00:00",
+  "content_updated_at": "2026-11-16T11:06:12+00:00",
+  "path": "articles/google/2022/fca14f7cdc2dac0f4eed",
+  "classification_input_hash": "12eada994012aaebca04ca35e2a99a0f54bf19a33c638c40e3a69a772882cda6"
+}

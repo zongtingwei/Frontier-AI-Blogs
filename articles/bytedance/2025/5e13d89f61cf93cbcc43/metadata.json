@@ -8,6 +8,9 @@
   "title": "ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate",
   "published_at": "2025-06-06",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/visual"
   ],
   "feed_published_at": "2025-06-06",
@@ -47,5 +50,10 @@
   "first_archived_at": "2026-11-16T08:39:19+00:00",
   "content_updated_at": "2026-11-16T08:39:19+00:00",
   "path": "articles/bytedance/2025/5e13d89f61cf93cbcc43",
-  "classification_input_hash": "4c2a2b340e5159448e3d2b186918bf8bc4414ce28baeb2eb12d15089c6c1475a"
+  "classification_input_hash": "4c2a2b340e5159448e3d2b186918bf8bc4414ce28baeb2eb12d15089c6c1475a",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/图像编辑模型-seededit-3-0-发布-更强保持力-更高可用率"
+  ],
+  "source_identity": "seed:1763521760161",
+  "source_language": "en"
 }

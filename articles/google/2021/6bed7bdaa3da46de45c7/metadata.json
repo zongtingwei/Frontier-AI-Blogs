@@ -1,0 +1,47 @@
+{
+  "id": "6bed7bdaa3da46de45c7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/upgrade-to-newest-version-of-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Upgrade to the newest version of the Google Chat app",
+  "published_at": "2021-09-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1225661297536132881",
+  "aliases": [],
+  "feed_published_at": "2021-09-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/upgrade-to-newest-version-of-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-20",
+  "content_hash": "52a063a99ef4c9d79d7529e1e58d9ab015ee514b1d80cc2b152ea8d34822c54b",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/upgrade-to-newest-version-of-google.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "provides a fast, reliable, and engaging way to use Chat on any desktop device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/6bed7bdaa3da46de45c7",
+  "classification_input_hash": "0a25a6710b66d8e9303ca5887dfd1f8d1bda0b310104252f4f0ef2f95a597135"
+}

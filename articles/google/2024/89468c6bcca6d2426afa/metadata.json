@@ -1,0 +1,47 @@
+{
+  "id": "89468c6bcca6d2426afa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/view-and-structure-google-form-data-as-table-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "View and structure Google Form data as a table in Google Sheets",
+  "published_at": "2024-08-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2417737558456555632",
+  "aliases": [],
+  "feed_published_at": "2024-08-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/view-and-structure-google-form-data-as-table-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-15",
+  "content_hash": "84727fc353d8ad6e96407f2f3ebcce1ec15b95b334ac680325a799f7c508c7c3",
+  "word_count": 225,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/view-and-structure-google-form-data-as-table-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For pre-existing spreadsheets connected to Form data, you can convert the data to a table manually by selecting the data range and going to *Format > Convert to table.*"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/89468c6bcca6d2426afa",
+  "classification_input_hash": "96cbe0cba805c19ba149747109d37fff189f0ced6d15b9ee6f69621ee8c031b3"
+}

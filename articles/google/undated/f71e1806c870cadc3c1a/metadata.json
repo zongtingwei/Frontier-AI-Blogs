@@ -1,0 +1,51 @@
+{
+  "id": "f71e1806c870cadc3c1a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Imagination-Augmented Agents for Deep Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1707.06203",
+  "canonical_url": "https://arxiv.org/pdf/1707.06203",
+  "final_url": "https://arxiv.org/pdf/1707.06203",
+  "aliases": [
+    "https://arxiv.org/pdf/1707.06203"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/f71e1806c870cadc3c1a",
+  "content_hash": "138b903cafd300361bc9f6436fc875ae7da270d990ca0e26013768f24e435abb",
+  "file_hash": "7e5c213c55f2954f7ac818e5b99e3b1864c0c30efb6fc5aebdaa2f61a49d29f8",
+  "file_path": "files/7e5c213c55f2954f7ac818e5b99e3b1864c0c30efb6fc5aebdaa2f61a49d29f8.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7e5c213c55f2954f7ac818e5b99e3b1864c0c30efb6fc5aebdaa2f61a49d29f8",
+      "content_hash": "138b903cafd300361bc9f6436fc875ae7da270d990ca0e26013768f24e435abb",
+      "path": "files/7e5c213c55f2954f7ac818e5b99e3b1864c0c30efb6fc5aebdaa2f61a49d29f8.pdf",
+      "archived_at": "2026-11-16T15:26:23+00:00"
+    }
+  ],
+  "word_count": 10896,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:23+00:00",
+  "last_checked_at": "2026-11-16T15:26:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:23+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:23+00:00"
+}

@@ -8,7 +8,8 @@
   "title": "SAPO: A Stable and Performant Reinforcement Learning Method for Training Large Language Models",
   "published_at": "2025-12-05",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2025-12-05",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:13+00:00",
   "content_updated_at": "2026-11-16T08:39:13+00:00",
   "path": "articles/qwen/2025/972b881527e9ac1670ae",
-  "classification_input_hash": "c2fa1ec019c4d13b7ebdd50e309072d002ad54b5568148c9f09ccb1314ba4af7"
+  "classification_input_hash": "c2fa1ec019c4d13b7ebdd50e309072d002ad54b5568148c9f09ccb1314ba4af7",
+  "aliases": [],
+  "source_identity": "qwen:sapo",
+  "source_language": "en-US"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "b5c3b1b6c264ee3f2c81",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/google-vault-now-supports-filtered-exports-for-Gemini-in-Workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Vault now supports filtered exports for Gemini in Workspace",
+  "published_at": "2026-10-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4068256637268881053",
+  "aliases": [],
+  "feed_published_at": "2026-10-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/google-vault-now-supports-filtered-exports-for-Gemini-in-Workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-22",
+  "content_hash": "47e0a554f72142feed5f59eda89e27a7d05c361e7ad6d3a5f64010d877fa763b",
+  "word_count": 457,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/google-vault-now-supports-filtered-exports-for-Gemini-in-Workspace.html",
+  "last_checked_at": "2026-11-16T11:02:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Define export scopes by specific user accounts or organizational units (OUs) up to 5,000 users in size, and filter by a specific date range (with time zone selection)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:24+00:00",
+  "content_updated_at": "2026-11-16T11:02:24+00:00",
+  "path": "articles/google/2026/b5c3b1b6c264ee3f2c81",
+  "classification_input_hash": "b3f87a24618d2089bb6fc25d5a8bb295a18e47decdd7abda149d7cdc5d8b24b2"
+}

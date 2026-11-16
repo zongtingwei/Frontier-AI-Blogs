@@ -1,0 +1,54 @@
+{
+  "id": "dfd647810df7dbb617b6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/making-robots-more-helpful-with-language",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:58+00:00",
+  "title": "Making robots more helpful with language",
+  "published_at": "2022-08-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/making-robots-more-helpful-with-language",
+  "description": "Even the simplest human tasks are unbelievably complex. The way we perceive and interact with the world requires a lifetime of accumulated experience and context. For example, if a person tells you, “I am running out of time,” you don’t immediately worry they are jogging on a street where the space-time continuum ceases to exist. You understand that they’re probably coming up against a deadline. And if they hurriedly walk toward a closed door, you don’t brace for a collision, because you trust this person can open the door, whether by turning a knob or pulling a handle.",
+  "author": {
+    "@type": "Person",
+    "name": "Vincent Vanhoucke"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2204.02311.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2204.02311.pdf",
+      "label": "PaLM"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d4af87b2538eea79b53db9f5ea719c19b0699b9b9ce87063ba52a763fec404ae",
+  "word_count": 1192,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/making-robots-more-helpful-with-language",
+  "last_checked_at": "2026-11-16T11:07:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This effort is the first implementation that uses a large-scale language model to plan for a real robot."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:05+00:00",
+  "content_updated_at": "2026-11-16T11:07:05+00:00",
+  "path": "articles/google/2022/dfd647810df7dbb617b6",
+  "classification_input_hash": "e4a55a8adc0cc620bec5f08b3da48add68dada2a7ca8a9916e88e834990963fb"
+}

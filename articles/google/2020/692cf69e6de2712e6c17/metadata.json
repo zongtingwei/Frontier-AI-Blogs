@@ -1,0 +1,64 @@
+{
+  "id": "692cf69e6de2712e6c17",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/improving-breast-cancer-screening",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:15+00:00",
+  "title": "Using AI to improve breast cancer screening",
+  "published_at": "2020-01-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/improving-breast-cancer-screening",
+  "description": "Promising research findings show how artificial intelligence can support the detection of breast cancer.",
+  "author": {
+    "@type": "Person",
+    "name": "Shravya Shetty"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1703.02442",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Health_mammography_research___FAQs.pdf",
+    "https://www.rcr.ac.uk/system/files/publication/field_publication_files/clinical-radiology-uk-workforce-census-report-2018.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.rcr.ac.uk/system/files/publication/field_publication_files/clinical-radiology-uk-workforce-census-report-2018.pdf",
+      "label": "short supply"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.02442",
+      "label": "early findings"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Health_mammography_research___FAQs.pdf",
+      "label": "FAQs"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "eaa915e70bdd7f5627b4f73cc04d5c9b2541c1833db00645d5d9e64bd0d704c7",
+  "word_count": 777,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/improving-breast-cancer-screening",
+  "last_checked_at": "2026-11-16T11:08:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Despite working from these X-ray images alone, the model surpassed individual experts in accurately identifying breast cancer."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:22+00:00",
+  "content_updated_at": "2026-11-16T11:08:22+00:00",
+  "path": "articles/google/2020/692cf69e6de2712e6c17",
+  "classification_input_hash": "dede368676893948c9be19503ce5fe437503f8f40f0070b71930b53ff53d3748"
+}

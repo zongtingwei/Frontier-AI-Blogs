@@ -1,0 +1,47 @@
+{
+  "id": "99a099fda6866c2a4a8f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-ai-research-new-images-human-brain",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-05-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:14+00:00",
+  "title": "6 incredible images of the human brain built with the help of Google's AI",
+  "published_at": "2024-05-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-05-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-ai-research-new-images-human-brain",
+  "description": "Google researchers and Harvard neuroscientists have worked together to reveal incredible images of the human brain.",
+  "author": {
+    "@type": "Person",
+    "name": "Daniel Berger"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "34dce3140bda867a2f46af064a3e332e0d214a25b87eec979d4831e094748ac2",
+  "word_count": 884,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-ai-research-new-images-human-brain",
+  "last_checked_at": "2026-11-16T11:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The one cubic millimeter tissue sample contained about 50,000 cells and about 150 million synapses — the points of connection where signals cross from one neuron to another."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:21+00:00",
+  "content_updated_at": "2026-11-16T11:10:21+00:00",
+  "path": "articles/google/2024/99a099fda6866c2a4a8f",
+  "classification_input_hash": "ae5d9c76b320e1170d168acd90e10a28c8f987c8c4d9278baf2867133bb644dc"
+}

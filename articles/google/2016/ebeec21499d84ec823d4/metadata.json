@@ -1,0 +1,47 @@
+{
+  "id": "ebeec21499d84ec823d4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/export-google-docs-files-as-epub.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Export Google Docs files as EPUB publications",
+  "published_at": "2016-03-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6581490191991630666",
+  "aliases": [],
+  "feed_published_at": "2016-03-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/export-google-docs-files-as-epub.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-07",
+  "content_hash": "d8741ced1652a0dff0ff38a966b9f29604cdd32b0ae2312821281f6841b94f54",
+  "word_count": 160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/export-google-docs-files-as-epub.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "today we’re launching the ability to export Google Docs files as EPUB publications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/ebeec21499d84ec823d4",
+  "classification_input_hash": "5f7cb2b6eb03ae4417fdbbe26b6881e60edb437289e2311e4c107a02294003f3"
+}

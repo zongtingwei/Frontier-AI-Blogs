@@ -1,0 +1,47 @@
+{
+  "id": "851b38fd1dfe8f3001f1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/03/star-and-label-messages-before-you-send.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Star and label messages before you send them",
+  "published_at": "2012-03-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2388929735472083096",
+  "aliases": [],
+  "feed_published_at": "2012-03-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/03/star-and-label-messages-before-you-send.html",
+  "language": "en",
+  "page_published_at": "2012-03-15",
+  "content_hash": "d0f31f4245e151b3b9b522d95ae8c9f1c2e8d7145646e033046daedd70b8c2b4",
+  "word_count": 80,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/03/star-and-label-messages-before-you-send.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Organize your messages before sending them by starring them or adding a label, making it easy to keep track of your sent messages."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/851b38fd1dfe8f3001f1",
+  "classification_input_hash": "54ea69f5172fd2e4f46e71934980e3a6fc5075c8fbb5fd9a3b8ca121b74e7585"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "7b23edaaa5b25157d30b",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-for-lunar-new-year",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:41+00:00",
+  "title": "用 Gemini 點亮新年！12 個 AI 創意妙招陪你過春節",
+  "published_at": "2025-01-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-25",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-for-lunar-new-year",
+  "description": "用 Gemini 點亮新年！12 個 AI 創意妙招陪你過春節，從團圓飯、拜年到走春祈福，用創新科技體驗傳統習俗。",
+  "author": {
+    "@type": "Person",
+    "name": "Google Gemini 團隊"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "7200bae090a4e12dc6c90d30bbb8abbbb0e5b3b7b0c0cc7e9b0797bacbd9908f",
+  "word_count": 1079,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-for-lunar-new-year",
+  "last_checked_at": "2026-11-16T11:19:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "輸入「請幫我規劃一年的韓文學習計畫」，Gemini 就會根據你的個人狀況，提供如推薦線上課程、學習網站、書籍等建議，並協助規劃學習計畫。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:48+00:00",
+  "content_updated_at": "2026-11-16T11:19:48+00:00",
+  "path": "articles/google/2025/7b23edaaa5b25157d30b",
+  "classification_input_hash": "5e1f361db506c43ea093da61f579da2ddaec78d59127383362372453b5f8f462"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f5c2f03914200e67fbbd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/02/new-smart-canvas-features-in-google-sheets-and-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Introducing new smart canvas features in Google Sheets and Google Docs",
+  "published_at": "2023-02-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1039787151246597647",
+  "aliases": [],
+  "feed_published_at": "2023-02-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/02/new-smart-canvas-features-in-google-sheets-and-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-02-23",
+  "content_hash": "54098bf353fe3c24c7679750501e2b982684bd470ca0a544f3de5581d938aaf6",
+  "word_count": 458,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/02/new-smart-canvas-features-in-google-sheets-and-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we're adding a stopwatch chip to Google Docs that can track how long it takes to complete an activity, helping you stay on task and on time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/f5c2f03914200e67fbbd",
+  "classification_input_hash": "d4bca1c3d4c49dd4ad6810072bb3128fe3441aeffb65e69047b78ff720dca6ef"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "e78d0451518948107fd6",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini 2.5 Computer Use Additional Information",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/computer_use_eval_additional_info.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini/computer_use_eval_additional_info.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini/computer_use_eval_additional_info.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini/computer_use_eval_additional_info.pdf"
+  ],
+  "published_at": "2025-10-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/e78d0451518948107fd6",
+  "content_hash": "d7b66089bd4b5c816e4fb6915d53baa5e6b12c10e73b45998a324b2b841310c6",
+  "file_hash": "32a6e01c8a75811ce51fc674560ff03d7768a6bec21e7426fa4ae2e06c0522e0",
+  "file_path": "files/32a6e01c8a75811ce51fc674560ff03d7768a6bec21e7426fa4ae2e06c0522e0.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "32a6e01c8a75811ce51fc674560ff03d7768a6bec21e7426fa4ae2e06c0522e0",
+      "content_hash": "d7b66089bd4b5c816e4fb6915d53baa5e6b12c10e73b45998a324b2b841310c6",
+      "path": "files/32a6e01c8a75811ce51fc674560ff03d7768a6bec21e7426fa4ae2e06c0522e0.pdf",
+      "archived_at": "2026-11-16T15:36:52+00:00"
+    }
+  ],
+  "word_count": 1499,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:52+00:00",
+  "last_checked_at": "2026-11-16T15:36:52+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-computer-use-model"
+  ],
+  "content_updated_at": "2026-11-16T15:36:52+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:52+00:00"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "eb6de3bfde6db9e8856d",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Building Production-Ready Probes For Gemini",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2601.11516",
+  "canonical_url": "https://arxiv.org/pdf/2601.11516",
+  "final_url": "https://arxiv.org/pdf/2601.11516v4",
+  "aliases": [
+    "https://arxiv.org/pdf/2601.11516",
+    "https://arxiv.org/pdf/2601.11516v4"
+  ],
+  "published_at": "2026-02-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/undated/eb6de3bfde6db9e8856d",
+  "content_hash": "4b53d2146a64f483fa6923346ba8dff3fe00561b3e6579034748e3de000734f0",
+  "file_hash": "c4a36db54c9d679a718a0e35b9cad09fa628d81f6174bb6e1d8c6b26a063d8bf",
+  "file_path": "files/c4a36db54c9d679a718a0e35b9cad09fa628d81f6174bb6e1d8c6b26a063d8bf.pdf",
+  "pages": 40,
+  "extraction_quality": {
+    "pages": 40,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c4a36db54c9d679a718a0e35b9cad09fa628d81f6174bb6e1d8c6b26a063d8bf",
+      "content_hash": "4b53d2146a64f483fa6923346ba8dff3fe00561b3e6579034748e3de000734f0",
+      "path": "files/c4a36db54c9d679a718a0e35b9cad09fa628d81f6174bb6e1d8c6b26a063d8bf.pdf",
+      "archived_at": "2026-11-16T15:36:26+00:00"
+    }
+  ],
+  "word_count": 18794,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:26+00:00",
+  "last_checked_at": "2026-11-16T15:36:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-3-5",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
+  ],
+  "content_updated_at": "2026-11-16T15:36:26+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:26+00:00"
+}

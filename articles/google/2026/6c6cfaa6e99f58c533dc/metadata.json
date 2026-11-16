@@ -1,0 +1,47 @@
+{
+  "id": "6c6cfaa6e99f58c533dc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/set-up-sharing-boundaries-for-google-Drive-with-unified-data-protection-rules.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Set up sharing boundaries for Google Drive with unified data protection rules",
+  "published_at": "2026-09-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-721868830376723955",
+  "aliases": [],
+  "feed_published_at": "2026-09-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/set-up-sharing-boundaries-for-google-Drive-with-unified-data-protection-rules.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-15",
+  "content_hash": "d6d63e01a0dd5d3bf5eb3b2290841d2fbe1a14349e3a1d2b208e64c14ad015d3",
+  "word_count": 327,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/set-up-sharing-boundaries-for-google-Drive-with-unified-data-protection-rules.html",
+  "last_checked_at": "2026-11-16T11:02:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When configuring data protection rules in the Admin console, admins should select Google Drive as the app and the “block sharing” option to use this functionality."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:42+00:00",
+  "content_updated_at": "2026-11-16T11:02:42+00:00",
+  "path": "articles/google/2026/6c6cfaa6e99f58c533dc",
+  "classification_input_hash": "622ed495344f49f4f716085cf3c21a3811da41676152e134323f317455585d96"
+}

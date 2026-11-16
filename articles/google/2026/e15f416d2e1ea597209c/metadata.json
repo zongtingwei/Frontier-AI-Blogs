@@ -1,0 +1,49 @@
+{
+  "id": "e15f416d2e1ea597209c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/how-gemini-plans-trips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:54+00:00",
+  "title": "How Gemini plans such detailed vacation itineraries for you",
+  "published_at": "2026-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-06",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/how-gemini-plans-trips",
+  "description": "Learn how Gemini provides personalized recommendations and creates custom travel itineraries when you ask it to plan a trip.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Armstrong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4f72a43de000ef1544d4f843e8f44085e087cc5014ff33cba035df9689701ce1",
+  "word_count": 691,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/how-gemini-plans-trips",
+  "last_checked_at": "2026-11-16T11:03:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Spark can also even use Chrome to navigate to your favorite airline’s site, search for flights, and start filling in your booking information",
+    "productivity": "Ask it to monitor your Gmail, and as items related to your trip (like booked tours, flights, and hotels) pop up, it works in the background — automatically building out a Google Doc with your travel itinerary."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:01+00:00",
+  "content_updated_at": "2026-11-16T11:03:01+00:00",
+  "path": "articles/google/2026/e15f416d2e1ea597209c",
+  "classification_input_hash": "fd7655c822af04cf0743fd5b59d83885ac4b72b6e2ddf25a815d48f97e215cf8"
+}

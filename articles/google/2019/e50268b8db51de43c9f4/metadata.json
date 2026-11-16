@@ -1,0 +1,47 @@
+{
+  "id": "e50268b8db51de43c9f4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/byteboard-interview-measures-for-essential-engineering-skills",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-07-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:10+00:00",
+  "title": "Step up your interviewing game with Byteboard",
+  "published_at": "2019-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-07-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/byteboard-interview-measures-for-essential-engineering-skills",
+  "description": "Candidates should be preparing for the job, not the interview. Byteboard saves companies time through a more equitable and effective interview.",
+  "author": {
+    "@type": "Person",
+    "name": "Sargun Kaur"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2c879db7e9a3e3e430af9ace09c6039448608715ef5eb4eb57e550189549a9a2",
+  "word_count": 716,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/byteboard-interview-measures-for-essential-engineering-skills",
+  "last_checked_at": "2026-11-16T11:12:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Byteboard offers an end-to-end service that includes developing, administering and evaluating the interviews"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:18+00:00",
+  "content_updated_at": "2026-11-16T11:12:18+00:00",
+  "path": "articles/google/2019/e50268b8db51de43c9f4",
+  "classification_input_hash": "5db4180d92e24e2cc6d663fc5274aab7f45371e53de2af0bbce41da20ea38ffc"
+}

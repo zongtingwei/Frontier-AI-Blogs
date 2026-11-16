@@ -1,0 +1,47 @@
+{
+  "id": "f469d51a4bc228fb48f0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/gmail-end-to-end-encryption-now-available-on-mobile-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Gmail end-to-end encryption now available on mobile devices",
+  "published_at": "2026-04-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7421627378350017854",
+  "aliases": [],
+  "feed_published_at": "2026-04-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/gmail-end-to-end-encryption-now-available-on-mobile-devices.html",
+  "language": "en",
+  "page_published_at": "2026-04-09",
+  "content_hash": "751c7cccebc511a1994a6daad049865d2db2b765bac657b3ca41b4e30d7de40a",
+  "word_count": 536,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/gmail-end-to-end-encryption-now-available-on-mobile-devices.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To add client-side encryption to any message, click the lock icon and select additional encryption, and compose your message and add attachments as normal."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/f469d51a4bc228fb48f0",
+  "classification_input_hash": "6e5a965a22212e8fa242a19f8c982a39f86cdbc6611bfc1130d3348bb96639a1"
+}

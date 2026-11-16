@@ -1,0 +1,47 @@
+{
+  "id": "72d921c60d64412511ac",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/04/gmail-density-now-makes-conversations.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Gmail &quot;Compact&quot; density now makes conversations more dense",
+  "published_at": "2012-04-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5745132756406629364",
+  "aliases": [],
+  "feed_published_at": "2012-04-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/04/gmail-density-now-makes-conversations.html",
+  "language": "en",
+  "page_published_at": "2012-04-17",
+  "content_hash": "2e8389af5f39417c2d87bf2ad110049d93e53fc165e86862852d69d2266c38bf",
+  "word_count": 73,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/04/gmail-density-now-makes-conversations.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail's \"Compact\" conversation view is now more dense, allowing more messages to be viewed in a web browser window."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/72d921c60d64412511ac",
+  "classification_input_hash": "b55997eafe6b86307a26557ff61e132038a1d15fee94db791dd38bf50c84055f"
+}

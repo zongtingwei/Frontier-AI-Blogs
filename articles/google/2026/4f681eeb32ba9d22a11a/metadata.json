@@ -1,0 +1,47 @@
+{
+  "id": "4f681eeb32ba9d22a11a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:33+00:00",
+  "title": "Meet the new Google Home Speaker, built for Gemini",
+  "published_at": "2026-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-18",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features",
+  "description": "Meet the Google Home Speaker for Gemini. Control smart home devices, manage routines, and get fast answers using natural language.",
+  "author": {
+    "@type": "Person",
+    "name": "Frank Chen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7860db940abb6693ac1d031b9cce115e043ec832468ee0fed060e7bc4ae2c32e",
+  "word_count": 1082,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/google-nest/google-home-speaker-gemini-features",
+  "last_checked_at": "2026-11-16T11:34:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini adapts to how you speak, making it easier and more intuitive to get the help you need."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:44+00:00",
+  "content_updated_at": "2026-11-16T11:34:44+00:00",
+  "path": "articles/google/2026/4f681eeb32ba9d22a11a",
+  "classification_input_hash": "32329ad1f8f194c21b124849db382b11718e7faae90b14e0c9b1358088ac20b6"
+}

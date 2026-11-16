@@ -1,0 +1,94 @@
+{
+  "id": "5da53fe42a4b2cf27ed9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/a-glimpse-of-the-next-generation-of-alphafold",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:22+00:00",
+  "title": "A glimpse of the next generation of AlphaFold",
+  "published_at": "2023-10-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/a-glimpse-of-the-next-generation-of-alphafold",
+  "description": "Progress update: Our latest AlphaFold model shows significantly improved accuracy and expands coverage beyond proteins to other biological molecules, including ligands.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://doi.org/10.1016/j.cell.2022.10.020",
+    "https://doi.org/10.1021/acs.jmedchem.1c01819",
+    "https://doi.org/10.1038/s41586-022-04952-2",
+    "https://doi.org/10.1126/science.adg9652",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+    "https://www.biorxiv.org/content/10.1101/2021.10.04.463034v2"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+      "label": "sharing an update"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2021.10.04.463034v2",
+      "label": "AlphaFold-Multimer"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41586-022-04952-2",
+      "label": "PORCN"
+    },
+    {
+      "url": "https://doi.org/10.1126/science.adg9652",
+      "label": "KRAS"
+    },
+    {
+      "url": "https://doi.org/10.1021/acs.jmedchem.1c01819",
+      "label": "PI5P4Kγ"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cell.2022.10.020",
+      "label": "CRISPR family"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+      "label": "available in our progress update"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+      "label": "Read our progress update"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "14191330e45c9adc9a1c5d598d91ad33500311c5f1a3cada43d1da999dd59b2c",
+  "word_count": 905,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/a-glimpse-of-the-next-generation-of-alphafold",
+  "last_checked_at": "2026-11-16T11:06:27+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Isomorphic Labs is applying this next generation AlphaFold model to therapeutic drug design, helping to rapidly and accurately characterize many types of macromolecular structures important for treating disease.",
+    "life-sciences": "It unlocks new understanding and significantly improves accuracy in multiple key biomolecule classes, including ligands (small molecules), proteins, nucleic acids (DNA and RNA), and those containing post-translational modifications (PTMs)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:27+00:00",
+  "content_updated_at": "2026-11-16T11:06:27+00:00",
+  "path": "articles/google/2023/5da53fe42a4b2cf27ed9",
+  "classification_input_hash": "9df7aa656e002f1440a816d6f82a04dce612618cc8170434498d9139ab2e862e"
+}

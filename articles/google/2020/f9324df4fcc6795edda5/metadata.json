@@ -1,0 +1,50 @@
+{
+  "id": "f9324df4fcc6795edda5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/partnering-nsf-human-ai-collaboration",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:42+00:00",
+  "title": "Partnering with NSF on human-AI collaboration",
+  "published_at": "2020-09-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/partnering-nsf-human-ai-collaboration",
+  "description": "Today, in partnership with the U.S. National Science Foundation (NSF), we are announcing a National AI Research Institute for Human-AI Interaction and Collaboration. Google will provide $5 million in funding to support the Institute. We will also offer AI expertise, research collaborations, and Cloud support for Institute researchers and educators as they advance knowledge and progress in the field of AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Charina Chou"
+  },
+  "resources": [
+    "https://github.com/PAIR-code/lit"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/PAIR-code/lit",
+      "label": "Language Interpretability Tool"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "90df036427cb14e697f58dd7423a4529d5794abffe5c3cf510559861c2a4f347",
+  "word_count": 437,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/partnering-nsf-human-ai-collaboration",
+  "last_checked_at": "2026-11-16T11:06:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:49+00:00",
+  "content_updated_at": "2026-11-16T11:06:49+00:00",
+  "path": "articles/google/2020/f9324df4fcc6795edda5",
+  "classification_input_hash": "524dd5a7fe99dbfbebe9c87aff3c8c5be5f7c21335be2cad62772533f3cc78bf"
+}

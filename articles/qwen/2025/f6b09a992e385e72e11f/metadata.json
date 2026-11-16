@@ -8,7 +8,8 @@
   "title": "Qwen3-TTS Steps Up: Voice Cloning and Voice Design!",
   "published_at": "2025-12-23",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2025-12-23",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:11+00:00",
   "content_updated_at": "2026-11-16T08:39:11+00:00",
   "path": "articles/qwen/2025/f6b09a992e385e72e11f",
-  "classification_input_hash": "183f88777f57275d8dda8b8505b96becb9fa968ddc5c3d3c3c60ab25f04daae7"
+  "classification_input_hash": "183f88777f57275d8dda8b8505b96becb9fa968ddc5c3d3c3c60ab25f04daae7",
+  "aliases": [],
+  "source_identity": "qwen:qwen3-tts-vc-voicedesign",
+  "source_language": "en-US"
 }

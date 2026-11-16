@@ -1,0 +1,47 @@
+{
+  "id": "146f59b43fbda536566f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/04/google-apps-directory-sync-to-sync.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Google Apps Directory Sync to sync Google Apps user accounts with your LDAP system",
+  "published_at": "2009-04-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1201488859687024649",
+  "aliases": [],
+  "feed_published_at": "2009-04-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/04/google-apps-directory-sync-to-sync.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-04-30",
+  "content_hash": "895457593ebfd8a20cd4645aac7a817bef73cad2a3f2f4e2146d4b36fa3b2af5",
+  "word_count": 116,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/04/google-apps-directory-sync-to-sync.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can automatically provision users and groups in Google Apps based on the user data in your LDAP system"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/146f59b43fbda536566f",
+  "classification_input_hash": "07e399200e1eec5bd6fc9982d966f6b3acc50a076eccbb3182fa4065fca7058b"
+}

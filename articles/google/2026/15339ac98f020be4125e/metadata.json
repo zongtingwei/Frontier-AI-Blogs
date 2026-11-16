@@ -1,0 +1,49 @@
+{
+  "id": "15339ac98f020be4125e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-docsmcp-agent-skills",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:24+00:00",
+  "title": "Improve coding agents’ performance with Gemini API Docs MCP and Agent Skills.",
+  "published_at": "2026-04-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-31",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-docsmcp-agent-skills",
+  "description": "Agents can generate outdated Gemini API code because their training data has a cutoff date. We built two complementary tools to fix this.The Gemini API Docs MCP (https:/…",
+  "author": {
+    "@type": "Person",
+    "name": "Trey Nguyen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "217311fb03880a15e1290aae62f3e89d1be3af3d2ecd73003b9407f64e569434",
+  "word_count": 154,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-docsmcp-agent-skills",
+  "last_checked_at": "2026-11-16T11:05:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our evals show that combining MCP and Skills leads to a 96.3% pass rate on our eval set, with 63% fewer tokens per correct answer compared to vanilla prompting.",
+    "productivity": "This ensures that your coding agent has access to the most up-to-date APIs and code and builds with the most optimal configuration settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:31+00:00",
+  "content_updated_at": "2026-11-16T11:05:31+00:00",
+  "path": "articles/google/2026/15339ac98f020be4125e",
+  "classification_input_hash": "d36293933d019c5b6d7f56894ed396f97b36a90e096d0de8a36bb6da2df58845"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "9bce4c1faee377565410",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/open-beta-data-classification-labels-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Data classifications labels for Gmail are now available in open beta",
+  "published_at": "2024-11-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1982086384496965938",
+  "aliases": [],
+  "feed_published_at": "2024-11-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/open-beta-data-classification-labels-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-01",
+  "content_hash": "cb141f4d95c0475e64758fdabcad951ec2ecc978e09ad98d059b1c096f2898bc",
+  "word_count": 939,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/open-beta-data-classification-labels-gmail.html",
+  "last_checked_at": "2026-11-16T11:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Data protection rules with classification label as a condition, to apply actions to a message based on its classification."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:02+00:00",
+  "content_updated_at": "2026-11-16T11:10:02+00:00",
+  "path": "articles/google/2024/9bce4c1faee377565410",
+  "classification_input_hash": "9a28f749c10b150c0f61afc0030950097205019940e109edcc8311be6a9cdecf"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1e9c5bb99825708891ff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/project-elevate-black-voices-google-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-09-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:30+00:00",
+  "title": "A partnership with Howard University to improve speech technology for Black voices",
+  "published_at": "2023-09-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-09-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/project-elevate-black-voices-google-research",
+  "description": "A partnership between Howard University and Google to build a high-quality African-American English speech dataset.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Courtney Heldreth"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ce14fbf3d77c95f5611949181613c20cd47de6e975e873d7694a08cd081f2013",
+  "word_count": 943,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/project-elevate-black-voices-google-research",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/1e9c5bb99825708891ff",
+  "classification_input_hash": "d865edf23c70c791abb0c64b43be6f6099c6dbfe7daf80848338f7bf394ff42e"
+}

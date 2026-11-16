@@ -1,0 +1,47 @@
+{
+  "id": "711dc895b151f6d3a45f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/mental-health-month-2022",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-05-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:02+00:00",
+  "title": "Mental health resources you can count on",
+  "published_at": "2022-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-05-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/mental-health-month-2022",
+  "description": "In recognition of Mental Health Awareness Month in the U.S., here are tools that offer support when you need it most.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Megan Jones Bell"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "32534a5451c41ef667cd02a7b655d1336c2907f70d98f838e1b167ee72c9125a",
+  "word_count": 945,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/mental-health-month-2022",
+  "last_checked_at": "2026-11-16T11:11:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "These self-assessments, frequently used by medical professionals, are meant to help people understand how their self-reported symptoms might map to known mental health conditions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:09+00:00",
+  "content_updated_at": "2026-11-16T11:11:09+00:00",
+  "path": "articles/google/2022/711dc895b151f6d3a45f",
+  "classification_input_hash": "1204ff04fd8e6eeb739df38c409d8c6eed364c0bf3857ad21abec23d163bf67a"
+}

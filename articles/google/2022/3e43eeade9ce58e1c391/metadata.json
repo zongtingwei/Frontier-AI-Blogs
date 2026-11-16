@@ -1,0 +1,51 @@
+{
+  "id": "3e43eeade9ce58e1c391",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Goal Misgeneralization: Why Correct Specifications Aren’t Enough For Correct Goals",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2210.01790",
+  "canonical_url": "https://arxiv.org/pdf/2210.01790",
+  "final_url": "https://arxiv.org/pdf/2210.01790",
+  "aliases": [
+    "https://arxiv.org/pdf/2210.01790"
+  ],
+  "published_at": "2022-11-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/3e43eeade9ce58e1c391",
+  "content_hash": "e4d91e90bc8556a3acb2fdc28a63c7d497232d3fb8fcdbcbead427ee19f5cf6d",
+  "file_hash": "79a201d17035baeb0846911efd1182a3a1ed542f920694c20d07b5f4e206b484",
+  "file_path": "files/79a201d17035baeb0846911efd1182a3a1ed542f920694c20d07b5f4e206b484.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "79a201d17035baeb0846911efd1182a3a1ed542f920694c20d07b5f4e206b484",
+      "content_hash": "e4d91e90bc8556a3acb2fdc28a63c7d497232d3fb8fcdbcbead427ee19f5cf6d",
+      "path": "files/79a201d17035baeb0846911efd1182a3a1ed542f920694c20d07b5f4e206b484.pdf",
+      "archived_at": "2026-11-16T15:31:06+00:00"
+    }
+  ],
+  "word_count": 12924,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:06+00:00",
+  "last_checked_at": "2026-11-16T15:31:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards"
+  ],
+  "content_updated_at": "2026-11-16T15:31:06+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:06+00:00"
+}

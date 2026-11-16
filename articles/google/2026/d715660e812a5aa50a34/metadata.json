@@ -1,0 +1,47 @@
+{
+  "id": "d715660e812a5aa50a34",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-kaggle-community-hackathons",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:37+00:00",
+  "title": "Now anyone can host a global AI challenge",
+  "published_at": "2026-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-kaggle-community-hackathons",
+  "description": "Kaggle Community Hackathons enable people to to create their own hackathons with prizes up to $10,000.",
+  "author": {
+    "@type": "Person",
+    "name": "Jessica Lee"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0d7e36c734d05c5e8b3b6a5b83dcc3c83909598b9d4c2105637933b33ca54983",
+  "word_count": 492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-kaggle-community-hackathons",
+  "last_checked_at": "2026-11-16T11:05:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hosts gain access to all the necessary tools for running a successful event, including:\n\n- Integrated tools for data hosting, interactive notebooks and discussion forums."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:44+00:00",
+  "content_updated_at": "2026-11-16T11:05:44+00:00",
+  "path": "articles/google/2026/d715660e812a5aa50a34",
+  "classification_input_hash": "46283bedba43e61a24d27727f8bce9b1c5aeb12c6823a11ca06d264fab1ae258"
+}

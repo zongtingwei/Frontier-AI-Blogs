@@ -1,0 +1,49 @@
+{
+  "id": "268e6f2a79ee0b9bb7d8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:50+00:00",
+  "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+  "published_at": "2026-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber",
+  "description": "We’re introducing new Gemini models, including Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e0133b054399464b35d2e3ea10b69d9e5a988bd518dc2f7d469d21aa58e901f8",
+  "word_count": 1874,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber",
+  "last_checked_at": "2026-11-16T11:18:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our Flash series of models is built to meet the sweet spot of efficiency and quality to enable scaling agentic workflows",
+    "productivity": "Customers like Hebbia and Harvey have found it particularly capable at multimodal tasks like document parsing, chart and data analysis, and report drafting"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:01+00:00",
+  "content_updated_at": "2026-11-16T11:18:01+00:00",
+  "path": "articles/google/2026/268e6f2a79ee0b9bb7d8",
+  "classification_input_hash": "137cb86ced98c230c5f9f670f2e3eb0a89ae13084e50eeeee8315b07ec6331dc"
+}

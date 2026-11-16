@@ -1,0 +1,47 @@
+{
+  "id": "9890625236c4e5512a38",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/enable-guardians-to-preview-assigned-classwork-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Enable guardians to preview assigned classwork within Google Classroom",
+  "published_at": "2024-07-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6852039793223345436",
+  "aliases": [],
+  "feed_published_at": "2024-07-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/enable-guardians-to-preview-assigned-classwork-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-19",
+  "content_hash": "1844941d1732cc112d303f7ae0b2e77aabb5bdafe39a898f8437e1e593da1133",
+  "word_count": 371,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/enable-guardians-to-preview-assigned-classwork-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "guardian email summaries will now include links that let guardians preview their student's Classwork pages, including assigned work and attachments provided by the teacher."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/9890625236c4e5512a38",
+  "classification_input_hash": "1b4f644b11a4889ac577edcf8764b636937dc5b17275f121947e18284e8979c3"
+}

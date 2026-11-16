@@ -1,0 +1,43 @@
+{
+  "id": "11c34ee1bd9a244e983a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/moon-shot-space-story-about-life-on",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-08-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:00+00:00",
+  "title": "Moon Shot: A space story about life on Earth",
+  "published_at": "2016-03-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-08-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/moon-shot-space-story-about-life-on",
+  "description": "Right now, 16 private teams from around the world are in a race to the moon.",
+  "author": {
+    "@type": "Person",
+    "name": "Yasemin Denari Southworth"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eb2077c41e4bffcdd74634e8ad2a92552a936c2d51bedda587fad5954966482e",
+  "word_count": 288,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/moon-shot-space-story-about-life-on",
+  "last_checked_at": "2026-11-16T11:13:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:07+00:00",
+  "content_updated_at": "2026-11-16T11:13:07+00:00",
+  "path": "articles/google/2016/11c34ee1bd9a244e983a",
+  "classification_input_hash": "40c6d24b5c4f88ccdc23f4c1898019b6ba50c6640035e34c6b09f42d26c457b6"
+}

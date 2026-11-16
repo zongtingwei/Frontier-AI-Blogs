@@ -1,0 +1,50 @@
+{
+  "id": "94d9e645be14728279fa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/online-safety-resources",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-10-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:52+00:00",
+  "title": "Helping high-risk users stay safe online",
+  "published_at": "2022-10-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-10-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/online-safety-resources",
+  "description": "To help anyone at risk, we’re making our strongest security protections easily accessible.",
+  "author": {
+    "@type": "Person",
+    "name": "David Graff"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/USA_-_The_New_Security_Reality_1.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/USA_-_The_New_Security_Reality_1.pdf",
+      "label": "significant increase"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c27ae7d1fb20a3a52a0f9fa57815af6b0d3ccae6ba61b73c5ef0a5d6b87630bd",
+  "word_count": 662,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/online-safety-resources",
+  "last_checked_at": "2026-11-16T11:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:59+00:00",
+  "content_updated_at": "2026-11-16T11:10:59+00:00",
+  "path": "articles/google/2022/94d9e645be14728279fa",
+  "classification_input_hash": "19a4fb8be8f983e48d84ae97de8c05c2cdd650fc4131c039ce446f152edebf7c"
+}

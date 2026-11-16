@@ -1,0 +1,52 @@
+{
+  "id": "9cd355fb6d311b7ebb7d",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini Robotics-ER 2 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-robotics-er-2",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-ER-2-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-ER-2-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-robotics-er-2",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-ER-2-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 30 July 2026",
+  "date_source": null,
+  "path": "articles/google/undated/9cd355fb6d311b7ebb7d",
+  "content_hash": "3ee616ba315e30b16b4e5fe680b3afaa5c272ac161d2bf28bbbf24cb073dde05",
+  "file_hash": "ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b",
+  "file_path": "files/ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b",
+      "content_hash": "3ee616ba315e30b16b4e5fe680b3afaa5c272ac161d2bf28bbbf24cb073dde05",
+      "path": "files/ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b.pdf",
+      "archived_at": "2026-11-16T15:20:47+00:00"
+    }
+  ],
+  "word_count": 689,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:47+00:00",
+  "last_checked_at": "2026-11-16T15:20:47+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:47+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:47+00:00"
+}

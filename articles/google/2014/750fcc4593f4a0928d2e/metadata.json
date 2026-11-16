@@ -1,0 +1,47 @@
+{
+  "id": "750fcc4593f4a0928d2e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/05/access-hangout-video-calls-from.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Access Hangout video calls from Microsoft Outlook® ",
+  "published_at": "2014-05-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5179887955336980073",
+  "aliases": [],
+  "feed_published_at": "2014-05-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/05/access-hangout-video-calls-from.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-05-19",
+  "content_hash": "5f4c6de2f7a31ef34dd10186fc6c5b45d73df2bcdd5d06236b06383297f0dea2",
+  "word_count": 71,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/05/access-hangout-video-calls-from.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now add, manage and join Hangout video calls with just a click"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/750fcc4593f4a0928d2e",
+  "classification_input_hash": "9cc31f0ea335dec351f79aba9e37fbdcbc0343eb2db328ea7899a8a70d704fbe"
+}

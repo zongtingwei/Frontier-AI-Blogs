@@ -1,0 +1,47 @@
+{
+  "id": "c465afed73b9cdd7ed13",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/06/updated-active-user-metrics.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Making active user metrics more detailed in the Admin console",
+  "published_at": "2019-06-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4141075725975496490",
+  "aliases": [],
+  "feed_published_at": "2019-06-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/06/updated-active-user-metrics.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-06-05",
+  "content_hash": "bc0aa02750661a6edfe3946eeb40421cf53c54da60a0402f6baadbf364105ae7",
+  "word_count": 272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/06/updated-active-user-metrics.html",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This will help you better analyze app usage in your domain and assess your organization's needs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/c465afed73b9cdd7ed13",
+  "classification_input_hash": "6e911a22333b7bbe6fa68cf561e6950e10c56001715309fe41e2e82180cb46d2"
+}

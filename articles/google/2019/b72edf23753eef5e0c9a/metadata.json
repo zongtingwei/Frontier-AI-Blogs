@@ -1,0 +1,43 @@
+{
+  "id": "b72edf23753eef5e0c9a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/the-cloud-demystified-how-it-works-and-why-it-matters",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-04-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:33+00:00",
+  "title": "The cloud demystified: How it works and why it matters",
+  "published_at": "2019-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-04-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/the-cloud-demystified-how-it-works-and-why-it-matters",
+  "description": "What is cloud computing, and how does it work? Get the basics here on cloud 101.",
+  "author": {
+    "@type": "Person",
+    "name": "Greg Wilson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9ad0b831a9538bd3ee9bead3dfcc201e3bf5a54d76d69a33453316f8c475912f",
+  "word_count": 883,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/the-cloud-demystified-how-it-works-and-why-it-matters",
+  "last_checked_at": "2026-11-16T11:20:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:44+00:00",
+  "content_updated_at": "2026-11-16T11:20:44+00:00",
+  "path": "articles/google/2019/b72edf23753eef5e0c9a",
+  "classification_input_hash": "113fd801be53e36418321ea002ccd11077afc969eefded4b9013c39cfadf459c"
+}

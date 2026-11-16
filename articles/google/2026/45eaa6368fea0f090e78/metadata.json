@@ -1,0 +1,49 @@
+{
+  "id": "45eaa6368fea0f090e78",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:52+00:00",
+  "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+  "published_at": "2026-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite",
+  "description": "Scale your ideas with Nano Banana 2 Lite, our fastest, most cost-efficient Gemini Image model, and Gemini Omni Flash for high-quality video and conversational editing.",
+  "author": {
+    "@type": "Person",
+    "name": "Alisa Fortin"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "48c00cd656dd4085cfe6d81261132487b106450e0abd830ebc58025a61f0b77b",
+  "word_count": 1918,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite",
+  "last_checked_at": "2026-11-16T11:18:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the model where Gemini’s multimodal reasoning meets video generation and editing",
+    "productivity": "designed for rapid ideation and high-velocity developer pipelines where speed and cost are the primary constraints"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:03+00:00",
+  "content_updated_at": "2026-11-16T11:18:03+00:00",
+  "path": "articles/google/2026/45eaa6368fea0f090e78",
+  "classification_input_hash": "46aad67447743ae8bc3389e463a8b9bb2167fb62810fd592f3826c150e1150bc"
+}

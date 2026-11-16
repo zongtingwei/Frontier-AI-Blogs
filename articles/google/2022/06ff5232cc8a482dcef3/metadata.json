@@ -1,0 +1,47 @@
+{
+  "id": "06ff5232cc8a482dcef3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/project-starline-expands-testing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:09+00:00",
+  "title": "Project Starline expands testing through an early access program",
+  "published_at": "2022-10-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/project-starline-expands-testing",
+  "description": "Project Starline's early access program allows partners to test Starline and explore how it can help them navigate the future of work.",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew Nartker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "993efd5891af835e5b79db5e60f18402297dc6e8a39a772643ca1ccf60686d8d",
+  "word_count": 592,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/project-starline-expands-testing",
+  "last_checked_at": "2026-11-16T11:06:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "employees using the technology every day for meetings, employee onboarding and building rapport between colleagues."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:16+00:00",
+  "content_updated_at": "2026-11-16T11:06:16+00:00",
+  "path": "articles/google/2022/06ff5232cc8a482dcef3",
+  "classification_input_hash": "17457f6f5f7dd7cada7821b804e5585d3173fd493db6706be95217c477132ade"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2a0e95bba51075d446ed",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:29+00:00",
+  "title": "Scaling up learning across many different robot types",
+  "published_at": "2023-10-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types",
+  "description": "Robots are great specialists, but poor generalists. Typically, you have to train a model for each task, robot, and environment. Changing a single variable often requires starting from scratch. But wh…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Quan Vuong"
+    },
+    {
+      "@type": "Person",
+      "name": "Pannag Sanketi"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2310.08864",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.08864",
+      "label": "new set of resources for general-purpose robotics learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.08864",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "eeb7274770e8913372a97eebe578bdb9b765ec573c6c8f41c7ed218e2763b2e0",
+  "word_count": 1639,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types",
+  "last_checked_at": "2026-11-16T11:04:36+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our vision-language-action (VLA) model that learns from both web and robotics data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:36+00:00",
+  "content_updated_at": "2026-11-16T11:04:36+00:00",
+  "path": "articles/google/2023/2a0e95bba51075d446ed",
+  "classification_input_hash": "68574805dc339a6dd5564d33e1fe301ebfda8e9f660fbc31ef5dc7205ff80a97"
+}

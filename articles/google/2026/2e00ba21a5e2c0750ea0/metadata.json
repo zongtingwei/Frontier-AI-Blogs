@@ -1,0 +1,51 @@
+{
+  "id": "2e00ba21a5e2c0750ea0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-ai-heart-health-australia",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:14+00:00",
+  "title": "How AI is helping improve heart health in rural Australia",
+  "published_at": "2026-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-heart-health-australia",
+  "description": "A new Google AI initiative aims to improve heart health outcomes for people living in remote Australian communities.",
+  "author": {
+    "@type": "Person",
+    "name": "John Gillman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3d4bee40e74cd1a78734b4d9d1207a4acb9856cbfe88d5b0173f2fa3d85dc044",
+  "word_count": 480,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-heart-health-australia",
+  "last_checked_at": "2026-11-16T11:06:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "By analyzing diverse, de-identified and aggregated datasets — ranging from clinical records to geographic factors — the model uncovers hidden patterns at a community level while safeguarding individual privacy.",
+    "productivity": "SISU Health will also use PHAI to analyze trends across its unique dataset of de-identified and consented records.",
+    "life-sciences": "This allows health organizations to move beyond a \"one-size-fits-all\" approach, tailoring interventions to the specific needs of a postcode or town."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:20+00:00",
+  "content_updated_at": "2026-11-16T11:06:20+00:00",
+  "path": "articles/google/2026/2e00ba21a5e2c0750ea0",
+  "classification_input_hash": "09e0a4c0b736bb9aededf4b6710a695be6533eaf5a18a81f4948242a215da118"
+}

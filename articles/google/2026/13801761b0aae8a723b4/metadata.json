@@ -1,0 +1,47 @@
+{
+  "id": "13801761b0aae8a723b4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/record-screencasts-audio-video-classroom.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Record audio, video, and screencasts directly in Google Classroom",
+  "published_at": "2026-01-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8015714511070396628",
+  "aliases": [],
+  "feed_published_at": "2026-01-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/record-screencasts-audio-video-classroom.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-29",
+  "content_hash": "7985ad4e854bcc8a4e6d1fa9755767e99d8c83ebd5226553277923cc181358b0",
+  "word_count": 418,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/record-screencasts-audio-video-classroom.html",
+  "last_checked_at": "2026-11-16T11:06:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update integrates audio, video, and screencast recording directly into Classroom workflows."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:33+00:00",
+  "content_updated_at": "2026-11-16T11:06:33+00:00",
+  "path": "articles/google/2026/13801761b0aae8a723b4",
+  "classification_input_hash": "0fa310163de9870a4b72e636334289e2795c47735aa0dbb967478eba1ffdf99a"
+}

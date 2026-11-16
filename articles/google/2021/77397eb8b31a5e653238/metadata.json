@@ -1,0 +1,47 @@
+{
+  "id": "77397eb8b31a5e653238",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/how-user-research-helped-create-unemployment-assistance-tools",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:18+00:00",
+  "title": "How user research helped create unemployment assistance tools",
+  "published_at": "2021-10-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/how-user-research-helped-create-unemployment-assistance-tools",
+  "description": "Behind the scenes of how Google’s User Experience Research team helped build new unemployment and job tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ad441089c3c4610502997f7ecce3128085828617ca3200934c31cdfa89cc62d8",
+  "word_count": 693,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/how-user-research-helped-create-unemployment-assistance-tools",
+  "last_checked_at": "2026-11-16T11:11:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Then, they used Google Meet for in-depth, one-on-one interviews."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:25+00:00",
+  "content_updated_at": "2026-11-16T11:11:25+00:00",
+  "path": "articles/google/2021/77397eb8b31a5e653238",
+  "classification_input_hash": "8df987df32c8c424959ce1339c96a3a3abd44773067e189c556b44749f460c84"
+}

@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:08+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Organize and communicate complex information with numbered and nested lists in Google Chat",
   "published_at": "2026-11-11",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T07:13:31+00:00",
   "content_updated_at": "2026-11-16T07:13:31+00:00",
   "path": "articles/google/2026/306142d7c7a272a23dae",
-  "classification_input_hash": "2b75780dba4bd87e47d1df4b114a13c66f61ea1d6f5b6245888d08fb811f9fc8"
+  "classification_input_hash": "2b75780dba4bd87e47d1df4b114a13c66f61ea1d6f5b6245888d08fb811f9fc8",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6140253877030161377",
+  "source_language": "en"
 }

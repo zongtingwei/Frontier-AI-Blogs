@@ -1,0 +1,47 @@
+{
+  "id": "59809d2d2656567122d8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/05/client-side-encryption-copy.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Copy your client-side encrypted Google Docs, Sheets, and Slides files",
+  "published_at": "2022-05-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8666506085332885350",
+  "aliases": [],
+  "feed_published_at": "2022-05-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/05/client-side-encryption-copy.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-05-26",
+  "content_hash": "f002864db380c0b82e450117cd046e9c7f5c0442dcfaab451b5cfbd2e63f414e",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/05/client-side-encryption-copy.html",
+  "last_checked_at": "2026-11-16T11:11:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature makes it easier to leverage existing content as a baseline for new encrypted Docs, Sheets, or Slides."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:01+00:00",
+  "content_updated_at": "2026-11-16T11:11:01+00:00",
+  "path": "articles/google/2022/59809d2d2656567122d8",
+  "classification_input_hash": "d85220ac89dfd440a24edd38ced39006dbb1d5318981fea17151f180fe1e0116"
+}

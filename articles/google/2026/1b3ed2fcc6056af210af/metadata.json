@@ -1,0 +1,84 @@
+{
+  "id": "1b3ed2fcc6056af210af",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:59+00:00",
+  "title": "Gemma 4 QAT models: Optimizing model compression for mobile and laptop efficiency",
+  "published_at": "2026-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4",
+  "description": "We’re releasing Gemma 4 quantization-aware training checkpoints, reducing memory requirements and improving on-device performance.",
+  "author": {
+    "@type": "Person",
+    "name": "Olivier Lacombe"
+  },
+  "resources": [
+    "https://huggingface.co/collections/google/gemma-4-qat-mobile",
+    "https://huggingface.co/collections/google/gemma-4-qat-q4-0",
+    "https://huggingface.co/collections/litert-community/gemma-family",
+    "https://huggingface.co/collections/mlx-community/gemma-4-qat",
+    "https://huggingface.co/collections/onnx-community/gemma-4-onnx"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/google/gemma-4-qat-q4-0",
+      "label": "Q4_0"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/gemma-4-qat-mobile",
+      "label": "mobile"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/gemma-4-qat-q4-0",
+      "label": "llama.cpp"
+    },
+    {
+      "url": "https://huggingface.co/collections/litert-community/gemma-family",
+      "label": "LiteRT-LM"
+    },
+    {
+      "url": "https://huggingface.co/collections/onnx-community/gemma-4-onnx",
+      "label": "Transformers.js"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/gemma-4-qat-q4-0",
+      "label": "vLLM"
+    },
+    {
+      "url": "https://huggingface.co/collections/mlx-community/gemma-4-qat",
+      "label": "MLX"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "bd50a5d2f94ca4db6d01eec5ba381e824b78e87cb8c290e1bdb5a598e544ed70",
+  "word_count": 737,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4",
+  "last_checked_at": "2026-11-16T11:05:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Instead of simply quantizing the model after training, QAT integrates the quantization process directly into training.",
+    "productivity": "GGUF formats are ready for use with llama.cpp, and compressed tensors are provided for vLLM."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:04+00:00",
+  "content_updated_at": "2026-11-16T11:05:04+00:00",
+  "path": "articles/google/2026/1b3ed2fcc6056af210af",
+  "classification_input_hash": "4e093d787e4a2b172f3649b9b6d423e8be4fbdcaab764af8068c06aee609f45e"
+}

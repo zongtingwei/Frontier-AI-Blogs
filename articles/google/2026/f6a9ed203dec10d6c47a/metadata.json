@@ -1,0 +1,49 @@
+{
+  "id": "f6a9ed203dec10d6c47a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/new-back-to-school-features-and-learning-tools-available-in-Gemini-Notebook.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "New back-to-school features and learning tools available in Gemini Notebook",
+  "published_at": "2026-09-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5725302423625793835",
+  "aliases": [],
+  "feed_published_at": "2026-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/new-back-to-school-features-and-learning-tools-available-in-Gemini-Notebook.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-18",
+  "content_hash": "336218710a051580e322f4c1fc342294b07d1d75caf2727497369095fef1a83b",
+  "word_count": 408,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/new-back-to-school-features-and-learning-tools-available-in-Gemini-Notebook.html",
+  "last_checked_at": "2026-11-16T11:02:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Because every response is grounded in their sources, users can get step-by-step guidance, ask questions, and interrupt at any time just by speaking.",
+    "productivity": "Users can chat with their notebook about their performance on the most recently completed quiz and flashcard set to help determine where to focus their attention next."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:38+00:00",
+  "content_updated_at": "2026-11-16T11:02:38+00:00",
+  "path": "articles/google/2026/f6a9ed203dec10d6c47a",
+  "classification_input_hash": "028b8245af04150f2a4e4d877a55777af3a8ae49e8dab49095bde39fd2fa0229"
+}

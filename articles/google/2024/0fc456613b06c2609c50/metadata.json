@@ -1,0 +1,65 @@
+{
+  "id": "0fc456613b06c2609c50",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
+  ],
+  "last_attempt_at": "2026-11-16T11:06:09+00:00",
+  "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
+  "published_at": "2024-02-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
+  "description": "We’re expanding Gemini Pro in Bard to all supported languages and bringing text-to-image generation into Bard.",
+  "author": {
+    "@type": "Person",
+    "name": "Jack Krawczyk"
+  },
+  "resources": [
+    "https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard",
+      "label": "recently shared"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0affd78ec2179eacbed3e46f586e36af4d985692f0de6b569497bf406e97e41b",
+  "word_count": 744,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
+  "last_checked_at": "2026-11-16T11:06:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our technical guardrails and investments in the safety of training data seek to limit violent, offensive or sexually explicit content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:16+00:00",
+  "content_updated_at": "2026-11-16T11:06:16+00:00",
+  "path": "articles/google/2024/0fc456613b06c2609c50",
+  "classification_input_hash": "6f33fec2ab84dd37a2f0d447ef2aceb3c8de8cead9abed8e66ced00d8c473b32",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation",
+      "language": "zh-tw",
+      "content_hash": "822ac0eb5540176546412bc4f17229ad958a6338949d466135fcd53597c70c66",
+      "file": "original.zh-c015aa0799c72fc8b8f4.md"
+    }
+  ]
+}

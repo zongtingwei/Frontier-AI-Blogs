@@ -1,0 +1,47 @@
+{
+  "id": "2edb56a6912f8d9d3b09",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/split-table-cells-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Split table cells in Google Docs to better organize information ",
+  "published_at": "2022-10-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7807828870667851559",
+  "aliases": [],
+  "feed_published_at": "2022-10-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/split-table-cells-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-18",
+  "content_hash": "04bfe7f6759ddb0c7a44102667ac077d35b0c8ebea5804527bf44cbe4b88c37c",
+  "word_count": 181,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/split-table-cells-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now split table cells into a desired number of rows and columns in Google Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:51+00:00",
+  "content_updated_at": "2026-11-16T11:10:51+00:00",
+  "path": "articles/google/2022/2edb56a6912f8d9d3b09",
+  "classification_input_hash": "14f2c20272583ff2da7c93798201b6386474a2d8ad34490679e4a3acc592d020"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "a091942095153d837a08",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Introducing Qwen",
+  "published_at": "2024-01-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-07-16",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen",
+  "description": "4 months after our first release of Qwen-7B, which is the starting point of our opensource journey of large language models (LLM), we now provide an introduction to the Qwen series to give you a whole picture of our work as well as our objectives. Below are important links to our opensource projects and community.\nPAPER GITHUB HUGGING FACE MODELSCOPE DISCORD\nAdditionally, we have WeChat groups for chatting and we invite you to join the groups through the provided link in our GitHub readme.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2309.16609",
+    "https://github.com/QwenLM/Qwen",
+    "https://huggingface.co/Qwen"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2309.16609",
+      "label": "PAPER"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "75fb87db60d29c04e30b2f8d2ab28694f08e7868d9389ea9f8350731ff955ee3",
+  "word_count": 1199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen",
+  "last_checked_at": "2026-11-16T11:13:45+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-6e31\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The general procedure of building an assistant model includes pretraining and post-training, where the latter mostly consists of SFT and RLHF."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:45+00:00",
+  "content_updated_at": "2026-11-16T11:13:45+00:00",
+  "path": "articles/qwen/2024/a091942095153d837a08",
+  "classification_input_hash": "f7720da71d73bd8f70a4c34832ca6c982787e9c5c56d1a309c0c0b897a83b8fa"
+}

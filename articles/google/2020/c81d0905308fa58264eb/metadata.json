@@ -1,0 +1,43 @@
+{
+  "id": "c81d0905308fa58264eb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/decrypted-how-heather-adkins-thinks-about-security",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:17+00:00",
+  "title": "Decrypted: How Heather Adkins thinks about security",
+  "published_at": "2020-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/decrypted-how-heather-adkins-thinks-about-security",
+  "description": "Google's director of information security discusses her career, how COVID-19 is changing her teams’ work, and medieval history.",
+  "author": {
+    "@type": "Person",
+    "name": "Aaron Stein"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1e2650f79283472c35883e0e40d1fc88b5c929baab4be4b9d46d82f3206c1447",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/decrypted-how-heather-adkins-thinks-about-security",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2020/c81d0905308fa58264eb",
+  "classification_input_hash": "a18a38c9a3ad9f7b73c26653d0caaad532afcbd58a2b1e42cdafa30a6fcf019e"
+}

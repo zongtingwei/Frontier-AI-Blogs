@@ -1,0 +1,51 @@
+{
+  "id": "5f284df82c4d26d0c688",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Sociotechnical Safety Evaluation of Generative AI Systems",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2310.11986",
+  "canonical_url": "https://arxiv.org/pdf/2310.11986",
+  "final_url": "https://arxiv.org/pdf/2310.11986",
+  "aliases": [
+    "https://arxiv.org/pdf/2310.11986"
+  ],
+  "published_at": "2023-10-31",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/5f284df82c4d26d0c688",
+  "content_hash": "8397da82da792714c8d53834d5033b0ce338f2c205f4bb02250f9d0e0191df89",
+  "file_hash": "2c028d816dc79774f97f6f2f293521bf64cb97aa67ad45ebc2c41f521b8625c8",
+  "file_path": "files/2c028d816dc79774f97f6f2f293521bf64cb97aa67ad45ebc2c41f521b8625c8.pdf",
+  "pages": 76,
+  "extraction_quality": {
+    "pages": 76,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2c028d816dc79774f97f6f2f293521bf64cb97aa67ad45ebc2c41f521b8625c8",
+      "content_hash": "8397da82da792714c8d53834d5033b0ce338f2c205f4bb02250f9d0e0191df89",
+      "path": "files/2c028d816dc79774f97f6f2f293521bf64cb97aa67ad45ebc2c41f521b8625c8.pdf",
+      "archived_at": "2026-11-16T15:25:23+00:00"
+    }
+  ],
+  "word_count": 39783,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:23+00:00",
+  "last_checked_at": "2026-11-16T15:25:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/evaluating-social-and-ethical-risks-from-generative-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:25:23+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:23+00:00"
+}

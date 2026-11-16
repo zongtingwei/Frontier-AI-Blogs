@@ -1,0 +1,47 @@
+{
+  "id": "dc38c76c049e3d6370c6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/add-multiple-multimedia-files-to-single-google-chat-message.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Add multiple multimedia files to a single message in  Google Chat",
+  "published_at": "2024-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2217241653995004540",
+  "aliases": [],
+  "feed_published_at": "2024-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/add-multiple-multimedia-files-to-single-google-chat-message.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-19",
+  "content_hash": "9bee14b4bd3cd9ca962fc6292321a56de9fcffca972e7ca33626f198344b0094",
+  "word_count": 224,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/add-multiple-multimedia-files-to-single-google-chat-message.html",
+  "last_checked_at": "2026-11-16T11:09:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can now upload and send up to 20 multimedia files (photos and videos) in one Chat message."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:59+00:00",
+  "content_updated_at": "2026-11-16T11:09:59+00:00",
+  "path": "articles/google/2024/dc38c76c049e3d6370c6",
+  "classification_input_hash": "671d742209d0c877051dca7234c204b632c22c5ddef65ca4ce04cbf15b11527e"
+}

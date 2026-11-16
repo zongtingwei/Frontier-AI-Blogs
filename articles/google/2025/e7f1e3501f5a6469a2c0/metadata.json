@@ -1,0 +1,54 @@
+{
+  "id": "e7f1e3501f5a6469a2c0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/zapbench-zebrafish-brain-mapping",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:53+00:00",
+  "title": "How we built one of the most ambitious datasets in brain activity research",
+  "published_at": "2025-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/zapbench-zebrafish-brain-mapping",
+  "description": "Learn how Google Research’s team worked with collaborators at HHMI Janelia and Harvard University to build a dataset that tracks both the neural activity and nanoscale structure of an entire brain of single larval zebrafish.",
+  "author": {
+    "@type": "Person",
+    "name": "Chaim Gartenberg"
+  },
+  "resources": [
+    "https://github.com/google-research/zapbench"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-research/zapbench",
+      "label": "ZAPBench"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4018bb098c6879d59d9e32229ebc933dcead5a28fde1db8147af3fd21c4e3074",
+  "word_count": 737,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/zapbench-zebrafish-brain-mapping",
+  "last_checked_at": "2026-11-16T11:07:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The Google Research team is also building on its existing work to map the connectome of the tens of thousands of neurons of the exact same larval zebrafish brain whose activity was imaged."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:00+00:00",
+  "content_updated_at": "2026-11-16T11:07:00+00:00",
+  "path": "articles/google/2025/e7f1e3501f5a6469a2c0",
+  "classification_input_hash": "621689c1dd42992de093fc87f0bb7c422b49b11a95d465a00f588c393e7f3753"
+}

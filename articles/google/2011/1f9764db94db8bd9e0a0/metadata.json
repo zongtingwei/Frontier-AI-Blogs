@@ -1,0 +1,47 @@
+{
+  "id": "1f9764db94db8bd9e0a0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/07/want-to-keep-tabs-on-that-email-you.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Want to keep tabs on that email you sent? Read Receipts now available",
+  "published_at": "2011-07-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8954573145777654731",
+  "aliases": [],
+  "feed_published_at": "2011-07-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/07/want-to-keep-tabs-on-that-email-you.html",
+  "language": "en",
+  "page_published_at": "2011-07-19",
+  "content_hash": "2f4b027b75b117d590da6b89b85927bfbf78bacb32896a1a4c6b2a6e42aaed5d",
+  "word_count": 270,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/07/want-to-keep-tabs-on-that-email-you.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Read receipts allow senders to monitor the status of the messages they send and allow recipients to acknowledge receipt of mail."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/1f9764db94db8bd9e0a0",
+  "classification_input_hash": "fb4ea6e94e27c43fc2bcaf114f1d39afbbeffa1f106eaa41a5e72b9115d79047"
+}

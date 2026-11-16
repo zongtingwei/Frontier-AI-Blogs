@@ -1,0 +1,47 @@
+{
+  "id": "9c875ee15790a0c9f097",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-refine-videos",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:55+00:00",
+  "title": "4 ways to refine your content in Flow",
+  "published_at": "2025-11-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-refine-videos",
+  "description": "You’ll now get more creative control in Flow with new refinement and editing capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Anika Ahluwalia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ce1e0336a76e656e88c416ae398ea7ad73a909dfa373dfc03e5b3bd2cda64dd1",
+  "word_count": 447,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-refine-videos",
+  "last_checked_at": "2026-11-16T11:19:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our newest state-of-the-art image model which provides improved professional-grade controls like depth of focus, lighting and color grading"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:06+00:00",
+  "content_updated_at": "2026-11-16T11:19:06+00:00",
+  "path": "articles/google/2025/9c875ee15790a0c9f097",
+  "classification_input_hash": "5ef7b5cbf8029428e6759d13ea11009a37639b26f7121f569ae7e6b6adf003db"
+}

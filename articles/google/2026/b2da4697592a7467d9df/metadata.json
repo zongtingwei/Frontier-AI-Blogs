@@ -1,0 +1,47 @@
+{
+  "id": "b2da4697592a7467d9df",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/create-box-and-whisker-charts-in-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Create box and whisker charts in Google Sheets",
+  "published_at": "2026-10-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3048458309043789258",
+  "aliases": [],
+  "feed_published_at": "2026-10-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/create-box-and-whisker-charts-in-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-22",
+  "content_hash": "8c526e90df379599a5145b98305334ec0087c631dbc4a01a573ce8d0acc3d934",
+  "word_count": 241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/create-box-and-whisker-charts-in-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:02:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Select a range of raw numeric values and Sheets calculates the minimum, first quartile, median, third quartile, maximum, mean, and outliers for you, with no helper formulas needed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:24+00:00",
+  "content_updated_at": "2026-11-16T11:02:24+00:00",
+  "path": "articles/google/2026/b2da4697592a7467d9df",
+  "classification_input_hash": "eb7952e84e927ca4e64b5e5325c4942023227274d6ad1289a21787d5c7606196"
+}

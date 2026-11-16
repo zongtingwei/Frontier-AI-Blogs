@@ -1,0 +1,59 @@
+{
+  "id": "cb3a48fd2500cf07e0b5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/a-policy-agenda-for-responsible-ai-progress-opportunity-responsibility-security",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:12+00:00",
+  "title": "A policy agenda for responsible AI progress: Opportunity, Responsibility, Security",
+  "published_at": "2023-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/a-policy-agenda-for-responsible-ai-progress-opportunity-responsibility-security",
+  "description": "For society to reap the benefits of AI, opportunity, responsibility, and national security strategies must be baked into that shared AI agenda.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AI_Policy_Agenda_PDF_PhdPQIB.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AI_Policy_Agenda_PDF_PhdPQIB.pdf",
+      "label": "white paper"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AI_Policy_Agenda_PDF_PhdPQIB.pdf",
+      "label": "white paper"
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "label": "AI Risk Management Framework"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3314d28bb23a37c202f0a1e3b8c384556b118007f9e735d0bf676bbe69526b2a",
+  "word_count": 1024,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/a-policy-agenda-for-responsible-ai-progress-opportunity-responsibility-security",
+  "last_checked_at": "2026-11-16T11:07:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:19+00:00",
+  "content_updated_at": "2026-11-16T11:07:19+00:00",
+  "path": "articles/google/2023/cb3a48fd2500cf07e0b5",
+  "classification_input_hash": "757c77aaea1580939a1d1f3c4f9f6f5d7e7e194609f8fa28dc69397ee684fce2"
+}

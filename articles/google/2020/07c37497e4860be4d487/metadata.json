@@ -1,0 +1,47 @@
+{
+  "id": "07c37497e4860be4d487",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/kubernetes-engineers-keep-your-favorite-software-running",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-08-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:19+00:00",
+  "title": "Kubernetes engineers keep your favorite software running",
+  "published_at": "2020-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-08-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/kubernetes-engineers-keep-your-favorite-software-running",
+  "description": "Aug. 26 marks the five-year anniversary of Google Kubernetes Engine (GKE), our managed version of open-source Kubernetes, becoming available to everyone. Here, three engineers explain why Kubernetes is so important.",
+  "author": {
+    "@type": "Person",
+    "name": "Megan Friedman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ffb754c89748a6ce65b2c1e0a9ee7c8d8c91e840d78fc7173120005833d5cd81",
+  "word_count": 1548,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/kubernetes-engineers-keep-your-favorite-software-running",
+  "last_checked_at": "2026-11-16T11:20:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This enables teams to develop, roll out and test their applications faster—making those applications more reliable and dynamically scalable."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:31+00:00",
+  "content_updated_at": "2026-11-16T11:20:31+00:00",
+  "path": "articles/google/2020/07c37497e4860be4d487",
+  "classification_input_hash": "2f8ad4db0b998aa17893df5b27854024d898094b817ee8726ced8e1820087e53"
+}

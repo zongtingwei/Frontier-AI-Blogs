@@ -1,0 +1,111 @@
+{
+  "id": "59625489af3f52287475",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/muzero-mastering-go-chess-shogi-and-atari-without-rules",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:21+00:00",
+  "title": "MuZero: Mastering Go, chess, shogi and Atari without rules",
+  "published_at": "2020-12-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/muzero-mastering-go-chess-shogi-and-atari-without-rules",
+  "description": "In 2016, we introduced AlphaGo, the first artificial intelligence (AI) program to defeat humans at the ancient game of Go. Two years later, its successor - AlphaZero - learned from scratch to master …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Julian Schrittwieser"
+    },
+    {
+      "@type": "Person",
+      "name": "Ioannis Antonoglou"
+    },
+    {
+      "@type": "Person",
+      "name": "Thomas Hubert"
+    },
+    {
+      "@type": "Person",
+      "name": "Karen Simonyan"
+    },
+    {
+      "@type": "Person",
+      "name": "Laurent Sifre"
+    },
+    {
+      "@type": "Person",
+      "name": "Simon Schmitt"
+    },
+    {
+      "@type": "Person",
+      "name": "Arthur Guez"
+    },
+    {
+      "@type": "Person",
+      "name": "Edward Lockhart"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Thore Graepel"
+    },
+    {
+      "@type": "Person",
+      "name": "Timothy Lillicrap"
+    },
+    {
+      "@type": "Person",
+      "name": "David Silver"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1911.08265",
+    "https://arxiv.org/abs/2003.13350",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/research/muzero_poster_neurips_2019.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2003.13350",
+      "label": "Agent57"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.08265",
+      "label": "Preprint"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/research/muzero_poster_neurips_2019.pdf",
+      "label": "NeurIPS 2019 poster"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e432d44c9d7adc4752d683ac9229d696af47f565d0b7d32d2e7221872c97dbed",
+  "word_count": 1579,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/muzero-mastering-go-chess-shogi-and-atari-without-rules",
+  "last_checked_at": "2026-11-16T11:04:28+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:28+00:00",
+  "content_updated_at": "2026-11-16T11:04:28+00:00",
+  "path": "articles/google/2020/59625489af3f52287475",
+  "classification_input_hash": "9d4031e23c4df6624c1820a7be4d58b8cd1ca6203b5743224d99ea3f80647b9c"
+}

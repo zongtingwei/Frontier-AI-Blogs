@@ -1,0 +1,69 @@
+{
+  "id": "404da6c3bfb98b12498c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/evaluating-social-and-ethical-risks-from-generative-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:32+00:00",
+  "title": "Evaluating social and ethical risks from generative AI",
+  "published_at": "2023-10-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/evaluating-social-and-ethical-risks-from-generative-ai",
+  "description": "Introducing a context-based framework for comprehensively evaluating the social and ethical risks of AI systems",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Laura Weidinger"
+    },
+    {
+      "@type": "Person",
+      "name": "William Isaac"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2310.11986",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.11986",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.11986",
+      "label": "Read our paper on arXiv"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d74161e74327e439c6e049f8130f88c06d5faa2a0214b5f9f5889aa906d5d931",
+  "word_count": 1307,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/evaluating-social-and-ethical-risks-from-generative-ai",
+  "last_checked_at": "2026-11-16T11:03:40+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we propose a three-layered framework for evaluating the social and ethical risks of AI systems. This framework includes evaluations of AI system capability, human interaction, and systemic impacts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:40+00:00",
+  "content_updated_at": "2026-11-16T11:03:40+00:00",
+  "path": "articles/google/2023/404da6c3bfb98b12498c",
+  "classification_input_hash": "bbee6e1a2d3c21b1ef4cfa25483fee5fecccc86006c6092b74e39427ca5506dd"
+}

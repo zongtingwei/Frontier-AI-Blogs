@@ -1,0 +1,87 @@
+{
+  "id": "5f9b6e4d26cda1e9b845",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/aeneas-transforms-how-historians-connect-the-past",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:06+00:00",
+  "title": "Aeneas transforms how historians connect the past",
+  "published_at": "2025-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/aeneas-transforms-how-historians-connect-the-past",
+  "description": "Introducing the first model for contextualizing ancient inscriptions, designed to help historians better interpret, attribute and restore fragmentary texts.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Aeneas team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "http://github.com/google-deepmind/predictingthepast",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/aeneas-transforms-how-historians-connect-the-past/aeneas-transforms-how-historians-connect-the-past-greek-version.pdf",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/aeneas-transforms-how-historians-connect-the-past/aeneas-transforms-how-historians-connect-the-past-italian-version.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://github.com/google-deepmind/predictingthepast",
+      "label": "our code and dataset"
+    },
+    {
+      "url": "http://github.com/google-deepmind/predictingthepast",
+      "label": "Latin Epigraphic Dataset"
+    },
+    {
+      "url": "http://github.com/google-deepmind/predictingthepast",
+      "label": "Get the code and dataset"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/aeneas-transforms-how-historians-connect-the-past/aeneas-transforms-how-historians-connect-the-past-italian-version.pdf",
+      "label": "Read our blog in Italian"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/aeneas-transforms-how-historians-connect-the-past/aeneas-transforms-how-historians-connect-the-past-greek-version.pdf",
+      "label": "Read our blog in Greek"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "183d551e96ee5b57117d972dfd69aa4f679ace952d80370436fca572836783a9",
+  "word_count": 1455,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/aeneas-transforms-how-historians-connect-the-past",
+  "last_checked_at": "2026-11-16T11:03:09+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Aeneas is a multimodal generative neural network that takes an inscription’s text and image as input.",
+    "productivity": "We invited twenty-three historians who regularly work with inscriptions to restore, date and place a set of texts using Aeneas."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:09+00:00",
+  "content_updated_at": "2026-11-16T11:03:09+00:00",
+  "path": "articles/google/2025/5f9b6e4d26cda1e9b845",
+  "classification_input_hash": "3deb9aadc4fed094a66af56158a4b901c5c9cce221ddd2064a2446189912c0d2"
+}

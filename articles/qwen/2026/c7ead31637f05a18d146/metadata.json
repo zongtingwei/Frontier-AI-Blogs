@@ -8,7 +8,8 @@
   "title": "Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System",
   "published_at": "2026-06-16",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-06-16",
   "date_source": "official_feed",
@@ -36,5 +37,8 @@
   "first_archived_at": "2026-11-16T08:39:00+00:00",
   "content_updated_at": "2026-11-16T08:39:00+00:00",
   "path": "articles/qwen/2026/c7ead31637f05a18d146",
-  "classification_input_hash": "c2d8266c46846d7ebefbcb234d1f65d8f499caddbc1306269a435ec4801fbc7c"
+  "classification_input_hash": "c2d8266c46846d7ebefbcb234d1f65d8f499caddbc1306269a435ec4801fbc7c",
+  "aliases": [],
+  "source_identity": "qwen:qwen-robotnav",
+  "source_language": "en-US"
 }

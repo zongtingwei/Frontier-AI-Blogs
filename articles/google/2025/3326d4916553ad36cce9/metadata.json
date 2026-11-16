@@ -1,0 +1,47 @@
+{
+  "id": "3326d4916553ad36cce9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "The best of Google AI, now included in Workspace Business and Enterprise plans",
+  "published_at": "2025-01-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-877347441713638468",
+  "aliases": [],
+  "feed_published_at": "2025-01-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-15",
+  "content_hash": "5d58805a66736d9923ac10523213fef01aab591567e3ea4d304b60cc1da6ebe9",
+  "word_count": 979,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/01/expanding-google-ai-to-more-of-google-workspace.html",
+  "last_checked_at": "2026-11-16T11:09:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "to help identify sensitive data, apply classification labels, and restrict access."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:56+00:00",
+  "content_updated_at": "2026-11-16T11:09:56+00:00",
+  "path": "articles/google/2025/3326d4916553ad36cce9",
+  "classification_input_hash": "6ecefd046b8337160d209044e718022969fdd28852a1b213112ef3026427fb2b"
+}

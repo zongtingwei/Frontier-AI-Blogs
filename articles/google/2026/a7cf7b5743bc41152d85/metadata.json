@@ -1,0 +1,43 @@
+{
+  "id": "a7cf7b5743bc41152d85",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Bringing the magic: Google breaks open a bottleneck in quantum computing",
+  "published_at": "2026-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing",
+  "description": "In a paper published in Science, Google has shown that Magic State Cultivation works on Google Quantum AI hardware.",
+  "author": {
+    "@type": "Person",
+    "name": "Emma Rosenfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "80881ac4c654e3df9aef23513ce63033808346a1290996898f8f3c8829e3d554",
+  "word_count": 801,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing",
+  "last_checked_at": "2026-11-16T11:17:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:35+00:00",
+  "content_updated_at": "2026-11-16T11:17:35+00:00",
+  "path": "articles/google/2026/a7cf7b5743bc41152d85",
+  "classification_input_hash": "e1bb20bc55381ca8a7f15c3bbac7ea5a86927097b36a3a4a742a71d7204ab3dd"
+}

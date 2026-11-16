@@ -1,0 +1,43 @@
+{
+  "id": "d23c1e27c3d2e5509f27",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/shoploop",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-07-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:48+00:00",
+  "title": "Shoploop: an entertaining new way to shop online",
+  "published_at": "2020-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-07-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/shoploop",
+  "description": "Shoploop is a digital shopping experience that helps people discover products in an entertaining, informational and short video format.",
+  "author": {
+    "@type": "Person",
+    "name": "Lax Poojary"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "30f1e7306275d4962c266cdd69e505b482bc74e2bf623a12a7de9b099c7c4d6f",
+  "word_count": 559,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/shoploop",
+  "last_checked_at": "2026-11-16T11:11:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:55+00:00",
+  "content_updated_at": "2026-11-16T11:11:55+00:00",
+  "path": "articles/google/2020/d23c1e27c3d2e5509f27",
+  "classification_input_hash": "8aca18eee3b53d1ae8f8a53aaa13564df079e32c64fc03875cac19b456bbeba3"
+}

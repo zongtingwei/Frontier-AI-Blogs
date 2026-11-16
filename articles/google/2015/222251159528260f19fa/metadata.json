@@ -1,0 +1,47 @@
+{
+  "id": "222251159528260f19fa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/06/insert-images-into-google-sheets-when.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Insert images into Google Sheets when offline",
+  "published_at": "2015-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8638720670072932609",
+  "aliases": [],
+  "feed_published_at": "2015-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/06/insert-images-into-google-sheets-when.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-06-16",
+  "content_hash": "194f10e0ec638c3a1affa12af3d782e67dd19e919f8efebc22fb720978c82dbb",
+  "word_count": 89,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/06/insert-images-into-google-sheets-when.html",
+  "last_checked_at": "2026-11-16T11:13:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "people can now insert images into Sheets even when they’re not online, provided they’re working in Chrome and have turned on offline access."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:25+00:00",
+  "content_updated_at": "2026-11-16T11:13:25+00:00",
+  "path": "articles/google/2015/222251159528260f19fa",
+  "classification_input_hash": "631cc04d8c055ec3d36e348e8feaaf95f1a9298f5e0add8a106a6146a7c30776"
+}

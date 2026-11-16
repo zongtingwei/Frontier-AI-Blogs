@@ -1,0 +1,47 @@
+{
+  "id": "041d60804586a3fda8ad",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/securely-manage-AI-and-agent-access-to-Workspace-data-with-the-AI-control-center.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Securely manage AI and agent access to Workspace data with the AI control center",
+  "published_at": "2026-05-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6745097165121013492",
+  "aliases": [],
+  "feed_published_at": "2026-05-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:09+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/securely-manage-AI-and-agent-access-to-Workspace-data-with-the-AI-control-center.html",
+  "language": "en",
+  "page_published_at": "2026-05-04",
+  "content_hash": "6ec1565903c2d6f0dbf10cd174f50c25314af0b2499292a77900b0ed07a41c78",
+  "word_count": 429,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/securely-manage-AI-and-agent-access-to-Workspace-data-with-the-AI-control-center.html",
+  "last_checked_at": "2026-11-16T11:05:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It features direct links to Gemini usage reports and core management settings for the Gemini app, Gemini for Workspace and other AI features."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:09+00:00",
+  "content_updated_at": "2026-11-16T11:05:09+00:00",
+  "path": "articles/google/2026/041d60804586a3fda8ad",
+  "classification_input_hash": "3d5f08f3e22c7faa805a816acecb68e3ae776a68be0d94fc4b18c5fac111cb60"
+}

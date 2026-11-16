@@ -1,0 +1,51 @@
+{
+  "id": "ab3dbcd9eb67ec31f7e1",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Robotic Task Generalization via Hindsight Trajectory Sketches",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2311.01977",
+  "canonical_url": "https://arxiv.org/pdf/2311.01977",
+  "final_url": "https://arxiv.org/pdf/2311.01977",
+  "aliases": [
+    "https://arxiv.org/pdf/2311.01977"
+  ],
+  "published_at": "2023-11-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/ab3dbcd9eb67ec31f7e1",
+  "content_hash": "ed2b19205ff7bbccce19e817366185c99f2a3dad53200e4c68e4ccc28c2ea719",
+  "file_hash": "b2b00e9a23ac2ec401eba606e90b3f5009064c51e26b58cdc8b53d1e658363b9",
+  "file_path": "files/b2b00e9a23ac2ec401eba606e90b3f5009064c51e26b58cdc8b53d1e658363b9.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b2b00e9a23ac2ec401eba606e90b3f5009064c51e26b58cdc8b53d1e658363b9",
+      "content_hash": "ed2b19205ff7bbccce19e817366185c99f2a3dad53200e4c68e4ccc28c2ea719",
+      "path": "files/b2b00e9a23ac2ec401eba606e90b3f5009064c51e26b58cdc8b53d1e658363b9.pdf",
+      "archived_at": "2026-11-16T15:22:49+00:00"
+    }
+  ],
+  "word_count": 8947,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:22:49+00:00",
+  "last_checked_at": "2026-11-16T15:22:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics"
+  ],
+  "content_updated_at": "2026-11-16T15:22:49+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:22:49+00:00"
+}

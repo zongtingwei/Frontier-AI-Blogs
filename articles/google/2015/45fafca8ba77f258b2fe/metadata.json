@@ -1,0 +1,47 @@
+{
+  "id": "45fafca8ba77f258b2fe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/02/customizable-headers-and-footers-page.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Customizable headers and footers, page numbers in Google Docs",
+  "published_at": "2015-02-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-133414491805641574",
+  "aliases": [],
+  "feed_published_at": "2015-02-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/02/customizable-headers-and-footers-page.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-02-25",
+  "content_hash": "50f7a855e2731cbe64f6da2829414eebd3d2c180067df0b8761fe820e634bfa4",
+  "word_count": 161,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/02/customizable-headers-and-footers-page.html",
+  "last_checked_at": "2026-11-16T11:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Following academic formatting guidelines (e.g. MLA, CMS, APA)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:27+00:00",
+  "content_updated_at": "2026-11-16T11:13:27+00:00",
+  "path": "articles/google/2015/45fafca8ba77f258b2fe",
+  "classification_input_hash": "d96dd8e993440b82be79c9f049d019b239434302e8640ed431f451897030d8ff"
+}

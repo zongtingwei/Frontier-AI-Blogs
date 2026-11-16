@@ -1,0 +1,47 @@
+{
+  "id": "115e70173c83431f772b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/pair-tiles-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Pair your video tile in Google Meet to improve accessibility for users with language interpreters",
+  "published_at": "2023-09-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8256286944081304495",
+  "aliases": [],
+  "feed_published_at": "2023-09-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/pair-tiles-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-19",
+  "content_hash": "09e3bee4996d6ec6c7334e4c2eb8a294c1d654c93cfe3685b2c1769d12e5d529",
+  "word_count": 336,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/pair-tiles-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Tile pairing can help make meetings more accessible"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:30+00:00",
+  "content_updated_at": "2026-11-16T11:10:30+00:00",
+  "path": "articles/google/2023/115e70173c83431f772b",
+  "classification_input_hash": "a30116260bf9df5ce1f9f305910761830faf8f28082de663ee13aff89df691c8"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "8b5383ea41997f65ffcd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/gemini-conversation-history-is-coming-to-side-panel-in-google-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Gemini conversation history is coming to the side panel in Google Workspace",
+  "published_at": "2026-02-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1421505645944131114",
+  "aliases": [],
+  "feed_published_at": "2026-02-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/gemini-conversation-history-is-coming-to-side-panel-in-google-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-02-26",
+  "content_hash": "77eaabf6434b4a733890a9a929ff8899357df7ffd8f53a88e8423a39a2e21091",
+  "word_count": 617,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/gemini-conversation-history-is-coming-to-side-panel-in-google-workspace.html",
+  "last_checked_at": "2026-11-16T11:06:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If enabled, admins can choose to delete inactive chats after three months, 18 months, or three years."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:24+00:00",
+  "content_updated_at": "2026-11-16T11:06:24+00:00",
+  "path": "articles/google/2026/8b5383ea41997f65ffcd",
+  "classification_input_hash": "4c741d57c192013c1328bc01c051db4798dff4e2b9bf75d349d9c5a5931ad9d8"
+}

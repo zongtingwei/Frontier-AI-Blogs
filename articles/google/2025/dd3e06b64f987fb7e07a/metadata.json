@@ -1,0 +1,47 @@
+{
+  "id": "dd3e06b64f987fb7e07a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/google-meet-cisco-webex-interoperability-present-via-wired-hdmi-connection.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Meet and Cisco Webex interoperability now includes presented content via a wired HDMI connection",
+  "published_at": "2025-06-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3660991719864906938",
+  "aliases": [],
+  "feed_published_at": "2025-06-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/google-meet-cisco-webex-interoperability-present-via-wired-hdmi-connection.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-04",
+  "content_hash": "e118fa6d3717d43b76c15d9bae838d94e9f5ada52d870a022db0055557a3fdb7",
+  "word_count": 252,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/google-meet-cisco-webex-interoperability-present-via-wired-hdmi-connection.html",
+  "last_checked_at": "2026-11-16T11:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Present content into Google Meet meetings from supported Cisco devices. Wired presentations using HDMI and USB-C are supported, as well as wireless presentations using Apple AirPlay and Miracast."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:43+00:00",
+  "content_updated_at": "2026-11-16T11:09:43+00:00",
+  "path": "articles/google/2025/dd3e06b64f987fb7e07a",
+  "classification_input_hash": "4f097f9abe7fbb4e330589cb738e17d853b9ef06e08fd4484fc1b409fec40f3b"
+}

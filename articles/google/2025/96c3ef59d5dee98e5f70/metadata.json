@@ -1,0 +1,43 @@
+{
+  "id": "96c3ef59d5dee98e5f70",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/scaling-quantum-computing-even-faster-with-atlantic-quantum",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:18+00:00",
+  "title": "We’re scaling quantum computing even faster with Atlantic Quantum.",
+  "published_at": "2025-10-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/scaling-quantum-computing-even-faster-with-atlantic-quantum",
+  "description": "Google Quantum AI was founded in 2012 and our mission today remains the same — build quantum computing for otherwise unsolvable problems. We’re making steady progress on…",
+  "author": {
+    "@type": "Person",
+    "name": "Hartmut Neven"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "266c812b9b8a506d28fed470637cde9249a6b3ea5d1c12ef03aa20ab81d5381f",
+  "word_count": 160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/scaling-quantum-computing-even-faster-with-atlantic-quantum",
+  "last_checked_at": "2026-11-16T11:05:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:25+00:00",
+  "content_updated_at": "2026-11-16T11:05:25+00:00",
+  "path": "articles/google/2025/96c3ef59d5dee98e5f70",
+  "classification_input_hash": "645c1c40e7e3a0c4fda9be0a30603c16f90ef3f822503e957b734e6053c0dff5"
+}

@@ -6,10 +6,11 @@
   "first_seen_at": "2026-11-16T07:24:21+00:00",
   "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
   "discovered_via": [
-    "https://deepmind.google/blog/"
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
   ],
   "title": "Beyond tree cover: mapping the world’s forest types",
-  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "last_attempt_at": "2026-11-16T11:13:56+00:00",
   "published_at": "2026-10-22",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-22",
@@ -42,9 +43,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
-  "last_checked_at": "2026-11-16T07:24:38+00:00",
+  "last_checked_at": "2026-11-16T11:13:59+00:00",
   "last_error": null,
-  "etag": "\"0ol1RA\"",
+  "etag": "\"hzE7fA\"",
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
@@ -52,5 +53,7 @@
   "first_archived_at": "2026-11-16T07:24:38+00:00",
   "content_updated_at": "2026-11-16T07:24:38+00:00",
   "path": "articles/google/2026/8f93170faf71fda6558b",
-  "classification_input_hash": "d9a7291da216867d75309a92a573f312e0441376b78461d4a98e64d0912ff79d"
+  "classification_input_hash": "d9a7291da216867d75309a92a573f312e0441376b78461d4a98e64d0912ff79d",
+  "aliases": [],
+  "sitemap_lastmod": "2026-10-22"
 }

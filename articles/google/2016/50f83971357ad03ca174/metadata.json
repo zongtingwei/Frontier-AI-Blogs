@@ -1,0 +1,49 @@
+{
+  "id": "50f83971357ad03ca174",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/could-machine-learning-save-sea-cow",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:30+00:00",
+  "title": "Could machine learning save this sea cow?",
+  "published_at": "2016-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/could-machine-learning-save-sea-cow",
+  "description": "It’s hard to imagine this adorable sea cow getting caught in a fishing net, or losing its home to coastal development. Unfortunately that’s what’s happening to many populations of large marine mammals around the world. It’s urgent—sea cows are under threat of extinction.Sea cows might be cute, but it turns out they’re also really hard to keep track of. And keeping accurate data on populations is critical for conservation efforts.For decades, scientists had to spend days peering out of small planes to count populations, which was expensive and sometimes hazardous. Dr. Amanda Hodgson of Murdoch University has helped to change that, using drones to take aerial photography of the ocean. But now that they can collect aerial photos remotely, there’s a new challenge: how can they find the sea cows in 45,000 photos?Try it yourself—look for the sea cow in this image, which you can click to get in full resolution:",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Gordon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "aae57c126e32b5ce903dfe927fef09ec92879f4271be2383d8c32589e8f8e54b",
+  "word_count": 434,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/could-machine-learning-save-sea-cow",
+  "last_checked_at": "2026-11-16T11:08:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "they built a detector that could learn to find sea cows in these photos automatically.",
+    "life-sciences": "And keeping accurate data on populations is critical for conservation efforts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:37+00:00",
+  "content_updated_at": "2026-11-16T11:08:37+00:00",
+  "path": "articles/google/2016/50f83971357ad03ca174",
+  "classification_input_hash": "9b7248a6b2350a53021718137f8a53605f28881dcd89bde2b2fa49fd8a3a3277"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b18608f44f6f7e14f765",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/more-improvements-to-user-management-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "More improvements to user management in the Admin console",
+  "published_at": "2018-04-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4922924071109946756",
+  "aliases": [],
+  "feed_published_at": "2018-04-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/more-improvements-to-user-management-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-26",
+  "content_hash": "2981f96f702853e6ecd4af35ec544ded11612ca95e35b9d618af5c9c055cad63",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/more-improvements-to-user-management-in.html",
+  "last_checked_at": "2026-11-16T11:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "view users in all or some organizational units (OUs), search for and filter users"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:44+00:00",
+  "content_updated_at": "2026-11-16T11:12:44+00:00",
+  "path": "articles/google/2018/b18608f44f6f7e14f765",
+  "classification_input_hash": "34dcd0557627067d36aec688519e2687d25a1b2ee1b8d8181d017905850af0d3"
+}

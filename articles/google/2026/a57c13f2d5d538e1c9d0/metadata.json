@@ -1,0 +1,43 @@
+{
+  "id": "a57c13f2d5d538e1c9d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/preserving-cultural-heritage-inside-google-deepminds-collaboration-with-pele",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:33+00:00",
+  "title": "Preserving cultural heritage: Inside Google DeepMind’s collaboration with Pelé",
+  "published_at": "2026-06-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-23",
+  "canonical_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/preserving-cultural-heritage-inside-google-deepminds-collaboration-with-pele",
+  "description": "On August 2, 1959, Pelé scored the most beautiful goal of his career: three consecutive “sombreros” without the ball touching the ground. Yet, the legendary 'Gol da Rua Javari' was never caught on film.At Cannes Lions, we shared the behind-the-scenes story of how we worked together with historians, sports journalists, football legends, and Pelé's family to reconstruct this lost moment and share it with the world. The work was created in full partnership with Pelé Brand, the official managers of the Pelé estate.Rooted in education and cultural preservation, the project heads to the Pelé Museum this year. To achieve this, teams from Google DeepMind used frontier models like Gemini Omni and Veo 3 to transform historical fragments into moving imagery, filmed on the original pitch with authentic uniforms and a vintage ball.By making the memory of this goal accessible, we ensure it stands as a tribute to inspire a new generation of fans during the first World Cup without him.Watch the full story on the Google YouTube channel soon.",
+  "author": {
+    "@type": "Person",
+    "name": "KK Walker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f0836ee63069fe1e96eeeb30d532bfdfdda0e4543f31fac6d00171425a67d05a",
+  "word_count": 220,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/preserving-cultural-heritage-inside-google-deepminds-collaboration-with-pele",
+  "last_checked_at": "2026-11-16T11:34:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:42+00:00",
+  "content_updated_at": "2026-11-16T11:34:42+00:00",
+  "path": "articles/google/2026/a57c13f2d5d538e1c9d0",
+  "classification_input_hash": "a1ce025963efe648bb8fc8f2a1382a16b76483d2082957f49252605e1bd4b68c"
+}

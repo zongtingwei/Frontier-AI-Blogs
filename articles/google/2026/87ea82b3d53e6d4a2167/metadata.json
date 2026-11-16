@@ -1,0 +1,47 @@
+{
+  "id": "87ea82b3d53e6d4a2167",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-expanding-to-groups",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:35+00:00",
+  "title": "The new CC, an AI agent built for families",
+  "published_at": "2026-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-expanding-to-groups",
+  "description": "Google Labs is expanding CC to groups, starting with families and households, so they can spend less time on logistics.",
+  "author": {
+    "@type": "Person",
+    "name": "Tom Shane"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "53907954e24b73b8d892ef56a0cf53ad399d33114f59077a4451586db61517de",
+  "word_count": 824,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-expanding-to-groups",
+  "last_checked_at": "2026-11-16T11:17:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "such as filling out permission slips or activity registration PDFs, creating school supply shopping lists, or crafting weekly meal plans"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:46+00:00",
+  "content_updated_at": "2026-11-16T11:17:46+00:00",
+  "path": "articles/google/2026/87ea82b3d53e6d4a2167",
+  "classification_input_hash": "b6747ba9ed3d90004a0a87db5da3937ec2385b2b539357af8f5a4becb558ed89"
+}

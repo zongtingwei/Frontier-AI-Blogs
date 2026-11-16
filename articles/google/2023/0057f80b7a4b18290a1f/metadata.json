@@ -1,0 +1,54 @@
+{
+  "id": "0057f80b7a4b18290a1f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/07/google-calendar-api-partial-working-location-read-write.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Programmatically read and write working locations for a portion of the day with the Calendar API",
+  "published_at": "2023-07-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7508552167070213492",
+  "aliases": [],
+  "feed_published_at": "2023-07-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/07/google-calendar-api-partial-working-location-read-write.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/googleapis/google-api-java-client-services"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/googleapis/google-api-java-client-services",
+      "label": "Client Libraries"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2023-07-21",
+  "content_hash": "ab621eed9173288a26f9a3f2fa39ef22570753ab265a48cc51f85a8d21b4efcb",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/07/google-calendar-api-partial-working-location-read-write.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "adding the ability to programmatically read and write working locations for specific portions of the day"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/0057f80b7a4b18290a1f",
+  "classification_input_hash": "f5fe2d3f3bb6eb32351aa4a7240644fece5cd2d421c2f17ca9abf195a35cb180"
+}

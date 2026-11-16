@@ -1,0 +1,320 @@
+{
+  "id": "01c9e907087fe09820b3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/2023-a-year-of-groundbreaking-advances-in-ai-and-computing",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:07+00:00",
+  "title": "2023: A Year of Groundbreaking Advances in AI and Computing",
+  "published_at": "2023-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/2023-a-year-of-groundbreaking-advances-in-ai-and-computing",
+  "description": "This has been a year of incredible progress in the field of Artificial Intelligence (AI) research and its practical applications.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://ai.google/static/documents/google-why-we-focus-on-ai.pdf",
+    "https://arxiv.org/abs/2009.03300",
+    "https://arxiv.org/abs/2103.00039",
+    "https://arxiv.org/abs/2106.05513",
+    "https://arxiv.org/abs/2204.01962",
+    "https://arxiv.org/abs/2207.09429",
+    "https://arxiv.org/abs/2208.12415",
+    "https://arxiv.org/abs/2209.14881",
+    "https://arxiv.org/abs/2210.03535",
+    "https://arxiv.org/abs/2301.05605",
+    "https://arxiv.org/abs/2302.03874",
+    "https://arxiv.org/abs/2302.06541",
+    "https://arxiv.org/abs/2302.06598",
+    "https://arxiv.org/abs/2303.08114",
+    "https://arxiv.org/abs/2303.08177",
+    "https://arxiv.org/abs/2304.07210",
+    "https://arxiv.org/abs/2305.02508",
+    "https://arxiv.org/abs/2305.12102",
+    "https://arxiv.org/abs/2305.12322",
+    "https://arxiv.org/abs/2305.15324",
+    "https://arxiv.org/abs/2306.14308",
+    "https://arxiv.org/abs/2307.03043",
+    "https://arxiv.org/abs/2307.14334",
+    "https://arxiv.org/abs/2308.00503",
+    "https://arxiv.org/abs/2308.03578",
+    "https://arxiv.org/abs/2308.13490",
+    "https://arxiv.org/abs/2309.10766",
+    "https://arxiv.org/abs/2309.17243",
+    "https://arxiv.org/abs/2310.10826",
+    "https://arxiv.org/abs/2310.11986",
+    "https://arxiv.org/abs/2310.16523",
+    "https://arxiv.org/abs/2310.16959",
+    "https://arxiv.org/abs/2310.17022",
+    "https://arxiv.org/abs/2312.10172",
+    "https://arxiv.org/pdf/2302.10149.pdf?isApp=1",
+    "https://arxiv.org/pdf/2302.13861.pdf",
+    "https://arxiv.org/pdf/2306.06135.pdf",
+    "https://arxiv.org/pdf/2306.15447.pdf",
+    "https://arxiv.org/pdf/2308.10888.pdf",
+    "https://arxiv.org/pdf/2308.13510.pdf",
+    "https://arxiv.org/pdf/2309.05610.pdf",
+    "https://arxiv.org/pdf/2310.15454.pdf",
+    "https://arxiv.org/pdf/2311.17035.pdf",
+    "https://arxiv.org/pdf/2311.17259.pdf",
+    "https://arxiv.org/pdf/2312.05659.pdf",
+    "https://github.com/google-deepmind",
+    "https://huggingface.co/datasets/openai/gsm8k",
+    "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/2023_Google_AI_Principles_Progress_Update.pdf",
+    "https://www.usenix.org/system/files/usenixsecurity23-carlini.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/google-why-we-focus-on-ai.pdf",
+      "label": "perspective"
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.12415",
+      "label": "MuLAN"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+      "label": "technical report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMMU"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+      "label": "introduced AlphaCode 2"
+    },
+    {
+      "url": "https://huggingface.co/datasets/openai/gsm8k",
+      "label": "GSM8K"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.12322",
+      "label": "predict the properties of large graphs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.13490",
+      "label": "TPUGraphs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.10172",
+      "label": "Prequal"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.02508",
+      "label": "analysis framework"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.05513",
+      "label": "computing minimum-cut"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.17243",
+      "label": "approximating correlation clustering"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.00503",
+      "label": "massively parallel graph clustering"
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.03578",
+      "label": "TeraHAC"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.03043",
+      "label": "algorithm for approximating the Chamfer Distance"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.12102",
+      "label": "Unified Embedding"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.14881",
+      "label": "Sequential Attention"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.01962",
+      "label": "buy-many mechanisms"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.09429",
+      "label": "auctions for heterogeneous bidders"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.10766",
+      "label": "contract designs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.10826",
+      "label": "a novel token auction model"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.07210",
+      "label": "re-identification risk"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.05605",
+      "label": "private streaming computation"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2308.13510.pdf",
+      "label": "hierarchical aggregation"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.05659.pdf",
+      "label": "label privacy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.14334",
+      "label": "describing a path"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/2023_Google_AI_Principles_Progress_Update.pdf",
+      "label": "AI Principles Progress Update"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.11986",
+      "label": "three-layered"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.06135.pdf",
+      "label": "classifiers and filters"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2311.17259.pdf",
+      "label": "careful dataset analysis"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.16523",
+      "label": "reasoning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.14308",
+      "label": "few-shot prompting"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.16959",
+      "label": "data augmentation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.17022",
+      "label": "controlled decoding"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.06541",
+      "label": "higher quality safety classifiers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08114",
+      "label": "state-of-the-art explainability methods"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.06598",
+      "label": "combining training data attribution methods with agile classifiers"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.03535",
+      "label": "explored safety methods"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.00039",
+      "label": "DP-FTRL"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.15454.pdf",
+      "label": "DP-AM"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2308.10888.pdf",
+      "label": "DP-SGD offers a practical solution"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.13861.pdf",
+      "label": "useful for a range of downstream tasks"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2311.17035.pdf",
+      "label": "extractable memorization"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.03874",
+      "label": "participatory systems"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.08177",
+      "label": "Equitable AI Research Round Table"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.10149.pdf?isApp=1",
+      "label": "poisoning"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.15447.pdf",
+      "label": "adversarial examples"
+    },
+    {
+      "url": "https://www.usenix.org/system/files/usenixsecurity23-carlini.pdf",
+      "label": "image"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2311.17035.pdf",
+      "label": "text generative models"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2309.05610.pdf",
+      "label": "security and privacy leakages"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.15324",
+      "label": "extreme risks"
+    },
+    {
+      "url": "https://ai.google/static/documents/google-why-we-focus-on-ai.pdf",
+      "label": "Why We Focus on AI (and to what end)"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "76948016e4839d4692b11bf9528cf004aebe9509e47799c2b13c6ba280375c0b",
+  "word_count": 4935,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/2023-a-year-of-groundbreaking-advances-in-ai-and-computing",
+  "last_checked_at": "2026-11-16T11:03:12+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini was built to be multimodal from the ground up across text, audio, image and videos.",
+    "productivity": "for example, helps users write, create images, analyze spreadsheets, draft and summarize emails and chat messages, and summarize meetings.",
+    "life-sciences": "Med-PaLM M is a large multimodal generative model that flexibly encodes and interprets biomedical data including clinical language, imaging, and genomics with the same model weights."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:12+00:00",
+  "content_updated_at": "2026-11-16T11:03:12+00:00",
+  "path": "articles/google/2023/01c9e907087fe09820b3",
+  "classification_input_hash": "d8a4ce46f3ed91882f7f966a10ed9c5afaf87b765413c7304718272fd7992484"
+}

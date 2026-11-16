@@ -1,0 +1,47 @@
+{
+  "id": "8b4536efd4eea9f26c29",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/dear-upstairs-neighbors",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:25+00:00",
+  "title": "How animators and AI researchers made ‘Dear Upstairs Neighbors’",
+  "published_at": "2026-01-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/dear-upstairs-neighbors",
+  "description": "Today, our animated short film, “Dear Upstairs Neighbors,” previews at the Sundance Film Festival.",
+  "author": {
+    "@type": "Person",
+    "name": "Cassidy Curtis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6cc7400c00de6dce1700802ba0b58005cf7805a5fb798ae13308d5bdf4de6188",
+  "word_count": 1759,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/dear-upstairs-neighbors",
+  "last_checked_at": "2026-11-16T11:18:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our researchers built tools that allowed our artists to fine-tune custom Veo and Imagen models on their artwork, teaching the models new visual concepts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:36+00:00",
+  "content_updated_at": "2026-11-16T11:18:36+00:00",
+  "path": "articles/google/2026/8b4536efd4eea9f26c29",
+  "classification_input_hash": "638ee861e3fd5a8adf74eb860c21e45a3816f8ed419ee74dd6bda02fdfeb90bf"
+}

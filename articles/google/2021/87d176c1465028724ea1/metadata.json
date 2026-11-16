@@ -1,0 +1,47 @@
+{
+  "id": "87d176c1465028724ea1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/manage-gmail-imap-controls-by-group-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Manage Gmail IMAP controls by group in the Admin console ",
+  "published_at": "2021-12-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5204766705355035519",
+  "aliases": [],
+  "feed_published_at": "2021-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/manage-gmail-imap-controls-by-group-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-09",
+  "content_hash": "74067e1d45e8c6235182976264e246830aad84846c21ab29e748a4d00528fee5",
+  "word_count": 215,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/manage-gmail-imap-controls-by-group-in.html",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now configure Gmail IMAP settings at the group level in the Admin console"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2021/87d176c1465028724ea1",
+  "classification_input_hash": "21b6ede7f7e2b2950291431eec96584d17ca018d20f4b5fc7f4912ebc6036bb5"
+}

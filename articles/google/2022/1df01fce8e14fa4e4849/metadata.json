@@ -1,0 +1,49 @@
+{
+  "id": "1df01fce8e14fa4e4849",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-individual-is-now-available-in-europe",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:30+00:00",
+  "title": "Google Workspace Individual is now available in Europe",
+  "published_at": "2022-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-08-18",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-individual-is-now-available-in-europe",
+  "description": "Bringing Google Workspace Individual to Europe",
+  "author": {
+    "@type": "Person",
+    "name": "John Shriver-Blake"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7691ad75f65457677d6c35611be67d211b8ad087e0b924fa84849523433a6a39",
+  "word_count": 578,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-individual-is-now-available-in-europe",
+  "last_checked_at": "2026-11-16T11:35:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Google Workspace Individual is now available in Europe",
+    "productivity": "Google Workspace Individual is now available in Europe"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:44+00:00",
+  "content_updated_at": "2026-11-16T11:35:44+00:00",
+  "path": "articles/google/2022/1df01fce8e14fa4e4849",
+  "classification_input_hash": "24d7dc00d536c2d949e54fd93a147b1c736da36f78af60b74580f893e9107b2b"
+}

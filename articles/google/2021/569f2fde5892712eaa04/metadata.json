@@ -1,0 +1,43 @@
+{
+  "id": "569f2fde5892712eaa04",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/marian-croak-responsible-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:26+00:00",
+  "title": "Marian Croak’s vision for responsible AI at Google",
+  "published_at": "2021-02-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/marian-croak-responsible-ai",
+  "description": "The VP of engineering will establish and lead a new center of expertise focused on responsible AI within the research department at Google.",
+  "author": {
+    "@type": "Person",
+    "name": "Sepi Hejazi Moghadam"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "db80edf54788c31d197398871f6cf50f50026227f962f482665f9246835e4c75",
+  "word_count": 619,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/marian-croak-responsible-ai",
+  "last_checked_at": "2026-11-16T11:08:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:33+00:00",
+  "content_updated_at": "2026-11-16T11:08:33+00:00",
+  "path": "articles/google/2021/569f2fde5892712eaa04",
+  "classification_input_hash": "374cf47d2177433622a6635d1a356b5447d045eefd66aa10364af92361e0db65"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "b1e86b3a00b582fd0e07",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:36+00:00",
+  "title": "SynthID Detector — a new portal to help identify AI-generated content",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector",
+  "description": "Learn about the new SynthID Detector portal we announced at I/O to help people understand how the content they see online was generated.",
+  "author": {
+    "@type": "Person",
+    "name": "Pushmeet Kohli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2bf97c393adefb6d7ddff96dbe96fa82e2ea091b1526f1122fe48421e5364572",
+  "word_count": 629,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-synthid-ai-content-detector",
+  "last_checked_at": "2026-11-16T11:06:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "SynthID not only preserves the content’s quality, it acts as a robust watermark that remains detectable even when the content is shared or undergoes a range of transformations.",
+    "productivity": "When you upload an image, audio track, video or piece of text created using Google's AI tools, the portal will scan the media for a SynthID watermark."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:43+00:00",
+  "content_updated_at": "2026-11-16T11:06:43+00:00",
+  "path": "articles/google/2025/b1e86b3a00b582fd0e07",
+  "classification_input_hash": "c1fab5c595db6d44cc5cc0d8db6838043bb1a61212c50dbf1958cc0b33e3c2a8"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "b21bb5a67bd5618c6fc2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/mouse-brain-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:29+00:00",
+  "title": "Mouse brain research is helping us better understand human minds",
+  "published_at": "2024-07-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/mouse-brain-research",
+  "description": "Researchers on our Connectomics team have completed the largest ever AI-assisted digital reconstruction of human brain tissue. Here’s why they’re taking on the mouse brain next.",
+  "author": {
+    "@type": "Person",
+    "name": "Ari Marini"
+  },
+  "resources": [
+    "https://github.com/google/neuroglancer/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/neuroglancer/",
+      "label": "Neuroglancer"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6992708d0f51e82f4c7cb174d4c6e59fea0d134edd09a2d362f158339b92e9f0",
+  "word_count": 1097,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/mouse-brain-research",
+  "last_checked_at": "2026-11-16T11:07:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "map the mouse’s hippocampus — the part of the brain responsible for encoding memories, attention and spatial navigation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:36+00:00",
+  "content_updated_at": "2026-11-16T11:07:36+00:00",
+  "path": "articles/google/2024/b21bb5a67bd5618c6fc2",
+  "classification_input_hash": "ea6d89a3d8cebfc36fd41d8271b97b3a3fac1ff06ad1f38230fe6e93618c0e4c"
+}

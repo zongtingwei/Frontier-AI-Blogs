@@ -1,0 +1,54 @@
+{
+  "id": "b1386714b610c8c0930a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/resilience-in-the-ai-era-google-at-msc-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:44+00:00",
+  "title": "Resilience in the AI era: Google at MSC 2026",
+  "published_at": "2026-02-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/resilience-in-the-ai-era-google-at-msc-2026",
+  "description": "At MSC 2026, Google’s Kent Walker urged a full-stack, AI-driven approach to security to counter sophisticated, enterprise-scale threats.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/blogs/stayingaheadoftheshadows.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/blogs/stayingaheadoftheshadows.pdf",
+      "label": "achieving resilience through technical excellence"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e7406f4841b4e1c5f4ed6e168c51988211b7322dcd573abee2c56a44e9df4fc5",
+  "word_count": 815,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/resilience-in-the-ai-era-google-at-msc-2026",
+  "last_checked_at": "2026-11-16T11:05:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "her team is able to dramatically decrease the cost and time it takes to scan millions of media and social media publications to detect early signals of InfoOps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:52+00:00",
+  "content_updated_at": "2026-11-16T11:05:52+00:00",
+  "path": "articles/google/2026/b1386714b610c8c0930a",
+  "classification_input_hash": "3af55e82efd740d40e629961342d9f835f9d983e4276c4a70ccb01652f42fd22"
+}

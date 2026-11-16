@@ -1,0 +1,47 @@
+{
+  "id": "36c8babe9dc32efee53a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/tabs-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "New document tabs in Google Docs provide a better way to organize your documents ",
+  "published_at": "2024-10-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7073140209517676490",
+  "aliases": [],
+  "feed_published_at": "2024-10-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/tabs-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-07",
+  "content_hash": "a897a6aee7f6d0dca01f45f726726b155faa57dd93017124baca1f6420cbddc3",
+  "word_count": 495,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/tabs-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Structuring your Docs with tabs helps to organize longer documents, brings together existing documents more cohesively, and makes collaboration easier."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:04+00:00",
+  "content_updated_at": "2026-11-16T11:10:04+00:00",
+  "path": "articles/google/2024/36c8babe9dc32efee53a",
+  "classification_input_hash": "c46c274b10cd111c0a822032bbe39cd7848af072c69a0cb3ef20c61852213d4d"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "3597456ad63916f84e80",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/uk-government-harnesses-gemini-to-support-faster-planning-decisions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:46+00:00",
+  "title": "UK government harnesses Gemini to support faster planning decisions",
+  "published_at": "2025-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/uk-government-harnesses-gemini-to-support-faster-planning-decisions",
+  "description": "Extract, built with Gemini, uses the model’s advanced visual reasoning and multi-modal capabilities to help councils turn old planning documents—including blurry maps and handwritten notes—into clear, digital data, speeding up decision-making timelines for council staff who currently receive around 350,000 planning applications in England every year.",
+  "author": {
+    "@type": "Person",
+    "name": "Owen Larter"
+  },
+  "resources": [
+    "https://www.publicfirst.co.uk/wp-content/uploads/2024/11/AI-and-the-Public-Sector_final.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.publicfirst.co.uk/wp-content/uploads/2024/11/AI-and-the-Public-Sector_final.pdf",
+      "label": "how generative AI could help boost public services"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e9ded1ca6e685ad14651a5116e896bc0f879a589afc2efcfaf65feaa59db2688",
+  "word_count": 787,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/uk-government-harnesses-gemini-to-support-faster-planning-decisions",
+  "last_checked_at": "2026-11-16T11:08:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini identifies addresses, road intersections and landmarks visible in the map to generate a modern, geolocated version of the map with Ordnance Survey.",
+    "productivity": "Extract helps councils to quickly convert their mountains of planning documents into digital structured data"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:54+00:00",
+  "content_updated_at": "2026-11-16T11:08:54+00:00",
+  "path": "articles/google/2025/3597456ad63916f84e80",
+  "classification_input_hash": "52d812fb708354b033ae4288dab5118422fb13496a609e112be7cab6910d93a5"
+}

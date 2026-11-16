@@ -1,0 +1,17 @@
+# Connected Sheets：在 Sheets 中分析 BigQuery 海量数据
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2019.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2019-04-10
+
+博客介绍 Connected Sheets beta，通过 Sheets data connector 让用户无需编写 SQL 脚本，即可访问、分析、可视化并协作处理最多 100 亿行 BigQuery 数据。用户可使用公式、Explore、数据透视表和图表，并手动或自动刷新数据；刷新也会更新相关图表、透视表、函数和表格。该功能面向部分企业版、教育企业版和 Drive Enterprise 版本。
+
+### 用途
+
+适合需要把 BigQuery 大规模数据接入熟悉的表格界面、制作数据驱动报告，并与分析师或业务相关方协作的团队。
+
+### 证据与限制
+
+文章描述的是 beta 功能，且仅对 G Suite Enterprise、G Suite Enterprise for Education 和 Drive Enterprise 开放。文中没有提供实际处理速度、并发限制、查询成本或分析准确性数据。
+
+[原文](https://workspaceupdates.googleblog.com/2019/04/connected-sheets-beta.html)

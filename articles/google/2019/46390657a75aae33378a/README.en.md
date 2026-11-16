@@ -1,0 +1,17 @@
+# USB-C Titan Security Keys now available in the US
+
+[Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2019.md) · [Chinese summary](README.md) · [Archived original](original.md)
+
+Published: 2019-10-15
+
+This post introduces USB-C Titan Security Keys now available in the US. The original states: We’re expanding the 2-Step Verification (2SV) options available for Google Accounts by offering a new USB-C. It records the launch context, main changes, and official description provided by Google at the time.
+
+## Practical use
+
+Useful for understanding how Google positioned the product or technology, described its features, and explained its intended use.
+
+## Evidence and limitations
+
+This is a historical post. Product status, interfaces, pricing, and availability may have changed; check current official documentation before use.
+
+[Source](https://workspaceupdates.googleblog.com/2019/10/usb-c-titan-security-keys-now-available.html)

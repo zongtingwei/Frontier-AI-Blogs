@@ -1,0 +1,47 @@
+{
+  "id": "03060438f61f4d160cb8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/session-length-controls-saml-domains.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Session length controls for domains using SAML",
+  "published_at": "2018-04-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6487516649248792332",
+  "aliases": [],
+  "feed_published_at": "2018-04-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/session-length-controls-saml-domains.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-20",
+  "content_hash": "4c4e9f417b25eb59b22295eb1cf21885428819ff2dff250c61b48ac5e140e422",
+  "word_count": 422,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/session-length-controls-saml-domains.html",
+  "last_checked_at": "2026-11-16T11:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a setting that allows G Suite Business, Enterprise, and Education admins to specify the duration of web sessions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:44+00:00",
+  "content_updated_at": "2026-11-16T11:12:44+00:00",
+  "path": "articles/google/2018/03060438f61f4d160cb8",
+  "classification_input_hash": "2fe415f61a11578c0fcd9dc545f850bf257d45285619027f4de0c4cfcdab82ee"
+}

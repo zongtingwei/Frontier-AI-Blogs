@@ -1,0 +1,47 @@
+{
+  "id": "4a482d3a415abba646d5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/take-notes-for-me-google-meet-admin-setting.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "“Take notes for me” in Google Meet is rolling out soon; pre-configure access with a new admin setting",
+  "published_at": "2024-08-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8619662537334585304",
+  "aliases": [],
+  "feed_published_at": "2024-08-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/take-notes-for-me-google-meet-admin-setting.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-08",
+  "content_hash": "69d33e2eca66d980d886eef09ea4890f3d706b2f4feba2aa2da841dc09aaa4e4",
+  "word_count": 370,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/take-notes-for-me-google-meet-admin-setting.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "“Take notes for me,” an AI-powered feature in Google Meet that automatically takes notes during your meetings, will be rolling out soon."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/4a482d3a415abba646d5",
+  "classification_input_hash": "b8159ddedbbf8250ba97670b9535e1e8879728a82827244f18d819e133d9a7a3"
+}

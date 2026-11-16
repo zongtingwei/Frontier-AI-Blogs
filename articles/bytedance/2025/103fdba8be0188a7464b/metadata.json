@@ -1,0 +1,88 @@
+{
+  "id": "103fdba8be0188a7464b",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
+  ],
+  "title": "Meet Seed at CVPR 2025: 12 Papers Accepted and 2 Talks",
+  "published_at": "2025-06-10",
+  "source_language": "en",
+  "source_identity": "seed:260",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/12-篇成果入选-2-场-talk-字节跳动-seed-邀你相聚-cvpr-2025"
+  ],
+  "feed_published_at": "2025-06-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks",
+  "description": "Meet Seed at CVPR 2025: 12 Papers Accepted and 2 Talks",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2405.18428",
+    "https://arxiv.org/pdf/2412.15119",
+    "https://arxiv.org/pdf/2412.17808",
+    "https://arxiv.org/pdf/2501.01320",
+    "https://arxiv.org/pdf/2501.10021",
+    "https://arxiv.org/pdf/2501.12375",
+    "https://github.com/YuqingWang1029/PAR"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2412.15119",
+      "label": "https://arxiv.org/pdf/2412.15119"
+    },
+    {
+      "url": "https://github.com/YuqingWang1029/PAR",
+      "label": "https://github.com/YuqingWang1029/PAR"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.12375",
+      "label": "https://arxiv.org/pdf/2501.12375"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.01320",
+      "label": "https://arxiv.org/pdf/2501.01320"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.10021",
+      "label": "https://arxiv.org/pdf/2501.10021"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.18428",
+      "label": "https://arxiv.org/pdf/2405.18428"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.17808",
+      "label": "https://arxiv.org/pdf/2412.17808"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-06-10",
+  "content_hash": "f8ce2e9226790a82ad51b1471a09fa774fbd4353ec07fc43561b3a4f1b8b155d",
+  "word_count": 3265,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks",
+  "last_checked_at": "2026-11-16T11:19:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SeedVR, a diffusion transformer model designed for generic video restoration"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:33+00:00",
+  "content_updated_at": "2026-11-16T11:19:33+00:00",
+  "path": "articles/bytedance/2025/103fdba8be0188a7464b",
+  "classification_input_hash": "a1e4bf837f10d1614895aa1eb73d649391c2aa1270bdd488d3ef39598f9ce60a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5373bea679fb2ce151ae",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/start-meetings-from-jamboard-on-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Join or start a meeting directly from Jamboard on the web to kickstart collaboration",
+  "published_at": "2022-10-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7732851032918503080",
+  "aliases": [],
+  "feed_published_at": "2022-10-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/start-meetings-from-jamboard-on-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-11",
+  "content_hash": "0eba38d7cf376cd81273c1647f9630350a282e02c6422e337399a82787ffac9c",
+  "word_count": 309,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/start-meetings-from-jamboard-on-web.html",
+  "last_checked_at": "2026-11-16T11:10:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Bringing Google Meet into Jamboard allows everyone in the meeting to collaborate while having a conversation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:52+00:00",
+  "content_updated_at": "2026-11-16T11:10:52+00:00",
+  "path": "articles/google/2022/5373bea679fb2ce151ae",
+  "classification_input_hash": "72d1da5f7fea5994c1f292f8b4a9c63ccdea4cb68d678e6b18b3e1c5670ac10f"
+}

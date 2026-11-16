@@ -1,0 +1,47 @@
+{
+  "id": "14b0126617d8ee754527",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/growing-up-digital-age-gemini-youth",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:16+00:00",
+  "title": "A roadmap for safer generative AI for young people",
+  "published_at": "2026-03-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/growing-up-digital-age-gemini-youth",
+  "description": "Adapted remarks from Google VP Christy Abizaid’s keynote at the \"Growing Up in the Digital Age\" Summit at Google Dublin.",
+  "author": {
+    "@type": "Person",
+    "name": "Christy Abizaid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "089a06335c2da050e75fa303bfa5f9299f52a4e236e5edc9f71356fac1fd3bb9",
+  "word_count": 728,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/growing-up-digital-age-gemini-youth",
+  "last_checked_at": "2026-11-16T11:06:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We use specific classifiers to detect child safety-related queries and prevent harmful outputs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:21+00:00",
+  "content_updated_at": "2026-11-16T11:06:21+00:00",
+  "path": "articles/google/2026/14b0126617d8ee754527",
+  "classification_input_hash": "2a5d6b6a00692f43192e9712c8ccda85091710508c67ec18032341131a9da87e"
+}

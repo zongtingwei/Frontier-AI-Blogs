@@ -1,0 +1,47 @@
+{
+  "id": "0b30c438066c828fc80b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/google-chat-rooms-are-now-spaces.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Google Chat ‘Rooms’ are now ‘Spaces’",
+  "published_at": "2021-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3490233385755013588",
+  "aliases": [],
+  "feed_published_at": "2021-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/google-chat-rooms-are-now-spaces.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-08",
+  "content_hash": "24011de7452879deb33c41741a7305f1368177f0941925aef918e81765a0db9d",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/google-chat-rooms-are-now-spaces.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "spaces will be enhanced with a number of new features such as in-line topic threading, discoverable spaces, and enhanced user roles and moderation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/0b30c438066c828fc80b",
+  "classification_input_hash": "9956fdaffdfdfa63e586e6fdfd64bc880bdd08ad96d035fa431127a1f34a78bb"
+}

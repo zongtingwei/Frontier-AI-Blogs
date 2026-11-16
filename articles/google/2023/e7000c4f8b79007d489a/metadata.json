@@ -1,0 +1,43 @@
+{
+  "id": "e7000c4f8b79007d489a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/tips-to-continue-having-a-safe-and-positive-experience-with-ads",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "title": "5 tips to continue having a safe and positive experience with ads",
+  "published_at": "2023-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-03-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/tips-to-continue-having-a-safe-and-positive-experience-with-ads",
+  "description": "We know that online scams are a growing concern for people everywhere. Some have experienced scams via phone calls, social media sites and even in text messages. Bad actors use online advertising to cause harm as well. We’re committed to keeping you safe online by building products that are secure by default, private by design and put you in control. This promise extends to your online ad experience, which is why we&#x27;re committed to blocking or removing bad advertisements.Yesterday, we released our annual Ads Safety Report which outlines all of the actions we took over the past year to create a safe ads experience including launching or updating 29 advertiser and publisher policies, removing over 5.2 billion ads, and suspending over 6.7 million advertiser accounts.Though it’s our job to do everything we can to block bad ads, sometimes bad actors can temporarily evade our detection. In these circumstances, there are things you can do to help keep yourself safe online. Below are a few tips and tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Alejandro Borgia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "32463262eb8bbef3057b1a447cd02ecf97a4f06fcfc40116f49ab90824c9ead1",
+  "word_count": 811,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/tips-to-continue-having-a-safe-and-positive-experience-with-ads",
+  "last_checked_at": "2026-11-16T11:10:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:44+00:00",
+  "content_updated_at": "2026-11-16T11:10:44+00:00",
+  "path": "articles/google/2023/e7000c4f8b79007d489a",
+  "classification_input_hash": "68a5da7649d3fe1c6d6673c97920d8a4eeb1a2ec961fe07ea0f7302c007c7d5b"
+}

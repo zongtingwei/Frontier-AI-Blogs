@@ -1,0 +1,51 @@
+{
+  "id": "dc2cba51a1b9d71ad2e2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Clinically applicable deep learning for diagnosis and referral in retinal disease",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-major-milestone-for-the-treatment-of-eye-disease/De%20Fauw%20et.%20al%20Nature%20Medicine%202018.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-major-milestone-for-the-treatment-of-eye-disease/De%20Fauw%20et.%20al%20Nature%20Medicine%202018.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-major-milestone-for-the-treatment-of-eye-disease/De%20Fauw%20et.%20al%20Nature%20Medicine%202018.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-major-milestone-for-the-treatment-of-eye-disease/De%20Fauw%20et.%20al%20Nature%20Medicine%202018.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/dc2cba51a1b9d71ad2e2",
+  "content_hash": "d1650da0d70f1a89b2173fb24f907a3b8e536ca4058808383473acdcdfff524b",
+  "file_hash": "6a621ac2cbc41e0499ed2c18d657709a8c3b67388ce7b3a8a56c9512960378ae",
+  "file_path": "files/6a621ac2cbc41e0499ed2c18d657709a8c3b67388ce7b3a8a56c9512960378ae.pdf",
+  "pages": 41,
+  "extraction_quality": {
+    "pages": 41,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6a621ac2cbc41e0499ed2c18d657709a8c3b67388ce7b3a8a56c9512960378ae",
+      "content_hash": "d1650da0d70f1a89b2173fb24f907a3b8e536ca4058808383473acdcdfff524b",
+      "path": "files/6a621ac2cbc41e0499ed2c18d657709a8c3b67388ce7b3a8a56c9512960378ae.pdf",
+      "archived_at": "2026-11-16T15:29:22+00:00"
+    }
+  ],
+  "word_count": 15709,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:22+00:00",
+  "last_checked_at": "2026-11-16T15:29:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease"
+  ],
+  "content_updated_at": "2026-11-16T15:29:22+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:22+00:00"
+}

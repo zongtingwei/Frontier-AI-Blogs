@@ -1,0 +1,60 @@
+{
+  "id": "625b8d462dc429101e66",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-august-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:57+00:00",
+  "title": "New in Gemini: Custom Gems and improved image generation with Imagen 3",
+  "published_at": "2024-08-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-august-2024",
+  "description": "New updates for Gemini include custom Gems and improved image generation with Imagen 3.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Citron"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2408.07009"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2408.07009",
+      "label": "safeguards"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2408.07009",
+      "label": "compared"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "17d156aa9cb461161470177a1f03b1514c6ffce705827a8ed3cc572d2fe6c529",
+  "word_count": 940,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-august-2024",
+  "last_checked_at": "2026-11-16T11:06:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can customize Gems to act as an expert on topics or refine them toward your specific goals. Simply write instructions for your Gem, give it a name, and then chat with it whenever you want.",
+    "productivity": "With Gems, you can create a team of experts to help you think through a challenging project, brainstorm ideas for an upcoming event, or write the perfect caption for a social media post."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:04+00:00",
+  "content_updated_at": "2026-11-16T11:06:04+00:00",
+  "path": "articles/google/2024/625b8d462dc429101e66",
+  "classification_input_hash": "8c2080500d1c3c808e94065fd4e84b40eecbe0b343b20e669b18363fab2f5041"
+}

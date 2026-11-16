@@ -1,0 +1,47 @@
+{
+  "id": "16f9ee0c644b7e7c40ee",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/11/Google-Drive-Search-Chips-Beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": " Refine search results in Google Drive with search chips, launching in beta",
+  "published_at": "2021-11-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4416223222924455864",
+  "aliases": [],
+  "feed_published_at": "2021-11-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/11/Google-Drive-Search-Chips-Beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-11-03",
+  "content_hash": "7eff39eb345c8f22b75c79e3866851c8f12c6338adc11353218378dac682f44f",
+  "word_count": 279,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/11/Google-Drive-Search-Chips-Beta.html",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can use search chips to surface more relevant results"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2021/16f9ee0c644b7e7c40ee",
+  "classification_input_hash": "81bdd29d1b59bf6870defe24b6ec02bc7e10a67d59d61b68067438978374fcfa"
+}

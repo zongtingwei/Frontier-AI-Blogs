@@ -1,0 +1,47 @@
+{
+  "id": "c2b097aba503108a47e4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/preview-download-client-side-encrypted-files-drive-android-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Preview or download client-side encrypted files with Google Drive on Android and iOS",
+  "published_at": "2022-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7848953276165937564",
+  "aliases": [],
+  "feed_published_at": "2022-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/preview-download-client-side-encrypted-files-drive-android-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-17",
+  "content_hash": "9f817af5e5139f68097d131b53f2abe765eee08e515a0b5fdeca9ba09236d2a4",
+  "word_count": 278,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/preview-download-client-side-encrypted-files-drive-android-ios.html",
+  "last_checked_at": "2026-11-16T11:10:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can preview or download client-side encrypted files"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:51+00:00",
+  "content_updated_at": "2026-11-16T11:10:51+00:00",
+  "path": "articles/google/2022/c2b097aba503108a47e4",
+  "classification_input_hash": "043863a2237b525b8de2b2b7748972935d10ea6e5e029b6a291a4d73c0b3bdb4"
+}

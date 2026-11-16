@@ -1,0 +1,47 @@
+{
+  "id": "930deb96c6700929d9e0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/take-notebooks-further-notebooklm-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Take your notebooks further by adding NotebookLM as a source in the Gemini app",
+  "published_at": "2026-01-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8722287606295689245",
+  "aliases": [],
+  "feed_published_at": "2026-01-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/take-notebooks-further-notebooklm-gemini.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-27",
+  "content_hash": "cbb0bf6aee0506ca3c40fba446d82d36f8d0e144fb56e880d33402684eefc394",
+  "word_count": 383,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/take-notebooks-further-notebooklm-gemini.html",
+  "last_checked_at": "2026-11-16T11:06:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "NotebookLM is a powerful tool for synthesizing information from vast document collections, including PDFs, Google Docs, and more, all with clear, citable sources."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:33+00:00",
+  "content_updated_at": "2026-11-16T11:06:33+00:00",
+  "path": "articles/google/2026/930deb96c6700929d9e0",
+  "classification_input_hash": "af6094501011b7196b1ff02b16e0772a79e7288f52be0d008007fd31e33b1545"
+}

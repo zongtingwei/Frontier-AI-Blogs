@@ -1,0 +1,49 @@
+{
+  "id": "cf59f6cd49bd2d0bb0a2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/google-learnlm-gemini-generative-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:44+00:00",
+  "title": "How generative AI expands curiosity and understanding with LearnLM",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/google-learnlm-gemini-generative-ai",
+  "description": "LearnLM is our new Gemini-based family of models for better learning and teaching experiences.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Gomes"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "182d07e04114c477c0f8b18af6ac66bae1007658a65693183e821acb4a8870c7",
+  "word_count": 1097,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/google-learnlm-gemini-generative-ai",
+  "last_checked_at": "2026-11-16T11:34:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today we’re introducing LearnLM: our new family of models fine-tuned for learning, based on Gemini.",
+    "productivity": "These features will help teachers discover new ideas and unique activities, find engaging materials, and differentiate their lessons and content"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:55+00:00",
+  "content_updated_at": "2026-11-16T11:34:55+00:00",
+  "path": "articles/google/2024/cf59f6cd49bd2d0bb0a2",
+  "classification_input_hash": "184b7c11203da96492439f2066fe6d0c06a084bf493d20cd668b6c3c521de81b"
+}

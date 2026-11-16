@@ -1,0 +1,47 @@
+{
+  "id": "15ff69d9c038f4610b71",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/10/share-docs-slides-and-drawings-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Share Docs, Slides and Drawings with people who do not have a Google Account",
+  "published_at": "2013-10-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2225517123278378598",
+  "aliases": [],
+  "feed_published_at": "2013-10-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/10/share-docs-slides-and-drawings-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-10-07",
+  "content_hash": "bf0f35587efa7ea5ff6a730aa281556e6f7c8ac5574f4eea249a991c41a39d99",
+  "word_count": 323,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/10/share-docs-slides-and-drawings-with.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "files shared outside your domain to an email address not linked to an existing Google Account can be viewed without having to sign in"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/15ff69d9c038f4610b71",
+  "classification_input_hash": "d7e1929249e79dc1379ce8ee311c7aba38cbdbac4f45ad971e8eb57aaea9055c"
+}

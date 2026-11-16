@@ -1,0 +1,47 @@
+{
+  "id": "f1b9ede14b60f07469f8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/unified-experience-for-workspace-logs-in-bigquery.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Unified experience for Gmail logs in BigQuery, configure your existing Gmail logs to route to Workspace logs",
+  "published_at": "2022-08-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-991741933935566348",
+  "aliases": [],
+  "feed_published_at": "2022-08-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/unified-experience-for-workspace-logs-in-bigquery.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-10",
+  "content_hash": "21a209b0e13b43942559e84d717eb5b26a2a5d10dd3b7d4f9e10b09d23f85fce",
+  "word_count": 397,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/unified-experience-for-workspace-logs-in-bigquery.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This change will create a single space to access all of your Google Workspace audit events"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/f1b9ede14b60f07469f8",
+  "classification_input_hash": "15095dfcfc0a7abe70b019369c559f2b68fde727b426863394f3d1c01d84c2c9"
+}

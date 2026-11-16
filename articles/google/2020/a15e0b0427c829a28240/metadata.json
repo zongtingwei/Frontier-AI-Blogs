@@ -1,0 +1,47 @@
+{
+  "id": "a15e0b0427c829a28240",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/04/google-sites-templates-banners-family.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "New features for Google Sites: Templates, announcement banners, and access for children with Google Accounts ",
+  "published_at": "2020-04-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5568555498433310926",
+  "aliases": [],
+  "feed_published_at": "2020-04-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/04/google-sites-templates-banners-family.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-04-23",
+  "content_hash": "2bc738b7957b5b1d7fc41c02ebf9d4f2c524521a30577c63d43ae16031bba2ed",
+  "word_count": 896,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/04/google-sites-templates-banners-family.html",
+  "last_checked_at": "2026-11-16T11:11:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using templates to create high-quality sites without requiring design or coding skills can help educational institutions and businesses enable remote learning and workings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:56+00:00",
+  "content_updated_at": "2026-11-16T11:11:56+00:00",
+  "path": "articles/google/2020/a15e0b0427c829a28240",
+  "classification_input_hash": "d4e023ba5aba92b5de3b062abb9a04f1a0a0eb3ff1cf3fca67e1dc25fe5b11a8"
+}

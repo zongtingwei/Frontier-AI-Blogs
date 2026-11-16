@@ -1,0 +1,56 @@
+{
+  "id": "31a5a4839a43517ef8e5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:53+00:00",
+  "title": "Introducing computer use in Gemini 3.5 Flash",
+  "published_at": "2026-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash",
+  "description": "A look at the built-in computer use tool in Gemini 3.5 Flash.",
+  "author": {
+    "@type": "Person",
+    "name": "Mateo Quiros"
+  },
+  "resources": [
+    "https://github.com/google-gemini/computer-use-preview"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/computer-use-preview",
+      "label": "reference implementation"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ebd107b671ec04dcd7627d3024020787be79666c0bfc313cafcf91bdf88e748c",
+  "word_count": 554,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash",
+  "last_checked_at": "2026-11-16T11:18:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we use targeted adversarial training for computer use in Gemini 3.5 Flash",
+    "productivity": "long-horizon and enterprise automation tasks like continuous software testing and knowledge work across professional applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:04+00:00",
+  "content_updated_at": "2026-11-16T11:18:04+00:00",
+  "path": "articles/google/2026/31a5a4839a43517ef8e5",
+  "classification_input_hash": "25a15e0b7261f7a043874e3f6f26ec07924fa9c6b5de0798cfa96fad9ace793a"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "30838fa466d4459f4ad2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/edit-google-drive-videos-in-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Edit your Google Drive videos in your browser, using Google Vids",
+  "published_at": "2025-08-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1299320131819803218",
+  "aliases": [],
+  "feed_published_at": "2025-08-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/edit-google-drive-videos-in-vids.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/gfe_google_vids_one_pager.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/gfe_google_vids_one_pager.pdf",
+      "label": "this one pager"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-08-22",
+  "content_hash": "d6909c1e74e1e6276562461247f06fdd8114a04d4933b2fc13bbb7c7f3d84651",
+  "word_count": 412,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/edit-google-drive-videos-in-vids.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Vids will automatically open the video file, and from there you can further edit as you see fit. For example, you can then trim the clip, add music, add text, and much more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/30838fa466d4459f4ad2",
+  "classification_input_hash": "c76f3a383cea55564c62872d218f1a21fa0e76439a57ef8bb8799e84747926e1"
+}

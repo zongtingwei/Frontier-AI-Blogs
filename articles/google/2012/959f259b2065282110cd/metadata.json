@@ -1,0 +1,43 @@
+{
+  "id": "959f259b2065282110cd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/project-re-brief-documentary",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:08+00:00",
+  "title": "Project Re: Brief, the documentary",
+  "published_at": "2012-06-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/project-re-brief-documentary",
+  "description": "Today we premiered the documentary Project Re: Brief, directed by Doug Pray, at the Cannes Lions International Festival of Creativity.",
+  "author": {
+    "@type": "Person",
+    "name": "Aman Govil"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "625564c44e2a2f0059de49592c48881f2dd0183f558627d14a45af342bdfbf45",
+  "word_count": 314,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/project-re-brief-documentary",
+  "last_checked_at": "2026-11-16T11:13:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:15+00:00",
+  "content_updated_at": "2026-11-16T11:13:15+00:00",
+  "path": "articles/google/2012/959f259b2065282110cd",
+  "classification_input_hash": "af052c782d8136c2e5adcab9abb7476668f7a2d8311ac3a0194f373eb69f9f6b"
+}

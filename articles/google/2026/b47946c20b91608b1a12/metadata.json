@@ -1,0 +1,49 @@
+{
+  "id": "b47946c20b91608b1a12",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/forecast-data-in-connected-sheets-BigQueryML-TimesFM.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Forecast data in Connected Sheets using BigQuery ML and TimesFM",
+  "published_at": "2026-02-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5224409838282593883",
+  "aliases": [],
+  "feed_published_at": "2026-02-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:31+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/forecast-data-in-connected-sheets-BigQueryML-TimesFM.html",
+  "language": "en",
+  "page_published_at": "2026-02-17",
+  "content_hash": "147adaf72e869f8fb52b99a9bd2f561f3d769f9cd0f08cfbb76adb8d26e0a560",
+  "word_count": 302,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/forecast-data-in-connected-sheets-BigQueryML-TimesFM.html",
+  "last_checked_at": "2026-11-16T11:06:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "TimesFM’s powerful foundation model is pre-trained on billions of data points from real-world datasets",
+    "productivity": "Users can now predict future sales, demand volume, or other key business metrics without needing to write SQL, use Python, or customize and train their own models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:31+00:00",
+  "content_updated_at": "2026-11-16T11:06:31+00:00",
+  "path": "articles/google/2026/b47946c20b91608b1a12",
+  "classification_input_hash": "3204631130d1238893de5bf8524badf4c21e5b0e13762092dff5cfd8fe4719b4"
+}

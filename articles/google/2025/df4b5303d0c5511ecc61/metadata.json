@@ -1,0 +1,44 @@
+{
+  "id": "df4b5303d0c5511ecc61",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-generative-ai-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:23+00:00",
+  "title": "Google Workspace business customers now get the latest in generative AI.",
+  "published_at": "2025-01-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-15",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-generative-ai-features",
+  "description": "Google Workspace is now adding the latest generative AI capabilities to both its Business and Enterprise plans — without the need to purchase any add-ons. These features…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3202409c7e2d063696fb81e122eb58ffda228f25d17a9279472dadd943e7b9f8",
+  "word_count": 173,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-generative-ai-features",
+  "last_checked_at": "2026-11-16T11:35:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can summarize emails, get help creating professional documents, slides and spreadsheets, and even take notes during meetings with help from AI."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:34+00:00",
+  "content_updated_at": "2026-11-16T11:35:34+00:00",
+  "path": "articles/google/2025/df4b5303d0c5511ecc61",
+  "classification_input_hash": "2e74a2441d74396a8965844c3c3bc0f5b601638f40dc0a815babb64609fcc490"
+}

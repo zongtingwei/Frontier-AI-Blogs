@@ -1,0 +1,46 @@
+{
+  "id": "75451145d3af88edecd7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/android-multi-step-tasks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:28+00:00",
+  "title": "Let Gemini handle your multi-step daily tasks on Android.",
+  "published_at": "2026-02-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/android-multi-step-tasks",
+  "description": "Launching soon for Pixel 10 and Samsung Galaxy S26 Series, you can offload multi-step tasks to Gemini.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9a8162507694733f22e41010e71bea853951aa65cc822db8693c757403533c01",
+  "word_count": 251,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/android-multi-step-tasks",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini automates the task by running the app you need in a secure, virtual window on your phone.",
+    "productivity": "Simply long-press the power button and ask Gemini to help book you a ride home or reorder your last meal on DoorDash."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2026/75451145d3af88edecd7",
+  "classification_input_hash": "6d55b2fd6595642c1554e61d7c8ce92042271db30f883bcaf9ee0fd35c7c50ec"
+}

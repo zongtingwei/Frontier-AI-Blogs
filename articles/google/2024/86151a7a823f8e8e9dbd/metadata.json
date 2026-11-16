@@ -1,0 +1,43 @@
+{
+  "id": "86151a7a823f8e8e9dbd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-to-spot-scams-and-what-to-do-if-you-encounter-one",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-10-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:03+00:00",
+  "title": "How to spot scams, and what to do if you encounter one",
+  "published_at": "2024-10-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-10-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-to-spot-scams-and-what-to-do-if-you-encounter-one",
+  "description": "We’re sharing some of our top tips for spotting email, phone, text and web scams, and what to do if you encounter one.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8560176434dfd4375fb1211447aeccb6f80a56ed13fb16cc689aaf4b2cca785e",
+  "word_count": 1407,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-to-spot-scams-and-what-to-do-if-you-encounter-one",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/86151a7a823f8e8e9dbd",
+  "classification_input_hash": "bbbdf2e79d5d8b57ed86a08a0a6664e5806751146824f2a4edfda576296a134e"
+}

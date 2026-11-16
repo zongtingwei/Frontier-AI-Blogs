@@ -1,0 +1,47 @@
+{
+  "id": "36c3b60342e83ac0313d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/set-custom-time-period-for-automatically-deleting-messages-in-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Set a custom time period for messages to automatically be deleted in Google Chat",
+  "published_at": "2023-04-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5197494147125873738",
+  "aliases": [],
+  "feed_published_at": "2023-04-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/set-custom-time-period-for-automatically-deleting-messages-in-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-28",
+  "content_hash": "b3575786958b18b61a38a8ab24c350e589fd56bae66346fba0ff5bd85c7cd52a",
+  "word_count": 317,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/set-custom-time-period-for-automatically-deleting-messages-in-google-chat.html",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can now define a duration after which their users' messages in Google Chat will be deleted automatically"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/36c3b60342e83ac0313d",
+  "classification_input_hash": "8df6e38664d86409c7b8404e3ac15dc9ca749a3dd7b1d85bd74ef88d6b34d4be"
+}

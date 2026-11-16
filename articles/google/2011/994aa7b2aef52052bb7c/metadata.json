@@ -1,0 +1,47 @@
+{
+  "id": "994aa7b2aef52052bb7c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/09/new-version-of-google-apps-migration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "New version of Google Apps Migration for Lotus Notes tool available",
+  "published_at": "2011-09-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2582651319637038510",
+  "aliases": [],
+  "feed_published_at": "2011-09-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/09/new-version-of-google-apps-migration.html",
+  "language": "en",
+  "page_published_at": "2011-09-13",
+  "content_hash": "046818635ce078c30a1ea4e86c4f26247d50d543f4e98752eee00b6d9948485b",
+  "word_count": 309,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/09/new-version-of-google-apps-migration.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Calendar migration performance is improved (as much as 50% faster in R3.1.3)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/994aa7b2aef52052bb7c",
+  "classification_input_hash": "a769f09dd23664ba87cc3455e69cfbb4f556b8e3e5f7e2b40d602ea2083a79a8"
+}

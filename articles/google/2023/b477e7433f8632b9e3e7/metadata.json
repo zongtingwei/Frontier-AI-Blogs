@@ -1,0 +1,49 @@
+{
+  "id": "b477e7433f8632b9e3e7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/9-ways-we-use-ai-in-our-products",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:25+00:00",
+  "title": "9 ways we use AI in our products",
+  "published_at": "2023-01-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/9-ways-we-use-ai-in-our-products",
+  "description": "Here are nine ways we use AI today to make our products even more helpful.",
+  "author": {
+    "@type": "Person",
+    "name": "Justin Burr"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "062d14adc7c0ab450197b938b24b5d544ebfb5d9c294704347df95b6fb8825a8",
+  "word_count": 921,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/9-ways-we-use-ai-in-our-products",
+  "last_checked_at": "2026-11-16T11:07:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The Natural Language Processing (NLP) AI technology developed for Assistant allows it to understand and respond in a way that mimics human communication",
+    "productivity": "advertisers simply tell us their campaign goals and share their creative assets, and AI will automatically produce and run a highly effective ad campaign across all of Google’s properties, to meet their budget."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:32+00:00",
+  "content_updated_at": "2026-11-16T11:07:32+00:00",
+  "path": "articles/google/2023/b477e7433f8632b9e3e7",
+  "classification_input_hash": "d8793a50a49380b02a4ed23083d566aef4aff9a47c586b9a0c99ea4ab9797b29"
+}

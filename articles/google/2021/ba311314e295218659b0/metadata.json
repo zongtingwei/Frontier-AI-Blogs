@@ -1,0 +1,47 @@
+{
+  "id": "ba311314e295218659b0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/04/school-matches-in-originality-reports-for-education-customers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "School matches are available in originality reports for Education customers ",
+  "published_at": "2021-04-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6682299193712618188",
+  "aliases": [],
+  "feed_published_at": "2021-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/04/school-matches-in-originality-reports-for-education-customers.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-04-14",
+  "content_hash": "3948ff3799821b31a98ec463df1d0daad5408ba55e9dbc7ff0dda39c35e06d88",
+  "word_count": 275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/04/school-matches-in-originality-reports-for-education-customers.html",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This can make it easier for instructors to evaluate the academic integrity of the student’s work and provide them with constructive feedback."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/ba311314e295218659b0",
+  "classification_input_hash": "7eb79d78c0967c709f7208259a8e1a012dfe75983378a3e883947295a3ccc051"
+}

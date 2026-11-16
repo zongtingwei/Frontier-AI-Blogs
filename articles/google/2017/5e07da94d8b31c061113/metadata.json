@@ -1,0 +1,51 @@
+{
+  "id": "5e07da94d8b31c061113",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "REBAR: Low-variance, unbiased gradient estimates for discrete latent variable models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.07370",
+  "canonical_url": "https://arxiv.org/pdf/1703.07370",
+  "final_url": "https://arxiv.org/pdf/1703.07370",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.07370"
+  ],
+  "published_at": "2017-11-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/5e07da94d8b31c061113",
+  "content_hash": "1ac029b13573fb69c04e191b07d9054ffa7e1be67a20f8d7e2c7d5536f277032",
+  "file_hash": "a81f6e724d73460b2714787761370ee713f365062014aea99499ec0e0f738961",
+  "file_path": "files/a81f6e724d73460b2714787761370ee713f365062014aea99499ec0e0f738961.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a81f6e724d73460b2714787761370ee713f365062014aea99499ec0e0f738961",
+      "content_hash": "1ac029b13573fb69c04e191b07d9054ffa7e1be67a20f8d7e2c7d5536f277032",
+      "path": "files/a81f6e724d73460b2714787761370ee713f365062014aea99499ec0e0f738961.pdf",
+      "archived_at": "2026-11-16T15:27:22+00:00"
+    }
+  ],
+  "word_count": 8345,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:22+00:00",
+  "last_checked_at": "2026-11-16T15:27:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:27:22+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:22+00:00"
+}

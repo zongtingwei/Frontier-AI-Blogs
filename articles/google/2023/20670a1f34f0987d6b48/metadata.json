@@ -1,0 +1,43 @@
+{
+  "id": "20670a1f34f0987d6b48",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/ads-privacy-questions-answered",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:29+00:00",
+  "title": "Your top questions about ads privacy at Google, answered",
+  "published_at": "2023-02-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/ads-privacy-questions-answered",
+  "description": "Answering people’s most commonly asked questions about Google ads and privacy.",
+  "author": {
+    "@type": "Person",
+    "name": "Karin Hennessy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b5950abd642b0535e3820696ac66fe0538f90b21c5a534d855ff436380435af0",
+  "word_count": 903,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/ads-privacy-questions-answered",
+  "last_checked_at": "2026-11-16T11:02:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:37+00:00",
+  "content_updated_at": "2026-11-16T11:02:37+00:00",
+  "path": "articles/google/2023/20670a1f34f0987d6b48",
+  "classification_input_hash": "225975b349743733d13e3bcdaa7add5480ed1f02462ff24efc6950a758f6ce24"
+}

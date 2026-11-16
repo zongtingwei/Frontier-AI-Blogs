@@ -1,0 +1,69 @@
+{
+  "id": "e0f83112be4280c446fd",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/codeqwen1.5",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:codeqwen1.5",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/codeqwen1.5"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Code with CodeQwen1.5",
+  "published_at": "2024-04-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-04-16",
+  "canonical_url": "https://qwenlm.github.io/blog/codeqwen1.5",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nIntroduction The advent of advanced programming tools, which harnesses the power of large language models (LLMs), has significantly enhanced programmer productivity and accuracy. Notwithstanding these advancements, dominant coding assistants like Github Copilot, built upon proprietary LLMs, pose notable challenges in terms of cost, privacy, security, and potential copyright infringement. Recognizing the imperative for a more transparent and accessible alternative, the open-source community has embarked on a concerted endeavor to develop open codeLLMs.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/CodeQwen1.5",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/spaces/Qwen/CodeQwen1.5-7b-Chat-demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/CodeQwen1.5",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/CodeQwen1.5-7b-Chat-demo",
+      "label": "DEMO"
+    }
+  ],
+  "language": "en",
+  "content_hash": "6f35318a28c8459c909184a1dfb9df4482f42a85ef3e0cbc91a94da3ad180873",
+  "word_count": 1276,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/codeqwen1.5",
+  "last_checked_at": "2026-11-16T11:13:40+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-8553\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "CodeQwen1.5-7B, a specialized codeLLM built upon the Qwen1.5 language model. CodeQwen1.5-7B has been pretrained with around 3 trillion tokens of code-related data.",
+    "productivity": "We believe this model can significantly enhance developer productivity and streamline software development workflows within diverse technological environments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:40+00:00",
+  "content_updated_at": "2026-11-16T11:13:40+00:00",
+  "path": "articles/qwen/2024/e0f83112be4280c446fd",
+  "classification_input_hash": "fb42276072f3786742dfb20cec270b48ef50eabe4bb54dfbe175b6728dc8592b"
+}

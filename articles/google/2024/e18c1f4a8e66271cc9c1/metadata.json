@@ -1,0 +1,47 @@
+{
+  "id": "e18c1f4a8e66271cc9c1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/release-notes-08-23-24.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Workspace Updates Weekly Recap -  August 23, 2024",
+  "published_at": "2024-08-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3536551595467044053",
+  "aliases": [],
+  "feed_published_at": "2024-08-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/release-notes-08-23-24.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-23",
+  "content_hash": "fe3f4e067681ea4e2ad1e039107a195566209db970e7842bb279943066baa545",
+  "word_count": 659,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/release-notes-08-23-24.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re building upon this by introducing the ability to send an email to any collaborator if you are a file owner or editor."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/e18c1f4a8e66271cc9c1",
+  "classification_input_hash": "eb74840b0062a4ba445892daaffbfa277a5cac5eed48ed6fade39a51e22ea91a"
+}

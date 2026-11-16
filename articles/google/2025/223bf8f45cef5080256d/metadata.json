@@ -1,0 +1,47 @@
+{
+  "id": "223bf8f45cef5080256d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/up-to-20-conditional-notifications-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Configure up to 20 conditional notifications per Google Sheet",
+  "published_at": "2025-09-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6455925400754562137",
+  "aliases": [],
+  "feed_published_at": "2025-09-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/up-to-20-conditional-notifications-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-25",
+  "content_hash": "90ce98b654396d16842e5e162997103c4158b86e1ab89479eeeb4df0ff4cb0c1",
+  "word_count": 241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/up-to-20-conditional-notifications-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For example, users can choose to be notified when a given task’s status changes or when they are added as an assignee."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/223bf8f45cef5080256d",
+  "classification_input_hash": "89d1e79b6b88e7ca80a8596cff1a0dfb5c0978ec56159e4092757e74f1abca3e"
+}

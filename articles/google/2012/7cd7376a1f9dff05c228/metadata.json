@@ -1,0 +1,47 @@
+{
+  "id": "7cd7376a1f9dff05c228",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/04/scheduled-release-track-features-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Scheduled Release track features update 4/3/12",
+  "published_at": "2012-04-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-807241447824946580",
+  "aliases": [],
+  "feed_published_at": "2012-04-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/04/scheduled-release-track-features-update.html",
+  "language": "en",
+  "page_published_at": "2012-04-03",
+  "content_hash": "8cd9fc2c9b4ebb84b26ebc2b39f2364dbeb824c22fb4d4f7dfc5639c13d08ba0",
+  "word_count": 144,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/04/scheduled-release-track-features-update.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Spreadsheets- Left-to-right support for the menu and formula bar"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/7cd7376a1f9dff05c228",
+  "classification_input_hash": "04c53296c97d419529a804c133f8b0ca17412a5c6b30d40ef55f5dddffb70c75"
+}

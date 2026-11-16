@@ -8,7 +8,8 @@
   "title": "Qwen4-Max: Your New Teammate Has Arrived",
   "published_at": "2026-11-16",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
@@ -44,5 +45,8 @@
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-11-16T07:13:33+00:00",
   "path": "articles/qwen/2026/756563a4144915c6b62a",
-  "classification_input_hash": "b06cc78603ae2b5ceda62792c7cb882e30b1ada444b151015df46d8ecaec7902"
+  "classification_input_hash": "b06cc78603ae2b5ceda62792c7cb882e30b1ada444b151015df46d8ecaec7902",
+  "aliases": [],
+  "source_identity": "qwen:qwen4-max",
+  "source_language": "en-US"
 }

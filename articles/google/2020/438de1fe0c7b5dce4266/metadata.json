@@ -1,0 +1,47 @@
+{
+  "id": "438de1fe0c7b5dce4266",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/06/edit-calendar-events-directly-from-gmail-and-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Edit Calendar events directly from Gmail and Docs",
+  "published_at": "2020-06-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4760875805348193950",
+  "aliases": [],
+  "feed_published_at": "2020-06-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/06/edit-calendar-events-directly-from-gmail-and-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-06-11",
+  "content_hash": "7f9e7ed5559b3c4664b185d2c69b60b15028442b69bfad890ed736294e76014c",
+  "word_count": 134,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/06/edit-calendar-events-directly-from-gmail-and-docs.html",
+  "last_checked_at": "2026-11-16T11:11:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now edit Google Calendar events in the quick-access side panel in Gmail and Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:51+00:00",
+  "content_updated_at": "2026-11-16T11:11:51+00:00",
+  "path": "articles/google/2020/438de1fe0c7b5dce4266",
+  "classification_input_hash": "137894744ddc81d30829276c5ecfa7575ece2445af7b7c19450a2474f1e9d5d6"
+}

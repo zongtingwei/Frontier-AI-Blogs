@@ -1,0 +1,65 @@
+{
+  "id": "dbc0b5b66b84ef122446",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/traffic-prediction-with-advanced-graph-neural-networks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:40+00:00",
+  "title": "Traffic prediction with advanced Graph Neural Networks",
+  "published_at": "2020-09-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/traffic-prediction-with-advanced-graph-neural-networks",
+  "description": "By partnering with Google, DeepMind is able to bring the benefits of AI to billions of people all over the world. From reuniting a speech-impaired user with his original voice, to helping users disco…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Oliver Lange"
+    },
+    {
+      "@type": "Person",
+      "name": "Luis Perez"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1805.09801",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1805.09801",
+      "label": "MetaGradients"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "370e345a9b8373a64f7a2c362b8e9a616afc12e395ea4886f729bb960c3cd0f1",
+  "word_count": 1820,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/traffic-prediction-with-advanced-graph-neural-networks",
+  "last_checked_at": "2026-11-16T11:04:48+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In the end, the final model and techniques led to a successful launch, improving the accuracy of ETAs on Google Maps and Google Maps Platform APIs around the world."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:48+00:00",
+  "content_updated_at": "2026-11-16T11:04:48+00:00",
+  "path": "articles/google/2020/dbc0b5b66b84ef122446",
+  "classification_input_hash": "6404c2c89255968dc1bbb42f0fae431f4e5b99e7e288c40110106b47489ad7d5"
+}

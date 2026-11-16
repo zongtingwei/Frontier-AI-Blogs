@@ -1,0 +1,50 @@
+{
+  "id": "c775f203f583e33b82a3",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen-tts",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen-tts",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen-tts"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Time to Speak Some Dialects, Qwen-TTS!",
+  "published_at": "2025-06-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-06-27",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen-tts",
+  "description": "API DISCORD\nIntroduction Here we introduce the latest update of Qwen-TTS (qwen-tts-latest or qwen-tts-2025-05-22) through Qwen API . Trained on a large-scale dataset encompassing over millions of hours of speech, Qwen-TTS achieves human-level naturalness and expressiveness. Notably, Qwen-TTS automatically adjusts prosody, pacing, and emotional inflections in response to the input text. Notably, Qwen-TTS supports the generation of 3 Chinese dialects, including Pekingese, Shanghainese, and Sichuanese.\nAs of now, Qwen-TTS supports 7 Chinese-English bilingual voices, including Cherry, Ethan, Chelsie, Serena, Dylan (Pekingese), Jada (Shanghainese) and Sunny (Sichuanese).",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "48add82d16e25ffc6424c5a396997a48389267dc8705a1d93137d1966ced702b",
+  "word_count": 664,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen-tts",
+  "last_checked_at": "2026-11-16T11:13:43+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-a1a0\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen-TTS automatically adjusts prosody, pacing, and emotional inflections in response to the input text"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:43+00:00",
+  "content_updated_at": "2026-11-16T11:13:43+00:00",
+  "path": "articles/qwen/2025/c775f203f583e33b82a3",
+  "classification_input_hash": "5e18abf223454ff99b97071c6d00a49a2d77512fc1510d9d5aad448fef3e17d9"
+}

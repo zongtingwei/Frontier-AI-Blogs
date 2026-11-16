@@ -1,0 +1,51 @@
+{
+  "id": "5f63fad6677a74c4742e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Nevis'22: A Stream of 100 Tasks Sampled from 30 Years of Computer Vision Research",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2211.11747",
+  "canonical_url": "https://arxiv.org/pdf/2211.11747",
+  "final_url": "https://arxiv.org/pdf/2211.11747",
+  "aliases": [
+    "https://arxiv.org/pdf/2211.11747"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/5f63fad6677a74c4742e",
+  "content_hash": "2a22b892d14c4118ff31c38a8880ed9be446ef5c6676a738bc3de912029531cf",
+  "file_hash": "2d4272035c63b6e99b127388850b21151cf893531756717b17baffc819c4f5bd",
+  "file_path": "files/2d4272035c63b6e99b127388850b21151cf893531756717b17baffc819c4f5bd.pdf",
+  "pages": 74,
+  "extraction_quality": {
+    "pages": 74,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2d4272035c63b6e99b127388850b21151cf893531756717b17baffc819c4f5bd",
+      "content_hash": "2a22b892d14c4118ff31c38a8880ed9be446ef5c6676a738bc3de912029531cf",
+      "path": "files/2d4272035c63b6e99b127388850b21151cf893531756717b17baffc819c4f5bd.pdf",
+      "archived_at": "2026-11-16T15:30:26+00:00"
+    }
+  ],
+  "word_count": 27614,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:26+00:00",
+  "last_checked_at": "2026-11-16T15:30:26+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/benchmarking-the-next-generation-of-never-ending-learners"
+  ],
+  "content_updated_at": "2026-11-16T15:30:26+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:26+00:00"
+}

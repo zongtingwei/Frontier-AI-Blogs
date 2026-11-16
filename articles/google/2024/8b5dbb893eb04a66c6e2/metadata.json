@@ -1,0 +1,47 @@
+{
+  "id": "8b5dbb893eb04a66c6e2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/04/release-notes-04-19-2024.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - April 19, 2024",
+  "published_at": "2024-04-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-380514173165632152",
+  "aliases": [],
+  "feed_published_at": "2024-04-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/04/release-notes-04-19-2024.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-04-19",
+  "content_hash": "80d6d82fb6f148e1599481a89600ee361e0c5e645b767e49c3ca6f301befdecb",
+  "word_count": 758,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/04/release-notes-04-19-2024.html",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Presenters and their appointed co-annotators can use these tools to highlight content or make other notations over presented content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/8b5dbb893eb04a66c6e2",
+  "classification_input_hash": "3d36a0d82d20ef2def3971e5e58da36f06e4c2997254ce689e9337435ced9c82"
+}

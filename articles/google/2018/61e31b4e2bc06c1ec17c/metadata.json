@@ -1,0 +1,43 @@
+{
+  "id": "61e31b4e2bc06c1ec17c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-announces-intent-to-acquire-velostrata",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-05-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:48+00:00",
+  "title": "Google announces intent to acquire Velostrata",
+  "published_at": "2018-05-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-05-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-announces-intent-to-acquire-velostrata",
+  "description": "Google is excited to announce that it has entered into an agreement to acquire Israel-based Velostrata, a leader in enterprise cloud migration technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Eyal Manor"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ce84f69b0a236f7fa744674cc7b7358d7aa4407fce31e82a51d2a068792fc9fc",
+  "word_count": 309,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-announces-intent-to-acquire-velostrata",
+  "last_checked_at": "2026-11-16T11:20:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:59+00:00",
+  "content_updated_at": "2026-11-16T11:20:59+00:00",
+  "path": "articles/google/2018/61e31b4e2bc06c1ec17c",
+  "classification_input_hash": "1e14b21ff01b2aa310d900bea972d836f7f87a9c83c6cef59c1c827f572fc091"
+}

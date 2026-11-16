@@ -1,0 +1,43 @@
+{
+  "id": "dd8ef5c0284d2d9b051f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-beam-uso-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:35+00:00",
+  "title": "Google Beam is working with the USO to support military families.",
+  "published_at": "2025-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-beam-uso-partnership",
+  "description": "Learn more about Google’s work with the USO and how it plans to launch a program that will enable service members to stay in touch with loved ones.",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew Nartker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a3e0a8f623c224b09ebf6042cf805e0482a0b4804fa306d662ea30f1a751da4",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-beam-uso-partnership",
+  "last_checked_at": "2026-11-16T11:05:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:42+00:00",
+  "content_updated_at": "2026-11-16T11:05:42+00:00",
+  "path": "articles/google/2025/dd8ef5c0284d2d9b051f",
+  "classification_input_hash": "f8023d8aaa0166115746c9b8aca442f4e569f801a578e43ad86ac86322307eba"
+}

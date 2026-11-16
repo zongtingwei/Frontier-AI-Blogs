@@ -1,0 +1,47 @@
+{
+  "id": "96c5e852ef49a84233fc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/get-quantitative-insights-from-text-responses-with-gemini-in-forms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Get quantitative insights from text responses with Gemini in Google Forms",
+  "published_at": "2026-02-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5799369852531558058",
+  "aliases": [],
+  "feed_published_at": "2026-02-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:30+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/get-quantitative-insights-from-text-responses-with-gemini-in-forms.html",
+  "language": "en",
+  "page_published_at": "2026-02-24",
+  "content_hash": "b02043c01f2977b941a075008c7af146e753b51e60b906afbf4492a2bd6ef83a",
+  "word_count": 658,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/get-quantitative-insights-from-text-responses-with-gemini-in-forms.html",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The form editor can view the count of text responses in different themes and view a chart to show the percentage of responses across the different themes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2026/96c5e852ef49a84233fc",
+  "classification_input_hash": "aed68d4ae35c5d606dd5e78dcbf4a444b7beb2968f970fe70effcd0172786cad"
+}

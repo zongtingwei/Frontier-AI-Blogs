@@ -1,0 +1,51 @@
+{
+  "id": "527d12684a34af5d5cf4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Prospective multi-pathogen disease forecasting using autonomous LLM-guided tree search",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2605.16238",
+  "canonical_url": "https://arxiv.org/pdf/2605.16238",
+  "final_url": "https://arxiv.org/pdf/2605.16238",
+  "aliases": [
+    "https://arxiv.org/pdf/2605.16238"
+  ],
+  "published_at": "2026-10-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/527d12684a34af5d5cf4",
+  "content_hash": "31034a71dc2be0a6c350a271a1efbcf9071faf9027e8828e88c09dc5be91ab6c",
+  "file_hash": "aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df",
+  "file_path": "files/aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df.pdf",
+  "pages": 60,
+  "extraction_quality": {
+    "pages": 60,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df",
+      "content_hash": "31034a71dc2be0a6c350a271a1efbcf9071faf9027e8828e88c09dc5be91ab6c",
+      "path": "files/aabc6c37861c9e656d8842e9c20cdec8d06ae478dcccbfd7e1eec61c465623df.pdf",
+      "archived_at": "2026-11-16T15:36:39+00:00"
+    }
+  ],
+  "word_count": 21871,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:39+00:00",
+  "last_checked_at": "2026-11-16T15:36:39+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts"
+  ],
+  "content_updated_at": "2026-11-16T15:36:39+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:39+00:00"
+}

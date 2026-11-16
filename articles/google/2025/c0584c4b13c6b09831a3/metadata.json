@@ -1,0 +1,93 @@
+{
+  "id": "c0584c4b13c6b09831a3",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/beyond-the-terminal-gemini-cli-comes-to-zed",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:22+00:00",
+  "title": "Gemini CLI 現已整合至 Zed 程式碼編輯器",
+  "published_at": "2025-08-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-28",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/beyond-the-terminal-gemini-cli-comes-to-zed",
+  "description": "Google 與 Zed 合作，將 Gemini CLI 直接整合至 Zed 程式碼編輯器，為開發者帶來強大的 AI 功能，實現更快速、更專注的程式設計體驗。透過這項整合，開發者可以進行即時程式碼生成、立即獲得解答、在終端機中自然對話，並享有一個針對 AI 生成變更的無縫審查工作流程。",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan J. Salva"
+  },
+  "resources": [
+    "https://github.com/google-gemini/gemini-cli",
+    "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/configuration.md",
+    "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/themes.md",
+    "https://github.com/google-gemini/gemini-cli/blob/main/docs/core/tools-api.md",
+    "https://github.com/google-gemini/gemini-cli/blob/main/docs/extension.md",
+    "https://github.com/google-gemini/gemini-cli/blob/main/docs/telemetry.md",
+    "https://github.com/google-gemini/gemini-cli/blob/main/docs/tools/mcp-server.md",
+    "https://github.com/google-gemini/gemini-cli/blob/main/docs/tools/memory.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/tools/mcp-server.md",
+      "label": "MCP"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/tools/memory.md",
+      "label": "基於 Markdown 的指令"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/themes.md",
+      "label": "配色主題"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/extension.md",
+      "label": "自訂擴充功能"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/core/tools-api.md",
+      "label": "自訂工具"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/configuration.md",
+      "label": "自訂配置"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/docs/telemetry.md",
+      "label": "OpenTelemetry"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "label": "Gemini CLI"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "label": "GitHub 加入我們的社群"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "84d3b3a3afa1354f8d199556ead532d107cad126c0b8d903076bdc9e47512760",
+  "word_count": 681,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/beyond-the-terminal-gemini-cli-comes-to-zed",
+  "last_checked_at": "2026-11-16T11:19:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "即時生成與重構程式碼：只要編寫一段註解、按下快捷鍵，就能立即生成一個函式（function）"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:33+00:00",
+  "content_updated_at": "2026-11-16T11:19:33+00:00",
+  "path": "articles/google/2025/c0584c4b13c6b09831a3",
+  "classification_input_hash": "c9c98d055cd426591857c9f5fc99fa677fc8d0fd17add9a2e3b12fec9340603e"
+}

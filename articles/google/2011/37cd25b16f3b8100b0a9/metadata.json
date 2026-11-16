@@ -1,0 +1,47 @@
+{
+  "id": "37cd25b16f3b8100b0a9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/02/2-step-authentication-now-available-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "2-Step verification now available to Google Apps (free) edition",
+  "published_at": "2011-02-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4575523777304039412",
+  "aliases": [],
+  "feed_published_at": "2011-02-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/02/2-step-authentication-now-available-to.html",
+  "language": "en",
+  "page_published_at": "2011-02-10",
+  "content_hash": "6be2d0c9be47f5c2608f6bce09e10f2bda3db1b472bcfffec53b41d144709c0a",
+  "word_count": 417,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/02/2-step-authentication-now-available-to.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "it requires two means of identification to sign in to a Google Apps account"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/37cd25b16f3b8100b0a9",
+  "classification_input_hash": "60b8f268e7d0eadcf16b4c5e04d8f712df28d108aa6195c7a064cb7244bcb1b5"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e8c4815f2e0a683e879e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-help-read-language-life",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:51+00:00",
+  "title": "Machine learning can help read the language of life",
+  "published_at": "2022-03-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/machine-learning-can-help-read-language-life",
+  "description": "Proteins are an essential part of all organisms, but we still don’t understand what many of them do. Our latest AI models will help uncover millions of protein purposes. This article discusses Google's work in uncovering these building blocks of life.",
+  "author": {
+    "@type": "Person",
+    "name": "Max Bileschi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "52878a15974d4fa98f4a34d8eb791c5084b5e36c2aa4afa5ce046baac8833e90",
+  "word_count": 492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/machine-learning-can-help-read-language-life",
+  "last_checked_at": "2026-11-16T11:06:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Our ML models helped annotate 6.8 million more protein regions in the database."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:58+00:00",
+  "content_updated_at": "2026-11-16T11:06:58+00:00",
+  "path": "articles/google/2022/e8c4815f2e0a683e879e",
+  "classification_input_hash": "6aeedda49765107a0ec3227aaad80daa9b78c32fbb980dbab410dba5e93cb2d2"
+}

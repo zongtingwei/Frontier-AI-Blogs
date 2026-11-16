@@ -1,0 +1,72 @@
+{
+  "id": "380631352b9e2cac6f0b",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen3",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen3",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen3"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:47+00:00",
+  "title": "Qwen3: Think Deeper, Act Faster",
+  "published_at": "2025-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-29",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen3",
+  "description": "QWEN CHAT GitHub Hugging Face ModelScope Kaggle DEMO DISCORD\nIntroduction Today, we are excited to announce the release of Qwen3, the latest addition to the Qwen family of large language models. Our flagship model, Qwen3-235B-A22B, achieves competitive results in benchmark evaluations of coding, math, general capabilities, etc., when compared to other top-tier models such as DeepSeek-R1, o1, o3-mini, Grok-3, and Gemini-2.5-Pro. Additionally, the small MoE model, Qwen3-30B-A3B, outcompetes QwQ-32B with 10 times of activated parameters, and even a tiny model like Qwen3-4B can rival the performance of Qwen2.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-Agent",
+    "https://github.com/QwenLM/Qwen3",
+    "https://huggingface.co/collections/Qwen/qwen3-67dd247413f0e2e4f653967f",
+    "https://huggingface.co/spaces/Qwen/Qwen3-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen3",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen3-67dd247413f0e2e4f653967f",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen3-Demo",
+      "label": "DEMO"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "label": "Qwen-Agent"
+    }
+  ],
+  "language": "en",
+  "content_hash": "b18a0b8f0efa74a7915fa718e05e11d567c100ae61daffa27ee1e906d2698364",
+  "word_count": 2169,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen3",
+  "last_checked_at": "2026-11-16T11:13:54+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-117d6\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "(1) long chain-of-thought (CoT) cold start, (2) reasoning-based reinforcement learning (RL), (3) thinking mode fusion, and (4) general RL"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:54+00:00",
+  "content_updated_at": "2026-11-16T11:13:54+00:00",
+  "path": "articles/qwen/2025/380631352b9e2cac6f0b",
+  "classification_input_hash": "e02a69f4904a696d67b583bbad24f427d28ae4d18ad4377d6666e10f4c9d7bdd"
+}

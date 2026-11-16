@@ -1,0 +1,47 @@
+{
+  "id": "290053c2f40cd31c963e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/06/manage-google-meet-and-classic-hangouts-separately.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Manage Google Meet and classic Hangouts separately in the Admin console",
+  "published_at": "2020-06-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8630719545589878698",
+  "aliases": [],
+  "feed_published_at": "2020-06-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/06/manage-google-meet-and-classic-hangouts-separately.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-06-15",
+  "content_hash": "2f5e0830d3bb9e23ddb6135417d59670fe24310d5f255738458e82caf8e5ba57",
+  "word_count": 147,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/06/manage-google-meet-and-classic-hangouts-separately.html",
+  "last_checked_at": "2026-11-16T11:11:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Meet can now be controlled independently of classic Hangouts chat in the Admin console."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:50+00:00",
+  "content_updated_at": "2026-11-16T11:11:50+00:00",
+  "path": "articles/google/2020/290053c2f40cd31c963e",
+  "classification_input_hash": "0a9727d7b3d195ea458988258a0d93fd290d4d0c0014e441a41ae92f7a7db6cf"
+}

@@ -1,0 +1,17 @@
+# NotebookLM Introduces Cinematic Video Overviews
+
+[Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
+
+Published: 2026-03-04
+
+The blog said NotebookLM was expanding Video Overviews beyond narrated slides into Cinematic Video Overviews, combining Gemini 3, Nano Banana Pro and Veo 3 to generate fluid animation and detailed visuals. Gemini acted as creative director, using the user's sources to choose narrative, visual style and format, make hundreds of structural and stylistic decisions, and refine its work for consistency; initial access was in English for Google AI Ultra subscribers aged 18 or older on web and mobile.
+
+## Practical use
+
+This explains the model roles, generation workflow and access requirements for automatically turning personal sources into immersive narrative videos at the time.
+
+## Evidence and limitations
+
+This is an official feature description without evaluations of visual quality, factual accuracy or learning outcomes; initial availability was limited to English and eligible adult subscribers and should not be generalized to other users or languages.
+
+[Source](https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm)

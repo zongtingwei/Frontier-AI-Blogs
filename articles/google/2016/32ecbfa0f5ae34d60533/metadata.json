@@ -1,0 +1,47 @@
+{
+  "id": "32ecbfa0f5ae34d60533",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/05/accept-questions-from-your-audience.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Accept questions from your audience when presenting in Google Slides",
+  "published_at": "2016-05-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1619637492048380017",
+  "aliases": [],
+  "feed_published_at": "2016-05-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/05/accept-questions-from-your-audience.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-05-04",
+  "content_hash": "f71df03c0c73a4a261871d29a3188fb0e05c94d9dda260544f7d8bbe1021756f",
+  "word_count": 383,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/05/accept-questions-from-your-audience.html",
+  "last_checked_at": "2026-11-16T11:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can better engage your audience by allowing them to submit questions and vote on them during Google Slides presentations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:03+00:00",
+  "content_updated_at": "2026-11-16T11:13:03+00:00",
+  "path": "articles/google/2016/32ecbfa0f5ae34d60533",
+  "classification_input_hash": "32688f4d4dfbd89f8a914b7eeb63314f6961bab6aaadbcea54f8eea1b9755b05"
+}

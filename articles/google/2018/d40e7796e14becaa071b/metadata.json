@@ -1,0 +1,49 @@
+{
+  "id": "d40e7796e14becaa071b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-announces-new-credits-program-researchers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:51+00:00",
+  "title": "Google Cloud Platform announces new credits program for researchers",
+  "published_at": "2018-04-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-announces-new-credits-program-researchers",
+  "description": "Using Google Cloud Platform (GCP), researchers are accelerating breakthroughs and asking new questions they could never have asked before. Now GCP will be available to even more academic researchers through the new GCP research credits program.",
+  "author": {
+    "@type": "Person",
+    "name": "Steven Butschi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "81b160b5515fb62d124b7907c25c6db992498ecdec07951bd4935dd4a050b184",
+  "word_count": 781,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-announces-new-credits-program-researchers",
+  "last_checked_at": "2026-11-16T11:19:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "developed an open-source platform to manage the complex data sets of climate science",
+    "life-sciences": "can now run hundreds of genomes through a variant analysis pipeline and get query results quickly"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:01+00:00",
+  "content_updated_at": "2026-11-16T11:19:01+00:00",
+  "path": "articles/google/2018/d40e7796e14becaa071b",
+  "classification_input_hash": "2864db7838efadedfbec7adbadc061831a3e6618a07c477d677834b0e14a8009"
+}

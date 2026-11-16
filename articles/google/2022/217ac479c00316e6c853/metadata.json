@@ -1,0 +1,47 @@
+{
+  "id": "217ac479c00316e6c853",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/09/google-chat-smart-reply-spanish-french-portuguese.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Spanish, French, and Portuguese Smart Replies in Google Chat",
+  "published_at": "2022-09-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8341523939843772638",
+  "aliases": [],
+  "feed_published_at": "2022-09-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/09/google-chat-smart-reply-spanish-french-portuguese.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-09-15",
+  "content_hash": "ffe8776d2b0fe7da78301a8f0ceff93271097e52872df162f763732fc47bc407",
+  "word_count": 190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/09/google-chat-smart-reply-spanish-french-portuguese.html",
+  "last_checked_at": "2026-11-16T11:10:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a feature that saves time by suggesting quick responses to your messages based on your habits."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:54+00:00",
+  "content_updated_at": "2026-11-16T11:10:54+00:00",
+  "path": "articles/google/2022/217ac479c00316e6c853",
+  "classification_input_hash": "ab30fcf52e63da333a9a33f4e53d253bc28ee0c2d1ad2e38417c94e68b899cda"
+}

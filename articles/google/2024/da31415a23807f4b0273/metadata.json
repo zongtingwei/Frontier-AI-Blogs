@@ -1,0 +1,47 @@
+{
+  "id": "da31415a23807f4b0273",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/release-notes-11-29-2024.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - November 29, 2024",
+  "published_at": "2024-11-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2203166019262683705",
+  "aliases": [],
+  "feed_published_at": "2024-11-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/release-notes-11-29-2024.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-29",
+  "content_hash": "6385b4f5d1c0885664084269a6310a41da0981e221e692bcfd1d6316ff50ef0f",
+  "word_count": 517,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/release-notes-11-29-2024.html",
+  "last_checked_at": "2026-11-16T11:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this update, users can analyze even more results in Sheets from the petabytes of data in Looker."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:58+00:00",
+  "content_updated_at": "2026-11-16T11:09:58+00:00",
+  "path": "articles/google/2024/da31415a23807f4b0273",
+  "classification_input_hash": "7d9b6605301804a4ac943ce0fc4d9f26333a56dffe5ae8049bfe0d5b17379e62"
+}

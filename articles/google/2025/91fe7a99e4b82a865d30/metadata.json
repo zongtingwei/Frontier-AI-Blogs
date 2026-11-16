@@ -1,0 +1,49 @@
+{
+  "id": "91fe7a99e4b82a865d30",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/google-for-startups-gemini-ai-kit",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:56+00:00",
+  "title": "The Google for Startups Gemini kit is here",
+  "published_at": "2025-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/google-for-startups-gemini-ai-kit",
+  "description": "Learn more about how startups can use Gemini models and other AI resources from Google.",
+  "author": {
+    "@type": "Person",
+    "name": "Logan Kilpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "814aa4be521b5c98660495be339659e664d11e61c072881f37f5bdf013351b9d",
+  "word_count": 546,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/google-for-startups-gemini-ai-kit",
+  "last_checked_at": "2026-11-16T11:35:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Get your Gemini API key in seconds. Start prototyping, and scale to product, immediately in AI Studio",
+    "productivity": "bring AI into your products and workstreams from day one"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:07+00:00",
+  "content_updated_at": "2026-11-16T11:35:07+00:00",
+  "path": "articles/google/2025/91fe7a99e4b82a865d30",
+  "classification_input_hash": "47c02184b3170f18fb6ff81b7bf812ad66cdb95974669bce5d10dc0c3579543f"
+}

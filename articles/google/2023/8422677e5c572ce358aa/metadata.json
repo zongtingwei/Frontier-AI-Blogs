@@ -1,0 +1,49 @@
+{
+  "id": "8422677e5c572ce358aa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2023-sundar-pichai-keynote",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-08-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:59+00:00",
+  "title": "Cloud Next 2023: Sharing the best of our AI with Google Cloud",
+  "published_at": "2023-08-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-08-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2023-sundar-pichai-keynote",
+  "description": "AI is helping us transform Google products and businesses — and it’s how we help Google Cloud customers transform theirs.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5ce5dd56ced33aec234b039aea3d87744943a9b8309fcc8494f9c11279738ad4",
+  "word_count": 1145,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2023-sundar-pichai-keynote",
+  "last_checked_at": "2026-11-16T11:20:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "That’s why we’ve invested in the very best tooling, foundation models and infrastructure, across both TPUs and GPUs.",
+    "productivity": "More than 1 million people are already using Duet AI in Workspace — to write in Gmail and Google Docs, create custom Google Sheets, generate images from text descriptions in Google Slides and Meet, and much more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:09+00:00",
+  "content_updated_at": "2026-11-16T11:20:09+00:00",
+  "path": "articles/google/2023/8422677e5c572ce358aa",
+  "classification_input_hash": "00410427337e10d7a8eaeefaa28592d21c69468ba54665592644beb3d20590be"
+}

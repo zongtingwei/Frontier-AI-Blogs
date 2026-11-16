@@ -1,0 +1,47 @@
+{
+  "id": "fe1865bf8fbc9fceaa10",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/ai-classification-in-google-drive-gemini-education-premium.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "AI Classification in Google Drive is now available for the Gemini Education Premium add-on",
+  "published_at": "2024-07-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3001289149112635005",
+  "aliases": [],
+  "feed_published_at": "2024-07-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/ai-classification-in-google-drive-gemini-education-premium.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-25",
+  "content_hash": "dbccb7f316987f8dd418f0bd46e4143be88d7428e046f3a90454d992f00e727a",
+  "word_count": 249,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/ai-classification-in-google-drive-gemini-education-premium.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This helps organizations standardize data classification and achieve labeling consistency at scale."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/fe1865bf8fbc9fceaa10",
+  "classification_input_hash": "f5241257b8fed38d5958ad663e9f7a2c6e570a7cd104b9fba6f1c29a2a010c67"
+}

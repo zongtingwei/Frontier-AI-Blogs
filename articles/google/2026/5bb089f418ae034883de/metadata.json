@@ -1,0 +1,49 @@
+{
+  "id": "5bb089f418ae034883de",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/build-and-edit-complex-spreadsheets-with-Gemini-in-Google-Sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Build and edit complex spreadsheets with Gemini in Google Sheets",
+  "published_at": "2026-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3224644654235820012",
+  "aliases": [],
+  "feed_published_at": "2026-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:12+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/build-and-edit-complex-spreadsheets-with-Gemini-in-Google-Sheets.html",
+  "language": "en",
+  "page_published_at": "2026-04-22",
+  "content_hash": "6d74d4e7115a34402698b14cdb5e393749e396006dc251b0e99c29a85dce93f0",
+  "word_count": 606,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/build-and-edit-complex-spreadsheets-with-Gemini-in-Google-Sheets.html",
+  "last_checked_at": "2026-11-16T11:05:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini will synthesize relevant information, construct a plan for your approval, and then build out the entire formatted spreadsheet.",
+    "productivity": "Build entire spreadsheets from a single prompt, including data retrieval and formatting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:12+00:00",
+  "content_updated_at": "2026-11-16T11:05:12+00:00",
+  "path": "articles/google/2026/5bb089f418ae034883de",
+  "classification_input_hash": "1dad4ccf64b6c76ee14d40efc3ba5c40c91b19102bcbf994fbf58f68455ec802"
+}

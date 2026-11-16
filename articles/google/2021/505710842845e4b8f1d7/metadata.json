@@ -1,0 +1,43 @@
+{
+  "id": "505710842845e4b8f1d7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-supports-todays-critical-cybersecurity-efforts",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-06-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:24+00:00",
+  "title": "How Google supports today’s critical cybersecurity efforts",
+  "published_at": "2021-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-06-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-supports-todays-critical-cybersecurity-efforts",
+  "description": "At Google, we are committed to supporting the most recent White House Cybersecurity Executive Order, which makes critical strides to improve America’s cyber defenses.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d7a3381065e8ce10019573fc4c7b8ce7a640b7912021dd1169ec168440512da7",
+  "word_count": 668,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-supports-todays-critical-cybersecurity-efforts",
+  "last_checked_at": "2026-11-16T11:11:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:31+00:00",
+  "content_updated_at": "2026-11-16T11:11:31+00:00",
+  "path": "articles/google/2021/505710842845e4b8f1d7",
+  "classification_input_hash": "65b63a6011ab279e3b59cff9c1989ab6196dc1220b5f53f4abf3c06a482565ac"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "29f595f938e79b64e9b3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/securing-your-devices-android-security-year-review",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-03-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:14+00:00",
+  "title": "Securing your devices: Android Security Year in Review",
+  "published_at": "2017-03-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-03-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/securing-your-devices-android-security-year-review",
+  "description": "Because security is critical to our Android users, in addition to all the work we do to make Android devices secure out of the box, we also provide additional features for enterprises that want to control their own security protocols.",
+  "author": {
+    "@type": "Person",
+    "name": "Melinda Miller"
+  },
+  "resources": [
+    "https://static.googleusercontent.com/media/source.android.com/en//security/reports/Google_Android_Security_2016_Report_Final.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/source.android.com/en//security/reports/Google_Android_Security_2016_Report_Final.pdf",
+      "label": "full Year in Review report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ce2a9625671264188dca5e912308e63e4b4e4612d38958af191d9c21e85f1144",
+  "word_count": 349,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/securing-your-devices-android-security-year-review",
+  "last_checked_at": "2026-11-16T11:21:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:25+00:00",
+  "content_updated_at": "2026-11-16T11:21:25+00:00",
+  "path": "articles/google/2017/29f595f938e79b64e9b3",
+  "classification_input_hash": "f54d5cc838f4e82e1f0983275079ce5f5319380efde3d2e7f182b42c9cd6379d"
+}

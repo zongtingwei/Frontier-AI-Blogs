@@ -1,0 +1,43 @@
+{
+  "id": "80b2f7fa1d04d5d680eb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/eclipse-megamovie-citizen-science-2017-total-solar-eclipse",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-06-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "title": "Eclipse Megamovie: Citizen science for the 2017 total solar eclipse",
+  "published_at": "2017-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-06-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/eclipse-megamovie-citizen-science-2017-total-solar-eclipse",
+  "description": "We’re crowdsourcing images of the total solar eclipse this August to create a continuous view of the eclipse as it crosses the United States—and we want your help.",
+  "author": {
+    "@type": "Person",
+    "name": "Calvin Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "19d7466b3f2e9e83a198b10b86e694ec032ab950678ef421203043f3a264158b",
+  "word_count": 235,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/eclipse-megamovie-citizen-science-2017-total-solar-eclipse",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2017/80b2f7fa1d04d5d680eb",
+  "classification_input_hash": "99ccfaae70894e63bf735bddd66013c994e5f9d81dc15844676858d881bb5e11"
+}

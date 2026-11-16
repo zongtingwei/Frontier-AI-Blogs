@@ -1,0 +1,47 @@
+{
+  "id": "360568d876e5ca4d3b22",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/configure-access-management-and-access-Approvals-policies-using-classification-labels-with-rules-in-Assured-Controls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Configure Access Management and Access Approvals policies using classification labels with rules in Assured Controls",
+  "published_at": "2026-10-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8609543077765824285",
+  "aliases": [],
+  "feed_published_at": "2026-10-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/configure-access-management-and-access-Approvals-policies-using-classification-labels-with-rules-in-Assured-Controls.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-12",
+  "content_hash": "0458a5c14886fe94c46cc8fbefa34a0d7092516c7eb169ccf91d70eed4654bab",
+  "word_count": 539,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/configure-access-management-and-access-Approvals-policies-using-classification-labels-with-rules-in-Assured-Controls.html",
+  "last_checked_at": "2026-11-16T11:02:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can combine data protection rules with Assured Controls rules to automatically apply Access Approvals and Access Management policies based on Drive file contents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:32+00:00",
+  "content_updated_at": "2026-11-16T11:02:32+00:00",
+  "path": "articles/google/2026/360568d876e5ca4d3b22",
+  "classification_input_hash": "1a103e0f08f9281d8df71068b86f2873ab3740bcb89eb0b84d02031bc977e272"
+}

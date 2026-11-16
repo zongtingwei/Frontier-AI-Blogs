@@ -1,0 +1,60 @@
+{
+  "id": "76900827bd8bbfff398d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:50+00:00",
+  "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+  "published_at": "2026-08-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-21",
+  "canonical_url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games",
+  "description": "Google DeepMind partners with game developers to build generalist agents like SIMA 2 and unlock breakthrough gameplay experiences across persistent worlds.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Alexandre Moufarek"
+    },
+    {
+      "@type": "Person",
+      "name": "Adrian Bolton"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "539cb2079e8e90d388dc9eaaf7c1904e825a814d967d8fd03f2138dedee159ca",
+  "word_count": 1627,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games",
+  "last_checked_at": "2026-11-16T11:02:52+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SIMA is a generalist agent that ‘sees’ what a player would see on screen, understands natural language instructions, and acts through ordinary keyboard and mouse controls"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:52+00:00",
+  "content_updated_at": "2026-11-16T11:02:52+00:00",
+  "path": "articles/google/2026/76900827bd8bbfff398d",
+  "classification_input_hash": "319710922da41561d34ad12e511fcb5913dc7b3cfc0fea9ab7101842b01ff650"
+}

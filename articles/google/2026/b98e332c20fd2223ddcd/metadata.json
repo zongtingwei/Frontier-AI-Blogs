@@ -1,0 +1,47 @@
+{
+  "id": "b98e332c20fd2223ddcd",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/android-chrome-play/android-gemini-intelligence",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:04+00:00",
+  "title": "Android 透過 Gemini Intelligence 帶來主動智慧新體驗",
+  "published_at": "2026-05-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-13",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/android-chrome-play/android-gemini-intelligence",
+  "description": "今天，我們正式推出專為 Android 打造的 Gemini Intelligence，把 Gemini 強大的運算能力帶進我們最先進的裝置中。透過優異硬體與創新軟體的深度整合，Android 能更主動地協助處理生活大小事，並同時確保你掌握資料使用的主控權，確保隱私安全。Gemini Intelligence 系列功能將於今年夏天陸續推出。首波將率先支援最新款 Samsung Galaxy 與 Google Pixel 手機裝置，並於今年稍晚逐步支援包含智慧手錶、車載系統、智慧眼鏡與筆記型電腦等更多 Android 裝置。",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "5d34424e83a875fe511b619ab32a1be4da58723321724d514b1836ccb47b71c8",
+  "word_count": 899,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/android-chrome-play/android-gemini-intelligence",
+  "last_checked_at": "2026-11-16T11:18:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "使用 Gemini Intelligence 的裝置能協助完成更多任務，像是幫你預約飛輪課最前排的位置，或是在 Gmail 裡找出課程大綱並自動將所需的課本加入購物車。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:15+00:00",
+  "content_updated_at": "2026-11-16T11:18:15+00:00",
+  "path": "articles/google/2026/b98e332c20fd2223ddcd",
+  "classification_input_hash": "b2e3588454a1fb5d46da6fa59b7464cad9420945ab69b2f99c6206f9ec7dfc70"
+}

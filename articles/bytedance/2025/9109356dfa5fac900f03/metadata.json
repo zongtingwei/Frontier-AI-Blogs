@@ -1,0 +1,58 @@
+{
+  "id": "9109356dfa5fac900f03",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "Seedream 3.0 Text-to-Image Model Technical Report Released",
+  "published_at": "2025-04-16",
+  "source_language": "en",
+  "source_identity": "seed:1763522182532",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seedream-3-0-文生图模型技术报告发布"
+  ],
+  "feed_published_at": "2025-04-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released",
+  "description": "Seedream 3.0 Text-to-Image Model Technical Report Released",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2504.11346"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2504.11346",
+      "label": "https://arxiv.org/abs/2504.11346"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-04-16",
+  "content_hash": "be90ec859ead25970ff8075b1c8dc5ec0c9298c3f4a76f03219010571c01248d",
+  "word_count": 1759,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seedream-3-0-text-to-image-model-technical-report-released",
+  "last_checked_at": "2026-11-16T11:19:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "covering aspects such as data collection and processing, pre-training, post-training, and inference acceleration"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:37+00:00",
+  "content_updated_at": "2026-11-16T11:19:37+00:00",
+  "path": "articles/bytedance/2025/9109356dfa5fac900f03",
+  "classification_input_hash": "f2b52647c563595fdc3815918a4d785d5e60329e8395a9b87b17c2b1eaf578a5"
+}

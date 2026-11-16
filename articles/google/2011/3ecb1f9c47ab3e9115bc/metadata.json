@@ -1,0 +1,47 @@
+{
+  "id": "3ecb1f9c47ab3e9115bc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/08/scheduled-release-track-features-update_30.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Scheduled Release track features update 8/30/11",
+  "published_at": "2011-08-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1688113217480451631",
+  "aliases": [],
+  "feed_published_at": "2011-08-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/08/scheduled-release-track-features-update_30.html",
+  "language": "en",
+  "page_published_at": "2011-08-30",
+  "content_hash": "e940ea42997402dff8348db63fd71cb64146fce7f36f4393e5f024ae1be473ec",
+  "word_count": 135,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/08/scheduled-release-track-features-update_30.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Page-level permissions. If enabled by the site owner, users can control who can view and edit the site on a page by page basis."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/3ecb1f9c47ab3e9115bc",
+  "classification_input_hash": "3455f59b6539ae0c99071a5a02bc10fcb352d50bd43113af6b819818d9f78e60"
+}

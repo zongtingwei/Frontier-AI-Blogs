@@ -1,0 +1,47 @@
+{
+  "id": "5858c729f680f04be101",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/06/security-codes-and-security-keys.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Use security codes to log in where security keys won’t work directly",
+  "published_at": "2019-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-485233396709387844",
+  "aliases": [],
+  "feed_published_at": "2019-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/06/security-codes-and-security-keys.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-06-25",
+  "content_hash": "88e7046f8fffd028d3ae01fcaf657158e7eaa8eed653549cdf7a69996844f406",
+  "word_count": 820,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/06/security-codes-and-security-keys.html",
+  "last_checked_at": "2026-11-16T11:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can now generate a security code with their security key, which can then be used to authenticate their login attempt"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:12+00:00",
+  "content_updated_at": "2026-11-16T11:12:12+00:00",
+  "path": "articles/google/2019/5858c729f680f04be101",
+  "classification_input_hash": "2b468c208e4c59283d3040df8a8acacac1c52a6352ac90e4c9a7ab842cfa71e2"
+}

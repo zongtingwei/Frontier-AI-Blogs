@@ -1,0 +1,47 @@
+{
+  "id": "4fdd203b21d2d669ecba",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/07/prevent-individuals-from-changing-their.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Prevent individuals from changing their Google+ profile names",
+  "published_at": "2015-07-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6443939048360180281",
+  "aliases": [],
+  "feed_published_at": "2015-07-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/07/prevent-individuals-from-changing-their.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-07-23",
+  "content_hash": "22a35b5d2b175094fe17915a3fe40f6206790c54e971f2108bb16e4eecbb1330",
+  "word_count": 266,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/07/prevent-individuals-from-changing-their.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re introducing a new setting in the Google Apps Admin console that gives Apps admins control over whether or not people in their organizations can edit their profile names"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/4fdd203b21d2d669ecba",
+  "classification_input_hash": "fc760227beb662ec2510d688aecefa08ece6daab596c81a91ccb8c6624895af2"
+}

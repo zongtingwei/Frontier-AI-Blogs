@@ -1,0 +1,47 @@
+{
+  "id": "066491ba086037841e00",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/work-with-delegated-gmail-accounts-from-mobile-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Work with delegated Gmail accounts from mobile devices",
+  "published_at": "2026-06-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8425571265478744093",
+  "aliases": [],
+  "feed_published_at": "2026-06-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/work-with-delegated-gmail-accounts-from-mobile-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-06-30",
+  "content_hash": "feeed7d80d071cde87366e72709cbebaa29c71ffaff37a9b0fdb97e25fca11ca",
+  "word_count": 392,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/work-with-delegated-gmail-accounts-from-mobile-devices.html",
+  "last_checked_at": "2026-11-16T11:04:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We are updating the Gmail app for iOS and Android to allow delegates to read, manage, and compose emails on behalf of a delegator directly from their mobile devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:54+00:00",
+  "content_updated_at": "2026-11-16T11:04:54+00:00",
+  "path": "articles/google/2026/066491ba086037841e00",
+  "classification_input_hash": "a88388203a655894673f76d3244d753a2e0d05bd572d4a74e2f61271f94b3942"
+}

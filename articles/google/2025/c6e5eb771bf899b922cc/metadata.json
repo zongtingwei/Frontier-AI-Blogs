@@ -1,0 +1,47 @@
+{
+  "id": "c6e5eb771bf899b922cc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/01/see-phonics-based-performance-insights-for-books-in-classroom.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "See phonics-based performance insights for decodable books in Google Classroom",
+  "published_at": "2025-01-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3757532116662492131",
+  "aliases": [],
+  "feed_published_at": "2025-01-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/01/see-phonics-based-performance-insights-for-books-in-classroom.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-16",
+  "content_hash": "663c5672437bffae339c9af6da4da5c6ceaba894822452b923ded7d0387ef47c",
+  "word_count": 344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/01/see-phonics-based-performance-insights-for-books-in-classroom.html",
+  "last_checked_at": "2026-11-16T11:09:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this update, teachers will see details about how a student or class is performing on the individual phonics skills listed in a decodable book and words that need practice."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:56+00:00",
+  "content_updated_at": "2026-11-16T11:09:56+00:00",
+  "path": "articles/google/2025/c6e5eb771bf899b922cc",
+  "classification_input_hash": "c440e45c8b84b7d3ec40864370e90bde1ce6299d02e34ee1ab17738ee9c3d1a1"
+}

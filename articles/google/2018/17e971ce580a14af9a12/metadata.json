@@ -1,0 +1,55 @@
+{
+  "id": "17e971ce580a14af9a12",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-on-our-cloud-security-leadership-to-help-keep-businesses-protected",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-11-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:35+00:00",
+  "title": "Building on our cloud security leadership to help keep businesses protected",
+  "published_at": "2018-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-11-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-on-our-cloud-security-leadership-to-help-keep-businesses-protected",
+  "description": "Google Cloud security updates at Next '18",
+  "author": {
+    "@type": "Person",
+    "name": "Jennifer Lin"
+  },
+  "resources": [
+    "https://github.com/google/asylo",
+    "https://github.com/google/cel-spec"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/cel-spec",
+      "label": "open rules language"
+    },
+    {
+      "url": "https://github.com/google/asylo",
+      "label": "gain developer interest and momentum"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "da8d7c183dbc63306849e8e2a65f92be6ccdb35bb27216d27e31a52bf66b6197",
+  "word_count": 1885,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-on-our-cloud-security-leadership-to-help-keep-businesses-protected",
+  "last_checked_at": "2026-11-16T11:20:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:45+00:00",
+  "content_updated_at": "2026-11-16T11:20:45+00:00",
+  "path": "articles/google/2018/17e971ce580a14af9a12",
+  "classification_input_hash": "45d5aae32ccc0f136aba079a55c284f948f331fee2ae3286328b92006de64e98"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "42e0b9b65a7ee86d32b2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/join-kick-start-a-coding-competition-for-all-levels",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-06-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "title": "Join Kick Start, a coding competition for all levels",
+  "published_at": "2022-06-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-06-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/join-kick-start-a-coding-competition-for-all-levels",
+  "description": "Grow your coding skills with Kick Start, online challenges for all skill levels.",
+  "author": {
+    "@type": "Person",
+    "name": "Lizzie Sapiro Santor"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fa228033827432311f70a7920c2cd63418a4082a02650def19ad258fe718bba2",
+  "word_count": 887,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/join-kick-start-a-coding-competition-for-all-levels",
+  "last_checked_at": "2026-11-16T11:11:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You’ll receive dedicated Googler support and detailed walkthrough videos to help you level up and prepare for the next Kick Start round."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:06+00:00",
+  "content_updated_at": "2026-11-16T11:11:06+00:00",
+  "path": "articles/google/2022/42e0b9b65a7ee86d32b2",
+  "classification_input_hash": "463ebb939a041628f5bef815c97dbc4c406c8e1e9b0d6b55c9a04c46d58d3367"
+}

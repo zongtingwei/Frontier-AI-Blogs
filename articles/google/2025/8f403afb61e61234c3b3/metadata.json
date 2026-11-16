@@ -1,0 +1,47 @@
+{
+  "id": "8f403afb61e61234c3b3",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-zhtw",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:41+00:00",
+  "title": "Gemini Live 與更多擴充功能支援繁體中文",
+  "published_at": "2025-01-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-20",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-zhtw",
+  "description": "Gemini Live 正式支援繁體中文，現在你可以用中文與 Gemini 自然對話，體驗 AI 助理的強大功能。Gemini Live 支援多種語言，並可與 Google 日曆、Tasks、Keep 等應用程式整合，協助你輕鬆完成日常工作。",
+  "author": {
+    "@type": "Person",
+    "name": "Jules Walter"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "446fa7f041bb02bde64c0d3ec9fc9ec336cd09239fac7db83b56de1b2ceb555a",
+  "word_count": 642,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-zhtw",
+  "last_checked_at": "2026-11-16T11:19:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "請 Gemini 找出之前寄到你 Gmail 中的千層麵食譜，並請它將食材加入你在 Google Keep 中的購物清單。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:50+00:00",
+  "content_updated_at": "2026-11-16T11:19:50+00:00",
+  "path": "articles/google/2025/8f403afb61e61234c3b3",
+  "classification_input_hash": "565e840c6a075724753edd26359dcfe1864c065ff0bae5e95c7dfb42fde224fd"
+}

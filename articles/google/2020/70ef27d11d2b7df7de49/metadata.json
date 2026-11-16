@@ -1,0 +1,47 @@
+{
+  "id": "70ef27d11d2b7df7de49",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/06/use-google-meet-on-nest-hub-max.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "“Hey Google, join my meeting”: G Suite meetings now supported on Nest Hub Max in beta ",
+  "published_at": "2020-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3378474347533303014",
+  "aliases": [],
+  "feed_published_at": "2020-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/06/use-google-meet-on-nest-hub-max.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-06-25",
+  "content_hash": "553f1c3874bba09164d1af84b0b379978ee1bcbb7cccf410f9647c266918ce24",
+  "word_count": 271,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/06/use-google-meet-on-nest-hub-max.html",
+  "last_checked_at": "2026-11-16T11:11:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can say, “Hey Google, join my meeting” to call into the next meeting on their calendar, enter a specific meeting code or start a new Meet call directly from Nest Hub Max."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:49+00:00",
+  "content_updated_at": "2026-11-16T11:11:49+00:00",
+  "path": "articles/google/2020/70ef27d11d2b7df7de49",
+  "classification_input_hash": "be6ffc13f9a2cd200d6181b7229dc5c2a3b1d09dd5ab1cda14b34e7ba330eab0"
+}

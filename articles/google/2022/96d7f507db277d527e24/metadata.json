@@ -1,0 +1,104 @@
+{
+  "id": "96d7f507db277d527e24",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepminds-latest-research-at-icml-2022",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:19+00:00",
+  "title": "DeepMind’s latest research at ICML 2022",
+  "published_at": "2022-07-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/deepminds-latest-research-at-icml-2022",
+  "description": "Starting this weekend, the thirty-ninth International Conference on Machine Learning (ICML 2022) is meeting from 17-23 July, 2022 at the Baltimore Convention Center in Maryland, USA, and will be runn…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "http://arxiv.org/abs/2206.08736",
+    "https://arxiv.org/abs/2112.04426",
+    "https://arxiv.org/abs/2112.09161",
+    "https://arxiv.org/abs/2202.01169",
+    "https://arxiv.org/abs/2202.01709#:~:text=Towards%20Coherent%20and%20Consistent%20Use%20of%20Entities%20in%20Narrative%20Generation,-Pinelopi%20Papalampidi%2C%20Kris&text=Large%20pre%2Dtrained%20language%20models,maintain%20entity%20coherence%20and%20consistency.",
+    "https://arxiv.org/abs/2202.08417",
+    "https://arxiv.org/abs/2205.07704",
+    "https://arxiv.org/abs/2205.11388#:~:text=23%20May%202022%5D-,StreamingQA%3A%20A%20Benchmark%20for%20Adaptation%20to%20New%20Knowledge,Time%20in%20Question%20Answering%20Models&text=Knowledge%20and%20language%20understanding%20of,snapshots%20of%20knowledge%2C%20like%20Wikipedia.",
+    "https://arxiv.org/pdf/2112.10664.pdf",
+    "https://arxiv.org/pdf/2205.15659.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/2206.08736",
+      "label": "new way to apply generalised policy improvement (GPI)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.07704",
+      "label": "explore efficiently without the need of bonuses"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.08417",
+      "label": "augmenting an RL agent with a memory-based retrieval process"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.01169",
+      "label": "unified scaling laws"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.04426",
+      "label": "retrieval"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.11388#:~:text=23%20May%202022%5D-,StreamingQA%3A%20A%20Benchmark%20for%20Adaptation%20to%20New%20Knowledge,Time%20in%20Question%20Answering%20Models&text=Knowledge%20and%20language%20understanding%20of,snapshots%20of%20knowledge%2C%20like%20Wikipedia.",
+      "label": "StreamingQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.01709#:~:text=Towards%20Coherent%20and%20Consistent%20Use%20of%20Entities%20in%20Narrative%20Generation,-Pinelopi%20Papalampidi%2C%20Kris&text=Large%20pre%2Dtrained%20language%20models,maintain%20entity%20coherence%20and%20consistency.",
+      "label": "narrative generation"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2205.15659.pdf",
+      "label": "CLRS benchmark for algorithmic reasoning"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2112.10664.pdf",
+      "label": "general incremental learning algorithm"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.09161",
+      "label": "framework for constraint-based learned simulation"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "823cc8e9c80236d2c5a16f83f5aa7a67d1ffaef0f3285f2a157664e2db3941ff",
+  "word_count": 508,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepminds-latest-research-at-icml-2022",
+  "last_checked_at": "2026-11-16T11:03:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "shows how current pretrained language models still struggle with creating longer texts because of short-term memory limitations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:26+00:00",
+  "content_updated_at": "2026-11-16T11:03:26+00:00",
+  "path": "articles/google/2022/96d7f507db277d527e24",
+  "classification_input_hash": "0045d2f7aa9dac736241b181f40d4e611b4690a670f88c7f83da74d6d31621df"
+}

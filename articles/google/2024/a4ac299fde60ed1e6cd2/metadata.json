@@ -1,0 +1,54 @@
+{
+  "id": "a4ac299fde60ed1e6cd2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-december-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:36+00:00",
+  "title": "The latest AI news we announced in December",
+  "published_at": "2024-12-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-december-2024",
+  "description": "Here are Google’s latest AI updates from December including Gemini 2.0, GenCast, and Willow.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [
+    "https://blog.google/documents/268/december_google_ai_recap_notebooklm_audio_overview_transcript_december2024.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://blog.google/documents/268/december_google_ai_recap_notebooklm_audio_overview_transcript_december2024.pdf",
+      "label": "You can read the transcript at this link."
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4b62f935e786ab62bbe6365d5fd2828957b1281f5a233e678a2677ec8ae87182",
+  "word_count": 793,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-december-2024",
+  "last_checked_at": "2026-11-16T11:07:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Veo 2, in particular, now has a better understanding of real-world physics — so it can produce incredibly high-quality videos, with improved detail and realism overall."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:44+00:00",
+  "content_updated_at": "2026-11-16T11:07:44+00:00",
+  "path": "articles/google/2024/a4ac299fde60ed1e6cd2",
+  "classification_input_hash": "55aaf86a864ac9dd06bbca5d746905c402ef89e4f56f3e52b9edb6ccd57bdbbb"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "f31f1c6867c9ce202560",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/hash-code-2021-going-virtual",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-01-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:36+00:00",
+  "title": "Hash Code 2021 is going virtual",
+  "published_at": "2021-01-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-01-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/hash-code-2021-going-virtual",
+  "description": "Hash Code, a team programming competition modeled on software engineering at Google, is back and fully virtual. Register at g.co/hashcode.",
+  "author": {
+    "@type": "Person",
+    "name": "Torey Markowitz"
+  },
+  "resources": [
+    "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2015/hashcode2015_qualification_task.pdf",
+    "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2019/hashcode2019_final_task.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2019/hashcode2019_final_task.pdf",
+      "label": "automating smartphone assembly"
+    },
+    {
+      "url": "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2015/hashcode2015_qualification_task.pdf",
+      "label": "designing the layout of a Google data center"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6062d1faea3dd7faea379f2894e496577cc8b68abb6d44051024db5190231032",
+  "word_count": 468,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/hash-code-2021-going-virtual",
+  "last_checked_at": "2026-11-16T11:11:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The problems for each round are optimization problems, meaning you and your team can submit a solution, optimize it and submit it again."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:43+00:00",
+  "content_updated_at": "2026-11-16T11:11:43+00:00",
+  "path": "articles/google/2021/f31f1c6867c9ce202560",
+  "classification_input_hash": "764ceda1dd62848c4ff5a1af6d4f80e82a61e12bb3b635ba58dd8bfce3b4a34c"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "aa4a9a8a08a774051a2e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/06/manage-your-organization-faster-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Manage your organization faster with insights from the new redesigned Admin Reports",
+  "published_at": "2014-06-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6493417850479228792",
+  "aliases": [],
+  "feed_published_at": "2014-06-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/06/manage-your-organization-faster-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-06-04",
+  "content_hash": "333e57e61a8cac862251578e5eb46cec9e1c9a0331d93d598f044c02478e6cc4",
+  "word_count": 122,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/06/manage-your-organization-faster-with.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "make it easier for admins to manage Google Apps and gain insights that help their entire organization run more efficiently"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/aa4a9a8a08a774051a2e",
+  "classification_input_hash": "87bd9bef253142807a38d32537a1005e04d781366ea26380bca9b0dac460d1d9"
+}

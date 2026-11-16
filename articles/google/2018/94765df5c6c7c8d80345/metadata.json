@@ -1,0 +1,43 @@
+{
+  "id": "94765df5c6c7c8d80345",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/helping-children-arab-world-be-safe-online-explorers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:30+00:00",
+  "title": "Helping children in the Arab world be safe online explorers",
+  "published_at": "2018-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-10-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/helping-children-arab-world-be-safe-online-explorers",
+  "description": "Google’s digital safety program for children is now available to over 400 million Arabic speakers.",
+  "author": {
+    "@type": "Person",
+    "name": "Zain Kamal Masri"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "164102e30a5ab720d9fe1ac50c21dde4cef2f171bb97ff0441f69a4b2193e2ee",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/helping-children-arab-world-be-safe-online-explorers",
+  "last_checked_at": "2026-11-16T11:12:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:37+00:00",
+  "content_updated_at": "2026-11-16T11:12:37+00:00",
+  "path": "articles/google/2018/94765df5c6c7c8d80345",
+  "classification_input_hash": "019ced525d714ace0c16d6d07dbd1c3804a663dfcf892ae95e721ad9112709bf"
+}

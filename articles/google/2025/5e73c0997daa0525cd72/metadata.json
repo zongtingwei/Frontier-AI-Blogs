@@ -1,0 +1,49 @@
+{
+  "id": "5e73c0997daa0525cd72",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-september-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:22+00:00",
+  "title": "The latest AI news we announced in September",
+  "published_at": "2025-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-september-2025",
+  "description": "Here are Google’s latest AI updates from September 2025",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dc8a83641baf0797f555243ab751ce1351baefb791087d2104c0cb22462b1dca",
+  "word_count": 1287,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-september-2025",
+  "last_checked_at": "2026-11-16T11:08:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "By combining Gemini 2.5 and our new \"visual search fan-out\" technique, we’ve unlocked a deeper understanding of images and your natural language questions.",
+    "productivity": "You can instantly create flashcards and quizzes grounded in your own notes, generate upgraded reports with suggested formats like a blog post or study guide, and try the Learning Guide option for personalized, step-by-step tutoring."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:29+00:00",
+  "content_updated_at": "2026-11-16T11:08:29+00:00",
+  "path": "articles/google/2025/5e73c0997daa0525cd72",
+  "classification_input_hash": "3b7bf0829fe76e8ea2e9dfd5629c74a4d0455564087b757974f37d8309ea8359"
+}

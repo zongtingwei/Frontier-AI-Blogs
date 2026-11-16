@@ -1,0 +1,47 @@
+{
+  "id": "abb7b7b06e6d8238f3f0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/04/new-admin-policy-and-compliance.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New admin policy and compliance controls for Google Hangouts chat",
+  "published_at": "2015-04-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5695561063780393085",
+  "aliases": [],
+  "feed_published_at": "2015-04-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/04/new-admin-policy-and-compliance.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-04-08",
+  "content_hash": "e2ca05a4c8323d30a5760546c4e7b34c13c820b8677ef29634c47d85ba978cf3",
+  "word_count": 334,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/04/new-admin-policy-and-compliance.html",
+  "last_checked_at": "2026-11-16T11:13:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "retain, archive, search, and export user data for your eDiscovery and compliance needs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:26+00:00",
+  "content_updated_at": "2026-11-16T11:13:26+00:00",
+  "path": "articles/google/2015/abb7b7b06e6d8238f3f0",
+  "classification_input_hash": "630116cda672bf6014e1c8b88c54919c2e094968b8736ff5986fdd7bff74503a"
+}

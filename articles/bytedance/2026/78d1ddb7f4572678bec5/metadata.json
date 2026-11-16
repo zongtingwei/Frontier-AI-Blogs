@@ -6,6 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:25+00:00",
   "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/visual",
     "https://seed.bytedance.com/en/research"
   ],
@@ -42,5 +44,10 @@
   "content_updated_at": "2026-11-16T07:13:40+00:00",
   "path": "articles/bytedance/2026/78d1ddb7f4572678bec5",
   "classification_input_hash": "59b43ca3f5e00ff1a22daac93ea8dc42993f7b665e04727fab32257d7c9bbcb6",
-  "feed_published_at": "2026-07-31"
+  "feed_published_at": "2026-07-31",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/一镜成片-随心参考-seedance-2-5-正式发布"
+  ],
+  "source_identity": "seed:1785461671473",
+  "source_language": "en"
 }

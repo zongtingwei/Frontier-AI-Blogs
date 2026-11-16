@@ -1,0 +1,47 @@
+{
+  "id": "c2a1ea8f65353928cac0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-university-of-waterloo-education-work",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:19+00:00",
+  "title": "Our new partnership with the University of Waterloo on the future of learning and work",
+  "published_at": "2025-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-university-of-waterloo-education-work",
+  "description": "Google and the University of Waterloo are bringing together their respective expertise in AI and innovative co-op education. This collaboration will fund a new research chair and hands-on learning labs to co-create AI-powered tools and prepare students for the evolving workplace.",
+  "author": {
+    "@type": "Person",
+    "name": "Mira Lane"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "353cd63b39676c11576704cabdb8ad9d703f8f4726b64b3d5fed3c98a40aa14e",
+  "word_count": 708,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-university-of-waterloo-education-work",
+  "last_checked_at": "2026-11-16T11:07:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Interdisciplinary student teams will come together, multiple times per year, with University of Waterloo faculty and Google mentors to build new, AI-powered learning prototypes, with tools such as Gemini and AI Studio."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:26+00:00",
+  "content_updated_at": "2026-11-16T11:07:26+00:00",
+  "path": "articles/google/2025/c2a1ea8f65353928cac0",
+  "classification_input_hash": "d22cfdbf4569df2206dfff2008bd5db682518df67eb4bd153985dbe02cf83a7e"
+}

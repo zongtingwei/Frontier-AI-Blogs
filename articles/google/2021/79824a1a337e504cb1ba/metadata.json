@@ -1,0 +1,43 @@
+{
+  "id": "79824a1a337e504cb1ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/gamesnacks-html5-games-google-products",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:32+00:00",
+  "title": "GameSnacks brings HTML5 games to Google products",
+  "published_at": "2021-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/gamesnacks-html5-games-google-products",
+  "description": "Millions of people play HTML5 games across Google products via GameSnacks. Game developers: Work with us to reach more players!",
+  "author": {
+    "@type": "Person",
+    "name": "Ani Mohan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "64aa7fb6199830dfc7c2bee3b67e2a3594430d9360af0300687271d9342e18c2",
+  "word_count": 786,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/gamesnacks-html5-games-google-products",
+  "last_checked_at": "2026-11-16T11:11:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:39+00:00",
+  "content_updated_at": "2026-11-16T11:11:39+00:00",
+  "path": "articles/google/2021/79824a1a337e504cb1ba",
+  "classification_input_hash": "0e7fe9c5262c02c8475f48b19c450ba73782d9ac48925bffaf06dd410e8f95bb"
+}

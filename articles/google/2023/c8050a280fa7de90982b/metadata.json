@@ -1,0 +1,43 @@
+{
+  "id": "c8050a280fa7de90982b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/google-account-recover",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-10-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:27+00:00",
+  "title": "How to make sure you can easily regain access to your Google Account",
+  "published_at": "2023-10-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-10-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-account-recover",
+  "description": "We’re sharing two easy steps you can take now to prepare in case you ever get locked out of your account.",
+  "author": {
+    "@type": "Person",
+    "name": "Eben Carle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "43d6d3a97e22159ba89b4964954a5664338d1fcddbf7b4e08c483383d5c4111f",
+  "word_count": 374,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-account-recover",
+  "last_checked_at": "2026-11-16T11:10:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:34+00:00",
+  "content_updated_at": "2026-11-16T11:10:34+00:00",
+  "path": "articles/google/2023/c8050a280fa7de90982b",
+  "classification_input_hash": "3b5383db553e8535b8ff08b079e3d408c6021019a152a38409b6ed99b73717d1"
+}

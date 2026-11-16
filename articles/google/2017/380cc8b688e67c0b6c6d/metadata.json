@@ -1,0 +1,47 @@
+{
+  "id": "380cc8b688e67c0b6c6d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-cloud-transforming-japanese-businesses",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:06+00:00",
+  "title": "How Google Cloud is transforming Japanese businesses",
+  "published_at": "2017-06-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-cloud-transforming-japanese-businesses",
+  "description": "At Google Cloud Next Tokyo, we celebrated the many ways that Japanese companies such as Kewpie, Sony (and even cucumber farmers) have transformed and scaled their businesses using Google Cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Shinichi Abe"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3a98cba4f42544777f680dd5e46d95c43d8fcf01b1b2b65eb13bb8873edeb9e1",
+  "word_count": 1117,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-cloud-transforming-japanese-businesses",
+  "last_checked_at": "2026-11-16T11:19:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allows a wide range of employees — from data scientists to those who are only familiar with SQL — to conduct effective data analysis"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:16+00:00",
+  "content_updated_at": "2026-11-16T11:19:16+00:00",
+  "path": "articles/google/2017/380cc8b688e67c0b6c6d",
+  "classification_input_hash": "85d0dbc86e143fdea80ad39c2069451dc20dc205bfa988b634e90df9ae5040c4"
+}

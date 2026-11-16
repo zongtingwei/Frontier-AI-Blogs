@@ -1,0 +1,87 @@
+{
+  "id": "742727b72450844e0d83",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/stacking-our-way-to-more-general-robots",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:14+00:00",
+  "title": "Stacking our way to more general robots",
+  "published_at": "2021-10-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/stacking-our-way-to-more-general-robots",
+  "description": "Picking up a stick and balancing it atop a log or stacking a pebble on a stone may seem like simple — and quite similar — actions for a person. However, most robots struggle with handling more than o…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Robotics team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1806.06920",
+    "https://arxiv.org/abs/2006.15134",
+    "https://github.com/deepmind/dm_robotics",
+    "https://github.com/deepmind/rgb_stacking",
+    "https://github.com/deepmind/rgb_stacking/tree/main/real_cell_documentation",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/rgb_stacking",
+      "label": "open-sourcing"
+    },
+    {
+      "url": "https://github.com/deepmind/rgb_stacking/tree/main/real_cell_documentation",
+      "label": "designs"
+    },
+    {
+      "url": "https://github.com/deepmind/dm_robotics",
+      "label": "a collection of libraries and tools"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.06920",
+      "label": "Maximum a Posteriori Policy Optimisation (MPO)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.15134",
+      "label": "Critic Regularised Regression (CRR)"
+    },
+    {
+      "url": "https://github.com/deepmind/rgb_stacking",
+      "label": "our robotics resources now available on GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7a3bf593eb37aecb5f7857b1cd16125d8f2556a293194cc034d24826bad3b6e5",
+  "word_count": 1160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/stacking-our-way-to-more-general-robots",
+  "last_checked_at": "2026-11-16T11:04:21+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:21+00:00",
+  "content_updated_at": "2026-11-16T11:04:21+00:00",
+  "path": "articles/google/2021/742727b72450844e0d83",
+  "classification_input_hash": "e8439216af742771aa452805c29a447afffb5d655bf203956e2b1cff4214a5b8"
+}

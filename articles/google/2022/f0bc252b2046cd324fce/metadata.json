@@ -1,0 +1,49 @@
+{
+  "id": "f0bc252b2046cd324fce",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/04/assign-cohosts-configure-host-controls-in-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Set up host controls and assign co-hosts ahead of meetings in Google Calendar",
+  "published_at": "2022-04-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6537034525103776146",
+  "aliases": [],
+  "feed_published_at": "2022-04-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/04/assign-cohosts-configure-host-controls-in-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-04-20",
+  "content_hash": "326ce85c1fb99b660d6c7f274607959edcf5ac3507b522cb29557ac84162ab09",
+  "word_count": 220,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/04/assign-cohosts-configure-host-controls-in-calendar.html",
+  "last_checked_at": "2026-11-16T11:11:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "In addition to setting up Google Meet breakout rooms in advance in Google Calendar, meeting organizers can also:",
+    "productivity": "In addition to setting up Google Meet breakout rooms in advance in Google Calendar, meeting organizers can also:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:05+00:00",
+  "content_updated_at": "2026-11-16T11:11:05+00:00",
+  "path": "articles/google/2022/f0bc252b2046cd324fce",
+  "classification_input_hash": "abd4337ebfaf11f6438df4ae3cdc022107085bee591f04bba0931855a24a7052"
+}

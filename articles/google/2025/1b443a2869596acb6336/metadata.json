@@ -1,0 +1,44 @@
+{
+  "id": "1b443a2869596acb6336",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-data-tables",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:31+00:00",
+  "title": "Organize your insights with Data Tables in NotebookLM.",
+  "published_at": "2025-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-data-tables",
+  "description": "Valuable information is rarely neat. Key facts are often scattered, making manual compilation tedious.Today, we’re making that simpler with Data Tables. NotebookLM now s…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fa2748edff6de814abc2a2737fac274bf89f8bb200160e47d9d32fb9783a7208",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-data-tables",
+  "last_checked_at": "2026-11-16T11:18:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "NotebookLM now synthesizes your sources into clean, structured tables, ready for export to Google Sheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:43+00:00",
+  "content_updated_at": "2026-11-16T11:18:43+00:00",
+  "path": "articles/google/2025/1b443a2869596acb6336",
+  "classification_input_hash": "624aa5c11f595668a398f61ffe98a782073a21ee1825c11d3f5a1b6b89164889"
+}

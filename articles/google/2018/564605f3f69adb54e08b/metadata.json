@@ -1,0 +1,47 @@
+{
+  "id": "564605f3f69adb54e08b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/10/g-suite-alert-center-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Alert center for G Suite generally available to help identify security threats",
+  "published_at": "2018-10-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4689638901370314831",
+  "aliases": [],
+  "feed_published_at": "2018-10-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/10/g-suite-alert-center-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-10-10",
+  "content_hash": "590836d73194970d4ffd445d0e383a886f5aa0e20299b0a9e4a264b20b988747",
+  "word_count": 480,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/10/g-suite-alert-center-generally-available.html",
+  "last_checked_at": "2026-11-16T11:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "brings together alerts on some of the most critical security concerns including account warnings, gmail phishing and malware, and device management"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:30+00:00",
+  "content_updated_at": "2026-11-16T11:12:30+00:00",
+  "path": "articles/google/2018/564605f3f69adb54e08b",
+  "classification_input_hash": "c2652517c1edf4261734385541c7c0cea5493557e3a85fa1fadd60bfe378bc10"
+}

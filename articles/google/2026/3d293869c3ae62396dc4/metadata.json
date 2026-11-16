@@ -1,0 +1,81 @@
+{
+  "id": "3d293869c3ae62396dc4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:56+00:00",
+  "title": "Securing the future of AI agents",
+  "published_at": "2026-06-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-18",
+  "canonical_url": "https://deepmind.google/blog/securing-the-future-of-ai-agents",
+  "description": "Discover our AI Control Roadmap: a defense-in-depth system to securely manage advanced, potentially misaligned AI agents.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Rohin Shah",
+      "jobTitle": "Director, AGI Safety & Alignment at Google DeepMind",
+      "image": "https://lh3.googleusercontent.com/JjcQOJ5CpsYKyv2Xfl3nxGQA6ccfEOqH4yUJ_kqSiS-G5Dsjn0HIDDn1KrAU2a5wffexq661XvRZDQymW0nsO9cbijEpr6fzbobUR53hiHfSmqB1ru4=s0"
+    },
+    {
+      "@type": "Person",
+      "name": "Four Flynn"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2605.30322",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/three-layers-of-agent-security.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
+      "label": "AI Control Roadmap"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.30322",
+      "label": "agent misinterpretation or overeagerness"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/three-layers-of-agent-security.pdf",
+      "label": "'Three Layers of Agent Security’"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
+      "label": "AI Control Roadmap"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "235c23f787609231408c6272f21dac17198f47199d2fe724ac20ad2260ca494c",
+  "word_count": 1082,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/securing-the-future-of-ai-agents",
+  "last_checked_at": "2026-11-16T11:05:00+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We use other, trusted AI systems as \"supervisors\" to constantly review a working agent's reasoning, actions and plans to see if it is going off track."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:00+00:00",
+  "content_updated_at": "2026-11-16T11:05:00+00:00",
+  "path": "articles/google/2026/3d293869c3ae62396dc4",
+  "classification_input_hash": "660597d5a15961ea9630f0b239c977b551c992ba463444e5e0563a6a40b89361"
+}

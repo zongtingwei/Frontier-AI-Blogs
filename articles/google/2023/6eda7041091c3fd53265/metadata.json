@@ -1,0 +1,51 @@
+{
+  "id": "6eda7041091c3fd53265",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2306.11706",
+  "canonical_url": "https://arxiv.org/pdf/2306.11706",
+  "final_url": "https://arxiv.org/pdf/2306.11706",
+  "aliases": [
+    "https://arxiv.org/pdf/2306.11706"
+  ],
+  "published_at": "2023-12-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/6eda7041091c3fd53265",
+  "content_hash": "318005edf39a6c2b0b85ee6efa7b2030bd245b66145fc8713b6fea8c86e45dd3",
+  "file_hash": "ec66c1579baaada787820abf4ce99a9a59143b583ddcc6dfc4814623d1969831",
+  "file_path": "files/ec66c1579baaada787820abf4ce99a9a59143b583ddcc6dfc4814623d1969831.pdf",
+  "pages": 60,
+  "extraction_quality": {
+    "pages": 60,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ec66c1579baaada787820abf4ce99a9a59143b583ddcc6dfc4814623d1969831",
+      "content_hash": "318005edf39a6c2b0b85ee6efa7b2030bd245b66145fc8713b6fea8c86e45dd3",
+      "path": "files/ec66c1579baaada787820abf4ce99a9a59143b583ddcc6dfc4814623d1969831.pdf",
+      "archived_at": "2026-11-16T15:30:20+00:00"
+    }
+  ],
+  "word_count": 26814,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:20+00:00",
+  "last_checked_at": "2026-11-16T15:30:20+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/robocat-a-self-improving-robotic-agent"
+  ],
+  "content_updated_at": "2026-11-16T15:30:20+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:20+00:00"
+}

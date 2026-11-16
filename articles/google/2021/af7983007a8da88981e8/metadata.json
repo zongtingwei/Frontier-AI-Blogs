@@ -1,0 +1,47 @@
+{
+  "id": "af7983007a8da88981e8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/new-ways-to-discover-and-navigate.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New ways to discover and navigate comments in Google Sheets",
+  "published_at": "2021-06-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-568807943661509166",
+  "aliases": [],
+  "feed_published_at": "2021-06-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/new-ways-to-discover-and-navigate.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-02",
+  "content_hash": "03d81eed1d9726864fbb8f96c1bfc4fb02c6371e8ead4a602b51a76bd08d8b6b",
+  "word_count": 383,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/new-ways-to-discover-and-navigate.html",
+  "last_checked_at": "2026-11-16T11:11:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Apply filters to find the most relevant comments for getting your work done when a document is highly collaborative."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:25+00:00",
+  "content_updated_at": "2026-11-16T11:11:25+00:00",
+  "path": "articles/google/2021/af7983007a8da88981e8",
+  "classification_input_hash": "c38e11581c1b293a6efc95029d8736469baf13075621e288c37c9be4b80f6a6c"
+}

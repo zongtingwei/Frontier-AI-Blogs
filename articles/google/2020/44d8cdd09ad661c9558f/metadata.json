@@ -1,0 +1,47 @@
+{
+  "id": "44d8cdd09ad661c9558f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/11/changes-to-google-chat-group.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Changes to Google Chat group conversations and classic Hangouts coming December 3, 2020",
+  "published_at": "2020-11-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5980048146644342452",
+  "aliases": [],
+  "feed_published_at": "2020-11-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/11/changes-to-google-chat-group.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-11-30",
+  "content_hash": "7b47c27b84200b15aa2baffc3ed74b118b0f36a3cdbe16772477a740d94dee29",
+  "word_count": 587,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/11/changes-to-google-chat-group.html",
+  "last_checked_at": "2026-11-16T11:11:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These changes further ensure compatibility between classic Hangouts and Chat to make migrating your users as seamless as possible."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:41+00:00",
+  "content_updated_at": "2026-11-16T11:11:41+00:00",
+  "path": "articles/google/2020/44d8cdd09ad661c9558f",
+  "classification_input_hash": "8296127c7e4eadf36c15afdfa9d00e822ada9f8d0206a21c94ec8602d22cd5dc"
+}

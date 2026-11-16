@@ -1,0 +1,56 @@
+{
+  "id": "9f33226da6dc2269773d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-real-time-voice-applications-gemini-audio",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:41+00:00",
+  "title": "Build real-time voice applications with Gemini 3.8 Live and 3.5 Transcribe",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-real-time-voice-applications-gemini-audio",
+  "description": "A look at how developers can build with our latest audio models, Gemini 3.8 Live, 3.8 Live Extended Thinking, and 3.5 Transcribe.",
+  "author": {
+    "@type": "Person",
+    "name": "Alisa Fortin"
+  },
+  "resources": [
+    "https://github.com/google-gemini/gemini-live-api-examples"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/gemini-live-api-examples",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "9cbfa779ca7f192b5f66bf6fadf237d248ea18a32d99eb7d010913351c3cd515",
+  "word_count": 647,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-real-time-voice-applications-gemini-audio",
+  "last_checked_at": "2026-11-16T11:02:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Execute API and tool calls in the background while continuing to stream audio responses to the user",
+    "productivity": "You can also access the model via the Interactions API to transcribe audio files up to 1 hour long with structured timestamps and speaker labeling."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:49+00:00",
+  "content_updated_at": "2026-11-16T11:02:49+00:00",
+  "path": "articles/google/2026/9f33226da6dc2269773d",
+  "classification_input_hash": "74695703ba56143c74d07245ab3f6742eed6e49636b62da702492c9bede30e64"
+}

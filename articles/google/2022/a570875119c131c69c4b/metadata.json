@@ -1,0 +1,47 @@
+{
+  "id": "a570875119c131c69c4b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-60-seconds",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:44+00:00",
+  "title": "Got a minute? Learn tips from Women Techmakers",
+  "published_at": "2022-11-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-60-seconds",
+  "description": "What, exactly, is the cloud? How can you use tech in creative ways — and how can you actually turn your idea into a product? Those are just some of the topics we’ve talked about in Women Techmakers in 60 Seconds, our YouTube series which we’ve been running for nearly four years now.Women Techmakers, the group behind this series, highlights women in technology and provides them with the community and resources they need to thrive. And through our series, we give women in the tech world the spotlight — and they teach us a thing or two about the work they do every day. Here are a few highlights from our series.",
+  "author": {
+    "@type": "Person",
+    "name": "Rana Abdelhamid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b0bddcd7a508ec2444cf06ec17f910761769bb5ea4097e2a29658bc466825bf6",
+  "word_count": 533,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-60-seconds",
+  "last_checked_at": "2026-11-16T11:10:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "She explains creative coding, including how to add a background, fill the color, and draw shapes on an HTML canvas."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:52+00:00",
+  "content_updated_at": "2026-11-16T11:10:52+00:00",
+  "path": "articles/google/2022/a570875119c131c69c4b",
+  "classification_input_hash": "d909b2f2e2fc76244c0ea78891eeeffa555b7df2144b650d58b82aef3b2274b9"
+}

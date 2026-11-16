@@ -1,0 +1,52 @@
+{
+  "id": "33daec7904a93a5212ec",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "SCAN: Learning Hierarchical Compositional Visual Concepts",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1707.03389",
+  "canonical_url": "https://arxiv.org/pdf/1707.03389",
+  "final_url": "https://arxiv.org/pdf/1707.03389",
+  "aliases": [
+    "https://arxiv.org/pdf/1707.03389"
+  ],
+  "published_at": "2018-06-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/33daec7904a93a5212ec",
+  "content_hash": "e486a010edbe00548b50d22c6f6bec09c857f6caa10c5dc0e7c02d3bd0a80f9f",
+  "file_hash": "6724f38c635ebb8a9d8e82390a17cc178b13e501d23c5bcc017ef10f8591c3e7",
+  "file_path": "files/6724f38c635ebb8a9d8e82390a17cc178b13e501d23c5bcc017ef10f8591c3e7.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6724f38c635ebb8a9d8e82390a17cc178b13e501d23c5bcc017ef10f8591c3e7",
+      "content_hash": "e486a010edbe00548b50d22c6f6bec09c857f6caa10c5dc0e7c02d3bd0a80f9f",
+      "path": "files/6724f38c635ebb8a9d8e82390a17cc178b13e501d23c5bcc017ef10f8591c3e7.pdf",
+      "archived_at": "2026-11-16T15:25:35+00:00"
+    }
+  ],
+  "word_count": 11609,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:35+00:00",
+  "last_checked_at": "2026-11-16T15:25:35+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-iclr-2018",
+    "https://deepmind.google/blog/imagine-this-creating-new-visual-concepts-by-recombining-familiar-ones"
+  ],
+  "content_updated_at": "2026-11-16T15:25:35+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:35+00:00"
+}

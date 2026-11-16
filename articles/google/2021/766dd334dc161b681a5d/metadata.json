@@ -1,0 +1,58 @@
+{
+  "id": "766dd334dc161b681a5d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/nowcasting-the-next-hour-of-rain",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:13+00:00",
+  "title": "Nowcasting the next hour of rain",
+  "published_at": "2021-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/nowcasting-the-next-hour-of-rain",
+  "description": "Our lives are dependent on the weather. At any moment in the UK, according to one study, one third of the country has talked about the weather in the past hour, reflecting the importance of weather i…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Nowcasting team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5fb2c2886a07d89d2bc4b9bc6bb5d1c38df9b5c96be69a58c8d8ecad94a40389",
+  "word_count": 971,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/nowcasting-the-next-hour-of-rain",
+  "last_checked_at": "2026-11-16T11:04:20+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:20+00:00",
+  "content_updated_at": "2026-11-16T11:04:20+00:00",
+  "path": "articles/google/2021/766dd334dc161b681a5d",
+  "classification_input_hash": "ae71714738247ece84bce90ef29104ce08be71aad367d5decd68338302c88473"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a93dc6296b9743ac1eb2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/more-granular-controls-for-multi-party-approvals-for-sensitive-admin-actions.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Introducing more granular controls for multi-party approvals for sensitive admin actions",
+  "published_at": "2025-06-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4471352207113294757",
+  "aliases": [],
+  "feed_published_at": "2025-06-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/more-granular-controls-for-multi-party-approvals-for-sensitive-admin-actions.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-27",
+  "content_hash": "40244869bd3b47fb1c04367547885e0a5b4451e4c9f6f905b07fae153257f2a3",
+  "word_count": 429,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/more-granular-controls-for-multi-party-approvals-for-sensitive-admin-actions.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Super admins can now delegate specific admins to approve MPA actions using the new multi-party approval role for admins."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/a93dc6296b9743ac1eb2",
+  "classification_input_hash": "f551afd135d14d0b538db2f2980455209be343083fb9055ce71bb0081283634b"
+}

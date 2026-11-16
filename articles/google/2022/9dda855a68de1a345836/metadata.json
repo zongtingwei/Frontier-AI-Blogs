@@ -1,0 +1,47 @@
+{
+  "id": "9dda855a68de1a345836",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/02/improved-search-experience-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Improved search experience in Google Chat on Web",
+  "published_at": "2022-02-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5518446471870644217",
+  "aliases": [],
+  "feed_published_at": "2022-02-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/02/improved-search-experience-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-02-15",
+  "content_hash": "993c4ac2b758d5a4540d0e01ceeeef1a3d454100d8c15a159710a504f94ddacc",
+  "word_count": 206,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/02/improved-search-experience-in-google.html",
+  "last_checked_at": "2026-11-16T11:11:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Suggestions as you type help reduce time spent on finding the right people and spaces you want to engage with."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:11+00:00",
+  "content_updated_at": "2026-11-16T11:11:11+00:00",
+  "path": "articles/google/2022/9dda855a68de1a345836",
+  "classification_input_hash": "7c085067c4f7308f9facdea4e0876fa134f8f2004fe8c41cb4413a0ad25990e8"
+}

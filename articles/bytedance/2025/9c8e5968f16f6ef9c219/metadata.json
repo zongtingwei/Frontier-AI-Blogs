@@ -1,0 +1,94 @@
+{
+  "id": "9c8e5968f16f6ef9c219",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
+  ],
+  "title": "Meet Seed at ICML 2025: 25 Papers Accepted",
+  "published_at": "2025-07-14",
+  "source_language": "en",
+  "source_identity": "seed:295",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/25-篇成果入选-字节跳动-seed-与你共赴-icml-2025"
+  ],
+  "feed_published_at": "2025-07-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted",
+  "description": "Meet Seed at ICML 2025: 25 Papers Accepted",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2410.21465",
+    "https://arxiv.org/pdf/2411.02385",
+    "https://arxiv.org/pdf/2412.15205",
+    "https://arxiv.org/pdf/2501.08316",
+    "https://arxiv.org/pdf/2502.03930",
+    "https://arxiv.org/pdf/2504.11454",
+    "https://github.com/ByteDance-Seed/ShadowKV",
+    "https://github.com/OliverRensu/FlowAR"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2504.11454",
+      "label": "https://arxiv.org/pdf/2504.11454"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.21465",
+      "label": "https://arxiv.org/pdf/2410.21465"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/ShadowKV",
+      "label": "https://github.com/ByteDance-Seed/ShadowKV"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.02385",
+      "label": "https://arxiv.org/pdf/2411.02385"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2412.15205",
+      "label": "https://arxiv.org/pdf/2412.15205"
+    },
+    {
+      "url": "https://github.com/OliverRensu/FlowAR",
+      "label": "https://github.com/OliverRensu/FlowAR"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2501.08316",
+      "label": "https://arxiv.org/pdf/2501.08316"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2502.03930",
+      "label": "https://arxiv.org/pdf/2502.03930"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-07-14",
+  "content_hash": "2b050e55ed8d6830bcbc325d603611237747839b2b0c30d362ea7029838f85a6",
+  "word_count": 2426,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted",
+  "last_checked_at": "2026-11-16T11:19:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "ShadowKV, a high-throughput long-context LLM inference system",
+    "life-sciences": "DPLM-2, a multimodal diffusion protein language model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:31+00:00",
+  "content_updated_at": "2026-11-16T11:19:31+00:00",
+  "path": "articles/bytedance/2025/9c8e5968f16f6ef9c219",
+  "classification_input_hash": "cd06f34017cf10f9399d30c6c585aa83fe7912d5517883629b343201a6e87235"
+}

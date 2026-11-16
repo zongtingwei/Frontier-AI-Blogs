@@ -1,0 +1,81 @@
+{
+  "id": "38f38225202ed78da7cc",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/how-our-principles-helped-define-alphafolds-release",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:26+00:00",
+  "title": "How our principles helped define AlphaFold’s release",
+  "published_at": "2022-09-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/how-our-principles-helped-define-alphafolds-release",
+  "description": "Our Operating Principles have come to define both our commitment to prioritising widespread benefit, as well as the areas of research and applications we refuse to pursue. These principles have been …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Koray Kavukcuoglu"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Lila Ibrahim"
+    },
+    {
+      "@type": "Person",
+      "name": "Dawn Bloxwich"
+    },
+    {
+      "@type": "Person",
+      "name": "Sasha Brown"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/alphafold/",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/alphafold/",
+      "label": "open source code"
+    },
+    {
+      "url": "https://github.com/deepmind/alphafold/",
+      "label": "AlphaFold open source code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "01b2f2e9c4299153643529ed2acb65d5637463277e39499f297c8df61e2bc1c8",
+  "word_count": 1719,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/how-our-principles-helped-define-alphafolds-release",
+  "last_checked_at": "2026-11-16T11:04:33+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Experimental biologists explained how important it would be to understand and share well-calibrated and usable confidence metrics for each part of AlphaFold’s predictions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:33+00:00",
+  "content_updated_at": "2026-11-16T11:04:33+00:00",
+  "path": "articles/google/2022/38f38225202ed78da7cc",
+  "classification_input_hash": "2ab33d623c0fd02ac05550db9cc77ba40e4e7f7cf95f090827fa7c96b0997ab7"
+}

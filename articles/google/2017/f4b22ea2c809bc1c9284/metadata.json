@@ -1,0 +1,78 @@
+{
+  "id": "f4b22ea2c809bc1c9284",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/learning-through-human-feedback",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:47+00:00",
+  "title": "Learning through human feedback",
+  "published_at": "2017-06-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/learning-through-human-feedback",
+  "description": "We believe that Artificial Intelligence will be one of the most important and widely beneficial scientific advances ever made, helping humanity tackle some of its greatest challenges, from climate ch…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jan Leike"
+    },
+    {
+      "@type": "Person",
+      "name": "Miljan Martic"
+    },
+    {
+      "@type": "Person",
+      "name": "Shane Legg"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1606.06565",
+    "https://arxiv.org/abs/1706.03741",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1706.03741",
+      "label": "first results"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03741",
+      "label": "in our paper Deep Reinforcement Learning from Human Preferences"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03741",
+      "label": "full paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Concrete Problems in AI Safety"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7299d1bd5b69ae217de14636d53188860224aadb741387feb566662dec35277c",
+  "word_count": 1142,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/learning-through-human-feedback",
+  "last_checked_at": "2026-11-16T11:03:55+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:55+00:00",
+  "content_updated_at": "2026-11-16T11:03:55+00:00",
+  "path": "articles/google/2017/f4b22ea2c809bc1c9284",
+  "classification_input_hash": "8a4913f62b174b088628ca7832d9b50ceb4a4c0d34d75fe3e8ada3d721aa8ae0"
+}

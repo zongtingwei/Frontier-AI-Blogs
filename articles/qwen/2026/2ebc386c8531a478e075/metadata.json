@@ -8,7 +8,8 @@
   "title": "Qwen-RobotWorld: Boundless Worlds for Embodied Agents",
   "published_at": "2026-06-16",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-06-16",
   "date_source": "official_feed",
@@ -38,5 +39,8 @@
   "first_archived_at": "2026-11-16T08:39:01+00:00",
   "content_updated_at": "2026-11-16T08:39:01+00:00",
   "path": "articles/qwen/2026/2ebc386c8531a478e075",
-  "classification_input_hash": "11beb58fee46e38cd81ac2b4770be70573f2dc2dd5c95ebf423a858e13c81edd"
+  "classification_input_hash": "11beb58fee46e38cd81ac2b4770be70573f2dc2dd5c95ebf423a858e13c81edd",
+  "aliases": [],
+  "source_identity": "qwen:qwen-robotworld",
+  "source_language": "en-US"
 }

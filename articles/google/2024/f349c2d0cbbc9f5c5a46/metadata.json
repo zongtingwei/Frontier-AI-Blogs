@@ -1,0 +1,47 @@
+{
+  "id": "f349c2d0cbbc9f5c5a46",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/01/google-chat-moderation-tool.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Manage reported Google Chat content from the new moderation tool in the Admin console",
+  "published_at": "2024-01-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2786084244138743587",
+  "aliases": [],
+  "feed_published_at": "2024-01-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/01/google-chat-moderation-tool.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-01-22",
+  "content_hash": "2a861fbd8903f9d60db0f2dd4a5b537c60dd0769f123703571b0de1142e6fb87",
+  "word_count": 521,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/01/google-chat-moderation-tool.html",
+  "last_checked_at": "2026-11-16T11:10:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a centralized location for reviewing and taking action on reported Google Chat content in the Admin console"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:22+00:00",
+  "content_updated_at": "2026-11-16T11:10:22+00:00",
+  "path": "articles/google/2024/f349c2d0cbbc9f5c5a46",
+  "classification_input_hash": "a9ad3fa7546f1458ec985a7cbacf5a8b12e8df6168a80c67b9f42e08d0528a41"
+}

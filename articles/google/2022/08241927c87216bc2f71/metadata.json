@@ -1,0 +1,47 @@
+{
+  "id": "08241927c87216bc2f71",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/8-things-we-launched-in-2022-to-support-your-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-12-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "title": "8 things we launched in 2022 to support your health",
+  "published_at": "2022-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-12-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/8-things-we-launched-in-2022-to-support-your-health",
+  "description": "Check out some of this year’s health and wellness features and initiatives from Search, YouTube, Fitbit and more",
+  "author": {
+    "@type": "Person",
+    "name": "Iz Conroy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2fd6c600ed8ec409cd8f9dc26f7de47d5158f677d24ae217e15536c207184a41",
+  "word_count": 595,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/8-things-we-launched-in-2022-to-support-your-health",
+  "last_checked_at": "2026-11-16T11:10:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "You can check for signs of an irregular heart rhythm that may be AFib just by wearing your Fitbit tracker or smartwatch."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:49+00:00",
+  "content_updated_at": "2026-11-16T11:10:49+00:00",
+  "path": "articles/google/2022/08241927c87216bc2f71",
+  "classification_input_hash": "62c23e9ed52842b440207f30ce4566d24be9a99390ba7efe48433eb716ea86bf"
+}

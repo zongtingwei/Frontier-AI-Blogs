@@ -1,0 +1,47 @@
+{
+  "id": "04d661426c1c82673a39",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/03/keep-data-secure-with-gmail-confidential-mode-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Keep data secure with Gmail confidential mode (beta)",
+  "published_at": "2019-03-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4592631404511142742",
+  "aliases": [],
+  "feed_published_at": "2019-03-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/03/keep-data-secure-with-gmail-confidential-mode-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-03-07",
+  "content_hash": "43a128338f7833440430b64918be1ba75c9d610aad1bf16735ff1a12efae36b4",
+  "word_count": 513,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/03/keep-data-secure-with-gmail-confidential-mode-beta.html",
+  "last_checked_at": "2026-11-16T11:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "protect sensitive content in your emails by creating expiration dates or revoking previously sent messages"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:20+00:00",
+  "content_updated_at": "2026-11-16T11:12:20+00:00",
+  "path": "articles/google/2019/04d661426c1c82673a39",
+  "classification_input_hash": "df99f8b597791b69b6a9138fe8e04f30fef29be2944413f952d20461feb5760f"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "498224977feb39d4db35",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/say-yes-https-chrome-secures-web-one-site-time",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "title": "Say “yes” to HTTPS: Chrome secures the web, one site at a time",
+  "published_at": "2017-10-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/say-yes-https-chrome-secures-web-one-site-time",
+  "description": "A year ago we began marking all sites that are not encrypted with HTTPS as “not secure” in Chrome. As more site owners improve the security of their site, we're checking in on the progress of HTTPS usage worldwide.",
+  "author": {
+    "@type": "Person",
+    "name": "Emily Schechter"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "123be4ce05fd9affcc68804414854bf694e2207194df98261d901a5ab1241818",
+  "word_count": 578,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/say-yes-https-chrome-secures-web-one-site-time",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2017/498224977feb39d4db35",
+  "classification_input_hash": "e4b60d6a604130eb813cef6d5739dcbfba1a97840673731d9976ac289f2e78ba"
+}

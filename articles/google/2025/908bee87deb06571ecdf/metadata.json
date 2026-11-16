@@ -1,0 +1,68 @@
+{
+  "id": "908bee87deb06571ecdf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-research-healthcare-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:51+00:00",
+  "title": "Advancing healthcare and scientific discovery with AI",
+  "published_at": "2025-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-research-healthcare-ai",
+  "description": "Learn how AI is making accurate health information more accessible and personalized and how AI can accelerate scientific discoveries with AI co-scientist.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2502.18864",
+    "https://arxiv.org/pdf/2404.18416",
+    "https://services.google.com/fh/files/misc/google_health_impact.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2404.18416",
+      "label": "published research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.18864",
+      "label": "demonstrated"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/google_health_impact.pdf",
+      "label": "2025 Health Impact Report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "33de4977879e50c00d6f969e48d1085b8f3c5921c4969ee83cbfe6c357589b4a",
+  "word_count": 964,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-research-healthcare-ai",
+  "last_checked_at": "2026-11-16T11:07:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Med-Gemini achieved 91.1% accuracy on U.S. medical exam-style questions, and we demonstrated how the models can effectively interpret 3D scans or answer complex clinical questions.",
+    "productivity": "It’s intended to uncover new, original knowledge and help scientists formulate novel research hypotheses and proposals, building upon prior evidence and tailored to specific research objectives.",
+    "life-sciences": "drug repurposing for acute myeloid leukemia, proposing hypotheses for novel treatment targets for liver fibrosis and explaining mechanisms of horizontal gene transfer underlying antimicrobial resistance"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:58+00:00",
+  "content_updated_at": "2026-11-16T11:07:58+00:00",
+  "path": "articles/google/2025/908bee87deb06571ecdf",
+  "classification_input_hash": "91793b012614487333235544a7e8171816536ffb261999a3ce6e71526ab3b38c"
+}

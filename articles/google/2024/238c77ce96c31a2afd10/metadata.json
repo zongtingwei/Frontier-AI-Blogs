@@ -1,0 +1,54 @@
+{
+  "id": "238c77ce96c31a2afd10",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/04/client-side-encryption-as-a-data-loss-prevention-condition.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Client-side encryption can now be selected as a data loss prevention condition ",
+  "published_at": "2024-04-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4676057002193934121",
+  "aliases": [],
+  "feed_published_at": "2024-04-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/04/client-side-encryption-as-a-data-loss-prevention-condition.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/google-workspace-encryption-wp.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/google-workspace-encryption-wp.pdf",
+      "label": "cryptographic standards"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2024-04-24",
+  "content_hash": "18245199de6f16cfd6d65850f81e3d82353b930c79b10e3900c7d270662f2d41",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/04/client-side-encryption-as-a-data-loss-prevention-condition.html",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now use client-side encryption as a condition for a data loss prevention (DLP) rule."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/238c77ce96c31a2afd10",
+  "classification_input_hash": "cd62d7858ea6eac6151da444a6f692447b5865cc854eacdfc1b17393c44c2f20"
+}

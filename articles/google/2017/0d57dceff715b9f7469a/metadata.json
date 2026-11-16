@@ -1,0 +1,47 @@
+{
+  "id": "0d57dceff715b9f7469a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-app-engine-helped-power-super-mario-run",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-07-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:07+00:00",
+  "title": "How App Engine helped power Super Mario Run",
+  "published_at": "2017-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-07-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-app-engine-helped-power-super-mario-run",
+  "description": "With a massive launch planned for Super Mario Run, both Nintendo and DeNA knew system downtime would be unacceptable. That meant being sure that the game’s back-end could handle the demands of millions of new users on day one.",
+  "author": {
+    "@type": "Person",
+    "name": "Kenji Shioiri"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c962cb3eac066061dcdfff4a5137c900ff076db1008fafda07959938eb5aa7f4",
+  "word_count": 754,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-app-engine-helped-power-super-mario-run",
+  "last_checked_at": "2026-11-16T11:21:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Google Cloud Datastore, DeNA was able to complete a test with 3 million accesses per second."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:18+00:00",
+  "content_updated_at": "2026-11-16T11:21:18+00:00",
+  "path": "articles/google/2017/0d57dceff715b9f7469a",
+  "classification_input_hash": "7f57d89ab34c102340c7df4bad0f9efd7603328e3ab5b52358fbf875e38034d0"
+}

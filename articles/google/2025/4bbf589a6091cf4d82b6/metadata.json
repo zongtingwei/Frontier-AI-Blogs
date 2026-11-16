@@ -1,0 +1,47 @@
+{
+  "id": "4bbf589a6091cf4d82b6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/google-workspace-finra-compliance-for-google-drive-and-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "FINRA Compliance for Google Workspace: Google Drive and Calendar Updates",
+  "published_at": "2025-06-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4865252304077526663",
+  "aliases": [],
+  "feed_published_at": "2025-06-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/google-workspace-finra-compliance-for-google-drive-and-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-30",
+  "content_hash": "4bf1907280aa09b7fd3ec5471b34d8c6162510acfc6ffdf2c5653dd5c1989f35",
+  "word_count": 545,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/google-workspace-finra-compliance-for-google-drive-and-calendar.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When these actions are performed, an email is sent to the journaling address specified by the admin with the event data, user who performed the action, and time stamp."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/4bbf589a6091cf4d82b6",
+  "classification_input_hash": "ef4627e8d824ce67115bbfd16b8457b7ead9707de7368585d16cda66ed7da265"
+}

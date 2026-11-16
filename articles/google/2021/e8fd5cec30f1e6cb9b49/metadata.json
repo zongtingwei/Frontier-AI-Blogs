@@ -1,0 +1,47 @@
+{
+  "id": "e8fd5cec30f1e6cb9b49",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/08/view-associated-google-chat-messages-from-tasks-tab-in-rooms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "View corresponding Google Chat messages from the Tasks tab in a Chat room",
+  "published_at": "2021-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3088028968191032158",
+  "aliases": [],
+  "feed_published_at": "2021-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/08/view-associated-google-chat-messages-from-tasks-tab-in-rooms.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-08-25",
+  "content_hash": "0b8c88b51d15721d9046d989315ed99e2379518dca32c5035a34af3c5403a287",
+  "word_count": 217,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/08/view-associated-google-chat-messages-from-tasks-tab-in-rooms.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can quickly navigate back to the Google Chat message where the task was created"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/e8fd5cec30f1e6cb9b49",
+  "classification_input_hash": "adafc74686674a5e4e93f7deac876c71b7955d6a5777a4f04f7260e5cc8580c2"
+}

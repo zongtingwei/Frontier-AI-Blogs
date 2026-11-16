@@ -1,0 +1,47 @@
+{
+  "id": "a6ab7cee58135d2ec5d3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/01/a-classroom-mobile-app-and-new-desktop.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "A Classroom mobile app and new desktop options for teachers",
+  "published_at": "2015-01-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8055953142550737525",
+  "aliases": [],
+  "feed_published_at": "2015-01-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/01/a-classroom-mobile-app-and-new-desktop.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-01-14",
+  "content_hash": "170185cda33fc57d8415a2524ba3964570d5e46c23edc772690b8e0d935f033c",
+  "word_count": 296,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/01/a-classroom-mobile-app-and-new-desktop.html",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re launching a teacher assignments page, where teachers will be able to get quick access to any assignment, see how many students are done and mark assignments as reviewed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2015/a6ab7cee58135d2ec5d3",
+  "classification_input_hash": "6df3279c6f21078bb9068436d1b6b6cd6870d0f3fd24b563b7f0c65daed2e6ba"
+}

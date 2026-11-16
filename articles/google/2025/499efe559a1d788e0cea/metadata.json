@@ -1,0 +1,56 @@
+{
+  "id": "499efe559a1d788e0cea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-pro-image-developers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:34+00:00",
+  "title": "Build with Nano Banana Pro, our Gemini 3 Pro Image model",
+  "published_at": "2025-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-pro-image-developers",
+  "description": "Nano Banana Pro, or Gemini 3 Pro Image, is our most advanced image generation and editing model.",
+  "author": {
+    "@type": "Person",
+    "name": "Alisa Fortin"
+  },
+  "resources": [
+    "https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/main/README_en.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/main/README_en.md",
+      "label": "key features"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a2a29acd6c29fc625575e78c2548229fd096ebf574c89160c3d8fc05be6c0c21",
+  "word_count": 1006,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-pro-image-developers",
+  "last_checked_at": "2026-11-16T11:08:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This advanced model grasps the semantic context of an image, enabling effortless language changes on elements like menus, signs, or documents utilizing image-to-image generation keeping original artistic style or layout.",
+    "productivity": "Effortlessly create cohesive advertisements by combining diverse elements such as product images, logos, and references."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:42+00:00",
+  "content_updated_at": "2026-11-16T11:08:42+00:00",
+  "path": "articles/google/2025/499efe559a1d788e0cea",
+  "classification_input_hash": "99a5f8f9a20edde77d7342111f1b98f369e7dea7582b81909d8d834359eee0a8"
+}

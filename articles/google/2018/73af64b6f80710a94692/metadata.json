@@ -1,0 +1,43 @@
+{
+  "id": "73af64b6f80710a94692",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/five-easy-tips-help-you-stay-safe-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-02-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:47+00:00",
+  "title": "Five easy tips to help you stay safe online",
+  "published_at": "2018-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-02-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/five-easy-tips-help-you-stay-safe-online",
+  "description": "Some of the tools and features you should know about this Safer Internet Day that will help keep you and your data secure.",
+  "author": {
+    "@type": "Person",
+    "name": "Joy Albert"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e1a9010be4e96b6db8380988bb58c6f73d5667f87b5a0bbb5efa73eb8e22f4b6",
+  "word_count": 580,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/five-easy-tips-help-you-stay-safe-online",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2018/73af64b6f80710a94692",
+  "classification_input_hash": "af144a9afd6042233b71e62f41d20178b4cfbe1c3d1be6b879cd257bc3722f1c"
+}

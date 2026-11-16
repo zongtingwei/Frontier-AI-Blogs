@@ -1,0 +1,47 @@
+{
+  "id": "ae6190f69bf6160ddf02",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:30:20+00:00",
+  "url": "https://seed.bytedance.com/en/blog/bytedance-and-tsinghua-air-establish-joint-research-center-to-advance-industry-academia-research-collaboration-on-large-models",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=72&order_desc=true"
+  ],
+  "title": "ByteDance and Tsinghua AIR Establish Joint Research Center to Advance Industry-Academia-Research Collaboration on Large Models",
+  "published_at": "2024-10-11",
+  "source_language": "en",
+  "source_identity": "seed:1763524994542",
+  "aliases": [],
+  "feed_published_at": "2024-10-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:30:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/bytedance-and-tsinghua-air-establish-joint-research-center-to-advance-industry-academia-research-collaboration-on-large-models",
+  "description": "ByteDance and Tsinghua AIR Establish Joint Research Center to Advance Industry-Academia-Research Collaboration on Large Models",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-11",
+  "content_hash": "f74e32af09e9a2824fb6bc08df6cce135ecac61a4e701c2b5fff16bcd76dd4b1",
+  "word_count": 865,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/bytedance-and-tsinghua-air-establish-joint-research-center-to-advance-industry-academia-research-collaboration-on-large-models",
+  "last_checked_at": "2026-11-16T11:30:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SIA Lab focuses on pre-trained large language model technologies and is committed to developing more general and scalable intelligent systems"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:30:38+00:00",
+  "content_updated_at": "2026-11-16T11:30:38+00:00",
+  "path": "articles/bytedance/2024/ae6190f69bf6160ddf02",
+  "classification_input_hash": "fc268daf39d673c792ed341f825843b5280605f831daa95c044b1053f5bcd871"
+}

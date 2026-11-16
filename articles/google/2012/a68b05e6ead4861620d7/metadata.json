@@ -1,0 +1,54 @@
+{
+  "id": "a68b05e6ead4861620d7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/our-unique-approach-to-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:09+00:00",
+  "title": "Our unique approach to research",
+  "published_at": "2012-07-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/our-unique-approach-to-research",
+  "description": "Google started as a research project—and research has remained a core part of our culture.",
+  "author": {
+    "@type": "Person",
+    "name": "Alfred Spector"
+  },
+  "resources": [
+    "http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/pubs/archive/36340.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://static.googleusercontent.com/external_content/untrusted_dlcp/research.google.com/en/us/pubs/archive/36340.pdf",
+      "label": "Voice Search"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3bb2c8b8928fc0b18ec19f40364ab05154119689a9bd64e9b91823d5d12113e8",
+  "word_count": 416,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/our-unique-approach-to-research",
+  "last_checked_at": "2026-11-16T11:13:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Breaking up long-term research projects into shorter-term, measurable components is another aspect of our integrated model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:16+00:00",
+  "content_updated_at": "2026-11-16T11:13:16+00:00",
+  "path": "articles/google/2012/a68b05e6ead4861620d7",
+  "classification_input_hash": "2ea8a402ba0987c72b7e7344cfb62220adf30cb41bddd4fa8e9558ea98487208"
+}

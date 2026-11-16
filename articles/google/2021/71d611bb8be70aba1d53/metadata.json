@@ -1,0 +1,68 @@
+{
+  "id": "71d611bb8be70aba1d53",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/improving-language-models-by-retrieving-from-trillions-of-tokens",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:15+00:00",
+  "title": "Improving language models by retrieving from trillions of tokens",
+  "published_at": "2021-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/improving-language-models-by-retrieving-from-trillions-of-tokens",
+  "description": "We explore an alternate path for improving language models: we augment transformers with retrieval over a database of text passages including web pages, books, news and code. We call our method RETRO…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sebastian Borgeaud"
+    },
+    {
+      "@type": "Person",
+      "name": "Arthur Mensch"
+    },
+    {
+      "@type": "Person",
+      "name": "Jordan Hoffmann"
+    },
+    {
+      "@type": "Person",
+      "name": "Laurent Sifre"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "72fe44deeefcbb51aadaf906c01fd2c2355e3c82b648cda19440e31895fabaaf",
+  "word_count": 449,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/improving-language-models-by-retrieving-from-trillions-of-tokens",
+  "last_checked_at": "2026-11-16T11:04:22+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we augment transformers with retrieval over a database of text passages including web pages, books, news and code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:22+00:00",
+  "content_updated_at": "2026-11-16T11:04:22+00:00",
+  "path": "articles/google/2021/71d611bb8be70aba1d53",
+  "classification_input_hash": "091c12f7adfed87e5f5de8ed3e9005228c2ce2b50c0ec66db21cefb2e41a79e7"
+}

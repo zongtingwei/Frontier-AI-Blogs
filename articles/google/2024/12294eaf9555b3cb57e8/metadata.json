@@ -1,0 +1,47 @@
+{
+  "id": "12294eaf9555b3cb57e8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/configure-third-party-apps-by-select-api-scopes-general-availability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Now generally available: configure third-party apps by select API scopes",
+  "published_at": "2024-12-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8761914053815377368",
+  "aliases": [],
+  "feed_published_at": "2024-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/configure-third-party-apps-by-select-api-scopes-general-availability.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-03",
+  "content_hash": "0a3f157b1994bc7c5e125a7935e472ca6c148b33f2444d95aebabcea4beea64d",
+  "word_count": 168,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/configure-third-party-apps-by-select-api-scopes-general-availability.html",
+  "last_checked_at": "2026-11-16T11:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To manage app access, in the Admin console navigate to *Security > API Controls > App Access Controls.*"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:58+00:00",
+  "content_updated_at": "2026-11-16T11:09:58+00:00",
+  "path": "articles/google/2024/12294eaf9555b3cb57e8",
+  "classification_input_hash": "616bffbd8ab3ef3a9dd07e6970c430d23ebfa6ea63532c0c291220b3986061d6"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "85d85b8243684c01cdcc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/gemini-higher-education-benefits",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:46+00:00",
+  "title": "10 ways Gemini is helping higher education institutions",
+  "published_at": "2025-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/gemini-higher-education-benefits",
+  "description": "Here’s how students and faculty at higher education institutions are using Gemini.",
+  "author": {
+    "@type": "Person",
+    "name": "Steven Butschi"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/events/ucriversidecasestudy.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/events/ucriversidecasestudy.pdf",
+      "label": "University of California Riverside"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "f851dee1980e39bc1ab86fd911e161b1e4759c1bb9063833c9c2d760f0763e48",
+  "word_count": 1092,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/gemini-higher-education-benefits",
+  "last_checked_at": "2026-11-16T11:34:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Summarizing and analyzing information from multiple tabs at once while working on research projects and grant writing using Gemini in Chrome"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:56+00:00",
+  "content_updated_at": "2026-11-16T11:34:56+00:00",
+  "path": "articles/google/2025/85d85b8243684c01cdcc",
+  "classification_input_hash": "7448308ba9c44abbd2082ae67614b02584eb34cf6ab4eea96caa548158831f71"
+}

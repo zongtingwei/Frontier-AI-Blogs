@@ -1,0 +1,47 @@
+{
+  "id": "e7ec9248907e79d77ae2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/11/google-analytics-for-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Google Analytics for Google Apps",
+  "published_at": "2008-11-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6870032063115052182",
+  "aliases": [],
+  "feed_published_at": "2008-11-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/11/google-analytics-for-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-11-03",
+  "content_hash": "b2a014db0fb0bfc60e81626d22382a758df7c6ba567708b0a0e2a0f16436e5d7",
+  "word_count": 87,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/11/google-analytics-for-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "providing administrators with usage data for Google Docs and Google Sites"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/e7ec9248907e79d77ae2",
+  "classification_input_hash": "adf351334e1d00d33f8414afe867d8e3d6fbbea3ca1b9577cc1fd8f5bb6c7e76"
+}

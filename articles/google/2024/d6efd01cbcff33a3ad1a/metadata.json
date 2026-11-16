@@ -1,0 +1,58 @@
+{
+  "id": "d6efd01cbcff33a3ad1a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-healthcare-administration",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:51+00:00",
+  "title": "How gen AI can help doctors and nurses ease their administrative workloads",
+  "published_at": "2024-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-healthcare-administration",
+  "description": "A study published by Google Cloud and Harris Poll sheds light on healthcare’s administrative burden, and how AI can help.",
+  "author": {
+    "@type": "Person",
+    "name": "Aashima Gupta"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/measuring_admin_burden_2024_ebook.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/measuring_admin_burden_2024_ebook.pdf",
+      "label": "study published"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7564b61e5891e7a63eb320b8fb4b5c76d7eadd021094219157512cc0ac1bb964",
+  "word_count": 569,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-healthcare-administration",
+  "last_checked_at": "2026-11-16T11:19:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "How gen AI can help doctors and nurses ease their administrative workloads",
+    "productivity": "How gen AI can help doctors and nurses ease their administrative workloads",
+    "life-sciences": "How gen AI can help doctors and nurses ease their administrative workloads"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:01+00:00",
+  "content_updated_at": "2026-11-16T11:19:01+00:00",
+  "path": "articles/google/2024/d6efd01cbcff33a3ad1a",
+  "classification_input_hash": "54fc9832d47adf5ec0daa734d808d5e66459fd9eb5ab9facb7b9398663ab65c6"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "4d584a83635759fc9987",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/secondary-calendar-management-API.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Improved management of secondary calendars via the Calendar API",
+  "published_at": "2026-06-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2475612444833156977",
+  "aliases": [],
+  "feed_published_at": "2026-06-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:56+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/secondary-calendar-management-API.html",
+  "language": "en",
+  "page_published_at": "2026-06-18",
+  "content_hash": "33cf8c0842e62c8ecfc3c65a42a9081a120abe54a9ce20420e0e98757bac03dc",
+  "word_count": 375,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/secondary-calendar-management-API.html",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Beyond replicating the Admin console functionality, the API provides greater flexibility by allowing administrators to transfer specific, individual secondary calendars."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2026/4d584a83635759fc9987",
+  "classification_input_hash": "9db946e9ea9c7c8ea399ecaf1d0c4e0227d7b99d7eab5ae9743149d6f30c9efc"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f35bd4af8d1b5efed3c4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/more-granular-admin-controls-for-Workspace-Studio-steps-and-starters.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "More granular admin controls for Workspace Studio steps and starters",
+  "published_at": "2026-05-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5060614971753823261",
+  "aliases": [],
+  "feed_published_at": "2026-05-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/more-granular-admin-controls-for-Workspace-Studio-steps-and-starters.html",
+  "language": "en",
+  "page_published_at": "2026-05-27",
+  "content_hash": "710044d9e5d9acdd0932ca2114f4c4b6313154534c71c6386f8effcff84cf499",
+  "word_count": 300,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/more-granular-admin-controls-for-Workspace-Studio-steps-and-starters.html",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With these new controls, admins can define which steps and starters people in their organization can use to create flows, including by Workspace service or individually."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/f35bd4af8d1b5efed3c4",
+  "classification_input_hash": "276c25fa830bb121423b80842e7bc519baec069528c4976a5eb937c0933eb73a"
+}

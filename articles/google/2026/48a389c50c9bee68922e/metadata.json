@@ -1,0 +1,49 @@
+{
+  "id": "48a389c50c9bee68922e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:44+00:00",
+  "title": "Introducing Gemini 3.7 Flash",
+  "published_at": "2026-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash",
+  "description": "Gemini 3.7 Flash is our most intelligent workhorse model yet for coding and agents.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "29b5b35c997bfe626673c09d02f6b4bac570d21702058d11cdc8c7ddcf9f921e",
+  "word_count": 1497,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash",
+  "last_checked_at": "2026-11-16T11:17:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "our most intelligent workhorse model yet for coding and agents",
+    "productivity": "With 3.7 Flash, Gemini Spark can turn ideas into action more efficiently by consolidating files, drafting emails, and updating status documents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:55+00:00",
+  "content_updated_at": "2026-11-16T11:17:55+00:00",
+  "path": "articles/google/2026/48a389c50c9bee68922e",
+  "classification_input_hash": "81c9f4d62b73bad31a5b99e98ec554ebae15a130139e6e4c522eb8ee7ded65cb"
+}

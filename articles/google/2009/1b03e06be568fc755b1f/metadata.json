@@ -1,0 +1,47 @@
+{
+  "id": "1b03e06be568fc755b1f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/07/contacts-birthday-and-events-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Contacts&#39; birthday and events calendar supported in Google Calendar",
+  "published_at": "2009-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1457854549215546",
+  "aliases": [],
+  "feed_published_at": "2009-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/07/contacts-birthday-and-events-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-07-29",
+  "content_hash": "440b9ed472f6053ce8b7954d3b0f0f46734bc2b1e3a1723b0b03210c23487d76",
+  "word_count": 82,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/07/contacts-birthday-and-events-calendar.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a special calendar that shows your contacts' birthdays and events"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/1b03e06be568fc755b1f",
+  "classification_input_hash": "70cf60923a43847b17ba52260de564f6e299821a90e3ad7ec63294f2b54930cb"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "3417a0b1ef45a88e4b57",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/co-scientist-research-problems",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:58+00:00",
+  "title": "4 ways researchers are collaborating with Co-Scientist to solve big problems",
+  "published_at": "2026-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/co-scientist-research-problems",
+  "description": "Learn how researchers are collaborating with Google's Co-Scientist to tackle complex scientific problems.",
+  "author": {
+    "@type": "Person",
+    "name": "Joel Meares"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7de8ecaba632d6a0b86c18682c8a84ca76121f88d10602b356b11de522d3c279",
+  "word_count": 259,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/co-scientist-research-problems",
+  "last_checked_at": "2026-11-16T11:05:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A supervisor agent ties the system together, breaking down high-level research goals into individual tasks, allocating resources and coordinating specialized agents to work in parallel.",
+    "productivity": "Finally, it evolves ideas, with agents that refine, combine and improve the best hypotheses, as well as agents that synthesize the research for a human scientist."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:02+00:00",
+  "content_updated_at": "2026-11-16T11:05:02+00:00",
+  "path": "articles/google/2026/3417a0b1ef45a88e4b57",
+  "classification_input_hash": "ab630b71537189000c0b81e2960cca3dd135b96b25d0239bfc764d5bed3cb11b"
+}

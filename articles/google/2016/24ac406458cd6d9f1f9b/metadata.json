@@ -1,0 +1,47 @@
+{
+  "id": "24ac406458cd6d9f1f9b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/10/recover-password-with-recovery-mail-addresses.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Helping users recover their password with recovery email addresses",
+  "published_at": "2016-10-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3693364321626734013",
+  "aliases": [],
+  "feed_published_at": "2016-10-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/10/recover-password-with-recovery-mail-addresses.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-10-10",
+  "content_hash": "46d78f1ca88cc0d0a2b1c4c4de7fbeefc66dc681d6b9cea814a26e1a94122367",
+  "word_count": 214,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/10/recover-password-with-recovery-mail-addresses.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "decreased your help desk tickets by giving users an automated way to reset their password"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/24ac406458cd6d9f1f9b",
+  "classification_input_hash": "25297864a73d2dc5f57ec60f8b5272d66b61ea719a17d45bff746abf8a2c1010"
+}

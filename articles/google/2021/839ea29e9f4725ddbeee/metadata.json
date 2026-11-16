@@ -1,0 +1,47 @@
+{
+  "id": "839ea29e9f4725ddbeee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-may-google-cloud-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-07-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:04+00:00",
+  "title": "Cloud Covered: What was new in May on Google Cloud",
+  "published_at": "2021-06-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-07-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-may-google-cloud-2021",
+  "description": "See what’s new in cloud computing at Google, including new ways organizations can take advantage of data analytics, AI, and machine learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "486941d10da0be00f12cd9c123e303f34c9066f0c4b2b2999ba89b4e79402a13",
+  "word_count": 706,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-may-google-cloud-2021",
+  "last_checked_at": "2026-11-16T11:20:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Vertex AI, Google’s unified machine learning platform that allows companies to speed up the building, deployment and management of their artificial intelligence (AI) models"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:15+00:00",
+  "content_updated_at": "2026-11-16T11:20:15+00:00",
+  "path": "articles/google/2021/839ea29e9f4725ddbeee",
+  "classification_input_hash": "7efee010b7725571facecea5b636a48ffd9253a52cceaf12c68cb2049ff64bf1"
+}

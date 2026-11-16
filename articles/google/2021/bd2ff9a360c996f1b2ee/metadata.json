@@ -1,0 +1,47 @@
+{
+  "id": "bd2ff9a360c996f1b2ee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/crossword-puzzle-big-purpose",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:21+00:00",
+  "title": "A crossword puzzle with a big purpose",
+  "published_at": "2021-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/crossword-puzzle-big-purpose",
+  "description": "Alicia Chang designs interactive learning experiences to help Googlers across 41 countries learn about the AI Principles and how to apply them.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "40381648f92da88e5be285e8aa59a90bcdf19e98cb1a476d50b553d576604bf9",
+  "word_count": 605,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/crossword-puzzle-big-purpose",
+  "last_checked_at": "2026-11-16T11:07:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "She used Google Forms to create a fun “Which AI Principle are you?” quiz, and Google Docs to make a word search."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:29+00:00",
+  "content_updated_at": "2026-11-16T11:07:29+00:00",
+  "path": "articles/google/2021/bd2ff9a360c996f1b2ee",
+  "classification_input_hash": "7a347c7d21586b3585431b06c52c29fa8e3e139c3234dc547c95c8441d6aeb1d"
+}

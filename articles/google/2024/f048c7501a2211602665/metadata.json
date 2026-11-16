@@ -1,0 +1,47 @@
+{
+  "id": "f048c7501a2211602665",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/04/assign-audit-and-investigation-privilege-on-per-application-basis.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Assign the audit and investigation privilege on a per-application basis",
+  "published_at": "2024-04-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7502574974733584068",
+  "aliases": [],
+  "feed_published_at": "2024-04-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/04/assign-audit-and-investigation-privilege-on-per-application-basis.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-04-04",
+  "content_hash": "0fdf1ef56295aedf807930139af1abffeeb561a210c078ab147ad7cd1108dea4",
+  "word_count": 140,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/04/assign-audit-and-investigation-privilege-on-per-application-basis.html",
+  "last_checked_at": "2026-11-16T11:10:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now restrict access levels to audit data on a per application basis"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:16+00:00",
+  "content_updated_at": "2026-11-16T11:10:16+00:00",
+  "path": "articles/google/2024/f048c7501a2211602665",
+  "classification_input_hash": "f33983c77e05b553b624a60151618ea4a2f998299d6b609650166d2375c142d5"
+}

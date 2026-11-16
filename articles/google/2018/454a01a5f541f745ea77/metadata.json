@@ -1,0 +1,74 @@
+{
+  "id": "454a01a5f541f745ea77",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/learning-to-write-programs-that-generate-images",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:15+00:00",
+  "title": "Learning to write programs that generate images",
+  "published_at": "2018-03-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-11",
+  "canonical_url": "https://deepmind.google/blog/learning-to-write-programs-that-generate-images",
+  "description": "Through a human’s eyes, the world is much more than just the images reflected in our corneas. For example, when we look at a building and admire the intricacies of its design, we can appreciate the c…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ali Eslami"
+    },
+    {
+      "@type": "Person",
+      "name": "Tejas Kulkarni"
+    },
+    {
+      "@type": "Person",
+      "name": "Oriol Vinyals"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/pdf/1704.03477.pdf",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/learning-to-write-programs-that-generate-images/SPIRAL.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/learning-to-write-programs-that-generate-images/SPIRAL.pdf",
+      "label": "In this work"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1704.03477.pdf",
+      "label": "recent research"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/learning-to-write-programs-that-generate-images/SPIRAL.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5d8006aa18187b771b6433d533be9dfa09a10223580fed7b11fc416d6b917b1e",
+  "word_count": 738,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/learning-to-write-programs-that-generate-images",
+  "last_checked_at": "2026-11-16T11:06:18+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:18+00:00",
+  "content_updated_at": "2026-11-16T11:06:18+00:00",
+  "path": "articles/google/2018/454a01a5f541f745ea77",
+  "classification_input_hash": "447e7e8bbbbbd5adf4015b33db46b686dba154cb7dabb854d41b561a48119bc0"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "514d6b9bd41e61d89316",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/enable-new-google-contacts-for-your.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Enable the new Google Contacts for your users from the Admin console",
+  "published_at": "2016-03-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2324860878586169186",
+  "aliases": [],
+  "feed_published_at": "2016-03-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/enable-new-google-contacts-for-your.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-29",
+  "content_hash": "89edcbd3d902e10673e91ba954f2d4ec202e74e2f3a926861164550e7abec8f7",
+  "word_count": 464,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/enable-new-google-contacts-for-your.html",
+  "last_checked_at": "2026-11-16T11:13:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re making it possible for Apps admins to enable the Google Contacts preview for their users from the Admin console"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:17+00:00",
+  "content_updated_at": "2026-11-16T11:13:17+00:00",
+  "path": "articles/google/2016/514d6b9bd41e61d89316",
+  "classification_input_hash": "5c4d0ff503a826bc44129692eb61f2c307e25dfbb91628ce118a2030a71b594f"
+}

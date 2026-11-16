@@ -1,0 +1,47 @@
+{
+  "id": "d8f05dd09b3d084e9585",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/deep-research-gemini-mobile",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:21+00:00",
+  "title": "Now you can use Deep Research in Gemini on the go.",
+  "published_at": "2025-02-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-18",
+  "canonical_url": "https://blog.google/feed/deep-research-gemini-mobile",
+  "description": "Deep Research, your personal AI research assistant, is now available in the Gemini mobile app for all Gemini Advanced users. You can access it across Android and iOS to …",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Citron"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bec9581aea5ab86b60cfee737c5b8d126c0fc86ef13c30474c9e024a3886b032",
+  "word_count": 80,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/feed/deep-research-gemini-mobile",
+  "last_checked_at": "2026-11-16T11:35:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Deep Research saves you hours of research time — and is now accessible on the go!"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:32+00:00",
+  "content_updated_at": "2026-11-16T11:35:32+00:00",
+  "path": "articles/google/2025/d8f05dd09b3d084e9585",
+  "classification_input_hash": "8202cbd99ac67e31c10e2b340c1c048b20ce3da4d2a918eb0467c3e66802c11a"
+}

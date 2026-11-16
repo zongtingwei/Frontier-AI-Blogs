@@ -1,0 +1,44 @@
+{
+  "id": "28c6d3cdb92b83f182ea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:17+00:00",
+  "title": "Gemini 4 Carbon is now available for developers.",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers",
+  "description": "Starting today, developers can build with Gemini 4 Carbon, our strongest model with frontier performance in cybersecurity and long-horizon capabilities. Built for sustai…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fea3efe4113538b047bb1237d26f12f802496340212bd3940247755f334646e9",
+  "word_count": 140,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers",
+  "last_checked_at": "2026-11-16T11:02:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built for sustained agentic workflows, Carbon tackles complex, multi-step problems across software engineering, full-stack web development, scientific research, and shows strong cybersecurity capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:24+00:00",
+  "content_updated_at": "2026-11-16T11:02:24+00:00",
+  "path": "articles/google/2026/28c6d3cdb92b83f182ea",
+  "classification_input_hash": "564efca48e47f5f4a758c1e736a3c0d4cdf275bb19ea428b4c54347b70a17a0e"
+}

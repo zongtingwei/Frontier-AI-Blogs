@@ -1,0 +1,47 @@
+{
+  "id": "51710536d8c530468d7d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/checks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-02-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:11+00:00",
+  "title": "Introducing Checks: simplifying privacy for app developers",
+  "published_at": "2022-02-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-02-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/checks",
+  "description": "Checks from Area 120 by Google launches a new tool to help simplify privacy compliance and reduce risk for mobile app developers.",
+  "author": {
+    "@type": "Person",
+    "name": "Nia Castelly"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fb329fdfd626bdc1feb74983ea73b0e2e94c4dd91d1baaaaa8b65c8cfc1a8abe",
+  "word_count": 784,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/checks",
+  "last_checked_at": "2026-11-16T11:11:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Checks helps mobile app developers who use SDKs by detecting when their app’s data sharing practices have changed and then sending them an automated alert."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:18+00:00",
+  "content_updated_at": "2026-11-16T11:11:18+00:00",
+  "path": "articles/google/2022/51710536d8c530468d7d",
+  "classification_input_hash": "69332ff7203eae0502254c6abd24f97bc8cd18166a6ca992778e082f05580f8e"
+}

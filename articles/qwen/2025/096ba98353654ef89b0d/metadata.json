@@ -1,0 +1,124 @@
+{
+  "id": "096ba98353654ef89b0d",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-1m",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-1m",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-1m"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:51+00:00",
+  "title": "Qwen2.5-1M: Deploy Your Own Qwen with Context Length up to 1M Tokens",
+  "published_at": "2025-01-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-27",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-1m",
+  "description": "Tech Report HuggingFace ModelScope Qwen Chat HuggingFace Demo ModelScope Demo DISCORD\nIntroduction Two months after upgrading Qwen2.5-Turbo to support context length up to one million tokens, we are back with the open-source Qwen2.5-1M models and the corresponding inference framework support. Here’s what you can expect from this release:\nOpensource Models: We’re releasing two new checkpoints, Qwen2.5-7B-Instruct-1M and Qwen2.5-14B-Instruct-1M, marking the first time we’ve upgraded our opensource Qwen models to handle 1M-token contexts.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2309.16039",
+    "https://arxiv.org/abs/2402.17463",
+    "https://arxiv.org/abs/2407.02490",
+    "https://github.com/QwenLM/Qwen-Agent/tree/main",
+    "https://github.com/THUDM/LongAlign",
+    "https://github.com/hsiehjackson/RULER",
+    "https://github.com/infinigence/LVEval",
+    "https://github.com/vllm-project/vllm",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-1M#troubleshooting",
+    "https://huggingface.co/spaces/Qwen/Qwen2.5-1M-Demo",
+    "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2.5-1M/Qwen2_5_1M_Technical_Report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2.5-1M/Qwen2_5_1M_Technical_Report.pdf",
+      "label": "Tech Report"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HuggingFace"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-1M-Demo",
+      "label": "HuggingFace Demo"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm",
+      "label": "vLLM"
+    },
+    {
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2.5-1M/Qwen2_5_1M_Technical_Report.pdf",
+      "label": "Technical Report"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-1M-Demo",
+      "label": "Huggingface"
+    },
+    {
+      "url": "https://github.com/hsiehjackson/RULER",
+      "label": "RULER"
+    },
+    {
+      "url": "https://github.com/infinigence/LVEval",
+      "label": "LV-Eval"
+    },
+    {
+      "url": "https://github.com/THUDM/LongAlign",
+      "label": "LongbenchChat"
+    },
+    {
+      "url": "https://qianwen-res.oss-cn-beijing.aliyuncs.com/Qwen2.5-1M/Qwen2_5_1M_Technical_Report.pdf",
+      "label": "technical report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.16039",
+      "label": "Adjusted Base Frequency"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.17463",
+      "label": "Dual Chunk Attention"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.02490",
+      "label": "MInference"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-1M#troubleshooting",
+      "label": "Troubleshooting"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Agent/tree/main",
+      "label": "Qwen-Agent"
+    }
+  ],
+  "language": "en",
+  "content_hash": "a6ecd12b92be158bbdfa9f474b422b1124967eaf9c0d13b9f21389cc96c88321",
+  "word_count": 1638,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-1m",
+  "last_checked_at": "2026-11-16T11:13:58+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-b712\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We employ Dual Chunk Attention (DCA), which addresses this issue by remapping relative positions to smaller values"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:58+00:00",
+  "content_updated_at": "2026-11-16T11:13:58+00:00",
+  "path": "articles/qwen/2025/096ba98353654ef89b0d",
+  "classification_input_hash": "ff9ac167b4b9b16b8f83aaf59646201cf3162cee66e7a11ace916fd6c73332cd"
+}

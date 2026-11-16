@@ -1,0 +1,47 @@
+{
+  "id": "d4e7d7b338a4dd91ace5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/01/access-evaluation-log-event.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Better understand app access with the new Access Evaluation log event",
+  "published_at": "2025-01-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4823613582441019601",
+  "aliases": [],
+  "feed_published_at": "2025-01-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/01/access-evaluation-log-event.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-30",
+  "content_hash": "bc9f3a1c2ecff28e0b18253906134b7a8f1c291cd4bdcc4303944daae09adbce",
+  "word_count": 241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/01/access-evaluation-log-event.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can use this information to review their security policies and revise them as needed to protect the sharing of Workspace data with users' apps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/d4e7d7b338a4dd91ace5",
+  "classification_input_hash": "31d96e02cdf7a40dffac3637343410e9be1341b9c3ac9402e1f05184b8fa2f5a"
+}

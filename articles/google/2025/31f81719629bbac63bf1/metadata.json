@@ -1,0 +1,47 @@
+{
+  "id": "31f81719629bbac63bf1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/new-document-scanning-ui-google-drive-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Revamping the scanned documents editing experience in Google Drive on Android devices",
+  "published_at": "2025-09-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1116845959438749805",
+  "aliases": [],
+  "feed_published_at": "2025-09-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/new-document-scanning-ui-google-drive-mobile.html",
+  "language": "en",
+  "page_published_at": "2025-09-01",
+  "content_hash": "7f9cfedcfa8a63fc8de6614204d7185b839b14710c27d2ae68bfc1a1d0706d0f",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/new-document-scanning-ui-google-drive-mobile.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "New Material 3 page thumbnail carousel allows you to quickly skim through your document and simply drag and drop pages to re-order them"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/31f81719629bbac63bf1",
+  "classification_input_hash": "c94985895d1dd6cc0fc7c4d74ac0e707484f8e6b62c122378112d8fa8b41d9e1"
+}

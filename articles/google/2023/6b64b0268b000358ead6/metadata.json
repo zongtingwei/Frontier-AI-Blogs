@@ -1,0 +1,47 @@
+{
+  "id": "6b64b0268b000358ead6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/release-notes-04-14-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - April 14, 2023",
+  "published_at": "2023-04-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4208880926257647522",
+  "aliases": [],
+  "feed_published_at": "2023-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/release-notes-04-14-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-14",
+  "content_hash": "90f1f36a580a8b9fe076c524a5802db113a81de1b55f0a569c506b535f2b6447",
+  "word_count": 146,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/release-notes-04-14-2023.html",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Calendar and Assistant Reminders will migrate to Google Tasks soon"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/6b64b0268b000358ead6",
+  "classification_input_hash": "041d0e2db014adae1fe2ccdc138ce8556e5141fa887aa1c8329e59ab6aa42692"
+}

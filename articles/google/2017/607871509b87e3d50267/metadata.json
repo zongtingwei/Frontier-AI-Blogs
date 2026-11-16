@@ -1,0 +1,51 @@
+{
+  "id": "607871509b87e3d50267",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Sharp Minima Can Generalize For Deep Nets",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.04933",
+  "canonical_url": "https://arxiv.org/pdf/1703.04933",
+  "final_url": "https://arxiv.org/pdf/1703.04933",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.04933"
+  ],
+  "published_at": "2017-05-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/607871509b87e3d50267",
+  "content_hash": "863d7e7e65bbc4899a67012f2da8c0606de19a9cee7f06695f103a4e2a8cfb97",
+  "file_hash": "997b6a7863cf10bb834b25d23984e2f614d4039d004240fd24f8683646b1e7da",
+  "file_path": "files/997b6a7863cf10bb834b25d23984e2f614d4039d004240fd24f8683646b1e7da.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "997b6a7863cf10bb834b25d23984e2f614d4039d004240fd24f8683646b1e7da",
+      "content_hash": "863d7e7e65bbc4899a67012f2da8c0606de19a9cee7f06695f103a4e2a8cfb97",
+      "path": "files/997b6a7863cf10bb834b25d23984e2f614d4039d004240fd24f8683646b1e7da.pdf",
+      "archived_at": "2026-11-16T15:31:51+00:00"
+    }
+  ],
+  "word_count": 8916,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:51+00:00",
+  "last_checked_at": "2026-11-16T15:31:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one"
+  ],
+  "content_updated_at": "2026-11-16T15:31:51+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:51+00:00"
+}

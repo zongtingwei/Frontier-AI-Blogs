@@ -1,0 +1,51 @@
+{
+  "id": "2e70e34c0b802489c9bf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/hca-healthcare-nurse-handoff-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:25:41+00:00",
+  "last_error": null,
+  "path": "articles/google/2025/2e70e34c0b802489c9bf",
+  "title": "Can AI save nurses millions of hours of paperwork?",
+  "published_at": "2025-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://cloud.google.com/transform/nurse-handoff-gen-ai-hospital-assistant-hca-healthcare",
+  "description": "Google Cloud is working with HCA Healthcare on an AI app to help nurses save time on daily patient handoffs.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt A.V. Chaban"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0ce8b0b98e624c570fab158494ac7639c0fb5e38a35c6e457cb97b8188a95fea",
+  "word_count": 989,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/hca-healthcare-nurse-handoff-app",
+  "last_checked_at": "2026-11-16T11:25:45+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We fed our model the information nurses want to know, prompted the model in a multitude of ways, used retrieval augmented generation to identify citations for the generated content",
+    "productivity": "shows nurses the electronic health record on one side and the AI-generated output on the other",
+    "life-sciences": "nurses repeat the same task around 60,000 times: passing patient-specific information from one nurse to another during shift change to help ensure care continuity and safety"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:25:45+00:00",
+  "content_updated_at": "2026-11-16T11:25:45+00:00",
+  "classification_input_hash": "31e19dec1462e38ca5c45d39154c9a32fa6f6aadf33d1ea0c65ad3460de368e9"
+}

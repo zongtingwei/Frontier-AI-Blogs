@@ -1,0 +1,47 @@
+{
+  "id": "eb590245cdf9afa7ec2f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/dr-ivor-horn-technology-and-health-equity",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-04-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:28+00:00",
+  "title": "Dr. Ivor Horn talks about technology and health equity",
+  "published_at": "2021-04-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-04-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/dr-ivor-horn-technology-and-health-equity",
+  "description": "Dr. Ivor Horn, Google’s Director of Health Equity & Product Inclusion, talks about why health equity matters and how technology can help.",
+  "author": {
+    "@type": "Person",
+    "name": "Alicia Cormie"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8e881c95c755a988c8162a344ece29c26a17cde7f4c593b26924078e040bad3a",
+  "word_count": 811,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/dr-ivor-horn-technology-and-health-equity",
+  "last_checked_at": "2026-11-16T11:11:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "All of this is to help reduce inequities, both in the outcomes and in the distribution of vaccines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:35+00:00",
+  "content_updated_at": "2026-11-16T11:11:35+00:00",
+  "path": "articles/google/2021/eb590245cdf9afa7ec2f",
+  "classification_input_hash": "1ed8d8ab38af7f58aa02c3ecfb32f8c35d1b2c5afcd347573b349d9eabb05596"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bbe10b96a1f6e4419182",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/practice-sat-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:51+00:00",
+  "title": "Prep for the SAT with practice tests in Gemini",
+  "published_at": "2026-01-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-23",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/practice-sat-gemini",
+  "description": "Gemini now offers full-length, no-cost practice SATs, featuring content from The Princeton Review.",
+  "author": {
+    "@type": "Person",
+    "name": "Carol Walport"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3ede82f1ca0985e5fef513c86e966f3e9d43432ead9a90642e7c2603bece7683",
+  "word_count": 390,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/practice-sat-gemini",
+  "last_checked_at": "2026-11-16T11:35:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When you complete a practice test in Gemini, you’ll receive immediate feedback highlighting where you excelled and where you might need to study more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:02+00:00",
+  "content_updated_at": "2026-11-16T11:35:02+00:00",
+  "path": "articles/google/2026/bbe10b96a1f6e4419182",
+  "classification_input_hash": "3f4a25af43caab4c80f8b17229a8e602698d9834b4a7cc2afac3d062c2357376"
+}

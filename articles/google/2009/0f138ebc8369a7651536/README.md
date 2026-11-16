@@ -1,0 +1,17 @@
+# Google Forms 新增网格题、双向语言与登录访问
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2009.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2009-09-03
+
+博客介绍 Google Forms 的多项更新：新增 Grid 题型，支持双向语言，改进统计和各题型图表格式，可通过 URL 参数预填表单字段，并可要求登录后查看表单。Grid 从题型下拉菜单选择，登录要求通过表单顶部选项启用。
+
+### 用途
+
+适合创建矩阵式问卷、处理双向文字、预置调查参数，并限制表单仅供已登录用户访问。
+
+### 证据与限制
+
+功能覆盖 Standard、Premier、Education、Team 和 Partner Editions，语言为 Google Docs 支持的全部语言。博客未说明双向语言的具体范围、预填参数校验、登录身份域限制或图表统计方法。
+
+[原文](https://workspaceupdates.googleblog.com/2009/09/new-grid-question-type-bi-directional.html)

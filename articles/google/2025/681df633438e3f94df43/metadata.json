@@ -1,0 +1,47 @@
+{
+  "id": "681df633438e3f94df43",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/gmail-data-loss-prevention-sensitive-content-snippets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Gmail data loss prevention now supports “sensitive content snippets”",
+  "published_at": "2025-03-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-908721577721146123",
+  "aliases": [],
+  "feed_published_at": "2025-03-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/gmail-data-loss-prevention-sensitive-content-snippets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-18",
+  "content_hash": "8ae0cc965a9c31e701aaccd17649a9eee576d30d4aa8158738d2840928366a10",
+  "word_count": 366,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/gmail-data-loss-prevention-sensitive-content-snippets.html",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can use the information to better identify security risks, determine whether a false positive was returned, and decide on an appropriate course of action."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/681df633438e3f94df43",
+  "classification_input_hash": "69dcb5b139b47c9e600b4356703fecdf84b835fa7cff3df0a6753824df55acd2"
+}

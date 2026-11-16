@@ -1,0 +1,43 @@
+{
+  "id": "6bdc6739c21af4f3e8d9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/expanding-our-global-infrastructure-new-regions-and-subsea-cables",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:40+00:00",
+  "title": "Expanding our global infrastructure with new regions and subsea cables",
+  "published_at": "2018-01-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/expanding-our-global-infrastructure-new-regions-and-subsea-cables",
+  "description": "Today we’re excited to announce that Google Cloud is adding three new submarine cables, and five new regions.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Treynor Sloss"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d32187faf0dcfca10f254e821f1b377cef5acd61bd433fe858f794affd00c852",
+  "word_count": 1093,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/expanding-our-global-infrastructure-new-regions-and-subsea-cables",
+  "last_checked_at": "2026-11-16T11:20:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:51+00:00",
+  "content_updated_at": "2026-11-16T11:20:51+00:00",
+  "path": "articles/google/2018/6bdc6739c21af4f3e8d9",
+  "classification_input_hash": "d3214db28f27da76cef85468abc03f99771b08ae4bab3c4204c8dc12deba9bb7"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "42f70febe1cfe6f7f45f",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AlphaProof Code: Verifying Signal's Security at the Machine-Code Level",
+  "description": null,
+  "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+  "canonical_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+  "final_url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+  "aliases": [
+    "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf"
+  ],
+  "published_at": "2026-11-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/42f70febe1cfe6f7f45f",
+  "content_hash": "de5882fa16ce56cc4fb93e45113fb384b59eb632dd01156fb0c2d03838f0319a",
+  "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
+  "file_path": "files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf",
+  "pages": 57,
+  "extraction_quality": {
+    "pages": 57,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4",
+      "content_hash": "de5882fa16ce56cc4fb93e45113fb384b59eb632dd01156fb0c2d03838f0319a",
+      "path": "files/cf813b7192ed247d33003e09cfa612fcda695502eb03768cd96c849afe1cb0a4.pdf",
+      "archived_at": "2026-11-16T15:21:17+00:00"
+    }
+  ],
+  "word_count": 32676,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:17+00:00",
+  "last_checked_at": "2026-11-16T15:21:17+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/introducing-alphaproof-code"
+  ],
+  "content_updated_at": "2026-11-16T15:21:17+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:17+00:00"
+}

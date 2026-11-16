@@ -1,0 +1,70 @@
+{
+  "id": "e6d3a48b496e10fea957",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/preserving-outputs-precisely-while-adaptively-rescaling-targets",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:51+00:00",
+  "title": "Preserving Outputs Precisely while Adaptively Rescaling Targets",
+  "published_at": "2018-09-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/preserving-outputs-precisely-while-adaptively-rescaling-targets",
+  "description": "Multi-task learning - allowing a single agent to learn how to solve many different tasks - is a longstanding objective for artificial intelligence research. Recently, there has been a lot of excellen…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Hado van Hasselt"
+    },
+    {
+      "@type": "Person",
+      "name": "Matteo Hessel"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1602.07714",
+    "https://arxiv.org/abs/1809.04474",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1809.04474",
+      "label": "PopArt"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.04474",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.07714",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2c2f113c74701c390a098535795c68e379cb857e4dc9d1d8f2913012c80ec352",
+  "word_count": 901,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/preserving-outputs-precisely-while-adaptively-rescaling-targets",
+  "last_checked_at": "2026-11-16T11:03:59+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:59+00:00",
+  "content_updated_at": "2026-11-16T11:03:59+00:00",
+  "path": "articles/google/2018/e6d3a48b496e10fea957",
+  "classification_input_hash": "18d3bcc6e39c4ec2c0f85711229ab9486ca9d278509dbe682141f551528e2560"
+}

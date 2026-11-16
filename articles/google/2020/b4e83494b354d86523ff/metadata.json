@@ -1,0 +1,49 @@
+{
+  "id": "b4e83494b354d86523ff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/covid-19-community-mobility-reports",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-04-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:57+00:00",
+  "title": "Helping public health officials combat COVID-19",
+  "published_at": "2020-04-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-04-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/covid-19-community-mobility-reports",
+  "description": "We’re helping public health officials by providing aggregated, anonymized Community Mobility data as they make critical decisions to combat COVID-19.",
+  "author": {
+    "@type": "Person",
+    "name": "Jen Fitzpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e98b93d537dfc135f947ff19b4c64daa01a195300078768ec091712f252e43a9",
+  "word_count": 647,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/covid-19-community-mobility-reports",
+  "last_checked_at": "2026-11-16T11:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "The reports use aggregated, anonymized data to chart movement trends over time by geography",
+    "life-sciences": "we are collaborating with select epidemiologists working on COVID-19 with updates to an existing aggregate, anonymized [dataset](https://ai.googleblog.com/2019/11/new-insights-into-human-mobility-with.html) that can be used to better understand and forecast the pandemic."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:04+00:00",
+  "content_updated_at": "2026-11-16T11:12:04+00:00",
+  "path": "articles/google/2020/b4e83494b354d86523ff",
+  "classification_input_hash": "b5073c5e1a482443c9bee0181b61ed997f53a87ac5ebf4a96b4bb2fa9ead4155"
+}

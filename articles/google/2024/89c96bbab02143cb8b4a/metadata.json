@@ -1,0 +1,61 @@
+{
+  "id": "89c96bbab02143cb8b4a",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-ai",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:45+00:00",
+  "title": "Gemini 再創新局：更快的模型、更長的脈絡處理和 AI 代理",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-08",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-ai",
+  "description": "Google 推出 Gemini 1.5 Flash，速度更快、成本更低，同時也強化了 1.5 Pro 的能力。此外，Google 還分享了 Gemini 的最新研究成果，包括開放模型 Gemma 2 和 AI 助理計畫 Project Astra，展示了 AI 在各方面的進展。",
+  "author": {
+    "@type": "Person",
+    "name": "Demis Hassabis"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2310.09199",
+    "https://github.com/pair-code/llm-comparator"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.09199",
+      "label": "PaLI-3"
+    },
+    {
+      "url": "https://github.com/pair-code/llm-comparator",
+      "label": "LLM 比較器"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "3e4d02c7b7139982c5ab8f4e6686e43429190fcfea7225cadd2619a9c7d43a82",
+  "word_count": 1325,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-ai",
+  "last_checked_at": "2026-11-16T11:19:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "1.5 Flash 是透過「提取 (distillation)」的過程由 1.5 Pro 訓練而成",
+    "productivity": "1.5 Flash 擅長做摘要、聊天應用、提供圖說和影片字幕、從長篇文件和表格擷取資料等工作"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:54+00:00",
+  "content_updated_at": "2026-11-16T11:19:54+00:00",
+  "path": "articles/google/2024/89c96bbab02143cb8b4a",
+  "classification_input_hash": "ca3f0fdb8e9639fd8fefb2ba70360110cf4103e561c000a22b9cec35bbe5d7a6"
+}

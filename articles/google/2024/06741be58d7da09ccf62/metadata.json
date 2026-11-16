@@ -1,0 +1,47 @@
+{
+  "id": "06741be58d7da09ccf62",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-google-home",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:29+00:00",
+  "title": "Your smart home is getting smarter, with help from Gemini",
+  "published_at": "2024-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-google-home",
+  "description": "We're using Gemini models to make Nest cameras and Google Home experiences smarter and more helpful.",
+  "author": {
+    "@type": "Person",
+    "name": "Anish Kattukaran"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "63e70d651a2c10a570aa1b9b8aac77997ce433ecec92b123c9cccd0be7387176",
+  "word_count": 1168,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-google-home",
+  "last_checked_at": "2026-11-16T11:35:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With Gemini multimodal models that can process video, images and text we’re now able to redefine camera intelligence for the industry."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:47+00:00",
+  "content_updated_at": "2026-11-16T11:35:47+00:00",
+  "path": "articles/google/2024/06741be58d7da09ccf62",
+  "classification_input_hash": "2a55180d80ffde6089f189bbfbf49d201b3329bf294e96a91b0f44e7d6b344c6"
+}

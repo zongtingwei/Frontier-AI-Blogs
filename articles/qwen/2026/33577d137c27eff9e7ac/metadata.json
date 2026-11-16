@@ -8,7 +8,8 @@
   "title": "E-Commerce Bench: Long-Horizon Operations, Multi-Dimensional Evaluation",
   "published_at": "2026-09-03",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-09-03",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/33577d137c27eff9e7ac",
-  "classification_input_hash": "86be14127d9a8db9454dd6bb61f122f330f48b54379c9c8916d4b070908f404b"
+  "classification_input_hash": "86be14127d9a8db9454dd6bb61f122f330f48b54379c9c8916d4b070908f404b",
+  "aliases": [],
+  "source_identity": "qwen:e-commerce-bench",
+  "source_language": "en-US"
 }

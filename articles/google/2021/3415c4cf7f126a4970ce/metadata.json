@@ -1,0 +1,47 @@
+{
+  "id": "3415c4cf7f126a4970ce",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/04/admin-alerts-for-google-voice-auto-attendant-ring-group-issues.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Admins will now be alerted when there is an issue with their Google Voice auto attendants or ring groups",
+  "published_at": "2021-04-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5384420197553921835",
+  "aliases": [],
+  "feed_published_at": "2021-04-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/04/admin-alerts-for-google-voice-auto-attendant-ring-group-issues.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-04-26",
+  "content_hash": "73ba03bba08cb177926afb64ff18628264afe0004e4327a8ce9c35c5079f3646",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/04/admin-alerts-for-google-voice-auto-attendant-ring-group-issues.html",
+  "last_checked_at": "2026-11-16T11:11:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins will now receive an alert in the Admin console’s Alert Center when an issue is detected with their auto attendant or ring group configuration along with instructions on how to quickly resolve the issue."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:28+00:00",
+  "content_updated_at": "2026-11-16T11:11:28+00:00",
+  "path": "articles/google/2021/3415c4cf7f126a4970ce",
+  "classification_input_hash": "56b6d041d2789448a927341498adfb71fb84805b7c420dce6b5a4b8326bf70b2"
+}

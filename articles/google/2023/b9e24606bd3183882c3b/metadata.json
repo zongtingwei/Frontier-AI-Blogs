@@ -1,0 +1,47 @@
+{
+  "id": "b9e24606bd3183882c3b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/enhancing-tool-discovery-google-docs-sheets-slides .html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Enhancing tool discovery in Google Docs, Sheets, and Slides ",
+  "published_at": "2023-04-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4093391935915306008",
+  "aliases": [],
+  "feed_published_at": "2023-04-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/enhancing-tool-discovery-google-docs-sheets-slides .html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-25",
+  "content_hash": "5f89d972fe7709bc5b5da26f3223039674de63516be8bcb657db5bc53af8c035",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/enhancing-tool-discovery-google-docs-sheets-slides .html",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the enhanced tool finder will save you time and streamline your flow of work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/b9e24606bd3183882c3b",
+  "classification_input_hash": "fca464c11290f66a9c29b942e9f5ba4a603927a99401218a9f6a74bddb1804d3"
+}

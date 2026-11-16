@@ -1,0 +1,58 @@
+{
+  "id": "fbe3321003c6dd4770aa",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "ByteDance's Latest Thinking Model, Seed-Thinking-v1.5 Technical Details Disclosed",
+  "published_at": "2025-04-14",
+  "source_language": "en",
+  "source_identity": "seed:1763522215224",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/字节跳动最新思考模型-seed-thinking-v1-5-技术细节公开"
+  ],
+  "feed_published_at": "2025-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed",
+  "description": "ByteDance's Latest Thinking Model, Seed-Thinking-v1.5 Technical Details Disclosed",
+  "author": null,
+  "resources": [
+    "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5",
+      "label": "https://github.com/ByteDance-Seed/Seed-Thinking-v1.5"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-04-14",
+  "content_hash": "6de972418817741d3c1a8e6df5675a09a05e572634405e32582d9caf13f0c352",
+  "word_count": 1034,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/bytedance-s-latest-thinking-model-seed-thinking-v1-5-technical-details-disclosed",
+  "last_checked_at": "2026-11-16T11:19:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "covering explorations in data systems, reward models, RL algorithms, infrastructure and other dimensions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:38+00:00",
+  "content_updated_at": "2026-11-16T11:19:38+00:00",
+  "path": "articles/bytedance/2025/fbe3321003c6dd4770aa",
+  "classification_input_hash": "195649432b8db01d0a074a595328be183edf3a58793238692a4cc6cc7affc21e"
+}

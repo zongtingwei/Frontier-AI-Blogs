@@ -1,0 +1,50 @@
+{
+  "id": "a2ad165389907597bafb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-partnerships-government-industry-civil-society",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:38+00:00",
+  "title": "How we’re partnering with the industry, governments and civil society to advance AI",
+  "published_at": "2024-02-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-partnerships-government-industry-civil-society",
+  "description": "Google shares more on how it’s partnering with industry, governments and civil society to advance AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf",
+      "label": "significant progress"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "741d9aa052fa1b0055d6e67250781323a640182edd82474731aeae43b6a49fbb",
+  "word_count": 645,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-partnerships-government-industry-civil-society",
+  "last_checked_at": "2026-11-16T11:07:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:45+00:00",
+  "content_updated_at": "2026-11-16T11:07:45+00:00",
+  "path": "articles/google/2024/a2ad165389907597bafb",
+  "classification_input_hash": "21508797b52e4c373726aeaa318527daf077cc72048ad8c61c6745741cf4ef96"
+}

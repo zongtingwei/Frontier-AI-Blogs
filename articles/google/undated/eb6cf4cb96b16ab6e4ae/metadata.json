@@ -1,0 +1,51 @@
+{
+  "id": "eb6cf4cb96b16ab6e4ae",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Hierarchical Representations for Efficient Architecture Search",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1711.00436",
+  "canonical_url": "https://arxiv.org/pdf/1711.00436",
+  "final_url": "https://arxiv.org/pdf/1711.00436",
+  "aliases": [
+    "https://arxiv.org/pdf/1711.00436"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/eb6cf4cb96b16ab6e4ae",
+  "content_hash": "98bef777a230b383c638193c65e05d186b624d3ee9f0ccf06cd353c3ef38263d",
+  "file_hash": "d8216e53185b6cb58ce833890fa4b52e4d4a10eadf6d5ffc1c8b1db9cf7cf5d8",
+  "file_path": "files/d8216e53185b6cb58ce833890fa4b52e4d4a10eadf6d5ffc1c8b1db9cf7cf5d8.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d8216e53185b6cb58ce833890fa4b52e4d4a10eadf6d5ffc1c8b1db9cf7cf5d8",
+      "content_hash": "98bef777a230b383c638193c65e05d186b624d3ee9f0ccf06cd353c3ef38263d",
+      "path": "files/d8216e53185b6cb58ce833890fa4b52e4d4a10eadf6d5ffc1c8b1db9cf7cf5d8.pdf",
+      "archived_at": "2026-11-16T15:25:16+00:00"
+    }
+  ],
+  "word_count": 5906,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:16+00:00",
+  "last_checked_at": "2026-11-16T15:25:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
+  ],
+  "content_updated_at": "2026-11-16T15:25:16+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:16+00:00"
+}

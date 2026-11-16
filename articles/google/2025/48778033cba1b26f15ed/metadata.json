@@ -1,0 +1,61 @@
+{
+  "id": "48778033cba1b26f15ed",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-pro-vision",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:02+00:00",
+  "title": "Gemini 3 Pro: the frontier of vision AI",
+  "published_at": "2025-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-pro-vision",
+  "description": "Build with Gemini 3 Pro, the best model in the world for multimodal capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Rohan Doshi"
+  },
+  "resources": [
+    "https://huggingface.co/datasets/jmhb/microvqa",
+    "https://www.census.gov/content/dam/Census/library/publications/2023/demo/p60-279.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.census.gov/content/dam/Census/library/publications/2023/demo/p60-279.pdf",
+      "label": "Income in the United States: 2022"
+    },
+    {
+      "url": "https://huggingface.co/datasets/jmhb/microvqa",
+      "label": "MicroVQA"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "8ea546e1d2f2ad325491755049ce3396a91e7caf36b0728670a6edfd7c9d04ec",
+  "word_count": 1492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-pro-vision",
+  "last_checked_at": "2026-11-16T11:06:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This model sets new highs on vision benchmarks such as MMMU Pro and Video MMMU for complex visual reasoning, as well as use-case-specific benchmarks across document, spatial, screen and long video understanding.",
+    "productivity": "Users can rely on Gemini 3 to perform complex, multi-step reasoning across tables and charts — even in long reports."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:09+00:00",
+  "content_updated_at": "2026-11-16T11:06:09+00:00",
+  "path": "articles/google/2025/48778033cba1b26f15ed",
+  "classification_input_hash": "333ec278c5b29590b4de3dd13bca0b0603716712522b972158a1e9540c5f9f81"
+}

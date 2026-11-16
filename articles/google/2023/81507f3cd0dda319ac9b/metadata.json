@@ -1,0 +1,59 @@
+{
+  "id": "81507f3cd0dda319ac9b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/7-ways-google-is-using-ai-to-help-solve-societys-challenges",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:59+00:00",
+  "title": "7 ways Google is using AI to help solve society's challenges",
+  "published_at": "2023-01-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/7-ways-google-is-using-ai-to-help-solve-societys-challenges",
+  "description": "The potential of AI to solve big problems is increasing all the time. In the past few years, AI and transformational innovations have become more important in confronting some of society’s biggest challenges. Today, AI is helping countries and communities facing disease and natural disasters, and providing new opportunities for historically underserved groups.Here are seven ways AI is already making the world a better place:1. Forecasting floods and helping people stay safe through early warning systemsLast year the United Nations released a report stating that half of the world lacks adequate early warning systems for disasters like floods and fires. Yet research shows that the number of people impacted by climate-related crises and the damage they cause is only increasing. In response, we need lifesaving technology to help people stay safe and governments adequately prepare.Our flood forecasting program covers dozens of countries. It shows forecast information in Search and Maps, and sends alerts to mobile devices to notify people in harm’s way. And our FloodHub features detailed inundation maps so people can see exactly what to expect in their location.",
+  "author": {
+    "@type": "Person",
+    "name": "Katie Malczyk"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2203.10139",
+    "https://arxiv.org/abs/2203.11903"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2203.11903",
+      "label": "working with Northwestern Medicine"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.10139",
+      "label": "develop and test AI models"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7a6a20aa4b85abf5a364d1c3bded8369d6ec2cc48e0a12c05119125249813ff3",
+  "word_count": 755,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/7-ways-google-is-using-ai-to-help-solve-societys-challenges",
+  "last_checked_at": "2026-11-16T11:08:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "This will help scientists to uncover serious genetic conditions, such as an elevated risk for breast cancer or pulmonary arterial hypertension."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:06+00:00",
+  "content_updated_at": "2026-11-16T11:08:06+00:00",
+  "path": "articles/google/2023/81507f3cd0dda319ac9b",
+  "classification_input_hash": "d0bf553f4953ef7e16ad60ea07968d0b49bbd47a071451ab72d675de0ac1027f"
+}

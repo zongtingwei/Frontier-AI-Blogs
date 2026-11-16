@@ -1,0 +1,52 @@
+{
+  "id": "ba5d78458d463394c396",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A simple neural network module for relational reasoning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1706.01427",
+  "canonical_url": "https://arxiv.org/pdf/1706.01427",
+  "final_url": "https://arxiv.org/pdf/1706.01427",
+  "aliases": [
+    "https://arxiv.org/pdf/1706.01427"
+  ],
+  "published_at": "2017-06-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/ba5d78458d463394c396",
+  "content_hash": "75184fcf86b6017c255c9435784167ebd870301c8b25742f547d97d6bf08bec9",
+  "file_hash": "c115123a511418ab46f04c4f9f78b6a569712960dbe9ca596d4edd6f0686d521",
+  "file_path": "files/c115123a511418ab46f04c4f9f78b6a569712960dbe9ca596d4edd6f0686d521.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c115123a511418ab46f04c4f9f78b6a569712960dbe9ca596d4edd6f0686d521",
+      "content_hash": "75184fcf86b6017c255c9435784167ebd870301c8b25742f547d97d6bf08bec9",
+      "path": "files/c115123a511418ab46f04c4f9f78b6a569712960dbe9ca596d4edd6f0686d521.pdf",
+      "archived_at": "2026-11-16T15:26:42+00:00"
+    }
+  ],
+  "word_count": 8439,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:42+00:00",
+  "last_checked_at": "2026-11-16T15:26:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/a-neural-approach-to-relational-reasoning",
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:42+00:00"
+}

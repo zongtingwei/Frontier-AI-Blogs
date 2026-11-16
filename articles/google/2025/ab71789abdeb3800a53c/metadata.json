@@ -1,0 +1,46 @@
+{
+  "id": "ab71789abdeb3800a53c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/cell2sentence-scale",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:34+00:00",
+  "title": "Our new C2S-Scale LLM helps researchers have conversations with cells.",
+  "published_at": "2025-04-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/cell2sentence-scale",
+  "description": "Imagine being able to ask a cell how it’s feeling, what it’s doing or how it might respond to a drug — and receiving an answer back in plain English. Today, in partnersh…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7725351a69808d8ff55922adb6713c692c3f978c84c64b26e3532203683976f0",
+  "word_count": 181,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/cell2sentence-scale",
+  "last_checked_at": "2026-11-16T11:07:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "a family of open-source large language models trained to interpret and understand biology at the single-cell level.",
+    "life-sciences": "C2S-Scale bridges biology and artificial intelligence, converting complex cellular data into simple, readable \"cell sentences.\""
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:41+00:00",
+  "content_updated_at": "2026-11-16T11:07:41+00:00",
+  "path": "articles/google/2025/ab71789abdeb3800a53c",
+  "classification_input_hash": "4cf8263f5042ca071dce6b59e26fbecc1eef8d61d91629abe757788b31784087"
+}

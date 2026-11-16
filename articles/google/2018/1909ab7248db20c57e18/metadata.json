@@ -1,0 +1,43 @@
+{
+  "id": "1909ab7248db20c57e18",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/next-billion-users-are-future-internet",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:40+00:00",
+  "title": "The next billion users are the future of the internet",
+  "published_at": "2018-02-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/next-billion-users-are-future-internet",
+  "description": "The next billion users are not becoming more like us. We are becoming more like them.",
+  "author": {
+    "@type": "Person",
+    "name": "Caesar Sengupta"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bbce1f69ad85332b9ad724ab9d084f13adfa66937a8770d776933d7de06345cc",
+  "word_count": 936,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/next-billion-users-are-future-internet",
+  "last_checked_at": "2026-11-16T11:12:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:47+00:00",
+  "content_updated_at": "2026-11-16T11:12:47+00:00",
+  "path": "articles/google/2018/1909ab7248db20c57e18",
+  "classification_input_hash": "ce7e8596256365ba752b35d44818b010f91848aac4daebcae9462b3798ac559f"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "a03e94e6e8449990ef11",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-papers-at-icml-2018",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:29+00:00",
+  "title": "DeepMind papers at ICML 2018",
+  "published_at": "2018-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/deepmind-papers-at-icml-2018",
+  "description": "The 2018 International Conference on Machine Learning will take place in Stockholm, Sweden from 10-15 July. For those attending and planning the week ahead, we are sharing a schedule of DeepMind pres…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "http://proceedings.mlr.press/v80/bargiacchi18a/bargiacchi18a.pdf",
+    "https://github.com/deepmind/scalable_agent",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepmind-papers-at-icml-2018/ICML2018-DM-schedule.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepmind-papers-at-icml-2018/ICML2018-DM-schedule.pdf",
+      "label": "here"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v80/bargiacchi18a/bargiacchi18a.pdf",
+      "label": "Learning to Coordinate with Coordination Graphs in Repeated Single-Stage Multi-Agent Decision Problems"
+    },
+    {
+      "url": "https://github.com/deepmind/scalable_agent",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d9070c768cfe2cbad757654aa811f7da4164f1bcb474d40de2713d9aaf3d8dba",
+  "word_count": 6410,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-papers-at-icml-2018",
+  "last_checked_at": "2026-11-16T11:09:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We also show improved performance for word-based language models on news reports (GigaWord), books (Project Gutenberg) and Wikipedia articles (WikiText-103) — the latter achieving state-of-the-art perplexity."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:31+00:00",
+  "content_updated_at": "2026-11-16T11:09:31+00:00",
+  "path": "articles/google/2018/a03e94e6e8449990ef11",
+  "classification_input_hash": "05eb821c2a22bdb5a2777f89299e1b03419905b6321f8cca400e9f0835912c84"
+}

@@ -1,0 +1,17 @@
+# Scheduled Release 轨道功能更新（2011年5月3日）
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2011.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2011-05-03
+
+博客介绍 Scheduled Release 轨道域名当时已可获得 Gmail 主题背景图和更长的标签名，并计划于 5 月 10 日发布 Docs List 文件夹上传、集成上传页面、记忆转换与 OCR 偏好的设置、拖放上传、电子表格图片上传（本地、网页或 Picasa Web Albums）、菜单调整以及 Google Sites 新 Web Fonts。
+
+### 用途
+
+帮助 Scheduled Release 轨道管理员了解当时的发布时间表和各产品具体功能内容。
+
+### 证据与限制
+
+适用于管理员面板勾选'Enable scheduled releases'的域名；发布日期为当时计划，实际可能变动。
+
+[原文](https://workspaceupdates.googleblog.com/2011/05/scheduled-release-track-features-update.html)

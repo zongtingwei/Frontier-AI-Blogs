@@ -1,0 +1,47 @@
+{
+  "id": "6cb8e2777e2561a32588",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/03/google-apps-directory-sync-306-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Google Apps Directory Sync 3.0.6 Update",
+  "published_at": "2012-03-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6592203748490137483",
+  "aliases": [],
+  "feed_published_at": "2012-03-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/03/google-apps-directory-sync-306-update.html",
+  "language": "en",
+  "page_published_at": "2012-03-26",
+  "content_hash": "ab20d004e4a416cacf10fbf3b5743c50a856daf3b11f1775caa9c092d7cca23d",
+  "word_count": 89,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/03/google-apps-directory-sync-306-update.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Configurable password length"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/6cb8e2777e2561a32588",
+  "classification_input_hash": "2fb63e93bee62a3bb27a65dbb93bc84a37dff2069e735ef875eeb84a01c3c41f"
+}

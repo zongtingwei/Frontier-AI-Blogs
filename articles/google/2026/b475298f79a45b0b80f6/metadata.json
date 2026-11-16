@@ -1,0 +1,47 @@
+{
+  "id": "b475298f79a45b0b80f6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/ask-gemini-in-google-meet-is-becoming-more-easily-accessible-on-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Ask Gemini in Google Meet is becoming more easily accessible on web",
+  "published_at": "2026-05-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6253295826515211510",
+  "aliases": [],
+  "feed_published_at": "2026-05-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/ask-gemini-in-google-meet-is-becoming-more-easily-accessible-on-web.html",
+  "language": "en",
+  "page_published_at": "2026-05-27",
+  "content_hash": "24658ec0f4c5bf8335cdd8b897e13cfa7aba42b1766b4d6d11f4d6913fac03ed",
+  "word_count": 300,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/ask-gemini-in-google-meet-is-becoming-more-easily-accessible-on-web.html",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "List key takeaways, decisions, and action items mentioned in the meeting"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/b475298f79a45b0b80f6",
+  "classification_input_hash": "7bc9a659c0a9263707411c3f8f185e981f432ed8b65d1694765fc1b33cfa9940"
+}

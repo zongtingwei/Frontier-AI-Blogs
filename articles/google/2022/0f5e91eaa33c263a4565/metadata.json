@@ -1,0 +1,43 @@
+{
+  "id": "0f5e91eaa33c263a4565",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/advancing-security-across-central-and-eastern-europe",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-06-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:01+00:00",
+  "title": "Advancing security across Central and Eastern Europe",
+  "published_at": "2022-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-06-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/advancing-security-across-central-and-eastern-europe",
+  "description": "We are expanding our cybersecurity partnerships and investment in Central and Eastern Europe.",
+  "author": {
+    "@type": "Person",
+    "name": "Annette Kroeber-Riel"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ed2be8de12a69e36960d978aac1e47b0ed5af1b0b843b08ed383a53ba077c2d3",
+  "word_count": 671,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/advancing-security-across-central-and-eastern-europe",
+  "last_checked_at": "2026-11-16T11:11:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:08+00:00",
+  "content_updated_at": "2026-11-16T11:11:08+00:00",
+  "path": "articles/google/2022/0f5e91eaa33c263a4565",
+  "classification_input_hash": "c20a12e6f3eeef8be0d0e021fd3c95a40291cd299e2c5dd702ebe056c9070536"
+}

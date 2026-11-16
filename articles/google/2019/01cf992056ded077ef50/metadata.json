@@ -1,0 +1,58 @@
+{
+  "id": "01cf992056ded077ef50",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/2602-uses-ai-social-good-and-what-we-learned-them",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:09+00:00",
+  "title": "2,602 uses of AI for social good, and what we learned from them",
+  "published_at": "2019-09-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/2602-uses-ai-social-good-and-what-we-learned-them",
+  "description": "A new report “Accelerating Insights from the Google AI Impact Challenge” sheds light on the range of organizations using AI to address big problems.",
+  "author": {
+    "@type": "Person",
+    "name": "Brigitte Hoyer Gosselink"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/misc/accelerating_social_good_with_artificial_intelligence_google_ai_impact_challenge.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/misc/accelerating_social_good_with_artificial_intelligence_google_ai_impact_challenge.pdf",
+      "label": "Accelerating social good with artificial intelligence"
+    },
+    {
+      "url": "http://services.google.com/fh/files/misc/accelerating_social_good_with_artificial_intelligence_google_ai_impact_challenge.pdf",
+      "label": "check out the report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "2130035a883d23209db529f902dc4a955acde14b75094abae42200fbdfaf7145",
+  "word_count": 556,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/2602-uses-ai-social-good-and-what-we-learned-them",
+  "last_checked_at": "2026-11-16T11:09:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Organizations no longer need someone with a deep background in AI, and they don’t have to start from scratch."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:16+00:00",
+  "content_updated_at": "2026-11-16T11:09:16+00:00",
+  "path": "articles/google/2019/01cf992056ded077ef50",
+  "classification_input_hash": "7496c2d5a1656afc90f5fa55342c449f111ad48111753cf02579f150293484b2"
+}

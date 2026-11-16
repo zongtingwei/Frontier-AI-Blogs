@@ -1,0 +1,47 @@
+{
+  "id": "9ca6c4e794bd2a0b726e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/weekly-recap-05-29-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - May 29, 2026",
+  "published_at": "2026-05-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4418990071458483990",
+  "aliases": [],
+  "feed_published_at": "2026-05-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/weekly-recap-05-29-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-05-29",
+  "content_hash": "97d15545aeee4c09b812fdbf33b117ab20dbd265d236f78504e51a3d34906257",
+  "word_count": 924,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/weekly-recap-05-29-2026.html",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Classroom now allows educators to tag coursework and rubrics with learning goals, including specific learning standards and skills, providing a more structured way to monitor student growth."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/9ca6c4e794bd2a0b726e",
+  "classification_input_hash": "bb04dc0a202cae8c4e2a038920bbb7275b6993e148a96b6b298e1539e78b15eb"
+}

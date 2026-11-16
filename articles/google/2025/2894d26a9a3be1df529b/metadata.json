@@ -1,0 +1,49 @@
+{
+  "id": "2894d26a9a3be1df529b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/generate-video-clips-with-sound-using-veo3-google-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Generate video clips with sound using Veo 3 in Google Vids",
+  "published_at": "2025-06-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2598618233022103035",
+  "aliases": [],
+  "feed_published_at": "2025-06-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/generate-video-clips-with-sound-using-veo3-google-vids.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-09",
+  "content_hash": "b56bcace34ffeb8e5881a4ca7e93766c3cdd42bac2680f70b882dcaffa8a223b",
+  "word_count": 573,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/generate-video-clips-with-sound-using-veo3-google-vids.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today, we’re excited to build upon the capabilities of Veo 2 by introducing our newest model, Veo 3, that enables users to generate 8-second videos with higher quality and realistic sound.",
+    "productivity": "A preview will appear and selecting “Insert” will add the generated content directly into a user’s Vid."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/2894d26a9a3be1df529b",
+  "classification_input_hash": "9851c273094cecc4cd25ef21a3a07af818fcae7458649c6e5ced75b885e455d0"
+}

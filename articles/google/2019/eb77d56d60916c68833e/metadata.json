@@ -1,0 +1,47 @@
+{
+  "id": "eb77d56d60916c68833e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/01/automatically-provision-users-with-two.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Automatically provision users with two additional apps",
+  "published_at": "2019-01-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1179811260624045645",
+  "aliases": [],
+  "feed_published_at": "2019-01-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/01/automatically-provision-users-with-two.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-01-07",
+  "content_hash": "ef382a00c8ef44cb6d54d88474f6244a5bd5caf24f4afc1f855cbff617a406cf",
+  "word_count": 242,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/01/automatically-provision-users-with-two.html",
+  "last_checked_at": "2026-11-16T11:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When auto-provisioning is enabled for a supported third-party application, any users created, modified, or deleted in G Suite are automatically added, edited, or deleted in the third-party application as well."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:26+00:00",
+  "content_updated_at": "2026-11-16T11:12:26+00:00",
+  "path": "articles/google/2019/eb77d56d60916c68833e",
+  "classification_input_hash": "5040d1100c2034459d98c4bc2820ea6815660ef795063a3bca92a72189ff950d"
+}

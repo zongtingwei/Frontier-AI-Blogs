@@ -1,0 +1,47 @@
+{
+  "id": "ca4d91d1cd0c3e418c47",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/weekly-recap-01-23-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - January 23, 2026",
+  "published_at": "2026-01-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5211649861443275634",
+  "aliases": [],
+  "feed_published_at": "2026-01-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/weekly-recap-01-23-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-23",
+  "content_hash": "abcac374f9d405adca0757a5e8846636a8a0a3ef118e1593141630ecf9ce4ad3",
+  "word_count": 483,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/weekly-recap-01-23-2026.html",
+  "last_checked_at": "2026-11-16T11:06:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To make it easier to share information across different conversations, we’re introducing the ability to forward messages in Google Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:34+00:00",
+  "content_updated_at": "2026-11-16T11:06:34+00:00",
+  "path": "articles/google/2026/ca4d91d1cd0c3e418c47",
+  "classification_input_hash": "5b92ce7de73d9f6a9bd14246a772f5f9cf705d6d8efc6cbe8c6ce7df54155163"
+}

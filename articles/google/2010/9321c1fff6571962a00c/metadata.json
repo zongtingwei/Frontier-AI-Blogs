@@ -1,0 +1,47 @@
+{
+  "id": "9321c1fff6571962a00c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/02/new-saving-buttons-in-google-docs-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "New saving buttons in Google Docs and Presentations",
+  "published_at": "2010-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2616294308488904867",
+  "aliases": [],
+  "feed_published_at": "2010-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/02/new-saving-buttons-in-google-docs-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-02-11",
+  "content_hash": "d006c4364ad3c8905a3cf1fd36c9a13787d3e1c681183bc75602c5d8c88970e3",
+  "word_count": 206,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/02/new-saving-buttons-in-google-docs-and.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A clickable save button \"Save now\" means your document has edits which haven't been saved yet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/9321c1fff6571962a00c",
+  "classification_input_hash": "c5df16f334cf801e818943273b98c8ef1c74279cdf8fee3e323b8eddb1ca5fa9"
+}

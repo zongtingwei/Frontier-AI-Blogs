@@ -1,0 +1,51 @@
+{
+  "id": "7d42b80a736f781218d8",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Matching Networks for One Shot Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.04080",
+  "canonical_url": "https://arxiv.org/pdf/1606.04080",
+  "final_url": "https://arxiv.org/pdf/1606.04080",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.04080"
+  ],
+  "published_at": "2017-12-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/7d42b80a736f781218d8",
+  "content_hash": "b95422ff8e42c77475d13edcf23a349b1d0b85c85b51293da5ca8cbbbd854634",
+  "file_hash": "b7de55ec0d5ba731f1646e6734167551b98253c2de7a7e8f26944de5c3095844",
+  "file_path": "files/b7de55ec0d5ba731f1646e6734167551b98253c2de7a7e8f26944de5c3095844.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b7de55ec0d5ba731f1646e6734167551b98253c2de7a7e8f26944de5c3095844",
+      "content_hash": "b95422ff8e42c77475d13edcf23a349b1d0b85c85b51293da5ca8cbbbd854634",
+      "path": "files/b7de55ec0d5ba731f1646e6734167551b98253c2de7a7e8f26944de5c3095844.pdf",
+      "archived_at": "2026-11-16T15:24:47+00:00"
+    }
+  ],
+  "word_count": 7866,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:47+00:00",
+  "last_checked_at": "2026-11-16T15:24:47+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-1"
+  ],
+  "content_updated_at": "2026-11-16T15:24:47+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:47+00:00"
+}

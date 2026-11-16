@@ -1,0 +1,49 @@
+{
+  "id": "e9a05c260c3d33f29ab3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/extending-care-studio-new-healthcare-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:09+00:00",
+  "title": "Extending Care Studio with a new healthcare partnership",
+  "published_at": "2022-03-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/extending-care-studio-new-healthcare-partnership",
+  "description": "Google Health is partnering with MEDITECH to bring our search and summarization to their EHR.",
+  "author": {
+    "@type": "Person",
+    "name": "Paul Muret"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "21ce670c37ae9f3cbaaeced425ff02310cb1939f85bfd13183c0dd91667111a5",
+  "word_count": 672,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/extending-care-studio-new-healthcare-partnership",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "clinicians can find salient information faster for a more frictionless experience, and the intelligent summarization can highlight critical information directly in the Expanse workflow.",
+    "life-sciences": "Using Google Health’s tools, MEDITECH will form a longitudinal health data layer, bringing together data from different sources into a standard format and offering clinicians a full view of patient records."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2022/e9a05c260c3d33f29ab3",
+  "classification_input_hash": "21b2aec2c81ecab1f1f8fa29dcc425cc80d0775a7c1703d2449c4551d8cff966"
+}

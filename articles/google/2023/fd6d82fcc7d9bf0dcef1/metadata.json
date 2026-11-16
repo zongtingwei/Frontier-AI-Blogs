@@ -1,0 +1,56 @@
+{
+  "id": "fd6d82fcc7d9bf0dcef1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/lab-sessions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:40+00:00",
+  "title": "Lab Sessions: A new series of experimental AI collaborations",
+  "published_at": "2023-08-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/lab-sessions",
+  "description": "Lab Sessions is a series of experimental AI collaborations with everyone from artists to academics, scientists to students.",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [
+    "https://github.com/google/generative-ai-docs/tree/main/demos/palm/web"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/generative-ai-docs/tree/main/demos/palm/web",
+      "label": "open-sourced code"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "2e3afbcf6d8be4be47054aa9f054830926f1eb449eaaad740c4e2a78c4b9a813",
+  "word_count": 549,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/lab-sessions",
+  "last_checked_at": "2026-11-16T11:06:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Lupe’s lyrical and linguistic techniques brought a whole new perspective to the way we prompt and create with large language models.",
+    "productivity": "where you’ll find 10 AI-powered tools for writers, rappers and wordsmiths of all kinds."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:47+00:00",
+  "content_updated_at": "2026-11-16T11:06:47+00:00",
+  "path": "articles/google/2023/fd6d82fcc7d9bf0dcef1",
+  "classification_input_hash": "9850c7f541c6f8834dd8c5dde956dcf82753e6a5d8b25bad6ab58fe86241b260"
+}

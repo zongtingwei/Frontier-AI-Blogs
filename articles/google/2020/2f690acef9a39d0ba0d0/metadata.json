@@ -1,0 +1,43 @@
+{
+  "id": "2f690acef9a39d0ba0d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-centers-work-harder-sun-shines-wind-blows",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-08-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:01+00:00",
+  "title": "Our data centers now work harder when the sun shines and wind blows",
+  "published_at": "2020-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-08-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-centers-work-harder-sun-shines-wind-blows",
+  "description": "Today we’re announcing a carbon-intelligent computing platform, which can shift tasks to hours of the day when energy from cleaner power sources is plentiful.",
+  "author": {
+    "@type": "Person",
+    "name": "Ana Radovanovic"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ae2a4b6a8ac0a7caa2be805b306e735656ec57e333b3cfe06faa7b84023abe49",
+  "word_count": 733,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-centers-work-harder-sun-shines-wind-blows",
+  "last_checked_at": "2026-11-16T11:20:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:11+00:00",
+  "content_updated_at": "2026-11-16T11:20:11+00:00",
+  "path": "articles/google/2020/2f690acef9a39d0ba0d0",
+  "classification_input_hash": "620503702b1812ba2c7c86ab9269bd4b479e3f38a087b7c42ed9b8f5e5f1577d"
+}

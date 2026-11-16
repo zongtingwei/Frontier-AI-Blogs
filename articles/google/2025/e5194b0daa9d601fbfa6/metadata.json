@@ -1,0 +1,58 @@
+{
+  "id": "e5194b0daa9d601fbfa6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/android/android-xr-gemini-glasses-headsets",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/android-chrome-play/android-xr-gemini-glasses-headsets"
+  ],
+  "last_attempt_at": "2026-11-16T11:34:41+00:00",
+  "title": "A new look at how Android XR will bring Gemini to glasses and headsets",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/android/android-xr-gemini-glasses-headsets",
+  "description": "Learn how Android XR and Gemini are coming to devices like glasses and headsets, and watch Google I/O demos.",
+  "author": {
+    "@type": "Person",
+    "name": "Shahram Izadi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1fc2003cd9171236df9fb2963fe48b4c54c063b772f3b2aa7b4d86e851d45562",
+  "word_count": 736,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/android/android-xr-gemini-glasses-headsets",
+  "last_checked_at": "2026-11-16T11:34:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini makes Android XR headsets easier to use and more powerful by understanding what you're seeing and taking actions on your behalf."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:51+00:00",
+  "content_updated_at": "2026-11-16T11:34:51+00:00",
+  "path": "articles/google/2025/e5194b0daa9d601fbfa6",
+  "classification_input_hash": "cd9c4f425026858a1729d039abfe8a33011af0f84bf16f4b8cc9504ea76c225a",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/android-chrome-play/android-xr-gemini-glasses-headsets",
+      "language": "zh-tw",
+      "content_hash": "e9a6dfafabaa01d7974cefc977d66674ff0252d05b6a0b4a8012be65c212bbad",
+      "file": "original.zh-fce6d868d00ff7321346.md"
+    }
+  ]
+}

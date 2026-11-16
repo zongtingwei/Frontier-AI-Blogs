@@ -1,0 +1,50 @@
+{
+  "id": "0d687e375d9d57385dfc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-11-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:54+00:00",
+  "title": "AlphaQubit tackles one of quantum computing’s biggest challenges",
+  "published_at": "2024-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-11-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction",
+  "description": "AlphaQubit is an AI-based decoder that identifies quantum computing errors with state-of-the-art accuracy.",
+  "author": {
+    "@type": "Person",
+    "name": "Google DeepMind and Quantum AI teams"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1310.0863"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1310.0863",
+      "label": "correlated matching"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "060ed30921cc228f86e6c9fdf9c9559eae160193e1aa2516185af4b0c5290212",
+  "word_count": 1121,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction",
+  "last_checked_at": "2026-11-16T11:20:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:04+00:00",
+  "content_updated_at": "2026-11-16T11:20:04+00:00",
+  "path": "articles/google/2024/0d687e375d9d57385dfc",
+  "classification_input_hash": "65fa3da5e5df2fdf61861d4277707e333af71bc2b98278f8cec344ca139d3cbe"
+}

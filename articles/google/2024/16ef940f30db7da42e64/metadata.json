@@ -1,0 +1,87 @@
+{
+  "id": "16ef940f30db7da42e64",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:34+00:00",
+  "title": "Shaping the future of advanced robotics",
+  "published_at": "2024-01-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics",
+  "description": "AutoRT, SARA-RT, and RT-Trajectory build on our historic Robotics Transformers work to help robots make decisions faster, and better understand and navigate their environments.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Robotics team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2012.09688",
+    "https://arxiv.org/abs/2311.01977",
+    "https://arxiv.org/abs/2312.01990",
+    "https://auto-rt.github.io/static/pdf/AutoRT.pdf",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/open_x_embodiment"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2012.09688",
+      "label": "Point Cloud Transformers"
+    },
+    {
+      "url": "https://auto-rt.github.io/static/pdf/AutoRT.pdf",
+      "label": "AutoRT paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.01990",
+      "label": "SARA-RT paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.01977",
+      "label": "RT-Trajectory paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind/open_x_embodiment",
+      "label": "Access the Open X-Embodiment dataset"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c08cd620961499f20faada54f71813e22d1639178281e480ef5cd8a494bc4abe",
+  "word_count": 1554,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics",
+  "last_checked_at": "2026-11-16T11:04:41+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "AutoRT combines large foundation models such as a Large Language Model (LLM) or Visual Language Model (VLM), and a robot control model (RT-1 or RT-2)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:41+00:00",
+  "content_updated_at": "2026-11-16T11:04:41+00:00",
+  "path": "articles/google/2024/16ef940f30db7da42e64",
+  "classification_input_hash": "33120f075fad93f45ed1cc40f1292dd36404ce38bc482d241597b196db8dbcef"
+}

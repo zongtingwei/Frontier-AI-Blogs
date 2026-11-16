@@ -1,0 +1,47 @@
+{
+  "id": "e9c4d3e030b680cdb71c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/release-notes-09-27-2024.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - September 27, 2024",
+  "published_at": "2024-09-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2863800887456118346",
+  "aliases": [],
+  "feed_published_at": "2024-09-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/release-notes-09-27-2024.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-09-27",
+  "content_hash": "1dab5174dda15eba6ccbb53a617563a4b51b0918764b040f5f550bf599643b01",
+  "word_count": 783,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/release-notes-09-27-2024.html",
+  "last_checked_at": "2026-11-16T11:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, Gemini can help you simplify and accelerate spreadsheet building by bringing format and structure to unorganized ranges through table generation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:05+00:00",
+  "content_updated_at": "2026-11-16T11:10:05+00:00",
+  "path": "articles/google/2024/e9c4d3e030b680cdb71c",
+  "classification_input_hash": "fadc52901222e51685d7c39aa5d88190c5d6e85d5eec3c3e5784ae1d2f1bd5bf"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5c714ceb80fd0444454b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/context-aware-access-insights-and-recommendations.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Context Aware Access insights and recommendations are now generally available",
+  "published_at": "2024-10-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-985400188128741255",
+  "aliases": [],
+  "feed_published_at": "2024-10-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/context-aware-access-insights-and-recommendations.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-31",
+  "content_hash": "30fca3d2462c4ddd52a457739527e9d74a4e5005a9f2a5f69bc7c82d311e7774",
+  "word_count": 209,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/context-aware-access-insights-and-recommendations.html",
+  "last_checked_at": "2026-11-16T11:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this release, we’ve also added the ability for admins to customize the recommendations as they see fit before they’re applied broadly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:02+00:00",
+  "content_updated_at": "2026-11-16T11:10:02+00:00",
+  "path": "articles/google/2024/5c714ceb80fd0444454b",
+  "classification_input_hash": "4243449ab6046230e4f9048e6c41d4914ce36762f9f3591ddbc7e7ddc596a3c1"
+}

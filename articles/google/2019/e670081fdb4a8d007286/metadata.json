@@ -1,0 +1,47 @@
+{
+  "id": "e670081fdb4a8d007286",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/03/priority-page-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Work smarter with the new Priority page in Drive",
+  "published_at": "2019-03-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3652024401883605375",
+  "aliases": [],
+  "feed_published_at": "2019-03-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/03/priority-page-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-03-18",
+  "content_hash": "8db7030134ea670e20a85cd8cebb0fd36f83193f22eac234ae3a6e2655c71f5f",
+  "word_count": 364,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/03/priority-page-drive.html",
+  "last_checked_at": "2026-11-16T11:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This page will help you access the files you need through a combination of suggestions and workspaces."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:20+00:00",
+  "content_updated_at": "2026-11-16T11:12:20+00:00",
+  "path": "articles/google/2019/e670081fdb4a8d007286",
+  "classification_input_hash": "73d6872b66fde665633ae74e83b1fed4c655019af7e6fea5879480401b90cab7"
+}

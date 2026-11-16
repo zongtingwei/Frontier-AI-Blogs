@@ -1,0 +1,51 @@
+{
+  "id": "5d59278ead4c179b18fa",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Strategic Attentive Writer for Learning Macro-Actions",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.04695",
+  "canonical_url": "https://arxiv.org/pdf/1606.04695",
+  "final_url": "https://arxiv.org/pdf/1606.04695",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.04695"
+  ],
+  "published_at": "2016-06-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/5d59278ead4c179b18fa",
+  "content_hash": "82c7c785e2d09e852558367943ee1637b205759ff37da5ef28f1a21d90c861c3",
+  "file_hash": "7a4d94d5b8c182f1303cce1c8897b495b4a6161fa3f17f1317156f2ebbf3d565",
+  "file_path": "files/7a4d94d5b8c182f1303cce1c8897b495b4a6161fa3f17f1317156f2ebbf3d565.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7a4d94d5b8c182f1303cce1c8897b495b4a6161fa3f17f1317156f2ebbf3d565",
+      "content_hash": "82c7c785e2d09e852558367943ee1637b205759ff37da5ef28f1a21d90c861c3",
+      "path": "files/7a4d94d5b8c182f1303cce1c8897b495b4a6161fa3f17f1317156f2ebbf3d565.pdf",
+      "archived_at": "2026-11-16T15:24:37+00:00"
+    }
+  ],
+  "word_count": 6021,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:37+00:00",
+  "last_checked_at": "2026-11-16T15:24:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-1"
+  ],
+  "content_updated_at": "2026-11-16T15:24:37+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:37+00:00"
+}

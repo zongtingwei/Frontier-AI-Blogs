@@ -1,0 +1,43 @@
+{
+  "id": "0a5cae75efd808fbf19d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Investing in Wyoming’s infrastructure, energy and workforce",
+  "published_at": "2026-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center",
+  "description": "Google is investing to build its first Wyoming data center, creating thousands of jobs and innovative carbon capture. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Steve Walter"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9e0c696b0d7fc414754c6128c4e48d842fd077f74dba53c73529e2ed40c911d7",
+  "word_count": 797,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center",
+  "last_checked_at": "2026-11-16T11:17:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:31+00:00",
+  "content_updated_at": "2026-11-16T11:17:31+00:00",
+  "path": "articles/google/2026/0a5cae75efd808fbf19d",
+  "classification_input_hash": "35b29adef885d3310203df614cdbf67ed4340a32b06b6fce6dd6798038da27d7"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0171c909ec46077ef33e",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_09_bard-sep-update",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:53+00:00",
+  "title": "Bard 功能更新，擴大支援 Google 應用程式與服務結合",
+  "published_at": "2023-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_09_bard-sep-update",
+  "description": "Bard 升級囉！現在不只支援多國語言，還能連結 Google 各項服務，讓你更輕鬆完成各種任務，像是規劃行程、寫求職信等。",
+  "author": {
+    "@type": "Person",
+    "name": "Yury Pinsky"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "ce580047f19ee29d2dd43d6d5ec329596ef3fe5d5b3e722c3ee1b2f5ad68abf3",
+  "word_count": 719,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_09_bard-sep-update",
+  "last_checked_at": "2026-11-16T11:20:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "透過擴充功能，即使你所需要的資訊分佈在多個應用程式和服務中，Bard 也可以透過連結你每天使用的 Google 工具"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:04+00:00",
+  "content_updated_at": "2026-11-16T11:20:04+00:00",
+  "path": "articles/google/2023/0171c909ec46077ef33e",
+  "classification_input_hash": "7d4c025bffed5a620dc425268a0d9f21d3cedf92a24b3d6c3b9f549ff14d1e66"
+}

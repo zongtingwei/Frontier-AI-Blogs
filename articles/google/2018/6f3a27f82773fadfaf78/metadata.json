@@ -1,0 +1,47 @@
+{
+  "id": "6f3a27f82773fadfaf78",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/improved-user-management-in-admin.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Improved user management in the Admin console",
+  "published_at": "2018-04-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7123752346459954845",
+  "aliases": [],
+  "feed_published_at": "2018-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:45+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/improved-user-management-in-admin.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-10",
+  "content_hash": "fd7fa4d8dac4a17b1b2e72fffaee47537130c2b11863fdb003c1e314350077a3",
+  "word_count": 410,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/improved-user-management-in-admin.html",
+  "last_checked_at": "2026-11-16T11:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These changes will make it easier to find and control user information and settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:45+00:00",
+  "content_updated_at": "2026-11-16T11:12:45+00:00",
+  "path": "articles/google/2018/6f3a27f82773fadfaf78",
+  "classification_input_hash": "c3262a7d2493778c1279b4956caef94cf62f13e2dc5f324e8de674fd6e0880b9"
+}

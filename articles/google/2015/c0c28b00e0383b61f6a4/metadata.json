@@ -1,0 +1,63 @@
+{
+  "id": "c0c28b00e0383b61f6a4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/05/deprecation-reminder-migrate-all.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Deprecation reminder: Migrate all scripts away from OAuthConfig before July 6th, 2015",
+  "published_at": "2015-05-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1324070441458433671",
+  "aliases": [],
+  "feed_published_at": "2015-05-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/05/deprecation-reminder-migrate-all.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/googlesamples/apps-script-oauth1",
+    "https://github.com/googlesamples/apps-script-oauth2"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/googlesamples/apps-script-oauth1",
+      "label": "OAuth1 for Apps Script"
+    },
+    {
+      "url": "https://github.com/googlesamples/apps-script-oauth2",
+      "label": "OAuth2 for Apps Script"
+    },
+    {
+      "url": "https://github.com/googlesamples/apps-script-oauth1",
+      "label": "OAuth1 for Apps Script"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2015-05-05",
+  "content_hash": "b39ac1cf8d2dd8d5ac6f06af80af5704ed578d67a66bbc8be185d81cdfb5b6c6",
+  "word_count": 201,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/05/deprecation-reminder-migrate-all.html",
+  "last_checked_at": "2026-11-16T11:13:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Scripts using these APIs should have been migrated to the OAuth2 for Apps Script library"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:26+00:00",
+  "content_updated_at": "2026-11-16T11:13:26+00:00",
+  "path": "articles/google/2015/c0c28b00e0383b61f6a4",
+  "classification_input_hash": "73adf4575b7c4185c84408079b7522784b83a4d4b0c9a1cabcf8bef848637f7d"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "fe9d9a65cdd2c09cb5c8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/easily-share-profile-links-via-contacts.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Easily share profile links via Contacts",
+  "published_at": "2022-06-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-58344506756976329",
+  "aliases": [],
+  "feed_published_at": "2022-06-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/easily-share-profile-links-via-contacts.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-30",
+  "content_hash": "180ac52d792a0906245e66af8b2aa70d68875ec55ac8ff74fe02d0b9433f9918",
+  "word_count": 314,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/easily-share-profile-links-via-contacts.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "every contact with a Workspace email has a new profile link that is easy to copy, share, and send within an organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/fe9d9a65cdd2c09cb5c8",
+  "classification_input_hash": "32447ef2e2a5b2e48da0807c5d1bb83f07640bb78cd51de9bbd8218f8f29ca97"
+}

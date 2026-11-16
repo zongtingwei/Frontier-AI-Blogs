@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:08+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Scale customized AI across your team with skills in Google Workspace and Workspace Studio",
   "published_at": "2026-11-09",
@@ -50,5 +51,8 @@
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-11-16T07:13:33+00:00",
   "path": "articles/google/2026/8633c1064be4e4bf4d2a",
-  "classification_input_hash": "137640eb1e2f02aeba57b6bc81c2bb20122c6a580c47f00002f23568766f64b3"
+  "classification_input_hash": "137640eb1e2f02aeba57b6bc81c2bb20122c6a580c47f00002f23568766f64b3",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6615677000284132827",
+  "source_language": "en"
 }

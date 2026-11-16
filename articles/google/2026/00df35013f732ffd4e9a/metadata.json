@@ -1,0 +1,47 @@
+{
+  "id": "00df35013f732ffd4e9a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/education-officer-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Technology is helping my fellow math teachers trade weekend prep for personalized learning.",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/education-officer-gemini",
+  "description": "Teachers use Gemini to build custom K-6 math worksheets and save hours of prep time. See how Google AI transforms classroom instruction.",
+  "author": {
+    "@type": "Person",
+    "name": "Kate Thomas"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a83ec56d0ac73acd69ab844b5987b5d929026452959da8887faa0cb0121e6b8f",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/education-officer-gemini",
+  "last_checked_at": "2026-11-16T11:34:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Gemini, I built custom interactive math challenges and customizable K-6 worksheets"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:36+00:00",
+  "content_updated_at": "2026-11-16T11:34:36+00:00",
+  "path": "articles/google/2026/00df35013f732ffd4e9a",
+  "classification_input_hash": "24c0538b5142084b742bbe49b0046b85804383a30575a32db547919ab198d39c"
+}

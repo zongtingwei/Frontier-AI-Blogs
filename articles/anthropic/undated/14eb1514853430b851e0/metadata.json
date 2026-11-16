@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
-  "final_url": "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
+  "final_url": "https://assets.claude.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
   "aliases": [
+    "https://assets.claude.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf",
     "https://www-cdn.anthropic.com/f21d93f21602ead5cdbecb8c8e1c765759d9e232.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:41+00:00",
-  "last_checked_at": "2026-11-13T15:06:15+00:00",
+  "last_checked_at": "2026-11-16T15:18:21+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2026/sleight-bench",

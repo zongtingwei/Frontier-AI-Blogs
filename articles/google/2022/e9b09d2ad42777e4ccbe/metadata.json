@@ -1,0 +1,69 @@
+{
+  "id": "e9b09d2ad42777e4ccbe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/check-up-ai-developments-2022",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:51+00:00",
+  "title": "The Check Up: our latest health AI developments",
+  "published_at": "2022-03-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/check-up-ai-developments-2022",
+  "description": "At Google Health’s event, we shared new areas of research and development that look at how AI can improve healthcare around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Greg Corrado"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2011.11732",
+    "https://arxiv.org/abs/2203.10139",
+    "https://arxiv.org/abs/2203.11903",
+    "https://www.medrxiv.org/content/10.1101/2021.03.08.21252408v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2011.11732",
+      "label": "early promising results"
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.1101/2021.03.08.21252408v1",
+      "label": "manuscript"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.10139",
+      "label": "research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.11903",
+      "label": "studies"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "27322bca9a43b01e3d86ec263f6f387126b79471b8913a8ddacb5a2f83d838ad",
+  "word_count": 784,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/check-up-ai-developments-2022",
+  "last_checked_at": "2026-11-16T11:06:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Our latest research investigates whether a smartphone can detect heartbeats and murmurs. We're currently in the early stages of clinical study testing"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:58+00:00",
+  "content_updated_at": "2026-11-16T11:06:58+00:00",
+  "path": "articles/google/2022/e9b09d2ad42777e4ccbe",
+  "classification_input_hash": "e2da568abac136252dc7be8485d29e107e9ac06dcbd95abc520ba4750c07d9c7"
+}

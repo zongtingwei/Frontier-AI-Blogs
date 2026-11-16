@@ -1,0 +1,49 @@
+{
+  "id": "5602e916cb003a465170",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:51+00:00",
+  "title": "Start the semester with one year of Gemini, on us",
+  "published_at": "2026-08-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai",
+  "description": "College students around the world can claim 12 months of a Google AI plan, free of charge.",
+  "author": {
+    "@type": "Person",
+    "name": "Jennifer Shen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "50dc31e042ebedb243071a6e8cfcf48d69f45ff8a08e84beec2abd5c8a4d25cb",
+  "word_count": 854,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai",
+  "last_checked_at": "2026-11-16T11:02:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini works asynchronously in the background and sends a notification when your report is ready. Once it is, you can chat through the results, ask follow-up questions, or refine the details hands-free.",
+    "productivity": "Once you’ve uploaded your own class materials like lecture notes, Gemini sets up your study notebook with a gameplan to break down your learning topics."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:57+00:00",
+  "content_updated_at": "2026-11-16T11:02:57+00:00",
+  "path": "articles/google/2026/5602e916cb003a465170",
+  "classification_input_hash": "6f97972c9af85737565f0c38e6a43215ee54f8aa59036b1bc1773bbc4d6bebfd"
+}

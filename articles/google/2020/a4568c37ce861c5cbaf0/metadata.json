@@ -1,0 +1,91 @@
+{
+  "id": "a4568c37ce861c5cbaf0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/making-data-useful-public-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-09-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:45+00:00",
+  "title": "Making data useful for public health",
+  "published_at": "2020-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-09-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/making-data-useful-public-health",
+  "description": "We’re contributing tools and resources to a community of researchers and epidemiologists to better model the pandemic.",
+  "author": {
+    "@type": "Person",
+    "name": "Katherine Chou"
+  },
+  "resources": [
+    "http://documents1.worldbank.org/curated/en/619261589478136374/pdf/Nowcasting-Economic-Activity-in-Times-of-COVID-19-An-Approximation-from-the-Google-Community-Mobility-Report.pdf",
+    "https://arxiv.org/abs/2004.04145",
+    "https://github.com/BDI-pathogens/OpenABM-Covid19/graphs/contributors",
+    "https://github.com/GoogleCloudPlatform/covid-19-open-data",
+    "https://github.com/GoogleCloudPlatform/covid-19-open-data/blob/main/docs/table-search-trends.md",
+    "https://github.com/google-research/agent-based-epidemic-sim",
+    "https://github.com/google-research/agent-based-epidemic-sim#configuration-generator",
+    "https://www.medrxiv.org/content/10.1101/2020.08.29.20184135v1.full.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/GoogleCloudPlatform/covid-19-open-data",
+      "label": "COVID-19 Open Data repository"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.04145",
+      "label": "anonymized insights"
+    },
+    {
+      "url": "http://documents1.worldbank.org/curated/en/619261589478136374/pdf/Nowcasting-Economic-Activity-in-Times-of-COVID-19-An-Approximation-from-the-Google-Community-Mobility-Report.pdf",
+      "label": "World Bank"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/covid-19-open-data/blob/main/docs/table-search-trends.md",
+      "label": "Search Trends symptoms dataset"
+    },
+    {
+      "url": "https://github.com/google-research/agent-based-epidemic-sim",
+      "label": "agent-based simulator"
+    },
+    {
+      "url": "https://github.com/google-research/agent-based-epidemic-sim#configuration-generator",
+      "label": "utilizes real-world data"
+    },
+    {
+      "url": "https://github.com/BDI-pathogens/OpenABM-Covid19/graphs/contributors",
+      "label": "Oxford’s agent-based simulator"
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.1101/2020.08.29.20184135v1.full.pdf",
+      "label": "real world mobility"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "66feb29fba0250f155ffaa5de863d81ea46b414389722a958c6385fea6885fd6",
+  "word_count": 731,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/making-data-useful-public-health",
+  "last_checked_at": "2026-11-16T11:11:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "we've developed a set of tools and processes to make it simpler for researchers to discover and work with normalized high-quality public datasets.",
+    "life-sciences": "Simulators can help trial different social distancing techniques and gauge how changes to the movement of people may impact the spread of disease."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:52+00:00",
+  "content_updated_at": "2026-11-16T11:11:52+00:00",
+  "path": "articles/google/2020/a4568c37ce861c5cbaf0",
+  "classification_input_hash": "3c9847727f3379d273042b614d5f68b12cd8d3d73b36b7d7ef0893d312077d60"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6d9eb3edade305f60e89",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/07/meet-in-gmail-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Meet in Gmail on mobile now rolling out on iOS",
+  "published_at": "2020-07-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4564972505665909551",
+  "aliases": [],
+  "feed_published_at": "2020-07-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/07/meet-in-gmail-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-07-13",
+  "content_hash": "70d7e671e7bc1707aa79cb147cd21645e97fd99d4d8ca56b54483a3dc94e3449",
+  "word_count": 258,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/07/meet-in-gmail-ios.html",
+  "last_checked_at": "2026-11-16T11:11:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can join secure video meetings directly from a dedicated Meet tab in the Gmail mobile app on iOS"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:49+00:00",
+  "content_updated_at": "2026-11-16T11:11:49+00:00",
+  "path": "articles/google/2020/6d9eb3edade305f60e89",
+  "classification_input_hash": "4649bd5263145a2291ca22bc81ea73e147b1ceb1d57d4d0640fbbf3b17aa8f66"
+}

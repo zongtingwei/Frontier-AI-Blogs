@@ -8,6 +8,8 @@
   "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
   "published_at": "2026-04-09",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=12&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/audio"
   ],
   "feed_published_at": "2026-04-09",
@@ -40,5 +42,10 @@
   "first_archived_at": "2026-11-16T07:24:43+00:00",
   "content_updated_at": "2026-11-16T07:24:43+00:00",
   "path": "articles/bytedance/2026/11ae318b71577c393946",
-  "classification_input_hash": "59aa4e599b996a09dfcc3e11b46e0b77cba50aa880a213c2709b05a882a0365e"
+  "classification_input_hash": "59aa4e599b996a09dfcc3e11b46e0b77cba50aa880a213c2709b05a882a0365e",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-全双工语音大模型发布-懂倾听-抗干扰-走向更自然的交互"
+  ],
+  "source_identity": "seed:1775551487993",
+  "source_language": "en"
 }

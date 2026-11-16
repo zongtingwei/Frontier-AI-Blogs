@@ -1,0 +1,51 @@
+{
+  "id": "851d836ae8b11d1673d4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Successor Features for Transfer in Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.05312",
+  "canonical_url": "https://arxiv.org/pdf/1606.05312",
+  "final_url": "https://arxiv.org/pdf/1606.05312",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.05312"
+  ],
+  "published_at": "2018-04-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/851d836ae8b11d1673d4",
+  "content_hash": "e1650da35c363bb59eaeb880c558fb958b5d269787367b760448871d841205e7",
+  "file_hash": "793bea952c874d548530ea8f140e3d42cbda308526f67dd3ec6127e67ae56a8e",
+  "file_path": "files/793bea952c874d548530ea8f140e3d42cbda308526f67dd3ec6127e67ae56a8e.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "793bea952c874d548530ea8f140e3d42cbda308526f67dd3ec6127e67ae56a8e",
+      "content_hash": "e1650da35c363bb59eaeb880c558fb958b5d269787367b760448871d841205e7",
+      "path": "files/793bea952c874d548530ea8f140e3d42cbda308526f67dd3ec6127e67ae56a8e.pdf",
+      "archived_at": "2026-11-16T15:27:12+00:00"
+    }
+  ],
+  "word_count": 14847,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:12+00:00",
+  "last_checked_at": "2026-11-16T15:27:12+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:27:12+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:12+00:00"
+}

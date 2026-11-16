@@ -1,0 +1,47 @@
+{
+  "id": "316dbe88a826d644c28d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/technology-global-crisis-resilience",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:35+00:00",
+  "title": "How governments and organizations are leveraging Google’s AI breakthroughs for crisis resilience",
+  "published_at": "2026-07-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/technology-global-crisis-resilience",
+  "description": "Three ways Google collaborates with governments, international organizations and communities on global crisis resilience.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7f6ee1e2c0b09076fc514738740ff5d837cab82e21083f79b2930ff3d32e4861",
+  "word_count": 1236,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/technology-global-crisis-resilience",
+  "last_checked_at": "2026-11-16T11:03:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It enables high-precision analysis of hundreds of thousands of buildings in very short timeframes, saving UNOSAT specialists weeks of work per activation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:37+00:00",
+  "content_updated_at": "2026-11-16T11:03:37+00:00",
+  "path": "articles/google/2026/316dbe88a826d644c28d",
+  "classification_input_hash": "d868c9136b31e98ae200e596255da85bc98b581a1dfd239af152c412d554d512"
+}

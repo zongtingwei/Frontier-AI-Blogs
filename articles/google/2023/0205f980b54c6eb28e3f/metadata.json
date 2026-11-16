@@ -1,0 +1,47 @@
+{
+  "id": "0205f980b54c6eb28e3f",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2023_12_gemini-on-vertex-ai_01622852869",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:53+00:00",
+  "title": "Google 最強大的 AI 模型 Gemini，正式登陸 Vertex AI",
+  "published_at": "2023-12-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2023_12_gemini-on-vertex-ai_01622852869",
+  "description": "Google 發布了功能最強大且具彈性的 AI 模型 Gemini，並宣布其中的 Gemini Pro 現已可在端對端 AI 平台 Vertex AI 上使用，幫助開發人員打造能處理並採取行動的 AI 輔助專員。",
+  "author": {
+    "@type": "Person",
+    "name": "Burak Gokturk"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "29a9e1af21a2fd5b073b62e233bdf58bb3e9a9f456dfa2a0a8305f6295c2597b",
+  "word_count": 840,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2023_12_gemini-on-vertex-ai_01622852869",
+  "last_checked_at": "2026-11-16T11:20:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Vertex AI 提供多種微調技術，包括指令設定（prompt design）、基於適配器式（adapter-based）的微調，例如 LoRA（Low Rank Adaptation）技術"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:03+00:00",
+  "content_updated_at": "2026-11-16T11:20:03+00:00",
+  "path": "articles/google/2023/0205f980b54c6eb28e3f",
+  "classification_input_hash": "4dc25b39fbfb698c310a213721e81ccb6ae9fd414fca9fe66b9f829595a31c94"
+}

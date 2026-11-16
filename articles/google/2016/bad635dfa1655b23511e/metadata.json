@@ -1,0 +1,49 @@
+{
+  "id": "bad635dfa1655b23511e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/update-to-drive-plug-in-for-microsoft.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Update to Drive plug-in for Microsoft® Office: Outlook support",
+  "published_at": "2016-04-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6976801453169447978",
+  "aliases": [],
+  "feed_published_at": "2016-04-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/update-to-drive-plug-in-for-microsoft.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-06",
+  "content_hash": "dcbba32dbd816afbe505681d1d22517d94e3cbc8e45b823b6f66a20314986373",
+  "word_count": 372,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/update-to-drive-plug-in-for-microsoft.html",
+  "last_checked_at": "2026-11-16T11:13:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "launched the Google Drive plug-in for Microsoft® Office. This plug-in made it super easy for people using Office for Windows",
+    "productivity": "launched the Google Drive plug-in for Microsoft® Office. This plug-in made it super easy for people using Office for Windows"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:11+00:00",
+  "content_updated_at": "2026-11-16T11:13:11+00:00",
+  "path": "articles/google/2016/bad635dfa1655b23511e",
+  "classification_input_hash": "42a029744cc475d680c95d799f48fbf7047e6fc3903889302033dabff05ee3f4"
+}

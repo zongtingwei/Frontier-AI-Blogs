@@ -1,0 +1,49 @@
+{
+  "id": "ce1b34a80db9a6e7c540",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-for-health-summit-singapore",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:20+00:00",
+  "title": "Partnering with Singapore to bring frontier AI to public health",
+  "published_at": "2026-10-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-for-health-summit-singapore",
+  "description": "Google is opening a new research hub in Singapore to deploy MedGemma and AI tools for clinicians. See how we are advancing healthcare innovation.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben King"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0cc7ea279bdd7b5225e150d784edc7f2c617d0f0a73cb4b0114ebb4efa50faef",
+  "word_count": 478,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-for-health-summit-singapore",
+  "last_checked_at": "2026-11-16T11:02:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "helps clinicians quickly synthesize information from medical guidelines and literature, and assist doctors with clinical queries as they care for patients.",
+    "life-sciences": "a population health program that uses AI-driven predictive insights to forecast health risks, such as chronic conditions, across sub-populations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:28+00:00",
+  "content_updated_at": "2026-11-16T11:02:28+00:00",
+  "path": "articles/google/2026/ce1b34a80db9a6e7c540",
+  "classification_input_hash": "e7679d2a3ec80a18cee399a53ed691b21a87cba9b7839cd9497c5bf486cb114c"
+}

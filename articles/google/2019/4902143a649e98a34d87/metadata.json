@@ -1,0 +1,47 @@
+{
+  "id": "4902143a649e98a34d87",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/11/zendesk-dataconnector-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Data Connector for Zendesk now available as an add-on for Google Sheets",
+  "published_at": "2019-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7697652157768107360",
+  "aliases": [],
+  "feed_published_at": "2019-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/11/zendesk-dataconnector-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-11-19",
+  "content_hash": "15e3fbb3218acdf22d20b115faf21500270d98fd175e3d1a3a8828910af5f453",
+  "word_count": 340,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/11/zendesk-dataconnector-sheets.html",
+  "last_checked_at": "2026-11-16T11:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With the Data Connector for Zendesk, you can use it to configure and save valuable query configurations and load corresponding data into Google Sheets for analysis."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:05+00:00",
+  "content_updated_at": "2026-11-16T11:12:05+00:00",
+  "path": "articles/google/2019/4902143a649e98a34d87",
+  "classification_input_hash": "69ce12ffb974ba18ef302f2817a6235b78df3de7caf913ed0d1f590bcb54956e"
+}

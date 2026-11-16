@@ -1,0 +1,47 @@
+{
+  "id": "4e2dcbfc8a6fafe10f32",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/dr-karen-desalvo-covid-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-05-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:55+00:00",
+  "title": "Dr. Karen DeSalvo on “putting information first” during COVID-19",
+  "published_at": "2020-05-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-05-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/dr-karen-desalvo-covid-19",
+  "description": "Google’s Chief Health Officer shares coronavirus considerations on business continuity, resources, and preparing for  lifted restrictions.",
+  "author": {
+    "@type": "Person",
+    "name": "Megan Washam"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d6e4f7377ab8c4b2086b4acc40ea3fe4ac381ec54e93cd429697301809755b8a",
+  "word_count": 1099,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/dr-karen-desalvo-covid-19",
+  "last_checked_at": "2026-11-16T11:12:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "For instance, there’s a collaboration between competitors in the private sector on designing trials and assessing the outcome of drugs and vaccines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:02+00:00",
+  "content_updated_at": "2026-11-16T11:12:02+00:00",
+  "path": "articles/google/2020/4e2dcbfc8a6fafe10f32",
+  "classification_input_hash": "cdad28555b54fde9e9d7e4e0eeee1fa467e779f4eb723f80bc3284f2d7c21e4e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0ac66fb0af6e9b40e60c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/introducing-workspace-intelligence-with-admin-controls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Introducing Workspace Intelligence, with admin controls",
+  "published_at": "2026-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7985063322484500049",
+  "aliases": [],
+  "feed_published_at": "2026-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:12+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/introducing-workspace-intelligence-with-admin-controls.html",
+  "language": "en",
+  "page_published_at": "2026-04-22",
+  "content_hash": "3052311930a5bd2cade6a23b798bde0eed47295895655e2174aadfc8991d6863",
+  "word_count": 398,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/introducing-workspace-intelligence-with-admin-controls.html",
+  "last_checked_at": "2026-11-16T11:05:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "all of your generative AI tasks within Workspace will be grounded in your Workspace data across Gmail, Chat, Calendar, and Drive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:12+00:00",
+  "content_updated_at": "2026-11-16T11:05:12+00:00",
+  "path": "articles/google/2026/0ac66fb0af6e9b40e60c",
+  "classification_input_hash": "d62db976d0ced545fd10825174f14174a181ebceb0950e4bb9a6807a6c81e55a"
+}

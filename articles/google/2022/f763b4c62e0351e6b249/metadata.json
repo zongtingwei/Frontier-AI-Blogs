@@ -1,0 +1,61 @@
+{
+  "id": "f763b4c62e0351e6b249",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/ai-for-the-board-game-diplomacy",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:07+00:00",
+  "title": "AI for the board game Diplomacy",
+  "published_at": "2022-12-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/ai-for-the-board-game-diplomacy",
+  "description": "Successful communication and cooperation have been crucial for helping societies advance throughout history. The closed environments of board games can serve as a sandbox for modelling and investigat…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yoram Bachrach"
+    },
+    {
+      "@type": "Person",
+      "name": "János Kramár"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://media.wizards.com/2015/downloads/ah/diplomacy_rules.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://media.wizards.com/2015/downloads/ah/diplomacy_rules.pdf",
+      "label": "rules of Diplomacy"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a4963b3b179eeadb6c2c4a0f9b72b5986413f4e036a0888cc82acb5af3ff5280",
+  "word_count": 1437,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/ai-for-the-board-game-diplomacy",
+  "last_checked_at": "2026-11-16T11:03:13+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:13+00:00",
+  "content_updated_at": "2026-11-16T11:03:13+00:00",
+  "path": "articles/google/2022/f763b4c62e0351e6b249",
+  "classification_input_hash": "4c9c2469a4790f4efe61c63a5f26960c0be147c119eefd06a422789ba4ca1e2a"
+}

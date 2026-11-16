@@ -1,0 +1,47 @@
+{
+  "id": "25dd6c35b02b68d27bb9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/coffee-shop-gemini-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:55+00:00",
+  "title": "3 ways this coffee shop is growing with Gemini",
+  "published_at": "2026-07-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-06",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/coffee-shop-gemini-features",
+  "description": "Small businesses like coffee shops can use Gemini to save time on graphic design, email marketing and sales forecasting.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Armstrong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0346a9d68bde665e23aa742d3ba4b88a4bd4072c55e046556ab4455a3372f73f",
+  "word_count": 550,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/coffee-shop-gemini-features",
+  "last_checked_at": "2026-11-16T11:03:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hrag used Gemini as a technical assistant to write custom code for a daily sales forecaster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:01+00:00",
+  "content_updated_at": "2026-11-16T11:03:01+00:00",
+  "path": "articles/google/2026/25dd6c35b02b68d27bb9",
+  "classification_input_hash": "1dd17b4808de0cbe6578acf4982f0a2a4e171d52a2398fb3dca50787b6a69f45"
+}

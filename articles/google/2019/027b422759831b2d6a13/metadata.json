@@ -1,0 +1,47 @@
+{
+  "id": "027b422759831b2d6a13",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/02/burmese-welsh-docs-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Google Drive and Google Docs available in Burmese and Welsh",
+  "published_at": "2019-02-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-442478395986016608",
+  "aliases": [],
+  "feed_published_at": "2019-02-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/02/burmese-welsh-docs-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-02-13",
+  "content_hash": "17c320299dd6124502b1337880ba552c9c0c964a873edf69e7aa83cf12e978ef",
+  "word_count": 125,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/02/burmese-welsh-docs-drive.html",
+  "last_checked_at": "2026-11-16T11:12:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re expanding our language offerings in Docs, Sheets, Slides, new Sites, Forms, and Drive on web to include Burmese and Welsh"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:21+00:00",
+  "content_updated_at": "2026-11-16T11:12:21+00:00",
+  "path": "articles/google/2019/027b422759831b2d6a13",
+  "classification_input_hash": "f9c7cf1af9daa3d29a6f6be4ac548d96bc2008fae00914b23af205650fb071b4"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "d73621899b425d7f7e08",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/new-location-for-compliance-and-data-controls-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Manage your compliance and data controls from a single source in the Admin console",
+  "published_at": "2024-07-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1436132971310457740",
+  "aliases": [],
+  "feed_published_at": "2024-07-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/new-location-for-compliance-and-data-controls-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-08",
+  "content_hash": "a6ec5bbe4c608c1d801b4023152facc50b1a6535d2f62713f516afc094e6b8b7",
+  "word_count": 255,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/new-location-for-compliance-and-data-controls-admin-console.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Within this section, admins can: - Find a centralized hub containing all data and compliance-related features"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/d73621899b425d7f7e08",
+  "classification_input_hash": "caa47f2765d1e86cd0abaac1a47df1896844fb84ad1a4d0bfcf35413f549e260"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "8fea3b290a090aece8d4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/google-deepmind-at-icml-2024",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:08+00:00",
+  "title": "Google DeepMind at ICML 2024",
+  "published_at": "2024-07-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/google-deepmind-at-icml-2024",
+  "description": "Teams from across Google DeepMind will present more than 80 research papers exploring AGI, the challenges of scaling and the future of multimodal generative AI.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/html/2406.04268v1",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/html/2406.04268v1",
+      "label": "open-endedness is critical to building generalized AI"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3544f3d0c18bb991874e928f3959649706176cd1435a1e9624aa3d66b04c5e5f",
+  "word_count": 584,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/google-deepmind-at-icml-2024",
+  "last_checked_at": "2026-11-16T11:04:15+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "VideoPoet is a large language model for zero-shot video generation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:15+00:00",
+  "content_updated_at": "2026-11-16T11:04:15+00:00",
+  "path": "articles/google/2024/8fea3b290a090aece8d4",
+  "classification_input_hash": "6ab83a7a46275188342ee5df0c2abae0bc9fcd55a4a89cbd4c7e0f21b0f5252e"
+}

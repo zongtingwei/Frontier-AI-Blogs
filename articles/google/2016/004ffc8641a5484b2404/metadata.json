@@ -1,0 +1,74 @@
+{
+  "id": "004ffc8641a5484b2404",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-papers-nips-part-3",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:47+00:00",
+  "title": "DeepMind Papers @ NIPS (Part 3)",
+  "published_at": "2016-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/deepmind-papers-nips-part-3",
+  "description": "DeepMind Papers @ NIPS (Part 3)",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1602.07714",
+    "https://arxiv.org/abs/1603.08575",
+    "https://arxiv.org/abs/1610.09027",
+    "https://github.com/google-deepmind",
+    "https://papers.nips.cc/paper/6383-unifying-count-based-exploration-and-intrinsic-motivation.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1610.09027",
+      "label": "https://arxiv.org/abs/1610.09027"
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.08575",
+      "label": "https://arxiv.org/abs/1603.08575"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/6383-unifying-count-based-exploration-and-intrinsic-motivation.pdf",
+      "label": "the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1602.07714",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6b4e7bc64404b2cc9087ce847fccb1be3624867ce198fcb21e97283caa93cf7c",
+  "word_count": 1383,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-papers-nips-part-3",
+  "last_checked_at": "2026-11-16T11:03:54+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "memory augmented neural networks such as the Differentiable Neural Computer or Memory Networks, have shown promising results by adding memory separate from the computation and solving tasks such as reading short stories and answering questions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:54+00:00",
+  "content_updated_at": "2026-11-16T11:03:54+00:00",
+  "path": "articles/google/2016/004ffc8641a5484b2404",
+  "classification_input_hash": "5af5d0967b08a29dff605374b74051145773c80aaf5613a23f42033e0a27e166"
+}

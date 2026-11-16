@@ -1,0 +1,43 @@
+{
+  "id": "44c7a180434f2fdf148c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-is-helping-to-make-the-internet-of-things-more-secure",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:50+00:00",
+  "title": "How Google is helping to make the Internet of Things more secure",
+  "published_at": "2022-10-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-is-helping-to-make-the-internet-of-things-more-secure",
+  "description": "We're sharing details on the future of connected device security and steps we’re taking to secure more of our IoT products.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Kleidermacher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e3ea61eab20d0df73aeff752ad71534d63c78d3a7507349c3fcadb2978749b5e",
+  "word_count": 566,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-is-helping-to-make-the-internet-of-things-more-secure",
+  "last_checked_at": "2026-11-16T11:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:57+00:00",
+  "content_updated_at": "2026-11-16T11:10:57+00:00",
+  "path": "articles/google/2022/44c7a180434f2fdf148c",
+  "classification_input_hash": "3d72b2729643ec92e79e3862d1693d26e99aed5efda046500e63934df2ea9812"
+}

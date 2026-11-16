@@ -1,0 +1,59 @@
+{
+  "id": "e09327e295e8e5fc9827",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphafold-unlocks-one-of-the-greatest-puzzles-in-biology",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:08+00:00",
+  "title": "AlphaFold unlocks one of the greatest puzzles in biology",
+  "published_at": "2022-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphafold-unlocks-one-of-the-greatest-puzzles-in-biology",
+  "description": "When Pietro Fontana joined the Wu Lab at Harvard Medical School and Boston Children’s Hospital in May 2019, he had before him what has been called one of the world’s hardest, giant jigsaw puzzles. It…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/10.1101/2021.10.26.465776v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2021.10.26.465776v1",
+      "label": "new model"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4a652af376820d233e676b884d1386ec5e9ba251060d53be6f73f854bb7f09a7",
+  "word_count": 893,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphafold-unlocks-one-of-the-greatest-puzzles-in-biology",
+  "last_checked_at": "2026-11-16T11:03:15+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "AlphaFold predicted the structures of nucleoporins that had not been previously determined, unveiling more of the nuclear pore complex in the process."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:15+00:00",
+  "content_updated_at": "2026-11-16T11:03:15+00:00",
+  "path": "articles/google/2022/e09327e295e8e5fc9827",
+  "classification_input_hash": "227ad15e5b38c95cd136b7c5a8f186ff5866468de75672469155db6a8885c962"
+}

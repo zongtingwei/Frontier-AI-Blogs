@@ -1,0 +1,51 @@
+{
+  "id": "8c02444367d357ba4014",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/the-check-up-health-ai-updates-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:53+00:00",
+  "title": "6 health AI updates we shared at The Check Up",
+  "published_at": "2025-03-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/the-check-up-health-ai-updates-2025",
+  "description": "At The Check Up 2025, we shared more about our latest health AI research, partnership and product updates.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c02d948e6a247d84eb0ef7d5fd025123f3e952c5cc9ad37ba450f87d364fac14",
+  "word_count": 1017,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/the-check-up-health-ai-updates-2025",
+  "last_checked_at": "2026-11-16T11:08:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "TxGemma is able to understand regular text and the structures of different therapeutic entities, like small molecules, chemicals and proteins.",
+    "productivity": "The AI co-scientist helps researchers parse large volumes of scientific literature and generate high-quality, novel hypotheses.",
+    "life-sciences": "It uses Gemini models to help physicians accelerate the identification of personalized cancer treatments by combining vast public medical data and de-identified patient data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:01+00:00",
+  "content_updated_at": "2026-11-16T11:08:01+00:00",
+  "path": "articles/google/2025/8c02444367d357ba4014",
+  "classification_input_hash": "1adbafa9494b87487a7b32b8ae78aa4380942136a26c5b17ccc7e0a7cc46e315"
+}

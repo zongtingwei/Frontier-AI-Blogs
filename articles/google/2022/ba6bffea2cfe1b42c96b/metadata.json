@@ -1,0 +1,47 @@
+{
+  "id": "ba6bffea2cfe1b42c96b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/visualizing-google-cloud-with-101-illustrated-references",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:21+00:00",
+  "title": "Visualizing Google Cloud with 101 illustrated references",
+  "published_at": "2022-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/visualizing-google-cloud-with-101-illustrated-references",
+  "description": "I recently decided to pair up my two skill sets to help explain exactly what the cloud is in a new book, “Visualizing Google Cloud.”",
+  "author": {
+    "@type": "Person",
+    "name": "Priyanka Vergadia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a431d45b42f21898fe1c3949a2f67a117ff101faabad4b5770d760fc0d1f5957",
+  "word_count": 578,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/visualizing-google-cloud-with-101-illustrated-references",
+  "last_checked_at": "2026-11-16T11:18:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "My goal with this book is to give you a visual learning path to all things cloud."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:32+00:00",
+  "content_updated_at": "2026-11-16T11:18:32+00:00",
+  "path": "articles/google/2022/ba6bffea2cfe1b42c96b",
+  "classification_input_hash": "aca03d89ab534b3fd2387ab4fba8b513ae39ebeb7e586973224e80fefccf9e3a"
+}

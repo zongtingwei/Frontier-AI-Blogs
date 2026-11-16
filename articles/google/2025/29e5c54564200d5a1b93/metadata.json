@@ -1,0 +1,70 @@
+{
+  "id": "29e5c54564200d5a1b93",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/teaching-ai-to-see-the-world-more-like-we-do",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:30+00:00",
+  "title": "Teaching AI to see the world more like we do",
+  "published_at": "2025-11-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/teaching-ai-to-see-the-world-more-like-we-do",
+  "description": "Aligning AI vision models with human knowledge, improves their robustness and ability to generalize.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Andrew Lampinen"
+    },
+    {
+      "@type": "Person",
+      "name": "Klaus Greff"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/alignet",
+    "https://github.com/google-deepmind/alignet?tab=readme-ov-file#alignet-dataset"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/alignet?tab=readme-ov-file#alignet-dataset",
+      "label": "AligNet"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alignet",
+      "label": "Build on the open-source implementation"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1087e26abfc7482cc2ee63903466dfbe1a7b7fae9f31346d7be8118ce9a18d42",
+  "word_count": 1257,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/teaching-ai-to-see-the-world-more-like-we-do",
+  "last_checked_at": "2026-11-16T11:04:37+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We started with a powerful pretrained vision model (SigLIP-SO400M) and carefully trained a small adapter on top of it, using the THINGS dataset."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:37+00:00",
+  "content_updated_at": "2026-11-16T11:04:37+00:00",
+  "path": "articles/google/2025/29e5c54564200d5a1b93",
+  "classification_input_hash": "ab00185229eeea40b903f50b87f2576f50b37adbb5d5524accac9d914dcade7b"
+}

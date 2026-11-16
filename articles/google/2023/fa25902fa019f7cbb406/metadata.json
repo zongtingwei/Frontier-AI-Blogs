@@ -1,0 +1,49 @@
+{
+  "id": "fa25902fa019f7cbb406",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2023-keynote-sundar-pichai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-12-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:24+00:00",
+  "title": "Google I/O 2023: Making AI more helpful for everyone",
+  "published_at": "2023-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-12-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2023-keynote-sundar-pichai",
+  "description": "We’ve been applying AI to make our products radically more helpful for a while. With generative AI, we’re taking the next step.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eeb0bb0d839fc72b400740a8360343715cd9c38e5fd359dca20a56ade98f49ce",
+  "word_count": 2780,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2023-keynote-sundar-pichai",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "PaLM 2 models are stronger in logic and reasoning thanks to broad training on scientific and mathematical topics.",
+    "productivity": "Just type in the prompt of what you want — an email that asks for a full refund — hit create, and a full draft appears."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/fa25902fa019f7cbb406",
+  "classification_input_hash": "1fd6e138b37793c3cbbd95c979b4b298e3e88e4b1cb28970515036f1888da7c6"
+}

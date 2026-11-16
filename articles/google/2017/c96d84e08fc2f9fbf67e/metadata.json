@@ -1,0 +1,47 @@
+{
+  "id": "c96d84e08fc2f9fbf67e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/03/receive-emails-of-up-to-50mb-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Receive emails of up to 50MB in Gmail",
+  "published_at": "2017-03-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5307416818765634548",
+  "aliases": [],
+  "feed_published_at": "2017-03-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/03/receive-emails-of-up-to-50mb-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-03-01",
+  "content_hash": "6f4793b129d4e49dc44b7b04d4b314630ad390ca76a5d017b4af2ffa474547e6",
+  "word_count": 129,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/03/receive-emails-of-up-to-50mb-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you will be able to receive emails of up to 50MB directly"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:57+00:00",
+  "content_updated_at": "2026-11-16T11:12:57+00:00",
+  "path": "articles/google/2017/c96d84e08fc2f9fbf67e",
+  "classification_input_hash": "34bff7047303e04100c4db80356f14b5ca5c01e6852991886b5725cf60375c04"
+}

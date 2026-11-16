@@ -1,0 +1,47 @@
+{
+  "id": "dca2608e62df068ccb2b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/teens-ai-research-findings",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:40+00:00",
+  "title": "5 things to know about teens' views on AI today",
+  "published_at": "2026-09-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/teens-ai-research-findings",
+  "description": "Findings from our research with RXN Group show teens are thoughtful and curious about AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Jennifer Kotler, PhD"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ccfc0f94d104b70d50f01150b5ba086d81eaf75bcdbe66bffdf5725d3619ca0d",
+  "word_count": 640,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/teens-ai-research-findings",
+  "last_checked_at": "2026-11-16T11:02:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "- Homework research (61%)\n- Searching for answers to daily questions (52%)\n- Spell-checking and editing writing (51%)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:47+00:00",
+  "content_updated_at": "2026-11-16T11:02:47+00:00",
+  "path": "articles/google/2026/dca2608e62df068ccb2b",
+  "classification_input_hash": "c9096c4ce8cb06dde681ab6f40e9ab1c3d548e2555cfc0f1511af1b7919dfa76"
+}

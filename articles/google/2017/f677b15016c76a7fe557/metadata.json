@@ -1,0 +1,51 @@
+{
+  "id": "f677b15016c76a7fe557",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Minimax Regret Bounds for Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.05449",
+  "canonical_url": "https://arxiv.org/pdf/1703.05449",
+  "final_url": "https://arxiv.org/pdf/1703.05449",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.05449"
+  ],
+  "published_at": "2017-07-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/f677b15016c76a7fe557",
+  "content_hash": "17338b53b6eb5472d819076f3694407fa351e33b84c113f417979c9db526b2fd",
+  "file_hash": "a0fe9e0ec81a7bb4877956fb2bbbefca76f178e5382849e5d0884c22f96bf42b",
+  "file_path": "files/a0fe9e0ec81a7bb4877956fb2bbbefca76f178e5382849e5d0884c22f96bf42b.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a0fe9e0ec81a7bb4877956fb2bbbefca76f178e5382849e5d0884c22f96bf42b",
+      "content_hash": "17338b53b6eb5472d819076f3694407fa351e33b84c113f417979c9db526b2fd",
+      "path": "files/a0fe9e0ec81a7bb4877956fb2bbbefca76f178e5382849e5d0884c22f96bf42b.pdf",
+      "archived_at": "2026-11-16T15:28:18+00:00"
+    }
+  ],
+  "word_count": 15924,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:18+00:00",
+  "last_checked_at": "2026-11-16T15:28:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one"
+  ],
+  "content_updated_at": "2026-11-16T15:28:18+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:18+00:00"
+}

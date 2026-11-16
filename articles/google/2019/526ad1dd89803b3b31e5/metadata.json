@@ -1,0 +1,47 @@
+{
+  "id": "526ad1dd89803b3b31e5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-april",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:14+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in April",
+  "published_at": "2019-05-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-april",
+  "description": "What was new with Google Cloud in April",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a076ba1c172bd1818fb5d25680507d1b5e3d3f65b449ea6a9242a8c284ebee12",
+  "word_count": 695,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-april",
+  "last_checked_at": "2026-11-16T11:20:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Companies can learn from the data and get new information that would be slow or difficult to get from traditional, non-cloud data warehouses, helping them make decisions and work more efficiently."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:27+00:00",
+  "content_updated_at": "2026-11-16T11:20:27+00:00",
+  "path": "articles/google/2019/526ad1dd89803b3b31e5",
+  "classification_input_hash": "e2e7e2315264d39354a616b0778a57fa1adb27e9fefdcfb6fe3e3eec7ef0ca10"
+}

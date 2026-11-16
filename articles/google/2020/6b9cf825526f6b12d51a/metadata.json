@@ -1,0 +1,47 @@
+{
+  "id": "6b9cf825526f6b12d51a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/top-google-cloud-next20-sessions-anyone-can-enjoy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:21+00:00",
+  "title": "Get inspired by five Google Cloud Next ‘20: OnAir sessions",
+  "published_at": "2020-07-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-08-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/top-google-cloud-next20-sessions-anyone-can-enjoy",
+  "description": "There are a number of interesting and inspiring Next ‘20: OnAir sessions sessions that don’t require deep cloud knowledge.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt Kaufman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6bf709e32278311da2bb2fb121ce0e0094bc155d9ec877375b83c12cfa89d444",
+  "word_count": 677,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/top-google-cloud-next20-sessions-anyone-can-enjoy",
+  "last_checked_at": "2026-11-16T11:20:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Emails, calendar invites, video conferences, presentations, documents and spreadsheets are all important tools, and G Suite’s accessibility features are designed so that anyone can use them to get more done."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:32+00:00",
+  "content_updated_at": "2026-11-16T11:20:32+00:00",
+  "path": "articles/google/2020/6b9cf825526f6b12d51a",
+  "classification_input_hash": "be4aa28af46bcb2649a9bf65238bfefb901ee1dc87482a3bdd1e094a64e3db3f"
+}

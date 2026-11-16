@@ -1,0 +1,43 @@
+{
+  "id": "ee6b4482378f1940ba08",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/new-approach-to-data-center-and-clean-energy-growth",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:44+00:00",
+  "title": "A new approach to data center and clean energy growth",
+  "published_at": "2024-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/new-approach-to-data-center-and-clean-energy-growth",
+  "description": "Intersect Power, Google and TPG Rise Climate partner to tightly couple data center growth with clean power generation.",
+  "author": {
+    "@type": "Person",
+    "name": "Ruth Porat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b8d8257f760b3d33aaa55685ec36b0c0ab9a82c8d4b1de6ae45f76ca65122536",
+  "word_count": 999,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/new-approach-to-data-center-and-clean-energy-growth",
+  "last_checked_at": "2026-11-16T11:19:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:52+00:00",
+  "content_updated_at": "2026-11-16T11:19:52+00:00",
+  "path": "articles/google/2024/ee6b4482378f1940ba08",
+  "classification_input_hash": "202e43d7b200f2575b61433e97fefe05d9276e88b0eda99db2792d4f160ef5aa"
+}

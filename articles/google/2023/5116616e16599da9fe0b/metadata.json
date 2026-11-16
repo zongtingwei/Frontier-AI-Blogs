@@ -1,0 +1,47 @@
+{
+  "id": "5116616e16599da9fe0b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/07/bringing-collaborations-in-canvas-google-assignments.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Bringing Collaborations in Canvas to Google Assignments ",
+  "published_at": "2023-07-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-136530868921165010",
+  "aliases": [],
+  "feed_published_at": "2023-07-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/07/bringing-collaborations-in-canvas-google-assignments.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-07-31",
+  "content_hash": "d9abdb141fe36520656624b97bc9cb785b60b28302e59d571279f8eabd7aa712",
+  "word_count": 375,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/07/bringing-collaborations-in-canvas-google-assignments.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Teachers and students can now work together on a variety of Google Drive items, including Docs, Sheets, Slides, Sites, Forms, Jamboards, and Drawing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/5116616e16599da9fe0b",
+  "classification_input_hash": "4a279e1c96e795890715c80700962d0d036d002038d87c23c6dda224ff6fb0cb"
+}

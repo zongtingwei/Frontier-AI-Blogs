@@ -1,0 +1,79 @@
+{
+  "id": "2b837339b9ee9aacbd29",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:28+00:00",
+  "title": "Protecting people from harmful manipulation",
+  "published_at": "2026-03-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation",
+  "description": "Google DeepMind releases new findings and an evaluation framework to measure AI's potential for harmful manipulation in areas like finance and health, with the goal of enhancing AI safety.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Helen King"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2603.25326",
+    "https://arxiv.org/pdf/2404.15058",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2603.25326",
+      "label": "new findings"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.15058",
+      "label": "earlier research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.25326",
+      "label": "our research"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf",
+      "label": "safety report"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_3_pro_fsf_report.pdf",
+      "label": "Gemini 3 Pro Frontier Safety Report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c864e98f5b2c97d5b59cdbb3f15c863f61675038e1d41b4d888f850db145d2b3",
+  "word_count": 936,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation",
+  "last_checked_at": "2026-11-16T11:04:35+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In addition to tracking efficacy (whether the AI successfully changes minds), we also measured its propensity (how often it even *tries* to use manipulative tactics)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:35+00:00",
+  "content_updated_at": "2026-11-16T11:04:35+00:00",
+  "path": "articles/google/2026/2b837339b9ee9aacbd29",
+  "classification_input_hash": "71a584be7a25055b5487301c5a5164623129454d4a949c345df0c9b78443ae4d"
+}

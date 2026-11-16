@@ -1,0 +1,56 @@
+{
+  "id": "dad42d14d0614d488bff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/how-tensorflow-powering-technology-around-world",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:01+00:00",
+  "title": "How TensorFlow is powering technology around the world",
+  "published_at": "2018-05-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/how-tensorflow-powering-technology-around-world",
+  "description": "A few case studies that show how TensorFlow has helped scientists and researchers around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Fred Alcober"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/1803.02192.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1803.02192.pdf",
+      "label": "wants to uncover"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a54ea15e02227090680fb6bd9143f792c3d8d71a16d858ed90d9cacd51c6a4b1",
+  "word_count": 604,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/how-tensorflow-powering-technology-around-world",
+  "last_checked_at": "2026-11-16T11:07:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Historically, this process has been done by hand and is both time consuming and subjective, but Ari and his team turned to TensorFlow to automate it.",
+    "life-sciences": "Diabetic retinopathy (DR) is the fastest growing cause of blindness, with nearly 415 million diabetic patients at risk worldwide."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:08+00:00",
+  "content_updated_at": "2026-11-16T11:07:08+00:00",
+  "path": "articles/google/2018/dad42d14d0614d488bff",
+  "classification_input_hash": "d6f02b7fd64147a5d019a73147016245bf330bb6dd57599ec1ff7388baa31650"
+}

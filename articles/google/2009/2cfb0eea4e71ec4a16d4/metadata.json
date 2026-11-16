@@ -1,0 +1,47 @@
+{
+  "id": "2cfb0eea4e71ec4a16d4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/02/simpler-labels-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Simpler ways to work with labels in Gmail",
+  "published_at": "2009-02-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8359801945055847270",
+  "aliases": [],
+  "feed_published_at": "2009-02-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/02/simpler-labels-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-02-03",
+  "content_hash": "b04aab0711fdba8f1ccf0ff9e3290826bbc5352bebb82f25f413112630e77552",
+  "word_count": 110,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/02/simpler-labels-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "\"Move to\" applies a new label, archives the message from your inbox and removes any existing labels"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/2cfb0eea4e71ec4a16d4",
+  "classification_input_hash": "bb5f5e9bc5e217254a054bac34a4d37f4f0cba7af2f8a75d9d4d7e102a9f9ef7"
+}

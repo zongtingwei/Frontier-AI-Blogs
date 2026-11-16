@@ -1,0 +1,47 @@
+{
+  "id": "d62a0a164b867fb01c9b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/gmail-as-source-in-ask-gemini-in-drive-now-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Gmail as a source in Ask Gemini in Drive now generally available",
+  "published_at": "2026-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4777797955528449439",
+  "aliases": [],
+  "feed_published_at": "2026-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:59+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/gmail-as-source-in-ask-gemini-in-drive-now-generally-available.html",
+  "language": "en",
+  "page_published_at": "2026-06-03",
+  "content_hash": "d778c060e67b2a26833cda2bd21c4638399eff8691a5def03b5229b618d2cbcd",
+  "word_count": 276,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/gmail-as-source-in-ask-gemini-in-drive-now-generally-available.html",
+  "last_checked_at": "2026-11-16T11:04:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, users can unlock deeper insights by adding Gmail threads as sources in Ask Gemini for Drive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:59+00:00",
+  "content_updated_at": "2026-11-16T11:04:59+00:00",
+  "path": "articles/google/2026/d62a0a164b867fb01c9b",
+  "classification_input_hash": "c94c8401bd78f07e8720268cd4f6b4e39d5e9259b99dc541a9499cb03a134c18"
+}

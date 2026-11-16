@@ -1,0 +1,47 @@
+{
+  "id": "dc3bc923d062e2cb5028",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/03/smooth-scrolling-in-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Smooth scrolling in Google Sheets now available on desktop ",
+  "published_at": "2024-03-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3189005447716700063",
+  "aliases": [],
+  "feed_published_at": "2024-03-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/03/smooth-scrolling-in-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-03-04",
+  "content_hash": "283b3c3a6c0c27afe4308aa67a864ab150693adbf1516ea00453475aa5cd9642",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/03/smooth-scrolling-in-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With smooth scrolling, you can scroll to a specific part of a row or column and stop wherever you’d like within the spreadsheet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:21+00:00",
+  "content_updated_at": "2026-11-16T11:10:21+00:00",
+  "path": "articles/google/2024/dc3bc923d062e2cb5028",
+  "classification_input_hash": "0daa7285fb3c8c94899728ca4dfc25c34adabcc4f9f294d2922873f53125146f"
+}

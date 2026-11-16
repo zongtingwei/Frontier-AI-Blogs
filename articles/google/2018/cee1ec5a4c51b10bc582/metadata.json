@@ -1,0 +1,43 @@
+{
+  "id": "cee1ec5a4c51b10bc582",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/incorporating-googles-ai-principles-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:47+00:00",
+  "title": "Incorporating Google’s AI Principles into Google Cloud",
+  "published_at": "2018-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/incorporating-googles-ai-principles-google-cloud",
+  "description": "Earlier today Google released a set of AI principles designed to provide clarity about the use of Google AI technology. As part of that, we announced that Google, including Google Cloud, will not support the use of AI for weaponized systems. We have been working closely with our leading AI researchers to guide these principles.  We hope that our customers and partners can understand and respect this decision.",
+  "author": {
+    "@type": "Person",
+    "name": "Diane Greene"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6a70e4fbf172cc5eb6728d9540e92994aed9972271ee3e2f72845449482bca7d",
+  "word_count": 422,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/incorporating-googles-ai-principles-google-cloud",
+  "last_checked_at": "2026-11-16T11:20:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:56+00:00",
+  "content_updated_at": "2026-11-16T11:20:56+00:00",
+  "path": "articles/google/2018/cee1ec5a4c51b10bc582",
+  "classification_input_hash": "6e34b5edecee90c4e3af73c18def4015a6c54f407a70547d7268cd1f8c203d84"
+}

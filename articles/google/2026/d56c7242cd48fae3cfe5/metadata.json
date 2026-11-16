@@ -1,0 +1,47 @@
+{
+  "id": "d56c7242cd48fae3cfe5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/meet-hardware-microsoft-teams-intero.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "New built-in interoperability between Google Meet and Microsoft Teams",
+  "published_at": "2026-02-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1056184654611004518",
+  "aliases": [],
+  "feed_published_at": "2026-02-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/meet-hardware-microsoft-teams-intero.html",
+  "language": "en",
+  "page_published_at": "2026-02-03",
+  "content_hash": "796d7fa2cb9015fca010ffe34e3a8bf71e23b9be9a3d5960dd9cdb8ab1be3d2b",
+  "word_count": 256,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/meet-hardware-microsoft-teams-intero.html",
+  "last_checked_at": "2026-11-16T11:06:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Join Microsoft Teams meetings from Chrome OS- based Google Meet hardware devices"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:32+00:00",
+  "content_updated_at": "2026-11-16T11:06:32+00:00",
+  "path": "articles/google/2026/d56c7242cd48fae3cfe5",
+  "classification_input_hash": "998f7cc76785fe05f21eb3513b407275257a2361fba308612657b70fb27bab47"
+}

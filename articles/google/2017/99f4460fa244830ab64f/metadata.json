@@ -1,0 +1,47 @@
+{
+  "id": "99f4460fa244830ab64f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-use-beyondcorp-ditch-your-vpn-improve-security-and-go-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-06-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:10+00:00",
+  "title": "How to use BeyondCorp to ditch your VPN, improve security and go to the cloud",
+  "published_at": "2017-06-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-06-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-use-beyondcorp-ditch-your-vpn-improve-security-and-go-cloud",
+  "description": "The BeyondCorp security engineering team at Google just announced their fourth research paper.",
+  "author": {
+    "@type": "Person",
+    "name": "Max Saltonstall"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "949e6dec3dfa3ef945d409069422f8ab81b5dc8c2a15ccd1e9ce7b17c513c36a",
+  "word_count": 656,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-use-beyondcorp-ditch-your-vpn-improve-security-and-go-cloud",
+  "last_checked_at": "2026-11-16T11:21:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The latest installment of our research paper describes how we kept people productive at Google while shifting our security model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:20+00:00",
+  "content_updated_at": "2026-11-16T11:21:20+00:00",
+  "path": "articles/google/2017/99f4460fa244830ab64f",
+  "classification_input_hash": "fbe8384077a37e5634e304ac09bc83d478064b97f9e31775112c16e21c2ab5ad"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f6653ea0c4440f3ee4ba",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/admin-control-for-presenting-to-google-meet-from-the-editors.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Control the ability to present to Google Meet from Google Docs, Sheets, and Slides with a new Admin setting",
+  "published_at": "2021-09-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8377086364259718587",
+  "aliases": [],
+  "feed_published_at": "2021-09-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/admin-control-for-presenting-to-google-meet-from-the-editors.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-20",
+  "content_hash": "5eeeb9db9b4e279f4f29cc1bcb298579297640d62e54968bdf9a866719814428",
+  "word_count": 193,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/admin-control-for-presenting-to-google-meet-from-the-editors.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can present a doc, sheet, or slide directly in Google Meet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/f6653ea0c4440f3ee4ba",
+  "classification_input_hash": "51ab8a7319e2984720c79b27271ffbc01f4b3361b9bbbd69a373da13e0c015fb"
+}

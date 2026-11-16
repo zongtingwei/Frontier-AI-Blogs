@@ -1,0 +1,53 @@
+{
+  "id": "a2cadac0f94d0864a5cd",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini Omni Flash Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-omni-1-2-flash",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-omni-1-2-flash",
+    "https://deepmind.google/models/model-cards/gemini-omni-flash",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Omni-Flash-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 27 August 2026",
+  "date_source": null,
+  "path": "articles/google/undated/a2cadac0f94d0864a5cd",
+  "content_hash": "73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03",
+  "file_hash": "6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef",
+  "file_path": "files/6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef.pdf",
+  "pages": 4,
+  "extraction_quality": {
+    "pages": 4,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef",
+      "content_hash": "73c42499f9b7fd359cd67d15b5bf680180e135f9425ca1fffa5793d26f16dc03",
+      "path": "files/6cc6e2aafcb8202d367ae36a85e12af0db7c4007b5c029b24a0559f7523475ef.pdf",
+      "archived_at": "2026-11-16T15:20:30+00:00"
+    }
+  ],
+  "word_count": 924,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:30+00:00",
+  "last_checked_at": "2026-11-16T15:20:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:30+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:30+00:00"
+}

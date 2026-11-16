@@ -1,0 +1,51 @@
+{
+  "id": "45ffd14e8713c68fc9f1",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Counterfactual Fairness in Text Classification through Robustness",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1809.10610",
+  "canonical_url": "https://arxiv.org/pdf/1809.10610",
+  "final_url": "https://arxiv.org/pdf/1809.10610",
+  "aliases": [
+    "https://arxiv.org/pdf/1809.10610"
+  ],
+  "published_at": "2019-02-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2019/45ffd14e8713c68fc9f1",
+  "content_hash": "9133545056251756bd27b15e37b9042e682f561d5742bcf844813ddec7da5b18",
+  "file_hash": "f8229e4dc31682afcf7044b366ebd480a4af4133633ef38398ff316d192b15a6",
+  "file_path": "files/f8229e4dc31682afcf7044b366ebd480a4af4133633ef38398ff316d192b15a6.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f8229e4dc31682afcf7044b366ebd480a4af4133633ef38398ff316d192b15a6",
+      "content_hash": "9133545056251756bd27b15e37b9042e682f561d5742bcf844813ddec7da5b18",
+      "path": "files/f8229e4dc31682afcf7044b366ebd480a4af4133633ef38398ff316d192b15a6.pdf",
+      "archived_at": "2026-11-16T15:33:11+00:00"
+    }
+  ],
+  "word_count": 6137,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:11+00:00",
+  "last_checked_at": "2026-11-16T15:33:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/an-update-on-our-work-in-responsible-innovation"
+  ],
+  "content_updated_at": "2026-11-16T15:33:11+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:11+00:00"
+}

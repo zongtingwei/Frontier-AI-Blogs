@@ -1,0 +1,47 @@
+{
+  "id": "e48999fe0a8e7c536842",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-with-google-cloud-in-april-2020",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:20+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in April",
+  "published_at": "2020-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-08-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-with-google-cloud-in-april-2020",
+  "description": "April brought many adaptations to the new reality of working from home and socially distancing.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e48846dc3fe1108837555a5a215f2661672235868183903006f85ff10ccafafa",
+  "word_count": 625,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-with-google-cloud-in-april-2020",
+  "last_checked_at": "2026-11-16T11:20:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "BeyondCorp Remote Access. This is something that’s been used within Google for almost ten years, and enterprises can now address the issue of remote access to internal web apps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:30+00:00",
+  "content_updated_at": "2026-11-16T11:20:30+00:00",
+  "path": "articles/google/2020/e48999fe0a8e7c536842",
+  "classification_input_hash": "ced72bf6801c6fe7437ebe4c12327b52e66396a169ca58d19ea7ececc3761013"
+}

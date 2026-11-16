@@ -1,0 +1,68 @@
+{
+  "id": "fe444aac3053c4fa3bdd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Introducing skills in the Gemini app and Workspace, plus what’s next for Gems",
+  "published_at": "2026-09-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6367048847422964880",
+  "aliases": [],
+  "feed_published_at": "2026-09-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf",
+      "label": "Gems transition guide for education"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf",
+      "label": "Gems transition guide for education"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf",
+      "label": "Gems transition guide for education"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf",
+      "label": "Gemini Gems Transition Guide for Education"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2026-09-30",
+  "content_hash": "1bc29b0e887f9f5920a3886638f42776134652187804ab0921c549d3dd1f3efa",
+  "word_count": 1206,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html",
+  "last_checked_at": "2026-11-16T11:02:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Unlike Gems, skills function inline in your unified chat threads, meaning you can layer or \"stack\" multiple sets of custom instructions simultaneously in one prompt.",
+    "productivity": "Because skills in the Gemini app won’t automatically appear in Workspace, you’ll also need to"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:35+00:00",
+  "content_updated_at": "2026-11-16T11:02:35+00:00",
+  "path": "articles/google/2026/fe444aac3053c4fa3bdd",
+  "classification_input_hash": "dab960511787edf542371cf2cfddcb5ce5592878c019fbbf4e0dbaa9f198b70a"
+}

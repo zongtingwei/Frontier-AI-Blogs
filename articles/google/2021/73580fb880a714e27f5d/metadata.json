@@ -1,0 +1,47 @@
+{
+  "id": "73580fb880a714e27f5d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/check-video-and-peripheral-device-quality-with-google-meet-self-check.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Check your video and peripheral device quality before joining a Google Meet call",
+  "published_at": "2021-02-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3516220948543709896",
+  "aliases": [],
+  "feed_published_at": "2021-02-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/check-video-and-peripheral-device-quality-with-google-meet-self-check.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-02",
+  "content_hash": "7e9aa059b33e9296bbe6f4b42753a0eaa04fa9e67046b1b927291f2d39da5cbb",
+  "word_count": 323,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/check-video-and-peripheral-device-quality-with-google-meet-self-check.html",
+  "last_checked_at": "2026-11-16T11:11:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "preview how you’ll appear to others before entering a Google Meet video call"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:36+00:00",
+  "content_updated_at": "2026-11-16T11:11:36+00:00",
+  "path": "articles/google/2021/73580fb880a714e27f5d",
+  "classification_input_hash": "1252aee483beeebefa9fa61b3c2faa099bd62fc525f1f916700939f3b828b069"
+}

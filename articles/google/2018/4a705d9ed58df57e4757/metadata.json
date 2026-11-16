@@ -1,0 +1,49 @@
+{
+  "id": "4a705d9ed58df57e4757",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next18-recap",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:27+00:00",
+  "title": "What happened at Google Cloud Next ‘18",
+  "published_at": "2018-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next18-recap",
+  "description": "What happened at Google Cloud Next ‘18",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Next team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f081f3e0cd2a217fd51a851f66498b5702d6b42e3c9fadd35f694005dceeeab0",
+  "word_count": 3999,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next18-recap",
+  "last_checked_at": "2026-11-16T11:18:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "What happened at Google Cloud Next ‘18",
+    "productivity": "What happened at Google Cloud Next ‘18"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:38+00:00",
+  "content_updated_at": "2026-11-16T11:18:38+00:00",
+  "path": "articles/google/2018/4a705d9ed58df57e4757",
+  "classification_input_hash": "989cd4836626e7d69fbf3bf6de0640ae84225d9dea0aeefb95aedcd8109c2bc8"
+}

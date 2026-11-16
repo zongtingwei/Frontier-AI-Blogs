@@ -1,0 +1,47 @@
+{
+  "id": "134ef3ee256ff42a10b2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/chat-usage-analytics-updates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "New Chat Usage Analytics Updates for Admins and Developers",
+  "published_at": "2025-02-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1684423840945685627",
+  "aliases": [],
+  "feed_published_at": "2025-02-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/chat-usage-analytics-updates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-21",
+  "content_hash": "197cae25520195297b018f94023681f299deb4043e57e2a3603a9d97426e510f",
+  "word_count": 517,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/chat-usage-analytics-updates.html",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In addition to providing even more context on Chat usage, admins can leverage these additional data points in their own custom reporting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/134ef3ee256ff42a10b2",
+  "classification_input_hash": "92b32a32c6511620eb7b8da8797fbf2706cd7eceed0800234ca87c957c0256b0"
+}

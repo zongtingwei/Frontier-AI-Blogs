@@ -1,0 +1,52 @@
+{
+  "id": "c3ab01e47e614fe3cf33",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Attention Is All You Need",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1706.03762",
+  "canonical_url": "https://arxiv.org/pdf/1706.03762",
+  "final_url": "https://arxiv.org/pdf/1706.03762",
+  "aliases": [
+    "https://arxiv.org/pdf/1706.03762"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/c3ab01e47e614fe3cf33",
+  "content_hash": "bf65d0286ac1718914ad9505918d3ccf5d0f9c97366eec8a4dfaf1018122d0cf",
+  "file_hash": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+  "file_path": "files/bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+      "content_hash": "bf65d0286ac1718914ad9505918d3ccf5d0f9c97366eec8a4dfaf1018122d0cf",
+      "path": "files/bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697.pdf",
+      "archived_at": "2026-11-16T15:28:28+00:00"
+    }
+  ],
+  "word_count": 6212,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:28+00:00",
+  "last_checked_at": "2026-11-16T15:28:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline",
+    "https://deepmind.google/blog/advanced-machine-learning-helps-play-store-users-discover-personalised-apps"
+  ],
+  "content_updated_at": "2026-11-16T15:28:28+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:28+00:00"
+}

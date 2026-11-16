@@ -1,0 +1,71 @@
+{
+  "id": "171312225964dd87deea",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/predicting-gene-expression-with-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:34+00:00",
+  "title": "Predicting gene expression with AI",
+  "published_at": "2021-10-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/predicting-gene-expression-with-ai",
+  "description": "When the Human Genome Project succeeded in mapping the DNA sequence of the human genome, the international research community were excited by the opportunity to better understand the genetic instruct…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Žiga Avsec"
+    }
+  ],
+  "resources": [
+    "https://github.com/calico/basenji",
+    "https://github.com/deepmind/deepmind-research/tree/master/enformer",
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/10.1101/2021.04.07.438649v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2021.04.07.438649v1",
+      "label": "bioRxiv"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/enformer",
+      "label": "openly available here"
+    },
+    {
+      "url": "https://github.com/calico/basenji",
+      "label": "Basenji2"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1d4a29f4b525d4f2b8142fab86c5cbb4eecb51f9492956587fdaf5b2ac11da51",
+  "word_count": 1049,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/predicting-gene-expression-with-ai",
+  "last_checked_at": "2026-11-16T11:04:41+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The main application of this new model is to predict which changes to the DNA letters, also called genetic variants, will alter the expression of the gene."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:41+00:00",
+  "content_updated_at": "2026-11-16T11:04:41+00:00",
+  "path": "articles/google/2021/171312225964dd87deea",
+  "classification_input_hash": "751076fa951d7d175c976db33b7216d6b3b4ed2d36a20224be2ca89565a130a4"
+}

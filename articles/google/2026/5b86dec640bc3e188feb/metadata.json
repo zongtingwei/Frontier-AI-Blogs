@@ -1,0 +1,43 @@
+{
+  "id": "5b86dec640bc3e188feb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-services-gemini-august-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:52+00:00",
+  "title": "Now you can connect even more of your favorite apps and services to Gemini.",
+  "published_at": "2026-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-services-gemini-august-2026",
+  "description": "Connect your favorite services directly to Gemini to help you plan trips, manage projects and tackle your daily to-do list.",
+  "author": {
+    "@type": "Person",
+    "name": "Mai Lowe"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3c1c951669890dfeec2ac60511b000c556dbd35e010185c2f86fa01dd5cb7644",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-services-gemini-august-2026",
+  "last_checked_at": "2026-11-16T11:02:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:59+00:00",
+  "content_updated_at": "2026-11-16T11:02:59+00:00",
+  "path": "articles/google/2026/5b86dec640bc3e188feb",
+  "classification_input_hash": "2ebb70b62b89c0a24116d0326ecdd63e4bba7ce5760b005c6a57ffbf68dcb22c"
+}

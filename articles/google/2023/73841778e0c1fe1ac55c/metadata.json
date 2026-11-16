@@ -1,0 +1,50 @@
+{
+  "id": "73841778e0c1fe1ac55c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/announcing-google-deepmind",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:24+00:00",
+  "title": "Announcing Google DeepMind",
+  "published_at": "2023-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/announcing-google-deepmind",
+  "description": "DeepMind and the Brain team from Google Research will join forces to accelerate progress towards a world in which AI helps solve the biggest challenges facing humanity.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e620f0b00a082e8777eba88b741b8cc316eda4686b5b05a71dd3fcf25c0d0ea5",
+  "word_count": 558,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/announcing-google-deepmind",
+  "last_checked_at": "2026-11-16T11:03:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:31+00:00",
+  "content_updated_at": "2026-11-16T11:03:31+00:00",
+  "path": "articles/google/2023/73841778e0c1fe1ac55c",
+  "classification_input_hash": "3677af6fdf2080fe0159307e7dfacfd2bbb9fbc861a91300b14c90703ac20439"
+}

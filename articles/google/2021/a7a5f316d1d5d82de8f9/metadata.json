@@ -1,0 +1,47 @@
+{
+  "id": "a7a5f316d1d5d82de8f9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-january-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:07+00:00",
+  "title": "Cloud Covered: what was new in January on Google Cloud",
+  "published_at": "2021-02-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-january-2021",
+  "description": "From the official Google Cloud blog: what’s new in no-code applications, cloud certifications and trainings for analytics, ML and AI, and the latest on augmente",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "51f226ec3299c7cd4950adf04f1c8ba37111997ecf6f80f3cf3c3964deec8191",
+  "word_count": 780,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-january-2021",
+  "last_checked_at": "2026-11-16T11:20:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "provides no-cost training to build in-demand cloud computing skills in several tracks, along with a chance to earn digital skill badges"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:19+00:00",
+  "content_updated_at": "2026-11-16T11:20:19+00:00",
+  "path": "articles/google/2021/a7a5f316d1d5d82de8f9",
+  "classification_input_hash": "07746b9f8de6ad3caa33065fea2d7647e19650bfd63cdc77ca299ab44bf45116"
+}

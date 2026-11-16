@@ -1,0 +1,47 @@
+{
+  "id": "aeec7c749da8cd2749bb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/portraits",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:54+00:00",
+  "title": "Portraits: personalized AI coaching built alongside real experts",
+  "published_at": "2025-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/portraits",
+  "description": "Our first Portrait features Kim Scott, bestselling author of “Radical Candor.”",
+  "author": {
+    "@type": "Person",
+    "name": "Pavan Kumar"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "da935bccf64aca54d2bfbccde3cb4ed06ce9bfba1a2c5ec7fd4047388defcd7c",
+  "word_count": 273,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/portraits",
+  "last_checked_at": "2026-11-16T11:19:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "offers AI-powered coaching inspired by her renowned communication and leadership principles"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:05+00:00",
+  "content_updated_at": "2026-11-16T11:19:05+00:00",
+  "path": "articles/google/2025/aeec7c749da8cd2749bb",
+  "classification_input_hash": "31f5997ef26957a3f010e506181bd2efe0e11c6c1218c8a93f0bf30db10c8fbb"
+}

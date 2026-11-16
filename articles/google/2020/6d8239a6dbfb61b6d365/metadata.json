@@ -1,0 +1,43 @@
+{
+  "id": "6d8239a6dbfb61b6d365",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/keen",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-06-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:50+00:00",
+  "title": "Want to share your passion with the world? Get Keen",
+  "published_at": "2020-06-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-06-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/keen",
+  "description": "Keen, the latest experiment from Area 120, helps you curate and share the things you love related to your long-term interests.",
+  "author": {
+    "@type": "Person",
+    "name": "CJ Adams"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "935e8b21f8422a7108bd48f754dce13fe4ea28166d322c75590516a5bb1e32e8",
+  "word_count": 602,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/keen",
+  "last_checked_at": "2026-11-16T11:11:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:57+00:00",
+  "content_updated_at": "2026-11-16T11:11:57+00:00",
+  "path": "articles/google/2020/6d8239a6dbfb61b6d365",
+  "classification_input_hash": "bc8df2f7e1e29154f3a04b7ebc74597d27e72b0c31feae06eeb3155dd47bfcd8"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a47c651af27c9002583d",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_lunar-new-year-workspace-and-gemini",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:47+00:00",
+  "title": "運用 AI 高效開工！Google Workspace 和 Gemini 助你自我充實、工作規劃效率加倍",
+  "published_at": "2024-02-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_lunar-new-year-workspace-and-gemini",
+  "description": "Google Workspace 結合 Gemini AI，提供強大工具協助使用者高效開工。透過 Gmail、Google 文件、Google 試算表等功能，使用者可以更有效地管理郵件、安排會議、制定計畫，提高工作效率。",
+  "author": {
+    "@type": "Person",
+    "name": "謝有威"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "62e2f94cad560ae461c4d4ceeb5da5b53c1e8a47df1e30123ca55b2016ee7533",
+  "word_count": 988,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_lunar-new-year-workspace-and-gemini",
+  "last_checked_at": "2026-11-16T11:19:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "讓你有效整理、閱讀與回覆堆積如山的信件"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:59+00:00",
+  "content_updated_at": "2026-11-16T11:19:59+00:00",
+  "path": "articles/google/2024/a47c651af27c9002583d",
+  "classification_input_hash": "a5171439e74d3b8700df476a25e773cc3987b31c95114b991e942645181551f3"
+}

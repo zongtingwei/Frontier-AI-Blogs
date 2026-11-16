@@ -1,0 +1,54 @@
+{
+  "id": "b3f6ecf282aa97e56569",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/new-initiatives-to-reduce-the-risk-of-vulnerabilities-and-protect-researchers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-04-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:36+00:00",
+  "title": "New initiatives to reduce the risk of vulnerabilities and protect researchers",
+  "published_at": "2023-04-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-04-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-initiatives-to-reduce-the-risk-of-vulnerabilities-and-protect-researchers",
+  "description": "Google shares new research and initiatives to support improvements in vulnerability management across the industry.",
+  "author": {
+    "@type": "Person",
+    "name": "Charley Snyder"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Report_-_Escaping_the_Doom_Loop.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Report_-_Escaping_the_Doom_Loop.pdf",
+      "label": "research"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Report_-_Escaping_the_Doom_Loop.pdf",
+      "label": "white paper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "93a7c3398df4777fd444dd014d133e53a6d10fe66fcd58cea3f23c6bfef17b38",
+  "word_count": 769,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-initiatives-to-reduce-the-risk-of-vulnerabilities-and-protect-researchers",
+  "last_checked_at": "2026-11-16T11:10:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:43+00:00",
+  "content_updated_at": "2026-11-16T11:10:43+00:00",
+  "path": "articles/google/2023/b3f6ecf282aa97e56569",
+  "classification_input_hash": "240777862fcbb3c50c0b3c8a3555baaef7d1691a113d3d8b4bab7054b07eed86"
+}

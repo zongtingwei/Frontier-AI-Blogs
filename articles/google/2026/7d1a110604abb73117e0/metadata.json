@@ -1,0 +1,49 @@
+{
+  "id": "7d1a110604abb73117e0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-genai-intensive-course-vibe-coding-june-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:11+00:00",
+  "title": "Join the new AI Agents Vibe Coding Course from Google and Kaggle",
+  "published_at": "2026-04-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-genai-intensive-course-vibe-coding-june-2026",
+  "description": "Google is bringing back its 5-Day AI Agents Intensive Course with Kaggle and registration is open.",
+  "author": {
+    "@type": "Person",
+    "name": "Anant Nawalgaria"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "67a85f4117f3f6114f2c74cde2d6cac8551564f272c7379e0c37cd558cbf332c",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-genai-intensive-course-vibe-coding-june-2026",
+  "last_checked_at": "2026-11-16T11:05:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "learn how to create “10x agents” by integrating tools and APIs.",
+    "productivity": "You’ll explore vibe coding workflows, where natural language becomes the primary programming interface"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:17+00:00",
+  "content_updated_at": "2026-11-16T11:05:17+00:00",
+  "path": "articles/google/2026/7d1a110604abb73117e0",
+  "classification_input_hash": "447e962be550131326a8b547039e0f35ca41fe6d5b2a4e8975d8148ec4b590ef"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "6e2ed369e6496bb05919",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models",
+  "description": null,
+  "url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf",
+  "canonical_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf",
+  "final_url": "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf",
+  "aliases": [
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf"
+  ],
+  "published_at": "2026-04-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/6e2ed369e6496bb05919",
+  "content_hash": "8223c93b10432d46d48190185d929265e9f925a2bfac92750af2a5ed757ba901",
+  "file_hash": "7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad",
+  "file_path": "files/7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad.pdf",
+  "pages": 35,
+  "extraction_quality": {
+    "pages": 35,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad",
+      "content_hash": "8223c93b10432d46d48190185d929265e9f925a2bfac92750af2a5ed757ba901",
+      "path": "files/7c6b649be63cc27566297be11b6bd3dfbd616cc8240e343a2ebe91886655f5ad.pdf",
+      "archived_at": "2026-11-16T15:21:58+00:00"
+    }
+  ],
+  "word_count": 20619,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:58+00:00",
+  "last_checked_at": "2026-11-16T15:21:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen-scope"
+  ],
+  "content_updated_at": "2026-11-16T15:21:58+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:58+00:00"
+}

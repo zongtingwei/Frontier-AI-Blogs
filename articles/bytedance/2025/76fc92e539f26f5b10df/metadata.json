@@ -8,6 +8,9 @@
   "title": "Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed",
   "published_at": "2025-07-31",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/foundation"
   ],
   "feed_published_at": "2025-07-31",
@@ -47,5 +50,10 @@
   "first_archived_at": "2026-11-16T08:39:15+00:00",
   "content_updated_at": "2026-11-16T08:39:15+00:00",
   "path": "articles/bytedance/2025/76fc92e539f26f5b10df",
-  "classification_input_hash": "2fe6881ce07e6495d488fbebfcb84566d5c04b882e048f78f99dd753649b5c4c"
+  "classification_input_hash": "2fe6881ce07e6495d488fbebfcb84566d5c04b882e048f78f99dd753649b5c4c",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-research-每秒推理速度-2146-tokens-扩散语言模型-seed-diffusion-preview-发布"
+  ],
+  "source_identity": "seed:1788419759074",
+  "source_language": "en"
 }

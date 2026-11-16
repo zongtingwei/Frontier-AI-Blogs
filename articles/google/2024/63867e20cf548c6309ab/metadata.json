@@ -1,0 +1,49 @@
+{
+  "id": "63867e20cf548c6309ab",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-labs-video-fx-generative-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:19+00:00",
+  "title": "Introducing VideoFX, plus new features for ImageFX and MusicFX",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-labs-video-fx-generative-ai",
+  "description": "Today we’re introducing VideoFX, plus new features for ImageFX and MusicFX that are now available in 110 countries.",
+  "author": {
+    "@type": "Person",
+    "name": "Thomas Iljic"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9e9d619f616537702b3e5c0a1ea201475e0151d0ff2772691e64cc7225e1b1e1",
+  "word_count": 587,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-labs-video-fx-generative-ai",
+  "last_checked_at": "2026-11-16T11:08:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It unlocks more photorealism with richer details and fewer visual artifacts, and more accurate text rendering.",
+    "productivity": "The experimental tool also comes with a Storyboard mode that lets you iterate scene by scene and add music to your final video."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:26+00:00",
+  "content_updated_at": "2026-11-16T11:08:26+00:00",
+  "path": "articles/google/2024/63867e20cf548c6309ab",
+  "classification_input_hash": "a87d5f507dc55651fe67385e60f08f75798d6c863dd6b06aae0c1923497c36e7"
+}

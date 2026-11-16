@@ -1,0 +1,50 @@
+{
+  "id": "f369fc0e3bc1731dcd35",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/special-delivery-google-maps-apis",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-04-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:14+00:00",
+  "title": "Special delivery with Google Maps APIs",
+  "published_at": "2017-03-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-04-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/special-delivery-google-maps-apis",
+  "description": "Stories from Google Maps customers who are building new businesses or reinventing existing ones using Google Maps APIs.",
+  "author": {
+    "@type": "Person",
+    "name": "Flora Wong"
+  },
+  "resources": [
+    "https://www.accenture.com/t00010101T000000__w__/ao-pt/_acnmedia/PDF-20/Accenture-Last-mile-disruptions-Retail-and-consumer-goods-new-delivery-models.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.accenture.com/t00010101T000000__w__/ao-pt/_acnmedia/PDF-20/Accenture-Last-mile-disruptions-Retail-and-consumer-goods-new-delivery-models.pdf",
+      "label": "care about convenience"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "80e352a7964cf66759ca18e1a30967461cf7c980381cd6108bab1161f0653540",
+  "word_count": 694,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/special-delivery-google-maps-apis",
+  "last_checked_at": "2026-11-16T11:21:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:24+00:00",
+  "content_updated_at": "2026-11-16T11:21:24+00:00",
+  "path": "articles/google/2017/f369fc0e3bc1731dcd35",
+  "classification_input_hash": "5d1ad9da23de8f84c6d168928604f2aa353d14476ee0d6e3ffe646e8186c3078"
+}

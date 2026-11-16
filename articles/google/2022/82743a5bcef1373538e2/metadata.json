@@ -1,0 +1,47 @@
+{
+  "id": "82743a5bcef1373538e2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/01/google-classroom-supports-grade-exporting-to-follet-aspen.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Google Classroom now supports grade exporting to Follett Aspen, a third-party Student Information System",
+  "published_at": "2022-01-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1069443703711788170",
+  "aliases": [],
+  "feed_published_at": "2022-01-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/01/google-classroom-supports-grade-exporting-to-follet-aspen.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-01-10",
+  "content_hash": "db9b9a8d584a7c8df13dd40e35e11dcfaa2cee97dace9934a8daa5abebc766f0",
+  "word_count": 252,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/01/google-classroom-supports-grade-exporting-to-follet-aspen.html",
+  "last_checked_at": "2026-11-16T11:11:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Grade export saves teachers time and duplicative work by keeping their SIS in sync with fewer manual steps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:15+00:00",
+  "content_updated_at": "2026-11-16T11:11:15+00:00",
+  "path": "articles/google/2022/82743a5bcef1373538e2",
+  "classification_input_hash": "e0ef4899da0fc6310e1c2274a3cddc4cfe7fd82dcb5860195229044c1db625c0"
+}

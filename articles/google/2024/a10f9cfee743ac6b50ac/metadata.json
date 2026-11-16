@@ -1,0 +1,47 @@
+{
+  "id": "a10f9cfee743ac6b50ac",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-imagen-2",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:48+00:00",
+  "title": "New and better ways to create images with Imagen 2",
+  "published_at": "2024-02-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-imagen-2",
+  "description": "We’re rolling out Imagen 2, a major update to our image generation technology. Try it out today in Bard, Image FX, Search and Vertex AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Eli Collins"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c184df7d82743bb040d16a80772f5a81b6910008d8cadc41df43da02150d4408",
+  "word_count": 981,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-imagen-2",
+  "last_checked_at": "2026-11-16T11:05:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Imagen 2 has been trained on higher-quality, image-description pairings and generates more detailed images that are better aligned with the semantics of people’s language prompts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:55+00:00",
+  "content_updated_at": "2026-11-16T11:05:55+00:00",
+  "path": "articles/google/2024/a10f9cfee743ac6b50ac",
+  "classification_input_hash": "cfeb03b6f77cc26e7f315e4a126fb5ac3d58468c9d4ad30bde1678a758e6b2c0"
+}

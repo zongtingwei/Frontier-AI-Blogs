@@ -1,0 +1,47 @@
+{
+  "id": "ff8356a96a5b6489448f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-academy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-06-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:00+00:00",
+  "title": "How this engineer got the career boost she needed",
+  "published_at": "2022-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-06-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-academy",
+  "description": "How the Women Developer Academy helped Women Techmakers member Saskia Bobinska grow soft skills & confidence & get an engineering job.",
+  "author": {
+    "@type": "Person",
+    "name": "Caitlin Morrissey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2706ac4013fe15d55ab18fc1dc4a74dc7b5e23c26e6b1df06b42d751b43594ba",
+  "word_count": 492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-academy",
+  "last_checked_at": "2026-11-16T11:11:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "One of the first assignments was to write her own speaker bio."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:07+00:00",
+  "content_updated_at": "2026-11-16T11:11:07+00:00",
+  "path": "articles/google/2022/ff8356a96a5b6489448f",
+  "classification_input_hash": "37957e1ef5642c9efcd99eb4368a2e49bab2d578cc85a717c7ed086ae94945e8"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5249b17ac08261ddaaad",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/12/adjust-image-color-and-filters-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Adjust image color and filters in Google Docs",
+  "published_at": "2014-12-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8469676615598974315",
+  "aliases": [],
+  "feed_published_at": "2014-12-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/12/adjust-image-color-and-filters-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-12-01",
+  "content_hash": "3184da7a5f360acd8aa8302ce3013b0185dcf05e61ea2f2cd4b8d1ed74dcc6c4",
+  "word_count": 142,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/12/adjust-image-color-and-filters-in.html",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "select an image in Google Docs and click the **Image options** button in the toolbar"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2014/5249b17ac08261ddaaad",
+  "classification_input_hash": "799bd94b2f6507df5168dde871857fb5433d791e633e5d1d21585782762d554d"
+}

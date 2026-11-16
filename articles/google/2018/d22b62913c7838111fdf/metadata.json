@@ -1,0 +1,43 @@
+{
+  "id": "d22b62913c7838111fdf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/security-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:45+00:00",
+  "title": "Security in the cloud",
+  "published_at": "2018-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/security-cloud",
+  "description": "Google has always worked to protect users across the internet. With Google Cloud, we’re helping businesses protect their users as well.",
+  "author": {
+    "@type": "Person",
+    "name": "Urs Hölzle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "975e7d9e1717f09258708bd6180cdead81c7b4f3066b8f9a39b49383d2208187",
+  "word_count": 1042,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/security-cloud",
+  "last_checked_at": "2026-11-16T11:20:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:56+00:00",
+  "content_updated_at": "2026-11-16T11:20:56+00:00",
+  "path": "articles/google/2018/d22b62913c7838111fdf",
+  "classification_input_hash": "b4678678144ebbce055579909d2711f05ba78cb86110cbdad026122a170399f9"
+}

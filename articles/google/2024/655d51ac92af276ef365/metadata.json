@@ -1,0 +1,47 @@
+{
+  "id": "655d51ac92af276ef365",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/policy-visualization-google-docs-sheets-slides-drive-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Available in beta: Policy Visualization across Google Docs, Sheets, Slides and Drive",
+  "published_at": "2024-07-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2834962776626135311",
+  "aliases": [],
+  "feed_published_at": "2024-07-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/policy-visualization-google-docs-sheets-slides-drive-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-18",
+  "content_hash": "a989613afc58727a4b461dd9c290873ce0be18ca9c0cee4eab933cd87fee5380",
+  "word_count": 344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/policy-visualization-google-docs-sheets-slides-drive-beta.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users will be made aware of which actions they are taking that are disabled on a document, spreadsheet, slide or file due to data protection controls."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/655d51ac92af276ef365",
+  "classification_input_hash": "dd75db60997fc6578f44e4324ff1c974dacc4ef6d89ea89718ac2b70652fdf7f"
+}

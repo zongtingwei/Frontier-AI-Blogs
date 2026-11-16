@@ -1,0 +1,58 @@
+{
+  "id": "f3aa984755c51f786c28",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/working-with-the-nhs-to-build-lifesaving-technology",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:24+00:00",
+  "title": "Working with the NHS to build lifesaving technology",
+  "published_at": "2016-11-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/working-with-the-nhs-to-build-lifesaving-technology",
+  "description": "We’re very proud to announce a groundbreaking five year partnership with the Royal Free London NHS Foundation Trust.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "37e8ef73374c4f714af6865145c931ca28013fc5de2edc41930c2fc75b907954",
+  "word_count": 733,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/working-with-the-nhs-to-build-lifesaving-technology",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "it should redirect over half a million hours per year away from admin and towards direct patient care at the Royal Free alone",
+    "life-sciences": "which alerts clinical teams as soon as test results show that a patient is at risk of developing acute kidney injury"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2016/f3aa984755c51f786c28",
+  "classification_input_hash": "56f13800660311e0b0c5d202c5853bc1bad706bf289c8a7ea8e83233c3fc62cb"
+}

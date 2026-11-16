@@ -1,0 +1,43 @@
+{
+  "id": "fc1daa410f261de6c8b0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/android/cars-with-google-built-in-gemini-tips-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:36+00:00",
+  "title": "Your car with Google built-in is about to get smarter, thanks to Gemini",
+  "published_at": "2026-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-30",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/android/cars-with-google-built-in-gemini-tips-2026",
+  "description": "Thanks to deep integrations with both your vehicle and your apps, Gemini in cars with Google built-in will help drivers do more safely while still focusing on the road.",
+  "author": {
+    "@type": "Person",
+    "name": "Alankar Agnihotri"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bb7b440412c0b682edf725ca28354961828dd67776ef19dedf943390c64dcce0",
+  "word_count": 879,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/android/cars-with-google-built-in-gemini-tips-2026",
+  "last_checked_at": "2026-11-16T11:34:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:46+00:00",
+  "content_updated_at": "2026-11-16T11:34:46+00:00",
+  "path": "articles/google/2026/fc1daa410f261de6c8b0",
+  "classification_input_hash": "fc60b75a91a11aea42ca8d784162dd0786130217644b5b415281422100bdddda"
+}

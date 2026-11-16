@@ -1,0 +1,43 @@
+{
+  "id": "f192512821c0a8259d8a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/advanced-protection-program-expands-chrome",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-08-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:09+00:00",
+  "title": "The Advanced Protection Program expands to Chrome",
+  "published_at": "2019-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-08-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/advanced-protection-program-expands-chrome",
+  "description": "People who have joined the Advanced Protection Program will now benefit from even stronger security against risky downloads in Chrome.",
+  "author": {
+    "@type": "Person",
+    "name": "Shuvo Chatterjee"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4e0fd6ee66f72e54c7fdddb64e38abbf7786c6083bded528a831b59f67724678",
+  "word_count": 258,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/advanced-protection-program-expands-chrome",
+  "last_checked_at": "2026-11-16T11:12:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:16+00:00",
+  "content_updated_at": "2026-11-16T11:12:16+00:00",
+  "path": "articles/google/2019/f192512821c0a8259d8a",
+  "classification_input_hash": "87945e20ec95e8ced0cd75843cfd44450cd7ab41b57f4f06f7a22e98aea1fed1"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "374d2f0d2d1246ae1504",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024-recap-highlights",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-04-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:56+00:00",
+  "title": "5 moments you might have missed from Google Cloud Next ‘24",
+  "published_at": "2024-04-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-04-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024-recap-highlights",
+  "description": "Google Cloud Next ‘24 was filled with news and launches across Google Cloud — here’s five moments you might have missed.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt A.V. Chaban"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9bc25c710f9294fff5a410360256e640824f86e5378dcaa588ec8938aeb4e519",
+  "word_count": 868,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024-recap-highlights",
+  "last_checked_at": "2026-11-16T11:20:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 1.5 Pro, Google’s most powerful foundation model, is now available in public preview in Vertex AI to Google Cloud customers.",
+    "productivity": "Code Assist to help with writing and analysis of code; Cloud Assist for automating more of the operations and maintenance process"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:07+00:00",
+  "content_updated_at": "2026-11-16T11:20:07+00:00",
+  "path": "articles/google/2024/374d2f0d2d1246ae1504",
+  "classification_input_hash": "348dab26e30988a44417b6a8df8a789e6c8fa47b794ba84a2ca98f0b8d299bf3"
+}

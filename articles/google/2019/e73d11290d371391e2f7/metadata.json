@@ -1,0 +1,47 @@
+{
+  "id": "e73d11290d371391e2f7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/12/more-customization-options-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Improvements to image carousels, table of contents, and buttons in new Google Sites",
+  "published_at": "2019-12-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3669403599122184223",
+  "aliases": [],
+  "feed_published_at": "2019-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/12/more-customization-options-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-12-02",
+  "content_hash": "f9eeeceba186e0099acc694969d22e1d4c596e26f4f3c65ea0ceb7c66794f847",
+  "word_count": 367,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/12/more-customization-options-sites.html",
+  "last_checked_at": "2026-11-16T11:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Based on user feedback, we’re introducing several highly requested options to these features, to help you better customize your sites."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:04+00:00",
+  "content_updated_at": "2026-11-16T11:12:04+00:00",
+  "path": "articles/google/2019/e73d11290d371391e2f7",
+  "classification_input_hash": "ec25fc12cf996b3ecec8c7a5d233990ab49574041f1921df7f0e9b9fed4e6c80"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "45f238fc225249c22ae4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/new-enterprise-security-controls-for-Workspace-Studio-enable-expanded-collaboration-use-cases.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "New enterprise security controls for Workspace Studio enable expanded collaboration use cases",
+  "published_at": "2026-08-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1733354219863189706",
+  "aliases": [],
+  "feed_published_at": "2026-08-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/new-enterprise-security-controls-for-Workspace-Studio-enable-expanded-collaboration-use-cases.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-17",
+  "content_hash": "9015be03a7cf662d612852ede426dfdac5738dfa91479b1f99a30c31dfe6f6f5",
+  "word_count": 788,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/new-enterprise-security-controls-for-Workspace-Studio-enable-expanded-collaboration-use-cases.html",
+  "last_checked_at": "2026-11-16T11:02:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini DLP restricts Gemini’s ability to access Drive data based on content conditions and labels, with support for additional services coming soon.",
+    "productivity": "Additional admin settings will support disabling specific step types for flows, disabling Gemini data access, enforcing end-user confirmation for steps that share data externally, and disabling webhook integrations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:52+00:00",
+  "content_updated_at": "2026-11-16T11:02:52+00:00",
+  "path": "articles/google/2026/45f238fc225249c22ae4",
+  "classification_input_hash": "b6bd0f1e93931b750cd0b66fa55d4c37e5fb4720c8eb26b767d90a6a027001a4"
+}

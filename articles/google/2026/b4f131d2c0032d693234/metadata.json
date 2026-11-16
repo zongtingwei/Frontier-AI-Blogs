@@ -1,0 +1,47 @@
+{
+  "id": "b4f131d2c0032d693234",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:39+00:00",
+  "title": "AlphaGenome Atlas: a high-resolution map of human DNA",
+  "published_at": "2026-09-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas",
+  "description": "We’re introducing AlphaGenome Atlas, a database predicting the effects of every possible single nucleotide variant in the human genome.",
+  "author": {
+    "@type": "Person",
+    "name": "Pushmeet Kohli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1c3933380a2fc201bac34ff156099008d9d0b6f96fb52d37b864c7f13ea9379b",
+  "word_count": 459,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas",
+  "last_checked_at": "2026-11-16T11:17:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "predicts the effects of every possible single nucleotide variant in the human genome"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:49+00:00",
+  "content_updated_at": "2026-11-16T11:17:49+00:00",
+  "path": "articles/google/2026/b4f131d2c0032d693234",
+  "classification_input_hash": "6964d16d979451244bab214bfba1889da909276ac16fa3e454b16da212911898"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3d60519b759ce15ce723",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/new-ways-to-automate-business-processes.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "New ways to automate business processes with Google Apps Script",
+  "published_at": "2010-05-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5558706111754114842",
+  "aliases": [],
+  "feed_published_at": "2010-05-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/new-ways-to-automate-business-processes.html",
+  "language": "en",
+  "page_published_at": "2010-05-18",
+  "content_hash": "4580f57883245b512b95a45e4b6596d538ec405989ad13f82914f3e484c6dd0e",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/new-ways-to-automate-business-processes.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Apps Script helps businesses customize and extend Google Apps and automate their own standard processes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/3d60519b759ce15ce723",
+  "classification_input_hash": "0199d91684a482d907f4dfaf3c70396518b507ca02b217301845bf5a98f6f4d9"
+}

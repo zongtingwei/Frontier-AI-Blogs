@@ -1,0 +1,44 @@
+{
+  "id": "3b68526628cdc83a5fc6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Google Cloud leaders share what to expect in cybersecurity for 2027.",
+  "published_at": "2026-11-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027",
+  "description": "In our Security 2027 analysis, leaders from across Google, Google Cloud, and Mandiant break down the critical trends shaping the next era of defense.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "877a896db644f8facbbaa9e3e5f2f5a1499f02f0e563c2f2b5a5772677877bf3",
+  "word_count": 152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027",
+  "last_checked_at": "2026-11-16T11:17:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Using multi-model AI ensembles to correlate internal context and remediate risks at machine speed"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:30+00:00",
+  "content_updated_at": "2026-11-16T11:17:30+00:00",
+  "path": "articles/google/2026/3b68526628cdc83a5fc6",
+  "classification_input_hash": "7c1724d5c355ac59fc8c948b604c9c7f2a8d0b001560313c28d053071c6ab6f6"
+}

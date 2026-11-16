@@ -1,0 +1,49 @@
+{
+  "id": "605c141abac1a9b69af8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/language-expansion-audio-overviews-notebooklm.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Use NotebookLM to generate Audio Overviews more than 50 languages ",
+  "published_at": "2025-04-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3083323982605173974",
+  "aliases": [],
+  "feed_published_at": "2025-04-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/language-expansion-audio-overviews-notebooklm.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-29",
+  "content_hash": "5bd6e4e9c1c817a3af31c0af3bf9c334ad48b15dbc25e305abbdc9fb9468aae6",
+  "word_count": 486,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/language-expansion-audio-overviews-notebooklm.html",
+  "last_checked_at": "2026-11-16T11:09:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "For Audio Overviews, you can upload sources from all [supported languages](https://support.google.com/notebooklm/answer/15731776), including a combination of different languages in the same notebook, and then generate audio in any of the languages outlined above.",
+    "productivity": "These turn documents, slides, charts and more into engaging discussions with one click and are especially useful for learning on-the-go."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:47+00:00",
+  "content_updated_at": "2026-11-16T11:09:47+00:00",
+  "path": "articles/google/2025/605c141abac1a9b69af8",
+  "classification_input_hash": "05525303f66b89a4f00f8c1ca9b52c96276bffe061a6954da2ee1e7ac3404cf0"
+}

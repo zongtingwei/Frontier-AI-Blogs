@@ -1,0 +1,47 @@
+{
+  "id": "8376763a93c9b7b6963b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/08/google-sheets-enhanced-third-party-access-protection.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Enhanced third-party access protection for Google Sheets",
+  "published_at": "2016-08-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6126953921681203466",
+  "aliases": [],
+  "feed_published_at": "2016-08-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/08/google-sheets-enhanced-third-party-access-protection.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-08-11",
+  "content_hash": "a327481aa31c6f3607466502481489a8b949292f79482ced048b598c15694174",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/08/google-sheets-enhanced-third-party-access-protection.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "requiring explicit authorization when third-party sites request access to Google Sheets content"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/8376763a93c9b7b6963b",
+  "classification_input_hash": "e19951a14d0adaa3366464d990eae55a703874e6bd1fdef5bce818561c5e4f0c"
+}

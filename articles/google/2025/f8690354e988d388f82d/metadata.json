@@ -1,0 +1,47 @@
+{
+  "id": "f8690354e988d388f82d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/more-irm-controls-for-file-owners-and-shared-drive-managers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Drive IRM Update: More Control for File Owners and Shared Drive Managers",
+  "published_at": "2025-07-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5933387121414344738",
+  "aliases": [],
+  "feed_published_at": "2025-07-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/more-irm-controls-for-file-owners-and-shared-drive-managers.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-08",
+  "content_hash": "cd8a2eea0ccb486c07f6e503a9f58f530d81b3b68c8904fac141578d0cf89df3",
+  "word_count": 425,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/more-irm-controls-for-file-owners-and-shared-drive-managers.html",
+  "last_checked_at": "2026-11-16T11:09:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Editors and owners can still edit the document itself, however they can only copy and paste document content within the document itself."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:40+00:00",
+  "content_updated_at": "2026-11-16T11:09:40+00:00",
+  "path": "articles/google/2025/f8690354e988d388f82d",
+  "classification_input_hash": "3703724a726d1058315b97db4de5f03eb172fd844bda05a9f933db1c1d9d03d8"
+}

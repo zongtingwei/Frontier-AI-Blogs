@@ -1,0 +1,47 @@
+{
+  "id": "c0bfed3263d3b0579a31",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/03/new-google-calendar-events-will-now_26.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "New Google Calendar events will now have a Hangout video call link",
+  "published_at": "2014-03-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4676560042621511690",
+  "aliases": [],
+  "feed_published_at": "2014-03-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/03/new-google-calendar-events-will-now_26.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-03-26",
+  "content_hash": "4b1597b9a2e039d833393681b6095bc2ad64d06bad0aef36c5c85604560a213b",
+  "word_count": 188,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/03/new-google-calendar-events-will-now_26.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hangouts video call link added automatically to save time and reduce last minute confusion and delays"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/c0bfed3263d3b0579a31",
+  "classification_input_hash": "c8401dbd0600af80afd3707f4dea4d836295509dba1b6d7eb90e68f5c9780dea"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "607af60e8ae140846776",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/11/introducing-new-homepage-view-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Introducing a new homepage view in Google Drive ",
+  "published_at": "2023-11-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6643466722422086448",
+  "aliases": [],
+  "feed_published_at": "2023-11-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/11/introducing-new-homepage-view-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-11-28",
+  "content_hash": "606a89f0918da57d1785c21c3c96a06bf48d2916a3ba5ab97cd5773b02616b4c",
+  "word_count": 412,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/11/introducing-new-homepage-view-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new Google Drive Home page will make it easier and faster for you to find the files you need and collaborate with others."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/607af60e8ae140846776",
+  "classification_input_hash": "65537f8ab95a2391242e1aaa736b6770c468cf3f9d2b5a8cd3e0db0b0cf420a5"
+}

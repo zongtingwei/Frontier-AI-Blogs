@@ -1,0 +1,43 @@
+{
+  "id": "07542d541c09e6983ca9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:33+00:00",
+  "title": "Behind Project Suncatcher, our moonshot to put AI in space",
+  "published_at": "2026-09-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts",
+  "description": "Learn about Google's Project Suncatcher, how we’re testing hardware survival for space, designing cooling systems for AI chips, and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Travis Beals"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4696a7768c1c2875e133199b66d9ca9888c9687ac5fa79ed736647b4d2986869",
+  "word_count": 889,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts",
+  "last_checked_at": "2026-11-16T11:17:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:44+00:00",
+  "content_updated_at": "2026-11-16T11:17:44+00:00",
+  "path": "articles/google/2026/07542d541c09e6983ca9",
+  "classification_input_hash": "0e96459fb98391076baceccc8f08083cef19ad828d2b79f14000f04a55094ac3"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "84208f8d95c8a141a414",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-ai-to-fight-climate-change",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:19+00:00",
+  "title": "Using AI to fight climate change",
+  "published_at": "2023-07-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/using-ai-to-fight-climate-change",
+  "description": "AI is a powerful technology that will transform our future, so how can we best apply it to help combat climate change and find sustainable solutions? The effects of climate change on Earth’s ecosyste…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "fe4566a1884df5a39c9c7fb6826b1c63465016dc5fe748c53dc1c6d4ffbd5118",
+  "word_count": 848,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-ai-to-fight-climate-change",
+  "last_checked_at": "2026-11-16T11:06:23+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By developing a custom AI tool to better predict wind power output and another model to recommend commitments to supply this anticipated energy to the electricity grid"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:23+00:00",
+  "content_updated_at": "2026-11-16T11:06:23+00:00",
+  "path": "articles/google/2023/84208f8d95c8a141a414",
+  "classification_input_hash": "b6061d69a2e89e9bad493f46d879ada2adf9b0033cfa551cb70c0aec202efc20"
+}

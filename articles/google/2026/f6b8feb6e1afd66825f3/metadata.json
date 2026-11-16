@@ -1,0 +1,49 @@
+{
+  "id": "f6b8feb6e1afd66825f3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Get hands-free personalized help on the road with Gemini",
+  "published_at": "2026-10-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence",
+  "description": "Get personalized help on Android Auto with Gemini. Connect Gmail, Maps, and Photos for tailored answers while driving. See how it works today.",
+  "author": {
+    "@type": "Person",
+    "name": "Karan Daryanani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "38765b8104144345dad3164cde9f7349c51f525ca137dbd4045884b465b2a096",
+  "word_count": 648,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence",
+  "last_checked_at": "2026-11-16T11:34:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Personal Intelligence has two core strengths: retrieving specific details from, say, an email, photo or a place you saved in Google Maps to answer your question and reasoning across complex sources.",
+    "productivity": "On your way to the airport, ask, “What's my flight gate? And is my flight on time?” You don't have to hunt for the confirmation email"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:32+00:00",
+  "content_updated_at": "2026-11-16T11:34:32+00:00",
+  "path": "articles/google/2026/f6b8feb6e1afd66825f3",
+  "classification_input_hash": "5b2d56dc596c7718ed5302b598a44c4df61ffa58f85ec3720044c5b4dc00f05c"
+}

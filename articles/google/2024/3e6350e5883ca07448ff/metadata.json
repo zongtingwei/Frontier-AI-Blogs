@@ -1,0 +1,49 @@
+{
+  "id": "3e6350e5883ca07448ff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/how-songwriter-justin-tranter-helped-evolve-music-ai-sandbox",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:43+00:00",
+  "title": "How songwriter Justin Tranter helped evolve Music AI Sandbox",
+  "published_at": "2024-11-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/how-songwriter-justin-tranter-helped-evolve-music-ai-sandbox",
+  "description": "For our latest Lab Session, we teamed up with a true powerhouse in the music industry, Grammy-nominated songwriter Justin Tranter.",
+  "author": {
+    "@type": "Person",
+    "name": "Arathi Sethumadhavan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "61764d85bbadb6c6dae2681d87725344fe5a1d78e4039f5e356b798effb7dc61",
+  "word_count": 381,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/how-songwriter-justin-tranter-helped-evolve-music-ai-sandbox",
+  "last_checked_at": "2026-11-16T11:08:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Together, we examined everything from creating and transforming new sounds to structuring songs and crafting lyrics that fit specific melodies.",
+    "productivity": "Justin shared their insights into the songwriting process, and our team used that feedback to build and test prototypes in real-time, constantly refining our concepts and approach."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:50+00:00",
+  "content_updated_at": "2026-11-16T11:08:50+00:00",
+  "path": "articles/google/2024/3e6350e5883ca07448ff",
+  "classification_input_hash": "dc2aec6b4359b640c8827c4bfcef263cd3e825b639c90136f4affd251de0c540"
+}

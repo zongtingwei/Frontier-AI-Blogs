@@ -1,0 +1,47 @@
+{
+  "id": "0ee1359f78ee945a7bab",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/google-workspace-marketplace-enhanced-search-filters.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Easily find Google Workspace Marketplace apps with enhanced search filters",
+  "published_at": "2022-10-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8716063944514980046",
+  "aliases": [],
+  "feed_published_at": "2022-10-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/google-workspace-marketplace-enhanced-search-filters.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-20",
+  "content_hash": "1d932aa3cb561635d3804d0301c3dc3580d54c88381e40f8404f887c41b8a693",
+  "word_count": 167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/google-workspace-marketplace-enhanced-search-filters.html",
+  "last_checked_at": "2026-11-16T11:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These new filters allow you to search by category, price, rating whether it’s a private app for the organization, if it works with other apps, and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:50+00:00",
+  "content_updated_at": "2026-11-16T11:10:50+00:00",
+  "path": "articles/google/2022/0ee1359f78ee945a7bab",
+  "classification_input_hash": "b7b9fc783cf66bb01531735b769fdaec23be852abea8b6f1fbbf71de08f62ad9"
+}

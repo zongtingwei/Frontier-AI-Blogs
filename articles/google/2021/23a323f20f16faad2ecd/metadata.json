@@ -1,0 +1,43 @@
+{
+  "id": "23a323f20f16faad2ecd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/supporting-first-sharethemicincyber-fellowship",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "title": "Supporting the first #ShareTheMicInCyber Fellowship",
+  "published_at": "2021-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/supporting-first-sharethemicincyber-fellowship",
+  "description": "Google is proud to support #ShareTheMicInCyber, by funding the first-of-its-kind fellowship program.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a4ef9ef7b21c9e0b1328093e207432d88119d10a6d0bc129fb70810761c160cd",
+  "word_count": 350,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/supporting-first-sharethemicincyber-fellowship",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/23a323f20f16faad2ecd",
+  "classification_input_hash": "e71aff4817d9583498414ee51cfd97b9570565469f9bc5d23c972c553f40379e"
+}

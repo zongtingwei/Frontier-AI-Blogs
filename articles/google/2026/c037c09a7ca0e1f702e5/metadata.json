@@ -1,0 +1,47 @@
+{
+  "id": "c037c09a7ca0e1f702e5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:37+00:00",
+  "title": "Project Genie: Experimenting with infinite, interactive worlds",
+  "published_at": "2026-01-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie",
+  "description": "Google AI Ultra subscribers in the U.S. can now try out Project Genie.",
+  "author": {
+    "@type": "Person",
+    "name": "Diego Rivas"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eaa26ac366f749d9053f65b30a9778e8c295ea159a7aff5c7ee494374d5c98b8",
+  "word_count": 803,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie",
+  "last_checked_at": "2026-11-16T11:18:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Genie 3 generates the path ahead in real time as you move and interact with the world. It simulates physics and interactions for dynamic worlds"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:48+00:00",
+  "content_updated_at": "2026-11-16T11:18:48+00:00",
+  "path": "articles/google/2026/c037c09a7ca0e1f702e5",
+  "classification_input_hash": "66cbcff7a7a3dcc06679cc7da60fca97d189ff623d8e04711fa7d5bf4b0672cd"
+}

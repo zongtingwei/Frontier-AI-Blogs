@@ -1,0 +1,47 @@
+{
+  "id": "935bcfd0365ab2ad309f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/business-continuity-editions-google-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Introducing Business Continuity editions: Support business continuity and resilience for enterprise customers",
+  "published_at": "2025-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1935596467289199371",
+  "aliases": [],
+  "feed_published_at": "2025-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/business-continuity-editions-google-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-17",
+  "content_hash": "f9bad54a9e7cf3a82b1e784f97490d30971ff5721700c54f60d396e1e76b7733",
+  "word_count": 339,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/business-continuity-editions-google-workspace.html",
+  "last_checked_at": "2026-11-16T11:09:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In addition to allowing for syncing directory, this edition allows for data syncing across any product, including but not limited to email, calendar, drive, chat and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:32+00:00",
+  "content_updated_at": "2026-11-16T11:09:32+00:00",
+  "path": "articles/google/2025/935bcfd0365ab2ad309f",
+  "classification_input_hash": "4263e6767e9336185a5a097e5e3c6247a2006d8b6985b620254c9fca1e8efeb0"
+}

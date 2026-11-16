@@ -1,0 +1,49 @@
+{
+  "id": "d8d015090aaf0808acd6",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-assistan",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:45+00:00",
+  "title": "歡迎試用 Gemini 1.5 Pro 和更多智慧功能",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-08",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-assistan",
+  "description": "Google Gemini 1.5 Pro 讓你可以處理更長的文件、進行更深入的分析，並創造個性化的 AI 助手。Gemini Live 則提供更自然的語音互動，讓你可以更直覺地與 AI 對話。",
+  "author": {
+    "@type": "Person",
+    "name": "蕭令怡"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "9a8fe0fac7429b312c5fe299a63dd3f0102fc3adcd7826cfde3a3f7f3d1de5c5",
+  "word_count": 1142,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-assistan",
+  "last_checked_at": "2026-11-16T11:19:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 支援原生多模態模型，而且 1.5 Pro 版大大提升了影像的理解能力。",
+    "productivity": "現在你可以運用這項功能，快速取得複雜文件中的疑問解答和深入分析結果，比如租賃合約中關於寵物條款的細節，或是比較兩篇冗長研究論文的關鍵論述。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:53+00:00",
+  "content_updated_at": "2026-11-16T11:19:53+00:00",
+  "path": "articles/google/2024/d8d015090aaf0808acd6",
+  "classification_input_hash": "989c779c22f7dfef5720b44d60f31c98c244f665cb6a779641bbcc50097b9ab9"
+}

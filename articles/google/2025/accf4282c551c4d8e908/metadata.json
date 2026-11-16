@@ -1,0 +1,49 @@
+{
+  "id": "accf4282c551c4d8e908",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/gemini-live-in-depth-two-way-conversations.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Conduct in-depth two-way conversations with Gemini Live",
+  "published_at": "2025-05-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5956817026563763338",
+  "aliases": [],
+  "feed_published_at": "2025-05-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/gemini-live-in-depth-two-way-conversations.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-09",
+  "content_hash": "42ddc5597cee05de4f02768ec58d8ba40e9660f8ecd8b6a08ec68a5ccaedb800",
+  "word_count": 526,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/gemini-live-in-depth-two-way-conversations.html",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can even interrupt Gemini to ask clarifying questions or change the topic mid-response, providing a more intuitive and conversational experience.",
+    "productivity": "practice and receive feedback on a sales pitch or a class presentation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/accf4282c551c4d8e908",
+  "classification_input_hash": "fc7fe5833a99f5400bf9143c358bfc8ca31be227d1d414e0363be79a00d1a0de"
+}

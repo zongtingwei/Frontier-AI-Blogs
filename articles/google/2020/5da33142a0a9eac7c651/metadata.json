@@ -1,0 +1,47 @@
+{
+  "id": "5da33142a0a9eac7c651",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/tasks-google-calendar-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Create and view tasks in the Google Calendar mobile apps",
+  "published_at": "2020-10-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1796985327522964817",
+  "aliases": [],
+  "feed_published_at": "2020-10-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/tasks-google-calendar-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-02",
+  "content_hash": "464a60b0179272e4f88d1f76b811e1d148a0f2675c9432c0a7133af611dbc427",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/tasks-google-calendar-mobile.html",
+  "last_checked_at": "2026-11-16T11:11:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Adding tasks to your calendar keeps to-do’s visible and allocates time for you to accomplish them"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:44+00:00",
+  "content_updated_at": "2026-11-16T11:11:44+00:00",
+  "path": "articles/google/2020/5da33142a0a9eac7c651",
+  "classification_input_hash": "76474e9026aa71ed75c242f12711a8bd706580b3a96adbae2652e9b48ae8a5e2"
+}

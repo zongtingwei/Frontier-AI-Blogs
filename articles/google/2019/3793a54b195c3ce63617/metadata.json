@@ -1,0 +1,47 @@
+{
+  "id": "3793a54b195c3ce63617",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-november-2019-on-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-02-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:24+00:00",
+  "title": "Cloud Covered: What was new in November on Google Cloud",
+  "published_at": "2019-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-02-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-november-2019-on-google-cloud",
+  "description": "Cloud computing brings lots of new developments to help businesses work faster and users work more efficiently. Here’s the latest from Google Cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "24c1479bf65449389bcec4c19ca8f99f088537e60efbfee3129a35129455c17d",
+  "word_count": 662,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-november-2019-on-google-cloud",
+  "last_checked_at": "2026-11-16T11:20:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "new, AI-powered features to help you get through your work day more efficiently"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:35+00:00",
+  "content_updated_at": "2026-11-16T11:20:35+00:00",
+  "path": "articles/google/2019/3793a54b195c3ce63617",
+  "classification_input_hash": "6a0f4aa89a0f2a86103ef684b6467a6ee956539f023c1a53f679f9564807b79d"
+}

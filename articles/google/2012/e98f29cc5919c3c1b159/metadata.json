@@ -1,0 +1,47 @@
+{
+  "id": "e98f29cc5919c3c1b159",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/06/offline-document-editing.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Offline Document editing",
+  "published_at": "2012-06-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2770461977147148122",
+  "aliases": [],
+  "feed_published_at": "2012-06-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/06/offline-document-editing.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-06-29",
+  "content_hash": "f3e96b467d34976b187cbd9d88a0ed484375e25e51451a55bf53a6f2c1ead4ea",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/06/offline-document-editing.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users now have the ability to edit documents and leave comments offline. You must be running the latest version of Chrome or ChromeOS and install the Google Drive Chrome app to edit offline."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/e98f29cc5919c3c1b159",
+  "classification_input_hash": "2cfd69bce47bbebd6957069554a6258236bcc8d016b21e231ceb2a04cb9e1b64"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "b193b06bf0fa7b422509",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-private-ai-compute",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:29+00:00",
+  "title": "Private AI Compute: our next step in building private and helpful AI",
+  "published_at": "2025-11-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-private-ai-compute",
+  "description": "Introducing Private AI Compute, our new way to bring you helpful AI with the power of the cloud, while keeping your data private to you.",
+  "author": {
+    "@type": "Person",
+    "name": "Jay Yagnik"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/private_ai_compute_technical_brief.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/private_ai_compute_technical_brief.pdf",
+      "label": "technical brief"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "cf4a2789dc4647c6c3a181b5031d62ae42cc4f1219da3c776a4eb719a6c5dba2",
+  "word_count": 652,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-private-ai-compute",
+  "last_checked_at": "2026-11-16T11:07:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Remote attestation and encryption are used to connect your device to the hardware-secured sealed cloud environment, allowing Gemini models to securely process your data within a specialized, protected space."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:36+00:00",
+  "content_updated_at": "2026-11-16T11:07:36+00:00",
+  "path": "articles/google/2025/b193b06bf0fa7b422509",
+  "classification_input_hash": "d4fd62d508851bc6dca4741092a315219a7a9fb71ca42a092e8cceecbbba0a61"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "d2f92c0eef17e5adc00b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-responsible-generative-ai-best-practices",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:05+00:00",
+  "title": "3 emerging practices for responsible generative AI",
+  "published_at": "2023-07-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-responsible-generative-ai-best-practices",
+  "description": "For our midyear update, we’d like to share three of our best practices based on this guidance and what we’ve done in our pre-launch design, reviews and development of generative AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Marian Croak"
+  },
+  "resources": [
+    "https://ai.google/static/documents/google-about-bard.pdf",
+    "https://ai.google/static/documents/palm2techreport.pdf",
+    "https://arxiv.org/abs/2210.05791",
+    "https://arxiv.org/abs/2305.14384",
+    "https://arxiv.org/pdf/2303.08177.pdf",
+    "https://arxiv.org/pdf/2306.06135.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2210.05791",
+      "label": "potential harms"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.06135.pdf",
+      "label": "classifiers and filters"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.08177.pdf",
+      "label": "Equitable AI Research Roundtable"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.14384",
+      "label": "evaluated"
+    },
+    {
+      "url": "https://ai.google/static/documents/google-about-bard.pdf",
+      "label": "a comprehensive overview"
+    },
+    {
+      "url": "https://ai.google/static/documents/palm2techreport.pdf",
+      "label": "technical report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6eb419239baa58d5c0a60a1cebdc69ad8d23382104bae16749a4c0407a17dd43",
+  "word_count": 1349,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-responsible-generative-ai-best-practices",
+  "last_checked_at": "2026-11-16T11:07:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Developers can stress-test generative AI models internally to identify and mitigate potential risks before launch and any ongoing releases."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:12+00:00",
+  "content_updated_at": "2026-11-16T11:07:12+00:00",
+  "path": "articles/google/2023/d2f92c0eef17e5adc00b",
+  "classification_input_hash": "e59b318032c0b6a9ec64e119add8180866c4370766186c21713bb4ae086425d4"
+}

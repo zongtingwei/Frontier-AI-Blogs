@@ -1,0 +1,43 @@
+{
+  "id": "ba1f0b422fddcb83e4c4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/female-founders-change-lives-data-center-capital",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:03+00:00",
+  "title": "Female founders change lives in the data center capital",
+  "published_at": "2022-03-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/female-founders-change-lives-data-center-capital",
+  "description": "In this inspiring new video, female founders discuss their communities and how they are creating new opportunities, and the impact of Google's partnerships with organizations like Global Inheritance and Mobile Hope in data center communities.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurel Brown"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "944d3aa3aa8d64520cee77e0fe87b9d223773f587639654ce0176df37d220cdc",
+  "word_count": 294,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/female-founders-change-lives-data-center-capital",
+  "last_checked_at": "2026-11-16T11:20:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:13+00:00",
+  "content_updated_at": "2026-11-16T11:20:13+00:00",
+  "path": "articles/google/2022/ba1f0b422fddcb83e4c4",
+  "classification_input_hash": "1826a66e3952c4345a06d8c38108d68481836cef125feb7f9a7f08427982384e"
+}

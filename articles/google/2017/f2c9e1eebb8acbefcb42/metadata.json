@@ -1,0 +1,51 @@
+{
+  "id": "f2c9e1eebb8acbefcb42",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Distributional Perspective on Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1707.06887",
+  "canonical_url": "https://arxiv.org/pdf/1707.06887",
+  "final_url": "https://arxiv.org/pdf/1707.06887",
+  "aliases": [
+    "https://arxiv.org/pdf/1707.06887"
+  ],
+  "published_at": "2017-07-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/f2c9e1eebb8acbefcb42",
+  "content_hash": "0773f10b03bf69fc773fd5f2dcbbb4e6cd2449a676e132b5d972e3cb1fd853cd",
+  "file_hash": "a176a82385802ed7c7073eb9634fe01741da5789bd58063f8274033524e48524",
+  "file_path": "files/a176a82385802ed7c7073eb9634fe01741da5789bd58063f8274033524e48524.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a176a82385802ed7c7073eb9634fe01741da5789bd58063f8274033524e48524",
+      "content_hash": "0773f10b03bf69fc773fd5f2dcbbb4e6cd2449a676e132b5d972e3cb1fd853cd",
+      "path": "files/a176a82385802ed7c7073eb9634fe01741da5789bd58063f8274033524e48524.pdf",
+      "archived_at": "2026-11-16T15:27:57+00:00"
+    }
+  ],
+  "word_count": 13439,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:57+00:00",
+  "last_checked_at": "2026-11-16T15:27:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
+  ],
+  "content_updated_at": "2026-11-16T15:27:57+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:57+00:00"
+}

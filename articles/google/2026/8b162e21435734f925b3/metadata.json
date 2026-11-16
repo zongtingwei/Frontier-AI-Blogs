@@ -1,0 +1,50 @@
+{
+  "id": "8b162e21435734f925b3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/an-update-on-launch-of-skills-in-gemini-app-and-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "An update on the launch of skills in the Gemini app and Workspace",
+  "published_at": "2026-10-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8823813145475256549",
+  "aliases": [],
+  "feed_published_at": "2026-10-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/an-update-on-launch-of-skills-in-gemini-app-and-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf",
+      "label": "Gemini Gems and Skills Transition Guide for Education"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2026-10-13",
+  "content_hash": "4ff8f0453c2d6cc2a2cf7cb2ea6b08466052cfd45256e4a98efd0546be9f5ebb",
+  "word_count": 443,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/an-update-on-launch-of-skills-in-gemini-app-and-workspace.html",
+  "last_checked_at": "2026-11-16T11:02:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:31+00:00",
+  "content_updated_at": "2026-11-16T11:02:31+00:00",
+  "path": "articles/google/2026/8b162e21435734f925b3",
+  "classification_input_hash": "2553b9fd95c2a61c18babe8125b6f2bb80a6d0879aa5fe839af0821fd59f9db4"
+}

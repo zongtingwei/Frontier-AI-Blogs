@@ -1,0 +1,47 @@
+{
+  "id": "260611d0b490ef802754",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/09/scheduled-release-track-features-update_27.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Scheduled Release track features update 9/27/11",
+  "published_at": "2011-09-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3738698132399018799",
+  "aliases": [],
+  "feed_published_at": "2011-09-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/09/scheduled-release-track-features-update_27.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-09-27",
+  "content_hash": "3703450b8e2e7138a8594d8bbfc25b48c869b9c8876418e9df15bd6bc60b1f9b",
+  "word_count": 164,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/09/scheduled-release-track-features-update_27.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Paste options: Four new paste special options have been added including: paste all cell contents except borders, formulas only, data validation only, or conditional formatting only."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/260611d0b490ef802754",
+  "classification_input_hash": "d309394e52b3a85294a2c346dfab8e1e2be3e662395157c78567c720303eca50"
+}

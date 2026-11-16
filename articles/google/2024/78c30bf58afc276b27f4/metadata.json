@@ -1,0 +1,49 @@
+{
+  "id": "78c30bf58afc276b27f4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-imagen-2-alices-adventures-in-wonderland",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:04+00:00",
+  "title": "How four artists used AI to endlessly reimagine “Alice’s Adventures in Wonderland”",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-imagen-2-alices-adventures-in-wonderland",
+  "description": "Four artists use Google DeepMind’s AI to reimagine the visual world of “Alice's Adventures in Wonderland.”",
+  "author": {
+    "@type": "Person",
+    "name": "Matthew Carey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3635c0a27033b7e8c98bbd0a0328f619afea2edced573e528661320f15614f27",
+  "word_count": 547,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-imagen-2-alices-adventures-in-wonderland",
+  "last_checked_at": "2026-11-16T11:08:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the artists were able to fine-tune the model on their style with no more than a dozen of their own images.",
+    "productivity": "They could then make creative alterations until the model achieved the aesthetic and composition that felt most authentic to their style."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:11+00:00",
+  "content_updated_at": "2026-11-16T11:08:11+00:00",
+  "path": "articles/google/2024/78c30bf58afc276b27f4",
+  "classification_input_hash": "031e7cf0c98b2ce1e9243420ba4255489cd6047d111178db1f1c0e4981c01f70"
+}

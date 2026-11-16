@@ -1,0 +1,47 @@
+{
+  "id": "348a64c36a6a7f670142",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-happened-in-google-cloud-in-2020",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-12-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:09+00:00",
+  "title": "Cloud Covered: What happened in Google Cloud in 2020",
+  "published_at": "2020-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-12-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-happened-in-google-cloud-in-2020",
+  "description": "Check out this recap of what happened in 2020 on Google Cloud, including Meet, Workspace, business continuity and other news.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "238d70c4830dbc9e51f1487ada06dbdaf8644d12e487d052a3d1e4d15f4d1c4f",
+  "word_count": 1060,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-happened-in-google-cloud-in-2020",
+  "last_checked_at": "2026-11-16T11:20:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Workspace introduces three major developments: a deeply integrated user experience; a new brand identity; and new ways to get started."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:20+00:00",
+  "content_updated_at": "2026-11-16T11:20:20+00:00",
+  "path": "articles/google/2020/348a64c36a6a7f670142",
+  "classification_input_hash": "26f22efc1739cac71b468e81d59dfc31547840538f481be160a3d34d39f2e820"
+}

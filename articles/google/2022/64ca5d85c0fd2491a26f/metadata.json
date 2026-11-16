@@ -1,0 +1,155 @@
+{
+  "id": "64ca5d85c0fd2491a26f",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/byol-explore-exploration-with-bootstrapped-prediction",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:26+00:00",
+  "title": "BYOL-Explore: Exploration with Bootstrapped Prediction",
+  "published_at": "2022-06-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/byol-explore-exploration-with-bootstrapped-prediction",
+  "description": "We present BYOL-Explore, a conceptually simple yet general approach for curiosity-driven exploration in visually-complex environments. BYOL-Explore learns a world representation, the world dynamics, …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zhaohan Daniel Guo",
+      "alternateName": "Daniel Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Shantanu Thakoor"
+    },
+    {
+      "@type": "Person",
+      "name": "Miruna Pîslar"
+    },
+    {
+      "@type": "Person",
+      "name": "Bernardo Avila Pires"
+    },
+    {
+      "@type": "Person",
+      "name": "Florent Altché"
+    },
+    {
+      "@type": "Person",
+      "name": "Corentin Tallec"
+    },
+    {
+      "@type": "Person",
+      "name": "Alaa Saade"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniele Calandriello"
+    },
+    {
+      "@type": "Person",
+      "name": "Jean-Bastien Grill"
+    },
+    {
+      "@type": "Person",
+      "name": "Yunhao Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Michal Valko"
+    },
+    {
+      "@type": "Person",
+      "name": "Rémi Munos"
+    },
+    {
+      "@type": "Person",
+      "name": "Mohammad Gheshlaghi Azar"
+    },
+    {
+      "@type": "Person",
+      "name": "Bilal Piot"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1207.4708",
+    "https://arxiv.org/abs/1705.05363",
+    "https://arxiv.org/abs/1810.12894",
+    "https://arxiv.org/abs/1909.01387",
+    "https://arxiv.org/abs/2003.13350",
+    "https://arxiv.org/abs/2004.12919",
+    "https://arxiv.org/abs/2006.07733",
+    "https://arxiv.org/abs/2007.05929",
+    "https://arxiv.org/abs/2102.06514",
+    "https://arxiv.org/abs/2103.16559",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2006.07733",
+      "label": "bootstrap your own latent"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.16559",
+      "label": "computer vision"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.06514",
+      "label": "graph representation learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.05929",
+      "label": "representation learning in RL"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.01387",
+      "label": "DM-HARD-8"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.12894",
+      "label": "Random Network Distillation"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.05363",
+      "label": "Intrinsic Curiosity Module"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.4708",
+      "label": "Atari games"
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.13350",
+      "label": "Agent57"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.12919",
+      "label": "Go-Explore"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3dda4309be9b9da61eb60806709ae9903ab633960a271b511e7b247e1bf8b5c2",
+  "word_count": 521,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/byol-explore-exploration-with-bootstrapped-prediction",
+  "last_checked_at": "2026-11-16T11:03:33+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:33+00:00",
+  "content_updated_at": "2026-11-16T11:03:33+00:00",
+  "path": "articles/google/2022/64ca5d85c0fd2491a26f",
+  "classification_input_hash": "1fb35ff5bf23f355f16412de9779e243abf7e11a1ce8dfc655e6fe3bf72103da"
+}

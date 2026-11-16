@@ -1,0 +1,79 @@
+{
+  "id": "fb56998c947105a37d81",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/gemini-cli-your-open-source-ai-agent",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-06-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:27+00:00",
+  "title": "Gemini CLI：你的開源 AI 代理",
+  "published_at": "2025-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-06-26",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-cli-your-open-source-ai-agent",
+  "description": "Google Cloud 推出開源 AI 代理 Gemini CLI，它將 Gemini 強大的 AI 功能直接整合至終端機，以協助程式編寫、故障排除和任務管理等，同時為個人開發者在預覽版期間提供近乎無上限的免費使用額度，並與 Gemini Code Assist 採用相同核心技術。",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan J. Salva"
+  },
+  "resources": [
+    "http://github.com/google-gemini/gemini-cli",
+    "http://github.com/google-gemini/gemini-cli/discussions",
+    "http://github.com/google-gemini/gemini-cli/issues",
+    "https://github.com/google-gemini/gemini-cli/blob/main/CONTRIBUTING.md"
+  ],
+  "resource_links": [
+    {
+      "url": "http://github.com/google-gemini/gemini-cli",
+      "label": "Gemini CLI"
+    },
+    {
+      "url": "http://github.com/google-gemini/gemini-cli",
+      "label": "Apache 2.0 授權"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/main/CONTRIBUTING.md",
+      "label": "為這個專案做出貢獻"
+    },
+    {
+      "url": "http://github.com/google-gemini/gemini-cli/issues",
+      "label": "提出問題"
+    },
+    {
+      "url": "http://github.com/google-gemini/gemini-cli/discussions",
+      "label": "分享想法"
+    },
+    {
+      "url": "http://github.com/google-gemini/gemini-cli",
+      "label": "Gemini CLI"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "3ca8ca1e1ab1a36876ad04fb262a377dfe8c1a970f7f74f37544b1d3d77d03db",
+  "word_count": 1018,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-cli-your-open-source-ai-agent",
+  "last_checked_at": "2026-11-16T11:19:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "開發者可以透過 Gemini CLI 將 Gemini 2.5 Pro 的強大功能直接整合至其終端機",
+    "productivity": "協助開發者處理從內容生成、問題解決，到深入研究和任務管理等各種任務"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:38+00:00",
+  "content_updated_at": "2026-11-16T11:19:38+00:00",
+  "path": "articles/google/2025/fb56998c947105a37d81",
+  "classification_input_hash": "9a79abf234bd578b809441728dda0998a94e382e5d247d308dabccfe39248645"
+}

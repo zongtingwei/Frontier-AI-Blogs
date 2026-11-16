@@ -1,0 +1,47 @@
+{
+  "id": "4c0b6b74b7f5fae82632",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-march-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:33+00:00",
+  "title": "The latest AI news we announced in March",
+  "published_at": "2025-04-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-march-2025",
+  "description": "Here are Google’s latest AI updates from March 2025.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bf6e73dd930cee2af95ea6da9e2c848b823050724b6041b823bfc4ea089d11de",
+  "word_count": 927,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-march-2025",
+  "last_checked_at": "2026-11-16T11:08:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The first is Gemini Robotics, an advanced vision-language-action (VLA) model that was built on Gemini 2.0 for the purpose of directly controlling robots."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:40+00:00",
+  "content_updated_at": "2026-11-16T11:08:40+00:00",
+  "path": "articles/google/2025/4c0b6b74b7f5fae82632",
+  "classification_input_hash": "9ae86494eaac17fb95108e211fe71a3ad3ab1e9279cac173d12e91ccc0d49125"
+}

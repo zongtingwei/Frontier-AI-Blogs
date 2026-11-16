@@ -1,0 +1,43 @@
+{
+  "id": "83cf9c2c3fa296b1b60a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/the-past-present-and-future-of-authentication",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-07-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "title": "The past, present and future of authentication",
+  "published_at": "2023-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-07-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/the-past-present-and-future-of-authentication",
+  "description": "Google takes part in the White House's multi-factor authentication (MFA) symposium, supporting efforts to strengthen online security.",
+  "author": {
+    "@type": "Person",
+    "name": "Sriram Karra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "02188901338586a11a020f7f70dee55b22d0fef4ee7f5f59f9fb5a7eda5cbc5d",
+  "word_count": 422,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/the-past-present-and-future-of-authentication",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/83cf9c2c3fa296b1b60a",
+  "classification_input_hash": "2df78388cbc5917efc11f36b8b9b21f4f8fd49e9c8818caf2e2b487a1c3d8ab9"
+}

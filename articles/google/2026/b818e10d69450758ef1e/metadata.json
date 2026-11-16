@@ -1,0 +1,47 @@
+{
+  "id": "b818e10d69450758ef1e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/science-teacher-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Here’s how I use technology to bring science to life in my classroom.",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/science-teacher-gemini",
+  "description": "See how this teacher uses Gemini and Gemini Notebook to build digital literacy and refine lesson plans. Read the full story to improve your teaching.",
+  "author": {
+    "@type": "Person",
+    "name": "Chanel Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5452d2ec20871c467c7000315f22bb73c38b4360fb09f480359ee5353c4a8805",
+  "word_count": 158,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/science-teacher-gemini",
+  "last_checked_at": "2026-11-16T11:34:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In my own planning, I lean on Gemini to review unit plans against standards"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:33+00:00",
+  "content_updated_at": "2026-11-16T11:34:33+00:00",
+  "path": "articles/google/2026/b818e10d69450758ef1e",
+  "classification_input_hash": "bf0c111ff0c0089605099576078880465da11a46d91e9818c5c6d5defc7cbedf"
+}

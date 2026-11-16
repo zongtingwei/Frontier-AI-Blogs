@@ -1,0 +1,47 @@
+{
+  "id": "c4cd518b46769e712fa5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/reference-your-google-calendar-using-additional-languages.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Reference your Google Calendar using Gemini in the side panel of Gmail in additional languages",
+  "published_at": "2025-04-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6614343730285944521",
+  "aliases": [],
+  "feed_published_at": "2025-04-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/reference-your-google-calendar-using-additional-languages.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-09",
+  "content_hash": "988a8572d445cf885d09c8e1f9fa7484296ee7863e2b652c9249e37663b1672f",
+  "word_count": 388,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/reference-your-google-calendar-using-additional-languages.html",
+  "last_checked_at": "2026-11-16T11:09:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "As a result, users can ask Gemini in Gmail to perform select calendar related actions or answer questions about their calendars such as:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:49+00:00",
+  "content_updated_at": "2026-11-16T11:09:49+00:00",
+  "path": "articles/google/2025/c4cd518b46769e712fa5",
+  "classification_input_hash": "f68471c3d385be8e7614a9820a69e1a0b89d4c35b97b1a28ed3c9db62f3e605f"
+}

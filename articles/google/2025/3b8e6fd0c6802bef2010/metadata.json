@@ -1,0 +1,47 @@
+{
+  "id": "3b8e6fd0c6802bef2010",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-release-notes-podcast-demis-hassabis",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:04+00:00",
+  "title": "Hear Google DeepMind CEO Demis Hassabis discuss how world model capabilities are helping AI understand reality.",
+  "published_at": "2025-08-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-release-notes-podcast-demis-hassabis",
+  "description": "Google DeepMind CEO Demis Hassabis talks about AI’s momentum, from new models to the Game Arena benchmark.",
+  "author": {
+    "@type": "Person",
+    "name": "TK Breuer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cb2d42617a421dfd89ae7a1c2636f36344b454ea26e4a3b610812c4fb56b17e8",
+  "word_count": 161,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-release-notes-podcast-demis-hassabis",
+  "last_checked_at": "2026-11-16T11:19:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the \"world model\" capabilities of Genie 3 and the new Game Arena on Kaggle as a benchmark for driving the industry closer to artificial general intelligence (AGI)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:16+00:00",
+  "content_updated_at": "2026-11-16T11:19:16+00:00",
+  "path": "articles/google/2025/3b8e6fd0c6802bef2010",
+  "classification_input_hash": "fd903805b97176af052e57863ce447b50c3cf9acbe593d4d4e02f8baecbfec7a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e20ca5296e4bcaa4e164",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/gmail-client-side-encryption-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Client-side encryption in Gmail is now available on mobile devices",
+  "published_at": "2023-09-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2610098112279894586",
+  "aliases": [],
+  "feed_published_at": "2023-09-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/gmail-client-side-encryption-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-29",
+  "content_hash": "ce68d4a37a74d34a7039ea61a9eab15cce4563f333610d7d36bb6951e5c17ef8",
+  "word_count": 269,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/gmail-client-side-encryption-mobile.html",
+  "last_checked_at": "2026-11-16T11:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can read and write encrypted messages directly from your device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:30+00:00",
+  "content_updated_at": "2026-11-16T11:10:30+00:00",
+  "path": "articles/google/2023/e20ca5296e4bcaa4e164",
+  "classification_input_hash": "4ea2f11842410eb16b74e9e68cc21fe54e5dffc13c6643e715d1dafe67b024f0"
+}

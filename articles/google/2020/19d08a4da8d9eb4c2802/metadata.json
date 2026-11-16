@@ -1,0 +1,47 @@
+{
+  "id": "19d08a4da8d9eb4c2802",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/increase-engagement-with-q-and-polls-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Increase engagement with Q&amp;A and polls in Google Meet",
+  "published_at": "2020-10-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6172069974738826323",
+  "aliases": [],
+  "feed_published_at": "2020-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/increase-engagement-with-q-and-polls-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-01",
+  "content_hash": "aeff9462e797c833d78c9331b47a9c1d544a3ad66bf5d264e80ce902a5d9732e",
+  "word_count": 545,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/increase-engagement-with-q-and-polls-in.html",
+  "last_checked_at": "2026-11-16T11:11:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Polls in Meet ensure that presenters can get the feedback they need and audience members can make themselves heard, leading to an all-around more engaging, productive, and enjoyable meeting experience."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:44+00:00",
+  "content_updated_at": "2026-11-16T11:11:44+00:00",
+  "path": "articles/google/2020/19d08a4da8d9eb4c2802",
+  "classification_input_hash": "6fe5028c9530ada950264c6e9168e7c38f9af3d41056e0ca11f0dc9695778033"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "d36b958fc748aca4d47c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Generalised Method for Empirical Game Theoretic Analysis",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1803.06376",
+  "canonical_url": "https://arxiv.org/pdf/1803.06376",
+  "final_url": "https://arxiv.org/pdf/1803.06376",
+  "aliases": [
+    "https://arxiv.org/pdf/1803.06376"
+  ],
+  "published_at": "2018-03-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/d36b958fc748aca4d47c",
+  "content_hash": "52449ed804a1f5366f4bdd9e0a117e9a7ce966a9ea2ede719d5337ab01034e4c",
+  "file_hash": "dcd67d4fd45877d0bf7249b2c4e8d015525af7255cf58f538a3d35ce59966ea8",
+  "file_path": "files/dcd67d4fd45877d0bf7249b2c4e8d015525af7255cf58f538a3d35ce59966ea8.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dcd67d4fd45877d0bf7249b2c4e8d015525af7255cf58f538a3d35ce59966ea8",
+      "content_hash": "52449ed804a1f5366f4bdd9e0a117e9a7ce966a9ea2ede719d5337ab01034e4c",
+      "path": "files/dcd67d4fd45877d0bf7249b2c4e8d015525af7255cf58f538a3d35ce59966ea8.pdf",
+      "archived_at": "2026-11-16T15:26:22+00:00"
+    }
+  ],
+  "word_count": 9110,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:22+00:00",
+  "last_checked_at": "2026-11-16T15:26:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/game-theory-insights-into-asymmetric-multi-agent-games"
+  ],
+  "content_updated_at": "2026-11-16T15:26:22+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:22+00:00"
+}

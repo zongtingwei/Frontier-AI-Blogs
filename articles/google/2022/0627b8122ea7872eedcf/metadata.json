@@ -1,0 +1,43 @@
+{
+  "id": "0627b8122ea7872eedcf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/making-open-source-software-safer-and-more-secure",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-01-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:14+00:00",
+  "title": "Making Open Source software safer and more secure",
+  "published_at": "2022-01-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-01-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/making-open-source-software-safer-and-more-secure",
+  "description": "We welcomed the opportunity to participate in the White House Open Source Software Security Summit today.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "67211f1ce369f351c9296e705940887ae775900e37f8df571ee540e3d0e2b0f1",
+  "word_count": 779,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/making-open-source-software-safer-and-more-secure",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2022/0627b8122ea7872eedcf",
+  "classification_input_hash": "ad99e43ab6e5a0156ffb6c93609ed9bd8d970decbf58fefee57fe8f4bc6bc6a4"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "eae572eedab44ee67a85",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/using-web-help-young-people-find-work",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-12-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:03+00:00",
+  "title": "Using the web to help young people find work",
+  "published_at": "2019-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-12-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/using-web-help-young-people-find-work",
+  "description": "Meet Allan van der Meulen, co-founder of Zlto, a web app tackling youth unemployment in Cape Town and creating real change in the community",
+  "author": {
+    "@type": "Person",
+    "name": "Paul Kinlan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ad7d3740bef72e0bdacccb70b2dca8835212e654a4eb86292ff0eee9ae2a6115",
+  "word_count": 360,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/using-web-help-young-people-find-work",
+  "last_checked_at": "2026-11-16T11:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users build a digital resume by uploading completed work assignments, showing both their impact on the project and the skills they gained while completing the task."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:10+00:00",
+  "content_updated_at": "2026-11-16T11:12:10+00:00",
+  "path": "articles/google/2019/eae572eedab44ee67a85",
+  "classification_input_hash": "bd2a4c5980ce7c064762a33d5e2d1490b02cda58f156e5943a5e01defa31080b"
+}

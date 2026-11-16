@@ -8,7 +8,8 @@
   "title": "Qwen3.6-27B: Flagship-Level Coding in a 27B Dense Model",
   "published_at": "2026-04-22",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-04-22",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:04+00:00",
   "content_updated_at": "2026-11-16T08:39:04+00:00",
   "path": "articles/qwen/2026/d15d82b7347c62a3623b",
-  "classification_input_hash": "a355cc5d1dadee1a924c8f53ba16aff0e1bbbe45c7e981f52b179f54a0baa48a"
+  "classification_input_hash": "a355cc5d1dadee1a924c8f53ba16aff0e1bbbe45c7e981f52b179f54a0baa48a",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.6-27b",
+  "source_language": "en-US"
 }

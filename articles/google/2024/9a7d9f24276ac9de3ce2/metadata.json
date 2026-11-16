@@ -1,0 +1,74 @@
+{
+  "id": "9a7d9f24276ac9de3ce2",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:18+00:00",
+  "title": "AlphaGeometry: An Olympiad-level AI system for geometry",
+  "published_at": "2024-01-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry",
+  "description": "Our AI system surpasses the state-of-the-art approach for geometry problems, advancing AI reasoning in mathematics",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Trieu Trinh"
+    },
+    {
+      "@type": "Person",
+      "name": "Thang Luong"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/alphageometry",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphageometry-an-olympiad-level-ai-system-for-geometry%20/AlphaGeometry%20solution.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/alphageometry",
+      "label": "AlphaGeometry code and model"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphageometry-an-olympiad-level-ai-system-for-geometry%20/AlphaGeometry%20solution.pdf",
+      "label": "See the full solution"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphageometry",
+      "label": "Access the AlphaGeometry Github"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7430b9e2a94d5dac77280b1fb8e84148357746238f0c0265f53a1dae813f64cc",
+  "word_count": 1417,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry",
+  "last_checked_at": "2026-11-16T11:03:25+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "AlphaGeometry is a neuro-symbolic system made up of a neural language model and a symbolic deduction engine, which work together to find proofs for complex geometry theorems."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:25+00:00",
+  "content_updated_at": "2026-11-16T11:03:25+00:00",
+  "path": "articles/google/2024/9a7d9f24276ac9de3ce2",
+  "classification_input_hash": "7fee3dce248735c89f29b18e6dc92d61463d7bf455bcfed7ac2ee74cb5a9373b"
+}

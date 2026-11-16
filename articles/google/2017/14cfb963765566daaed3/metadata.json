@@ -1,0 +1,43 @@
+{
+  "id": "14cfb963765566daaed3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/your-family-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-05-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:55+00:00",
+  "title": "Your family on Google",
+  "published_at": "2017-05-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-05-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/your-family-google",
+  "description": "We’re making it easier to share and stay connected with each other by giving you more to do with your family group on Google.",
+  "author": {
+    "@type": "Person",
+    "name": "Anita Yuen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5f0e6077bad961291827571ae19a4ddf6067a0f2b1ff2eaa35bf5dc321bf3608",
+  "word_count": 316,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/your-family-google",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2017/14cfb963765566daaed3",
+  "classification_input_hash": "a66c269aafce80ef080ee3a0ed2c8a7ad3be4a0c892e1016bad886dfaaa07708"
+}

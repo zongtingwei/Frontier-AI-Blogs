@@ -1,0 +1,69 @@
+{
+  "id": "806fe4540ea9b15b17cd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-ethics-of-advanced-ai-assistants",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:11+00:00",
+  "title": "The ethics of advanced AI assistants",
+  "published_at": "2024-04-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/the-ethics-of-advanced-ai-assistants",
+  "description": "Exploring the promise and risks of a future with more capable AI",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Iason Gabriel"
+    },
+    {
+      "@type": "Person",
+      "name": "Arianna Manzini"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2404.16244",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2404.16244",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.16244",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "21979250322793c2041ade1ed3f620ad281f74cedd0d5e4e4428c80dd96501da",
+  "word_count": 1186,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-ethics-of-advanced-ai-assistants",
+  "last_checked_at": "2026-11-16T11:04:18+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "AI assistants will likely have a significant level of autonomy for planning and performing sequences of tasks across a range of domains. Because of this, AI assistants present novel challenges around safety, alignment and misuse."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:18+00:00",
+  "content_updated_at": "2026-11-16T11:04:18+00:00",
+  "path": "articles/google/2024/806fe4540ea9b15b17cd",
+  "classification_input_hash": "5498b35411ba8ea61f07034ba1f334e71dd90df8598ae48f70190239f9b3f3ed"
+}

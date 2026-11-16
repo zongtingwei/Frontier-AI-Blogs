@@ -1,0 +1,47 @@
+{
+  "id": "58afdbee218e6f0069be",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/context-aware-access-monitor-mode.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Understand the impact of Context-Aware Access policies with Monitor Mode",
+  "published_at": "2023-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5425267058266374861",
+  "aliases": [],
+  "feed_published_at": "2023-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/context-aware-access-monitor-mode.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-17",
+  "content_hash": "9c065eebc4902546d0f02ccbb53a83c0961a3f9923554958d17ae86af619ca32",
+  "word_count": 222,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/context-aware-access-monitor-mode.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Monitor Mode helps admins fully understand the end user impact before deploying them in active mode, which can help avoid disruptions while helping admins make more informed decisions regarding their security strategies."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/58afdbee218e6f0069be",
+  "classification_input_hash": "84a948eaf843369bacf36551e24c62310373599571dc41eb8065ab73cb124520"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c2fe60dab35a3d0afa56",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/03/greater-mail-flow-transparency-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Greater mail flow transparency with email alerts",
+  "published_at": "2015-03-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2109163826897738011",
+  "aliases": [],
+  "feed_published_at": "2015-03-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/03/greater-mail-flow-transparency-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-03-10",
+  "content_hash": "cb1e5524d84463d574f76f8fc37b453b4087b20904cf279d7f1ee13d87e69c98",
+  "word_count": 178,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/03/greater-mail-flow-transparency-with.html",
+  "last_checked_at": "2026-11-16T11:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "adding greater transparency for Google Apps admins into any mail flow issues that arise with Email alerts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:27+00:00",
+  "content_updated_at": "2026-11-16T11:13:27+00:00",
+  "path": "articles/google/2015/c2fe60dab35a3d0afa56",
+  "classification_input_hash": "4a6e48b1225ca5e87ec973717bbd851c7652860eacd4c93c01ec6c342843598a"
+}

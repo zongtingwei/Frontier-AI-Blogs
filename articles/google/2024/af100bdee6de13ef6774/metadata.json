@@ -1,0 +1,51 @@
+{
+  "id": "af100bdee6de13ef6774",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Generative Ghosts: Anticipating Benefits and Risks of AI Afterlives",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2402.01662",
+  "canonical_url": "https://arxiv.org/pdf/2402.01662",
+  "final_url": "https://arxiv.org/pdf/2402.01662",
+  "aliases": [
+    "https://arxiv.org/pdf/2402.01662"
+  ],
+  "published_at": "2024-12-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/af100bdee6de13ef6774",
+  "content_hash": "d2a0cd3d4fc959a208c8f104ecb81f84c62f56fd7d714e34f25b1ba87d2a3a18",
+  "file_hash": "9a72eb7c0e2eeafd2ef22c87d7476d9aa16c5c4e4d2b605df92d4a80c6d51557",
+  "file_path": "files/9a72eb7c0e2eeafd2ef22c87d7476d9aa16c5c4e4d2b605df92d4a80c6d51557.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9a72eb7c0e2eeafd2ef22c87d7476d9aa16c5c4e4d2b605df92d4a80c6d51557",
+      "content_hash": "d2a0cd3d4fc959a208c8f104ecb81f84c62f56fd7d714e34f25b1ba87d2a3a18",
+      "path": "files/9a72eb7c0e2eeafd2ef22c87d7476d9aa16c5c4e4d2b605df92d4a80c6d51557.pdf",
+      "archived_at": "2026-11-16T15:33:37+00:00"
+    }
+  ],
+  "word_count": 14945,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:37+00:00",
+  "last_checked_at": "2026-11-16T15:33:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/sweetwater-film"
+  ],
+  "content_updated_at": "2026-11-16T15:33:37+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:37+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "7c81afa81614f7d1eee5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:42+00:00",
+  "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+  "published_at": "2026-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe",
+  "description": "Now you can get more intelligent speech-to-text transcription with Gemini 3.5 Transcribe.",
+  "author": {
+    "@type": "Person",
+    "name": "Diego Melendo Casado"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bb136674b42eaa087423cfdc8625f233ecfd3353f0c803739eebdbb3e790e29d",
+  "word_count": 1418,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe",
+  "last_checked_at": "2026-11-16T11:17:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "our most precise speech-to-text model yet, designed for intelligent voice interactions",
+    "productivity": "We've built 3.5 Transcribe to plug seamlessly into your developer workflows, whether you're building voice agents, real-time captioning tools, or post-call analytics pipelines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:52+00:00",
+  "content_updated_at": "2026-11-16T11:17:52+00:00",
+  "path": "articles/google/2026/7c81afa81614f7d1eee5",
+  "classification_input_hash": "18d5e85c0ec8d3cf3e854979687a6b4f0a38904f0a3586596697344caba6e13c"
+}

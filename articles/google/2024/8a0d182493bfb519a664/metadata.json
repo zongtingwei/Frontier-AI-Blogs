@@ -1,0 +1,47 @@
+{
+  "id": "8a0d182493bfb519a664",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/reply-in-google-chat-home.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Respond to conversations without leaving the home view in Google Chat",
+  "published_at": "2024-11-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2013101185951965734",
+  "aliases": [],
+  "feed_published_at": "2024-11-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/reply-in-google-chat-home.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-14",
+  "content_hash": "0fdef9cfc1016cd8351032a4cbe031ab32a3f9df9e1feb0a14fecacbe80b8ab7",
+  "word_count": 221,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/reply-in-google-chat-home.html",
+  "last_checked_at": "2026-11-16T11:10:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using the split pane, you can now respond directly to a space, group or direct message without ever navigating away from the home view in Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:00+00:00",
+  "content_updated_at": "2026-11-16T11:10:00+00:00",
+  "path": "articles/google/2024/8a0d182493bfb519a664",
+  "classification_input_hash": "5c6c95634976f5248003c0b8146e7bf363c03b04b54e8d11de11ea90e95fbbe1"
+}

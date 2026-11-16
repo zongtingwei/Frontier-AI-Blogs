@@ -1,0 +1,47 @@
+{
+  "id": "999575742201905c2310",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/quickly-scan-multiple-pages-in-google-Drive-on-Android.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Quickly scan multiple pages in Google Drive on Android",
+  "published_at": "2026-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2624290407978703602",
+  "aliases": [],
+  "feed_published_at": "2026-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/quickly-scan-multiple-pages-in-google-Drive-on-Android.html",
+  "language": "en",
+  "page_published_at": "2026-06-03",
+  "content_hash": "4bef1fa875b2cd54a95e0c529499d51d447aec2e7a8512e4a77702c35b98ff94",
+  "word_count": 180,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/quickly-scan-multiple-pages-in-google-Drive-on-Android.html",
+  "last_checked_at": "2026-11-16T11:05:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Flip through the pages of a book or lay your receipts out on a table and our Document Scanner will identify, separate, and capture each page within the camera view."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:00+00:00",
+  "content_updated_at": "2026-11-16T11:05:00+00:00",
+  "path": "articles/google/2026/999575742201905c2310",
+  "classification_input_hash": "acf568addfcfafec93a929c986816642602affd6f8cd19eb2d49af5440a8f456"
+}

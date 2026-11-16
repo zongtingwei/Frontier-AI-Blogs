@@ -1,0 +1,112 @@
+{
+  "id": "99132b2fdd304df766bf",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/evaluating-multimodal-interactive-agents",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:18+00:00",
+  "title": "Evaluating Multimodal Interactive Agents",
+  "published_at": "2022-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/evaluating-multimodal-interactive-agents",
+  "description": "In this paper, we assess the merits of these existing evaluation metrics and present a novel approach to evaluation called the Standardised Test Suite (STS). The STS uses behavioural scenarios mined …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Josh Abramson"
+    },
+    {
+      "@type": "Person",
+      "name": "Arun Ahuja"
+    },
+    {
+      "@type": "Person",
+      "name": "Federico Carnevale"
+    },
+    {
+      "@type": "Person",
+      "name": "Petko Georgiev"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Goldin"
+    },
+    {
+      "@type": "Person",
+      "name": "Jessica Landon"
+    },
+    {
+      "@type": "Person",
+      "name": "Timothy Lillicrap"
+    },
+    {
+      "@type": "Person",
+      "name": "Alistair Muldal"
+    },
+    {
+      "@type": "Person",
+      "name": "Adam Santoro"
+    },
+    {
+      "@type": "Person",
+      "name": "Tamara von Glehn"
+    },
+    {
+      "@type": "Person",
+      "name": "Gregory Wayne"
+    },
+    {
+      "@type": "Person",
+      "name": "Nathaniel Wong"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Blake Richards"
+    },
+    {
+      "@type": "Person",
+      "name": "Alden Hung"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c08e3cb74565972f85f2afc16682db5317e7e1949997d20077bd0a9c6dbdaf1b",
+  "word_count": 596,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/evaluating-multimodal-interactive-agents",
+  "last_checked_at": "2026-11-16T11:03:25+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we developed a method, called the Standardised Test Suite (STS), for evaluating agents in temporally extended, multi-modal interactions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:25+00:00",
+  "content_updated_at": "2026-11-16T11:03:25+00:00",
+  "path": "articles/google/2022/99132b2fdd304df766bf",
+  "classification_input_hash": "67b07bd97ce0a918b18da3d4c186a9f26e0db9fdbd1f023d77c6e419d2c7afd0"
+}

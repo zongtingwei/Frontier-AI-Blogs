@@ -1,0 +1,44 @@
+{
+  "id": "20e19b1ece779febd6b3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/release-notes-podcast-long-context",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:08+00:00",
+  "title": "Listen to a podcast deep dive on long context in Gemini models.",
+  "published_at": "2025-05-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/release-notes-podcast-long-context",
+  "description": "The latest episode of the Google AI: Release Notes podcast focuses on long context in Gemini — meaning how much information our AI models can process as input at once — …",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5afcc28b12d36edb4a182ff7f7186ff9e72572d4903f88e38363d592b4e4c30b",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/release-notes-podcast-long-context",
+  "last_checked_at": "2026-11-16T11:19:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The latest episode of the Google AI: Release Notes podcast focuses on long context in Gemini"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:19+00:00",
+  "content_updated_at": "2026-11-16T11:19:19+00:00",
+  "path": "articles/google/2025/20e19b1ece779febd6b3",
+  "classification_input_hash": "3711e4e21dd523c77cb2b87892802d8226b899e67f04f4bf8c74d5016449033d"
+}

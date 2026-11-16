@@ -1,0 +1,47 @@
+{
+  "id": "686b351f206a7f813319",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/company-announcements/gemini-ad-new-home",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:50+00:00",
+  "title": "Watch our new Gemini ad ahead of football’s biggest weekend",
+  "published_at": "2026-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-05",
+  "canonical_url": "https://blog.google/company-news/inside-google/company-announcements/gemini-ad-new-home",
+  "description": "Learn more about Google’s new ad that will run during football’s Big Game on February 8.",
+  "author": {
+    "@type": "Person",
+    "name": "Marvin Chow"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "670609405b7791d11473d020c324d9d433a0142c5bb3e2176a8b2bf826999049",
+  "word_count": 355,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/company-announcements/gemini-ad-new-home",
+  "last_checked_at": "2026-11-16T11:35:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "with Nano Banana Pro’s upgraded image editing, you can ask Gemini to adjust parts of an image while preserving the rest"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:10+00:00",
+  "content_updated_at": "2026-11-16T11:35:10+00:00",
+  "path": "articles/google/2026/686b351f206a7f813319",
+  "classification_input_hash": "118bdf01ae0779592a4472a363d820aedb00dd679fc5eb446a23507bc6ca16fa"
+}

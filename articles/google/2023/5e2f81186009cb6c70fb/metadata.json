@@ -1,0 +1,47 @@
+{
+  "id": "5e2f81186009cb6c70fb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/checks-googles-ai-powered-privacy-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:23+00:00",
+  "title": "Checks, Google’s AI-powered privacy platform",
+  "published_at": "2023-05-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/checks-googles-ai-powered-privacy-platform",
+  "description": "Checks takes the complexity out of compliance, using AI to help companies quickly discover, communicate and fix issues.",
+  "author": {
+    "@type": "Person",
+    "name": "Fergus Hurley"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "da9413c35d51525d20811f4030830d6dc53f716cc50596f9952d431663902690",
+  "word_count": 519,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/checks-googles-ai-powered-privacy-platform",
+  "last_checked_at": "2026-11-16T11:08:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Checks not only provides insights on public versions of mobile apps, but it can also be integrated into a developer’s workflow to provide information before an app is launched."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:30+00:00",
+  "content_updated_at": "2026-11-16T11:08:30+00:00",
+  "path": "articles/google/2023/5e2f81186009cb6c70fb",
+  "classification_input_hash": "cb811d580694ad5807fcd3bc630f0e8e213efc304df9cec251e2953dcc88eabf"
+}

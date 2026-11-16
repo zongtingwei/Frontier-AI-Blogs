@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T07:13:05+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "How to use Gemini to update your resume",
   "published_at": "2026-10-29",
   "feed_published_at": "2026-10-29",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:29+00:00",
+  "last_attempt_at": "2026-11-16T11:13:55+00:00",
   "modified_at": "2026-10-29",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini",
   "description": "Turn raw notes into high-impact, ATS-friendly resume bullets using Gemini. Follow these four steps to polish your professional profile. Get the details.",
@@ -29,7 +30,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini",
-  "last_checked_at": "2026-11-16T07:13:31+00:00",
+  "last_checked_at": "2026-11-16T11:13:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +44,7 @@
   "first_archived_at": "2026-11-16T07:13:31+00:00",
   "content_updated_at": "2026-11-16T07:13:31+00:00",
   "path": "articles/google/2026/e8b654ca9543c3054765",
-  "classification_input_hash": "1978357616cddb61c07fe08db01554a19827a51b81c6f52349cd27439f5ccdff"
+  "classification_input_hash": "1978357616cddb61c07fe08db01554a19827a51b81c6f52349cd27439f5ccdff",
+  "aliases": [],
+  "sitemap_lastmod": "2026-10-29"
 }

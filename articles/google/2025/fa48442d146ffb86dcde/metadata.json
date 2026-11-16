@@ -1,0 +1,47 @@
+{
+  "id": "fa48442d146ffb86dcde",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/enable-take-notes-for-me-in-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Enable 'take notes for me' in Calendar, ahead of your meeting",
+  "published_at": "2025-10-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5038078665851457646",
+  "aliases": [],
+  "feed_published_at": "2025-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/enable-take-notes-for-me-in-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-01",
+  "content_hash": "e89cb8d5f96d5b1928cfbcecd9cc9110e3fb2804a34c15a522e0a903451f5962",
+  "word_count": 340,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/enable-take-notes-for-me-in-calendar.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Event organizers can now enable Take notes for me when scheduling the event or preparing their meeting in Calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/fa48442d146ffb86dcde",
+  "classification_input_hash": "ac9e8e289b9fca994456de915fbdfeb4ecd91eef394a9eeb7f562d64cf46719e"
+}

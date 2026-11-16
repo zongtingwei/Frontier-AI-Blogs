@@ -8,7 +8,8 @@
   "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
   "published_at": "2026-08-03",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-08-03",
   "date_source": "official_feed",
@@ -42,5 +43,8 @@
   "first_archived_at": "2026-11-16T07:13:36+00:00",
   "content_updated_at": "2026-11-16T07:13:36+00:00",
   "path": "articles/qwen/2026/29578a85932db50f83bd",
-  "classification_input_hash": "4d551188c463f3eb613fec3d9b6c47f3977021baaa06951e5f971c5874cb60c8"
+  "classification_input_hash": "4d551188c463f3eb613fec3d9b6c47f3977021baaa06951e5f971c5874cb60c8",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.8",
+  "source_language": "en-US"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "9fb96439fe2b162ba7ef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/lets-build-new-work-inbox-together",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:19+00:00",
+  "title": "Let’s build a new work Inbox together",
+  "published_at": "2015-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/lets-build-new-work-inbox-together",
+  "description": "We created Inbox by Gmail, to help you focus on the things that matter to you. Today, we're excited to collaborate with you to bring Inbox to work.",
+  "author": {
+    "@type": "Person",
+    "name": "Alex Gawley"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "263e6d08b1a044e871f42c192feecd8a026f183263680ed630d47b91d3e4f46b",
+  "word_count": 528,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/lets-build-new-work-inbox-together",
+  "last_checked_at": "2026-11-16T11:21:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Inbox wasn’t created to reinvent email, Inbox was created to help you reinvent the way you get things done."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:30+00:00",
+  "content_updated_at": "2026-11-16T11:21:30+00:00",
+  "path": "articles/google/2015/9fb96439fe2b162ba7ef",
+  "classification_input_hash": "fe6c169459a975611594ef5423269f8ea1fb043c4be00b2695a8502dc8cd6d31"
+}

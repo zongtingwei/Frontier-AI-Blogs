@@ -1,0 +1,47 @@
+{
+  "id": "f616f81eda1127ceedc7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/event-color-labels-accessible-make-changes-events.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Calendar event color labels now also accessible to users with “Make changes to events” permission",
+  "published_at": "2026-01-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2817784574777663983",
+  "aliases": [],
+  "feed_published_at": "2026-01-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/event-color-labels-accessible-make-changes-events.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-28",
+  "content_hash": "fc128170393ebb5433c45d2312ce1be847c85976c0c0bce7d8acc3179479f4ac",
+  "word_count": 188,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/event-color-labels-accessible-make-changes-events.html",
+  "last_checked_at": "2026-11-16T11:06:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Calendar offers event color labels for events on your primary calendar, which help users to visually organize their meetings and categorize them with Time Insights."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:33+00:00",
+  "content_updated_at": "2026-11-16T11:06:33+00:00",
+  "path": "articles/google/2026/f616f81eda1127ceedc7",
+  "classification_input_hash": "d49f78be149d16f01693b8cfcf929d35bf70dda22b0c0df96100ab5ab00900fc"
+}

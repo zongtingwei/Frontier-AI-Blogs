@@ -1,0 +1,47 @@
+{
+  "id": "868bf5422c88ce3ea865",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/11/google-meet-attendance-reports-live-stream-enhance.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Improving Google Meet attendance reports and making them available to more customers",
+  "published_at": "2020-11-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7781777963524886888",
+  "aliases": [],
+  "feed_published_at": "2020-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/11/google-meet-attendance-reports-live-stream-enhance.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-11-24",
+  "content_hash": "d0a931c39c5cfe175e3cfdcce02355a00b14d395a0d0151aab7a096e3ab24173",
+  "word_count": 567,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/11/google-meet-attendance-reports-live-stream-enhance.html",
+  "last_checked_at": "2026-11-16T11:11:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Attendance reports will now include data on live streaming viewers in a separate tab."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:42+00:00",
+  "content_updated_at": "2026-11-16T11:11:42+00:00",
+  "path": "articles/google/2020/868bf5422c88ce3ea865",
+  "classification_input_hash": "b0614b7589d15f134d60bc24e415d963716959c6876f23d6439cafff61022c46"
+}

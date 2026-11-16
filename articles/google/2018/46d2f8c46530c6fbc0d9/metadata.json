@@ -1,0 +1,47 @@
+{
+  "id": "46d2f8c46530c6fbc0d9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/01/jamboard-now-core-g-suite-service.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Jamboard now a core G Suite service",
+  "published_at": "2018-01-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-776581769387116379",
+  "aliases": [],
+  "feed_published_at": "2018-01-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/01/jamboard-now-core-g-suite-service.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-01-24",
+  "content_hash": "9cc6b482df31d5caa07a45c2b517e9a0d4d70b887d01f0c0f809fb623a37e27f",
+  "word_count": 292,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/01/jamboard-now-core-g-suite-service.html",
+  "last_checked_at": "2026-11-16T11:12:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Jamboard combines the same collaborative benefits of real-time co-editing as other G Suite applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:49+00:00",
+  "content_updated_at": "2026-11-16T11:12:49+00:00",
+  "path": "articles/google/2018/46d2f8c46530c6fbc0d9",
+  "classification_input_hash": "2fa94a21ed0fef9ae8584377a2c27c0b1010d3ae22a26f5806296fe7b1691e46"
+}

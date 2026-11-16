@@ -1,0 +1,47 @@
+{
+  "id": "fb87a661c417e2b0d3e5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/map-and-sync-system-attributes-from-external-directory-into-google-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Map and sync system attributes of users from External Directory into Google Workspace",
+  "published_at": "2023-10-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7860422938810093121",
+  "aliases": [],
+  "feed_published_at": "2023-10-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/map-and-sync-system-attributes-from-external-directory-into-google-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-19",
+  "content_hash": "902d76f0d999c0d8a444f36948b6193057db43904ee95c6bd057f9e3494707ba",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/map-and-sync-system-attributes-from-external-directory-into-google-workspace.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Directory Sync, admins can map all the system or default user attributes, including custom attributes, from Microsoft Active Directory or Microsoft Azure Active Directory to Google Directory user attributes and synchronize them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/fb87a661c417e2b0d3e5",
+  "classification_input_hash": "ec266da4b614988e65c941137b6d06f5a54618ca8dde9f13c30726dfc89eb61f"
+}

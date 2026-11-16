@@ -1,0 +1,43 @@
+{
+  "id": "d137aff265c0f9363bc9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products/marketingplatform/360/gemini-advantage-google-newfront",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:49+00:00",
+  "title": "This March 23, we’ll be introducing the Gemini advantage in Google Marketing Platform.",
+  "published_at": "2026-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-26",
+  "canonical_url": "https://blog.google/products/marketingplatform/360/gemini-advantage-google-newfront",
+  "description": "A look ahead at Google Newfront 2026, and how Gemini models bring more value for programmatic advertisers and biddable tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Bill Reardon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0d15f6fa1e4dea7469e4880ec4e38aeef94def9de0eeddd20ff4564d224519f2",
+  "word_count": 168,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products/marketingplatform/360/gemini-advantage-google-newfront",
+  "last_checked_at": "2026-11-16T11:35:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:00+00:00",
+  "content_updated_at": "2026-11-16T11:35:00+00:00",
+  "path": "articles/google/2026/d137aff265c0f9363bc9",
+  "classification_input_hash": "988339cda2983370c0ee4e2a2b713c9d81ce4be6706d2d231490227ca7a2e0d9"
+}

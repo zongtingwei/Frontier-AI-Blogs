@@ -1,0 +1,56 @@
+{
+  "id": "0b795dacf6dfed77d26a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/sharing-our-insights-from-designing-with-clinicians",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:35+00:00",
+  "title": "Sharing our insights from designing with clinicians",
+  "published_at": "2017-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/sharing-our-insights-from-designing-with-clinicians",
+  "description": "In our design studio, we have Indi Young’s mantra on the wall as a reminder to “fall in love with the problem, not the solution”. Nowhere is this more true than in health, where there are so many rea…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "33ec8fa52ed61ed49177bbd0f371ddc09200901fe5ef6753e2abf3ec5e9db9bc",
+  "word_count": 1272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/sharing-our-insights-from-designing-with-clinicians",
+  "last_checked_at": "2026-11-16T11:04:43+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "We supported their need to triage alerts by giving clinicians the one-click ability within the app to “recommend a response”, “dismiss a response” or indicate that a patient had been attended to",
+    "life-sciences": "we wanted to share some of the design lessons from building Streams, a secure clinical mobile app that gives the right information to the right clinician at the right time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:43+00:00",
+  "content_updated_at": "2026-11-16T11:04:43+00:00",
+  "path": "articles/google/2017/0b795dacf6dfed77d26a",
+  "classification_input_hash": "0a5258267ebcd566e5efef7d4a830d2aff6d739b1b9db5b41a70d16acd962676"
+}

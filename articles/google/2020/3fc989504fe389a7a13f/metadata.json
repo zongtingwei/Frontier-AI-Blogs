@@ -1,0 +1,47 @@
+{
+  "id": "3fc989504fe389a7a13f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/prepare-medical-visits",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-12-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:40+00:00",
+  "title": "Prepare for medical visits with help from Google and AHRQ",
+  "published_at": "2020-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-12-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/prepare-medical-visits",
+  "description": "We’re piloting a new tool that helps people prepare for visits by surfacing common questions they may have about their care.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Greenwood"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b46666e8e49e54d24b3429a29a81d5a28ba48f49b1c52c14c2892d03066f8bb5",
+  "word_count": 512,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/prepare-medical-visits",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The visit plan also includes a reminder of things patients should bring to the visit, like a list of current medications, recent lab results, and their insurance card."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/3fc989504fe389a7a13f",
+  "classification_input_hash": "10abe95fad8ef2fc2a03fd32603ab98c4bac618c69ce4eb308b2dc4db27c0f6a"
+}

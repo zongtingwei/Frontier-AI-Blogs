@@ -1,0 +1,43 @@
+{
+  "id": "206772d69347898f5e7a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-expands-education-grants-program-30-additional-countries",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-04-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:13+00:00",
+  "title": "Google Cloud expands Education Grants Program to 30 additional countries",
+  "published_at": "2017-04-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-04-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-expands-education-grants-program-30-additional-countries",
+  "description": "We're excited to extend the Google Cloud Platform Education Grants program to 30 new countries across continental Europe, the UK, Israel, Switzerland, and Canada.",
+  "author": {
+    "@type": "Person",
+    "name": "Elizabeth Sproat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bb92be5c680d13706c82b53bb297728feac71344c531814d324dd9eaf6369692",
+  "word_count": 401,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-expands-education-grants-program-30-additional-countries",
+  "last_checked_at": "2026-11-16T11:21:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:23+00:00",
+  "content_updated_at": "2026-11-16T11:21:23+00:00",
+  "path": "articles/google/2017/206772d69347898f5e7a",
+  "classification_input_hash": "a92035dc77b357fdd48ba017084c3e183f4214c3c6f4f69431bee7831a7054de"
+}

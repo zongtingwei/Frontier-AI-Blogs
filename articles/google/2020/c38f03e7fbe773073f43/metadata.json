@@ -1,0 +1,43 @@
+{
+  "id": "c38f03e7fbe773073f43",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/partnerships-advanced-weather-climate-prediction",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:18+00:00",
+  "title": "Partnerships for advanced weather and climate prediction",
+  "published_at": "2020-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/partnerships-advanced-weather-climate-prediction",
+  "description": "Our work with National Oceanic and Atmospheric Administration and other organizations to understand and predict the weather.",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Hickey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "68cde9181280540f2ecd94770718eb63a3d3bc6af8985b29a352e1cd1d693d64",
+  "word_count": 448,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/partnerships-advanced-weather-climate-prediction",
+  "last_checked_at": "2026-11-16T11:07:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:25+00:00",
+  "content_updated_at": "2026-11-16T11:07:25+00:00",
+  "path": "articles/google/2020/c38f03e7fbe773073f43",
+  "classification_input_hash": "7c252c50a71e8de791451a7572014e133f065f04267f9dbb9ffb9ca9c2e30144"
+}

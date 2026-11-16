@@ -1,0 +1,47 @@
+{
+  "id": "862c6f81557e3485c143",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-budget-planning-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:32+00:00",
+  "title": "10 ways to plan your 2026 budget with Gemini",
+  "published_at": "2026-02-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-budget-planning-tips",
+  "description": "Learn how to use simple Gemini prompts to create a 2026 budget, find hidden savings and organize your spending.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Darling"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "baa710aca2f595c217ce069f3b892115025269ab61db92ad5e85172e96e919ab",
+  "word_count": 722,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-budget-planning-tips",
+  "last_checked_at": "2026-11-16T11:06:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Analyze the transaction descriptions in column A. In column B, categorize each one into: Food, Transportation, Rent, Entertainment or Miscellaneous."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:35+00:00",
+  "content_updated_at": "2026-11-16T11:06:35+00:00",
+  "path": "articles/google/2026/862c6f81557e3485c143",
+  "classification_input_hash": "35e3f3b1b3da5e32df4534f441f5470781fd433074dc2333e5730240ece8762a"
+}

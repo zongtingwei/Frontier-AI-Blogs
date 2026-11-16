@@ -1,0 +1,63 @@
+{
+  "id": "4b66440b82d48a22d0e1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/translategemma",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:36+00:00",
+  "title": "TranslateGemma: A new suite of open translation models",
+  "published_at": "2026-01-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/translategemma",
+  "description": "TranslateGemma is a new family of open translation models built on Gemma 3.",
+  "author": {
+    "@type": "Person",
+    "name": "David Vilar"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2601.09012",
+    "https://huggingface.co/collections/google/translategemma"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2601.09012",
+      "label": "technical report"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2601.09012",
+      "label": "Read the technical report"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/translategemma",
+      "label": "Download on Hugging Face"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ca0179544f9436f3006e3863297468135785fa19c75658f5a7cdf551ad6699fe",
+  "word_count": 660,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/translategemma",
+  "last_checked_at": "2026-11-16T11:06:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We used an ensemble of reward models, including advanced metrics like MetricX-QE and AutoMQM, to guide the models towards producing more contextually accurate and natural-sounding translations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:43+00:00",
+  "content_updated_at": "2026-11-16T11:06:43+00:00",
+  "path": "articles/google/2026/4b66440b82d48a22d0e1",
+  "classification_input_hash": "4bd2803ed1d2a041d16c085ef0cb0121b92bdb6621d53d30e1ef3553ba5f45aa"
+}

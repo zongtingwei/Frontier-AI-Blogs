@@ -1,0 +1,54 @@
+{
+  "id": "91b50be57d971aaa3146",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-gemma-developer-updates-may-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:49+00:00",
+  "title": "Gemini 1.5 Pro updates, 1.5 Flash debut and 2 new Gemma models",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-gemma-developer-updates-may-2024",
+  "description": "Today we’re updating Gemini 1.5 Pro, introducing 1.5 Flash, rolling out new Gemini API features and adding two new Gemma models.",
+  "author": {
+    "@type": "Person",
+    "name": "Mat Velloso"
+  },
+  "resources": [
+    "https://github.com/google-gemini/cookbook"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/cookbook",
+      "label": "Gemini API Cookbook"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "f1f94b2b11b22e01af8ac6fb4c15deceb725fd905874591902cb5c9a803c8165",
+  "word_count": 698,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-gemma-developer-updates-may-2024",
+  "last_checked_at": "2026-11-16T11:07:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Both 1.5 Pro and 1.5 Flash come with our 1 million token context window and allow you to interleave text, images, audio and video as inputs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:57+00:00",
+  "content_updated_at": "2026-11-16T11:07:57+00:00",
+  "path": "articles/google/2024/91b50be57d971aaa3146",
+  "classification_input_hash": "3181f1bd38657d27f33a25a1e04a31ffad9682392f3605cb07e07caed8c2dbee"
+}

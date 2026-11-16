@@ -1,0 +1,47 @@
+{
+  "id": "313a510e8d714c0af45f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/01/network-performance-troubleshoot-issues-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New tools to troubleshoot network and performance issues in Google Meet",
+  "published_at": "2021-01-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3789641095184084583",
+  "aliases": [],
+  "feed_published_at": "2021-01-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/01/network-performance-troubleshoot-issues-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-01-12",
+  "content_hash": "14e6fe1b3da813a0c67db0aa42376983f2a0cdc2d8d058d263c8181523a35b05",
+  "word_count": 339,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/01/network-performance-troubleshoot-issues-google-meet.html",
+  "last_checked_at": "2026-11-16T11:11:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ve added tools in Google Meet that make it easier for end users to understand how their local desktop and network environments affect meeting quality."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:37+00:00",
+  "content_updated_at": "2026-11-16T11:11:37+00:00",
+  "path": "articles/google/2021/313a510e8d714c0af45f",
+  "classification_input_hash": "2fefe71d5d21ddff22a0bc0aab44ca06156ecdb7fb96b0058f61dd556d659fee"
+}

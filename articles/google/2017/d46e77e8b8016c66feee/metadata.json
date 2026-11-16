@@ -1,0 +1,44 @@
+{
+  "id": "d46e77e8b8016c66feee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-cloud-transforming-european-business",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-05-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:10+00:00",
+  "title": "How Google Cloud is transforming European business",
+  "published_at": "2017-05-03",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-cloud-transforming-european-business",
+  "description": "As Google Cloud Next London kicks off, we’re sharing a few stories from companies that are using Google Cloud to serve their customers.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8c3aa844107175cca32dd43e1451fd02a090686c99e51468cd3dd63f4cda82d8",
+  "word_count": 1103,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-cloud-transforming-european-business",
+  "last_checked_at": "2026-11-16T11:21:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The bank has identified several use cases for which managed data services and machine learning in the cloud can advance its business."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:21+00:00",
+  "content_updated_at": "2026-11-16T11:21:21+00:00",
+  "path": "articles/google/2017/d46e77e8b8016c66feee",
+  "classification_input_hash": "2cc628062c20f1b08275b79979af460093fe962afe6279ebc49b51044ba082bf"
+}

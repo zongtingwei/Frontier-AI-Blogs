@@ -1,0 +1,47 @@
+{
+  "id": "5b79130e6c941094b136",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/new-google-meet-mobile-ui.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "New look and feel for Google Meet mobile apps",
+  "published_at": "2020-09-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1306978516138074990",
+  "aliases": [],
+  "feed_published_at": "2020-09-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/new-google-meet-mobile-ui.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-11",
+  "content_hash": "544bb10e0f016c3486f2492f7b3d1c5f561162807ef4bdede2fb020c5c7ce29e",
+  "word_count": 222,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/new-google-meet-mobile-ui.html",
+  "last_checked_at": "2026-11-16T11:11:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Schedule a new meeting in Google Calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:46+00:00",
+  "content_updated_at": "2026-11-16T11:11:46+00:00",
+  "path": "articles/google/2020/5b79130e6c941094b136",
+  "classification_input_hash": "b0bdd7d80b275f391730001f3e06fb71d1ccd86dbfb2c4773c151c00d867e6bd"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2e18094a23f2aea16313",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-17-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Workspace Weekly Recap - July 17, 2026",
+  "published_at": "2026-07-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3744231069276432747",
+  "aliases": [],
+  "feed_published_at": "2026-07-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:03:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-17-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-17",
+  "content_hash": "ed6cbeeabd7d707b34cd592956bb1296e833876dd612b06c50e141fda14c46bf",
+  "word_count": 557,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-17-2026.html",
+  "last_checked_at": "2026-11-16T11:03:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Additionally, Omni’s world understanding unlocks simple video edits so you can ask Omni to tweak the video you have to get the video you need.",
+    "productivity": "Users can now edit and revise their email drafts in Gmail via the prompt bar, using custom refine instructions in Help me write."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:01+00:00",
+  "content_updated_at": "2026-11-16T11:03:01+00:00",
+  "path": "articles/google/2026/2e18094a23f2aea16313",
+  "classification_input_hash": "f6e1b67bf1fdc8c98d93cd86463254ffb948ffc4c7d93707424306fd11c22a51"
+}

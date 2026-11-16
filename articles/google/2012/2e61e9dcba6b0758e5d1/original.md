@@ -1,0 +1,5 @@
+# New E-Discovery product: Google Apps Vault
+
+Source: https://workspaceupdates.googleblog.com/2012/03/new-e-discovery-product-google-apps.html
+
+Google Apps Vault is a new E-Discovery product which allows you to proactively archive, retain, and preserve user email and on the record chats. It is available to Google Apps for Business customers for $5 per user per month. <br /><br /><b>Editions included:</b> <br />Google Apps for Business<br /><br /><b>Languages included:</b> <br />All languages supported<br /><br /><b>For more information:</b> <br /><a href="http://googleenterprise.blogspot.com/2012/03/google-apps-vault-brings-information.html ">http://googleenterprise.blogspot.com/2012/03/google-apps-vault-brings-information.html<br /></a><br /><a href="http://whatsnew.googleapps.com"><b>whatsnew.googleapps.com</b></a> <br /><a href="http://feedburner.google.com/fb/a/mailverify?uri=GoogleAppsUpdates&amp;loc=en_US"><b>Get these product update alerts by email</b></a> <br /><a href="http://fusion.google.com/add?source=atgs&feedurl=http%3A//feeds.feedburner.com/GoogleAppsUpdates"><b>Subscribe to the RSS feed of these updates</b></a>

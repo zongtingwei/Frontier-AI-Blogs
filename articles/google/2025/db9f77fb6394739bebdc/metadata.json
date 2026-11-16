@@ -1,0 +1,49 @@
+{
+  "id": "db9f77fb6394739bebdc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-photo-to-video-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:00+00:00",
+  "title": "3 ways to use photo-to-video in Gemini",
+  "published_at": "2025-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-photo-to-video-tips",
+  "description": "Here’s how I’ve been using Gemini’s photo-to-video tool as a multimedia storyteller, plus some tips for making your own videos.",
+  "author": {
+    "@type": "Person",
+    "name": "Tatiana Gonzalez"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4b790d02d561e8ec67931ed0611b0f2490e9402fed0daf1d575c3fa3eb3e1c34",
+  "word_count": 779,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-photo-to-video-tips",
+  "last_checked_at": "2026-11-16T11:07:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Your image will be the first frame of the video. The closer and clearer your subject, the easier it is for the model to progress the scene and create a high-quality result.",
+    "productivity": "Realistic renderings from Gemini can better visualize my concept for others, making my pitches more effective."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:07+00:00",
+  "content_updated_at": "2026-11-16T11:07:07+00:00",
+  "path": "articles/google/2025/db9f77fb6394739bebdc",
+  "classification_input_hash": "2e0d0e53968198f4df1db8b0c7cdc39ca7412e768c41f7fa445c3a1a2abc15ea"
+}

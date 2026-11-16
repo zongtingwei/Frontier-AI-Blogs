@@ -1,0 +1,47 @@
+{
+  "id": "121e4db548b8e6762dba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/5-new-workspace-smart-canvas-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-02-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:32+00:00",
+  "title": "Don't...actually do @ me: 5 new Google Workspace features",
+  "published_at": "2022-02-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-02-24",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/5-new-workspace-smart-canvas-features",
+  "description": "Google Workspace is getting even smarter, thanks to smart canvas.",
+  "author": {
+    "@type": "Person",
+    "name": "Vishnu Sivaji"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dafcc5d9e9056c97e035d9465fdf86b695c9daf6e85b0ee3f862ca0743f919f5",
+  "word_count": 756,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/5-new-workspace-smart-canvas-features",
+  "last_checked_at": "2026-11-16T11:35:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Auto-generated summaries in Google Docs give you a quick overview of the main points in a document"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:42+00:00",
+  "content_updated_at": "2026-11-16T11:35:42+00:00",
+  "path": "articles/google/2022/121e4db548b8e6762dba",
+  "classification_input_hash": "eb782cef3f35b4fead53b2ba727668c02ee59719f6823925349fa83c2bdc3424"
+}

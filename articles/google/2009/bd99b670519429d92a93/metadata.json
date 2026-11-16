@@ -1,0 +1,47 @@
+{
+  "id": "bd99b670519429d92a93",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/08/speed-selection-in-google-video.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Speed selection in Google Video",
+  "published_at": "2009-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3852774303786607823",
+  "aliases": [],
+  "feed_published_at": "2009-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/08/speed-selection-in-google-video.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-08-25",
+  "content_hash": "3d3136d5cf07020348ed74c2b3f5a5f91bbd744001b07ad1bd6a94a5ec9187ae",
+  "word_count": 70,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/08/speed-selection-in-google-video.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now select which speed to play a video in Google Video."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/bd99b670519429d92a93",
+  "classification_input_hash": "583f9e2730df63f5fb4bf3b6813c267268737b05123eb33831843269e3c1cb70"
+}

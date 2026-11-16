@@ -1,0 +1,76 @@
+{
+  "id": "c186b718457bdb3d0684",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/learning-to-segment-actions-from-observation-and-narration",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:15+00:00",
+  "title": "Learning to Segment Actions from Observation and Narration",
+  "published_at": "2020-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-11",
+  "canonical_url": "https://deepmind.google/blog/learning-to-segment-actions-from-observation-and-narration",
+  "description": "We apply a generative segmental model of task structure, guided by narration, to action segmentation in video. We focus on unsupervised and weakly-supervised settings where no action labels are known…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Daniel Fried"
+    },
+    {
+      "@type": "Person",
+      "name": "Jean-Baptiste Alayrac"
+    },
+    {
+      "@type": "Person",
+      "name": "Phil Blunsom"
+    },
+    {
+      "@type": "Person",
+      "name": "Chris Dyer"
+    },
+    {
+      "@type": "Person",
+      "name": "Stephen Clark"
+    },
+    {
+      "@type": "Person",
+      "name": "Aida Nematzadeh"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5552155ce8a12c8139536880dacedf2bf148b832504eb240e00ac1095a6adfdc",
+  "word_count": 422,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/learning-to-segment-actions-from-observation-and-narration",
+  "last_checked_at": "2026-11-16T11:06:17+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We develop a flexible unsupervised model for action segmentation that can be trained without action labels, and can optionally use this weak supervision from the task regularities and language descriptions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:17+00:00",
+  "content_updated_at": "2026-11-16T11:06:17+00:00",
+  "path": "articles/google/2020/c186b718457bdb3d0684",
+  "classification_input_hash": "37afb238986fbb0fbcd494d12831226f62cf40e42aa3a1953598f4f4d5c670fd"
+}

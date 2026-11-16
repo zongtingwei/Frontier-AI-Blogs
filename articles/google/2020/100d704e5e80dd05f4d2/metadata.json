@@ -1,0 +1,47 @@
+{
+  "id": "100d704e5e80dd05f4d2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/03/image-positioning-improvements-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Fix images to a certain location on a page in Google Docs",
+  "published_at": "2020-03-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1415075559441531998",
+  "aliases": [],
+  "feed_published_at": "2020-03-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/03/image-positioning-improvements-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-03-09",
+  "content_hash": "fa81f075fddb52f3f3a38ab0fc091cb9f42ba0db942073c93758e0475deeb958",
+  "word_count": 190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/03/image-positioning-improvements-docs.html",
+  "last_checked_at": "2026-11-16T11:11:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In Google Docs, you can now position an image in a fixed place, ensuring it stays in a certain spot on the page"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:58+00:00",
+  "content_updated_at": "2026-11-16T11:11:58+00:00",
+  "path": "articles/google/2020/100d704e5e80dd05f4d2",
+  "classification_input_hash": "d0aeccbf9fc173d9e8c4c4c4a2dc6f632a26a8b565e1d544b7cf4f1e48ace722"
+}

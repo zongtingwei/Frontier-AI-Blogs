@@ -1,0 +1,47 @@
+{
+  "id": "f23c4f7370aeb217d99b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/adding-present-and-chat-meet-moderator.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Adding present and chat Meet moderator capabilities for education users",
+  "published_at": "2020-09-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3716836929076681607",
+  "aliases": [],
+  "feed_published_at": "2020-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/adding-present-and-chat-meet-moderator.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-03",
+  "content_hash": "46d52fc77133ec3c507be616eafe28c4196a0b1fee3afab93764d95d21700829",
+  "word_count": 455,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/adding-present-and-chat-meet-moderator.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "new meeting safety controls to manage who can share their screen and who can send chat messages within the meeting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/f23c4f7370aeb217d99b",
+  "classification_input_hash": "fddff7d6258c46c77a7aedc43be8ddecdee2a526079577bee1db318cb9f8a816"
+}

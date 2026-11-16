@@ -1,0 +1,56 @@
+{
+  "id": "fea01902e06ca4747568",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/bringing-the-best-of-mobile-technology-to-imperial-college-healthcare-nhs-trust",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:27+00:00",
+  "title": "Bringing the best of mobile technology to Imperial College Healthcare NHS Trust",
+  "published_at": "2016-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/bringing-the-best-of-mobile-technology-to-imperial-college-healthcare-nhs-trust",
+  "description": "We’re really excited to announce that we’ve agreed a five year partnership with Imperial College Healthcare NHS Trust, helping them make the most of the opportunity for mobile clinical applications t…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "707b018215f40412613b0587187865ecb3b8489053eebe01a1a251ab1e86ab1e",
+  "word_count": 553,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/bringing-the-best-of-mobile-technology-to-imperial-college-healthcare-nhs-trust",
+  "last_checked_at": "2026-11-16T11:09:29+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "It will also enable clinicians at the Trust to securely assign and communicate about clinical tasks, and give them the information they need to make diagnoses and decisions.",
+    "life-sciences": "the technology will notify nurses and doctors immediately when test results show a patient is at risk of becoming seriously ill"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:29+00:00",
+  "content_updated_at": "2026-11-16T11:09:29+00:00",
+  "path": "articles/google/2016/fea01902e06ca4747568",
+  "classification_input_hash": "624ab63431718fbc79978483512ad1b53e2fbb033f86141ba6960e74b2f6c6e8"
+}

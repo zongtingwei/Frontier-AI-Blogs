@@ -1,0 +1,47 @@
+{
+  "id": "7d010a56f4a6c4ad3da5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/recommended-dlp-rules-protect-data.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New recommended DLP rules help protect sensitive data",
+  "published_at": "2021-03-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5559768327302936979",
+  "aliases": [],
+  "feed_published_at": "2021-03-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/recommended-dlp-rules-protect-data.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-15",
+  "content_hash": "ab49729a209e2051275872719c6768b62cb210d5a5478eb9a2d699d031261db6",
+  "word_count": 418,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/recommended-dlp-rules-protect-data.html",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By generating fully realized, ready-to-use rules recommended based on your organization’s specific situation, we aim to make it easier to add controls and help protect sensitive information within your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/7d010a56f4a6c4ad3da5",
+  "classification_input_hash": "4aaa597fd92e4d1af62be8353c15b39baefbab948b5f9d387a22600717f47aef"
+}

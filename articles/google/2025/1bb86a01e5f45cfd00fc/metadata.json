@@ -1,0 +1,49 @@
+{
+  "id": "1bb86a01e5f45cfd00fc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Workspace apps for Gmail, Google Drive, Google Docs, Calendar, Keep, and Tasks are now generally available for the Gemini app",
+  "published_at": "2025-05-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1915718275069853143",
+  "aliases": [],
+  "feed_published_at": "2025-05-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-13",
+  "content_hash": "03f93eca85aa9c61cbb40036f415a5840d7c64512440e6bccd237d82ad0fed74",
+  "word_count": 845,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/google-workspace-apps-are-now-generally-available-for-the-gemini-app.html",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "If your prompt includes multiple actions that require separate apps or services, but one or more of the required services are not enabled, neither of the actions will be completed.",
+    "productivity": "create an event based on specific details or based on the conversation with the Gemini app, find events for a specific day or date range, modify events in Calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/1bb86a01e5f45cfd00fc",
+  "classification_input_hash": "eb2b376553cf5969db5ed697370a5fa06f2ce6da98d2ab86ec0903cf38ffbdc4"
+}

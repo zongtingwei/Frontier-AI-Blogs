@@ -1,0 +1,43 @@
+{
+  "id": "154739c299436ef3424e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-one-ai-studio",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:13+00:00",
+  "title": "Start vibe coding in AI Studio with your Google AI subscription.",
+  "published_at": "2026-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-one-ai-studio",
+  "description": "Starting today, Google AI Pro and Ultra subscribers get increased usage limits in Google AI Studio. This update also includes access to Nano Banana Pro and Gemini Pro mo…",
+  "author": {
+    "@type": "Person",
+    "name": "Seth Odoom"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "23944c83bfbfa63bf8ab6283fd155dd166d4a15392fa01feea62f3ecb890fd70",
+  "word_count": 158,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-one-ai-studio",
+  "last_checked_at": "2026-11-16T11:05:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:20+00:00",
+  "content_updated_at": "2026-11-16T11:05:20+00:00",
+  "path": "articles/google/2026/154739c299436ef3424e",
+  "classification_input_hash": "91ca58adcf4c4c159a824b83a066bcc984bc24847220d494e87f3c7cafa7e11f"
+}

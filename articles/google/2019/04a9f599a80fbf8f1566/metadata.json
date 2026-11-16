@@ -1,0 +1,43 @@
+{
+  "id": "04a9f599a80fbf8f1566",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/google-password-checkup-cross-account-protection",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:07+00:00",
+  "title": "Protecting your data, no matter where you go on the web",
+  "published_at": "2019-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-password-checkup-cross-account-protection",
+  "description": "We’re rolling out two new features, Password Checkup and Cross Account Protection, to keep your information safe beyond Google’s sites and apps.",
+  "author": {
+    "@type": "Person",
+    "name": "Kurt Thomas"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a1b93609b6871b70597d71554a69c4e3d666e43aa05a107696599827c84d51a2",
+  "word_count": 583,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-password-checkup-cross-account-protection",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/04a9f599a80fbf8f1566",
+  "classification_input_hash": "f624e994185cca0f89df9734e85d46d42e28a8433fd3b9438a1842bebe5cad1c"
+}

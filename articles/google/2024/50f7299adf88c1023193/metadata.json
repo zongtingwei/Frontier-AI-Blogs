@@ -1,0 +1,47 @@
+{
+  "id": "50f7299adf88c1023193",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/google-gemini-ai-entrepreneur-business-growth",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:58+00:00",
+  "title": "How Prados Beauty is using Gemini to grow their business",
+  "published_at": "2024-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/google-gemini-ai-entrepreneur-business-growth",
+  "description": "For National Small Business Week, we’re spotlighting Prados Beauty founder and CEO Cece Meadows.",
+  "author": {
+    "@type": "Person",
+    "name": "Lucy Pinto"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d40f098d807baa6214dc39b3a956b8eaf3bce9c462d1294df1acb12a2aa20e9f",
+  "word_count": 351,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/google-gemini-ai-entrepreneur-business-growth",
+  "last_checked_at": "2026-11-16T11:35:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "she uses Gemini to help her write social media posts, brainstorm packaging ideas and learn about aspects of building a brand"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:09+00:00",
+  "content_updated_at": "2026-11-16T11:35:09+00:00",
+  "path": "articles/google/2024/50f7299adf88c1023193",
+  "classification_input_hash": "96df4aabf6dedd62a9f4467196809e4291a630130ea65d45b81825b71d8d359d"
+}

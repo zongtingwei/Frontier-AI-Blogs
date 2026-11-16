@@ -1,0 +1,47 @@
+{
+  "id": "61017449abab71d17b6d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/edys-grocer-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:36+00:00",
+  "title": "3 ways this grocer cooks for 200 guests with Gemini",
+  "published_at": "2026-09-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-28",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/edys-grocer-gemini",
+  "description": "Learn how Edy Massih uses Google Gemini to scale his family's Lebanese recipes, automate shopping lists, and accommodate dietary restrictions.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Armstrong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4e404db05a2520aaf4943294c64e88a90dc157caa50ebc362be06f3c8ea166fc",
+  "word_count": 445,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/edys-grocer-gemini",
+  "last_checked_at": "2026-11-16T11:02:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Edy turns to Gemini to convert event menus into organized, aisle-by-aisle prep sheets, total shared ingredients, and structure prep schedules days in advance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:43+00:00",
+  "content_updated_at": "2026-11-16T11:02:43+00:00",
+  "path": "articles/google/2026/61017449abab71d17b6d",
+  "classification_input_hash": "92e5a618fbbad6fc9e40ac1a3a1b4b2f62036685fa8fc76abedc73bb66dd0ce0"
+}

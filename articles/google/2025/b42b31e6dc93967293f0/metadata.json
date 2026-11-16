@@ -1,0 +1,47 @@
+{
+  "id": "b42b31e6dc93967293f0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/ask-a-techspert-what-is-inference",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:25+00:00",
+  "title": "Ask a Techspert: What is inference?",
+  "published_at": "2025-06-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/ask-a-techspert-what-is-inference",
+  "description": "Learn more about AI and inference from Google experts.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "78b35a80707171e8e91c12cd362ea1a4737ef91c495915de24a8165ba01329ee",
+  "word_count": 1139,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/ask-a-techspert-what-is-inference",
+  "last_checked_at": "2026-11-16T11:07:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Deep learning AI like language models, image generation models and audio models all use inference because they’re making predictions for what’s going to “happen” based on what they’ve learned from past data patterns."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:32+00:00",
+  "content_updated_at": "2026-11-16T11:07:32+00:00",
+  "path": "articles/google/2025/b42b31e6dc93967293f0",
+  "classification_input_hash": "16d65e12c09b17df97bf88214bcbdc110f481d62357d2196d774a269d1062286"
+}

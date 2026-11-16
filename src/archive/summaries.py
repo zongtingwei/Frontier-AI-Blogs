@@ -147,6 +147,14 @@ def words(text):
     return ' '.join(re.findall(r'\w+', unicodedata.normalize('NFKC', text).lower()))
 
 
+def anchor_present(anchor, text):
+    """Accept exact PDF/HTML excerpts after harmless line-wrap normalization."""
+    if words(anchor) in words(text):
+        return True
+    compact = lambda value: re.sub(r'[^\w\u3400-\u9fff]+', '', unicodedata.normalize('NFKC', value).lower())
+    return compact(anchor) in compact(text)
+
+
 def han_count(text):
     return len(re.findall(r'[\u3400-\u9fff]', text))
 
@@ -171,7 +179,7 @@ def validate_summary(item, rec, text):
     anchor = words(item['source_anchor'])
     if ((len(anchor.split()) < 6 and han_count(anchor) < 12) or len(item['source_anchor'].split()) > 25 or han_count(anchor) > 120):
         errors.append('source anchor must be a short substantive excerpt')
-    if anchor not in words(text):
+    if not anchor_present(item['source_anchor'], text):
         errors.append('source anchor not found verbatim in original')
     combined = item['summary'] + item['value'] + item['limitations']
     if any(x in combined for x in ['无法访问原文', '作为一个人工智能', 'TODO', '待补充摘要']):
@@ -431,7 +439,7 @@ def write_downloads(records, rows):
                   f'[下载 {label}](public/{key}.jsonl?raw=1)']
     lines += ['', '<a id="reports"></a>', '', '## 技术报告与模型卡', '',
               '字段：公司、报告类型、标题、日期、专题、PDF 路径与文件校验值。', '',
-              '[下载报告索引](public/model-reports.jsonl?raw=1) · [OpenAI 报告](zh/openai/reports.md) · [Anthropic 报告](zh/anthropic/reports.md)']
+              '[下载报告索引](public/model-reports.jsonl?raw=1) · [OpenAI 报告](zh/openai/reports.md) · [Anthropic 报告](zh/anthropic/reports.md) · [Google 报告](zh/google/reports.md)']
     (ROOT / 'indexes/data.md').write_text('# 浏览博客\n\n[按公司浏览](zh/all.md) · [English](en/all.md)\n')
 
 

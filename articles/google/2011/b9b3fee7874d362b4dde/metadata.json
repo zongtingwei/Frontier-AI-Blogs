@@ -1,0 +1,47 @@
+{
+  "id": "b9b3fee7874d362b4dde",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/08/use-google-spreadsheet-charts-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Use Google Spreadsheet charts in documents and drawings plus some new chart types",
+  "published_at": "2011-08-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3981667079867820239",
+  "aliases": [],
+  "feed_published_at": "2011-08-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/08/use-google-spreadsheet-charts-in.html",
+  "language": "en",
+  "page_published_at": "2011-08-09",
+  "content_hash": "e28e7aca745efc822d40d5ad9f3471ededad36ab5ff57717690c7ccdd89a4c9b",
+  "word_count": 273,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/08/use-google-spreadsheet-charts-in.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We recently introduced a feature that allows users to copy charts from spreadsheets into documents and drawings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/b9b3fee7874d362b4dde",
+  "classification_input_hash": "19bf7e471dd618bfc8de4b49320b8aeb6bc68a7b265e4f802536d5b55ba51bff"
+}

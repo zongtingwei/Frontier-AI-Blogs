@@ -1,0 +1,61 @@
+{
+  "id": "6ca7ade89b448d15482d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:19+00:00",
+  "title": "We're sharing our framework for building safer and more helpful AI for health.",
+  "published_at": "2026-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale",
+  "description": "Many of us have turned to AI with a health question or received care from a doctor who’s using it. The adoption of technology for health is accelerating and impacts bill…",
+  "author": {
+    "@type": "Person",
+    "name": "Dr Sarah Montgomery-Taylor"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2611.05127",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=175"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2611.05127",
+      "label": "published a whitepaper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=175",
+      "label": "useful, accurate responses that promote safe interactions"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "be13c14aefb6bcb36d9837d27d0648b2058380a7d79fb89c15dff44ed6d8d3cb",
+  "word_count": 205,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale",
+  "last_checked_at": "2026-11-16T11:02:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "The framework evaluates models across three areas: accuracy, safety, and usefulness. It combines closed-question benchmarks, autoraters, and expert human review to assess common and high-risk health scenarios.",
+    "life-sciences": "detailing an end-to-end evaluation approach to assess AI use cases for addressing people’s health needs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:26+00:00",
+  "content_updated_at": "2026-11-16T11:02:26+00:00",
+  "path": "articles/google/2026/6ca7ade89b448d15482d",
+  "classification_input_hash": "11a84851c1db1399805508f043204a18eaf3ca60949249a0a47bebb5062f83a2"
+}

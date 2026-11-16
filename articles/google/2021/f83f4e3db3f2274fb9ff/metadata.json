@@ -1,0 +1,47 @@
+{
+  "id": "f83f4e3db3f2274fb9ff",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/use-api-to-set-user-language.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Set user language programmatically with the Directory API",
+  "published_at": "2021-12-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-483066345596037514",
+  "aliases": [],
+  "feed_published_at": "2021-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/use-api-to-set-user-language.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-09",
+  "content_hash": "78f75520d96408f9dfee6ac4a0149bbc160cb9caa006f4060d4f401830b3b827",
+  "word_count": 152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/use-api-to-set-user-language.html",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can use Google Workspace Admin SDK Directory API to customize a per user language preference via the user create/update flow"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2021/f83f4e3db3f2274fb9ff",
+  "classification_input_hash": "b55713e9babea8d38be28ad46ffee86dc6d659575d61f235106c7f03bb65050a"
+}

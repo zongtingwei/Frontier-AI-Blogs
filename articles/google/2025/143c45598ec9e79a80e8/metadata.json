@@ -1,0 +1,44 @@
+{
+  "id": "143c45598ec9e79a80e8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-drop-vids-start-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:11+00:00",
+  "title": "Three ways Workspace users can get started with Vids.",
+  "published_at": "2025-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-18",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-drop-vids-start-update",
+  "description": "Google Vids is Workspace’s AI-powered video creation app that lets you create videos for things like employee training, product demos and more. There are a few ways to s…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "93c3f96f7a60ec8cc9e0872108e87c450ede92e001cf89d40b6d2c988e21b8f4",
+  "word_count": 198,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-drop-vids-start-update",
+  "last_checked_at": "2026-11-16T11:35:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Vids is Workspace’s AI-powered video creation app that lets you create videos for things like employee training, product demos and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:21+00:00",
+  "content_updated_at": "2026-11-16T11:35:21+00:00",
+  "path": "articles/google/2025/143c45598ec9e79a80e8",
+  "classification_input_hash": "323d6201b5dc1649a95a9f8691e1ae788ecb186cd2b277fbb15aa7a874f497b1"
+}

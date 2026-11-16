@@ -1,0 +1,47 @@
+{
+  "id": "57e4ae71a7f4cbfede30",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/google-meet-is-now-available-on-carplay.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Google Meet is now available on CarPlay",
+  "published_at": "2026-04-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1715205652489075736",
+  "aliases": [],
+  "feed_published_at": "2026-04-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:22+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/google-meet-is-now-available-on-carplay.html",
+  "language": "en",
+  "page_published_at": "2026-04-02",
+  "content_hash": "e02a8785a4347d448454451df22e756563ed6b7e3f99c91f4e0a7ce1bc0b7e3b",
+  "word_count": 285,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/google-meet-is-now-available-on-carplay.html",
+  "last_checked_at": "2026-11-16T11:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Whether you are commuting or traveling between appointments, you can now join meetings with a single tap, view your upcoming schedule, and participate in audio-only calls to maintain focus on driving."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:22+00:00",
+  "content_updated_at": "2026-11-16T11:05:22+00:00",
+  "path": "articles/google/2026/57e4ae71a7f4cbfede30",
+  "classification_input_hash": "7cd7edf30e51b5360ea37a17190c6ba2aacb87d0ffe28522f82ca5fbb120f532"
+}

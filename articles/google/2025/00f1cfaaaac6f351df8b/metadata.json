@@ -1,0 +1,47 @@
+{
+  "id": "00f1cfaaaac6f351df8b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/perch-ai-model",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:11+00:00",
+  "title": "The AI model Perch, updated today, uses audio to help protect endangered species.",
+  "published_at": "2025-08-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/perch-ai-model",
+  "description": "Our Perch AI model helps conservationists analyze bioacoustic data to protect endangered species like birds and coral reefs.",
+  "author": {
+    "@type": "Person",
+    "name": "TK Breuer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dc3248ec0c491f00febccf22e70b1c2e9bf6982b470c38bf86aa5cf4b594cac3",
+  "word_count": 141,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/perch-ai-model",
+  "last_checked_at": "2026-11-16T11:19:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "helps conservationists analyze bioacoustic data from diverse ecosystems"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:22+00:00",
+  "content_updated_at": "2026-11-16T11:19:22+00:00",
+  "path": "articles/google/2025/00f1cfaaaac6f351df8b",
+  "classification_input_hash": "35b4ad59b552572e94e3e345c69bb0ad7717643e0c94fa0266e49f85441f5a00"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "07fa69a4eb0875386994",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/building-safer-web-for-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-08-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:01+00:00",
+  "title": "Building a safer web, for everyone",
+  "published_at": "2016-02-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-08-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/building-safer-web-for-everyone",
+  "description": "Today is Safer Internet Day, a moment for technology companies, nonprofit organizations, security firms, and people around the world to focus on online safety, together.",
+  "author": {
+    "@type": "Person",
+    "name": "Gerhard Eschelbeck"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "59f0da12cfb028acefc8f580a518afe80fdb08db153de8dabaa47f1925c58c97",
+  "word_count": 881,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/building-safer-web-for-everyone",
+  "last_checked_at": "2026-11-16T11:13:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:08+00:00",
+  "content_updated_at": "2026-11-16T11:13:08+00:00",
+  "path": "articles/google/2016/07fa69a4eb0875386994",
+  "classification_input_hash": "136840986962414a96b6a3de246f80738b0db03d2b07cefd12e254c8af94e3d9"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "a5b63dd9d2eed1e503c8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/defending-digital-campaigns-election-security",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-06-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:51+00:00",
+  "title": "Teaming up with Defending Digital Campaigns on election security",
+  "published_at": "2020-02-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-06-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/defending-digital-campaigns-election-security",
+  "description": "We’re announcing a new partnership with Defending Digital Campaigns to provide federal campaigns access to free Titan Security Keys.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Risher"
+  },
+  "resources": [
+    "https://www.fec.gov/files/legal/aos/2018-12/2018-12.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.fec.gov/files/legal/aos/2018-12/2018-12.pdf",
+      "label": "presidential and congressional campaigns"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3dbf722ed1d4f95873b4a87c64415f64ca04509cfdb96e698ca95ad637e2633d",
+  "word_count": 548,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/defending-digital-campaigns-election-security",
+  "last_checked_at": "2026-11-16T11:11:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:59+00:00",
+  "content_updated_at": "2026-11-16T11:11:59+00:00",
+  "path": "articles/google/2020/a5b63dd9d2eed1e503c8",
+  "classification_input_hash": "3a36d1f5e9fd6026d21b97060ade8fa2524757a12bfd15bfb148a341763319ca"
+}

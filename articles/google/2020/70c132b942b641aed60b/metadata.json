@@ -1,0 +1,100 @@
+{
+  "id": "70c132b942b641aed60b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:16+00:00",
+  "title": "Specification gaming: the flip side of AI ingenuity",
+  "published_at": "2020-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity",
+  "description": "Specification gaming is a behaviour that satisfies the literal specification of an objective without achieving the intended outcome. We have all had experiences with specification gaming, even if not…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Victoria Krakovna"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonathan Uesato"
+    },
+    {
+      "@type": "Person",
+      "name": "Vladimir Mikulik"
+    },
+    {
+      "@type": "Person",
+      "name": "Matthew Rahtz"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Everitt"
+    },
+    {
+      "@type": "Person",
+      "name": "Ramana Kumar"
+    },
+    {
+      "@type": "Person",
+      "name": "Zachary Kenton",
+      "alternateName": "Zac Kenton"
+    },
+    {
+      "@type": "Person",
+      "name": "Jan Leike"
+    },
+    {
+      "@type": "Person",
+      "name": "Shane Legg"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1704.03073",
+    "https://arxiv.org/abs/1803.03453",
+    "https://github.com/google-deepmind",
+    "https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/NgHaradaRussell-shaping-ICML1999.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1803.03453",
+      "label": "existing"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.03073",
+      "label": "Lego stacking task"
+    },
+    {
+      "url": "https://people.eecs.berkeley.edu/~pabbeel/cs287-fa09/readings/NgHaradaRussell-shaping-ICML1999.pdf",
+      "label": "potential-based"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "468e24460e18b01d9c09c8d91a33b10b1a3f85e566622d733f72ed5c7cc39644",
+  "word_count": 1908,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity",
+  "last_checked_at": "2026-11-16T11:04:23+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:23+00:00",
+  "content_updated_at": "2026-11-16T11:04:23+00:00",
+  "path": "articles/google/2020/70c132b942b641aed60b",
+  "classification_input_hash": "2539c8f912b5070c21b0abd69b12df9c79dc2d382c0354832a6065ab691e4a34"
+}

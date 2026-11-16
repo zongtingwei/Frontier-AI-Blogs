@@ -6,10 +6,11 @@
   "first_seen_at": "2026-11-16T07:24:21+00:00",
   "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
   "discovered_via": [
-    "https://deepmind.google/blog/"
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
   ],
   "title": "Advancing Private AI Compute with secure, server-side memory",
-  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "last_attempt_at": "2026-11-16T11:13:57+00:00",
   "published_at": "2026-09-23",
   "date_source": "structured_metadata",
   "modified_at": "2026-09-23",
@@ -41,9 +42,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
-  "last_checked_at": "2026-11-16T07:24:40+00:00",
+  "last_checked_at": "2026-11-16T11:14:00+00:00",
   "last_error": null,
-  "etag": "\"0ol1RA\"",
+  "etag": "\"hzE7fA\"",
   "http_last_modified": null,
   "tags": [
     "llm"
@@ -55,5 +56,7 @@
   "first_archived_at": "2026-11-16T07:24:40+00:00",
   "content_updated_at": "2026-11-16T07:24:40+00:00",
   "path": "articles/google/2026/1043d9fe80283e6f409b",
-  "classification_input_hash": "0e7cb279571a1261e72e507f4e78aa1a1fac6a317ce5ed41d73f9596c811a412"
+  "classification_input_hash": "0e7cb279571a1261e72e507f4e78aa1a1fac6a317ce5ed41d73f9596c811a412",
+  "aliases": [],
+  "sitemap_lastmod": "2026-09-23"
 }

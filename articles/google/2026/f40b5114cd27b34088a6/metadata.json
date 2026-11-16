@@ -1,0 +1,47 @@
+{
+  "id": "f40b5114cd27b34088a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/simple-setup-option-for-workspace-client-side-encryption.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Simple setup option for Workspace Client-side encryption",
+  "published_at": "2026-10-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2135167300540109525",
+  "aliases": [],
+  "feed_published_at": "2026-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/simple-setup-option-for-workspace-client-side-encryption.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-01",
+  "content_hash": "dfb1c6bdb699bc198cc2a686643c878293823aa3bf7b7d1044bd8e90430e6152",
+  "word_count": 299,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/simple-setup-option-for-workspace-client-side-encryption.html",
+  "last_checked_at": "2026-11-16T11:02:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By combining Cloud HSM Keys with Google Identity, we have automated much of the setup flow which could be time consuming."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:35+00:00",
+  "content_updated_at": "2026-11-16T11:02:35+00:00",
+  "path": "articles/google/2026/f40b5114cd27b34088a6",
+  "classification_input_hash": "67b300838b7e6616361cbf212ec84d7b3215907487302721b724276e55dd2f24"
+}

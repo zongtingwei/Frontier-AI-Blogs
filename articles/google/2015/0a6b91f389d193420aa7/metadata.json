@@ -1,0 +1,47 @@
+{
+  "id": "0a6b91f389d193420aa7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/07/new-chrome-policies-and-improvements-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New Chrome policies and improvements in the Google Apps Admin console",
+  "published_at": "2015-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8003731864444634996",
+  "aliases": [],
+  "feed_published_at": "2015-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/07/new-chrome-policies-and-improvements-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-07-29",
+  "content_hash": "992b54fd5dbfca6fbb9e5280262f15a819f3ada95d90f5193f0345c779ce832d",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/07/new-chrome-policies-and-improvements-in.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now autocomplete the default domain to use when a user only enters their username at the login screen"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/0a6b91f389d193420aa7",
+  "classification_input_hash": "6ef05d4c57a26002b2a6fe9393c38d93da044e059f5c986f322660fc5a8b8769"
+}

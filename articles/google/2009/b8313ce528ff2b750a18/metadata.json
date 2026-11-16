@@ -1,0 +1,47 @@
+{
+  "id": "b8313ce528ff2b750a18",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/12/sharing-emails-get-facelift-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Sharing emails get a facelift in Google Docs",
+  "published_at": "2009-12-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9191524165165310477",
+  "aliases": [],
+  "feed_published_at": "2009-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/12/sharing-emails-get-facelift-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-12-10",
+  "content_hash": "b0428bc02bc282fddfba48f63b0d62dcecdb962807993747b26dab16b5b93ac8",
+  "word_count": 63,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/12/sharing-emails-get-facelift-in-google.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new HTML email highlights the sender's personal message, shows the type of shared document using icons and color, and presents multiple documents as a simple list."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/b8313ce528ff2b750a18",
+  "classification_input_hash": "bda16f190da494e08184ae6f81ee4d42c1d141089177c070773ab7859c5ddaa5"
+}

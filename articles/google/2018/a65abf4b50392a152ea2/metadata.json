@@ -1,0 +1,50 @@
+{
+  "id": "a65abf4b50392a152ea2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/learning-from-customers-at-google-cloud-next-18",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:42+00:00",
+  "title": "Learning from Customers at Google Cloud Next ‘18",
+  "published_at": "2018-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/learning-from-customers-at-google-cloud-next-18",
+  "description": "Learning from the more than 290 customer speakers at Google Cloud Next ‘18",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/misc/next-google-cloud-customer-voices-digital-book.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/misc/next-google-cloud-customer-voices-digital-book.pdf",
+      "label": "Customer Voices book"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "bebca3f9835cd9a220558d83590a60147bf0f5037d597b64c82bca06fbfc670a",
+  "word_count": 472,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/learning-from-customers-at-google-cloud-next-18",
+  "last_checked_at": "2026-11-16T11:20:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:53+00:00",
+  "content_updated_at": "2026-11-16T11:20:53+00:00",
+  "path": "articles/google/2018/a65abf4b50392a152ea2",
+  "classification_input_hash": "0e47c3598e01426b80daff995be68cb05d5b817681b73e5192c13765a05b3f65"
+}

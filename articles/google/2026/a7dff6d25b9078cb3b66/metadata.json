@@ -1,0 +1,49 @@
+{
+  "id": "a7dff6d25b9078cb3b66",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:45+00:00",
+  "title": "Recreating a 70-year love story frame by frame",
+  "published_at": "2026-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film",
+  "description": "Discover how filmmakers and Google DeepMind used AI to recreate a couple's unrecorded past in the short film \"Love, Rendered.\"",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Chang"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8a911f0f212e26a9f0783ffa05f1294a62b07c2eace818299eb39c5493160548",
+  "word_count": 734,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/love-rendered-film",
+  "last_checked_at": "2026-11-16T11:02:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The team used generative models to restore black-and-white photos of Burt and Ethelle from their youth.",
+    "productivity": "Mapping those traits onto their younger likenesses brought the recreation to life."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:52+00:00",
+  "content_updated_at": "2026-11-16T11:02:52+00:00",
+  "path": "articles/google/2026/a7dff6d25b9078cb3b66",
+  "classification_input_hash": "0eae3e30e72d7882680ad820f2e1d2793a0be68eff459b5e587e8cd1345a761e"
+}

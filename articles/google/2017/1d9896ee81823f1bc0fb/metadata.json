@@ -1,0 +1,47 @@
+{
+  "id": "1d9896ee81823f1bc0fb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/driving-digital-transformation-sending-google-technologies",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-10-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:01+00:00",
+  "title": "Driving the digital transformation of “sending” with Google technologies",
+  "published_at": "2017-09-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-10-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/driving-digital-transformation-sending-google-technologies",
+  "description": "Editor's Note: Today we hear from Roger Pilc, CIO at Pitney Bowes, a global provider of innovative shipping solutions for businesses of all sizes. Learn how this established company used Android, Apigee, G Suite and Orbitera to create new cloud-based solutions, add flexibility and intelligence to sending devices and develop an app store that better serves their clients.At Pitney Bowes, we’re always looking for new ways to transform the shipping and mailing industries. That’s been true from our first postage meter in 1920 to our digitally connected SendPro C-Series all-in-one office solution today. And with the help of Google, we’re delivering even more ways for our customers to reduce the complexity and cost of shipping, mailing, and global fulfillment.  Google, through its Android, Apigee, G Suite and Orbitera teams and technologies, has been foundational to the digital transformation of Pitney Bowes and the new capabilities we can now deliver to customers. It’s been an incredible and exciting journey for us, with many learnings along the way.Before we could help our clients transform their businesses, we first needed to digitally transform our own. We began by reviewing our assets, such as our multicarrier shipping capabilities, data quality, location intelligence and mapping software. How could we securely and efficiently make these solutions available on open platforms? Could we combine them with features from our technology partners to create new solutions? What would be the best approach to modernize our offerings with our existing physical and digital solutions, without disrupting the customer experience?One of the ways we answered those questions was by creating the Pitney Bowes Commerce Cloud, based in part on Google’s Apigee API management platform. The Apigee platform and team helped us create new cloud-based solutions based on our assets and connect our new cloud solutions to our enterprise business systems such as billing.",
+  "author": {
+    "@type": "Person",
+    "name": "Roger Pilc"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "44739841642921804ac7ef5e1c68377fd8a5c20296e2734ad44df4cd96516743",
+  "word_count": 624,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/driving-digital-transformation-sending-google-technologies",
+  "last_checked_at": "2026-11-16T11:21:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We, our clients, and our partners choose from millions of existing Android apps that we deliver to help our users be more productive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:12+00:00",
+  "content_updated_at": "2026-11-16T11:21:12+00:00",
+  "path": "articles/google/2017/1d9896ee81823f1bc0fb",
+  "classification_input_hash": "317b694eda1994f6dada62c3adcc48d7f0a12575e4f22378e00b9eb7deb8763a"
+}

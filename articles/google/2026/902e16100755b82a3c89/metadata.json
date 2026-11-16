@@ -1,0 +1,49 @@
+{
+  "id": "902e16100755b82a3c89",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:13+00:00",
+  "title": "Cloud Next ‘26: Momentum and innovation at Google scale",
+  "published_at": "2026-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai",
+  "description": "Google CEO Sundar Pichai discusses the top announcements at Cloud Next 2026.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d4482a6464160ab72cf20a7b258b058917313fdf6f79b6d83c843a5ffb471aa4",
+  "word_count": 963,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai",
+  "last_checked_at": "2026-11-16T11:18:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our first-party models now process more than 16 billion tokens per minute via direct API use by our customers",
+    "productivity": "Today, 75% of all new code at Google is now AI-generated and approved by engineers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:24+00:00",
+  "content_updated_at": "2026-11-16T11:18:24+00:00",
+  "path": "articles/google/2026/902e16100755b82a3c89",
+  "classification_input_hash": "a375b687ee7b9868cd866d3219fc8ba33e8ca11f3833053792e8d0b8ae59780a"
+}

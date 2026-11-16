@@ -1,0 +1,43 @@
+{
+  "id": "de0b20f7f580a6b676bc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-news-recap-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:59+00:00",
+  "title": "60 of our biggest AI announcements in 2024",
+  "published_at": "2024-12-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-news-recap-2024",
+  "description": "Recap some of Google’s biggest AI news from 2024, including moments from Gemini, NotebookLM, Search and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Zahra Thompson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "85eb04dffeb7c8d37404a86c5b37bce1a1bccdfebb141db833c3a214df4aab33",
+  "word_count": 939,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-news-recap-2024",
+  "last_checked_at": "2026-11-16T11:07:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:07+00:00",
+  "content_updated_at": "2026-11-16T11:07:07+00:00",
+  "path": "articles/google/2024/de0b20f7f580a6b676bc",
+  "classification_input_hash": "9313d9976d302312aaef9a957a6826732a80dd82b7b1c96c1e4ece2b786766c2"
+}

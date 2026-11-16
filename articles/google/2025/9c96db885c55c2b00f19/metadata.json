@@ -1,0 +1,47 @@
+{
+  "id": "9c96db885c55c2b00f19",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/link-your-google-calendar-booking-pages-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Link your Google Calendar booking pages when composing emails in Gmail",
+  "published_at": "2025-07-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3374569256792766074",
+  "aliases": [],
+  "feed_published_at": "2025-07-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/link-your-google-calendar-booking-pages-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-15",
+  "content_hash": "04cf3f74caac5863703c440617a2154debd9da497b3e0e6f49691d585f75583c",
+  "word_count": 297,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/link-your-google-calendar-booking-pages-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:09:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this update, you can manage scheduling all in one place, eliminating the need to open multiple tabs to figure out when you’re available and then reiterate that in an email."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:40+00:00",
+  "content_updated_at": "2026-11-16T11:09:40+00:00",
+  "path": "articles/google/2025/9c96db885c55c2b00f19",
+  "classification_input_hash": "8467ee502ba8169feee7c025db39e1f293602a6458edc90df6bcbfdad655dd7d"
+}

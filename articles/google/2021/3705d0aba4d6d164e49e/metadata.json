@@ -1,0 +1,47 @@
+{
+  "id": "3705d0aba4d6d164e49e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/google-workspace-updates-weekly-recap_30.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - July 30, 2021",
+  "published_at": "2021-07-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7298015499959159361",
+  "aliases": [],
+  "feed_published_at": "2021-07-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/google-workspace-updates-weekly-recap_30.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-30",
+  "content_hash": "93e9d79636540b6ebba6eb95febbfffdec267122a7895a48d74a812b97e55ae4",
+  "word_count": 459,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/google-workspace-updates-weekly-recap_30.html",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "as a standalone app it’s easier to find and use, and it streamlines your workflow by eliminating the need to switch between tabs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/3705d0aba4d6d164e49e",
+  "classification_input_hash": "3cc7e1eff2c38959fbabd2a4a9fe78ab54e0538120da50e1aabfac91da051282"
+}

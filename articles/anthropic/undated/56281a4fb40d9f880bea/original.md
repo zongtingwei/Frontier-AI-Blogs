@@ -1,4 +1,4 @@
-# Who's Aligned to Whom? How AI Agents Shape Experts' Research Judgment Calls
+# Who’s Aligned to Whom? How AI Agents Shape Experts’ Research Judgment Calls
 
 Source: https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf
 

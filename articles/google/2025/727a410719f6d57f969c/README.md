@@ -1,0 +1,17 @@
+# Looker Connected Sheets 支持私有 IP 实例
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2025.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2025-10-06
+
+博客介绍 Connected Sheets 新增对私有 IP Looker Core 实例的支持，使此前受 Private IP 控制限制的用户能够在表格中分析和分享 Looker 数据。管理员需先启用 Looker Connected Sheets；用户复制 Looker 实例 ID，再通过 Sheets 的 Data > Data Connectors > Connect to Looker 连接。公告计划自2025年10月6日起逐步推出，最长15天可见。
+
+### 用途
+
+给出私有 IP 实例接入表格分析的前置条件与连接路径，可用于规划团队的数据分析流程。
+
+### 证据与限制
+
+适用前提是组织已配置私有 IP Looker Core 实例且管理员已启用连接。公告列出所有 Workspace 客户、Individual 订阅者及个人账户用户，但未说明更细的网络配置、数据权限或性能限制。
+
+[原文](https://workspaceupdates.googleblog.com/2025/10/looker-connected-sheets-private-ip.html)

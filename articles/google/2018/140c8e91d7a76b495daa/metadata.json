@@ -1,0 +1,47 @@
+{
+  "id": "140c8e91d7a76b495daa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/helping-publishers-recover-lost-revenue-ad-blocking",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-04-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:44+00:00",
+  "title": "Helping publishers recover lost revenue from ad blocking",
+  "published_at": "2018-04-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-04-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/helping-publishers-recover-lost-revenue-ad-blocking",
+  "description": "Over the coming weeks, we’re expanding Funding Choices to 31 additional countries, giving publishers the ability to ask visitors from those countries to choose between allowing ads on a site, or purchasing an ad removal pass through Google Contributor.",
+  "author": {
+    "@type": "Person",
+    "name": "Varun Chirravuri"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "55bc884434891518dc812f8bf7acd62b7ae4d932e5b89924dde51c7c99e58359",
+  "word_count": 483,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/helping-publishers-recover-lost-revenue-ad-blocking",
+  "last_checked_at": "2026-11-16T11:12:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When a visitor arrives at a site using an ad blocker, Funding Choices allows the site to display one of three message types to that user:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:51+00:00",
+  "content_updated_at": "2026-11-16T11:12:51+00:00",
+  "path": "articles/google/2018/140c8e91d7a76b495daa",
+  "classification_input_hash": "96cfe223fdec90a9ae28d8552d917522e515a2df94a5c92d616e11fc32ce7a43"
+}

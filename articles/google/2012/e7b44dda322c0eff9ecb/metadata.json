@@ -1,0 +1,47 @@
+{
+  "id": "e7b44dda322c0eff9ecb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/05/find-facts-and-do-research-from-inside.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Find facts and do research from inside Google Docs",
+  "published_at": "2012-05-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4655977201172338238",
+  "aliases": [],
+  "feed_published_at": "2012-05-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/05/find-facts-and-do-research-from-inside.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-05-15",
+  "content_hash": "235d4d311b445d6ec5b9c996654e374de473f9a969cd61ba1c143c25e5a3fb91",
+  "word_count": 114,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/05/find-facts-and-do-research-from-inside.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "search the web for information directly from Google Docs using the new research pane"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/e7b44dda322c0eff9ecb",
+  "classification_input_hash": "d7af6101c25db989d38ffcf4fac47f8841bd60b72c1c593f04c3880e7932b690"
+}

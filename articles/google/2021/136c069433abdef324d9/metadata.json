@@ -1,0 +1,47 @@
+{
+  "id": "136c069433abdef324d9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/additional-admin-controls-for-joining-google-meet-calls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New admin settings to control who can join your organization's Google Meet calls, and which calls your users can join",
+  "published_at": "2021-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1347973648408027838",
+  "aliases": [],
+  "feed_published_at": "2021-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/additional-admin-controls-for-joining-google-meet-calls.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-16",
+  "content_hash": "6bd7b98ce2d9142aa0284dd0d1e5c35aff038b87de911f3f4b916dbe4f026950",
+  "word_count": 576,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/additional-admin-controls-for-joining-google-meet-calls.html",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Giving admins the ability to control what meetings their users can join with their Google Workspace accounts and who can join their users meetings will help ensure more secure meetings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/136c069433abdef324d9",
+  "classification_input_hash": "4a9cfcfa5fe3651792b318132fed8a776b6b39abb16fb79736965376fa09a5a0"
+}

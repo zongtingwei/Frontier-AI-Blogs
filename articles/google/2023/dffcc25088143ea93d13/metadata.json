@@ -1,0 +1,47 @@
+{
+  "id": "dffcc25088143ea93d13",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/teacher-resources-in-google-classroom-practice-sets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Review suggested hints, add your own resources, and more for practice sets in Google Classroom ",
+  "published_at": "2023-08-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3763608016740915424",
+  "aliases": [],
+  "feed_published_at": "2023-08-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/teacher-resources-in-google-classroom-practice-sets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-07",
+  "content_hash": "a03c80370b5e99f24c7b54bf795b5ecccafe17b8c3b5ad988f613a276539225b",
+  "word_count": 462,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/teacher-resources-in-google-classroom-practice-sets.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With autograding built in, teachers can receive performance insights and snapshots into student progress, and students get real-time feedback as they complete practice sets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/dffcc25088143ea93d13",
+  "classification_input_hash": "d1ba738c8a16d0f73be53423801def376dfd4ec9c0b46c195202176143e3ea58"
+}

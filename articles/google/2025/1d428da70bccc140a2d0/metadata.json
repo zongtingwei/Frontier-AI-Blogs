@@ -1,0 +1,47 @@
+{
+  "id": "1d428da70bccc140a2d0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/more-ai-powered-features-for-google-workspace-business-and-enterprise-editions.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "More AI-powered features in Google Meet and Google Chat are coming to Google Workspace Business and Enterprise editions",
+  "published_at": "2025-03-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-96704146667644138",
+  "aliases": [],
+  "feed_published_at": "2025-03-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/more-ai-powered-features-for-google-workspace-business-and-enterprise-editions.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-11",
+  "content_hash": "ea026ae3638c03dadbeca27da351a0e23811876c573a77ffdbb47d98bdc6fd3a",
+  "word_count": 739,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/more-ai-powered-features-for-google-workspace-business-and-enterprise-editions.html",
+  "last_checked_at": "2026-11-16T11:09:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Instead of navigating outside of Chat to translate a message, this reduces friction and improves collaboration with colleagues, partners and customers in other parts of the world."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:53+00:00",
+  "content_updated_at": "2026-11-16T11:09:53+00:00",
+  "path": "articles/google/2025/1d428da70bccc140a2d0",
+  "classification_input_hash": "3f197805e2e4f39bb563fe6993b83fc997e96f47a415e31c098707a749ff7495"
+}

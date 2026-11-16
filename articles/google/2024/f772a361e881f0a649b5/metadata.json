@@ -1,0 +1,43 @@
+{
+  "id": "f772a361e881f0a649b5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/a-new-way-were-helping-others-track-frauds-and-scams-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-11-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:00+00:00",
+  "title": "A new way we’re helping others track frauds and scams online",
+  "published_at": "2024-11-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-11-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/a-new-way-were-helping-others-track-frauds-and-scams-online",
+  "description": "We’re launching a regular advisory to raise awareness and help others understand and fight frauds and scams online.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "89091ae38c8741f2c9adacdd42a0538dde30da75bece46eada54ec10d05c67a2",
+  "word_count": 1211,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/a-new-way-were-helping-others-track-frauds-and-scams-online",
+  "last_checked_at": "2026-11-16T11:10:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:07+00:00",
+  "content_updated_at": "2026-11-16T11:10:07+00:00",
+  "path": "articles/google/2024/f772a361e881f0a649b5",
+  "classification_input_hash": "6ce3bf971054e5ec4d76fdbf785f8b920f861fae02567839980eabecdfec0874"
+}

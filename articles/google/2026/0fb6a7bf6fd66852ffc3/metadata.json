@@ -1,0 +1,65 @@
+{
+  "id": "0fb6a7bf6fd66852ffc3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:31+00:00",
+  "title": "Developing Gemini 4 Argon responsibly and safely",
+  "published_at": "2026-10-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security",
+  "description": "Learn more about our approach to safety and security for Gemini 4 Argon.",
+  "author": {
+    "@type": "Person",
+    "name": "Anca Dragan"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+      "label": "full Safety and Security Report"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+      "label": "Gemini 4 Argon Safety and Security Report"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf",
+      "label": "Gemini 4 Argon Model Card"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "9a375b5afe85212501d6da8f824a9fa28ff01b9e095dd8757d03c5c7837f60dc",
+  "word_count": 1267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security",
+  "last_checked_at": "2026-11-16T11:02:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "we built an automated misalignment monitor that reads both the agent’s actions and its internal \"scratchpad\" (its step-by-step chain of thought) in real time",
+    "life-sciences": "In biology evaluations, unguarded versions of the model also showed a much stronger ability to help troubleshoot complex lab procedures step by step."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:38+00:00",
+  "content_updated_at": "2026-11-16T11:02:38+00:00",
+  "path": "articles/google/2026/0fb6a7bf6fd66852ffc3",
+  "classification_input_hash": "307283f6ed6226c81054b5c39d5191f794242121867fd891b529584d4c76efbf"
+}

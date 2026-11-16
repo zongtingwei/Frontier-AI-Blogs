@@ -1,0 +1,71 @@
+{
+  "id": "3f3a11460a6a126510be",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/google-deepmind-at-neurips-2024",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:25+00:00",
+  "title": "Google DeepMind at NeurIPS 2024",
+  "published_at": "2024-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/google-deepmind-at-neurips-2024",
+  "description": "Advancing adaptive AI agents, empowering 3D scene creation, and innovating LLM training for a smarter, safer future",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1406.2661",
+    "https://arxiv.org/abs/1409.3215",
+    "https://arxiv.org/pdf/2405.15074",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1409.3215",
+      "label": "Sequence to Sequence Learning with Neural Networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/1406.2661",
+      "label": "Generative Adversarial Nets"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.15074",
+      "label": "address an important question"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5b5c7bdf377b417fb84bb72c8aaad2476c05b4d76779003c753a954d019a5d9f",
+  "word_count": 1100,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/google-deepmind-at-neurips-2024",
+  "last_checked_at": "2026-11-16T11:04:32+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’re also advancing how LLMs train, learn, and respond to users, improving performance and efficiency on several fronts.",
+    "productivity": "Our recent work introduces novel 3D generation, simulation, and control approaches, streamlining content creation for faster, more flexible workflows."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:32+00:00",
+  "content_updated_at": "2026-11-16T11:04:32+00:00",
+  "path": "articles/google/2024/3f3a11460a6a126510be",
+  "classification_input_hash": "66b7b52a47cd0c46b1ee5d3d341c9ea12d46af1b471af3a8b22f6f2fa774beeb"
+}

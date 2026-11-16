@@ -1,0 +1,47 @@
+{
+  "id": "333699761b3018e46407",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-spring-cleaning-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:12+00:00",
+  "title": "8 Gemini tips for organizing your space (and life)",
+  "published_at": "2026-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-24",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-spring-cleaning-tips",
+  "description": "Organize your home and digital space with Gemini. Use AI-powered tips for cleaning schedules, inbox decluttering, seasonal chores.",
+  "author": {
+    "@type": "Person",
+    "name": "Ivy Levine"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ceef7eb54085c55c21721c299b7beafee3d4cc54d9b09d92b7e56362bb6fa632",
+  "word_count": 734,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-spring-cleaning-tips",
+  "last_checked_at": "2026-11-16T11:05:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Just ask it to \"help organize my inbox,\" and it will create a plan with smart actions like archiving clutter or creating tasks from reminders that you can approve with a simple click."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:19+00:00",
+  "content_updated_at": "2026-11-16T11:05:19+00:00",
+  "path": "articles/google/2026/333699761b3018e46407",
+  "classification_input_hash": "8c7a0eb5fd0e2a8eace91a6395158f11b3094b55aaed49113d0ae0e991a25672"
+}

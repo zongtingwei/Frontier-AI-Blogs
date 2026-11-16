@@ -1,0 +1,47 @@
+{
+  "id": "dff0766135ca00f9e687",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/google-duo-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Bringing Google Meet features to Google Duo for a single, integrated video solution",
+  "published_at": "2022-06-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7507405320346063643",
+  "aliases": [],
+  "feed_published_at": "2022-06-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/google-duo-update.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-01",
+  "content_hash": "68a89c26c9115af8ea25fb532941458f25f543a3dc675c9fe9b0383a5c343c75",
+  "word_count": 819,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/google-duo-update.html",
+  "last_checked_at": "2026-11-16T11:11:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Schedule meetings so everyone can join at a time that’s convenient for them"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:01+00:00",
+  "content_updated_at": "2026-11-16T11:11:01+00:00",
+  "path": "articles/google/2022/dff0766135ca00f9e687",
+  "classification_input_hash": "492fd50a9aee435766403bcbb63ae229f54d0f9f4ab06ed76ff88d5eefb194eb"
+}

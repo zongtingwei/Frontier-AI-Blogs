@@ -1,0 +1,61 @@
+{
+  "id": "212a353b8729f56376b3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:57+00:00",
+  "title": "Unlocking UK house-building with AI-accelerated planning",
+  "published_at": "2026-06-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-16",
+  "canonical_url": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning",
+  "description": "Google DeepMind is working alongside the UK government to co-develop an AI-powered prototype to help cut application decision times by 50%.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Owen Larter"
+    },
+    {
+      "@type": "Person",
+      "name": "David Thacker",
+      "jobTitle": "VP Product"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0f389b38cbb2d7805e2c8a01ad03443d72e5698693cf173f39181c201bc41f2b",
+  "word_count": 766,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning",
+  "last_checked_at": "2026-11-16T11:05:00+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Highlighting relevant national and local policies, pre-assessing compliance and providing exact citations for the officer to verify."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:00+00:00",
+  "content_updated_at": "2026-11-16T11:05:00+00:00",
+  "path": "articles/google/2026/212a353b8729f56376b3",
+  "classification_input_hash": "1a9db62ff4837314a979af83d3d8acd279f1a0bbc63c85047c9093ea096ffa97"
+}

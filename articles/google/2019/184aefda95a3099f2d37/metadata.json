@@ -1,0 +1,63 @@
+{
+  "id": "184aefda95a3099f2d37",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:40+00:00",
+  "title": "AlphaStar: Grandmaster level in StarCraft II using multi-agent reinforcement learning",
+  "published_at": "2019-10-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning",
+  "description": "AlphaStar is the first AI to reach the top league of a widely popular esport without any game restrictions. This January, a preliminary version of AlphaStar challenged two of the world's top players …",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaStar team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://doi.org/10.1038/s41586-019-1724-z",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://doi.org/10.1038/s41586-019-1724-z",
+      "label": "in Nature"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "afb7da8d8d85c653a7bf6cf8b9f1e9858714ef634f855b05b056bcfde70a605b",
+  "word_count": 1981,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphastar-grandmaster-level-in-starcraft-ii-using-multi-agent-reinforcement-learning",
+  "last_checked_at": "2026-11-16T11:03:47+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:47+00:00",
+  "content_updated_at": "2026-11-16T11:03:47+00:00",
+  "path": "articles/google/2019/184aefda95a3099f2d37",
+  "classification_input_hash": "bd8223880a002d5e5a74fe5bb38df62169fe4bbb4dfe5064b0e3a72a4753c484"
+}

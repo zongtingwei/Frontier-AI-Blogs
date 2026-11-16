@@ -1,0 +1,47 @@
+{
+  "id": "1e17a4ee6ac704625032",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/01/google-workspace-api-activity-google-cloud-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Manage all Google Workspace API activity from a single location ",
+  "published_at": "2023-01-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7687099092213888220",
+  "aliases": [],
+  "feed_published_at": "2023-01-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/01/google-workspace-api-activity-google-cloud-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-01-11",
+  "content_hash": "eb741a3030d73efc354373d1d5dd4e99b4628298d9d80881b7741773e0984c3b",
+  "word_count": 152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/01/google-workspace-api-activity-google-cloud-console.html",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "view and manage all Google Workspace API activity"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2023/1e17a4ee6ac704625032",
+  "classification_input_hash": "e639931624eb85ba9a5b3655a46b81b8064b718e6158fce398ab1e03e575f81a"
+}

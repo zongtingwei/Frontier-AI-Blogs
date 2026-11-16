@@ -1,0 +1,70 @@
+{
+  "id": "015e9747a9d0e33fe2e9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/understanding-deep-learning-through-neuron-deletion",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:52+00:00",
+  "title": "Understanding deep learning through neuron deletion",
+  "published_at": "2018-03-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/understanding-deep-learning-through-neuron-deletion",
+  "description": "Deep neural networks are composed of many individual neurons, which combine in complex and counterintuitive ways to solve a wide range of challenging tasks. This complexity grants neural networks the…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ari Morcos"
+    },
+    {
+      "@type": "Person",
+      "name": "David Barrett"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1611.03530",
+    "https://arxiv.org/abs/1803.06959",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1803.06959",
+      "label": "importance of single directions for generalisation"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.03530",
+      "label": "recent collaborative paper from Google Brain, Berkeley, and DeepMind"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.06959",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a848aa88227d86264ff10f75ac8f3ba90b181c141fa1284694ec9fdd5e4d5cd4",
+  "word_count": 1067,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/understanding-deep-learning-through-neuron-deletion",
+  "last_checked_at": "2026-11-16T11:04:59+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:59+00:00",
+  "content_updated_at": "2026-11-16T11:04:59+00:00",
+  "path": "articles/google/2018/015e9747a9d0e33fe2e9",
+  "classification_input_hash": "454b9ad9eb2c9183c3287dbeb7d7ab718535cd20bd5a0613f27b496f9191901b"
+}

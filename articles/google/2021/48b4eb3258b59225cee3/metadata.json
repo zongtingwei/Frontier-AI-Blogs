@@ -1,0 +1,43 @@
+{
+  "id": "48b4eb3258b59225cee3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/marian-croak-inventors-hall-fame",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:36+00:00",
+  "title": "Googler Marian Croak is now in the Inventors Hall of Fame",
+  "published_at": "2021-09-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/marian-croak-inventors-hall-fame",
+  "description": "Marian Croak discusses her early beginnings in technology, and what it means to her to be inducted into the National Inventors Hall of Fame.",
+  "author": {
+    "@type": "Person",
+    "name": "Megan Friedman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e5550a659a27aa5ef3555bd50a489a32777496f7434b06e2ce243e6845e0dcf2",
+  "word_count": 1076,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/marian-croak-inventors-hall-fame",
+  "last_checked_at": "2026-11-16T11:08:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:43+00:00",
+  "content_updated_at": "2026-11-16T11:08:43+00:00",
+  "path": "articles/google/2021/48b4eb3258b59225cee3",
+  "classification_input_hash": "4aea210e33a035ae5dfacb216b438c555f5eaa9a1af2393b4c0da4f6801a6b27"
+}

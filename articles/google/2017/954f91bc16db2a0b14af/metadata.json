@@ -1,0 +1,62 @@
+{
+  "id": "954f91bc16db2a0b14af",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-information-commissioner-the-royal-free-and-what-weve-learned",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:26+00:00",
+  "title": "The Information Commissioner, the Royal Free, and what we’ve learned",
+  "published_at": "2017-07-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/the-information-commissioner-the-royal-free-and-what-weve-learned",
+  "description": "Today, dozens of people in UK hospitals will die preventably from conditions like sepsis and acute kidney injury (AKI) when their warning signs aren't picked up and acted on in time. To help address …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    },
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "9975301c80b6c40a3204f0540124543ba7a1bebdf59d82a611901ab7117b86a3",
+  "word_count": 931,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-information-commissioner-the-royal-free-and-what-weve-learned",
+  "last_checked_at": "2026-11-16T11:06:33+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "nurses said that it was saving them up to two hours each day",
+    "life-sciences": "using mobile technology to automatically review test results for serious issues starting with AKI"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:33+00:00",
+  "content_updated_at": "2026-11-16T11:06:33+00:00",
+  "path": "articles/google/2017/954f91bc16db2a0b14af",
+  "classification_input_hash": "4ad3ddee123b5d21a8c7529a08c3c87cfad0fdb8f25f0eccaf3bafcd0fc4b74d"
+}

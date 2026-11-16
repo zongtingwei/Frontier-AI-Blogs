@@ -1,0 +1,47 @@
+{
+  "id": "176102418cb191728e56",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/11/export-presentations-in-opendocument-odp.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Export presentations in OpenDocument Presentation (ODP) format from Google Slides",
+  "published_at": "2016-11-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7100636391828377687",
+  "aliases": [],
+  "feed_published_at": "2016-11-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/11/export-presentations-in-opendocument-odp.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-11-17",
+  "content_hash": "df71caedf0d87d3243251f73346f2f7d22438feb649f8c58f2e091d1eaf739bf",
+  "word_count": 184,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/11/export-presentations-in-opendocument-odp.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can download your Google Slides presentations in the ODP file format"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/176102418cb191728e56",
+  "classification_input_hash": "ab9d6ef884aa023983a9a947002c6e76688d3da623dae60440596986a651a244"
+}

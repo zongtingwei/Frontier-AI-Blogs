@@ -1,0 +1,51 @@
+{
+  "id": "57793321e8ce31991b51",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Perceiver: General Perception with Iterative Attention",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2103.03206",
+  "canonical_url": "https://arxiv.org/pdf/2103.03206",
+  "final_url": "https://arxiv.org/pdf/2103.03206",
+  "aliases": [
+    "https://arxiv.org/pdf/2103.03206"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/57793321e8ce31991b51",
+  "content_hash": "60212de8140643df8db760353bb14a6de54e86b2eb7f4763fd7b66d3db3f2ba5",
+  "file_hash": "edbfd63c8bac1fdb43e3bef2495fb12adc37880763f90151b6bb1f69c138a614",
+  "file_path": "files/edbfd63c8bac1fdb43e3bef2495fb12adc37880763f90151b6bb1f69c138a614.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "edbfd63c8bac1fdb43e3bef2495fb12adc37880763f90151b6bb1f69c138a614",
+      "content_hash": "60212de8140643df8db760353bb14a6de54e86b2eb7f4763fd7b66d3db3f2ba5",
+      "path": "files/edbfd63c8bac1fdb43e3bef2495fb12adc37880763f90151b6bb1f69c138a614.pdf",
+      "archived_at": "2026-11-16T15:30:05+00:00"
+    }
+  ],
+  "word_count": 14306,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:05+00:00",
+  "last_checked_at": "2026-11-16T15:30:05+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data"
+  ],
+  "content_updated_at": "2026-11-16T15:30:05+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:05+00:00"
+}

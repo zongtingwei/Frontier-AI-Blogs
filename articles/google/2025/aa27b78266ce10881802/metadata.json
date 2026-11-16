@@ -1,0 +1,47 @@
+{
+  "id": "aa27b78266ce10881802",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/google-workspace-audit-log-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Google Workspace audit log API enhancements now available ",
+  "published_at": "2025-12-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6758285236688694887",
+  "aliases": [],
+  "feed_published_at": "2025-12-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/google-workspace-audit-log-api.html",
+  "language": "en",
+  "page_published_at": "2025-12-19",
+  "content_hash": "e0c8c987a4dd0c2704376da2b64232529e59ae69767a387377cb8b9a9804865b",
+  "word_count": 213,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/google-workspace-audit-log-api.html",
+  "last_checked_at": "2026-11-16T11:09:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now filter by labels and resources from your audit logs, allowing for fetching more granular logs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:14+00:00",
+  "content_updated_at": "2026-11-16T11:09:14+00:00",
+  "path": "articles/google/2025/aa27b78266ce10881802",
+  "classification_input_hash": "c8e9ed9be4a53dc8013038fe2c9a3186bbc42e38c19a9e420f29606882381d27"
+}

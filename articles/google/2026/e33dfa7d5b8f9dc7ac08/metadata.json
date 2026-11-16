@@ -1,0 +1,55 @@
+{
+  "id": "e33dfa7d5b8f9dc7ac08",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:10+00:00",
+  "title": "Announcing our partnership with the Republic of Korea",
+  "published_at": "2026-04-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-28",
+  "canonical_url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+  "description": "Google DeepMind partners with Korea's MSIT to establish an AI Campus to help accelerate scientific breakthroughs, support local talent, and advance AI safety research",
+  "author": {
+    "@type": "Person",
+    "name": "Google DeepMind team"
+  },
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
+      "label": "currently leads the world in AI innovation density"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "24bf3d1824815fde035f8c4c29463014ac999837ae7c179dbfd434f9616a72be",
+  "word_count": 710,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+  "last_checked_at": "2026-11-16T11:05:11+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:11+00:00",
+  "content_updated_at": "2026-11-16T11:05:11+00:00",
+  "path": "articles/google/2026/e33dfa7d5b8f9dc7ac08",
+  "classification_input_hash": "4c7f09ed889c8f822b1816024004ec929a6b9c20ef0d6fe67753d9cb685d2e78"
+}

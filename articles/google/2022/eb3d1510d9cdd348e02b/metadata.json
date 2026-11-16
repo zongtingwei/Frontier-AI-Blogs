@@ -1,0 +1,47 @@
+{
+  "id": "eb3d1510d9cdd348e02b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/01/live-translated-captions-in-google-meet-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Live translated captions in Google Meet are now generally available",
+  "published_at": "2022-01-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5829908717584080361",
+  "aliases": [],
+  "feed_published_at": "2022-01-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/01/live-translated-captions-in-google-meet-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-01-12",
+  "content_hash": "5d918217d62aa5028747e7b2ba22eb5b8a3052d15ad32dd17e55852281830b56",
+  "word_count": 493,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/01/live-translated-captions-in-google-meet-generally-available.html",
+  "last_checked_at": "2026-11-16T11:11:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Translated captions help make Google Meet video calls more inclusive and collaborative by removing language proficiency barriers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:15+00:00",
+  "content_updated_at": "2026-11-16T11:11:15+00:00",
+  "path": "articles/google/2022/eb3d1510d9cdd348e02b",
+  "classification_input_hash": "6e0c7aaacbb04229f91578163f0909b0e01ecb5900b590072efffc091eed8b55"
+}

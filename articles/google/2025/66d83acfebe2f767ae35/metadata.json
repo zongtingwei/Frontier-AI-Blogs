@@ -1,0 +1,47 @@
+{
+  "id": "66d83acfebe2f767ae35",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/add-granular-control-to-existing-google-forms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Adding granular control options for who can respond to existing Google Forms",
+  "published_at": "2025-06-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4746222373069689491",
+  "aliases": [],
+  "feed_published_at": "2025-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/add-granular-control-to-existing-google-forms.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-23",
+  "content_hash": "2c5ce6dc4ad5acbd61b94842c9b20005102d3d4df55c3366c44cffbacad27c04",
+  "word_count": 382,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/add-granular-control-to-existing-google-forms.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Form creators can see who has access to the form and share response access to specific users, groups, or target audiences."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/66d83acfebe2f767ae35",
+  "classification_input_hash": "3b57b6a56c1efc31b60ceada1d114e698bd141302557ed14c068959cc493ab8d"
+}

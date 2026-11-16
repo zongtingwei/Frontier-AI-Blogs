@@ -1,0 +1,47 @@
+{
+  "id": "5c71b1fdefa7734145a4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-sessions-artists-lessons",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:12+00:00",
+  "title": "3 creative tips from our Flow Sessions artists",
+  "published_at": "2026-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-sessions-artists-lessons",
+  "description": "Learn more about Google’s Flow Sessions, an artist cohort focusing on using AI in film while also using Google’s AI filmmaking tool, Flow.",
+  "author": {
+    "@type": "Person",
+    "name": "Brianna Doyle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "250aebf3cd7139359c1c88f50f5d76d46603a1c52b4f15d87adc50a1f9703d7e",
+  "word_count": 680,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-sessions-artists-lessons",
+  "last_checked_at": "2026-11-16T11:18:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We are continually inspired by how creatives use Flow as a partner and an extension of their own vision."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:21+00:00",
+  "content_updated_at": "2026-11-16T11:18:21+00:00",
+  "path": "articles/google/2026/5c71b1fdefa7734145a4",
+  "classification_input_hash": "927a9f15f617798286a0758fb06df7a3861a5a5c72ddbaeacce1a3b406bb01ce"
+}

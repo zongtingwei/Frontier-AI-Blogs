@@ -1,0 +1,49 @@
+{
+  "id": "3de04b4e86d68cf56d3a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/09/adding-ten-third-party-applications-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Adding ten third-party applications to the G Suite pre-integrated SSO apps catalog",
+  "published_at": "2017-09-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4336873444252699850",
+  "aliases": [],
+  "feed_published_at": "2017-09-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/09/adding-ten-third-party-applications-to.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-09-25",
+  "content_hash": "f13904a9789a3693a5181f4d8fe78a43e4181dfdf05c5951e0ced5aeaeda5243",
+  "word_count": 228,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/09/adding-ten-third-party-applications-to.html",
+  "last_checked_at": "2026-11-16T11:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Single-Sign-On (SSO)enables users to access their enterprise cloud applications—including administrators signing in to the Admin console—by signing in one time",
+    "productivity": "Single-Sign-On (SSO)enables users to access their enterprise cloud applications—including administrators signing in to the Admin console—by signing in one time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:52+00:00",
+  "content_updated_at": "2026-11-16T11:12:52+00:00",
+  "path": "articles/google/2017/3de04b4e86d68cf56d3a",
+  "classification_input_hash": "18a47a088bec03d4ab5a849bbaf855c43f48e7dc01c715c02aeea87f3c50c6fa"
+}

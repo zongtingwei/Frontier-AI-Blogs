@@ -40,5 +40,8 @@
   "first_archived_at": "2026-11-16T07:24:41+00:00",
   "content_updated_at": "2026-11-16T07:24:41+00:00",
   "path": "articles/tencent/2026/82ca6dae38ccc6244e06",
-  "classification_input_hash": "927b40cd943429af5b7aac30fb00fcb81a966fbfc3376384c67e5d95b8dfd7a5"
+  "classification_input_hash": "927b40cd943429af5b7aac30fb00fcb81a966fbfc3376384c67e5d95b8dfd7a5",
+  "aliases": [],
+  "source_identity": "hunyuan:100025",
+  "source_language": "en"
 }

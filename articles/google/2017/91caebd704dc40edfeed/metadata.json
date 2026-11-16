@@ -1,0 +1,47 @@
+{
+  "id": "91caebd704dc40edfeed",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-beyondcorp-can-help-businesses-be-more-productive",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:02+00:00",
+  "title": "How BeyondCorp can help businesses be more productive",
+  "published_at": "2017-09-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-09-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-beyondcorp-can-help-businesses-be-more-productive",
+  "description": "The fifth BeyondCorp research paper discusses employee onboarding, loaner device activation, and employee self-help.",
+  "author": {
+    "@type": "Person",
+    "name": "Max Saltonstall"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "150858b962fbcae43567aa8b896ae481cb2ca0f6a93821cbe024f03a7df6eab5",
+  "word_count": 517,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-beyondcorp-can-help-businesses-be-more-productive",
+  "last_checked_at": "2026-11-16T11:21:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We discuss how onboarding has gotten easier with no VPN, how loaners are quick to activate, and how we give employees the ability to handle and resolve their own issues"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:14+00:00",
+  "content_updated_at": "2026-11-16T11:21:14+00:00",
+  "path": "articles/google/2017/91caebd704dc40edfeed",
+  "classification_input_hash": "f566f8223ac6c2502cda692e2141c47cfd4884b6d4920a2a11f215c625045f1c"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "386ed79e2bf3a039c190",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcome-our-latest-alliance-and-gcp-customer-marketo",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-08-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:06+00:00",
+  "title": "Welcome to our latest alliance and GCP customer: Marketo",
+  "published_at": "2017-08-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-08-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcome-our-latest-alliance-and-gcp-customer-marketo",
+  "description": "Effective business-to-business marketing requires deep insights, which Google Cloud's infrastructure and solutions can deliver at scale. Today we’re announcing a new alliance with Marketo, a leader in enterprise business-to-business marketing automation. As part of our work together, Google Cloud will help Marketo migrate its entire marketing automation product infrastructure from on-premises data centers to Google Cloud Platform (GCP) in the coming months. Marketo will then be able to serve customers with its Software-as-a-Service (SaaS) products from Google Cloud.In the first phase of our collaboration, we plan to accelerate integrations between Marketo solutions and G Suite. Marketo users will then be able to leverage G Suite offerings like Gmail, Sheets and Hangouts Chat for faster marketing content development and deeper engagement with customers and prospects.   The new Marketo-Google Cloud alliance also extends to GCP. Advanced analytics tools like Google BigQuery and Machine Learning APIs can unveil new insights and bring expanded functionality and depth to marketing activities. We’ll also explore together ways to provide deeper integration between Marketo and other Google products, in addition to our own team expanding our use of Marketo’s platform to further engage with our customers.Our relationship with Marketo demonstrates Google Cloud’s commitment to deep collaboration with leading SaaS companies (Evernote and Box) by providing the best public cloud platform to host their applications, leverage machine learning and data analytics and integrate with our productivity suite.We look forward to working with Marketo to better serve our current and growing set of joint customers!",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2baf8e980663fad9232f32b942b4f7bc571315e5d226c3bb3fbef799c46480d6",
+  "word_count": 335,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcome-our-latest-alliance-and-gcp-customer-marketo",
+  "last_checked_at": "2026-11-16T11:21:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Marketo users will then be able to leverage G Suite offerings like Gmail, Sheets and Hangouts Chat for faster marketing content development and deeper engagement with customers and prospects."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:17+00:00",
+  "content_updated_at": "2026-11-16T11:21:17+00:00",
+  "path": "articles/google/2017/386ed79e2bf3a039c190",
+  "classification_input_hash": "097a35de37b51089df6c608352463c12c4b8535692bde972d59167e499f817e1"
+}

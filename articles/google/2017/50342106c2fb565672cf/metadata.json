@@ -1,0 +1,47 @@
+{
+  "id": "50342106c2fb565672cf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/all-io17-announcements",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-05-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "title": "All 101 announcements from Google I/O ‘17",
+  "published_at": "2017-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-05-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/all-io17-announcements",
+  "description": "It’s been a busy three days, as more than 7,000 developers joined us as Shoreline Amphitheatre for this year’s Google I/O. Read our comprehensive recap of everything we announced.",
+  "author": {
+    "@type": "Person",
+    "name": "Emily Wood"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f4195c0395cd3750de1beb4284f97998e901cc2b97dccfb2bf76cacdf5b39354",
+  "word_count": 2647,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/all-io17-announcements",
+  "last_checked_at": "2026-11-16T11:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "lets developers make changes on a computer and see them reflected on a headset in seconds, not minutes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:50+00:00",
+  "content_updated_at": "2026-11-16T11:12:50+00:00",
+  "path": "articles/google/2017/50342106c2fb565672cf",
+  "classification_input_hash": "d249a22d8443114db78d09b5c20f9495afdcb21d1dc05cd92de4621b696b4b6e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5d29d1ffdba186a2aa30",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/02/new-look-for-google-calendar-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New look for Google Calendar now the default for all Google Apps domains",
+  "published_at": "2012-02-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9128951952213558250",
+  "aliases": [],
+  "feed_published_at": "2012-02-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/02/new-look-for-google-calendar-now.html",
+  "language": "en",
+  "page_published_at": "2012-02-07",
+  "content_hash": "14aaa0af0c8a2baccb666db7afdbab408e4d0785d9457a5e7ea8aab94c5b9791",
+  "word_count": 83,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/02/new-look-for-google-calendar-now.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new look for Calendar is now the permanent interface for all Google Apps domains and users."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/5d29d1ffdba186a2aa30",
+  "classification_input_hash": "3af72771368b4d7c3c705e79a02978e63986ea8d9568d828f8e91b097cb79a5d"
+}

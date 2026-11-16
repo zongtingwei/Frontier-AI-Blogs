@@ -1,0 +1,46 @@
+{
+  "id": "2b736f578ba504bffd18",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-jules-colab-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:25+00:00",
+  "title": "Here are 3 new ways developers can test out Gemini 2.0.",
+  "published_at": "2024-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-11",
+  "canonical_url": "https://blog.google/feed/gemini-jules-colab-updates",
+  "description": "Today, we announced several new ways developers can use Gemini 2.0 to create new apps and boost their productivity. Here’s an overview.An experimental version of Gemini …",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f7f0901cff613fc999cd29aaa55e9850a7bf574eafd022e20d881e0fd06a7598",
+  "word_count": 206,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/feed/gemini-jules-colab-updates",
+  "last_checked_at": "2026-11-16T11:35:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 2.0 Flash integrates with tools like Search and code execution, enabling improved reasoning and problem-solving.",
+    "productivity": "Jules, an AI code assistant integrated with Github, is now available to trusted testers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:35+00:00",
+  "content_updated_at": "2026-11-16T11:35:35+00:00",
+  "path": "articles/google/2024/2b736f578ba504bffd18",
+  "classification_input_hash": "7bc6f5b0ac5fb3e63e986c13ea5e4e10f951e83c8325ff3238ca93f0557df0ba"
+}

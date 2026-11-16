@@ -1,0 +1,47 @@
+{
+  "id": "925881f231cf508f2461",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/12/allow-disallow-content-managers-share-folders.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "New default setting for content managers to modify shared drives coming in February 2023",
+  "published_at": "2022-12-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8183208979881508959",
+  "aliases": [],
+  "feed_published_at": "2022-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/12/allow-disallow-content-managers-share-folders.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-12-08",
+  "content_hash": "b7228edf48c9755876d82a35018c4fd7d08642343b03ae2657623d217ee4cc8d",
+  "word_count": 388,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/12/allow-disallow-content-managers-share-folders.html",
+  "last_checked_at": "2026-11-16T11:10:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Enabling content managers to share folders is a highly requested feature that will help organizations better manage access to their data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:43+00:00",
+  "content_updated_at": "2026-11-16T11:10:43+00:00",
+  "path": "articles/google/2022/925881f231cf508f2461",
+  "classification_input_hash": "85c9d9b81ad107a343f7c27553df3c8d574e2166174024c6b0a5e451b5012624"
+}

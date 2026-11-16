@@ -1,0 +1,56 @@
+{
+  "id": "d412cbb458cb79442298",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/google-paris-summit-responsible-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-10-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:04+00:00",
+  "title": "Our ongoing work to build and deploy responsible AI",
+  "published_at": "2024-10-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-10-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-paris-summit-responsible-ai",
+  "description": "At Google’s Responsible AI Summit in Paris, our VP of Trust & Safety Laurie Richardson spoke about our ongoing work to build responsible AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [
+    "https://ai.google/static/documents/ai-responsibility-2024-update.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/ai-responsibility-2024-update.pdf",
+      "label": "AI Responsibility Lifecycle framework"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e86712c6e8dd750992dc390b00713b34f9056eb0c76734a1c2fe5aac6d6cf0b4",
+  "word_count": 833,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-paris-summit-responsible-ai",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Starting with an insight from one of our abuse analysts, we can use LLMs to generate thousands of variations of an event and then use this to train our classifiers.",
+    "productivity": "We can quickly prototype a model and automatically route it to our teams for enforcement."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/d412cbb458cb79442298",
+  "classification_input_hash": "7967512645b9b3eb2a2b8b90c0f1d76f9689b35310e03ba81605b2fddd0a3cc0"
+}

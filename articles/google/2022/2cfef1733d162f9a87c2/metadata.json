@@ -1,0 +1,47 @@
+{
+  "id": "2cfef1733d162f9a87c2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/csv-exports-for-security-investigation-tool-data.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Export search results to .CSV files from the security investigation tool",
+  "published_at": "2022-06-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-662461287106173607",
+  "aliases": [],
+  "feed_published_at": "2022-06-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/csv-exports-for-security-investigation-tool-data.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-15",
+  "content_hash": "35539ecc51c2de8ed237b8b6230c9a105feb12fa18964139ebd20c64f875552d",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/csv-exports-for-security-investigation-tool-data.html",
+  "last_checked_at": "2026-11-16T11:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can now download log event data from the security investigation tool to as a .CSV file. This will allow admins to further analyze data outside of the tool."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:59+00:00",
+  "content_updated_at": "2026-11-16T11:10:59+00:00",
+  "path": "articles/google/2022/2cfef1733d162f9a87c2",
+  "classification_input_hash": "95f909af8fadb032114afa8671ca8f05c70e1d2473c8f687f3744b70b0b015a7"
+}

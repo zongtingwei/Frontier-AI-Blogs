@@ -1,0 +1,43 @@
+{
+  "id": "1554611f8fe32842989d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/pixel/pixel-ad-dream-job-gemini-live",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:21+00:00",
+  "title": "Watch Pixel’s new big game ads featuring Gemini Live",
+  "published_at": "2025-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-07",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/pixel/pixel-ad-dream-job-gemini-live",
+  "description": "Google’s national big game ad and surrounding digital spots highlight Gemini Live on Pixel.",
+  "author": {
+    "@type": "Person",
+    "name": "Adrienne Lofton"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1f7f1dbe534382848dc61112df1a5d8c74ffb689b854410ffdaf8e5b16236118",
+  "word_count": 626,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/pixel/pixel-ad-dream-job-gemini-live",
+  "last_checked_at": "2026-11-16T11:35:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:33+00:00",
+  "content_updated_at": "2026-11-16T11:35:33+00:00",
+  "path": "articles/google/2025/1554611f8fe32842989d",
+  "classification_input_hash": "fcb55d22c251aa76d751fba2e2ff0aba5948ff2b1bf1893274465992648b127a"
+}

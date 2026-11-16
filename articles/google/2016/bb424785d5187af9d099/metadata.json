@@ -1,0 +1,54 @@
+{
+  "id": "bb424785d5187af9d099",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/in-the-cloud-have-trust-will-profi",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:23+00:00",
+  "title": "In the cloud: Have trust, will profit",
+  "published_at": "2016-06-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/in-the-cloud-have-trust-will-profi",
+  "description": "For any forward-thinking business, embracing the cloud is no longer a question of why but how. How do I get there and how will it improve my bottom line?",
+  "author": {
+    "@type": "Person",
+    "name": "Julien Blanchez"
+  },
+  "resources": [
+    "https://lp.google-mkto.com/rs/248-TPC-286/images/EIU_Trust_in_Cloud_Technology_FINAL.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://lp.google-mkto.com/rs/248-TPC-286/images/EIU_Trust_in_Cloud_Technology_FINAL.pdf",
+      "label": "research"
+    },
+    {
+      "url": "https://lp.google-mkto.com/rs/248-TPC-286/images/EIU_Trust_in_Cloud_Technology_FINAL.pdf",
+      "label": "read the EIU report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7c4acb94b11fef9145654c0f75f93d53ea72e68a6ed58decbaf497853b88a0bd",
+  "word_count": 635,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/in-the-cloud-have-trust-will-profi",
+  "last_checked_at": "2026-11-16T11:21:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:33+00:00",
+  "content_updated_at": "2026-11-16T11:21:33+00:00",
+  "path": "articles/google/2016/bb424785d5187af9d099",
+  "classification_input_hash": "7a79f2aff24a9490ad5039859e2e6a3deab4264f568981b63bd0b7bd681ee137"
+}

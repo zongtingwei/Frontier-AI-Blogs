@@ -1,0 +1,60 @@
+{
+  "id": "22d4c9a52d6a1bc44793",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/stop-look-and-listen-to-the-people-you-want-to-help",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:17+00:00",
+  "title": "Stop, look and listen to the people you want to help",
+  "published_at": "2018-03-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-04",
+  "canonical_url": "https://deepmind.google/blog/stop-look-and-listen-to-the-people-you-want-to-help",
+  "description": "‘I like to take things slow. Take it slowly and get it right first time,’ one participant said, but was quickly countered by someone else around the table: ‘But I’m impatient, I want to see the benef…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Harry Evans"
+    },
+    {
+      "@type": "Person",
+      "name": "Yaroslav Ganin"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4c310b10e277af79e59f55791ffd3ac3debcbb398667a474b4468d9e681f8fdf",
+  "word_count": 830,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/stop-look-and-listen-to-the-people-you-want-to-help",
+  "last_checked_at": "2026-11-16T11:06:19+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "In health care specifically, algorithms are beginning to augment existing services, with NHS England predicting that algorithms will soon handle one in three NHS 111 enquiries."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:19+00:00",
+  "content_updated_at": "2026-11-16T11:06:19+00:00",
+  "path": "articles/google/2018/22d4c9a52d6a1bc44793",
+  "classification_input_hash": "d791e4c8d3ad57aee20c20b80459509034a1f9be9d40b706f254add0c395cb72"
+}

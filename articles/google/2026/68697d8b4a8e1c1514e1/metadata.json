@@ -1,0 +1,54 @@
+{
+  "id": "68697d8b4a8e1c1514e1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:40+00:00",
+  "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+  "published_at": "2026-09-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3",
+  "description": "WeatherNext 3, our most advanced global weather AI model, is now in Search, Gemini, Maps, Google Maps Platform, and Cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "The WeatherNext team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2609.03582"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2609.03582",
+      "label": "WeatherNext 3"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.03582",
+      "label": "Read our paper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "fc6863a122b89a9566af071edea87dc4c7497e0bd37dd926b694d08b8cfb2c77",
+  "word_count": 1410,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3",
+  "last_checked_at": "2026-11-16T11:17:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:51+00:00",
+  "content_updated_at": "2026-11-16T11:17:51+00:00",
+  "path": "articles/google/2026/68697d8b4a8e1c1514e1",
+  "classification_input_hash": "6e8bd085da95702e8b236ebb5cdf4dc5b8b959ab01947f3afbb04deff0113d3d"
+}

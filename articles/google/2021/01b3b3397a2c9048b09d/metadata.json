@@ -1,0 +1,47 @@
+{
+  "id": "01b3b3397a2c9048b09d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/08/upload-customized-audio-prompts-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Upload customized audio prompts and greetings to Google Voice automated attendant",
+  "published_at": "2021-08-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4334843973598506276",
+  "aliases": [],
+  "feed_published_at": "2021-08-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/08/upload-customized-audio-prompts-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-08-16",
+  "content_hash": "0c2f0dd8450854f1d2fca0f25bf8a7d6942f6760633611b9cfe2c9b059dcc3fd",
+  "word_count": 227,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/08/upload-customized-audio-prompts-and.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now upload your own pre-recorded prompts and greetings when setting up an automated attendant at Google Voice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/01b3b3397a2c9048b09d",
+  "classification_input_hash": "e2e4569fcaf0002340a7dcce2086ece69c26c07435cd21840325dd2bb230cf59"
+}

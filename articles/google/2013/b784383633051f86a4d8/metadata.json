@@ -1,0 +1,47 @@
+{
+  "id": "b784383633051f86a4d8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/12/google-maps-autocomplete-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Google Maps autocomplete in Google Calendar ",
+  "published_at": "2013-12-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5836125516829072984",
+  "aliases": [],
+  "feed_published_at": "2013-12-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/12/google-maps-autocomplete-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-12-05",
+  "content_hash": "564400b033918ca10b2a5df561b0ead8f91de260c765321ed3b8c8ffcdf89aa6",
+  "word_count": 94,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/12/google-maps-autocomplete-in-google.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users who create events for meetings in public places like cafes and restaurants can now easily and accurately populate the name, street and city of their venue."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/b784383633051f86a4d8",
+  "classification_input_hash": "e520826e0e9ce4cb1dea66c039be16a17e85f9b886870a43aa8ca3ad31a20713"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c53dabb861e2c95762a3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-ai-business-innovation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:52+00:00",
+  "title": "How 7 businesses are putting Google Cloud’s AI innovations to work",
+  "published_at": "2024-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-ai-business-innovation",
+  "description": "Discover how companies are using AI technologies to fuel innovation, create new customer experiences and develop better tools for employees.",
+  "author": {
+    "@type": "Person",
+    "name": "Carrie Tharp"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7f336d6ea03b02eaedd6cd1bfc80f6a57108106d4a3e5e66fda208850001bbdb",
+  "word_count": 708,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-ai-business-innovation",
+  "last_checked_at": "2026-11-16T11:19:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "intelligent document summarization to analyze and summarize complex policies and procedures"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:03+00:00",
+  "content_updated_at": "2026-11-16T11:19:03+00:00",
+  "path": "articles/google/2024/c53dabb861e2c95762a3",
+  "classification_input_hash": "abe0ec4d565d0a8a32e5b79763dfd8a4737617ed146e0d4227177d9a31c177de"
+}

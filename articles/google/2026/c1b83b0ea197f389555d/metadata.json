@@ -1,0 +1,47 @@
+{
+  "id": "c1b83b0ea197f389555d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/paste-and-convert-unformatted-text-into-Google-Sheets-tables-with-Gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Paste and convert unformatted text into Google Sheets tables with Gemini",
+  "published_at": "2026-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4640105794242442026",
+  "aliases": [],
+  "feed_published_at": "2026-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:12+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/paste-and-convert-unformatted-text-into-Google-Sheets-tables-with-Gemini.html",
+  "language": "en",
+  "page_published_at": "2026-04-22",
+  "content_hash": "0ecf3190a53d65c7394d2ee67199d72dedc0522c1d5240c8f6e09fe7b4dccf1d",
+  "word_count": 287,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/paste-and-convert-unformatted-text-into-Google-Sheets-tables-with-Gemini.html",
+  "last_checked_at": "2026-11-16T11:05:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We're excited to introduce a new AI-powered feature in Google Sheets that allows you to transform unstructured text into organized tables."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:12+00:00",
+  "content_updated_at": "2026-11-16T11:05:12+00:00",
+  "path": "articles/google/2026/c1b83b0ea197f389555d",
+  "classification_input_hash": "baddf947da6e6550460f342e486f0aa39cc3aa5bbd4c6521ed9b7f93e0d39538"
+}

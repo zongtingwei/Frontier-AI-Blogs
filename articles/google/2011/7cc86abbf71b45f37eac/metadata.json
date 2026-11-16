@@ -1,0 +1,47 @@
+{
+  "id": "7cc86abbf71b45f37eac",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/undo-in-mobile-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "‘Undo’ in mobile Gmail",
+  "published_at": "2011-04-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6593328535285672191",
+  "aliases": [],
+  "feed_published_at": "2011-04-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/undo-in-mobile-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-19",
+  "content_hash": "6fdc4cd60b9f9a0cd58b994232b48a66572cb211a1e12e3c9480c5f39bff6e8f",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/undo-in-mobile-gmail.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now undo archives, deletions, additions or removals of a label, or movement of a message or conversation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/7cc86abbf71b45f37eac",
+  "classification_input_hash": "0dc5336517e85dd8f7d6fe0d9df3604ce519aad50158d3a6cdb92a25e214f4fd"
+}

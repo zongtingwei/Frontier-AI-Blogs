@@ -1,0 +1,56 @@
+{
+  "id": "1949175bbbb1073544de",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/fast-tracking-genetic-leads-to-reverse-cellular-aging",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:40+00:00",
+  "title": "Fast-tracking genetic leads to reverse cellular aging",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/fast-tracking-genetic-leads-to-reverse-cellular-aging",
+  "description": "Biologists Omar Abudayyeh and Jonathan Gootenberg use Co-Scientist to scan thousands of papers and identify over 20 novel factors that could reverse cellular aging.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a241eb57fee08fc818d465ccc76e329ef0767bba91782d60375e7b7eaeb4e121",
+  "word_count": 307,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/fast-tracking-genetic-leads-to-reverse-cellular-aging",
+  "last_checked_at": "2026-11-16T11:03:47+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Having Co-Scientist analyse their screening data alongside the literature, that work is slashed to just a few days.",
+    "life-sciences": "Their lab runs huge genetic screens that flip thousands of genes on or off then reads how cells respond to these changes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:47+00:00",
+  "content_updated_at": "2026-11-16T11:03:47+00:00",
+  "path": "articles/google/2026/1949175bbbb1073544de",
+  "classification_input_hash": "9707f6cb2f6b5e026f6e30b7e2e87d4524dde033696f7ba235389a86f50d5a62"
+}

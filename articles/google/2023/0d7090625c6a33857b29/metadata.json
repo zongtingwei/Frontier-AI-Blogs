@@ -1,0 +1,47 @@
+{
+  "id": "0d7090625c6a33857b29",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/improving-table-placements-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Improving table placements in Google Docs",
+  "published_at": "2023-06-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5711357403643671559",
+  "aliases": [],
+  "feed_published_at": "2023-06-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/improving-table-placements-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-14",
+  "content_hash": "7df55e0ec0be2a7977def9e080c385199ff86d57f770f1d3fb0ab6db583de650",
+  "word_count": 232,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/improving-table-placements-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These features add more flexibility and control over the layout of text with tables in Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/0d7090625c6a33857b29",
+  "classification_input_hash": "728c894d60913689159c3b9687181af9998ef35a6a3290615a932908487032a6"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dd530028130fef8bc163",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/08/head-back-to-school-with-new-features.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Head back to school with new features in Google Classroom",
+  "published_at": "2015-08-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7269655762963318373",
+  "aliases": [],
+  "feed_published_at": "2015-08-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/08/head-back-to-school-with-new-features.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-08-24",
+  "content_hash": "1a017331dbb9e0c4b95cd19be83ff38ef6aed34dbb91b286bb281a1965ba43ea",
+  "word_count": 478,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/08/head-back-to-school-with-new-features.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "new features in Google Classroom to help them save time, engage with students, and keep everyone organized"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/dd530028130fef8bc163",
+  "classification_input_hash": "b59cfc40bc69e12dba1566f929db0d8e3a6db26295ef5273712c371daaa72a92"
+}

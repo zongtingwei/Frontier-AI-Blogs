@@ -1,0 +1,49 @@
+{
+  "id": "16f9544453cd2bcae7c7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/bringing-gemini-models-to-apple-developers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:58+00:00",
+  "title": "Bringing the latest Gemini models to Apple developers",
+  "published_at": "2026-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/bringing-gemini-models-to-apple-developers",
+  "description": "Apple developers can now securely call cloud-hosted Gemini models using the Foundation Models framework, and access Gemini in Xcode.",
+  "author": {
+    "@type": "Person",
+    "name": "Nicholas McNamara"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "615fe88b5a38e57d3bad9e174f8bb329e69851c7e572777ae106e00348cd0e0c",
+  "word_count": 591,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/bringing-gemini-models-to-apple-developers",
+  "last_checked_at": "2026-11-16T11:05:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the on-device Apple model and cloud-hosted Gemini models sit behind a shared API surface, so you can easily swap between local and cloud inference to fit your use case.",
+    "productivity": "Once configured, Gemini provides an agentic experience, helping you review code, fix bugs and build new features faster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:02+00:00",
+  "content_updated_at": "2026-11-16T11:05:02+00:00",
+  "path": "articles/google/2026/16f9544453cd2bcae7c7",
+  "classification_input_hash": "950f93759d930f7c4158eb4015d351f9a9e3aed604feab92b93804c3781dcd28"
+}

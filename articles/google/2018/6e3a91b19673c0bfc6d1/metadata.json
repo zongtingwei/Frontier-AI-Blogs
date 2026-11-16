@@ -1,0 +1,78 @@
+{
+  "id": "6e3a91b19673c0bfc6d1",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/objects-that-sound",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:17+00:00",
+  "title": "Objects that Sound",
+  "published_at": "2018-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/objects-that-sound",
+  "description": "Visual and audio events tend to occur together: a musician plucking guitar strings and the resulting melody; a wine glass shattering and the accompanying crash; the roar of a motorcycle as it acceler…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Relja Arandjelović"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Zisserman"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1705.08168",
+    "https://arxiv.org/abs/1712.06651",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1705.08168",
+      "label": "Look, Listen, and Learn"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.06651",
+      "label": "Objects that Sound"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.08168",
+      "label": "Look, Listen, and Learn"
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.06651",
+      "label": "Objects that Sound"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "efdd787f33f1c6eb76be2ee2f1af8a6e75253f93fbcf4490ae838946faa6b1f8",
+  "word_count": 1017,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/objects-that-sound",
+  "last_checked_at": "2026-11-16T11:04:24+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The unsupervised audio-visual correspondence task enables, with appropriate network design, two entirely new functionalities to be learnt: cross-modal retrieval, and semantic-based localisation of objects that sound."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:24+00:00",
+  "content_updated_at": "2026-11-16T11:04:24+00:00",
+  "path": "articles/google/2018/6e3a91b19673c0bfc6d1",
+  "classification_input_hash": "c774e6f36e4b81790da1891407afa198c07b67cd09fe74a6d7cc37683c790d34"
+}

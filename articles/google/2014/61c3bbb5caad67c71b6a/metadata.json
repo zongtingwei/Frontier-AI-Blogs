@@ -1,0 +1,47 @@
+{
+  "id": "61c3bbb5caad67c71b6a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/07/replace-image-in-google-docs-slides-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Replace image in Google Docs, Slides, and Drawings",
+  "published_at": "2014-07-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1708833805659785708",
+  "aliases": [],
+  "feed_published_at": "2014-07-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/07/replace-image-in-google-docs-slides-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-07-07",
+  "content_hash": "0e405aba58f78187a5a5db0601aafb69f493693c175a61c059e0185c1faf39e5",
+  "word_count": 71,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/07/replace-image-in-google-docs-slides-and.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "replace an image in a document, presentation, or drawing with a different one without changing the general size, layout, and properties applied to the original image"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/61c3bbb5caad67c71b6a",
+  "classification_input_hash": "88c685c36c7617980d6dd7f19ebf0075450fcbdab7345277ad0e640419a91120"
+}

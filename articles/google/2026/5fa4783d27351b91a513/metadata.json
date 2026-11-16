@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:08+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Pause and schedule automated workflows with the new “Wait until” step in Workspace Studio",
   "published_at": "2026-11-09",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-11-16T07:13:33+00:00",
   "path": "articles/google/2026/5fa4783d27351b91a513",
-  "classification_input_hash": "dd4eca084c1da4795f68e9d7532572bb7b1a0ad691e14884b6a1063187f64707"
+  "classification_input_hash": "dd4eca084c1da4795f68e9d7532572bb7b1a0ad691e14884b6a1063187f64707",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7096968399055933858",
+  "source_language": "en"
 }

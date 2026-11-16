@@ -1,0 +1,102 @@
+{
+  "id": "62b8266aaba4c1d97417",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/tf-replicator-distributed-machine-learning-for-researchers",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:19+00:00",
+  "title": "TF-Replicator: Distributed Machine Learning for Researchers",
+  "published_at": "2019-03-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/tf-replicator-distributed-machine-learning-for-researchers",
+  "description": "At DeepMind, the Research Platform Team builds infrastructure to empower and accelerate our AI research. Today, we are excited to share how we developed TF-Replicator, a software library that helps r…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Dominik Grewe"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter Buchlovsky"
+    },
+    {
+      "@type": "Person",
+      "name": "Chris Jones"
+    },
+    {
+      "@type": "Person",
+      "name": "David Budden"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Hennigan"
+    },
+    {
+      "@type": "Person",
+      "name": "Aedan Pope"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1809.11096",
+    "https://arxiv.org/abs/1902.00465",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1902.00465",
+      "label": "arXiv paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.11096",
+      "label": "BigGAN"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.11096",
+      "label": "BigGAN"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.11096",
+      "label": "BigGAN"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.11096",
+      "label": "BigGAN"
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.00465",
+      "label": "our arXiv paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8c7b4d0f60f342745ded4b6737caa669060d2122766c4b75c77e3c657ade0bd1",
+  "word_count": 1229,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/tf-replicator-distributed-machine-learning-for-researchers",
+  "last_checked_at": "2026-11-16T11:04:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Code written using TF-Replicator looks similar to code written in TensorFlow for a single device, allowing users the freedom to define their own model run loop."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:26+00:00",
+  "content_updated_at": "2026-11-16T11:04:26+00:00",
+  "path": "articles/google/2019/62b8266aaba4c1d97417",
+  "classification_input_hash": "c945b7a5c3ed0a549a5d35dbcd0a885eb431a4dbc9e2a71be2b00d6c2a992288"
+}

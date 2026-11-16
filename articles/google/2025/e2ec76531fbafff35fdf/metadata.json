@@ -1,0 +1,47 @@
+{
+  "id": "e2ec76531fbafff35fdf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-discover-sources",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:40+00:00",
+  "title": "New in NotebookLM: Discover sources from around the web",
+  "published_at": "2025-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-discover-sources",
+  "description": "NotebookLM has launched Discover Sources, which lets you add sources from the web to your notebook.",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Bignell"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "382bc6c41fa465eb61f4e117ee98f35f1483b8e9ca278924c7109e9a36126f9a",
+  "word_count": 384,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-discover-sources",
+  "last_checked_at": "2026-11-16T11:18:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can describe the topic you're interested in, and NotebookLM will bring back a curated collection of relevant sources from the web"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:51+00:00",
+  "content_updated_at": "2026-11-16T11:18:51+00:00",
+  "path": "articles/google/2025/e2ec76531fbafff35fdf",
+  "classification_input_hash": "3b204209a7dd353935d66cf25962efb1c90a98d0484d60313ecab346d7cfc100"
+}

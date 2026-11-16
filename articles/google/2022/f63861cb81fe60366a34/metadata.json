@@ -1,0 +1,43 @@
+{
+  "id": "f63861cb81fe60366a34",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/continuous-innovation-to-keep-you-safe-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-10-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "title": "Continuous innovation to keep you safe online",
+  "published_at": "2022-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-10-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/continuous-innovation-to-keep-you-safe-online",
+  "description": "For Cybersecurity Awareness Month, we’re sharing our progress and a few new technologies that help us keep more people safe online than anyone else.",
+  "author": {
+    "@type": "Person",
+    "name": "Jen Fitzpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e268a9e688e708d48423c87ec319ecdb8d605440989d41e37a34bd29c8759234",
+  "word_count": 967,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/continuous-innovation-to-keep-you-safe-online",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/f63861cb81fe60366a34",
+  "classification_input_hash": "84b9f9c6072040e2a84acdc99c2fc5718cb2c93e57f1fd54d9e5e7710a938403"
+}

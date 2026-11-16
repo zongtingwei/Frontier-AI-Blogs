@@ -1,0 +1,49 @@
+{
+  "id": "e0616775a3b94cd091d8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/full-stack-ai-explainer",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:54+00:00",
+  "title": "Ask an AI expert: What exactly is the full stack?",
+  "published_at": "2026-06-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/full-stack-ai-explainer",
+  "description": "A Google expert explains what it means to take a full-stack approach to AI and why it’s been the foundation of our AI work for so long.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "54c73412459a9a5bb9decb15e8db2df737c9977a2795c2cb6e307135efc4c43c",
+  "word_count": 1077,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/full-stack-ai-explainer",
+  "last_checked_at": "2026-11-16T11:04:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "An intentional AI stack needs a cohesive combination of layers to get a job done: compute infrastructure, an AI model, an orchestration platform and the user interfaces.",
+    "productivity": "You can build workflows to clean up your inbox or parse complex spreadsheets without ever having to write or even look at a single line of code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:55+00:00",
+  "content_updated_at": "2026-11-16T11:04:55+00:00",
+  "path": "articles/google/2026/e0616775a3b94cd091d8",
+  "classification_input_hash": "1fd030de94d8aa3e4cb57d7956850b7c6f1f96b9705fa87ba663a902451e2948"
+}

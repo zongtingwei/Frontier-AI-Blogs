@@ -1,0 +1,47 @@
+{
+  "id": "3551cb79e23a35bb4e51",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/czech-developer-helps-fellow-students-learn-remotely",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:33+00:00",
+  "title": "A Czech developer helps fellow students learn remotely",
+  "published_at": "2021-02-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/czech-developer-helps-fellow-students-learn-remotely",
+  "description": "See how one Czech developer helped his fellow students use Google Workspace to improve their online learning experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Jennfier Kohl"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bf1da54eadc2a044138cf32e598557d41e0fe80f4d87bb1a6ceaf8f157bb28ca",
+  "word_count": 469,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/czech-developer-helps-fellow-students-learn-remotely",
+  "last_checked_at": "2026-11-16T11:11:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These videos centered on helping them understand proper internet etiquette, how to find supplemental learning materials, and how to work with others virtually."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:40+00:00",
+  "content_updated_at": "2026-11-16T11:11:40+00:00",
+  "path": "articles/google/2021/3551cb79e23a35bb4e51",
+  "classification_input_hash": "2b3246ab5388ac56411bdc32aaaa67dbe134d4ab7a4b75d6257c2c38164b17af"
+}

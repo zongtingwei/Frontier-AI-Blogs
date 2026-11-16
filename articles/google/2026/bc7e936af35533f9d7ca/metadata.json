@@ -1,0 +1,49 @@
+{
+  "id": "bc7e936af35533f9d7ca",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-customer-round-up",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:12+00:00",
+  "title": "10 leading enterprises show why agents mean business",
+  "published_at": "2026-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-customer-round-up",
+  "description": "Capcom, Home Depot, Mars and more businesses that are turning AI into an operational advantage.",
+  "author": {
+    "@type": "Person",
+    "name": "Karthik Narain"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "25c4fce9d15928dd310440946d0d329ace91481f399b2b0577a3620b79e74d80",
+  "word_count": 1935,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-customer-round-up",
+  "last_checked_at": "2026-11-16T11:18:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "AI agents are moving out of the sandbox and onto the front lines, in engineering consoles and consumer apps, in retail scanners and bank branches, factories and power grids.",
+    "productivity": "These include Zen AI — a low-code platform allowing non-data scientists to build, test and deploy their own agents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:22+00:00",
+  "content_updated_at": "2026-11-16T11:18:22+00:00",
+  "path": "articles/google/2026/bc7e936af35533f9d7ca",
+  "classification_input_hash": "821cb9fa0bc9344d68172b0e449896d784ac117bd31e0213d822e5fe66b69504"
+}

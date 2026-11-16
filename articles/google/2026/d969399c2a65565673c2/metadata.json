@@ -1,0 +1,47 @@
+{
+  "id": "d969399c2a65565673c2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:10+00:00",
+  "title": "New ways to create personalized images in the Gemini app",
+  "published_at": "2026-04-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana",
+  "description": "Nano Banana 2 now uses your personal context and Google Photos to create images that reflect your unique life.",
+  "author": {
+    "@type": "Person",
+    "name": "Animish Sivaramakrishnan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1346aee6e9d548a5266fad7a1dd89cc2415ddff34fbc438ca88dce963ed9a999",
+  "word_count": 739,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana",
+  "last_checked_at": "2026-11-16T11:05:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It can use actual images of you and your loved ones to guide the image generation process."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:17+00:00",
+  "content_updated_at": "2026-11-16T11:05:17+00:00",
+  "path": "articles/google/2026/d969399c2a65565673c2",
+  "classification_input_hash": "f1fe8c3ac580f3ee4f359e89e1640c5f9525b4cef3983741003d96f0018f3b0a"
+}

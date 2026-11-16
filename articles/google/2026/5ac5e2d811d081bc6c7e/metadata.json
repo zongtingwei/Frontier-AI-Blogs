@@ -1,0 +1,49 @@
+{
+  "id": "5ac5e2d811d081bc6c7e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/create-and-refine-custom-avatars-in-Google-Vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Create and refine custom avatars in Google Vids",
+  "published_at": "2026-04-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7005199481982686334",
+  "aliases": [],
+  "feed_published_at": "2026-04-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:22+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/create-and-refine-custom-avatars-in-Google-Vids.html",
+  "language": "en",
+  "page_published_at": "2026-04-02",
+  "content_hash": "be471cfe6cf3c8cf5e5876d2aae359069cfa062703234affadec8fddefa56ec9",
+  "word_count": 492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/create-and-refine-custom-avatars-in-Google-Vids.html",
+  "last_checked_at": "2026-11-16T11:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Use a simple prompt or the guided form to create your initial avatar.",
+    "productivity": "Build an exclusive look that represents your specific team or organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:22+00:00",
+  "content_updated_at": "2026-11-16T11:05:22+00:00",
+  "path": "articles/google/2026/5ac5e2d811d081bc6c7e",
+  "classification_input_hash": "283d4935d6ae32551d153d1b47325b56374392f59f741cd0a26e4f90431d6a88"
+}

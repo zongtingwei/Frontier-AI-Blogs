@@ -1,0 +1,47 @@
+{
+  "id": "c23f7897dda5a3193355",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-research-team-tackles-big-challenges-with-science",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:31+00:00",
+  "title": "Google Research: accelerating scientific breakthroughs to real-world impact",
+  "published_at": "2025-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-research-team-tackles-big-challenges-with-science",
+  "description": "Here’s how Google Research’s approach is helping solve challenges in areas that affect so many people.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "407659d9cae67322637b1b966b0cf5e2b5e067da8276fad3edee5c2259fe9178",
+  "word_count": 964,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-research-team-tackles-big-challenges-with-science",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Our partners at Children’s Mercy in Kansas City used DeepSomatic to identify 10 new genetic variants in samples of childhood leukemia that were missed by previous techniques."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/c23f7897dda5a3193355",
+  "classification_input_hash": "c18d8c08871be8f212cbd8bc701f5d2569af2afb3120bb7cc04cbbe69c0280ab"
+}

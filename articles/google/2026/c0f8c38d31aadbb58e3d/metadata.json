@@ -1,0 +1,47 @@
+{
+  "id": "c0f8c38d31aadbb58e3d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/manage-apple-writing-tools-workspace-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Manage Apple Intelligence Writing Tools in Google Workspace iOS apps",
+  "published_at": "2026-01-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8256847866734369137",
+  "aliases": [],
+  "feed_published_at": "2026-01-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/manage-apple-writing-tools-workspace-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-02",
+  "content_hash": "fc00ebac3f0a030b66b85ba3c4927cbd1a574bda61bebcb18ddbea5404f930d9",
+  "word_count": 330,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/manage-apple-writing-tools-workspace-ios.html",
+  "last_checked_at": "2026-11-16T11:09:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When this setting is turned off by an admin, the \"Writing Tools\" option will not appear when a user selects text within participating Google Workspace apps on their iOS device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:11+00:00",
+  "content_updated_at": "2026-11-16T11:09:11+00:00",
+  "path": "articles/google/2026/c0f8c38d31aadbb58e3d",
+  "classification_input_hash": "aca55124db87e87c44082992e68491835d5204a32ee981dc6605122d63a1c82b"
+}

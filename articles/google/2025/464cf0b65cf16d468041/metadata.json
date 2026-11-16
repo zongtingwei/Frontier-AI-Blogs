@@ -1,0 +1,82 @@
+{
+  "id": "464cf0b65cf16d468041",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphafold-five-years-of-impact",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:30+00:00",
+  "title": "AlphaFold: Five years of impact",
+  "published_at": "2025-11-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphafold-five-years-of-impact",
+  "description": "Explore five years of AlphaFold’s impact on biology. Learn how this Nobel Prize-winning AI is accelerating scientific discovery globally",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "John Jumper"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Anna Koivuniemi"
+    },
+    {
+      "@type": "Organization",
+      "name": "AlphaFold team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f79a470d0de16959d20e1f96cf1106009f6d98027f74202c2ae1947552f75655",
+  "word_count": 390,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphafold-five-years-of-impact",
+  "last_checked_at": "2026-11-16T11:03:37+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "It can also generate the joint 3D structures of entire molecular complexes",
+    "productivity": "They used AlphaFold alongside comparative genomics to better understand how plants perceive changes in their environment, paving the way for more resilient crops.",
+    "life-sciences": "The model is designed to predict the structure and interactions of all of life's molecules — not just proteins, but DNA, RNA, and ligands (the small molecules that make up most drugs)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:37+00:00",
+  "content_updated_at": "2026-11-16T11:03:37+00:00",
+  "path": "articles/google/2025/464cf0b65cf16d468041",
+  "classification_input_hash": "a89e9e9b29b903c37c90055555cd4c69a008ee660e767aae8af6a018c54c5b5c"
+}

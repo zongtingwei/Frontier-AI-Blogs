@@ -1,0 +1,47 @@
+{
+  "id": "e3e0479aecc3d23fbb02",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-09-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - May 9, 2025",
+  "published_at": "2025-05-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7419369583740187930",
+  "aliases": [],
+  "feed_published_at": "2025-05-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-09-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-09",
+  "content_hash": "feabfccb068fc42502aa02d415e04c940f9ed736ebb9e110fe21a68403bb83d4",
+  "word_count": 823,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-09-2025.html",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini app users can now generate podcast-style conversations based on documents, slides, and Deep Research reports."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/e3e0479aecc3d23fbb02",
+  "classification_input_hash": "15a302f8d0645cc7512545c143019d504d71a9f7f61e35131ca56d85ba3680dc"
+}

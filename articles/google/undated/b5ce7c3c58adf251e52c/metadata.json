@@ -1,0 +1,52 @@
+{
+  "id": "b5ce7c3c58adf251e52c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "An Approach to Technical AGI Safety and Security",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/b5ce7c3c58adf251e52c",
+  "content_hash": "ab362855a8ede887607b430d1ff9832b5f68f6856ac8d86d443dd46b37d8f57a",
+  "file_hash": "df07271eead6a248a9f591f6c3f2f0bd3bbb2cf5b19bc1f04463bada732be285",
+  "file_path": "files/df07271eead6a248a9f591f6c3f2f0bd3bbb2cf5b19bc1f04463bada732be285.pdf",
+  "pages": 145,
+  "extraction_quality": {
+    "pages": 145,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "df07271eead6a248a9f591f6c3f2f0bd3bbb2cf5b19bc1f04463bada732be285",
+      "content_hash": "ab362855a8ede887607b430d1ff9832b5f68f6856ac8d86d443dd46b37d8f57a",
+      "path": "files/df07271eead6a248a9f591f6c3f2f0bd3bbb2cf5b19bc1f04463bada732be285.pdf",
+      "archived_at": "2026-11-16T15:23:43+00:00"
+    }
+  ],
+  "word_count": 81212,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:43+00:00",
+  "last_checked_at": "2026-11-16T15:23:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/agi-safety-paper",
+    "https://deepmind.google/blog/taking-a-responsible-path-to-agi"
+  ],
+  "content_updated_at": "2026-11-16T15:23:43+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:43+00:00"
+}

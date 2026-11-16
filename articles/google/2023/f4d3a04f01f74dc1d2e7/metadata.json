@@ -1,0 +1,43 @@
+{
+  "id": "f4d3a04f01f74dc1d2e7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/why-we-focus-on-ai-and-to-what-end",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:31+00:00",
+  "title": "Why we focus on AI (and to what end)",
+  "published_at": "2023-01-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/why-we-focus-on-ai-and-to-what-end",
+  "description": "Today we published a paper outlining why we pursue AI. Read on for a preview, or visit ai.google to see the paper in full.",
+  "author": {
+    "@type": "Person",
+    "name": "James Manyika"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2ac553aad63cb6d4f2d411079c738bd1d70e07b6daedf2ea1835e32f236b77f8",
+  "word_count": 700,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/why-we-focus-on-ai-and-to-what-end",
+  "last_checked_at": "2026-11-16T11:05:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:39+00:00",
+  "content_updated_at": "2026-11-16T11:05:39+00:00",
+  "path": "articles/google/2023/f4d3a04f01f74dc1d2e7",
+  "classification_input_hash": "520f60dc0269a7d3efe24b67c67ab819942b926584232f3d2a5cdb33d628c7ba"
+}

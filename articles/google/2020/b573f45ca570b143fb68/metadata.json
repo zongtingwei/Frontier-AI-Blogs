@@ -1,0 +1,51 @@
+{
+  "id": "b573f45ca570b143fb68",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Google COVID-19 Search Trends Symptoms Dataset: Anonymization Process Description (version 1.0)",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2009.01265",
+  "canonical_url": "https://arxiv.org/pdf/2009.01265",
+  "final_url": "https://arxiv.org/pdf/2009.01265",
+  "aliases": [
+    "https://arxiv.org/pdf/2009.01265"
+  ],
+  "published_at": "2020-09-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2020/b573f45ca570b143fb68",
+  "content_hash": "61cde62a718e9f93a894430b98c6cbc61184579bdbda6d8f82bb14e641a43311",
+  "file_hash": "359dce512fccb885f1c73d7a10d14b8b815fd98b974fc75864abe7dbd95f32c6",
+  "file_path": "files/359dce512fccb885f1c73d7a10d14b8b815fd98b974fc75864abe7dbd95f32c6.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "359dce512fccb885f1c73d7a10d14b8b815fd98b974fc75864abe7dbd95f32c6",
+      "content_hash": "61cde62a718e9f93a894430b98c6cbc61184579bdbda6d8f82bb14e641a43311",
+      "path": "files/359dce512fccb885f1c73d7a10d14b8b815fd98b974fc75864abe7dbd95f32c6.pdf",
+      "archived_at": "2026-11-16T15:35:11+00:00"
+    }
+  ],
+  "word_count": 2808,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:11+00:00",
+  "last_checked_at": "2026-11-16T15:35:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/using-symptoms-search-trends-inform-covid-19-research"
+  ],
+  "content_updated_at": "2026-11-16T15:35:11+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:11+00:00"
+}

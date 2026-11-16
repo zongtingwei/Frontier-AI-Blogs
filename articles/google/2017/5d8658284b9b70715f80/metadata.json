@@ -1,0 +1,47 @@
+{
+  "id": "5d8658284b9b70715f80",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/08/better-manage-large-events-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Better manage large events in Google Calendar",
+  "published_at": "2017-08-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4307149660616164147",
+  "aliases": [],
+  "feed_published_at": "2017-08-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/08/better-manage-large-events-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-08-08",
+  "content_hash": "371640761cdeb0cf264af8a834deb2b8b601c7e0441302e16701b72e7719e538",
+  "word_count": 293,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/08/better-manage-large-events-in-google.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "event organizers working on large events (200 or more guests) can"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/5d8658284b9b70715f80",
+  "classification_input_hash": "262f8182df633e1fd5fdf720940018d6b4a369c12c83b66bdbe14f453ef262cb"
+}

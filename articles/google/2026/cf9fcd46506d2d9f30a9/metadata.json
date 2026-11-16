@@ -1,0 +1,47 @@
+{
+  "id": "cf9fcd46506d2d9f30a9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/google-apps-script-workspace-core-service.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Apps Script is now a Google Workspace core service with enterprise-grade data protection",
+  "published_at": "2026-06-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6048414441470728740",
+  "aliases": [],
+  "feed_published_at": "2026-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:56+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/google-apps-script-workspace-core-service.html",
+  "language": "en",
+  "page_published_at": "2026-06-23",
+  "content_hash": "224e42080db73837d39bf37016d1a25194e3af360c2cf12b9649fe3d1c62a2bc",
+  "word_count": 290,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/google-apps-script-workspace-core-service.html",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Build internal add-ons to streamline organizational workflows and integrate with third-party APIs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2026/cf9fcd46506d2d9f30a9",
+  "classification_input_hash": "9ca2d313ca06bb55f14e80550775b81dd1614a334562781498a5f4bd5933a816"
+}

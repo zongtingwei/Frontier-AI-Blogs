@@ -1,0 +1,65 @@
+{
+  "id": "bd25a462035df271c121",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-06",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
+  ],
+  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
+  "published_at": "2024-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
+  "description": "Today, we’re announcing Gemini 2.0, our most capable AI model yet.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2401.13919"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2401.13919",
+      "label": "WebVoyager benchmark"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "edfa56df546a6c018fe40c06c25fc7dac5dee3744b9521d95ee46cddcf9e6b37",
+  "word_count": 2637,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
+  "last_checked_at": "2026-11-16T11:19:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "2.0 Flash now supports multimodal output like natively generated images mixed with text and steerable text-to-speech (TTS) multilingual audio."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:46+00:00",
+  "content_updated_at": "2026-11-16T11:19:46+00:00",
+  "path": "articles/google/2024/bd25a462035df271c121",
+  "classification_input_hash": "62434171bf3a82beab842945c7f056ff351d57e000b59e3f0367f495511baa2e",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024",
+      "language": "zh-tw",
+      "content_hash": "16086a6956ec5e181c2f43c0fe0172f579a808a9457bea4187b7a15680d9d96b",
+      "file": "original.zh-bce8d28bb410aa5e6db3.md"
+    }
+  ]
+}

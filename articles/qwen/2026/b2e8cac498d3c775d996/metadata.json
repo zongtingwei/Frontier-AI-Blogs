@@ -8,7 +8,8 @@
   "title": "Qwen3.5-Omni: Scaling Up, Toward Native Omni-Modal AGI",
   "published_at": "2026-03-30",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-03-30",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:07+00:00",
   "content_updated_at": "2026-11-16T08:39:07+00:00",
   "path": "articles/qwen/2026/b2e8cac498d3c775d996",
-  "classification_input_hash": "17740c58e468765a4a485828bc22c96a06fb5021fbaced1040e224d69851c0c0"
+  "classification_input_hash": "17740c58e468765a4a485828bc22c96a06fb5021fbaced1040e224d69851c0c0",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.5-omni",
+  "source_language": "en-US"
 }

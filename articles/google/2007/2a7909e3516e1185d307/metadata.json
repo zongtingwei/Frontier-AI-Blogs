@@ -1,0 +1,47 @@
+{
+  "id": "2a7909e3516e1185d307",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/06/domain-address-book-integrated-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Domain address book integrated in Gmail and Google Docs",
+  "published_at": "2007-06-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9198307123077943213",
+  "aliases": [],
+  "feed_published_at": "2007-06-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/06/domain-address-book-integrated-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-06-22",
+  "content_hash": "181d23e72264e2952c172da7023a44ae418645b3ed68ed35c403b5491151e9b4",
+  "word_count": 103,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/06/domain-address-book-integrated-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "compose a message or share a document and type the first few letters of a contact's name"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/2a7909e3516e1185d307",
+  "classification_input_hash": "c38e45286f64f5a3b8a896c7253410fb4e460e8f7916f9bf62412097759e27d9"
+}

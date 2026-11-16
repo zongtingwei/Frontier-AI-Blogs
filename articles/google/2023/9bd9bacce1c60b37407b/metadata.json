@@ -1,0 +1,50 @@
+{
+  "id": "9bd9bacce1c60b37407b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/responsible-ai-looking-back-at-2022-and-to-the-future",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:41+00:00",
+  "title": "Responsible AI: Looking back at 2022, and to the future",
+  "published_at": "2023-01-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/responsible-ai-looking-back-at-2022-and-to-the-future",
+  "description": "Looking back at Google’s 2022 progress in principled AI innovation and ahead to 2023 and beyond.",
+  "author": {
+    "@type": "Person",
+    "name": "Marian Croak"
+  },
+  "resources": [
+    "https://ai.google/static/documents/ai-principles-2022-progress-update.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/ai-principles-2022-progress-update.pdf",
+      "label": "4th annual AI Principles Progress Update"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "50155e024beb3632b495e3b14f1d6cd5b061f7ac69d54c753f6a5dabd99c64e3",
+  "word_count": 744,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/responsible-ai-looking-back-at-2022-and-to-the-future",
+  "last_checked_at": "2026-11-16T11:07:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:48+00:00",
+  "content_updated_at": "2026-11-16T11:07:48+00:00",
+  "path": "articles/google/2023/9bd9bacce1c60b37407b",
+  "classification_input_hash": "d068d92663f11a30b9fd93c6f2661e7f0786440d0d794a49a0b0774321c0cf70"
+}

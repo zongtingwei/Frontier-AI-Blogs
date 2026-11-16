@@ -1,0 +1,43 @@
+{
+  "id": "e7c59bbe2457c651fe56",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/gemini-enterprise-grade-data-protection",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:16+00:00",
+  "title": "The Gemini app will offer enterprise-grade data protection for all Google Workspace for Education institutions.",
+  "published_at": "2025-03-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-31",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/gemini-enterprise-grade-data-protection",
+  "description": "All Google Workspace for Education users have added data protection in the Gemini app, meaning their chats with Gemini are not human reviewed or used to train AI models.…",
+  "author": {
+    "@type": "Person",
+    "name": "Akshay Kirtikar"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "efa7a180313749121a8161313c1cb77b131a1b0a2fb16d420e119ac5ed3d5ae9",
+  "word_count": 228,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/gemini-enterprise-grade-data-protection",
+  "last_checked_at": "2026-11-16T11:35:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:28+00:00",
+  "content_updated_at": "2026-11-16T11:35:28+00:00",
+  "path": "articles/google/2025/e7c59bbe2457c651fe56",
+  "classification_input_hash": "33ba3aea65e7ca3300702bdb7ef31bf7a1c98f99ad24cde13b819756320bd5b4"
+}

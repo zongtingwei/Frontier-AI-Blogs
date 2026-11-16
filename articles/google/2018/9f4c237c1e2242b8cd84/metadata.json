@@ -1,0 +1,56 @@
+{
+  "id": "9f4c237c1e2242b8cd84",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/researching-patient-deterioration-with-the-us-department-of-veterans-affairs",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:26+00:00",
+  "title": "Researching patient deterioration with the US Department of Veterans Affairs",
+  "published_at": "2018-02-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/researching-patient-deterioration-with-the-us-department-of-veterans-affairs",
+  "description": "We’re excited to announce a medical research partnership with the US Department of Veterans Affairs (VA), one of the world’s leading healthcare organisations responsible for providing high-quality ca…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "86babe93d65861e803e456c33c5e397d9b24a831e23833b441da2cd8309b7582",
+  "word_count": 413,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/researching-patient-deterioration-with-the-us-department-of-veterans-affairs",
+  "last_checked_at": "2026-11-16T11:06:33+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we are analysing patterns from approximately 700,000 historical, depersonalised medical records in order to determine if machine learning can accurately identify the risk factors for patient deterioration"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:33+00:00",
+  "content_updated_at": "2026-11-16T11:06:33+00:00",
+  "path": "articles/google/2018/9f4c237c1e2242b8cd84",
+  "classification_input_hash": "3e60aa865d2f371b3e55f61f44e71cfca28d7ecc0bdf6ca480ae188b5b52c939"
+}

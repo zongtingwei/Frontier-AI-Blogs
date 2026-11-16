@@ -1,0 +1,47 @@
+{
+  "id": "a89c3339fa1c0d16357a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/02/new-google-docs-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Manage workflows and automate processes with the new Google Docs API",
+  "published_at": "2019-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5821987574281905951",
+  "aliases": [],
+  "feed_published_at": "2019-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/02/new-google-docs-api.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-02-11",
+  "content_hash": "dc76279b2735d44ca30a9420d00f654da30afc9e13d41b9aed1c6e31587ec1b7",
+  "word_count": 332,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/02/new-google-docs-api.html",
+  "last_checked_at": "2026-11-16T11:12:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the API will help automate common word processing tasks with the real-time editing and collaboration of Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:21+00:00",
+  "content_updated_at": "2026-11-16T11:12:21+00:00",
+  "path": "articles/google/2019/a89c3339fa1c0d16357a",
+  "classification_input_hash": "f0a850a93ea5ebdafcb81a52dc8fec38198f6ec46fc6358b06692c035b1ec49f"
+}

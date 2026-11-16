@@ -1,0 +1,51 @@
+{
+  "id": "ad4b1ba64b78c076596d",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2611.10110",
+  "canonical_url": "https://arxiv.org/pdf/2611.10110",
+  "final_url": "https://arxiv.org/pdf/2611.10110",
+  "aliases": [
+    "https://arxiv.org/pdf/2611.10110"
+  ],
+  "published_at": "2026-11-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/ad4b1ba64b78c076596d",
+  "content_hash": "825366fb4eeb982776958d3d56371642801dbdb8e5d149b9c2405bdcaf9048d8",
+  "file_hash": "53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a",
+  "file_path": "files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf",
+  "pages": 46,
+  "extraction_quality": {
+    "pages": 46,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a",
+      "content_hash": "825366fb4eeb982776958d3d56371642801dbdb8e5d149b9c2405bdcaf9048d8",
+      "path": "files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf",
+      "archived_at": "2026-11-16T15:20:34+00:00"
+    }
+  ],
+  "word_count": 27484,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-14T03:27:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:34+00:00",
+  "last_checked_at": "2026-11-16T15:20:34+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2026/homeopathic-learning"
+  ],
+  "content_updated_at": "2026-11-16T15:20:34+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:34+00:00"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "609f067e759dcd6254a1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/update-work-ai-responsible-innovation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:20+00:00",
+  "title": "An update on our work on AI and responsible innovation",
+  "published_at": "2020-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/update-work-ai-responsible-innovation",
+  "description": "An overview of what we’ve learned about developing AI responsibly, and how we’re applying these learnings in practice.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://ai.google/static/documents/ai-principles-1-year-progress-update-september-2019.pdf",
+    "https://arxiv.org/abs/2001.11990",
+    "https://arxiv.org/pdf/1910.11779.pdf",
+    "https://www.blog.google/documents/77/Googles_submission_to_EC_AI_consultation_1.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/ai-principles-1-year-progress-update-september-2019.pdf",
+      "label": "report"
+    },
+    {
+      "url": "https://www.blog.google/documents/77/Googles_submission_to_EC_AI_consultation_1.pdf",
+      "label": "submission"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1910.11779.pdf",
+      "label": "effective techniques"
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.11990",
+      "label": "method"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "103df170ddcaccfc5a292c13449d107a9264231bab0eb19ae4dc299e23dae762",
+  "word_count": 1766,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/update-work-ai-responsible-innovation",
+  "last_checked_at": "2026-11-16T11:08:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "They did not approve open-sourcing of TTS models, due to the risk that someone might misuse them to build harmful deepfakes and distribute misinformation.",
+    "productivity": "The course coaches employees on asking critical questions to spot potential ethical issues, such as whether an AI application might lead to economic or educational exclusion, or cause physical, psychological, social or environmental harm."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:28+00:00",
+  "content_updated_at": "2026-11-16T11:08:28+00:00",
+  "path": "articles/google/2020/609f067e759dcd6254a1",
+  "classification_input_hash": "879ec39ef4a14135fb517e1602e381f4d0c338045e615032b62f4066471522f0"
+}

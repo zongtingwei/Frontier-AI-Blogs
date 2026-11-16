@@ -1,0 +1,51 @@
+{
+  "id": "52447a2c498a8f79bc11",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "WeatherNext 3: Increasing resolution and performance of global weather models with raw observations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2609.03582",
+  "canonical_url": "https://arxiv.org/pdf/2609.03582",
+  "final_url": "https://arxiv.org/pdf/2609.03582",
+  "aliases": [
+    "https://arxiv.org/pdf/2609.03582"
+  ],
+  "published_at": "2026-09-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/52447a2c498a8f79bc11",
+  "content_hash": "167167d1598879051fb613d8abb0b77929cb6d7e3cb0f8a2fd4eb8939e7c1221",
+  "file_hash": "111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89",
+  "file_path": "files/111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89",
+      "content_hash": "167167d1598879051fb613d8abb0b77929cb6d7e3cb0f8a2fd4eb8939e7c1221",
+      "path": "files/111cd32ff40ca75dcb2a765d70865b8d74fecb22defe7b2f018860383e978c89.pdf",
+      "archived_at": "2026-11-16T15:37:20+00:00"
+    }
+  ],
+  "word_count": 16270,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:37:20+00:00",
+  "last_checked_at": "2026-11-16T15:37:20+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3"
+  ],
+  "content_updated_at": "2026-11-16T15:37:20+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:37:20+00:00"
+}

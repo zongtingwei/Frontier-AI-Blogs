@@ -1,0 +1,51 @@
+{
+  "id": "fffb9a11309725076169",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Neuroscience-Inspired Artificial Intelligence",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/ai-and-neuroscience-a-virtuous-circle/Neuron.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/ai-and-neuroscience-a-virtuous-circle/Neuron.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/ai-and-neuroscience-a-virtuous-circle/Neuron.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/ai-and-neuroscience-a-virtuous-circle/Neuron.pdf"
+  ],
+  "published_at": "2017-07-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/fffb9a11309725076169",
+  "content_hash": "26f85fb6a2ac331041bf01d68e65886f2471789cf024206f4f866726f8157cba",
+  "file_hash": "24cdd7282acb17d851b84ee27ef05cdeae5c978dd6f4531fbe493b3fce812659",
+  "file_path": "files/24cdd7282acb17d851b84ee27ef05cdeae5c978dd6f4531fbe493b3fce812659.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "24cdd7282acb17d851b84ee27ef05cdeae5c978dd6f4531fbe493b3fce812659",
+      "content_hash": "26f85fb6a2ac331041bf01d68e65886f2471789cf024206f4f866726f8157cba",
+      "path": "files/24cdd7282acb17d851b84ee27ef05cdeae5c978dd6f4531fbe493b3fce812659.pdf",
+      "archived_at": "2026-11-16T15:28:03+00:00"
+    }
+  ],
+  "word_count": 13565,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:03+00:00",
+  "last_checked_at": "2026-11-16T15:28:03+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/ai-and-neuroscience-a-virtuous-circle"
+  ],
+  "content_updated_at": "2026-11-16T15:28:03+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:03+00:00"
+}

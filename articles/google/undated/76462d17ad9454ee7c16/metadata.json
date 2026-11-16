@@ -1,0 +1,52 @@
+{
+  "id": "76462d17ad9454ee7c16",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 3 Pro Image Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-3-pro-image",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Image-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Image-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-3-pro-image",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-3-Pro-Image-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 20 November 2025",
+  "date_source": null,
+  "path": "articles/google/undated/76462d17ad9454ee7c16",
+  "content_hash": "af8d1463cfc39d971f7554bed3af2a0c08d925e422d00073b7ac47be3bb8c57e",
+  "file_hash": "41109d8b6467be8aeb42df84132894a321d64145a4152ac2153211e2d018dea1",
+  "file_path": "files/41109d8b6467be8aeb42df84132894a321d64145a4152ac2153211e2d018dea1.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "41109d8b6467be8aeb42df84132894a321d64145a4152ac2153211e2d018dea1",
+      "content_hash": "af8d1463cfc39d971f7554bed3af2a0c08d925e422d00073b7ac47be3bb8c57e",
+      "path": "files/41109d8b6467be8aeb42df84132894a321d64145a4152ac2153211e2d018dea1.pdf",
+      "archived_at": "2026-11-16T15:20:41+00:00"
+    }
+  ],
+  "word_count": 1627,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:41+00:00",
+  "last_checked_at": "2026-11-16T15:20:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:41+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:41+00:00"
+}

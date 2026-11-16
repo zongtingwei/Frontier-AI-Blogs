@@ -1,0 +1,43 @@
+{
+  "id": "7c9fbea7bf0d90e746ca",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/one-step-closer-to-a-passwordless-future",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-05-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:04+00:00",
+  "title": "One step closer to a passwordless future",
+  "published_at": "2022-05-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-05-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/one-step-closer-to-a-passwordless-future",
+  "description": "Over the next year all major device platforms have committed to building in support for passwordless FIDO Sign-in standards.",
+  "author": {
+    "@type": "Person",
+    "name": "Sampath Srinivas"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ee92d82d892636620cc388534f7b841ff1b5d0b6ed94f62d2e34ba8bd6d3d8ba",
+  "word_count": 419,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/one-step-closer-to-a-passwordless-future",
+  "last_checked_at": "2026-11-16T11:11:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:11+00:00",
+  "content_updated_at": "2026-11-16T11:11:11+00:00",
+  "path": "articles/google/2022/7c9fbea7bf0d90e746ca",
+  "classification_input_hash": "fd35efafa2ea2731d3331e5c83bfeeac0ab01e5b2b63ea12ef6d17426a636b4d"
+}

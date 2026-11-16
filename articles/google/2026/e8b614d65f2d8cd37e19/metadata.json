@@ -1,0 +1,54 @@
+{
+  "id": "e8b614d65f2d8cd37e19",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:13+00:00",
+  "title": "Stitch’s DESIGN.md format is now open-source so you can use it across platforms.",
+  "published_at": "2026-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md",
+  "description": "We’ve open-sourced the draft specification for DESIGN.md, so it can be used across any single tool or platform.",
+  "author": {
+    "@type": "Person",
+    "name": "Cassia Xu"
+  },
+  "resources": [
+    "https://github.com/google-labs-code/design.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-labs-code/design.md",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e402448903297661540ac7c7b4ddd184faf7b9c330208b25f2456439700ad9af",
+  "word_count": 171,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-design-md",
+  "last_checked_at": "2026-11-16T11:18:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Instead of guessing intent, AI agents can know exactly what a color is for, and can validate their choices against WCAG accessibility rules."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:24+00:00",
+  "content_updated_at": "2026-11-16T11:18:24+00:00",
+  "path": "articles/google/2026/e8b614d65f2d8cd37e19",
+  "classification_input_hash": "34b253ef137f51fa8fd52d80a683f52b73ef62876b9e14d4deaa34d6a517c0e8"
+}

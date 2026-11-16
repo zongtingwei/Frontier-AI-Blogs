@@ -1,0 +1,49 @@
+{
+  "id": "e5ffc7387e64d78b0566",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Now available: Create AI agents to automate work with Google Workspace Studio ",
+  "published_at": "2025-12-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8683894377755150825",
+  "aliases": [],
+  "feed_published_at": "2025-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-03",
+  "content_hash": "5107b66f8c250099c0e40d5948e3bd38d0cb7db242859a369903301a89f45106",
+  "word_count": 756,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/workspace-studio.html",
+  "last_checked_at": "2026-11-16T11:09:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "End users can simply describe what they want to automate in plain language (e.g., \"every Friday, ping me to update my tracker\"), and Gemini will create it.",
+    "productivity": "Agents can reason through problems and adapt to new information, tackling complex workflows such as intelligent prioritization, support issue triage, smart approvals, content generation, and sentiment analysis."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:21+00:00",
+  "content_updated_at": "2026-11-16T11:09:21+00:00",
+  "path": "articles/google/2025/e5ffc7387e64d78b0566",
+  "classification_input_hash": "ff47eaf9ef1f631fd4934ab855700c2d9465a236295f37a90b6cf5b6b6273d7f"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "3bf04f2d072dc8fbb2d0",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/wavenet-a-generative-model-for-raw-audio",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:49+00:00",
+  "title": "WaveNet: A generative model for raw audio",
+  "published_at": "2016-09-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/wavenet-a-generative-model-for-raw-audio",
+  "description": "This post presents WaveNet, a deep generative model of raw audio waveforms. We show that WaveNets are able to generate speech which mimics any human voice and which sounds more natural than the best …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Aäron van den Oord"
+    },
+    {
+      "@type": "Person",
+      "name": "Sander Dieleman"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1601.06759",
+    "https://arxiv.org/abs/1606.05328",
+    "https://arxiv.org/pdf/1609.03499.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1609.03499.pdf",
+      "label": "WaveNet"
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.06759",
+      "label": "PixelRNN"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.05328",
+      "label": "PixelCNN"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1609.03499.pdf",
+      "label": "WaveNet: A Generative Model for Raw Audio"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1cc5bf69c31bca76c22f1efba6feaf7c51261a7fb018832b9ca0d13258709241",
+  "word_count": 1189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/wavenet-a-generative-model-for-raw-audio",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This post presents WaveNet, a deep generative model of raw audio waveforms. We show that WaveNets are able to generate speech which mimics any human voice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2016/3bf04f2d072dc8fbb2d0",
+  "classification_input_hash": "0a8153cea545585733cd2514e2c999a285e26e0425ad2dce363778cc18923bdd"
+}

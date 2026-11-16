@@ -1,0 +1,47 @@
+{
+  "id": "4653f3ec7ab1c2ab6af3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/improved-visibility-in-google-meet-on.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Improved visibility in Google Meet on web",
+  "published_at": "2021-09-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6547800469026247601",
+  "aliases": [],
+  "feed_published_at": "2021-09-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/improved-visibility-in-google-meet-on.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-20",
+  "content_hash": "a6412b1456ce5cd06dafb3f1b8e1a88d74ab6b8a173166322b2fbc91dd2051ac",
+  "word_count": 191,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/improved-visibility-in-google-meet-on.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Meet on the web now automatically detects when a user appears underexposed and enhances the brightness to improve their visibility."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/4653f3ec7ab1c2ab6af3",
+  "classification_input_hash": "456975e52507aa5edb194f2d98ba47ae299fb071fd54fc4a83608c6ee66d8e4e"
+}

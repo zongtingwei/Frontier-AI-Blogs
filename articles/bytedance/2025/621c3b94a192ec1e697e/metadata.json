@@ -1,0 +1,51 @@
+{
+  "id": "621c3b94a192ec1e697e",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:30:20+00:00",
+  "url": "https://seed.bytedance.com/en/blog/embarking-on-the-unknown-frontiers-of-ai-bytedance-launches-seed-edge-research-program",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true"
+  ],
+  "title": "Embarking on the Unknown Frontiers of AI: ByteDance Launches Seed Edge Research Program!",
+  "published_at": "2025-01-23",
+  "source_language": "en",
+  "source_identity": "seed:1763522576187",
+  "aliases": [],
+  "feed_published_at": "2025-01-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:30:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/embarking-on-the-unknown-frontiers-of-ai-bytedance-launches-seed-edge-research-program",
+  "description": "Embarking on the Unknown Frontiers of AI: ByteDance Launches Seed Edge Research Program!",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-23",
+  "content_hash": "84032a4087fea998cfed79aa9fe929797da37ecee247625df433995a0d543d93",
+  "word_count": 624,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/embarking-on-the-unknown-frontiers-of-ai-bytedance-launches-seed-edge-research-program",
+  "last_checked_at": "2026-11-16T11:30:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Embarking on the Unknown Frontiers of AI: ByteDance Launches Seed Edge Research Program!",
+    "productivity": "Embarking on the Unknown Frontiers of AI: ByteDance Launches Seed Edge Research Program!",
+    "life-sciences": "Embarking on the Unknown Frontiers of AI: ByteDance Launches Seed Edge Research Program!"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:30:51+00:00",
+  "content_updated_at": "2026-11-16T11:30:51+00:00",
+  "path": "articles/bytedance/2025/621c3b94a192ec1e697e",
+  "classification_input_hash": "8ffe9f91911f6ed7dbf9ae5c41aa8a2289626236c70adcca6e306d9f62b28553"
+}

@@ -1,0 +1,21 @@
+# Explore Benjamin Franklin’s scientific discoveries on NotebookLM
+
+Source: https://blog.google/company-news/outreach-and-initiatives/arts-culture/benjamin-franklin-notebooklm
+
+# Explore Benjamin Franklin’s scientific discoveries on NotebookLM
+
+Benjamin Franklin is celebrated for his relentless curiosity, which led to transformative inventions like bifocals and the lightning rod. A true polymath, his ingenuity shaped American democracy and human knowledge. This spirit of innovation drives a new collaboration between the [Royal Society](https://artsandculture.google.com/partner/the-royal-society) (the UK's national academy of sciences), [Google Arts & Culture](https://artsandculture.google.com/) and [Google NotebookLM](https://notebooklm.google/) to launch a [Featured Notebook](https://notebooklm.google.com/) called [*The Science of Benjamin Franklin*](https://notebooklm.google.com/notebook/6c9bffc6-5a5d-417f-be86-a9653e0358e2).
+
+By opening up the Royal Society’s archives in new ways through [this NotebookLM resource](https://notebooklm.google.com/notebook/6c9bffc6-5a5d-417f-be86-a9653e0358e2), we are providing a unique opportunity to explore a remarkable record of modern science’s development. As a pioneering scientist and innovator, Franklin’s work can now be rediscovered by new audiences who can engage directly with his scientific legacy through this interactive tool.
+
+Researching his original 18-century scientific papers, detailed manuscripts and handwritten letters from the Royal Society archives can be quite challenging — and this is where AI can help. NotebookLM can process these documents, along with contemporary high-quality secondary sources, to create various artifacts such as Study Guides and Video Explainers. The resource documents Franklin’s key scientific contributions to natural philosophy, emphasizing his formulation of the single-fluid theory of electricity and his invention of the lightning rod. It also illustrates how Franklin strategically leveraged his international scientific reputation to cultivate political influence and secure the critical French alliance during the American Revolution. NotebookLM enhances this exploration with a range of interactive features, including:
+
+- The “Chat” panel lets you engage with the content of the sources. You can ask questions about his exchanges with other thinkers, like Peter Collinson, the London Quaker merchant and Fellow of the Royal Society who supplied Franklin with his first electrical apparatus, and Joseph Priestley, a dissenting minister and natural philosopher who became Franklin’s close friend and collaborator on experiments concerning electricity and air.
+- An Audio Overview discussion between two [AI hosts](https://notebooklm.google.com/notebook/6c9bffc6-5a5d-417f-be86-a9653e0358e2?artifactId=502c7e36-c0be-4e02-8db2-8abc2f4483bb) tracing Franklin’s evolution from British loyalist to American revolutionary
+- A [Video Overview](https://notebooklm.google.com/notebook/6c9bffc6-5a5d-417f-be86-a9653e0358e2?artifactId=cca69682-8298-406c-a5c3-69221eaa111c) on his life, legacy and experiments
+- A [slide deck](https://notebooklm.google.com/notebook/6c9bffc6-5a5d-417f-be86-a9653e0358e2?artifactId=7d1da5ff-297a-4493-a8e9-ddf67116ee25) about his correspondence with Joseph Priestley
+- A [quiz](https://notebooklm.google.com/notebook/6c9bffc6-5a5d-417f-be86-a9653e0358e2?artifactId=963e31e4-3225-4953-be22-3685bde073bf) to test users’ understanding of Franklin’s scientific concepts
+
+This Featured Notebook underscores the long-term partnership between Google Arts & Culture and the Royal Society. Since 2018, the institution has used the platform to tell 45+ engaging digital exhibitions around the history of science and inventors, including [*Science Made Visible: Drawings, Prints, Objects*](https://artsandculture.google.com/story/4AWRobbRe6LpIA), exploring 17th-century "scientific seeing," and [*Trailblazing Fellows*](https://artsandculture.google.com/story/hQUBH3ckYJLiKQ), tracking the struggle for the recognition of women's contribution to science.
+
+We invite you to explore the mind of the printer who tamed the lightning and helped found a nation today: [The Science of Benjamin Franklin Notebook](https://notebooklm.google.com/notebook/6c9bffc6-5a5d-417f-be86-a9653e0358e2).

@@ -1,0 +1,56 @@
+{
+  "id": "4d445f5881dd247c0523",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-ai-health-equity",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:19+00:00",
+  "title": "3 ways we are building equity into our health work",
+  "published_at": "2024-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-health-equity",
+  "description": "As medical AI evolves, we unveil tools and resources to help identify and mitigate biases that could negatively impact health outcomes.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Ivor Horn"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2403.12025"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2403.12025",
+      "label": "A Toolbox for Surfacing Health Equity Harms and Biases in Large Language Models"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6c7888b4be6f9cb0369ae5badac899cc78e7569893116ebce46aa9b5d9091afb",
+  "word_count": 721,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-health-equity",
+  "last_checked_at": "2026-11-16T11:10:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "This paper provides a framework for how to assess if medical large language models (LLMs) may perpetuate historical biases and provides a collection of seven adversarial testing datasets called “EquityMedQA” as a guidepost.",
+    "life-sciences": "Dermatologists and research teams then helped identify diagnoses on each image and labeled them based on two skin-tone scales to make sure it included an expansive collection of conditions and skin types."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:27+00:00",
+  "content_updated_at": "2026-11-16T11:10:27+00:00",
+  "path": "articles/google/2024/4d445f5881dd247c0523",
+  "classification_input_hash": "806b9d2951a4724745f236d893d359fb703b6f2a90a6b11ce47eca62a7c4cc60"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "150c8069242a4924c24c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/helping-people-understand-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:59+00:00",
+  "title": "Helping people understand AI",
+  "published_at": "2022-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/helping-people-understand-ai",
+  "description": "Patrick Gage Kelley from Google’s Trust & Safety team discusses ways to make sure people understand how AI works and impacts their daily lives.",
+  "author": {
+    "@type": "Person",
+    "name": "Grace Wu"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2009.00246",
+    "https://arxiv.org/abs/2012.00874"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2009.00246",
+      "label": "ethical case studies"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.00874",
+      "label": "this paper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4f7ea9337add0b06ef173b2b7d74d0e68ae35055e16222c7abc42dc6193dd7c8",
+  "word_count": 903,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/helping-people-understand-ai",
+  "last_checked_at": "2026-11-16T11:09:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:06+00:00",
+  "content_updated_at": "2026-11-16T11:09:06+00:00",
+  "path": "articles/google/2022/150c8069242a4924c24c",
+  "classification_input_hash": "3e1f0f16247ffdf9649f25e4791b2b6176aa7fc37b0f090867de4637d773aa71"
+}

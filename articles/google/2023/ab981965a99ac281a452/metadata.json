@@ -1,0 +1,68 @@
+{
+  "id": "ab981965a99ac281a452",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:05+00:00",
+  "title": "A catalogue of genetic mutations to help pinpoint the cause of diseases",
+  "published_at": "2023-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases",
+  "description": "New AI tool classifies the effects of 71 million ‘missense’ mutations \nUncovering the root causes of disease is one of the greatest challenges in human genetics. With millions of possible mutations …",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/deepmind/alphamissense",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/alphamissense"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/alphamissense",
+      "label": "model code for AlphaMissense"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphamissense",
+      "label": "Download AlphaMissense code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f607b5efa2775cf0d955c0d3b545005ebcece28bc762c5999616fade5373019c",
+  "word_count": 1406,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases",
+  "last_checked_at": "2026-11-16T11:03:08+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "AlphaMissense combines structural context and protein language modelling, and is fine-tuned on human and primate variant population frequency databases.",
+    "productivity": "By using AI predictions, researchers can get a preview of results for thousands of proteins at a time, which can help to prioritise resources and accelerate more complex studies.",
+    "life-sciences": "Missense variants are genetic mutations that can affect the function of human proteins. In some cases, they can lead to diseases such as cystic fibrosis, sickle-cell anaemia, or cancer."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:08+00:00",
+  "content_updated_at": "2026-11-16T11:03:08+00:00",
+  "path": "articles/google/2023/ab981965a99ac281a452",
+  "classification_input_hash": "1c471c5d9e01d8b9654ac1144c30030b2db9628eb3350cae617656577b46d041"
+}

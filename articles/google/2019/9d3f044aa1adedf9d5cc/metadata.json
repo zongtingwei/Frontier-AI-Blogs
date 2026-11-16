@@ -1,0 +1,47 @@
+{
+  "id": "9d3f044aa1adedf9d5cc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/05/new-videoconferencing-jamboard-hangouts-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Choose your videoconferencing option on Jamboard by June 30",
+  "published_at": "2019-05-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3224330699570230540",
+  "aliases": [],
+  "feed_published_at": "2019-05-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/05/new-videoconferencing-jamboard-hangouts-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-05-13",
+  "content_hash": "cb79d10db0ce5ff53ac3b8a6b460e22005c0bca4c8d356683379cc348fa3229a",
+  "word_count": 622,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/05/new-videoconferencing-jamboard-hangouts-meet.html",
+  "last_checked_at": "2026-11-16T11:12:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, you can have a video conferencing call, a collaborative session with the digital whiteboard, or both at once—all with a single Jamboard."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:15+00:00",
+  "content_updated_at": "2026-11-16T11:12:15+00:00",
+  "path": "articles/google/2019/9d3f044aa1adedf9d5cc",
+  "classification_input_hash": "c9387634455b2dd5a83ab85529c9ba22f165a344702a899eba67e8eb41f88668"
+}

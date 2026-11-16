@@ -1,0 +1,47 @@
+{
+  "id": "1588ac6a1c9761ec8629",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-july-2019",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:17+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in July",
+  "published_at": "2019-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-july-2019",
+  "description": "July was a month for barbecue, ice cream and sunshine. Here at Google Cloud, we managed to squeeze in some of what we consider cloud computing fireworks, like a supercomputing record and new partner in bringing more storage options to businesses. The internet, under the seaIt’s easy to imagine all of what we do on the internet as just sort of floating around in the air. But there are actually thick cables under our oceans that carry data around the world, so we can get our email and web search results quickly. Google fully funds some cables, while others are shared. The new Equiano subsea cable will connect Europe and Africa once it’s done. It includes cool technological advances that give this cable 20 times the network capacity of the last one built to serve this region. G Suite gets even more security featuresIn Tokyo last month, we hosted another cloud conference where one of the big topics was security and how it works within our products. At the event, we announced that Google’s Advanced Protection Program now works with G Suite, so people whose data is at risk of online attack (think high-level executives) can be protected with help from IT. We also brought IT administrators new auto-alerts in their tools to help them see and prevent risky activity in their company. It’s powered by machine learning models.Storing files is a big jobFile storage enables businesses to store lots of files that users or apps need to access simultaneously. Of course, on a business scale, there can be thousands or millions of these files, so the underlying systems need to be able to handle that volume. Last month we announced that Elastifile is now a part of Google Cloud. Elastifile will be integrated with our Cloud Filestore product. This will help those managing large file systems to scale them quickly. Cloud beats not-cloud in machine learning benchmark Cloud TPU Pods are Google’s supercomputers built just for machine learning. They get faster in each generation of hardware—they’re now in v3—and set three new performance records last month in an industry benchmarking exercise. It used to be that this type of speed could only be achieved with on-premises systems, meaning hardware physically located and operated in a data center. Google Cloud is the only provider of public cloud technology that has been able to do these tasks faster than an on-premises system can. School’s not out for summer, after allCloud computing, like most things related to technology, is constantly changing. New concepts and products arrive regularly, and even the most experienced IT pros can learn new things. We offer lots of different classes and certificates, and just added a new class to our Google Cloud course catalog: the Architecting with Google Kubernetes Engine (GKE) Specialization. It uses both lectures and hands-on labs to demonstrate how Kubernetes works. It’s a new way of organizing and managing all the information that lives in your cloud, so there’s a lot to learn about how it works and how to get started using it.That’s all for July! Stay up to date with Google Cloud on our blog.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "866aad997513b2d859129b01bbd654db0767853b1dfbfe24c769dc3ceb48924a",
+  "word_count": 686,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-july-2019",
+  "last_checked_at": "2026-11-16T11:20:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It uses both lectures and hands-on labs to demonstrate how Kubernetes works."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:28+00:00",
+  "content_updated_at": "2026-11-16T11:20:28+00:00",
+  "path": "articles/google/2019/1588ac6a1c9761ec8629",
+  "classification_input_hash": "a9432013a5670e425cc73f1a52b3c7bebd34c5e909f080323136cdf422d7c803"
+}

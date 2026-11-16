@@ -1,0 +1,51 @@
+{
+  "id": "d03b0c3cffb801dae5e0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:32+00:00",
+  "title": "Study in The Lancet suggests AI could improve patient-physician relationships.",
+  "published_at": "2026-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet",
+  "description": "A peer-reviewed study in The Lancet evaluates Google's AMIE medical AI in a real-world primary care clinic.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Schaekermann"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3c11ff105591ec8b48cad1295a8f5984490c6809ef49428076259401b8b42266",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet",
+  "last_checked_at": "2026-11-16T11:02:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "AMIE’s differential diagnoses also matched the doctors’ final diagnoses 90% of the time.",
+    "productivity": "clinicians reported that the AI summaries helped them prepare for visits in 75% of cases and influenced their approach to care in more than half.",
+    "life-sciences": "Supervising physicians monitored the interactions in real time, and not a single conversation needed to be interrupted based on predefined safety criteria."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:39+00:00",
+  "content_updated_at": "2026-11-16T11:02:39+00:00",
+  "path": "articles/google/2026/d03b0c3cffb801dae5e0",
+  "classification_input_hash": "9cf720cde4465d7892389b00dd07f5b05674206785393063898a849941a5d34a"
+}

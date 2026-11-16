@@ -1,0 +1,49 @@
+{
+  "id": "52aa7b8ad42c4d3f8ec2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:56+00:00",
+  "title": "Gemini Spark now integrates with Chrome",
+  "published_at": "2026-07-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026",
+  "description": "An overview of the latest Gemini Spark updates, including new Chrome web browsing capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Coimbra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "813aa2f712620887dce70503a099613f996eff37fabe76577352bff795e14ba4",
+  "word_count": 185,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026",
+  "last_checked_at": "2026-11-16T11:03:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "keeping you in the loop on sensitive actions, such as payments, by handing the task back to you.",
+    "productivity": "Spark can use your logged-in accounts and saved passwords to handle tedious web errands, like scheduling viewings for apartments you’ve saved or researching flight options and starting the booking process."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:03+00:00",
+  "content_updated_at": "2026-11-16T11:03:03+00:00",
+  "path": "articles/google/2026/52aa7b8ad42c4d3f8ec2",
+  "classification_input_hash": "cccf97509ce1d2a0f15bcb972326f24c279bae999486aaa56d6d117275cc6311"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ab70061e75f60f8e4e9e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/an-update-on-web-publisher-controls",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:34+00:00",
+  "title": "An update on web publisher controls",
+  "published_at": "2023-09-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/an-update-on-web-publisher-controls",
+  "description": "We’re announcing Google-Extended, a new control that web publishers can use to manage whether their sites help improve Bard and Vertex AI generative APIs, including future generations of models that power those products.",
+  "author": {
+    "@type": "Person",
+    "name": "Danielle Romain"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "53820a03d6f3cf2c59f28da35943029e77cc47c5eb7fcbd3cb43bb9962b3d39e",
+  "word_count": 242,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/an-update-on-web-publisher-controls",
+  "last_checked_at": "2026-11-16T11:07:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Making simple and scalable controls, like Google-Extended, available through robots.txt is an important step in providing transparency and control that we believe all providers of AI models should make available."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:41+00:00",
+  "content_updated_at": "2026-11-16T11:07:41+00:00",
+  "path": "articles/google/2023/ab70061e75f60f8e4e9e",
+  "classification_input_hash": "f86758f8e84886bf4b23b0087af3ad412380fe0cb56405c950325491a711e07a"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "dba3acb684955120a95e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/ai-workspace-chromebook-iste-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:42+00:00",
+  "title": "Updates on how we're using AI to support students and educators",
+  "published_at": "2024-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/ai-workspace-chromebook-iste-2024",
+  "description": "New features from Google for Education, including Gemini for teens and Chromebook Plus.",
+  "author": {
+    "@type": "Person",
+    "name": "Shantanu Sinha"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/guardians_guide_to_ai_in_education.pdf",
+    "https://services.google.com/fh/files/misc/iste24_gfe_launch_guide.pdf",
+    "https://storage.googleapis.com/gweb-interland.appspot.com/BeInternetAwesome%20_%20MediaLiteracyHandbook_June2024.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/guardians_guide_to_ai_in_education.pdf",
+      "label": "Guardian's Guide to AI in education"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-interland.appspot.com/BeInternetAwesome%20_%20MediaLiteracyHandbook_June2024.pdf",
+      "label": "Media Literacy Handbook"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/iste24_gfe_launch_guide.pdf",
+      "label": "Reference this guide"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "35f62f71e0efd6aa6521d522e325229568691bef19483289ffae5166ea749c1b",
+  "word_count": 2389,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/ai-workspace-chromebook-iste-2024",
+  "last_checked_at": "2026-11-16T11:34:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Read Along in Classroom helps students get real-time support with the help of AI."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:53+00:00",
+  "content_updated_at": "2026-11-16T11:34:53+00:00",
+  "path": "articles/google/2024/dba3acb684955120a95e",
+  "classification_input_hash": "a405f4799d8a0b4d5eb885078103bcf733c8aca16ff2502fdeb4a3be14ccef7b"
+}

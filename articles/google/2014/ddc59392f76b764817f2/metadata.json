@@ -1,0 +1,47 @@
+{
+  "id": "ddc59392f76b764817f2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/08/new-google-slides-docs-and-sheets-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "New Google Slides, Docs, and Sheets apps for iOS",
+  "published_at": "2014-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6413739272037939439",
+  "aliases": [],
+  "feed_published_at": "2014-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/08/new-google-slides-docs-and-sheets-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-08-25",
+  "content_hash": "d7bda6a5d49cc2a5d0bd4bf64b13286047e49877ff53660b2964c30efbfc8151",
+  "word_count": 143,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/08/new-google-slides-docs-and-sheets-apps.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "quickly find, edit and create presentations on the go--online or offline"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/ddc59392f76b764817f2",
+  "classification_input_hash": "4add6736a36faa30c3c5adff00d17c7e3974b3175cfe60eba454002a7ab5ab45"
+}

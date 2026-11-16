@@ -1,0 +1,49 @@
+{
+  "id": "f8125c0dd145ffdc4106",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/generate-data-with-gemini-in-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Generate data with Gemini in Google Sheets",
+  "published_at": "2025-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3175470212742324033",
+  "aliases": [],
+  "feed_published_at": "2025-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/generate-data-with-gemini-in-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-25",
+  "content_hash": "c3b58bcf8bfcabeb7fb0900446389cfa15735cf658559465fc1e6e6f2c86b4d4",
+  "word_count": 677,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/generate-data-with-gemini-in-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "If you want to refer to two ranges that aren’t contiguous, you can use concatenation in the prompt.",
+    "productivity": "Now you can create hundreds of rows of data quickly to do things like categorize user feedback requests or write personalized emails, all without being an expert in data or spreadsheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/f8125c0dd145ffdc4106",
+  "classification_input_hash": "369e13eb0d44379d75389e5a7fffc0fd514ff61a37ff03ba6f6bc0717c15eddd"
+}

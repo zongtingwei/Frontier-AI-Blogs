@@ -1,0 +1,44 @@
+{
+  "id": "e5d8d05925bb97d3fe02",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/cloud-next-2025-workspace-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:55+00:00",
+  "title": "Google Workspace adds new AI tools to Docs, Sheets, Chat and more.",
+  "published_at": "2025-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/cloud-next-2025-workspace-gemini",
+  "description": "Today at Google Cloud Next we announced updates and new tools for Gemini in Workspace.To start, we're bringing audio capabilities directly into Google Docs so you’ll be …",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "429c7ab60657b2597384e0ac3066a2ef63cf808a6fe0e87aeb060f02e3be903f",
+  "word_count": 174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/cloud-next-2025-workspace-gemini",
+  "last_checked_at": "2026-11-16T11:35:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Workspace Flows, a new way to create agentic workflows that automate repetitive work, streamline processes, and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:05+00:00",
+  "content_updated_at": "2026-11-16T11:35:05+00:00",
+  "path": "articles/google/2025/e5d8d05925bb97d3fe02",
+  "classification_input_hash": "4e4d63de467e60e131a7e0f6790e4bbbfc3367bcf8c1fa2f0a9b4af3ab79ec7b"
+}

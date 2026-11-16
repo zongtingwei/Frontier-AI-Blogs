@@ -1,0 +1,47 @@
+{
+  "id": "971498b4313196dc4e58",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/10/easily-add-to-google-docs-with-new.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Easily add to Google Docs with the new universal @ menu",
+  "published_at": "2021-10-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7526352511786064402",
+  "aliases": [],
+  "feed_published_at": "2021-10-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/10/easily-add-to-google-docs-with-new.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-10-19",
+  "content_hash": "8f0a61b9a9960d0059855f2d8df6007a8e1e7e82bfd021dbfb9f88b44efeda7b",
+  "word_count": 248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/10/easily-add-to-google-docs-with-new.html",
+  "last_checked_at": "2026-11-16T11:11:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the universal @ menu makes it easy to preview and read relevant documents, find associated meetings and stakeholders, add tables and images"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:19+00:00",
+  "content_updated_at": "2026-11-16T11:11:19+00:00",
+  "path": "articles/google/2021/971498b4313196dc4e58",
+  "classification_input_hash": "76b990667bc8abc68873f95fc7f6de983a02d32731b514db669bec9039b93f2c"
+}

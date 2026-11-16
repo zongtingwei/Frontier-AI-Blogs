@@ -1,0 +1,47 @@
+{
+  "id": "4b1012b8588e655ec83f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/release-notes-08-30-24.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Workspace Updates Weekly Recap -  August 30, 2024",
+  "published_at": "2024-08-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3559282271351321104",
+  "aliases": [],
+  "feed_published_at": "2024-08-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/release-notes-08-30-24.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-30",
+  "content_hash": "4f6a796b526e95f6e37ef621084b1bdb79f0ed36f3eb444b534135b67101f37f",
+  "word_count": 1040,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/release-notes-08-30-24.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can also take actions like exporting a list of accounts, users, apps, and licenses for their organization or set the role of users in their organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/4b1012b8588e655ec83f",
+  "classification_input_hash": "eae1706e26fc33022f18f225058a3901af0705d50f97e13cbffeeb9a6ae91276"
+}

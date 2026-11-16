@@ -1,0 +1,43 @@
+{
+  "id": "f53ccaadc6eb26e56116",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-offer-tpus-machine-learning",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:20+00:00",
+  "title": "Build and train machine learning models on our new Google Cloud TPUs",
+  "published_at": "2017-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-offer-tpus-machine-learning",
+  "description": "Announcing that our second-generation Tensor Processing Units (TPUs) will soon be available for Google Cloud customers who want to accelerate machine learning workloads.",
+  "author": {
+    "@type": "Person",
+    "name": "Jeff Dean"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ae06c77876b232bfed9cb15cf7b9568b50fe58cea0178a4ee27887677bc29616",
+  "word_count": 1190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-offer-tpus-machine-learning",
+  "last_checked_at": "2026-11-16T11:18:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:29+00:00",
+  "content_updated_at": "2026-11-16T11:18:29+00:00",
+  "path": "articles/google/2017/f53ccaadc6eb26e56116",
+  "classification_input_hash": "e95a1e011d30673c539c5e15c89c3a629e8d3fd7fefc1d56a38c2349b93d3978"
+}

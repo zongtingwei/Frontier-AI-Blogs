@@ -1,0 +1,65 @@
+{
+  "id": "74a4ff6f74b4dd959334",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/tacticai-ai-assistant-for-football-tactics",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:14+00:00",
+  "title": "TacticAI: an AI assistant for football tactics",
+  "published_at": "2024-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/tacticai-ai-assistant-for-football-tactics",
+  "description": "As part of our multi-year collaboration with Liverpool FC, we develop a full AI system that can advise coaches on corner kicks",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zhe Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Petar Veličković"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://proceedings.mlr.press/v48/cohenc16.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://proceedings.mlr.press/v48/cohenc16.pdf",
+      "label": "Group Equivariant Convolutional Network"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6f609f7cbb424e281a1cbd57082944a1d6ced27c10dad8e82849601674bd52b3",
+  "word_count": 1452,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/tacticai-ai-assistant-for-football-tactics",
+  "last_checked_at": "2026-11-16T11:04:20+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "TacticAI automatically computes the numerical representations of players, which allows experts to easily and efficiently look up relevant past routines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:20+00:00",
+  "content_updated_at": "2026-11-16T11:04:20+00:00",
+  "path": "articles/google/2024/74a4ff6f74b4dd959334",
+  "classification_input_hash": "10cbe58fe15375632f0f98986b20aa79b3af800cf5cbb7ada16ac634b3ebbd55"
+}

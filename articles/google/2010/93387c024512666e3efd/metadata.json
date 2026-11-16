@@ -1,0 +1,47 @@
+{
+  "id": "93387c024512666e3efd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/10/drag-and-drop-images-into-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Drag and Drop images into a Google Document",
+  "published_at": "2010-10-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3049911277351925549",
+  "aliases": [],
+  "feed_published_at": "2010-10-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/10/drag-and-drop-images-into-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-10-19",
+  "content_hash": "c8592cd44808284b835cd7dee94e36631e6ea51aabb770c3514afbb82367245f",
+  "word_count": 85,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/10/drag-and-drop-images-into-google.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now drag images from your desktop and drop them directly into a document."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/93387c024512666e3efd",
+  "classification_input_hash": "7c8902d10e3677ec7f00ff5f97f8b8abf1c071f1d41e93f10def73ae7bc353bc"
+}

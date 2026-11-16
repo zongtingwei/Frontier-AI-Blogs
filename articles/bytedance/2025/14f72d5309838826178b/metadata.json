@@ -1,0 +1,48 @@
+{
+  "id": "14f72d5309838826178b",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/豆包实时语音大模型上线即开放-情商智商双高",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=72&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "豆包实时语音大模型上线即开放！情商智商双高",
+  "published_at": "2025-01-20",
+  "source_language": "zh",
+  "source_identity": "seed:1763522969234",
+  "aliases": [],
+  "feed_published_at": "2025-01-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/%E8%B1%86%E5%8C%85%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8A%E7%BA%BF%E5%8D%B3%E5%BC%80%E6%94%BE-%E6%83%85%E5%95%86%E6%99%BA%E5%95%86%E5%8F%8C%E9%AB%98",
+  "description": "豆包实时语音大模型上线即开放！情商智商双高",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "e59bdd99ee56910d8f6c76a7b871facbc5edf0c6e3000cd6547490bfa192e0ad",
+  "word_count": 1741,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/%E8%B1%86%E5%8C%85%E5%AE%9E%E6%97%B6%E8%AF%AD%E9%9F%B3%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%8A%E7%BA%BF%E5%8D%B3%E5%BC%80%E6%94%BE-%E6%83%85%E5%95%86%E6%99%BA%E5%95%86%E5%8F%8C%E9%AB%98",
+  "last_checked_at": "2026-11-16T11:19:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "该框架面向语音生成和理解进行统一建模，最终实现多模态输入和输出效果。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:46+00:00",
+  "content_updated_at": "2026-11-16T11:19:46+00:00",
+  "path": "articles/bytedance/2025/14f72d5309838826178b",
+  "classification_input_hash": "7a725e0796b26ca91b9962422ac99316d3e63128b9afa64220c212fc62fcf9f7"
+}

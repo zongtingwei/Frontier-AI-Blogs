@@ -1,0 +1,49 @@
+{
+  "id": "1d6c24f7558684c8ddcc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:30+00:00",
+  "title": "Build with Jules, your asynchronous coding agent",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules",
+  "description": "Google’s autonomous coding agent Jules is now in public beta.",
+  "author": {
+    "@type": "Person",
+    "name": "Kathy Korevec"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9ab5d5bae0c6205ca2259a623e1bf94867a18ead65013051e570944a1d58c5f2",
+  "word_count": 581,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules",
+  "last_checked_at": "2026-11-16T11:18:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Build with Jules, your asynchronous coding agent",
+    "productivity": "Build with Jules, your asynchronous coding agent"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:41+00:00",
+  "content_updated_at": "2026-11-16T11:18:41+00:00",
+  "path": "articles/google/2025/1d6c24f7558684c8ddcc",
+  "classification_input_hash": "32d1316c76ed691dd06542bd9995e49c628d93213d8f78a705ab72de337458d2"
+}

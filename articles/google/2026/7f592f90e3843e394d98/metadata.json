@@ -1,0 +1,54 @@
+{
+  "id": "7f592f90e3843e394d98",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/identifying-ai-generated-media-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:04+00:00",
+  "title": "Making it easier to understand how content was created and edited",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/identifying-ai-generated-media-online",
+  "description": "We're expanding our tools to help you understand how content was created and edited across the web.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [
+    "https://github.com/google-deepmind/synthid-text"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/synthid-text",
+      "label": "open-sourcing our SynthID text watermarking technology"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "badbb5c69699abd6b90cca4e2ce01f79e0bc0aa9e9b7dc15a5cfaaeb3ff390e6",
+  "word_count": 761,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/identifying-ai-generated-media-online",
+  "last_checked_at": "2026-11-16T11:05:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our industry-leading digital watermarking technology that embeds imperceptible signals into AI-generated content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:10+00:00",
+  "content_updated_at": "2026-11-16T11:05:10+00:00",
+  "path": "articles/google/2026/7f592f90e3843e394d98",
+  "classification_input_hash": "43374d03c01b27d4aece9479fc766b60b096727bd353f44077e850b4e19734cb"
+}

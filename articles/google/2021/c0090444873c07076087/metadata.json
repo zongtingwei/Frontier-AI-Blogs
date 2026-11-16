@@ -1,0 +1,47 @@
+{
+  "id": "c0090444873c07076087",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/01/enable-offline-support-for-google-calendar-on-desktop-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Enable offline support for Google Calendar on web from your computer",
+  "published_at": "2021-01-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1040112209277025497",
+  "aliases": [],
+  "feed_published_at": "2021-01-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/01/enable-offline-support-for-google-calendar-on-desktop-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-01-20",
+  "content_hash": "5a0fcb517b55d4f86fe5026a623fb48d81ec2b46663c67b446d62d9c339741ed",
+  "word_count": 251,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/01/enable-offline-support-for-google-calendar-on-desktop-web.html",
+  "last_checked_at": "2026-11-16T11:11:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "view your calendar and events from four weeks prior or any time in the future"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:36+00:00",
+  "content_updated_at": "2026-11-16T11:11:36+00:00",
+  "path": "articles/google/2021/c0090444873c07076087",
+  "classification_input_hash": "45d781350675fde0897f00426ee3412e5e4c1c547a826f54cebb8ea86164eb83"
+}

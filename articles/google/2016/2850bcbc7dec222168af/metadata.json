@@ -1,0 +1,47 @@
+{
+  "id": "2850bcbc7dec222168af",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/new-templates-in-google-docs-designed.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "New templates in Google Docs: designed by experts, made for you",
+  "published_at": "2016-03-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-416063483857324412",
+  "aliases": [],
+  "feed_published_at": "2016-03-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/new-templates-in-google-docs-designed.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-02",
+  "content_hash": "5cea2caf55781d0d19182a8e625b4c77d496da5fa1f5d27ea9c4b3fe0cc247b9",
+  "word_count": 404,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/new-templates-in-google-docs-designed.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re adding to that collection with new templates designed by five experts in their fields"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/2850bcbc7dec222168af",
+  "classification_input_hash": "3df9a2bfc31ecacc951486a6d414dbeff0c1fff41add9da0780372c89508f353"
+}

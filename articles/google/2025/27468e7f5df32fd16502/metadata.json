@@ -1,0 +1,47 @@
+{
+  "id": "27468e7f5df32fd16502",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/google-drive-web-modern-file-viewer-interface.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "A more modern interface for viewing PDFs, videos, images, and audio files in Google Drive on the web",
+  "published_at": "2025-12-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8179883079759498408",
+  "aliases": [],
+  "feed_published_at": "2025-12-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/google-drive-web-modern-file-viewer-interface.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-05",
+  "content_hash": "44222cedb9f927b55ecafe1ab564e8e3b415ebb4a845beb968dedd911ff84b8c",
+  "word_count": 220,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/google-drive-web-modern-file-viewer-interface.html",
+  "last_checked_at": "2026-11-16T11:09:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A new left rail for PDFs which will include a table of contents (where applicable) and thumbnails for easier navigation of documents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:20+00:00",
+  "content_updated_at": "2026-11-16T11:09:20+00:00",
+  "path": "articles/google/2025/27468e7f5df32fd16502",
+  "classification_input_hash": "e3fac51a1dbe50cdef531347b913c5b2732290a9cf67c1eaacfc38a579c81c83"
+}

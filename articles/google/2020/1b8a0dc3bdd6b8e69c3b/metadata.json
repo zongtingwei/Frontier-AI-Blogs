@@ -1,0 +1,43 @@
+{
+  "id": "1b8a0dc3bdd6b8e69c3b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/data-portability",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-09-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:44+00:00",
+  "title": "Our work to move data portability forward",
+  "published_at": "2020-09-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-09-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/data-portability",
+  "description": "Editor’s note: Google and the Data Transfer Project recently submitted comments to the Federal Trade Commission (FTC) about data portability. Ahead of tomorrow’s “Data To Go” workshop with the FTC, we’re sharing an overview of our work along with some updates.When it’s easy for people to move their data to competing products, the pressure is on us to build the products they like best. And that’s how it should be: we want people to use our products and services because they prefer them, not because they feel locked in.This principle is at the heart of Takeout, our data portability tool that helps people export copies of their data from more than 70 Google products, including Gmail, Drive and Photos. Today there’s an average of more than two million exports per month from Takeout with more than 200 billion files exported in 2019. People use Takeout for lots of different reasons: backing up their data, getting a bird’s eye view of what’s in their account, or moving their data to a different service without first downloading it onto a device. We first supported direct transfer of data archives in 2016, and since then have launched a scheduled export service, as well as the ability to transfer photos directly from Google Photos to Flickr and Microsoft OneDrive. Today we’re announcing that we’ve added more granular controls, so you can transfer specific albums, rather than your entire library. Millions of photos have already been transferred since we began to roll this out.",
+  "author": {
+    "@type": "Person",
+    "name": "Greg Fair"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7934425ef74db5c2ed4f6d0d135dc402d62c7444bd339357af1c23671bf99574",
+  "word_count": 584,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/data-portability",
+  "last_checked_at": "2026-11-16T11:11:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:51+00:00",
+  "content_updated_at": "2026-11-16T11:11:51+00:00",
+  "path": "articles/google/2020/1b8a0dc3bdd6b8e69c3b",
+  "classification_input_hash": "bf3a0bc7518f222ed79d81a51d12281075f948989befeed4530af6b56fb68c01"
+}

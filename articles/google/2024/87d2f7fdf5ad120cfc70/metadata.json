@@ -1,0 +1,55 @@
+{
+  "id": "87d2f7fdf5ad120cfc70",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/a-new-report-explores-the-economic-impact-of-generative-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:57+00:00",
+  "title": "A new report explores the economic impact of generative AI",
+  "published_at": "2024-04-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/a-new-report-explores-the-economic-impact-of-generative-ai",
+  "description": "A new report from inaugural Technology & Society Visiting Fellow Andrew McAfee looks at the potential economic impacts of generative AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew McAfee"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2303.10130",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Generally_Faster_-_The_Economic_Impact_of_Generative_AI.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Generally_Faster_-_The_Economic_Impact_of_Generative_AI.pdf",
+      "label": "full report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.10130",
+      "label": "estimate"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "78713d772ef05ba50e38e5ff25ea425da0e3169e2937622e7dbf69d103bfdb1a",
+  "word_count": 439,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/a-new-report-explores-the-economic-impact-of-generative-ai",
+  "last_checked_at": "2026-11-16T11:08:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:04+00:00",
+  "content_updated_at": "2026-11-16T11:08:04+00:00",
+  "path": "articles/google/2024/87d2f7fdf5ad120cfc70",
+  "classification_input_hash": "ba5bf9f878931e26f13ab5c901814fd65367d1993ef79e04e66bb59e196cf42b"
+}

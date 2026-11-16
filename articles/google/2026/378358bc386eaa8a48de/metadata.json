@@ -1,0 +1,49 @@
+{
+  "id": "378358bc386eaa8a48de",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:17+00:00",
+  "title": "Generate your own Cinematic Video Overviews in NotebookLM.",
+  "published_at": "2026-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm",
+  "description": "NotebookLM is introducing Cinematic Video Overviews, a major update to its AI-powered video creation capabilities. This new feature moves beyond narrated slides in Video…",
+  "author": {
+    "@type": "Person",
+    "name": "Pete Aykroyd"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e205e9b9877c2210618dff50cdb5ebe396fcbb1ae92c2c6baa66ee9f2a8c6b71",
+  "word_count": 140,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm",
+  "last_checked_at": "2026-11-16T11:06:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini now acts as a creative director, making hundreds of structural and stylistic decisions to best tell the story with your sources.",
+    "productivity": "Cinematic Video Overviews generate fluid animations and rich, detailed visuals to help you learn and engage with the topics you care about."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:23+00:00",
+  "content_updated_at": "2026-11-16T11:06:23+00:00",
+  "path": "articles/google/2026/378358bc386eaa8a48de",
+  "classification_input_hash": "269671ce2e254fb28e80b455c894aca0f176151c44eb88de49b1350ae53bdfc7"
+}

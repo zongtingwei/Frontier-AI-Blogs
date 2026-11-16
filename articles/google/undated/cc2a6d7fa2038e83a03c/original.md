@@ -1,0 +1,15 @@
+# Learn more about Gemini, our most capable AI model
+
+Source: https://blog.google/innovation-and-ai/technology/ai/gemini-collection
+
+![Four wired keys with icons representing text, images, audio and a camera rise against a black background.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/keyword_collection_header-2.max-1440x449.format-webp.webp) 
+
+# Learn more about Gemini, our most capable AI model
+
+Today we introduced [Gemini](http://deepmind.google/gemini), our largest and most capable AI model — and the next step on our journey toward making AI helpful for everyone. Built from the ground up to be [multimodal](https://developers.googleblog.com/2023/12/how-its-made-gemini-multimodal-prompting.html), Gemini can generalize and seamlessly understand, operate across and combine different types of information, including text, images, audio, video and code. This means it has sophisticated multimodal reasoning and [advanced coding](https://deepmind.google/AlphaCode2_Tech_Report.pdf) capabilities. And with three different sizes — Ultra, Pro and Nano — [Gemini](https://deepmind.google/gemini/gemini_1_report.pdf) has the flexibility to run on everything from data centers to mobile devices. We trained Gemini at scale on our AI-optimized infrastructure using Google's Tensor Processing Units (TPUs) v4 and v5e. Today, we also announced our most powerful and scalable TPU system to date, [Cloud TPU v5p](https://cloud.google.com/blog/products/ai-machine-learning/introducing-cloud-tpu-v5p-and-ai-hypercomputer).
+
+[Gemini](https://blog.google/technology/ai/google-gemini-ai) is available in some of our core products starting today: [Bard](https://blog.google/products/bard/google-bard-try-gemini-ai) is using a fine-tuned version of Gemini Pro for more advanced reasoning, planning, understanding and more. [Pixel 8 Pro](https://blog.google/products-and-platforms/devices/pixel/pixel-feature-drop-december-2023/) is the first smartphone engineered for Gemini Nano, using it in features like Summarize in Recorder and Smart Reply in Gboard. And we’re already starting to experiment with Gemini in Search, where it's making our Search Generative Experience (SGE) faster. Early next year, we’ll bring Gemini Ultra to a new Bard Advanced experience. And in the coming months, Gemini will power features in more of our products and services like Ads, Chrome and Duet AI.
+
+[Android developers](https://android-developers.googleblog.com/2023/12/a-new-foundation-for-ai-on-android.html) who want to build Gemini-powered apps on-device can now sign up for an early preview of Gemini Nano, our most efficient model, via Android AICore. Starting December 13, developers and enterprise customers will be able to access Gemini Pro via the Gemini API in Vertex AI or Google AI Studio, our free web-based developer tool. And as we continue to refine Gemini Ultra, including completing extensive trust and safety checks, we’ll make it available to select groups before opening it up broadly to developers and enterprise customers early next year.
+
+Explore the collection to learn more about our newest model, and the start of the Gemini era.

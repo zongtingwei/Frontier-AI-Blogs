@@ -1,0 +1,51 @@
+{
+  "id": "0b6bcf230e75c7172c55",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen-AgentWorld: Language World Models for General Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2606.24597",
+  "canonical_url": "https://arxiv.org/pdf/2606.24597",
+  "final_url": "https://arxiv.org/pdf/2606.24597",
+  "aliases": [
+    "https://arxiv.org/pdf/2606.24597"
+  ],
+  "published_at": "2026-06-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/0b6bcf230e75c7172c55",
+  "content_hash": "e08855c89e4ec6c696f6f11a47bf868151a959504fb0599bd005ef9dbfe432da",
+  "file_hash": "1acc32b7ef306f7c86b2b7c724432ed18f6c62ef400eeff4601059d4cc2fd6fe",
+  "file_path": "files/1acc32b7ef306f7c86b2b7c724432ed18f6c62ef400eeff4601059d4cc2fd6fe.pdf",
+  "pages": 47,
+  "extraction_quality": {
+    "pages": 47,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1acc32b7ef306f7c86b2b7c724432ed18f6c62ef400eeff4601059d4cc2fd6fe",
+      "content_hash": "e08855c89e4ec6c696f6f11a47bf868151a959504fb0599bd005ef9dbfe432da",
+      "path": "files/1acc32b7ef306f7c86b2b7c724432ed18f6c62ef400eeff4601059d4cc2fd6fe.pdf",
+      "archived_at": "2026-11-16T15:21:58+00:00"
+    }
+  ],
+  "word_count": 28472,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:58+00:00",
+  "last_checked_at": "2026-11-16T15:21:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen-agentworld"
+  ],
+  "content_updated_at": "2026-11-16T15:21:58+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:58+00:00"
+}

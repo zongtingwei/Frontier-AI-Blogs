@@ -1,0 +1,44 @@
+{
+  "id": "d45941f6039e5cff52b6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-take-practice-sat",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:52+00:00",
+  "title": "Keep your SAT prep on track with practice tests in Gemini.",
+  "published_at": "2026-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-take-practice-sat",
+  "description": "Google’s Gemini app offers full-length practice SAT tests at no cost. Here’s how to take these SAT practice tests as you prep.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3e390f9be9a90112c12ddb744c48f58a812dc39b0682e67361446d4f96309431",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-take-practice-sat",
+  "last_checked_at": "2026-11-16T11:02:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When you complete a practice test in Gemini, you’ll receive immediate feedback highlighting where you excelled and where you might need to study more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:59+00:00",
+  "content_updated_at": "2026-11-16T11:02:59+00:00",
+  "path": "articles/google/2026/d45941f6039e5cff52b6",
+  "classification_input_hash": "9a3f1706997bb05098d18fc95f0a6e48ebbf9ed3b92005dc854143cc9fe30813"
+}

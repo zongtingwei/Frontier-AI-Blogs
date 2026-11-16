@@ -1,0 +1,43 @@
+{
+  "id": "edd52e762410d9254022",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-fort-peck-tribes",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:49+00:00",
+  "title": "Members of Fort Peck Tribes and Googlers meet to learn, celebrate and support socially beneficial technology",
+  "published_at": "2023-11-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-fort-peck-tribes",
+  "description": "A team of Googlers focused on responsible innovation visited the Fort Peck Tribes in Montana to engage in relationship-building and bidirectional learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Kenny Smoker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "65c8f09a7f4fbd30f289ee0c972a431adb8e8c68e2dc00faa11aac9039812155",
+  "word_count": 661,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-fort-peck-tribes",
+  "last_checked_at": "2026-11-16T11:06:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:56+00:00",
+  "content_updated_at": "2026-11-16T11:06:56+00:00",
+  "path": "articles/google/2023/edd52e762410d9254022",
+  "classification_input_hash": "ac9942784aa82005eaac519fc7937a31c1af665a0151ec4e128afd3171474190"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "5d5e52f5a89f074a7326",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-product-launches-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:23+00:00",
+  "title": "23 of our biggest moments in 2023",
+  "published_at": "2023-12-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-product-launches-2023",
+  "description": "A look back at 2023 at Google, from AI announcements to hardware launches and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "da9333916f287a79b664e2f64bdf49b0a09459f98eb7132a4ca2196ba475ff2b",
+  "word_count": 1923,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-product-launches-2023",
+  "last_checked_at": "2026-11-16T11:08:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It’s built to be multimodal, meaning it can generalize and seamlessly understand, operate across and combine different kinds of information, including text, audio, video and code.",
+    "productivity": "Duet AI in Sheets can automatically create custom plans for tasks, projects or any activity that you want to track or manage. Duet AI in Gmail can help you write or refine emails."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:31+00:00",
+  "content_updated_at": "2026-11-16T11:08:31+00:00",
+  "path": "articles/google/2023/5d5e52f5a89f074a7326",
+  "classification_input_hash": "058387951415652865c397c7862977803cbf87e98b484715999ed5e47c530987"
+}

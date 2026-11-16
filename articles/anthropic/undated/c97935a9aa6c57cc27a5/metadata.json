@@ -5,12 +5,13 @@
   "kind": "model_report",
   "report_kind": "technical_report",
   "format": "pdf",
-  "title": "Appendix to Enabling Independent Research on How People Use Claude",
+  "title": "Appendix to “Enabling independent research on how people use Claude”",
   "description": null,
   "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
-  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
+  "final_url": "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
   "aliases": [
+    "https://assets.claude.com/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
     "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf"
   ],
   "published_at": null,
@@ -38,22 +39,20 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:43+00:00",
-  "last_checked_at": "2026-11-13T15:22:08+00:00",
+  "last_checked_at": "2026-11-16T15:19:47+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/enabling-independent-research"
   ],
   "content_updated_at": "2026-11-13T14:59:43+00:00",
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:59:43+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "In brief: Anthropic Insights works by having Claude read a sample of conversations and\nanswer a fixed set of researcher-written questions about each one",
-    "productivity": "For understanding prevalence, we recommend using\ncategorical classifiers, then using open-ended clusters to get qualitative insight into what\ncomprises each category."
+    "llm": "Anthropic Insights works by having Claude read a sample of conversations and answer a fixed set of researcher-written questions about each one"
   },
-  "classification_input_hash": "02d9263fddc9bedf988db7a2718ba8205309e9cdb2b1164bd553c36e37065fe4"
+  "classification_input_hash": "5cf9a05db7c99e01ff4d202077518bc62d16c8dd5075900e42faa4dc933e7bd9"
 }

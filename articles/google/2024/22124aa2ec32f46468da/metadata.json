@@ -1,0 +1,47 @@
+{
+  "id": "22124aa2ec32f46468da",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/get-notifications-for-all-messages-in-google-chat-space.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Get notifications for all messages in a Google Chat space",
+  "published_at": "2024-05-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1287352529693795101",
+  "aliases": [],
+  "feed_published_at": "2024-05-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/get-notifications-for-all-messages-in-google-chat-space.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-10",
+  "content_hash": "96585b8e5bc2c9683e21ad878e11330687662ad160a1e572f8f36e742dadf0d6",
+  "word_count": 342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/get-notifications-for-all-messages-in-google-chat-space.html",
+  "last_checked_at": "2026-11-16T11:10:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For conversations that require a higher level of attention, we’re introducing a new “notify all” functionality for in-line threaded spaces."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:14+00:00",
+  "content_updated_at": "2026-11-16T11:10:14+00:00",
+  "path": "articles/google/2024/22124aa2ec32f46468da",
+  "classification_input_hash": "b73c8db8c132fc129fa192d2559311975f23a6f7ea0a196adaa7be3dcccb6bca"
+}

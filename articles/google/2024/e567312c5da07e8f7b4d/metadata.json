@@ -1,0 +1,43 @@
+{
+  "id": "e567312c5da07e8f7b4d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/introducing-googles-new-academic-research-awards",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:54+00:00",
+  "title": "Introducing Google's new Academic Research Awards",
+  "published_at": "2024-06-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/introducing-googles-new-academic-research-awards",
+  "description": "Google launches GARA program to fund and support groundbreaking research in computing and technology, addressing global challenges.",
+  "author": {
+    "@type": "Person",
+    "name": "Ashley Gardner"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c3f034ded9042b5407e5bcf73f1a8411024a62834cb5a84356677b715063cbbc",
+  "word_count": 425,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/introducing-googles-new-academic-research-awards",
+  "last_checked_at": "2026-11-16T11:07:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:02+00:00",
+  "content_updated_at": "2026-11-16T11:07:02+00:00",
+  "path": "articles/google/2024/e567312c5da07e8f7b4d",
+  "classification_input_hash": "4f131347e39cfdf5dca951d4a06d7506c9a15e6d0ad5751b21c9abfcbd787dad"
+}

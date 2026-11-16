@@ -1,0 +1,51 @@
+{
+  "id": "728bbfcf89640198853a",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "MaskBit: Embedding-free Image Generation via Bit Tokens",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2409.16211",
+  "canonical_url": "https://arxiv.org/pdf/2409.16211",
+  "final_url": "https://arxiv.org/pdf/2409.16211",
+  "aliases": [
+    "https://arxiv.org/pdf/2409.16211"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/bytedance/undated/728bbfcf89640198853a",
+  "content_hash": "ebc5f4c27a45ce7adf1bd647986c875b17bf617e284aee5c9d2afcf4f4509c2e",
+  "file_hash": "cbbf09d2bf3aa28f4f9442190b41f35dec0ef995136c8af0ff287b13d9cc89b0",
+  "file_path": "files/cbbf09d2bf3aa28f4f9442190b41f35dec0ef995136c8af0ff287b13d9cc89b0.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cbbf09d2bf3aa28f4f9442190b41f35dec0ef995136c8af0ff287b13d9cc89b0",
+      "content_hash": "ebc5f4c27a45ce7adf1bd647986c875b17bf617e284aee5c9d2afcf4f4509c2e",
+      "path": "files/cbbf09d2bf3aa28f4f9442190b41f35dec0ef995136c8af0ff287b13d9cc89b0.pdf",
+      "archived_at": "2026-11-16T15:38:01+00:00"
+    }
+  ],
+  "word_count": 10641,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:38:01+00:00",
+  "last_checked_at": "2026-11-16T15:38:01+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025"
+  ],
+  "content_updated_at": "2026-11-16T15:38:01+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:38:01+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b96b10284217eddca51b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/01/customize-the-chrome-web-store-for-your-organization.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Curate and customize the Chrome Web Store for your organization",
+  "published_at": "2025-01-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5347310971027932325",
+  "aliases": [],
+  "feed_published_at": "2025-01-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/01/customize-the-chrome-web-store-for-your-organization.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-29",
+  "content_hash": "ff8c8eb78aec070a4c567584095d1192818f311f1776af486f5645d050092b27",
+  "word_count": 389,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/01/customize-the-chrome-web-store-for-your-organization.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For end users, finding work-relevant and admin approved extensions becomes significantly easier cutting down on guesswork or wasted time searching for extensions that might be blocked."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/b96b10284217eddca51b",
+  "classification_input_hash": "2c266bf718d48cd34203aa78ced5db0da900c0b61ce12620e4a6bfc89a7bf1a5"
+}

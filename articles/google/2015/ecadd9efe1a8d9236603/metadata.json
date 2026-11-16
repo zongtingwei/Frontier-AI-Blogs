@@ -1,0 +1,47 @@
+{
+  "id": "ecadd9efe1a8d9236603",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/04/teaching-teams-new-ways-to-work.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Teaching teams: New ways to work together in Classroom",
+  "published_at": "2015-04-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7263844898858297794",
+  "aliases": [],
+  "feed_published_at": "2015-04-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/04/teaching-teams-new-ways-to-work.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-04-21",
+  "content_hash": "738c166b8aa5f4547973a314cda9fa0fc0794a59fb2523b9d828661b66c9b660",
+  "word_count": 271,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/04/teaching-teams-new-ways-to-work.html",
+  "last_checked_at": "2026-11-16T11:13:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Classroom allows teachers to spend less time on paperwork and more time with their students"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:26+00:00",
+  "content_updated_at": "2026-11-16T11:13:26+00:00",
+  "path": "articles/google/2015/ecadd9efe1a8d9236603",
+  "classification_input_hash": "525bd449db44cac30f52df4c42c3452acd1e2d35a38e99db1eb4094156c38180"
+}

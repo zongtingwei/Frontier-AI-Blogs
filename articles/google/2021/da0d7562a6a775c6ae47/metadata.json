@@ -1,0 +1,47 @@
+{
+  "id": "da0d7562a6a775c6ae47",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/08/improved-experience-for-admin-console-home-cards.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "View more insights and take quick action on the Users, Domain, and Billing home cards in the Admin console",
+  "published_at": "2021-08-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6182401895461734823",
+  "aliases": [],
+  "feed_published_at": "2021-08-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/08/improved-experience-for-admin-console-home-cards.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-08-16",
+  "content_hash": "c5ff4d837ca6b6ef36ced2ba2a1cea179ba245ed5cbf364b4b21cf75cded2d0a",
+  "word_count": 213,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/08/improved-experience-for-admin-console-home-cards.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins are able to easily complete their setup process and stay on top of managing Google Workspace for their organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/da0d7562a6a775c6ae47",
+  "classification_input_hash": "f9479ddc25058c5f02078f6012050fb67ae91ecabe922c633d948ba6c7bd55bf"
+}

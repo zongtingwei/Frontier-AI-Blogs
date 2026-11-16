@@ -1,0 +1,43 @@
+{
+  "id": "a6676d23d5983e1a13b5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/ads-integrity-alliance-working-together",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:07+00:00",
+  "title": "Ads Integrity Alliance: Working together to fight bad ads",
+  "published_at": "2012-06-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/ads-integrity-alliance-working-together",
+  "description": "Today StopBadware is announcing the formation of an industry partnership to combat bad ads. We’re pleased to be a founding member.",
+  "author": {
+    "@type": "Person",
+    "name": "Eric Davis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "80ba87e235736b8c0cd9ee5579ed85fca6936bc67cbbd4ff2ec1667bcadeed3b",
+  "word_count": 377,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/ads-integrity-alliance-working-together",
+  "last_checked_at": "2026-11-16T11:13:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:15+00:00",
+  "content_updated_at": "2026-11-16T11:13:15+00:00",
+  "path": "articles/google/2012/a6676d23d5983e1a13b5",
+  "classification_input_hash": "174d51831cce8b454f967f4d83f350ab17f83e3108ffe735d5a9ffbe12734b1f"
+}

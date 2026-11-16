@@ -1,0 +1,43 @@
+{
+  "id": "11480c708089c0cbf5cf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/fighting-phishing-smarter-protections",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:59+00:00",
+  "title": "Fighting phishing with smarter protections",
+  "published_at": "2017-10-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/fighting-phishing-smarter-protections",
+  "description": "We’ve invested in automated security systems that can analyze an internet’s-worth of phishing attacks, detect subtle clues to uncover them, and help us protect our users.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Risher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "342a9a0437e2e7b0d17edbb74a86502034b019842c355de2eddafce6bf64bd6b",
+  "word_count": 754,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/fighting-phishing-smarter-protections",
+  "last_checked_at": "2026-11-16T11:09:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:06+00:00",
+  "content_updated_at": "2026-11-16T11:09:06+00:00",
+  "path": "articles/google/2017/11480c708089c0cbf5cf",
+  "classification_input_hash": "84df1538b3806cf4304571e3f8ec29131d41648f75fcc6058bee6e60fc5431c6"
+}

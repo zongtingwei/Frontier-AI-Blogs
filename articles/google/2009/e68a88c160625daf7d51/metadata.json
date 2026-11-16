@@ -1,0 +1,47 @@
+{
+  "id": "e68a88c160625daf7d51",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/08/translate-document-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Translate Document in Google Docs",
+  "published_at": "2009-08-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3497109111491974286",
+  "aliases": [],
+  "feed_published_at": "2009-08-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/08/translate-document-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-08-27",
+  "content_hash": "d5319306275299495d7ac842a64f780ec024f13b684d967eeedf972027e2bf8a",
+  "word_count": 81,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/08/translate-document-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now translate a document into any of the 42 languages supported by Google Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/e68a88c160625daf7d51",
+  "classification_input_hash": "313c30476a3d45abae205f70a873d49c5834eff70a84a7d364089df0a15a4d06"
+}

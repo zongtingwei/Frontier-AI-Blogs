@@ -1,0 +1,43 @@
+{
+  "id": "171db5ad7cd46b7f8483",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/community-in-times-of-need-devfest-for-ukraine",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-08-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:56+00:00",
+  "title": "Community in times of need: DevFest for Ukraine",
+  "published_at": "2022-08-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-08-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/community-in-times-of-need-devfest-for-ukraine",
+  "description": "How the DevFest community is supporting Ukranian refugees.",
+  "author": {
+    "@type": "Person",
+    "name": "Monika Janota"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5d3117669e7ba8e0459406c7893b20f71fa057a3a9c175ce93a6fc142cc3cdb6",
+  "word_count": 448,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/community-in-times-of-need-devfest-for-ukraine",
+  "last_checked_at": "2026-11-16T11:11:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:03+00:00",
+  "content_updated_at": "2026-11-16T11:11:03+00:00",
+  "path": "articles/google/2022/171db5ad7cd46b7f8483",
+  "classification_input_hash": "7373ace8e20c9944861c254c0e5cd6a3a6b4624897422ae69de3b3351c5d095c"
+}

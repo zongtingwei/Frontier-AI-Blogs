@@ -1,0 +1,62 @@
+{
+  "id": "e086cf55be87779ad561",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-math-prm",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-math-prm",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-math-prm"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Towards Effective Process Supervision in Mathematical Reasoning",
+  "published_at": "2025-01-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-14",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-math-prm",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DISCORD\nIntroduction In recent years, Large Language Models (LLMs) have made remarkable advances in mathematical reasoning, yet they can make mistakes, such as miscalculations or logical errors, leading to wrong conclusions. Moreover, even when achieving correct final answers, these powerful models can still regularly make up plausible reasoning steps, where the final answers build upon flawed calculations or derivations, which undermine the reliability and trustworthiness of LLMs’ reasoning processes.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2-Math",
+    "https://huggingface.co/collections/Qwen/qwen25-math-66eaa240a1b7d5ee65f1da3e"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2-Math",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen25-math-66eaa240a1b7d5ee65f1da3e",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1c740eb939ded54defc0a3a715e65f3988b1d95a58d59a316bb40f84df504dc3",
+  "word_count": 753,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-math-prm",
+  "last_checked_at": "2026-11-16T11:13:40+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-654f\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Process Reward Models (PRMs) emerge as a promising approach for process supervision in mathematical reasoning of LLMs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:40+00:00",
+  "content_updated_at": "2026-11-16T11:13:40+00:00",
+  "path": "articles/qwen/2025/e086cf55be87779ad561",
+  "classification_input_hash": "e3bee948de2290e9bb3d90f279d873e4c417ef5bc903947d8a4a77c24b8cf7ca"
+}

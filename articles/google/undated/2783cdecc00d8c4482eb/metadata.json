@@ -1,0 +1,52 @@
+{
+  "id": "2783cdecc00d8c4482eb",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Nano Banana 2.1 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/nano-banana-2-1",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-2-1-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-2-1-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/nano-banana-2-1",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Nano-Banana-2-1-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 6 October 2026",
+  "date_source": null,
+  "path": "articles/google/undated/2783cdecc00d8c4482eb",
+  "content_hash": "0bface9f189a470128ad3dcc04038b8017618d702b813a5657ff462b2808f3ca",
+  "file_hash": "397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566",
+  "file_path": "files/397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566",
+      "content_hash": "0bface9f189a470128ad3dcc04038b8017618d702b813a5657ff462b2808f3ca",
+      "path": "files/397b41ff808a7d2aa2d601afeb2b84c3c0574239281eb1d619996eed7d880566.pdf",
+      "archived_at": "2026-11-16T15:20:33+00:00"
+    }
+  ],
+  "word_count": 1397,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:33+00:00",
+  "last_checked_at": "2026-11-16T15:20:33+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:33+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:33+00:00"
+}

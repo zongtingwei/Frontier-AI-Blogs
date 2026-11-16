@@ -1,0 +1,47 @@
+{
+  "id": "024e590398cdba0780d6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/one-click-software-test-drives-orbitera-now-gcp",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-12-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:25+00:00",
+  "title": "One-click software Test Drives by Orbitera, now on GCP",
+  "published_at": "2016-12-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-12-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/one-click-software-test-drives-orbitera-now-gcp",
+  "description": "Since joining the Google Cloud team in August, we’ve been hard at work bringing Orbitera to Google Cloud Platform customers and partners. Today, we’re excited to announce that Orbitera supports Test Drives that run on GCP and we’ve completed a successful Test Drive beta that includes software providers like Barracuda, DivvyCloud, Looker, and Vormetric. Thanks to the support of our partners and great team we continue to provide immediate value to customers looking to experience third-party solutions on GCP.Orbitera Test Drives are fully functioning and interactive software demonstrations offered on the cloud. This is a popular way for businesses to try software before buying it — no software license, credit card or even cloud account required.At Orbitera we make it easier for businesses to try, buy, deploy and manage complex software in the cloud. One-click Test Drives empower businesses to try software before buying it, and comprehensive consumption billing management gives corporate IT unprecedented visibility and control.Here’s what some leading software providers had to say about their Orbitera Test Drives on GCP:",
+  "author": {
+    "@type": "Person",
+    "name": "Brian Singer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9daa2e1611313d910dba26d6608a3f0d2b3c5b8734f43f0606c2cce020c46245",
+  "word_count": 668,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/one-click-software-test-drives-orbitera-now-gcp",
+  "last_checked_at": "2026-11-16T11:21:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "At Orbitera we make it easier for businesses to try, buy, deploy and manage complex software in the cloud."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:36+00:00",
+  "content_updated_at": "2026-11-16T11:21:36+00:00",
+  "path": "articles/google/2016/024e590398cdba0780d6",
+  "classification_input_hash": "70691a9f6054ed9474b9ff57ecf98e7c0e489a97bd636a24dde7fb3d2aedada2"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "df4cd742da089df8b339",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/measuring-abstract-reasoning-in-neural-networks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:52+00:00",
+  "title": "Measuring abstract reasoning in neural networks",
+  "published_at": "2018-07-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/measuring-abstract-reasoning-in-neural-networks",
+  "description": "Neural network-based models continue to achieve impressive results on longstanding machine learning problems, but establishing their capacity to reason about abstract concepts has proven difficult. B…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Adam Santoro"
+    },
+    {
+      "@type": "Person",
+      "name": "David Barrett"
+    },
+    {
+      "@type": "Person",
+      "name": "Ari Morcos"
+    },
+    {
+      "@type": "Person",
+      "name": "Timothy Lillicrap"
+    },
+    {
+      "@type": "Person",
+      "name": "Felix Hill"
+    }
+  ],
+  "resources": [
+    "http://proceedings.mlr.press/v80/santoro18a/santoro18a-supp.pdf",
+    "http://proceedings.mlr.press/v80/santoro18a/santoro18a.pdf",
+    "https://github.com/deepmind/abstract-reasoning-matrices",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "http://proceedings.mlr.press/v80/santoro18a/santoro18a.pdf",
+      "label": "latest paper"
+    },
+    {
+      "url": "https://github.com/deepmind/abstract-reasoning-matrices",
+      "label": "here"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v80/santoro18a/santoro18a.pdf",
+      "label": "PDF"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v80/santoro18a/santoro18a-supp.pdf",
+      "label": "PDF"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "01fa10dc33acc3560778580b60a271f1ca1511b1b7ee2a07e1e18f32cdd9c278",
+  "word_count": 1060,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/measuring-abstract-reasoning-in-neural-networks",
+  "last_checked_at": "2026-11-16T11:03:59+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:59+00:00",
+  "content_updated_at": "2026-11-16T11:03:59+00:00",
+  "path": "articles/google/2018/df4cd742da089df8b339",
+  "classification_input_hash": "1cd21e258c61e75fb76d8b12ff1a73e60c2525851ff71dd14c82203fa9b5c0da"
+}

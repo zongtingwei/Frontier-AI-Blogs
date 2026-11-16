@@ -1,0 +1,47 @@
+{
+  "id": "08cc71d2b00d7e10b669",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/02/smart-compose-ga.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Smart Compose in Google Docs now generally available",
+  "published_at": "2020-02-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4812964912079587050",
+  "aliases": [],
+  "feed_published_at": "2020-02-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/02/smart-compose-ga.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-02-18",
+  "content_hash": "fac3e77685bdb05369e50409152dfe9d313eb9a635733630c88b7fd7aa4a40fb",
+  "word_count": 260,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/02/smart-compose-ga.html",
+  "last_checked_at": "2026-11-16T11:11:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Smart Compose saves you time by cutting back on repetitive writing, helps reduce the chance of spelling and grammatical errors, and can suggest relevant contextual phrases."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:59+00:00",
+  "content_updated_at": "2026-11-16T11:11:59+00:00",
+  "path": "articles/google/2020/08cc71d2b00d7e10b669",
+  "classification_input_hash": "c81f932d6b8cb1aa66d953a74a09eea6f75f0e44079c6596d6dec6c51c24c79e"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ac4ae95d7343449900b7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:52+00:00",
+  "title": "Three new satellites join the fight against wildfires.",
+  "published_at": "2026-07-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites",
+  "description": "Three new FireSat satellites have launched, expanding a network that uses Google AI to help fire agencies detect early-stage wildfires.",
+  "author": {
+    "@type": "Person",
+    "name": "Christopher Van Arsdale"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "79b58aa49768a6d92897ce60919eb30aef49643cb67c018143a3fac936bf624a",
+  "word_count": 350,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites",
+  "last_checked_at": "2026-11-16T11:18:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:03+00:00",
+  "content_updated_at": "2026-11-16T11:18:03+00:00",
+  "path": "articles/google/2026/ac4ae95d7343449900b7",
+  "classification_input_hash": "57db27950ac6a7e197f5807fd83f7c74e140587333de6237f375e000a93e9d71"
+}

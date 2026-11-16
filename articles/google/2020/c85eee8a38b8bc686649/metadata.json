@@ -1,0 +1,47 @@
+{
+  "id": "c85eee8a38b8bc686649",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/11/gmail-side-panel-richer-info.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "View richer information about coworkers directly within the Gmail side panel",
+  "published_at": "2020-11-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7102793586868864472",
+  "aliases": [],
+  "feed_published_at": "2020-11-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/11/gmail-side-panel-richer-info.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-11-23",
+  "content_hash": "5fead015fd5a229544c080974808f2243254d90f59cf5f2a5a1529bb55ecbcd0",
+  "word_count": 335,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/11/gmail-side-panel-richer-info.html",
+  "last_checked_at": "2026-11-16T11:11:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In the side panel, you can learn more about who the person you’re collaborating with is, what team they’re on, and whether you’ve interacted with them before."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:42+00:00",
+  "content_updated_at": "2026-11-16T11:11:42+00:00",
+  "path": "articles/google/2020/c85eee8a38b8bc686649",
+  "classification_input_hash": "5c3f12538ea725aa8cef3da333ebdd4898f911eeb42582f85a8b9db66d9e8e7a"
+}

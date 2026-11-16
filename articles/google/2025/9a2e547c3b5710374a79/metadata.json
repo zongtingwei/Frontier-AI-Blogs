@@ -1,0 +1,47 @@
+{
+  "id": "9a2e547c3b5710374a79",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-quantum-computer-real-world-applications",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:17+00:00",
+  "title": "3 real-world problems that quantum computers could help solve",
+  "published_at": "2025-04-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-quantum-computer-real-world-applications",
+  "description": "For World Quantum Day, we’re sharing three real-world ways quantum computers may advance science and benefit people.",
+  "author": {
+    "@type": "Person",
+    "name": "The Google Quantum AI Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "95f856fbf5b3cf04c017debdcddcfbb457fd62bdb60f639955c0c371d932a551",
+  "word_count": 658,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-quantum-computer-real-world-applications",
+  "last_checked_at": "2026-11-16T11:05:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Cytochrome P450 is a critical enzyme for determining drug effectiveness, because it breaks down drugs in our bloodstream."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:25+00:00",
+  "content_updated_at": "2026-11-16T11:05:25+00:00",
+  "path": "articles/google/2025/9a2e547c3b5710374a79",
+  "classification_input_hash": "5a75081da77da3ebfc810384c099237cf5953c91cb633eb53929ca1ca16d28b5"
+}

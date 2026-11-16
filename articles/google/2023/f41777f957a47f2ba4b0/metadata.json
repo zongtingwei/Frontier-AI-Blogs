@@ -1,0 +1,47 @@
+{
+  "id": "f41777f957a47f2ba4b0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/dual-display-poly-studio-x-series-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Dual Display on Poly Studio X Series Makes Video Meetings More Productive",
+  "published_at": "2023-09-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7945067516935010724",
+  "aliases": [],
+  "feed_published_at": "2023-09-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/dual-display-poly-studio-x-series-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-11",
+  "content_hash": "d5cb581c5de4890c0a349758e84946094c050bb599076d108700ee38f549c30f",
+  "word_count": 330,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/dual-display-poly-studio-x-series-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "dual display support for Google Meet on the Poly Studio X Series to help make video meetings more productive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/f41777f957a47f2ba4b0",
+  "classification_input_hash": "1731797ed366f96dcdc98ba5838fb30625805b10f48a1859ca9c286c263a8583"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "31d0df7925e6e81ad762",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:47+00:00",
+  "title": "Google I/O 2025: From research to reality",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote",
+  "description": "At our annual developer conference, we announced how we’re making AI even more helpful with Gemini.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "aa89d53bc857a94debe335a5e090d8425a686aa77efe55254763d4a3f6044f84",
+  "word_count": 2041,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/io-2025-keynote",
+  "last_checked_at": "2026-11-16T11:08:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’re making 2.5 Pro even better by introducing an enhanced reasoning mode we’re calling Deep Think. It uses our latest cutting-edge research in thinking and reasoning, including parallel thinking techniques.",
+    "productivity": "We're making [Deep Research](https://gemini.google/overview/deep-research/?hl=en) more personal, allowing you to upload your own files and soon connect to Google Drive and Gmail, enhancing its ability to generate custom research reports."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:55+00:00",
+  "content_updated_at": "2026-11-16T11:08:55+00:00",
+  "path": "articles/google/2025/31d0df7925e6e81ad762",
+  "classification_input_hash": "5f83925a689ce35e1f00c4815475ec9f513799d9300ee4c2571b3470fd51901a"
+}

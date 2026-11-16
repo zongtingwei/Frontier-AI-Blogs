@@ -1,0 +1,57 @@
+{
+  "id": "333e0c55f79fe289346b",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "DiG: Scalable and Efficient Diffusion Models with Gated Linear Attention",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2405.18428",
+  "canonical_url": "https://arxiv.org/pdf/2405.18428",
+  "final_url": "https://arxiv.org/pdf/2405.18428",
+  "aliases": [
+    "https://arxiv.org/pdf/2405.18428"
+  ],
+  "published_at": "2024-11-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2024/333e0c55f79fe289346b",
+  "content_hash": "378491bacdb33e68810339bb7fc2ec8be1f49789e1c67fd8435de4cf71826a19",
+  "file_hash": "26effa272930fdb328de80e80d1a6768c0eddbf2cd87240f3a815a5b522daff3",
+  "file_path": "files/26effa272930fdb328de80e80d1a6768c0eddbf2cd87240f3a815a5b522daff3.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "26effa272930fdb328de80e80d1a6768c0eddbf2cd87240f3a815a5b522daff3",
+      "content_hash": "378491bacdb33e68810339bb7fc2ec8be1f49789e1c67fd8435de4cf71826a19",
+      "path": "files/26effa272930fdb328de80e80d1a6768c0eddbf2cd87240f3a815a5b522daff3.pdf",
+      "archived_at": "2026-11-16T15:38:10+00:00"
+    }
+  ],
+  "word_count": 7833,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:38:10+00:00",
+  "last_checked_at": "2026-11-16T15:38:10+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/meet-seed-at-cvpr-2025-12-papers-accepted-and-2-talks"
+  ],
+  "content_updated_at": "2026-11-16T15:38:10+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:38:10+00:00",
+  "tag_evidence": {
+    "llm": "DiG: Scalable and Efficient Diffusion Models with Gated Linear Attention"
+  },
+  "classification_input_hash": "6525a190ce36f42d74a70e803f4ec09796c8296e9192b4fadbaa72ffaeefc367"
+}

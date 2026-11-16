@@ -1,0 +1,47 @@
+{
+  "id": "59f0c2639f442a32bdfd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/07/app-tuesday-10-new-apps-available-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "App Tuesday: 10 new apps available for your users in the Apps Marketplace",
+  "published_at": "2010-07-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1254000185632514930",
+  "aliases": [],
+  "feed_published_at": "2010-07-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/07/app-tuesday-10-new-apps-available-for.html",
+  "language": "en",
+  "page_published_at": "2010-07-13",
+  "content_hash": "050e01f06752d2c52c832dbed740bc17b222de0f9569c65db6f7f9e19fa45b82",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/07/app-tuesday-10-new-apps-available-for.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "include CRM, calendar & scheduling, project management, email marketing and online design tools"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/59f0c2639f442a32bdfd",
+  "classification_input_hash": "84f6a2557254133c78fbd99a005534c0d7534d6f26290a38bc810e87bd3a3f05"
+}

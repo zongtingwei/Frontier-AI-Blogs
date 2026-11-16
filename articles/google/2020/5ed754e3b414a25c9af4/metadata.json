@@ -1,0 +1,59 @@
+{
+  "id": "5ed754e3b414a25c9af4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/helping-you-avoid-covid-19-security-risks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-04-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:56+00:00",
+  "title": "Helping you avoid COVID-19 online security risks",
+  "published_at": "2020-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-04-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/helping-you-avoid-covid-19-security-risks",
+  "description": "Here’s how we’re working to identify new coronavirus security vulnerabilities and providing you with tips to avoid scams during the COVID-19 pandemic.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Risher"
+  },
+  "resources": [
+    "https://blog.google/documents/59/COVID19-Security-Tips-Google-Safety-Center.pdf",
+    "https://storage.googleapis.com/gweb-interland.appspot.com/en-us/hub/pdfs/Google_BeInternetAwesome_DigitalCitizenshipSafety_2019Curriculum.pdf#page=32"
+  ],
+  "resource_links": [
+    {
+      "url": "https://blog.google/documents/59/COVID19-Security-Tips-Google-Safety-Center.pdf",
+      "label": "tips handy"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-interland.appspot.com/en-us/hub/pdfs/Google_BeInternetAwesome_DigitalCitizenshipSafety_2019Curriculum.pdf#page=32",
+      "label": "Be Internet Awesome"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "959b1b64a528e663850307fd9aa87bdce19bab86a47507eba1874faf2f393488",
+  "word_count": 959,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/helping-you-avoid-covid-19-security-risks",
+  "last_checked_at": "2026-11-16T11:12:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When sharing a meeting invite publicly, be sure to enable the “knocking” feature so that the meeting organizer can personally vet and accept new attendees before they enter the meeting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:03+00:00",
+  "content_updated_at": "2026-11-16T11:12:03+00:00",
+  "path": "articles/google/2020/5ed754e3b414a25c9af4",
+  "classification_input_hash": "1df054bf0a2e0a2636022350fc2c1a74fd71f404c4a622577d348c06c9fa3dbd"
+}

@@ -8,6 +8,9 @@
   "title": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
   "published_at": "2026-04-23",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=12&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/visual"
   ],
   "feed_published_at": "2026-04-23",
@@ -40,5 +43,10 @@
   "first_archived_at": "2026-11-16T07:24:42+00:00",
   "content_updated_at": "2026-11-16T07:24:42+00:00",
   "path": "articles/bytedance/2026/7bd604e7656cd533709f",
-  "classification_input_hash": "b8a83731941cc47c13db3fb9832883854c4b5548fe516d8a96cc48d2cb52e061"
+  "classification_input_hash": "b8a83731941cc47c13db3fb9832883854c4b5548fe516d8a96cc48d2cb52e061",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed3d-2-0-发布-更高精度-更强可用性"
+  ],
+  "source_identity": "seed:1776683179376",
+  "source_language": "en"
 }

@@ -8,7 +8,8 @@
   "title": "Qwen3-Coder-Next: Pushing Small Hybrid Models on Agentic Coding",
   "published_at": "2026-02-03",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-02-03",
   "date_source": "official_feed",
@@ -44,5 +45,8 @@
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/652ef59c836640dae721",
-  "classification_input_hash": "c4be2c025d8cb8ef7fa525f2db6a71f3bc93a547c1711a63729470de355f5725"
+  "classification_input_hash": "c4be2c025d8cb8ef7fa525f2db6a71f3bc93a547c1711a63729470de355f5725",
+  "aliases": [],
+  "source_identity": "qwen:qwen3-coder-next",
+  "source_language": "en-US"
 }

@@ -1,0 +1,73 @@
+{
+  "id": "0226d794f8e85bde4bf8",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:46+00:00",
+  "title": "AlphaFold reveals the structure of the protein universe",
+  "published_at": "2022-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe",
+  "description": "Today, in partnership with EMBL’s European Bioinformatics Institute (EMBL-EBI), we’re now releasing predicted structures for nearly all catalogued proteins known to science, which will expand the Alp…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/alphafold/blob/main/afdb/README.md",
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/10.1101/2022.02.07.479398v2",
+    "https://www.biorxiv.org/content/10.1101/2022.05.24.493318v1.full"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/alphafold/blob/main/afdb/README.md",
+      "label": "Google Cloud Public Datasets"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2022.02.07.479398v2",
+      "label": "Foldseek"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2022.05.24.493318v1.full",
+      "label": "developing vaccines"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4a84e76f94d2c13f5d3d040ccaa6321d979bbee48f3f8b0471825f5c9c3f57df",
+  "word_count": 1573,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe",
+  "last_checked_at": "2026-11-16T11:03:53+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Its delicate structure was finally revealed by using existing experimental methods to reveal its outline and AlphaFold predictions to complete and interpret any areas that were unclear.",
+    "life-sciences": "AlphaFold speed and accuracy is accelerating the drug discovery process, and we’re only at the beginning of realising its impact on getting novel medicines to patients faster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:53+00:00",
+  "content_updated_at": "2026-11-16T11:03:53+00:00",
+  "path": "articles/google/2022/0226d794f8e85bde4bf8",
+  "classification_input_hash": "61c83db7a1ae81db2d56e69d788863aed81a4444c1970e864cbcc3360723e5c0"
+}

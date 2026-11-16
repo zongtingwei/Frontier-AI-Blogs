@@ -1,0 +1,47 @@
+{
+  "id": "e6468c61eacb33e4bce6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/read-along-in-google-classroom-is-now-available-to-all-education-users-to-support-foundational-literacy.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Read Along in Google Classroom is now available to all education users to support foundational literacy",
+  "published_at": "2026-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8414516588424181357",
+  "aliases": [],
+  "feed_published_at": "2026-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:55+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/read-along-in-google-classroom-is-now-available-to-all-education-users-to-support-foundational-literacy.html",
+  "language": "en",
+  "page_published_at": "2026-06-25",
+  "content_hash": "846315ec4d14fe48e393bddea82efd9e5ac0404f8df4e4354dc520de8f8ae089",
+  "word_count": 584,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/read-along-in-google-classroom-is-now-available-to-all-education-users-to-support-foundational-literacy.html",
+  "last_checked_at": "2026-11-16T11:04:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The insights dashboard showing individual student and class-wide progress can help inform instruction and make it easier to create tailored reading activities based on student needs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:55+00:00",
+  "content_updated_at": "2026-11-16T11:04:55+00:00",
+  "path": "articles/google/2026/e6468c61eacb33e4bce6",
+  "classification_input_hash": "cbb155153a692f8357cf0a4f14b441c8bb213d2cda300e83810462a1268d8f8f"
+}

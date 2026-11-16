@@ -1,0 +1,43 @@
+{
+  "id": "4e784314b18cb84af0ef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/meet-julia-zhao-developer-and-video-game-creator",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-12-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:15+00:00",
+  "title": "Meet Julia Zhao, a developer and video game creator",
+  "published_at": "2021-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-12-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/meet-julia-zhao-developer-and-video-game-creator",
+  "description": "Meet Google software engineer Julia Zhao, who builds video games in her spare time.",
+  "author": {
+    "@type": "Person",
+    "name": "Rana Abdelhamid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5c6eb42e0988536c744f200659b2605e58e268be10f7acaf643d5039860e7aef",
+  "word_count": 596,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/meet-julia-zhao-developer-and-video-game-creator",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/4e784314b18cb84af0ef",
+  "classification_input_hash": "dde39baac6981f1ae0dc72e324b7c87c329a5a95ebb53ef64d097e8817686344"
+}

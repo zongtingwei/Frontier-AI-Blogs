@@ -1,0 +1,95 @@
+{
+  "id": "270ad2059eb050cec410",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/from-motor-control-to-embodied-intelligence",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:36+00:00",
+  "title": "From motor control to embodied intelligence",
+  "published_at": "2022-08-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/from-motor-control-to-embodied-intelligence",
+  "description": "Using human and animal motions to teach robots to dribble a ball, and simulated humanoid characters to carry boxes and play football",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Siqi Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Leonard Hasenclever"
+    },
+    {
+      "@type": "Person",
+      "name": "Steven Bohez"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Lever"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhe Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ali Eslami"
+    },
+    {
+      "@type": "Person",
+      "name": "Nicolas Heess"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2203.17138",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/From%20motor%20control%20to%20embodied%20intelligence/From%20motor%20control%20to%20embodied%20intelligence%20-%20selected%20references.pdf",
+    "https://www.researchgate.net/profile/William-Spearman/publication/327139841_Beyond_Expected_Goals/links/5b7c3023a6fdcc5f8b5932f7/Beyond-Expected-Goals.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.researchgate.net/profile/William-Spearman/publication/327139841_Beyond_Expected_Goals/links/5b7c3023a6fdcc5f8b5932f7/Beyond-Expected-Goals.pdf",
+      "label": "real-world sports analytics"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.17138",
+      "label": "priors derived from biological motion"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/From%20motor%20control%20to%20embodied%20intelligence/From%20motor%20control%20to%20embodied%20intelligence%20-%20selected%20references.pdf",
+      "label": "research references"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.17138",
+      "label": "our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4b273c090afb705d8818628c53f63022f86d9efa061ec32df8a957ef98e7e996",
+  "word_count": 1460,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/from-motor-control-to-embodied-intelligence",
+  "last_checked_at": "2026-11-16T11:03:43+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:43+00:00",
+  "content_updated_at": "2026-11-16T11:03:43+00:00",
+  "path": "articles/google/2022/270ad2059eb050cec410",
+  "classification_input_hash": "f91320f17dee4c7d098f6a149d738acb2a2bbb5b615fc900e4a733a074c4a6aa"
+}

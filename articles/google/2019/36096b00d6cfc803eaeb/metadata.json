@@ -1,0 +1,47 @@
+{
+  "id": "36096b00d6cfc803eaeb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/rivet-reading-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:46+00:00",
+  "title": "Redefine reading practice with Rivet",
+  "published_at": "2019-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/rivet-reading-app",
+  "description": "Rivet, a new app for kids, makes effective reading practice more widely available with over 2000 free books. It’s available on iOS and Android.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Turtel"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ee8bc88e0d8ce4535b0944efc84158e47545246e71a7554f8a7298dd8e265ff8",
+  "word_count": 677,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/rivet-reading-app",
+  "last_checked_at": "2026-11-16T11:08:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Rivet uses advanced speech technology to provide support on every word and give kids feedback on their reading, so they can practice independently without getting stuck."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:53+00:00",
+  "content_updated_at": "2026-11-16T11:08:53+00:00",
+  "path": "articles/google/2019/36096b00d6cfc803eaeb",
+  "classification_input_hash": "f6a3c5591f2e9b7d7d2a8dba1fed20f195dc45f86843e697d16d61f167aa143b"
+}

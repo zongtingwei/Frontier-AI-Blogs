@@ -1,0 +1,56 @@
+{
+  "id": "ddda47a836b12b44799c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/expanding-our-research-on-breast-cancer-screening-to-japan",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:24+00:00",
+  "title": "Expanding our research on breast cancer screening to Japan",
+  "published_at": "2018-10-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/expanding-our-research-on-breast-cancer-screening-to-japan",
+  "description": "Six months ago, we joined a groundbreaking new research partnership led by the Cancer Research UK Imperial Centre at Imperial College London to explore whether AI technology could help clinicians dia…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "bd153f7f933a169409c01798ae2d399436699e2c12a34c4694221d215a567ac5",
+  "word_count": 752,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/expanding-our-research-on-breast-cancer-screening-to-japan",
+  "last_checked_at": "2026-11-16T11:06:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Six months ago, we joined a groundbreaking new research partnership led by the Cancer Research UK Imperial Centre at Imperial College London to explore whether AI technology could help clinicians diagnose breast cancers on mammograms quicker and more effectively."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:31+00:00",
+  "content_updated_at": "2026-11-16T11:06:31+00:00",
+  "path": "articles/google/2018/ddda47a836b12b44799c",
+  "classification_input_hash": "84ad21168635370343b99860c6e53bcf8faa0e2950f23fb19e5f5458265afe4e"
+}

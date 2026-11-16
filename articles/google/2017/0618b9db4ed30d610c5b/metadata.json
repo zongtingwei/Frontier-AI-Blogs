@@ -1,0 +1,47 @@
+{
+  "id": "0618b9db4ed30d610c5b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/08/jamboard-now-available-for-purchase-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Jamboard now available for purchase in Canada",
+  "published_at": "2017-08-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5059819114683006194",
+  "aliases": [],
+  "feed_published_at": "2017-08-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/08/jamboard-now-available-for-purchase-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-08-22",
+  "content_hash": "8976ead1b8f0d0401be7c46fdeaa230dfce44367048967536fd2ca228169a162",
+  "word_count": 356,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/08/jamboard-now-available-for-purchase-in.html",
+  "last_checked_at": "2026-11-16T11:12:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Jamboard, our cloud-based, collaborative whiteboard, was available for purchase"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:53+00:00",
+  "content_updated_at": "2026-11-16T11:12:53+00:00",
+  "path": "articles/google/2017/0618b9db4ed30d610c5b",
+  "classification_input_hash": "bbe4ab147a25899d6dd1ad38304adc79f75959fdf71b24023e69a6ba4c9c495e"
+}

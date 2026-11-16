@@ -1,0 +1,56 @@
+{
+  "id": "e17bf8acd63eca6ebe34",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-15-flash",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:44+00:00",
+  "title": "Gemini 重磅升級：1.5 Flash 加速回應、擴大服務範圍及更多精彩功能",
+  "published_at": "2024-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-09",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-15-flash",
+  "description": "Google 宣布推出 Gemini 多項更新，包含免費版 Gemini 現在開始由 1.5 Flash 模型支援，提供更快速、更實用的回應；在符合條件的 Android 裝置上支援 Google 訊息直接與 Gemini 對話的功能，將於台灣支援繁體中文。下週也將擴展 Gemini 青少年版至包括台灣的更多地區。",
+  "author": {
+    "@type": "Person",
+    "name": "Amar Subramanya"
+  },
+  "resources": [
+    "https://ai.google/static/documents/google-about-bard.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/google-about-bard.pdf",
+      "label": "不斷進化"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "897ff1343f8d7281459da2816d52c990eb507f80f291839be019c3bde992fdac",
+  "word_count": 1005,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-15-flash",
+  "last_checked_at": "2026-11-16T11:19:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "免費版的 Gemini 現在會以 1.5 Flash 的模型支援，讓回應更快速、更實用",
+    "productivity": "此外，Gemini 還將提供數據檔案的分析功能，幫助你發掘洞見，並透過圖表呈現"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:52+00:00",
+  "content_updated_at": "2026-11-16T11:19:52+00:00",
+  "path": "articles/google/2024/e17bf8acd63eca6ebe34",
+  "classification_input_hash": "e5be02913674d42ebadd685299e5f12662f9353d6612990a2538d78c97938c80"
+}

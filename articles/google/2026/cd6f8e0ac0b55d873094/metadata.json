@@ -1,0 +1,47 @@
+{
+  "id": "cd6f8e0ac0b55d873094",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/easily-identify-data-irregularities-with-anomaly-detection-in-Connected-Sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Easily identify data irregularities with anomaly detection in Connected Sheets",
+  "published_at": "2026-05-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7471461581767979793",
+  "aliases": [],
+  "feed_published_at": "2026-05-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/easily-identify-data-irregularities-with-anomaly-detection-in-Connected-Sheets.html",
+  "language": "en",
+  "page_published_at": "2026-05-27",
+  "content_hash": "d5d669615e2ae84d10eef4cc86862110eaae71abcef53c6be0ff484ccdbff97d",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/easily-identify-data-irregularities-with-anomaly-detection-in-Connected-Sheets.html",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Anomaly detection in Connected Sheets allows users to distinguish between expected trends and true outliers without requiring manual model training or complex SQL knowledge."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/cd6f8e0ac0b55d873094",
+  "classification_input_hash": "ea7cc9471a8e1acb5fdc8a09dbcdc26d00ef282a30a11b57db836284e541a3a6"
+}

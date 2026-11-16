@@ -1,0 +1,47 @@
+{
+  "id": "78531e360a2e8a423248",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/improved-email-notifications-for-google-calendar-invites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Improved email notifications for Google Calendar invites",
+  "published_at": "2022-06-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6987738613736437630",
+  "aliases": [],
+  "feed_published_at": "2022-06-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/improved-email-notifications-for-google-calendar-invites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-13",
+  "content_hash": "bb99845c286bbbbc957bb8bfddc1811eeb5d7785eab7dfd7e581ac9f3af6a601",
+  "word_count": 152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/improved-email-notifications-for-google-calendar-invites.html",
+  "last_checked_at": "2026-11-16T11:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "this update enables you to quickly find and act on an event’s most important information"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:59+00:00",
+  "content_updated_at": "2026-11-16T11:10:59+00:00",
+  "path": "articles/google/2022/78531e360a2e8a423248",
+  "classification_input_hash": "b4fa2dfc164b50c08d52e437d46eee7b18bf4f3308882bd2e18a6b6e04992ab2"
+}

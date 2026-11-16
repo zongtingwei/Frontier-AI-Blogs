@@ -1,0 +1,47 @@
+{
+  "id": "8e6b5de1b1a6465c0fd3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/11/new-limit-when-granting-access-to-your.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New limit when granting access to your Gmail account",
+  "published_at": "2011-11-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2285705723332004222",
+  "aliases": [],
+  "feed_published_at": "2011-11-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/11/new-limit-when-granting-access-to-your.html",
+  "language": "en",
+  "page_published_at": "2011-11-14",
+  "content_hash": "4c9c72ed2fd7d76f28d4a7c8d796cc7c84bde5d1574826f952ea5ccf978e9f23",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/11/new-limit-when-granting-access-to-your.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "grant access to their Gmail account allowing another person to read, send, and delete messages on their behalf"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/8e6b5de1b1a6465c0fd3",
+  "classification_input_hash": "cfb9b893cba3a1696301e02425da18278430e5958291c2d5679fe8c581dccbac"
+}

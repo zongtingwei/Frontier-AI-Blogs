@@ -1,0 +1,43 @@
+{
+  "id": "50e976df40ca12ef706e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/google-one/workspace-premium-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:59+00:00",
+  "title": "Google One now has premium Google Workspace features",
+  "published_at": "2022-07-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/google-one/workspace-premium-features",
+  "description": "Google One members on Premium 2 TB and higher plans can access longer group video calls, noise cancellation and call recording in Google Meet.",
+  "author": {
+    "@type": "Person",
+    "name": "Esteban Kozak"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e8fe46253e131a1320187c0ff4c087097794d112469a2a694d031e3b0aaeb298",
+  "word_count": 511,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/google-one/workspace-premium-features",
+  "last_checked_at": "2026-11-16T11:35:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:10+00:00",
+  "content_updated_at": "2026-11-16T11:35:10+00:00",
+  "path": "articles/google/2022/50e976df40ca12ef706e",
+  "classification_input_hash": "6f368abbf171870f28eeb89d9cd57446fb292d57a1cb9a5c6e64dcb7e3734b24"
+}

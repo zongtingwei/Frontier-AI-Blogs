@@ -1,0 +1,47 @@
+{
+  "id": "d6175833cd4b5a214b91",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/07/import-files-to-google-drive-with-client-side-encryption-using-the-drive-api-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Import sensitive external files to Google Drive with client-side encryption using the Drive API, launching in beta",
+  "published_at": "2023-07-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5467630850222923840",
+  "aliases": [],
+  "feed_published_at": "2023-07-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/07/import-files-to-google-drive-with-client-side-encryption-using-the-drive-api-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-07-24",
+  "content_hash": "08e3f2a15ced8ac438c8dfd1af6d58447061ffec40a86dda764e6e095ba184fc",
+  "word_count": 270,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/07/import-files-to-google-drive-with-client-side-encryption-using-the-drive-api-beta.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins will be able to easily bulk import files and keep them private with client-side encryption"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/d6175833cd4b5a214b91",
+  "classification_input_hash": "dae1bf57e598501ec912bd557edd5cf4d6d9521d1a7046a3c6e576511721bf5f"
+}

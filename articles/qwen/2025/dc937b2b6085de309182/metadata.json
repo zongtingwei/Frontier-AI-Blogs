@@ -8,7 +8,8 @@
   "title": "Qwen-Image-Edit-2511: Improve Consistency",
   "published_at": "2025-12-23",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2025-12-23",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:11+00:00",
   "content_updated_at": "2026-11-16T08:39:11+00:00",
   "path": "articles/qwen/2025/dc937b2b6085de309182",
-  "classification_input_hash": "49bd6d077d129d39323e357fc26177700abec1f786be47976b23b13b6988def4"
+  "classification_input_hash": "49bd6d077d129d39323e357fc26177700abec1f786be47976b23b13b6988def4",
+  "aliases": [],
+  "source_identity": "qwen:qwen-image-edit-2511",
+  "source_language": "en-US"
 }

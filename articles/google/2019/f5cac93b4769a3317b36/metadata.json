@@ -1,0 +1,47 @@
+{
+  "id": "f5cac93b4769a3317b36",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/byteboard-mobile-web-interviews",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-11-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:05+00:00",
+  "title": "Byteboard adds interviews for web and mobile engineers",
+  "published_at": "2019-11-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-11-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/byteboard-mobile-web-interviews",
+  "description": "Byteboard assesses mobile and web engineering candidates for on-the-job skills through anonymized, structured interviews.",
+  "author": {
+    "@type": "Person",
+    "name": "Rachel Bloch Mellon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b6fa26b1eb9f87ddb7c61e44f67b4ec1314eb4e6132c127a591bcccedb6a8475",
+  "word_count": 428,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/byteboard-mobile-web-interviews",
+  "last_checked_at": "2026-11-16T11:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Byteboard front-end interviews also evaluate for additional domain-specific knowledge, such as a focus on accessibility or internet principles."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:12+00:00",
+  "content_updated_at": "2026-11-16T11:12:12+00:00",
+  "path": "articles/google/2019/f5cac93b4769a3317b36",
+  "classification_input_hash": "dce4406258a533e98cefd5226f431e99169c8804d6289f6ab2374e36ce2627e9"
+}

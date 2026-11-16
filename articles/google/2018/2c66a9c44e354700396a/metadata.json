@@ -1,0 +1,47 @@
+{
+  "id": "2c66a9c44e354700396a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/how-insights-user-research-help-us-build-next-billion-users",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:31+00:00",
+  "title": "How insights from user research help us build for the next billion",
+  "published_at": "2018-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-09-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/how-insights-user-research-help-us-build-next-billion-users",
+  "description": "UX research builds an understanding of people’s context, behavior, and comprehension to inform the design of products or services, and is especially key to how we approach products for the next billion users.",
+  "author": {
+    "@type": "Person",
+    "name": "Asif Baki"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "05bd4052e3fda0a4582d32aadbd2285b453bbfde3f2e467877a00d5bea8883b9",
+  "word_count": 1041,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/how-insights-user-research-help-us-build-next-billion-users",
+  "last_checked_at": "2026-11-16T11:12:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "She would then take these insights back to our product teams for incorporation into the product roadmap."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:39+00:00",
+  "content_updated_at": "2026-11-16T11:12:39+00:00",
+  "path": "articles/google/2018/2c66a9c44e354700396a",
+  "classification_input_hash": "fb11dd3234f37317a1631790dfb931b615c9b142c72237547d200a19ec9b2eb9"
+}

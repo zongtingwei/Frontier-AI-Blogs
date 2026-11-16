@@ -1,0 +1,47 @@
+{
+  "id": "4a6cdaa3636ae83ef58f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-for-education-collaboration-and-security",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-06-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:33+00:00",
+  "title": "Collaboration and security in Google Workspace for Education",
+  "published_at": "2021-06-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-06-22",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-for-education-collaboration-and-security",
+  "description": "Learn about how Google Workspace for Education is getting more collaborative and secure.",
+  "author": {
+    "@type": "Person",
+    "name": "Brian Hendricks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "60e46e618f2ee727b4d66eec10c7e5719271415955bf5a20c32825369ef24058",
+  "word_count": 1255,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-for-education-collaboration-and-security",
+  "last_checked_at": "2026-11-16T11:35:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "smart chips, which allows you to pull in helpful information from other Google Workspace products while working in a document"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:44+00:00",
+  "content_updated_at": "2026-11-16T11:35:44+00:00",
+  "path": "articles/google/2021/4a6cdaa3636ae83ef58f",
+  "classification_input_hash": "e3a0cd2eabaa2b76eb28fa3ad6a099a890cadbb13f1f40145e2e8ef4123ef49f"
+}

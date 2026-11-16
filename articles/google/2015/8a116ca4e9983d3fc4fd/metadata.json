@@ -1,0 +1,60 @@
+{
+  "id": "8a116ca4e9983d3fc4fd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-for-work-security-announcing-dlp",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:19+00:00",
+  "title": "Google enterprise security: announcing Data Loss Prevention to wrap up 2015",
+  "published_at": "2015-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-for-work-security-announcing-dlp",
+  "description": "Starting today, if you’re a G Suite Unlimited customer, Data Loss Prevention (DLP) for Gmail will add another layer of protection to prevent sensitive information from being revealed to those who shouldn’t have it.",
+  "author": {
+    "@type": "Person",
+    "name": "Suzanne Frey"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/misc/gmail_dlp_whitepaper.pdf",
+    "http://services.google.com/fh/files/misc/v4_google_identity_takeaway.pdf",
+    "https://static.googleusercontent.com/media/www.google.com/en/US/work/apps/business/files/btd-sec-apps-2015-grey.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/misc/gmail_dlp_whitepaper.pdf",
+      "label": "whitepaper"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/www.google.com/en/US/work/apps/business/files/btd-sec-apps-2015-grey.pdf",
+      "label": "ISO/IEC 27018:2014"
+    },
+    {
+      "url": "http://services.google.com/fh/files/misc/v4_google_identity_takeaway.pdf",
+      "label": "G Suite identity services"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c674cb34867fcd188286291010050f1013c684538a8518dad9a3d0af0a552909",
+  "word_count": 1135,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-for-work-security-announcing-dlp",
+  "last_checked_at": "2026-11-16T11:21:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:31+00:00",
+  "content_updated_at": "2026-11-16T11:21:31+00:00",
+  "path": "articles/google/2015/8a116ca4e9983d3fc4fd",
+  "classification_input_hash": "e648993f2abe4379f96cfc68afed4290e758e1eb3aceaefffa18ad1a3c5ce373"
+}

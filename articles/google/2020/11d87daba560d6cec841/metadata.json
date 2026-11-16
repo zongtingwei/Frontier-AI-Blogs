@@ -1,0 +1,50 @@
+{
+  "id": "11d87daba560d6cec841",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/gamesnacks-brings-quick-casual-games-any-device",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-03-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:58+00:00",
+  "title": "GameSnacks brings quick, casual games to any device",
+  "published_at": "2020-02-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-03-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/gamesnacks-brings-quick-casual-games-any-device",
+  "description": "GameSnacks is a new web gaming platform from Area 120. GameSnacks games are fast, easy to play, and available on any device that lets you connect to the internet.",
+  "author": {
+    "@type": "Person",
+    "name": "Ani Mohan"
+  },
+  "resources": [
+    "https://www.gsma.com/mobilefordevelopment/wp-content/uploads/2019/07/GSMA-State-of-Mobile-Internet-Connectivity-Report-2019.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.gsma.com/mobilefordevelopment/wp-content/uploads/2019/07/GSMA-State-of-Mobile-Internet-Connectivity-Report-2019.pdf",
+      "label": "hundreds of millions of people around the world use"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "49225b444f086e5471d0ec139b3c19f170e7faace6213e46b431ea6e523868a7",
+  "word_count": 542,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/gamesnacks-brings-quick-casual-games-any-device",
+  "last_checked_at": "2026-11-16T11:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:05+00:00",
+  "content_updated_at": "2026-11-16T11:12:05+00:00",
+  "path": "articles/google/2020/11d87daba560d6cec841",
+  "classification_input_hash": "9144885ee365fe9441bc3ba5bd1d1548a19cca2bfe089c9bacbb7bf23e8b226f"
+}

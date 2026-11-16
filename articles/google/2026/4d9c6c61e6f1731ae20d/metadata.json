@@ -1,0 +1,47 @@
+{
+  "id": "4d9c6c61e6f1731ae20d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/weekly-recap-04-03-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - April 3, 2026",
+  "published_at": "2026-04-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1314037604237648611",
+  "aliases": [],
+  "feed_published_at": "2026-04-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/weekly-recap-04-03-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-06",
+  "content_hash": "250b7e0ee75f8d0f011cc20c730350bcfc4148f6ca709b52e29d2289c7d15743",
+  "word_count": 778,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/weekly-recap-04-03-2026.html",
+  "last_checked_at": "2026-11-16T11:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now publish the videos you create in Google Vids directly to YouTube. This saves you a few steps - previously you would export the project as an MP4 file, then go to YouTube to upload the file."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:22+00:00",
+  "content_updated_at": "2026-11-16T11:05:22+00:00",
+  "path": "articles/google/2026/4d9c6c61e6f1731ae20d",
+  "classification_input_hash": "10186eb0f5e28abe2a9a9721e948636a454fb5220fd3a379410027938505e308"
+}

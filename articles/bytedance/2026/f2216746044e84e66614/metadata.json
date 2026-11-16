@@ -6,6 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:25+00:00",
   "url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/audio",
     "https://seed.bytedance.com/en/research"
   ],
@@ -42,5 +44,10 @@
   "content_updated_at": "2026-11-16T07:13:40+00:00",
   "path": "articles/bytedance/2026/f2216746044e84e66614",
   "classification_input_hash": "674815b4e41e7c013e5484a5cfe45cf2185e4f2e0dbc222dfcfb66085e1ac3a4",
-  "feed_published_at": "2026-07-20"
+  "feed_published_at": "2026-07-20",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/从-会说-走向-会创作-seed-audio-1-0-音频创作模型发布"
+  ],
+  "source_identity": "seed:1784511163128",
+  "source_language": "en"
 }

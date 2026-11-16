@@ -1,0 +1,50 @@
+{
+  "id": "5d9753efee2b9e3141a1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/be-internet-awesome-helping-kids-make-smart-decisions-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-07-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:48+00:00",
+  "title": "“Be Internet Awesome”: Helping kids make smart decisions online",
+  "published_at": "2017-06-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-07-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/be-internet-awesome-helping-kids-make-smart-decisions-online",
+  "description": "To help kids make the most of what the Internet has to offer, we’re launching Be Internet Awesome, a program that teaches kids the fundamentals of digital safety and citizenship.",
+  "author": {
+    "@type": "Person",
+    "name": "Pavni Diwanji"
+  },
+  "resources": [
+    "https://beinternetawesome.withgoogle.com/pdfs/Google_BeInternetAwesome_Pledge.pdf?utm_source=keword&utm_medium=blog-pr&utm_campaign=bia-blog-pledge"
+  ],
+  "resource_links": [
+    {
+      "url": "https://beinternetawesome.withgoogle.com/pdfs/Google_BeInternetAwesome_Pledge.pdf?utm_source=keword&utm_medium=blog-pr&utm_campaign=bia-blog-pledge",
+      "label": "Be Internet Awesome Pledge"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "10a58907b1df13ce1469d2965d5b8194689e6d06d979d3f90d0573b5e4195e8e",
+  "word_count": 655,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/be-internet-awesome-helping-kids-make-smart-decisions-online",
+  "last_checked_at": "2026-11-16T11:11:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:55+00:00",
+  "content_updated_at": "2026-11-16T11:11:55+00:00",
+  "path": "articles/google/2017/5d9753efee2b9e3141a1",
+  "classification_input_hash": "6eb0c908c95223eb06ca36818cc392857c22fd481b52760dead1f512dc2014c0"
+}

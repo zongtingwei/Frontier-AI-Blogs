@@ -1,0 +1,47 @@
+{
+  "id": "706b7da504210bd9f863",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "New Google Meet 'Take notes for me' settings for admins and end users take effect September 29th",
+  "published_at": "2026-09-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6266656577874214717",
+  "aliases": [],
+  "feed_published_at": "2026-09-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-22",
+  "content_hash": "7a75cc9a6cc090abab8a38781fc9a03230dad4a9f293b184d3245dddf075b21c",
+  "word_count": 532,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/new-google-meet-take-notes-for-me-settings-for-admins-and-end-users-take-effect-September-29th.html",
+  "last_checked_at": "2026-11-16T11:02:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re also introducing a way for end users to enable note-taking only for meetings with three or more participants."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:38+00:00",
+  "content_updated_at": "2026-11-16T11:02:38+00:00",
+  "path": "articles/google/2026/706b7da504210bd9f863",
+  "classification_input_hash": "2b933a5ecfd509aa73d1cbaae39c7b44b2250d9b7d353a5f792283dc2ab68d1c"
+}

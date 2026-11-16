@@ -1,0 +1,43 @@
+{
+  "id": "8b8b912c3142649d82e1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/new-security-protections-tailored-you",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-10-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "title": "New security protections, tailored to you",
+  "published_at": "2017-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-10-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-security-protections-tailored-you",
+  "description": "Announcing an upgrade to our Security Checkup and new phishing protections in Chrome.",
+  "author": {
+    "@type": "Person",
+    "name": "Yafit Becher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3c062bca9a0682e326b20135f3f266a93a73a09c6f26817ebcb9a8b0251edd8b",
+  "word_count": 471,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-security-protections-tailored-you",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2017/8b8b912c3142649d82e1",
+  "classification_input_hash": "54b1c65b075c39434f6d9568c3b61dbea87848c7adbcfbcee1ffead5858aa781"
+}

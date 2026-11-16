@@ -1,0 +1,49 @@
+{
+  "id": "65bcf55bf32df252bc3f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-nano-pixel-10-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "title": "5 new things Gemini can do on Pixel",
+  "published_at": "2025-08-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-15",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-nano-pixel-10-updates",
+  "description": "Learn more about new Gemini features and model updates that make Pixel phones even better.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b6f235d4458d1ceaf71eababe8d62ffc49c3f48fc59c98b86217e103927fd76a",
+  "word_count": 670,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-nano-pixel-10-updates",
+  "last_checked_at": "2026-11-16T11:09:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Now, when you share your camera in a Gemini Live conversation, Gemini not only sees what you see but also provides visual guidance by highlighting things directly on your screen.",
+    "productivity": "This means, with your permission, Gemini Live can check on and update your Calendar, create a to-do list in Tasks or pull up coffee shop recommendations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:36+00:00",
+  "content_updated_at": "2026-11-16T11:09:36+00:00",
+  "path": "articles/google/2025/65bcf55bf32df252bc3f",
+  "classification_input_hash": "68a4f39602e703d8d63234e393152cc2b412890caf783f94754053a5fce259f7"
+}

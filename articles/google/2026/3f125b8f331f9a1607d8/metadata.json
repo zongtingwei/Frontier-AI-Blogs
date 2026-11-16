@@ -1,0 +1,49 @@
+{
+  "id": "3f125b8f331f9a1607d8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:55+00:00",
+  "title": "5 ways to learn with study notebooks in the Gemini app",
+  "published_at": "2026-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks",
+  "description": "Study notebooks is a new space in the Gemini app that serves as an interactive learning tool tailored to any student's goals.",
+  "author": {
+    "@type": "Person",
+    "name": "Carol Walport"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d2b576183eb3755b61bc90a844f22b55090ac9a0486a940dcf9b798731c3836d",
+  "word_count": 452,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-study-notebooks",
+  "last_checked_at": "2026-11-16T11:04:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To do this, Gemini is breaking down your learning goal into more than 100 specific learning objectives, then grouping those into topics and tracking your progress.",
+    "productivity": "To start, upload your syllabus, notes, reading materials or other class materials. Gemini will then generate a custom diagnostic quiz to establish an academic baseline."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:58+00:00",
+  "content_updated_at": "2026-11-16T11:04:58+00:00",
+  "path": "articles/google/2026/3f125b8f331f9a1607d8",
+  "classification_input_hash": "3d176411ea7ac4779e58dd3acb8dcfb25b812a095d69ca851fc6e9a653b6b54f"
+}

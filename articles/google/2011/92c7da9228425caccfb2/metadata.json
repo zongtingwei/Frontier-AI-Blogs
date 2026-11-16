@@ -1,0 +1,47 @@
+{
+  "id": "92c7da9228425caccfb2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/06/manage-your-availability-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Manage your availability with appointment slots in Google Calendar",
+  "published_at": "2011-06-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3135506186087756136",
+  "aliases": [],
+  "feed_published_at": "2011-06-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/06/manage-your-availability-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-06-07",
+  "content_hash": "f9e5be74622983f4bccebb55781416ea90e766697f5081a1b65bf7cdf3908b72",
+  "word_count": 150,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/06/manage-your-availability-with.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Once you’ve set up blocks of time you’d like to offer as appointment slots or office hours, coworkers and clients can sign up"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/92c7da9228425caccfb2",
+  "classification_input_hash": "0239b72f19a6e74a46fbc2087157d46fbed18fb746be0c09cc2bae1f6063a526"
+}

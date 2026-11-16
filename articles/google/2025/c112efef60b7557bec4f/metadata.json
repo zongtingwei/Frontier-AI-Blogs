@@ -1,0 +1,47 @@
+{
+  "id": "c112efef60b7557bec4f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/contextual-smart-replies-available-for-business-and-enterprise-customers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Contextual Smart Replies now available for Google Workspace Business and Enterprise editions",
+  "published_at": "2025-03-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6437976838058823490",
+  "aliases": [],
+  "feed_published_at": "2025-03-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/contextual-smart-replies-available-for-business-and-enterprise-customers.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-20",
+  "content_hash": "02416be73bacf2e1beb9852befaf69d0e502e17d7d503b99eee1e88cf83c7c90",
+  "word_count": 331,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/contextual-smart-replies-available-for-business-and-enterprise-customers.html",
+  "last_checked_at": "2026-11-16T11:09:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hover over each response to get a quick preview of the text, select the one that feels right for the situation, and edit it as you see fit or send the response immediately."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:51+00:00",
+  "content_updated_at": "2026-11-16T11:09:51+00:00",
+  "path": "articles/google/2025/c112efef60b7557bec4f",
+  "classification_input_hash": "c5ef30207e96dbaac47d06d8a1d50d6f7dba419a43ab9f1a1bd640bb4802445c"
+}

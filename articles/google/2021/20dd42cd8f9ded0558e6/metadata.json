@@ -1,0 +1,43 @@
+{
+  "id": "20dd42cd8f9ded0558e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/making-sign-safer-and-more-convenient",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:20+00:00",
+  "title": "Making sign-in safer and more convenient",
+  "published_at": "2021-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/making-sign-safer-and-more-convenient",
+  "description": "For most of us, passwords are the first line of defense for our digital lives. However, managing a set of strong passwords isn’t always convenient, which leads many people to look for shortcuts (i.e. dog’s name + birthday) or to neglect password best practices altogether, which opens them up to online risks. At Google, we protect our users with products that are secure by default – it’s how we keep more people safe online than anyone else in the world.As we celebrate Cybersecurity Awareness Month, we’d like to share all the ways we are making your sign-in safer: Making password sign-in seamless and safeEveryday, Google checks the security of 1 billion passwords to protect your accounts from being hacked. Google’s Password Manager, built directly into Chrome, Android and the Google App, uses the latest security technology to keep your passwords safe across all the sites and apps you use. It makes it easier to create and use strong and unique passwords on all your devices, without the need to remember or repeat each one.",
+  "author": {
+    "@type": "Person",
+    "name": "AbdelKarim Mardini"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "967c5e16635da2d592fe35012ef9ac8ea271178be2f7c3807b2e6af6e4513d70",
+  "word_count": 803,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/making-sign-safer-and-more-convenient",
+  "last_checked_at": "2026-11-16T11:11:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:27+00:00",
+  "content_updated_at": "2026-11-16T11:11:27+00:00",
+  "path": "articles/google/2021/20dd42cd8f9ded0558e6",
+  "classification_input_hash": "5ff8fa561c9895a93b79fc20bde504d699004bafed73f452eb6d5b13859f11bd"
+}

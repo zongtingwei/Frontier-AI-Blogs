@@ -1,0 +1,47 @@
+{
+  "id": "94945fb3c65d8f590762",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/02/manage-app-runtime-permissions.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Manage app runtime permissions on Android devices with Google Mobile Management",
+  "published_at": "2018-02-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3201158689457496586",
+  "aliases": [],
+  "feed_published_at": "2018-02-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/02/manage-app-runtime-permissions.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-02-08",
+  "content_hash": "f908f62fb9e3b032c0fc36d253f88020e39d971fb43eca6cd64bfaeed674bf10",
+  "word_count": 421,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/02/manage-app-runtime-permissions.html",
+  "last_checked_at": "2026-11-16T11:12:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "G Suite admins can manage permissions that Android apps request at runtime"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:47+00:00",
+  "content_updated_at": "2026-11-16T11:12:47+00:00",
+  "path": "articles/google/2018/94945fb3c65d8f590762",
+  "classification_input_hash": "f72a3f92ee07ed0dfa4c175cdb844afb1419809a667d137b8fb9e106afeab617"
+}

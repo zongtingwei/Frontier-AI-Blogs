@@ -1,0 +1,47 @@
+{
+  "id": "7f50e74a929762e2ff09",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/11/more-easily-add-citations-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "More easily add citations in Google Docs with new search and automated entry function",
+  "published_at": "2021-11-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5340278651087066481",
+  "aliases": [],
+  "feed_published_at": "2021-11-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/11/more-easily-add-citations-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-11-02",
+  "content_hash": "684f0a2ff117bc3d881849f199f047cfa37b68f196ff868b11028818d5204bc5",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/11/more-easily-add-citations-in-google.html",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By automating part of the source creation process, and ensuring correct formatting, we hope to save you time and reduce manual errors while managing citations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2021/7f50e74a929762e2ff09",
+  "classification_input_hash": "b3f4360baf1e818f5cd6738a148d5034aabed3ca9e3fed395575cb1cd70cad3a"
+}

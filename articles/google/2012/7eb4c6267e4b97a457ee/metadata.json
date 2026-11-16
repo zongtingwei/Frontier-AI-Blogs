@@ -1,0 +1,47 @@
+{
+  "id": "7eb4c6267e4b97a457ee",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/12/scheduled-release-track-features-update_14.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Scheduled Release track features update 12/14/12",
+  "published_at": "2012-12-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4686345095098914538",
+  "aliases": [],
+  "feed_published_at": "2012-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/12/scheduled-release-track-features-update_14.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-12-14",
+  "content_hash": "27d287b53c35fbca3d87eb35c85a424a12ac176d182bcb1acd42346068160215",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/12/scheduled-release-track-features-update_14.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users using the new compose experience in Gmail now have the ability to insert files up to 10GB from Drive directly into an email"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2012/7eb4c6267e4b97a457ee",
+  "classification_input_hash": "dea674bc50218601e2d0e79c27a708c167365a256355bd4fecf31e81ee6db954"
+}

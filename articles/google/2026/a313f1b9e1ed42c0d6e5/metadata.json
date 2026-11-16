@@ -1,0 +1,43 @@
+{
+  "id": "a313f1b9e1ed42c0d6e5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/world-quantum-day-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:15+00:00",
+  "title": "Answering your trending questions on World Quantum Day",
+  "published_at": "2026-04-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/world-quantum-day-2026",
+  "description": "Google celebrated World Quantum Day 2026 with a Doodle and a video about quantum computing.",
+  "author": {
+    "@type": "Person",
+    "name": "The Google Quantum AI Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ace1b6c8df6c7500c2ea16d9ca2f2c01c6762d260e5571b445eed5a70943362b",
+  "word_count": 342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/world-quantum-day-2026",
+  "last_checked_at": "2026-11-16T11:18:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:25+00:00",
+  "content_updated_at": "2026-11-16T11:18:25+00:00",
+  "path": "articles/google/2026/a313f1b9e1ed42c0d6e5",
+  "classification_input_hash": "00fb02bfcec53005e48ec6a1eb52e67dd8a3f7f20f7d8c2c779b910a0c4b168a"
+}

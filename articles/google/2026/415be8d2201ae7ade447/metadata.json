@@ -1,0 +1,51 @@
+{
+  "id": "415be8d2201ae7ade447",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Earth AI: Unlocking Geospatial Insights with Foundation Models and Cross-Modal Reasoning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2510.18318",
+  "canonical_url": "https://arxiv.org/pdf/2510.18318",
+  "final_url": "https://arxiv.org/pdf/2510.18318",
+  "aliases": [
+    "https://arxiv.org/pdf/2510.18318"
+  ],
+  "published_at": "2026-02-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/415be8d2201ae7ade447",
+  "content_hash": "9b274128ea923e0c815678fe1fd33b5385638e7910efe4a06906937f7d376678",
+  "file_hash": "ae56f8ebc27706916de6b2837627887e2465971164c7416fc5d6a97ba82e3b85",
+  "file_path": "files/ae56f8ebc27706916de6b2837627887e2465971164c7416fc5d6a97ba82e3b85.pdf",
+  "pages": 53,
+  "extraction_quality": {
+    "pages": 53,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ae56f8ebc27706916de6b2837627887e2465971164c7416fc5d6a97ba82e3b85",
+      "content_hash": "9b274128ea923e0c815678fe1fd33b5385638e7910efe4a06906937f7d376678",
+      "path": "files/ae56f8ebc27706916de6b2837627887e2465971164c7416fc5d6a97ba82e3b85.pdf",
+      "archived_at": "2026-11-16T15:34:32+00:00"
+    }
+  ],
+  "word_count": 22973,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:34:32+00:00",
+  "last_checked_at": "2026-11-16T15:34:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/research/new-updates-and-more-access-to-google-earth-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:34:32+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:34:32+00:00"
+}

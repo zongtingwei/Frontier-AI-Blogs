@@ -1,0 +1,47 @@
+{
+  "id": "8bddb8f7afee168bc5b0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:35+00:00",
+  "title": "A smarter, more proactive Android with Gemini Intelligence",
+  "published_at": "2026-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-13",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence",
+  "description": "At the Android Show 2026, we introduced Gemini Intelligence, proactive new AI features on Android.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b30f50aa7349f76a70c664e30554d7f456c9d33f52733764e93f1a83076c0f2d",
+  "word_count": 1069,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence",
+  "last_checked_at": "2026-11-16T11:34:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "App automation is even more powerful when you add screen or image context."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:46+00:00",
+  "content_updated_at": "2026-11-16T11:34:46+00:00",
+  "path": "articles/google/2026/8bddb8f7afee168bc5b0",
+  "classification_input_hash": "076055bbc78e51a31b0e4f066ba183a40fd7aa30de879c0a540282bb86f7ea42"
+}

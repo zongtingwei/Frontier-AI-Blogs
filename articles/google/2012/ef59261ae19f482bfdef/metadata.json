@@ -1,0 +1,47 @@
+{
+  "id": "ef59261ae19f482bfdef",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/01/scheduled-release-track-features-update_24.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Scheduled Release track features update 1/24/12",
+  "published_at": "2012-01-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4936163300514009626",
+  "aliases": [],
+  "feed_published_at": "2012-01-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/01/scheduled-release-track-features-update_24.html",
+  "language": "en",
+  "page_published_at": "2012-01-24",
+  "content_hash": "ab76e29c48dfedb208ed01bfa9d90a39308551c9f910fa3675d8ce7ed1fdb468",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/01/scheduled-release-track-features-update_24.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail: Search autocomplete available in all supported languages in Gmail"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/ef59261ae19f482bfdef",
+  "classification_input_hash": "b1256a42283f069eb193c8799c5c2e3f5503929ac9113448a9375c0d1bfcc662"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e77e0bc9d02b153e7306",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/09/improved-publishing-interface-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Improved publishing interface for Google Docs, Sheets, and Slides",
+  "published_at": "2014-09-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1382316382127244804",
+  "aliases": [],
+  "feed_published_at": "2014-09-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/09/improved-publishing-interface-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-09-02",
+  "content_hash": "52c03d75ce623c2f2625bc408528672c2cc99b6976b4acddd815c677e959f95d",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/09/improved-publishing-interface-for.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "document, spreadsheet and presentation content can be published as a webpage"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/e77e0bc9d02b153e7306",
+  "classification_input_hash": "268682fc72bb9ba71500f0e66c98ceee4dea7b2bf6ae7f3a86d31c85ee773968"
+}

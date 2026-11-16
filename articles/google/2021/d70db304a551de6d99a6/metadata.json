@@ -1,0 +1,74 @@
+{
+  "id": "d70db304a551de6d99a6",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:54+00:00",
+  "title": "Simulating matter on the quantum scale with AI",
+  "published_at": "2021-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai",
+  "description": "Solving some of the major challenges of the 21st Century, such as producing clean electricity or developing high temperature superconductors, will require us to design new materials with specific pro…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "James Kirkpatrick"
+    },
+    {
+      "@type": "Person",
+      "name": "Aron Cohen"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Gaunt"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/deepmind-research/tree/master/density_functional_approximation_dm21",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf",
+      "label": "Open Access PDF"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/density_functional_approximation_dm21",
+      "label": "code"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6bf5e853167a880ed573951e433c01e0e32b5adf7ac5490ac5d6676d4a92b716",
+  "word_count": 842,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai",
+  "last_checked_at": "2026-11-16T11:04:01+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:01+00:00",
+  "content_updated_at": "2026-11-16T11:04:01+00:00",
+  "path": "articles/google/2021/d70db304a551de6d99a6",
+  "classification_input_hash": "4576c85bbe76a59ccf8e7f048c038eeda0abb84d8d7ba11fc80eff3588f8a86e"
+}

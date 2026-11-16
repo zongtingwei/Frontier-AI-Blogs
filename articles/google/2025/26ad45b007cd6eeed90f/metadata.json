@@ -1,0 +1,47 @@
+{
+  "id": "26ad45b007cd6eeed90f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/bringing-the-best-ai-to-university-students-in-europe-the-middle-east-and-africa-at-no-cost",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "title": "Bringing the best AI to university students in Europe, the Middle East, and Africa, at no cost",
+  "published_at": "2025-10-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-13",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/bringing-the-best-ai-to-university-students-in-europe-the-middle-east-and-africa-at-no-cost",
+  "description": "Google is bringing the best of its AI tools to university students 18+, at no cost, including Gemini 2.5 Pro, the world’s leading model for learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Debbie Weinstein"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b6557e5af97e22e1d6fd79bdddd18d727343bfca4dcef3d63dc7bcab08f67ec8",
+  "word_count": 636,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/bringing-the-best-ai-to-university-students-in-europe-the-middle-east-and-africa-at-no-cost",
+  "last_checked_at": "2026-11-16T11:09:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With Guided Learning, students can work through things like complex math problems, structure arguments, get started on an essay, prep for a test, get homework help, test their understanding with interactive quizzes, and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:37+00:00",
+  "content_updated_at": "2026-11-16T11:09:37+00:00",
+  "path": "articles/google/2025/26ad45b007cd6eeed90f",
+  "classification_input_hash": "560daddc39c3733e2fd7d7e600be7733e08466341b9dfb187af74671abbeb163"
+}

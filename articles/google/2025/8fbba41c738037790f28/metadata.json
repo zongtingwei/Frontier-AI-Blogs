@@ -1,0 +1,49 @@
+{
+  "id": "8fbba41c738037790f28",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-audio-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:24+00:00",
+  "title": "5 ways to have more natural conversations with Gemini",
+  "published_at": "2025-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-12",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-audio-updates",
+  "description": "Here’s how Gemini Live can help you have a more natural conversation with new updates.",
+  "author": {
+    "@type": "Person",
+    "name": "Angela Sun"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a00538bf2fee617ca8e4a9e238cd2d7bf61ab8978b2bbc06a96d059a2ae461e5",
+  "word_count": 488,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-audio-updates",
+  "last_checked_at": "2026-11-16T11:09:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With this update, you can now get tailored practice in the areas you need it most.",
+    "productivity": "Gemini can help you practice for your next big moment, whether you’re rehearsing for a job interview or preparing for a difficult conversation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:31+00:00",
+  "content_updated_at": "2026-11-16T11:09:31+00:00",
+  "path": "articles/google/2025/8fbba41c738037790f28",
+  "classification_input_hash": "b3a45a6fe7af32e56b6f30b5a926bf693bb764cfa7c89756313461c69f0461aa"
+}

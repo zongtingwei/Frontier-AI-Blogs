@@ -1,0 +1,47 @@
+{
+  "id": "54351b57ba2ae4340999",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-builders",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:46+00:00",
+  "title": "See what 5 builders are making with Gemini Omni",
+  "published_at": "2026-08-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-builders",
+  "description": "Gemini Omni makes creating videos as easy as having a conversation. Here’s how five people use it to edit videos and visualize ideas.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "edad7fb3eb54efd52f99a9b79c83650b14da80dd00438ac3c2d8e672ce14e7fc",
+  "word_count": 749,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-builders",
+  "last_checked_at": "2026-11-16T11:17:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "generate high-quality videos from text, image, video, or audio references, and even edit your own videos"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:56+00:00",
+  "content_updated_at": "2026-11-16T11:17:56+00:00",
+  "path": "articles/google/2026/54351b57ba2ae4340999",
+  "classification_input_hash": "2bc16ab4c84d4fa1219b132f6cf276a199d51138c07d8cd8f5a2cb34eef663d5"
+}

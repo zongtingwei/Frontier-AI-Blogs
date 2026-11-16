@@ -1,0 +1,47 @@
+{
+  "id": "51dc669d61fe53872a4d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/membership-expiration-for-google-groups.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Group membership expiration available in beta",
+  "published_at": "2020-09-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7815542327892819423",
+  "aliases": [],
+  "feed_published_at": "2020-09-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/membership-expiration-for-google-groups.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-30",
+  "content_hash": "7f0f0162697203908228d555332ee0f15aa2a3f1677182cec0ff4094ed394e99",
+  "word_count": 320,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/membership-expiration-for-google-groups.html",
+  "last_checked_at": "2026-11-16T11:11:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Automatic membership expiration can help reduce the administrative overhead for managing groups, and can help ensure group membership is limited to the members that need access."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:44+00:00",
+  "content_updated_at": "2026-11-16T11:11:44+00:00",
+  "path": "articles/google/2020/51dc669d61fe53872a4d",
+  "classification_input_hash": "25e232393074047ff7649dd4a1937cc1b4d37e2454c2c0825f4abae24420fa85"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "967c5223589cd2105d9c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/05/new-date-picker-in-gmail-advanced-search.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "New date picker in Gmail advanced search",
+  "published_at": "2014-05-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4994791467069397502",
+  "aliases": [],
+  "feed_published_at": "2014-05-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/05/new-date-picker-in-gmail-advanced-search.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-05-29",
+  "content_hash": "4dd1b48d3e3d802ccdefc6a20932346c16eed560b2596186fca39101fe7334e0",
+  "word_count": 58,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/05/new-date-picker-in-gmail-advanced-search.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A date picker has been added to the advanced search function in Gmail, making it easy for users to select a date by which to refine their search."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/967c5223589cd2105d9c",
+  "classification_input_hash": "efed24e4f2f4fef2291a6347f69d353b575109ff0662e9700330abfb4d7a463d"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dcf40266f5a39faa04a9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/03/helping-g-suite-customers-stay-secure.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Helping G Suite customers stay secure with new proactive phishing protections and management controls",
+  "published_at": "2018-03-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1071246844127799487",
+  "aliases": [],
+  "feed_published_at": "2018-03-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/03/helping-g-suite-customers-stay-secure.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-03-21",
+  "content_hash": "bf74f2561cdb368bb760e316f1b68b3a16cc13216107bde29f2c277d6a3994b4",
+  "word_count": 888,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/03/helping-g-suite-customers-stay-secure.html",
+  "last_checked_at": "2026-11-16T11:12:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "G Suite has always aimed to give IT admins simpler ways to manage access, control devices, ensure compliance and keep data secure."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:46+00:00",
+  "content_updated_at": "2026-11-16T11:12:46+00:00",
+  "path": "articles/google/2018/dcf40266f5a39faa04a9",
+  "classification_input_hash": "d8f9d3b9fa57073acecd2edf5b2df08769de11973c975a191fd1fbb9a12f5534"
+}

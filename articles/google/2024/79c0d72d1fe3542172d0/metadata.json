@@ -1,0 +1,49 @@
+{
+  "id": "79c0d72d1fe3542172d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-ai-and-health/mental-health-google-ai-principles",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-08-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:56+00:00",
+  "title": "4 principles to guide AI in supporting mental health",
+  "published_at": "2024-08-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-08-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-and-health/mental-health-google-ai-principles",
+  "description": "Mental health is a global issue. We look at four key ways to think about creating AI to expand access to education, assessment and intervention.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Megan Jones Bell"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ca5c9037380e34513c2308a3b86461374c88e77364f18266ab13828a49326548",
+  "word_count": 887,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-and-health/mental-health-google-ai-principles",
+  "last_checked_at": "2026-11-16T11:20:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "these models should only perform clinical tasks when they can handle them at least as well as human providers",
+    "life-sciences": "AI has the potential to help address this need by expanding access to education, assessment and intervention"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:06+00:00",
+  "content_updated_at": "2026-11-16T11:20:06+00:00",
+  "path": "articles/google/2024/79c0d72d1fe3542172d0",
+  "classification_input_hash": "3a31414266a4862f5f3a0cde462d134de12e0df7e15a8033e5eabbb2ed22066f"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "325dc61fe35c77ed34ce",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Detecting Cancer Metastases on Gigapixel Pathology Images",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.02442",
+  "canonical_url": "https://arxiv.org/pdf/1703.02442",
+  "final_url": "https://arxiv.org/pdf/1703.02442",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.02442"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/325dc61fe35c77ed34ce",
+  "content_hash": "2ffc4a6cdea84da717f727eaac7c141b48e3410fab388eacaae5e05dd2d3154d",
+  "file_hash": "9a221d660a543813369a660bea67f0440f28925e8613f908db13ba361e4d9991",
+  "file_path": "files/9a221d660a543813369a660bea67f0440f28925e8613f908db13ba361e4d9991.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9a221d660a543813369a660bea67f0440f28925e8613f908db13ba361e4d9991",
+      "content_hash": "2ffc4a6cdea84da717f727eaac7c141b48e3410fab388eacaae5e05dd2d3154d",
+      "path": "files/9a221d660a543813369a660bea67f0440f28925e8613f908db13ba361e4d9991.pdf",
+      "archived_at": "2026-11-16T15:35:20+00:00"
+    }
+  ],
+  "word_count": 4759,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:20+00:00",
+  "last_checked_at": "2026-11-16T15:35:20+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/improving-breast-cancer-screening"
+  ],
+  "content_updated_at": "2026-11-16T15:35:20+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:20+00:00"
+}

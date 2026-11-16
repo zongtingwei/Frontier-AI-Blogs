@@ -1,0 +1,47 @@
+{
+  "id": "51985b0c7d9b97aa407d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/12/additional-language-support-for-live-captions.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Additional language support for live captions in Google Meet",
+  "published_at": "2020-12-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2450279946081839461",
+  "aliases": [],
+  "feed_published_at": "2020-12-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/12/additional-language-support-for-live-captions.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-12-15",
+  "content_hash": "c861bc8e74e2b0b5ceb49f245f597be080036f7bdd014e807d4f46485d014d7f",
+  "word_count": 264,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/12/additional-language-support-for-live-captions.html",
+  "last_checked_at": "2026-11-16T11:11:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Live captions allow deaf and hard of hearing users, users with different primary languages, and users in noisy environments to participate more fully in meetings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:37+00:00",
+  "content_updated_at": "2026-11-16T11:11:37+00:00",
+  "path": "articles/google/2020/51985b0c7d9b97aa407d",
+  "classification_input_hash": "bb5398dce3dff1a4fe7dcfa7fe0d1cdf9a2f9dd9c40a1c428288a4fefb391eca"
+}

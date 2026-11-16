@@ -1,0 +1,52 @@
+{
+  "id": "27bbef04f18e493672d4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "An Online Sequence-to-Sequence Model Using Partial Conditioning",
+  "description": null,
+  "url": "https://papers.nips.cc/paper/6594-an-online-sequence-to-sequence-model-using-partial-conditioning.pdf",
+  "canonical_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/312351bff07989769097660a56395065-Paper.pdf",
+  "final_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/312351bff07989769097660a56395065-Paper.pdf",
+  "aliases": [
+    "https://papers.nips.cc/paper/6594-an-online-sequence-to-sequence-model-using-partial-conditioning.pdf",
+    "https://proceedings.neurips.cc/paper_files/paper/2016/file/312351bff07989769097660a56395065-Paper.pdf"
+  ],
+  "published_at": "2016-12-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/27bbef04f18e493672d4",
+  "content_hash": "62c20d011633b166f7898f30916856a3d0f84672bce5aa7a00cc62d0e4078c87",
+  "file_hash": "f11e8a82118d31913aad04e823f1ad1c49ca0725bf68b4a925a3f2a62e759213",
+  "file_path": "files/f11e8a82118d31913aad04e823f1ad1c49ca0725bf68b4a925a3f2a62e759213.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f11e8a82118d31913aad04e823f1ad1c49ca0725bf68b4a925a3f2a62e759213",
+      "content_hash": "62c20d011633b166f7898f30916856a3d0f84672bce5aa7a00cc62d0e4078c87",
+      "path": "files/f11e8a82118d31913aad04e823f1ad1c49ca0725bf68b4a925a3f2a62e759213.pdf",
+      "archived_at": "2026-11-16T15:24:29+00:00"
+    }
+  ],
+  "word_count": 5455,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:29+00:00",
+  "last_checked_at": "2026-11-16T15:24:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-2"
+  ],
+  "content_updated_at": "2026-11-16T15:24:29+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:29+00:00"
+}

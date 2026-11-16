@@ -1,0 +1,47 @@
+{
+  "id": "bb898dedeac1d5ff1dfa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/accidentally-delete-site-owners-can-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Accidentally delete a site? Owners can now recover a deleted site in Google Sites",
+  "published_at": "2011-04-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4170917964012703172",
+  "aliases": [],
+  "feed_published_at": "2011-04-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/accidentally-delete-site-owners-can-now.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-12",
+  "content_hash": "e0585cacc83bd33cd028b9a9e8604f6c3e17b1e13671550225dd4151ba8934cf",
+  "word_count": 203,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/accidentally-delete-site-owners-can-now.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "they may recover it by visiting its URL within 30 days."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/bb898dedeac1d5ff1dfa",
+  "classification_input_hash": "45014cec2f822e5731ec66a8745ca44783c95ba35c1dfb0d03265d0bddd806ca"
+}

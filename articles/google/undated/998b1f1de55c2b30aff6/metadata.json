@@ -1,0 +1,52 @@
+{
+  "id": "998b1f1de55c2b30aff6",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 2.5 Computer Use Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Computer-Use-Model-Card.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Computer-Use-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Computer-Use-Model-Card.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Computer-Use-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 7 October 2025",
+  "date_source": null,
+  "path": "articles/google/undated/998b1f1de55c2b30aff6",
+  "content_hash": "fff33f6242d8de205c0870619d1d014ce93e4ab84c24564097ab7038dbebc9ca",
+  "file_hash": "b3f56bc303fcffdc7eb76903843f273565a8eb3a686686cd55195fa2816cc39d",
+  "file_path": "files/b3f56bc303fcffdc7eb76903843f273565a8eb3a686686cd55195fa2816cc39d.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b3f56bc303fcffdc7eb76903843f273565a8eb3a686686cd55195fa2816cc39d",
+      "content_hash": "fff33f6242d8de205c0870619d1d014ce93e4ab84c24564097ab7038dbebc9ca",
+      "path": "files/b3f56bc303fcffdc7eb76903843f273565a8eb3a686686cd55195fa2816cc39d.pdf",
+      "archived_at": "2026-11-16T15:20:41+00:00"
+    }
+  ],
+  "word_count": 1293,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:41+00:00",
+  "last_checked_at": "2026-11-16T15:20:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-computer-use-model",
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:41+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:41+00:00"
+}

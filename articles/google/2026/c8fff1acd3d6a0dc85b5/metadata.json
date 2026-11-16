@@ -1,0 +1,47 @@
+{
+  "id": "c8fff1acd3d6a0dc85b5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-03-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Workspace Weekly Recap - July 3, 2026",
+  "published_at": "2026-07-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2340049554833965641",
+  "aliases": [],
+  "feed_published_at": "2026-07-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-03-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-03",
+  "content_hash": "4cb920ca74f9bcf138803c021e156aee8f3960a5a3741f39102dec12ae7d5ad1",
+  "word_count": 476,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/weekly-recap-07-03-2026.html",
+  "last_checked_at": "2026-11-16T11:04:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We are updating the Gmail app for iOS and Android to allow delegates to read, manage, and compose emails on behalf of a delegator directly from their mobile devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:41+00:00",
+  "content_updated_at": "2026-11-16T11:04:41+00:00",
+  "path": "articles/google/2026/c8fff1acd3d6a0dc85b5",
+  "classification_input_hash": "b5e3cd0a573ef1bda47460f279417b3400c9ff005d936e90fdfb95450cf467c9"
+}

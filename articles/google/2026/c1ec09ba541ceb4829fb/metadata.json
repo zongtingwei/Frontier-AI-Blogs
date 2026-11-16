@@ -1,0 +1,49 @@
+{
+  "id": "c1ec09ba541ceb4829fb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/using-gemini-to-manage-farm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:49+00:00",
+  "title": "How Gemini Flash agents are helping a Michigan dairy farmer",
+  "published_at": "2026-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/using-gemini-to-manage-farm",
+  "description": "See how Paul Windemuller, a Michigan dairy farmer, is changing the way he works by using AI agents built with Gemini 3.6 Flash.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "39e4ab76d66aba54be5dec86315da1d1674555fb99bd1a94a5a0c546113eb79a",
+  "word_count": 918,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/using-gemini-to-manage-farm",
+  "last_checked_at": "2026-11-16T11:18:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A specialized multi-agent workflow replaces long prompts with specialized, orchestrated roles",
+    "productivity": "eliminates hours of manual spreadsheet work, allowing him to step out of the office"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:01+00:00",
+  "content_updated_at": "2026-11-16T11:18:01+00:00",
+  "path": "articles/google/2026/c1ec09ba541ceb4829fb",
+  "classification_input_hash": "2bc5332ef17cdbdd1b9adfcefc0603bba45e0e0aff43efa714895ec973c4e29c"
+}

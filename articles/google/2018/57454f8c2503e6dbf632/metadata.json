@@ -1,0 +1,47 @@
+{
+  "id": "57454f8c2503e6dbf632",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/06/expanding-hangouts-meet-ecosystem.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Expanding the Hangouts Meet ecosystem",
+  "published_at": "2018-06-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6453837333529951877",
+  "aliases": [],
+  "feed_published_at": "2018-06-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/06/expanding-hangouts-meet-ecosystem.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-06-11",
+  "content_hash": "b6df656af1f959f33bb5162c4b37e84ac87140736f4a189d3e9fb0fade7672a2",
+  "word_count": 346,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/06/expanding-hangouts-meet-ecosystem.html",
+  "last_checked_at": "2026-11-16T11:12:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allow seamless compatibility between Hangouts Meet and other video conferencing systems"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:42+00:00",
+  "content_updated_at": "2026-11-16T11:12:42+00:00",
+  "path": "articles/google/2018/57454f8c2503e6dbf632",
+  "classification_input_hash": "a64e4ef98bf0cff23eaeef81cd45f331a9187d9cf5d331f88ad336a6b9bc2c05"
+}

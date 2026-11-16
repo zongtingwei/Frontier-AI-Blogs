@@ -1,0 +1,47 @@
+{
+  "id": "5ee54752d813979e4854",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/11/mobile-browser-editing-editing-on-ipad.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Mobile browser editing, editing on the iPad, and more new features now in Google Docs",
+  "published_at": "2010-11-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7670460085222362560",
+  "aliases": [],
+  "feed_published_at": "2010-11-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/11/mobile-browser-editing-editing-on-ipad.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-11-17",
+  "content_hash": "94c201c294f59c3713f8758489d1a7abb5c5062a45b8522a039d7818dfbfc24f",
+  "word_count": 280,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/11/mobile-browser-editing-editing-on-ipad.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Mobile editing: Log in to your Google Docs on a browser on a supported device, and select the document you want to edit."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/5ee54752d813979e4854",
+  "classification_input_hash": "b09afa2b98cef9a084c06ec14d5599f8dfa0736ed5d26c106c247f289171ce45"
+}

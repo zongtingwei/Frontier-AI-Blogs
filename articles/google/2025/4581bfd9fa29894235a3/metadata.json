@@ -1,0 +1,56 @@
+{
+  "id": "4581bfd9fa29894235a3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/breeding-healthier-and-stronger-honeybees",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:31+00:00",
+  "title": "Breeding healthier and stronger honeybees",
+  "published_at": "2025-11-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/breeding-healthier-and-stronger-honeybees",
+  "description": "Learn how AlphaFold is helping scientists protect honeybees and speeding up breeding programs for healthier hives.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4c17af6edd4e41018116097beb398b0be7a3f9b0d49f2b91c37b7a8b9335a72b",
+  "word_count": 510,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/breeding-healthier-and-stronger-honeybees",
+  "last_checked_at": "2026-11-16T11:03:38+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, by linking the precise 3D structures of Vg to honeybee genetics, scientists can identify the most resilient bee variants before they become adults.",
+    "life-sciences": "These insights show how tiny changes in the protein’s shape can ripple out to affect immunity and stress resistance across the colony"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:38+00:00",
+  "content_updated_at": "2026-11-16T11:03:38+00:00",
+  "path": "articles/google/2025/4581bfd9fa29894235a3",
+  "classification_input_hash": "e030e35b872e12c9c8fd0c868063156df25ad3ddd3b38e6fcb6ec167e2a4f1a3"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0da03b3a4d590cf3caa7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/manage-email-subscriptions-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Manage email subscriptions from a single location in Gmail ",
+  "published_at": "2025-07-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6933231747351308903",
+  "aliases": [],
+  "feed_published_at": "2025-07-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/manage-email-subscriptions-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-08",
+  "content_hash": "a0ef116fd6d54372284020373c3aacd73ec3eaf5499b83ad44522d687d2986b9",
+  "word_count": 321,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/manage-email-subscriptions-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:09:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With the “Manage subscriptions” view, you can organize your subscription emails and easily unsubscribe from the ones you no longer want – all from a single place."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:41+00:00",
+  "content_updated_at": "2026-11-16T11:09:41+00:00",
+  "path": "articles/google/2025/0da03b3a4d590cf3caa7",
+  "classification_input_hash": "dc8bfce892acb0fe6abd53044bd06c450893495845c8dddf7fa3d5946b02ec13"
+}

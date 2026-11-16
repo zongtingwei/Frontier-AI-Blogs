@@ -1,0 +1,51 @@
+{
+  "id": "885384fec139fcf9c04b",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AlphaEarth Foundations: An embedding field model for accurate and efficient global mapping from sparse label data",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.22291",
+  "canonical_url": "https://arxiv.org/pdf/2507.22291",
+  "final_url": "https://arxiv.org/pdf/2507.22291",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.22291"
+  ],
+  "published_at": "2025-09-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/885384fec139fcf9c04b",
+  "content_hash": "ce7851dbbe487388fea049abbdba1688668c5c34365b9fd975e69bcd7b6d1c8c",
+  "file_hash": "2a12ed725ea74157d0da12c5ef86689e713f486189998bb1cfa0cd7121b93c8a",
+  "file_path": "files/2a12ed725ea74157d0da12c5ef86689e713f486189998bb1cfa0cd7121b93c8a.pdf",
+  "pages": 63,
+  "extraction_quality": {
+    "pages": 63,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2a12ed725ea74157d0da12c5ef86689e713f486189998bb1cfa0cd7121b93c8a",
+      "content_hash": "ce7851dbbe487388fea049abbdba1688668c5c34365b9fd975e69bcd7b6d1c8c",
+      "path": "files/2a12ed725ea74157d0da12c5ef86689e713f486189998bb1cfa0cd7121b93c8a.pdf",
+      "archived_at": "2026-11-16T15:21:10+00:00"
+    }
+  ],
+  "word_count": 29142,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:10+00:00",
+  "last_checked_at": "2026-11-16T15:21:10+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail"
+  ],
+  "content_updated_at": "2026-11-16T15:21:10+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:10+00:00"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "b62b685490df6c2ca549",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Capabilities of Gemini Models in Medicine",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2404.18416",
+  "canonical_url": "https://arxiv.org/pdf/2404.18416",
+  "final_url": "https://arxiv.org/pdf/2404.18416",
+  "aliases": [
+    "https://arxiv.org/pdf/2404.18416"
+  ],
+  "published_at": "2024-04-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/b62b685490df6c2ca549",
+  "content_hash": "8381caa3d0b8e3d7df9b798e063f6eef22470cc4d6aa2afc69c6149d91c82aa4",
+  "file_hash": "33b2ffc0c3ebb225512c0bce51822acfd47068edebb5795d8293c7b208ab2076",
+  "file_path": "files/33b2ffc0c3ebb225512c0bce51822acfd47068edebb5795d8293c7b208ab2076.pdf",
+  "pages": 58,
+  "extraction_quality": {
+    "pages": 58,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "33b2ffc0c3ebb225512c0bce51822acfd47068edebb5795d8293c7b208ab2076",
+      "content_hash": "8381caa3d0b8e3d7df9b798e063f6eef22470cc4d6aa2afc69c6149d91c82aa4",
+      "path": "files/33b2ffc0c3ebb225512c0bce51822acfd47068edebb5795d8293c7b208ab2076.pdf",
+      "archived_at": "2026-11-16T15:35:34+00:00"
+    }
+  ],
+  "word_count": 32836,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:34+00:00",
+  "last_checked_at": "2026-11-16T15:35:34+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/google-research-healthcare-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:35:34+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:34+00:00"
+}

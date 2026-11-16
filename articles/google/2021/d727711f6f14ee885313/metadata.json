@@ -1,0 +1,47 @@
+{
+  "id": "d727711f6f14ee885313",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/image-placeholders-make-it-easy-to-work.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Image placeholders make it easy to work as a team with images in Slides themes and layouts",
+  "published_at": "2021-07-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5046489162988301077",
+  "aliases": [],
+  "feed_published_at": "2021-07-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/image-placeholders-make-it-easy-to-work.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-23",
+  "content_hash": "6b06c5758586e42099fc18632854651b701d7513d93086bc9db6cc542acfdb61",
+  "word_count": 229,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/image-placeholders-make-it-easy-to-work.html",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new feature should improve your team’s workflow efficiency, design quality, and ease of formatting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/d727711f6f14ee885313",
+  "classification_input_hash": "32e8e41438c4234318dfd2f822d2285bd1972fe2b503a320681774e50e1c79db"
+}

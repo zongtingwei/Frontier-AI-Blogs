@@ -1,0 +1,47 @@
+{
+  "id": "8d1d55a40a0ae204d982",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/upcoming-changes-to-third-party-cookies-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Upcoming changes to third-party cookie requirements in Google Drive",
+  "published_at": "2023-10-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2229822177545820142",
+  "aliases": [],
+  "feed_published_at": "2023-10-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/upcoming-changes-to-third-party-cookies-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-16",
+  "content_hash": "b443468e87070a6dd1d075259f75ab6a819728c545c6368d46aebe2537e6dd49",
+  "word_count": 293,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/upcoming-changes-to-third-party-cookies-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If you have specific workflows in place that rely on Drive’s download URLs or use an app which relies on Drive’s download URLs, you’ll need to switch to the Drive and Docs publishing flows by January 2, 2024."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/8d1d55a40a0ae204d982",
+  "classification_input_hash": "29804b71ca26ba28861852b0d8c78afc5f0e9e9a509f7f0fc38d2b0ac5a4f86f"
+}

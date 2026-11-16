@@ -1,0 +1,47 @@
+{
+  "id": "802bbbd6ea60b20cf301",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/04/document-popularity-cloud-search-rankings.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Using document popularity in Cloud Search rankings",
+  "published_at": "2022-04-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7120127690481806893",
+  "aliases": [],
+  "feed_published_at": "2022-04-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/04/document-popularity-cloud-search-rankings.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-04-18",
+  "content_hash": "a8c7b6c431ac1fc1951d1f507bef9ab5a43c6fb19e3c38d79d68cc456f30fc0c",
+  "word_count": 186,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/04/document-popularity-cloud-search-rankings.html",
+  "last_checked_at": "2026-11-16T11:11:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help reduce the effort and time required to find relevant documents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:05+00:00",
+  "content_updated_at": "2026-11-16T11:11:05+00:00",
+  "path": "articles/google/2022/802bbbd6ea60b20cf301",
+  "classification_input_hash": "e7a1c9cd4ea562306c7632d04aef167e37bd69e6fe57c6e20fec26f00317939a"
+}

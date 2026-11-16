@@ -1,0 +1,47 @@
+{
+  "id": "cd8b3ac6f869d21ddbb6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/02/google-message-security-and-compliance.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Google Message Security and Compliance available",
+  "published_at": "2008-02-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4937557188029442894",
+  "aliases": [],
+  "feed_published_at": "2008-02-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/02/google-message-security-and-compliance.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-02-05",
+  "content_hash": "eb7c7401f97cdf45da84c4ed9398b08573519db99113999007b5576e8ac93355",
+  "word_count": 83,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/02/google-message-security-and-compliance.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Inbound message filtering for spam, virus and phishing protection is available, as are outbound message policy controls and long term message archiving for compliance purposes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/cd8b3ac6f869d21ddbb6",
+  "classification_input_hash": "66926449819eaa951a77800977a1e48ca9aaa45790e67f2131db2352caeecf95"
+}

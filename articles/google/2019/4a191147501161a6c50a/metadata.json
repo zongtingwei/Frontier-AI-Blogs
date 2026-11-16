@@ -1,0 +1,47 @@
+{
+  "id": "4a191147501161a6c50a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/new-year-new-skills-learn-how-code-grasshopper-2019",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-01-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:26+00:00",
+  "title": "New year, new skills: learn how to code with Grasshopper in 2019",
+  "published_at": "2019-01-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-01-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/new-year-new-skills-learn-how-code-grasshopper-2019",
+  "description": "Kick-start 2019 by learning to code and join the 1.6 million people studying with Grasshopper, anytime and anywhere.",
+  "author": {
+    "@type": "Person",
+    "name": "Laura Holmes"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3f9a8cecbaa90793cf8fc0faaccf5e2636455e05c51ba6f6cce4312969b78e74",
+  "word_count": 489,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/new-year-new-skills-learn-how-code-grasshopper-2019",
+  "last_checked_at": "2026-11-16T11:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Each Grasshopper puzzle presents a coding challenge, guiding you toward understanding a new concept through real-time feedback on each attempt."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:33+00:00",
+  "content_updated_at": "2026-11-16T11:12:33+00:00",
+  "path": "articles/google/2019/4a191147501161a6c50a",
+  "classification_input_hash": "63ed660f082ba2a4c0f329267b58262ccaf42a0ab33b67aff5d98c837f44d4d1"
+}

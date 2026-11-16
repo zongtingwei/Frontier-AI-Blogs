@@ -1,0 +1,56 @@
+{
+  "id": "752373764a186085a76a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/hlth-2023-bringing-ai-to-health-responsibly",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:05+00:00",
+  "title": "HLTH 2023: Bringing AI to health responsibly",
+  "published_at": "2023-10-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/hlth-2023-bringing-ai-to-health-responsibly",
+  "description": "Health is a team sport, and so is AI. No one person and no one company will change healthcare alone. That’s why our efforts at Google to improve the health of billions of people globally are centered around partnership. When we work together, we can do more, go faster and solve the right challenges for people and organizations.It’s also why this week Google Health is taking part in HLTH, a major industry event that brings together more than 10,000 people from across the industry to look at how we can build a healthier future for everyone, together. This year, everyone is talking about AI. And while we know that technology won’t solve many of the challenges in healthcare, we also know that AI is the most profound technology we are working on right now. It’s been top of mind as I’ve been talking to chief medical officers, healthcare CEOs, and boards of directors around the country over the past several weeks — and it’s top of mind at HLTH this week, too.But our work in AI is not new.We have been using this technology across our products for years — from making sure the hundreds of millions of people who turn to Google with health questions every day find high-quality health information, to helping people monitor their heart rhythm on their watch or their respiratory rate on their phone. We’ve worked with partners like WHO to provide credible health information to millions. And our research teams have made rapid progress building medically-tuned large language models, like Med-PaLM and Med-PaLM 2, which reached expert-level performance on questions like those on medical licensing exams, and multimodal medical AI, which can handle not just text but also medical images like x-rays and other types of input.Generative AI to support healthcare and life sciencesPatients’ health records are sometimes scattered across multiple systems, making it difficult for healthcare workers to quickly find the information they need. Today, Google Cloud introduced new Vertex AI Search features for healthcare and life science companies to help users find relevant information over a broader spectrum of data types. Building on the tool’s current ability to search many different kinds of documents and other data sources, the new capabilities will help organizations find accurate clinical information more efficiently.Our bold and responsible approachAlongside talking about how we are supporting the industry, our SVP of Technology &amp; Society James Manyika took to the main stage at HLTH to highlight our bold and responsible approach to our work in AI and the principles that underpin how we operate.He spoke about the transformative potential of AI to advance the health of people on a global scale, from supporting scientific breakthroughs to solving everyday problems for clinicians and people. The ingredients to make this possible include a breadth of expertise that informs our work from clinicians, computer scientists, researchers, health equity specialists and many more. We’re continually challenging ourselves and asking: How can we maximize the societal benefit of AI, while also being responsible and assessing the risks?To move research from the bench to the bedside James emphasized how partnerships are central to understanding what technology could and should do. Working hand-in-hand with partners will ensure AI has a beneficial impact on people and society, for example our partnership with iCAD to scale our mammography AI model to speed up breast cancer diagnosis globally.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Michael Howell"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2305.09617"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2305.09617",
+      "label": "Med-PaLM 2"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ba4f9c59acde5ff591b8cd1e92478405c3edb2286a530784e3c0bb0c7d567fb6",
+  "word_count": 730,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/hlth-2023-bringing-ai-to-health-responsibly",
+  "last_checked_at": "2026-11-16T11:08:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Building on the tool’s current ability to search many different kinds of documents and other data sources, the new capabilities will help organizations find accurate clinical information more efficiently.",
+    "life-sciences": "Patients’ health records are sometimes scattered across multiple systems, making it difficult for healthcare workers to quickly find the information they need."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:12+00:00",
+  "content_updated_at": "2026-11-16T11:08:12+00:00",
+  "path": "articles/google/2023/752373764a186085a76a",
+  "classification_input_hash": "e1f38fa28ff6fc28ce81a0547a33d5c3c220c085c9db3fc259d3d5be89a8bd4d"
+}

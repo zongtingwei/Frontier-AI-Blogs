@@ -1,0 +1,54 @@
+{
+  "id": "9dadc9f5be4c85fea964",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/vids-now-available-for-education-customers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Vids is now available for all Google Workspace for Education customers",
+  "published_at": "2025-06-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6904374596810487999",
+  "aliases": [],
+  "feed_published_at": "2025-06-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/vids-now-available-for-education-customers.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/gfe_google_vids_one_pager.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/gfe_google_vids_one_pager.pdf",
+      "label": "one pager"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-06-30",
+  "content_hash": "8eb12a325ea15ec03e94be2753fa2782eabc6a77686ef7810e35fa883730d2d8",
+  "word_count": 476,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/vids-now-available-for-education-customers.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Vids includes an easy-to-use interface and the ability to collaborate in real-time and share videos securely from your browser."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/9dadc9f5be4c85fea964",
+  "classification_input_hash": "b86b1566a9557785aa777ea48a9190f70163bd4b40cfd9a13767bb3f30d311a3"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "af95e86b40bbd34ae814",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/new-admin-settings-to-control-google-forms-responses.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Adding new admin settings to control Google Form responses ",
+  "published_at": "2025-06-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5058562622635535750",
+  "aliases": [],
+  "feed_published_at": "2025-06-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/new-admin-settings-to-control-google-forms-responses.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-17",
+  "content_hash": "2487fcf75517f6570f24b7ca2e675128ccd31b412f42517c7ab6d2dc35d1c9a1",
+  "word_count": 484,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/new-admin-settings-to-control-google-forms-responses.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Whether users in their domain can share forms with external recipients."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/af95e86b40bbd34ae814",
+  "classification_input_hash": "f8463122f098caf85dab2031156540b2ae15fa667bdb9ff0daf5e3dcbc47741f"
+}

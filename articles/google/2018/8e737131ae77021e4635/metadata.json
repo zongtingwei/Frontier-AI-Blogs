@@ -1,0 +1,47 @@
+{
+  "id": "8e737131ae77021e4635",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/banking-on-the-cloud-how-financial-services-organizations-are-embracing-cloud-technology",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:42+00:00",
+  "title": "Banking on the cloud: how financial services organizations are embracing cloud technology",
+  "published_at": "2018-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/banking-on-the-cloud-how-financial-services-organizations-are-embracing-cloud-technology",
+  "description": "Banking on the cloud: how financial services organizations are embracing cloud technology",
+  "author": {
+    "@type": "Person",
+    "name": "Tariq Shaukat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e3562616ab58167bae9e7a9dd01329b8448d984cc37b78e6df529b4bbebe1d53",
+  "word_count": 806,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/banking-on-the-cloud-how-financial-services-organizations-are-embracing-cloud-technology",
+  "last_checked_at": "2026-11-16T11:20:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "They’re using data analytics to better understand their customers’ needs so they can provide them with new banking features and functions. And they’re also exploring how machine learning can detect fraud faster with greater accuracy."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:55+00:00",
+  "content_updated_at": "2026-11-16T11:20:55+00:00",
+  "path": "articles/google/2018/8e737131ae77021e4635",
+  "classification_input_hash": "6f249e1afe910c518bc414b86b284491d547944558a2378f6dff80678054befa"
+}

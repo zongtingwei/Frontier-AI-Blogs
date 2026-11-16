@@ -1,0 +1,47 @@
+{
+  "id": "a229fc997c57e7fa7432",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-for-media-and-entertainment-industry",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:45+00:00",
+  "title": "Lights, camera, cloud: new tools for our media and entertainment customers",
+  "published_at": "2018-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-for-media-and-entertainment-industry",
+  "description": "This July, the new Los Angeles cloud region is the fifth for Google Cloud Platform in the United States, joining Oregon, Iowa, South Carolina and North Virginia",
+  "author": {
+    "@type": "Person",
+    "name": "Dominic Preuss"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3b23989e39a4dd895ff456f401ba0702288510164d470f512e9c99bfc2cdfb7e",
+  "word_count": 973,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-for-media-and-entertainment-industry",
+  "last_checked_at": "2026-11-16T11:20:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "artists and creatives will be able to collaborate with each other more fluidly, resulting a faster pipeline for those major productions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:56+00:00",
+  "content_updated_at": "2026-11-16T11:20:56+00:00",
+  "path": "articles/google/2018/a229fc997c57e7fa7432",
+  "classification_input_hash": "fb244e4fa3c661fbe6afbed056ec638dddb5ed5471c149f2f6985400f007ad67"
+}

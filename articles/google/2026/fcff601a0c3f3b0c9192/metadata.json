@@ -1,0 +1,49 @@
+{
+  "id": "fcff601a0c3f3b0c9192",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "New ways to customize and interact with your content in NotebookLM",
+  "published_at": "2026-03-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1797208747665454037",
+  "aliases": [],
+  "feed_published_at": "2026-03-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-03-20",
+  "content_hash": "210720ec8fb8c8cbd58e70fe53c1e5b4aedb8855d9f440ca7f39e1f8f37a2522",
+  "word_count": 668,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/new-ways-to-customize-and-interact-with-your-content-in-NotebookLM.html",
+  "last_checked_at": "2026-11-16T11:05:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Users can submit stylistic or factual feedback for each slide and the slides are regenerated quickly as a new deck in the Studio panel.",
+    "productivity": "Users can also now mark flashcards as \"Got it\" or \"Missed it,\" shuffle the deck, and use a new results screen to rerun any cards they missed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:29+00:00",
+  "content_updated_at": "2026-11-16T11:05:29+00:00",
+  "path": "articles/google/2026/fcff601a0c3f3b0c9192",
+  "classification_input_hash": "40be83c0942315e5e5ff16533d3210084a0886b4f14f4dc54f52e111a7a8bd83"
+}

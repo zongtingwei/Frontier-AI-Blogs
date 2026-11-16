@@ -1,0 +1,51 @@
+{
+  "id": "19c3e48f1383cc8845a2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Conditional Image Generation with PixelCNN Decoders",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.05328",
+  "canonical_url": "https://arxiv.org/pdf/1606.05328",
+  "final_url": "https://arxiv.org/pdf/1606.05328",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.05328"
+  ],
+  "published_at": "2016-06-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/19c3e48f1383cc8845a2",
+  "content_hash": "cf1db609e83a62f48f458f51b092a20c50501fc941a7b8b3fb534419ebe0bb30",
+  "file_hash": "4588c3afb65780fc7823b9ea06078402f9c1565fe7c415cf8fb2b7e234b0f9b5",
+  "file_path": "files/4588c3afb65780fc7823b9ea06078402f9c1565fe7c415cf8fb2b7e234b0f9b5.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4588c3afb65780fc7823b9ea06078402f9c1565fe7c415cf8fb2b7e234b0f9b5",
+      "content_hash": "cf1db609e83a62f48f458f51b092a20c50501fc941a7b8b3fb534419ebe0bb30",
+      "path": "files/4588c3afb65780fc7823b9ea06078402f9c1565fe7c415cf8fb2b7e234b0f9b5.pdf",
+      "archived_at": "2026-11-16T15:24:07+00:00"
+    }
+  ],
+  "word_count": 4517,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:07+00:00",
+  "last_checked_at": "2026-11-16T15:24:07+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepminds-work-in-2016-a-round-up"
+  ],
+  "content_updated_at": "2026-11-16T15:24:07+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:07+00:00"
+}

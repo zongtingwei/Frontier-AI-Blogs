@@ -1,0 +1,49 @@
+{
+  "id": "8ff99e261f98875f1cdf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/icad-partnership-breast-cancer-screening",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:51+00:00",
+  "title": "Partnering with iCAD to improve breast cancer screening",
+  "published_at": "2022-11-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/icad-partnership-breast-cancer-screening",
+  "description": "Our partnership with iCAD Inc. marks the first time we are licensing our mammography AI model in clinical practice.",
+  "author": {
+    "@type": "Person",
+    "name": "Greg Corrado"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0cc8cfc62ead19cba1135bcd48ff4275ad3860eb6d1f0c86a48e0ebea6305921",
+  "word_count": 585,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/icad-partnership-breast-cancer-screening",
+  "last_checked_at": "2026-11-16T11:07:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re researching how our technology can help prioritize high-risk cases and shorten the time to diagnosis for screened individuals.",
+    "life-sciences": "At Google Health we’re developing AI to improve the accuracy and expand the availability of breast cancer screenings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:58+00:00",
+  "content_updated_at": "2026-11-16T11:07:58+00:00",
+  "path": "articles/google/2022/8ff99e261f98875f1cdf",
+  "classification_input_hash": "2769515f3ec2a915041e0a91212648f94b0c957909c325afd5dc59fabb6c88ec"
+}

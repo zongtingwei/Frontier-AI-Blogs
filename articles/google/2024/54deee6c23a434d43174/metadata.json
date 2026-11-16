@@ -1,0 +1,47 @@
+{
+  "id": "54deee6c23a434d43174",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/on-device-processing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:28+00:00",
+  "title": "Ask a Techspert: What is on-device processing?",
+  "published_at": "2024-10-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/on-device-processing",
+  "description": "Here’s a breakdown of on-device processing and how we're working to make your devices better with local AI features.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b7ed106edd09eca3f97c53124f72e8dfb27aaa98bf178ffb78fe60ee7f11d293",
+  "word_count": 1208,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/on-device-processing",
+  "last_checked_at": "2026-11-16T11:08:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Tensor G4 enables these phones to run models like Gemini Nano — it’s able to handle these high-performance computations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:35+00:00",
+  "content_updated_at": "2026-11-16T11:08:35+00:00",
+  "path": "articles/google/2024/54deee6c23a434d43174",
+  "classification_input_hash": "b1ea4517d40cdd95762f50e3465071708c7770bc5b1a9b12b7c5cf5c88419a81"
+}

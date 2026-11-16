@@ -1,0 +1,47 @@
+{
+  "id": "94d776fcce3101c9db51",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/02/six-new-features-have-graduated-from.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Six new features have graduated from Gmail Labs",
+  "published_at": "2010-02-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4986204476924470535",
+  "aliases": [],
+  "feed_published_at": "2010-02-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/02/six-new-features-have-graduated-from.html",
+  "language": "en",
+  "page_published_at": "2010-02-25",
+  "content_hash": "3337abf0b70c2b5dbe8193c9f99c0edeaf245a081d5567db101a935f05261ecb",
+  "word_count": 192,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/02/six-new-features-have-graduated-from.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail looks for phrases in your email that suggest you meant to attach a file and alerts you"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/94d776fcce3101c9db51",
+  "classification_input_hash": "e34cced65621edde13746b2db4da7db69a3809c8189d119d20a4d65a7850dd53"
+}

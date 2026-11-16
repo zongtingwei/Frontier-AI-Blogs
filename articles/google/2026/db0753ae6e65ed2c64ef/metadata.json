@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:08+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Schedule meetings in a single click from conversations in Google Chat",
   "published_at": "2026-11-10",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T07:13:32+00:00",
   "content_updated_at": "2026-11-16T07:13:32+00:00",
   "path": "articles/google/2026/db0753ae6e65ed2c64ef",
-  "classification_input_hash": "d3eb18112b52657c36d56558913b518c47bc20b2538dd04f8313346e31eca03a"
+  "classification_input_hash": "d3eb18112b52657c36d56558913b518c47bc20b2538dd04f8313346e31eca03a",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8309975094277083310",
+  "source_language": "en"
 }

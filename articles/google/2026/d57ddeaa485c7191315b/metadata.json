@@ -1,0 +1,49 @@
+{
+  "id": "d57ddeaa485c7191315b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-clinical-study",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Ask a Scientist: How can AI help doctors spend more time on collaborative care?",
+  "published_at": "2026-10-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-clinical-study",
+  "description": "AMIE, an AI system people can chat with before doctor’s appointments, securely gathers patient information, and saves doctors time.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f7202bb255d5e2f638ce69680e9838e0f846a1c35b36cda290e05511916ae197",
+  "word_count": 783,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-clinical-study",
+  "last_checked_at": "2026-11-16T11:17:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "expanding it so it can have real-time conversations over audio and video, not just text",
+    "life-sciences": "AMIE took their clinical history and shared a concise summary with their physician"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:34+00:00",
+  "content_updated_at": "2026-11-16T11:17:34+00:00",
+  "path": "articles/google/2026/d57ddeaa485c7191315b",
+  "classification_input_hash": "e10103fadc2c44cd9d47d5ce73757fec6859f9ca5176d6b0d2b52dc1238e441d"
+}

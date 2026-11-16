@@ -1,0 +1,47 @@
+{
+  "id": "6a1c68614a002f5af69e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-to-preserve-endangered-species",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:57+00:00",
+  "title": "How we’re helping preserve the genetic information of endangered species with AI",
+  "published_at": "2026-02-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-to-preserve-endangered-species",
+  "description": "Scientists are working to sequence the genome of every known species on Earth.",
+  "author": {
+    "@type": "Person",
+    "name": "Lizzie Dorfman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e856fe1c31c4c9dc16b6e68f3f76b2beace11d793d83470ab7f9dee65f706a5a",
+  "word_count": 876,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ai-to-preserve-endangered-species",
+  "last_checked_at": "2026-11-16T11:06:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "By sequencing these animals’ genomes — their complete set of genetic instructions (DNA) — scientists are able to support efforts to preserve the genetic diversity of these animals and prevent further loss of their species."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:04+00:00",
+  "content_updated_at": "2026-11-16T11:06:04+00:00",
+  "path": "articles/google/2026/6a1c68614a002f5af69e",
+  "classification_input_hash": "bed97377baf753005670f79ad9bf20001f073706ddbcff6dfe6dfd195fc2dc35"
+}

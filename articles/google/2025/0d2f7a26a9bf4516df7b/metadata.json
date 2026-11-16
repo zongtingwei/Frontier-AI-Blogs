@@ -1,0 +1,47 @@
+{
+  "id": "0d2f7a26a9bf4516df7b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/gem-sharing-gemini-app-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Introducing Gems sharing in the Gemini app, including admin controls",
+  "published_at": "2025-09-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7234052458586937723",
+  "aliases": [],
+  "feed_published_at": "2025-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/gem-sharing-gemini-app-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-18",
+  "content_hash": "c54d072b884df2ab7727e1f45ba0b9c5bb7ed5c42606fc36cd59e74d2fbd3f2f",
+  "word_count": 552,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/gem-sharing-gemini-app-workspace.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Instead of each user starting from scratch, they can quickly find and utilize prompts that have already been built, optimized, and proven effective by colleagues, saving time and effort."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/0d2f7a26a9bf4516df7b",
+  "classification_input_hash": "5b8ff3acbe9cb290eb0946907d302f5be974555534af88030704c069683b82ee"
+}

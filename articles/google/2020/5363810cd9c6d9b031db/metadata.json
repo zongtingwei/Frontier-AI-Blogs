@@ -1,0 +1,80 @@
+{
+  "id": "5363810cd9c6d9b031db",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/simple-sensor-intentions-for-exploration",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:14+00:00",
+  "title": "Simple Sensor Intentions for Exploration",
+  "published_at": "2020-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-12",
+  "canonical_url": "https://deepmind.google/blog/simple-sensor-intentions-for-exploration",
+  "description": "In this paper we focus on a setting in which goal tasks are defined via simple sparse rewards, and exploration is facilitated via agent-internal auxiliary tasks. We introduce the idea of simple senso…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Tim Hertweck"
+    },
+    {
+      "@type": "Person",
+      "name": "Martin Riedmiller"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Bloesch"
+    },
+    {
+      "@type": "Person",
+      "name": "Jost Tobias Springenberg"
+    },
+    {
+      "@type": "Person",
+      "name": "Noah Siegel"
+    },
+    {
+      "@type": "Person",
+      "name": "Markus Wulfmeier"
+    },
+    {
+      "@type": "Person",
+      "name": "Roland Hafner"
+    },
+    {
+      "@type": "Person",
+      "name": "Nicolas Heess"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f303bffbd4b192230d4ef7982781cdf05bd282492d0e14116edf2bbc9fdc5445",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/simple-sensor-intentions-for-exploration",
+  "last_checked_at": "2026-11-16T11:06:16+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:16+00:00",
+  "content_updated_at": "2026-11-16T11:06:16+00:00",
+  "path": "articles/google/2020/5363810cd9c6d9b031db",
+  "classification_input_hash": "2b6e93d5c36d4ccea0ed2e27f122c987409fc89e2b8748a096fe0e9ecf683600"
+}

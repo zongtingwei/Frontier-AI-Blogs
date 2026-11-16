@@ -1,0 +1,51 @@
+{
+  "id": "6e823b600f110bef2589",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Reinforcement Learning with Unsupervised Auxiliary Tasks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.05397",
+  "canonical_url": "https://arxiv.org/pdf/1611.05397",
+  "final_url": "https://arxiv.org/pdf/1611.05397",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.05397"
+  ],
+  "published_at": "2016-11-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/6e823b600f110bef2589",
+  "content_hash": "34c08faf15571b930068b62e21765fc815d129a751312381d49bdee9c559ca51",
+  "file_hash": "325d47327e008eb8606ece1017e1812607402cada7ce79b5f0d490ef2c816d96",
+  "file_path": "files/325d47327e008eb8606ece1017e1812607402cada7ce79b5f0d490ef2c816d96.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "325d47327e008eb8606ece1017e1812607402cada7ce79b5f0d490ef2c816d96",
+      "content_hash": "34c08faf15571b930068b62e21765fc815d129a751312381d49bdee9c559ca51",
+      "path": "files/325d47327e008eb8606ece1017e1812607402cada7ce79b5f0d490ef2c816d96.pdf",
+      "archived_at": "2026-11-16T15:24:49+00:00"
+    }
+  ],
+  "word_count": 7718,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:49+00:00",
+  "last_checked_at": "2026-11-16T15:24:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/reinforcement-learning-with-unsupervised-auxiliary-tasks"
+  ],
+  "content_updated_at": "2026-11-16T15:24:49+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:49+00:00"
+}

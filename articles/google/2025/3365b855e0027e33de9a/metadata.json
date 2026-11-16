@@ -1,0 +1,47 @@
+{
+  "id": "3365b855e0027e33de9a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/salesforce-extension-gemini-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Introducing the Salesforce for Gemini extension in Gmail",
+  "published_at": "2025-03-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9132330766827045182",
+  "aliases": [],
+  "feed_published_at": "2025-03-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/salesforce-extension-gemini-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-03",
+  "content_hash": "14908b3030d39ff57c7b9138f7f8de69b628f847828942c8940e562cd755469a",
+  "word_count": 426,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/salesforce-extension-gemini-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "which will allow you to get information from Salesforce and create leads and contacts directly from Gemini in the side panel of Gmail."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/3365b855e0027e33de9a",
+  "classification_input_hash": "f0800af38c4eddbe8a0352465fbc471530d3e06a3c391d466eedc28a1a118991"
+}

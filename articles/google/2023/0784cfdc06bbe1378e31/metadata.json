@@ -1,0 +1,47 @@
+{
+  "id": "0784cfdc06bbe1378e31",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/question-and-answer-moderation-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Q&A moderation now available for Google Meet ",
+  "published_at": "2023-08-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-729248826853820403",
+  "aliases": [],
+  "feed_published_at": "2023-08-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/question-and-answer-moderation-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-01",
+  "content_hash": "4aa3a886b2db9558876ba2fdf6a47a0ab217efca85163f9e58eda54953d1ea3d",
+  "word_count": 212,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/question-and-answer-moderation-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Meeting hosts can now enable Q&A moderation, which will allow hosts to review and approve questions before they’re shared with meeting attendees."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/0784cfdc06bbe1378e31",
+  "classification_input_hash": "957559b3ed763797cc6f543325be44d32b7838c071236ae08a68adc0085b3ab1"
+}

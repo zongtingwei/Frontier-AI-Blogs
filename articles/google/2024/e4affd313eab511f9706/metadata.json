@@ -1,0 +1,67 @@
+{
+  "id": "e4affd313eab511f9706",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/tool-of-first-resort-israel-hamas-war-in-cyber",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:24+00:00",
+  "title": "Tool of First Resort: Israel-Hamas War in Cyber",
+  "published_at": "2024-02-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/tool-of-first-resort-israel-hamas-war-in-cyber",
+  "description": "An analysis of cyber operations in the Israel-Hamas War.",
+  "author": {
+    "@type": "Person",
+    "name": "Sandra Joyce"
+  },
+  "resources": [
+    "https://github.com/google/threat-team/blob/main/2024/2024-02-14-tool-of-first-resort-israel-hamas-war-cyber/indicators.csv",
+    "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+      "label": "Tool of First Resort: Israel-Hamas War in Cyber"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+      "label": "report"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+      "label": "report"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+      "label": "the full report"
+    },
+    {
+      "url": "https://github.com/google/threat-team/blob/main/2024/2024-02-14-tool-of-first-resort-israel-hamas-war-cyber/indicators.csv",
+      "label": "on Github"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0523b44d130e74e43cf43cc7d6b70a423f7e452f1596e99f084d4c19dd5bced7",
+  "word_count": 1009,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/tool-of-first-resort-israel-hamas-war-in-cyber",
+  "last_checked_at": "2026-11-16T11:05:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:31+00:00",
+  "content_updated_at": "2026-11-16T11:05:31+00:00",
+  "path": "articles/google/2024/e4affd313eab511f9706",
+  "classification_input_hash": "8fd8c2d3a75712bd72ee090ff1b28f83f23b950e914e580e18347bfe1ada3b26"
+}

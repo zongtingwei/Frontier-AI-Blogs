@@ -1,0 +1,47 @@
+{
+  "id": "5a13f2545309d615e3c4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/04/ai-security-add-on-google-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Introducing a new AI Security add-on for Google Workspace",
+  "published_at": "2024-04-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1444098631690259166",
+  "aliases": [],
+  "feed_published_at": "2024-04-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/04/ai-security-add-on-google-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-04-09",
+  "content_hash": "35f5b2e2d0a77de61b9bbd5fea7bf2c6b583fb8dd901a7c6e822ed6a9117b245",
+  "word_count": 355,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/04/ai-security-add-on-google-workspace.html",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AI Classification allows IT teams to automatically and continuously identify, classify, and label sensitive files across the organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/5a13f2545309d615e3c4",
+  "classification_input_hash": "bd41e942a4d2b7ebe6ddb8566d3b950896af124ec323accc98ad700b748a80ed"
+}

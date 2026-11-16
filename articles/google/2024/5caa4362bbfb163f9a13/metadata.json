@@ -1,0 +1,47 @@
+{
+  "id": "5caa4362bbfb163f9a13",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/04/seamless-call-transfer-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Seamlessly transfer between devices during a Google Meet call",
+  "published_at": "2024-04-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3548805349458061804",
+  "aliases": [],
+  "feed_published_at": "2024-04-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/04/seamless-call-transfer-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-04-24",
+  "content_hash": "f52027b63143cded014821686f3d6bc82230c5486cade3c562aef1e7eb5922a8",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/04/seamless-call-transfer-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Beginning today, you can smoothly transfer between devices while on a Google Meet call without hanging up and rejoining."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/5caa4362bbfb163f9a13",
+  "classification_input_hash": "0d329f0b6aadf22bfdce2f26151664d227bf4bb86d876f0c957ed2bfec87a65d"
+}

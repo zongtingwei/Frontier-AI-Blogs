@@ -1,0 +1,49 @@
+{
+  "id": "2d1ae2f91eecd857df35",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gems-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:08+00:00",
+  "title": "5 tips on getting started with Gems, your custom AI experts",
+  "published_at": "2024-09-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gems-tips",
+  "description": "Learn how to get started with Gems, customized versions of Gemini.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3b3b23b17cfa77e0c24b891e67f98a016d71c83dd4fddf7f493d0a46cfc5cc11",
+  "word_count": 1083,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gems-tips",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can give your Gems specific context and style that inform the responses you get.",
+    "productivity": "So they created a Gem to help simplify their writing and break up long sentences."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/2d1ae2f91eecd857df35",
+  "classification_input_hash": "2d199769ec602de502db0a16c86ae2a76d74a3fead90e2f519f865897207fe38"
+}

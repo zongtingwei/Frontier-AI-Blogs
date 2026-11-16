@@ -1,0 +1,47 @@
+{
+  "id": "38f48ec125cf0a63d3fc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/12/better-search-experience-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Better search experience in Google Drive",
+  "published_at": "2015-12-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4527018178934164807",
+  "aliases": [],
+  "feed_published_at": "2015-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/12/better-search-experience-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-12-09",
+  "content_hash": "6ab0acc4033ba404f6f67b224ce3a35b6f8e15585bf56407fc5fb54b8f076234",
+  "word_count": 308,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/12/better-search-experience-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Drive lets you search across all your files, regardless of the device they came from."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:22+00:00",
+  "content_updated_at": "2026-11-16T11:13:22+00:00",
+  "path": "articles/google/2015/38f48ec125cf0a63d3fc",
+  "classification_input_hash": "2e831ab687b76d10aa5beda5c98da724d2d41b56f867c92e6b4fcb32ff312446"
+}

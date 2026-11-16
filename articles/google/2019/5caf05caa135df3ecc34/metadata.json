@@ -1,0 +1,47 @@
+{
+  "id": "5caf05caa135df3ecc34",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/05/improvements-to-gmail-sender-lists.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Improvements to Gmail approved and blocked address lists in the Admin console",
+  "published_at": "2019-05-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5734019277640923782",
+  "aliases": [],
+  "feed_published_at": "2019-05-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/05/improvements-to-gmail-sender-lists.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-05-01",
+  "content_hash": "a6e81ec2ac2e48d2bc242cf7c386c27930a2f72d85f48b217199f6e98e68a13b",
+  "word_count": 477,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/05/improvements-to-gmail-sender-lists.html",
+  "last_checked_at": "2026-11-16T11:12:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail administrators use address lists in the Admin console to maintain lists of approved senders, blocked senders, or even addresses and domains for routing and compliance rules."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:16+00:00",
+  "content_updated_at": "2026-11-16T11:12:16+00:00",
+  "path": "articles/google/2019/5caf05caa135df3ecc34",
+  "classification_input_hash": "a6dc2ab015c37ecb8d8e0a54e73cb58e2c82ae1209205aa8cd991763f39ecc32"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "223796f06fea09aab4c6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-healthcare-new-apis-customers-partners-and-security-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:31+00:00",
+  "title": "Google Cloud for Healthcare: new APIs, customers, partners and security updates",
+  "published_at": "2018-03-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-healthcare-new-apis-customers-partners-and-security-updates",
+  "description": "This week at HIMSS we’re showcasing our progress toward serving this mission through our Google Cloud Platform (GCP), G Suite and Chrome solutions, our work with customers and partners, and our focus on compliance and security.",
+  "author": {
+    "@type": "Person",
+    "name": "Gregory J. Moore MD, PhD"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a25248aad0a5a43ef246b6b3d5b3b0b5fda0197e70ea1fa4bca14f9e5306d7e8",
+  "word_count": 1719,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-healthcare-new-apis-customers-partners-and-security-updates",
+  "last_checked_at": "2026-11-16T11:20:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "reduce the amount of time doctors spend on administrative tasks",
+    "life-sciences": "The new API provides a robust, scalable infrastructure solution to ingest and manage key healthcare data types"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:42+00:00",
+  "content_updated_at": "2026-11-16T11:20:42+00:00",
+  "path": "articles/google/2018/223796f06fea09aab4c6",
+  "classification_input_hash": "e786496778e4c5ee06eb9c0a8c6fd59d2e9434c3bc59fe63335404ed0ecfa4b4"
+}

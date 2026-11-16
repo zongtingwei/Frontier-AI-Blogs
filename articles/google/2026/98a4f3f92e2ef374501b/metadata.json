@@ -1,0 +1,47 @@
+{
+  "id": "98a4f3f92e2ef374501b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/teacher-voices-gemini-creativity",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "My students use Gemini to brainstorm creative ideas.",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/teacher-voices-gemini-creativity",
+  "description": "Fifth graders use Google Gemini to write songs about history and create art. See how this teacher integrates AI into the classroom.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Rayna Freedman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d0ff2cce158f4b63c92de4b6def4ab7966168e1c525a87f6d4a14ccb6c32e153",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/teacher-voices-gemini-creativity",
+  "last_checked_at": "2026-11-16T11:34:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "my students write and refine prompts that I run through Google Gemini on their behalf"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:36+00:00",
+  "content_updated_at": "2026-11-16T11:34:36+00:00",
+  "path": "articles/google/2026/98a4f3f92e2ef374501b",
+  "classification_input_hash": "b56d973a62ac4f4bb2d6428af304e9e81848ade382db4f20a86eeb2d64fec2f3"
+}

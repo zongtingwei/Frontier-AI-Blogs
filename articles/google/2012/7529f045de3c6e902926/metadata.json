@@ -1,0 +1,43 @@
+{
+  "id": "7529f045de3c6e902926",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/googles-data-centers-inside-look",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-08-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:33+00:00",
+  "title": "Google’s data centers: an inside look",
+  "published_at": "2012-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-08-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/googles-data-centers-inside-look",
+  "description": "Today, for the first time, you can see inside our data centers and pay them a virtual visit.",
+  "author": {
+    "@type": "Person",
+    "name": "Urs Hölzle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "af94dcf6f7dff89dd14aeddfe66a9aac01262d91aafad06fcc633515c734749c",
+  "word_count": 618,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/googles-data-centers-inside-look",
+  "last_checked_at": "2026-11-16T11:21:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:43+00:00",
+  "content_updated_at": "2026-11-16T11:21:43+00:00",
+  "path": "articles/google/2012/7529f045de3c6e902926",
+  "classification_input_hash": "ed9bdd65b9deba452d743d7e925d2b90315c4a931cf3f6ccf77b1661025e1ad2"
+}

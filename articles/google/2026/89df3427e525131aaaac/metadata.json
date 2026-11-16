@@ -1,0 +1,49 @@
+{
+  "id": "89df3427e525131aaaac",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:44+00:00",
+  "title": "AMIE, our research medical AI system, demonstrates real-time clinical video consultation capabilities in a first-of-its-kind study.",
+  "published_at": "2026-08-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations",
+  "description": "Google introduces AMIE for real-time clinical video consultations in simulated settings.",
+  "author": {
+    "@type": "Person",
+    "name": "Anil Palepu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "aef0fcc36d5232d95810a9f8786ec04a47c063d7f169c15a2b66883d558acc08",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-video-consultations",
+  "last_checked_at": "2026-11-16T11:17:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Built on Gemini and Project Astra using a multi-agent architecture, AMIE now interprets visual and auditory cues, guides virtual physical exams, and reasons diagnostically in real time.",
+    "life-sciences": "In a randomized study using simulated consultations with patient actors and a group of primary care physicians, clinical evaluators assessed AMIE favorably across core clinical competencies"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:55+00:00",
+  "content_updated_at": "2026-11-16T11:17:55+00:00",
+  "path": "articles/google/2026/89df3427e525131aaaac",
+  "classification_input_hash": "7b5bc695eb39bd0166e1633255069dc9727854ad22acc46b7954eac77b4d18f7"
+}

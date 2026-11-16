@@ -1,0 +1,49 @@
+{
+  "id": "10bc90afc231d68560ec",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/new-more-expressive-ai-voiceovers-in-Google-Vids-and-16-additional-languages-powered-by-Gemini-3.1-Flash-TTS.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "New more expressive AI voiceovers in Google Vids, and 16 additional languages, powered by Gemini 3.1 Flash TTS",
+  "published_at": "2026-04-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7306522852233198999",
+  "aliases": [],
+  "feed_published_at": "2026-04-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/new-more-expressive-ai-voiceovers-in-Google-Vids-and-16-additional-languages-powered-by-Gemini-3.1-Flash-TTS.html",
+  "language": "en",
+  "page_published_at": "2026-04-15",
+  "content_hash": "367fcf59764d363ae0881bb1fb3c8803f3de986db6910d35a535cde1c3ebda66",
+  "word_count": 309,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/new-more-expressive-ai-voiceovers-in-Google-Vids-and-16-additional-languages-powered-by-Gemini-3.1-Flash-TTS.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "adding emotional instructions like \"Read this like you're excited,\" using bracket notation for pacing like \"This [pause] is amazing!\" or including sound effects like \"[laugh] That was a great point.\"",
+    "productivity": "You can test these new voices in your next video project"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/10bc90afc231d68560ec",
+  "classification_input_hash": "a77cb831d40fbaa30bd4a81f1e4356d50efbb73e0dadd02b50e1d3c46c6ef084"
+}

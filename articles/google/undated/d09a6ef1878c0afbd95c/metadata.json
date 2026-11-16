@@ -1,0 +1,51 @@
+{
+  "id": "d09a6ef1878c0afbd95c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "De novo structure prediction with deep-learning based scoring",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-using-ai-for-scientific-discovery/A7D_AlphaFold.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-using-ai-for-scientific-discovery/A7D_AlphaFold.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-using-ai-for-scientific-discovery/A7D_AlphaFold.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-using-ai-for-scientific-discovery/A7D_AlphaFold.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/d09a6ef1878c0afbd95c",
+  "content_hash": "781d27699911eb319a6e0c899ccd38697335c7c0b45b696c823f2590e4865846",
+  "file_hash": "c67b8663c34adc8409b09a27e7e4026afa921ee4518393ca501495b44c943049",
+  "file_path": "files/c67b8663c34adc8409b09a27e7e4026afa921ee4518393ca501495b44c943049.pdf",
+  "pages": 2,
+  "extraction_quality": {
+    "pages": 2,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c67b8663c34adc8409b09a27e7e4026afa921ee4518393ca501495b44c943049",
+      "content_hash": "781d27699911eb319a6e0c899ccd38697335c7c0b45b696c823f2590e4865846",
+      "path": "files/c67b8663c34adc8409b09a27e7e4026afa921ee4518393ca501495b44c943049.pdf",
+      "archived_at": "2026-11-16T15:29:13+00:00"
+    }
+  ],
+  "word_count": 741,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:13+00:00",
+  "last_checked_at": "2026-11-16T15:29:13+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery"
+  ],
+  "content_updated_at": "2026-11-16T15:29:13+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:13+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "be1d534e273146d34218",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/06/publish-google-sheets-spreadsheets-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Publish Google Sheets spreadsheets in five additional formats",
+  "published_at": "2015-06-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5006982051700362533",
+  "aliases": [],
+  "feed_published_at": "2015-06-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/06/publish-google-sheets-spreadsheets-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-06-29",
+  "content_hash": "8b99944c68beffb62c92d29ea8fdd09adc2de3d74f191e3224f40849ff9d5000",
+  "word_count": 161,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/06/publish-google-sheets-spreadsheets-in.html",
+  "last_checked_at": "2026-11-16T11:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Today’s launch allows people to publish spreadsheets in five additional formats—as comma-separated values (.csv), tab-separated values (.tsv), a PDF document (.pdf), a Microsoft Excel® spreadsheet (.xlsx), or an OpenDocument spreadsheet (.ods)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:24+00:00",
+  "content_updated_at": "2026-11-16T11:13:24+00:00",
+  "path": "articles/google/2015/be1d534e273146d34218",
+  "classification_input_hash": "3f138d5371710766788666c8970140bb146335b9ffffd107559fd088b6b3ad27"
+}

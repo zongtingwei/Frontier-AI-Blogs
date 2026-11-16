@@ -1,0 +1,47 @@
+{
+  "id": "414eadb8a6a42bc91987",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/03/new-in-google-vault.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "New in Google Vault: Full support for Google Drive, Team Drives, and Google Groups",
+  "published_at": "2017-03-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2207336527556374726",
+  "aliases": [],
+  "feed_published_at": "2017-03-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/03/new-in-google-vault.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-03-09",
+  "content_hash": "6a3a5cf44ba63f62e283d73a5133fd8da831b7409568062c01024b13b6c8db86",
+  "word_count": 613,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/03/new-in-google-vault.html",
+  "last_checked_at": "2026-11-16T11:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "manage your employees' G Suite data for eDiscovery and compliance purposes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:57+00:00",
+  "content_updated_at": "2026-11-16T11:12:57+00:00",
+  "path": "articles/google/2017/414eadb8a6a42bc91987",
+  "classification_input_hash": "ade95ad596fbad9a70d3a862dbe5c7835a9298a7163008a1fb6cf2a670128655"
+}

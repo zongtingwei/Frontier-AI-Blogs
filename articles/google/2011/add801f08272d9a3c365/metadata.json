@@ -1,0 +1,47 @@
+{
+  "id": "add801f08272d9a3c365",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/01/new-in-google-docs-quick-starring.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "New in Google Docs: Quick starring, justify paragraph in the toolbar and improved sharing invitations",
+  "published_at": "2011-01-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8389963283004744828",
+  "aliases": [],
+  "feed_published_at": "2011-01-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/01/new-in-google-docs-quick-starring.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-01-28",
+  "content_hash": "e93b4bae66f85f2ea9bfc22ece44eb3bc877638cae8049a3f6d85e3011edadcb",
+  "word_count": 124,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/01/new-in-google-docs-quick-starring.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "when you share a document with others, all new collaborators are now included on the email thread"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/add801f08272d9a3c365",
+  "classification_input_hash": "cd0a9b0641e8d396efc47f686fc53ffe6145a9857b8358315381f3a5f136e2bf"
+}

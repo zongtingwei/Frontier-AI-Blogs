@@ -1,0 +1,55 @@
+{
+  "id": "04ab8e3345fd8e325cad",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/weve-been-busy-20-google-cloud-security-announcements-march",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-11-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:35+00:00",
+  "title": "We've been busy! 20+ Google Cloud security announcements from March",
+  "published_at": "2018-03-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-11-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/weve-been-busy-20-google-cloud-security-announcements-march",
+  "description": "A recap of all Google Cloud's security announcements from March 2018.",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [
+    "https://cloud.google.com/files/GCPDDoSprotection-04122016.pdf",
+    "https://www.gsa.gov/cdnstatic/FedRAMP_Package_Request_Form_082613_v4.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cloud.google.com/files/GCPDDoSprotection-04122016.pdf",
+      "label": "built-in defense against infrastructure DDoS attacks"
+    },
+    {
+      "url": "https://www.gsa.gov/cdnstatic/FedRAMP_Package_Request_Form_082613_v4.pdf",
+      "label": "FedRAMP Package Access Request Form"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1ada166194b4512658238bb91140ee1cdab81f9bc54025712a4c0dbb0196a086",
+  "word_count": 1710,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/weve-been-busy-20-google-cloud-security-announcements-march",
+  "last_checked_at": "2026-11-16T11:20:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:48+00:00",
+  "content_updated_at": "2026-11-16T11:20:48+00:00",
+  "path": "articles/google/2018/04ab8e3345fd8e325cad",
+  "classification_input_hash": "c1ddd04dda4e78609934fdc75b006e40a82e03d62782c9786c2468df8c86f1e6"
+}

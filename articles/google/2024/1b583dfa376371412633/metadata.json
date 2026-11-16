@@ -1,0 +1,47 @@
+{
+  "id": "1b583dfa376371412633",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/help-me-write-now-available-in-spanish-and-portuguese.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Gemini for Google Workspace feature Help me write now available in Spanish and Portuguese",
+  "published_at": "2024-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8716540959070662621",
+  "aliases": [],
+  "feed_published_at": "2024-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/help-me-write-now-available-in-spanish-and-portuguese.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-16",
+  "content_hash": "a79104e4235912947460a848aee0fca9afd7ab97082f871326707be0e88bf92b",
+  "word_count": 331,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/help-me-write-now-available-in-spanish-and-portuguese.html",
+  "last_checked_at": "2026-11-16T11:10:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Help me write has assisted numerous users in drafting content for things like emails, blog posts, business proposals, ad copy and so much more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:14+00:00",
+  "content_updated_at": "2026-11-16T11:10:14+00:00",
+  "path": "articles/google/2024/1b583dfa376371412633",
+  "classification_input_hash": "3c575dc20296ab97d9e1165848932dbbd59454caf8923d3cedb9ce7670a73464"
+}

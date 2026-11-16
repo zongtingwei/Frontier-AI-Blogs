@@ -1,0 +1,47 @@
+{
+  "id": "45746ba05b91bee55d95",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/launch-business-with-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:00+00:00",
+  "title": "5 ways to build a side hustle with Gemini",
+  "published_at": "2026-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-20",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/launch-business-with-gemini",
+  "description": "Launching a side business? Use Gemini to design your side hustle, conduct market research and automate logistics.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Armstrong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "85f611f366c23bb9fc6bd5c82743522a8f25cd3bb177d4d457a1da2669e8fb10",
+  "word_count": 640,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/launch-business-with-gemini",
+  "last_checked_at": "2026-11-16T11:03:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Input your material costs, platform fees, and shipping expenses to find your break-even point, then ask it to model different pricing tiers to see how they impact your projected revenue."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:06+00:00",
+  "content_updated_at": "2026-11-16T11:03:06+00:00",
+  "path": "articles/google/2026/45746ba05b91bee55d95",
+  "classification_input_hash": "397dd26cd29952b256a2484f647853945970ff91519109cf8cea9e0a9f0fe1cf"
+}

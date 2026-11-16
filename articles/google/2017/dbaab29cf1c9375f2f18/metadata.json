@@ -1,0 +1,74 @@
+{
+  "id": "dbaab29cf1c9375f2f18",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/imagine-this-creating-new-visual-concepts-by-recombining-familiar-ones",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:53+00:00",
+  "title": "Imagine this: Creating new visual concepts by recombining familiar ones",
+  "published_at": "2017-07-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/imagine-this-creating-new-visual-concepts-by-recombining-familiar-ones",
+  "description": "Around two and a half thousand years ago a Mesopotamian trader gathered some clay, wood and reeds and changed humanity forever. Over time, their abacus would allow traders to keep track of goods and …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Alexander Lerchner"
+    },
+    {
+      "@type": "Person",
+      "name": "Irina Higgins",
+      "alternateName": "Irina Jurenka"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1707.03389",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1707.03389",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.03389",
+      "label": "SCAN: Learning Abstract Hierarchical Compositional Visual Concepts"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2a693e6b916b7063808c2af060d0b57e93dc766fdacebe9f4e5e290eb92fdce8",
+  "word_count": 1242,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/imagine-this-creating-new-visual-concepts-by-recombining-familiar-ones",
+  "last_checked_at": "2026-11-16T11:04:01+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a new neural network component called the Symbol-Concept Association Network (SCAN), that can, for the first time, learn a grounded visual concept hierarchy in a way that mimics human vision and word acquisition"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:01+00:00",
+  "content_updated_at": "2026-11-16T11:04:01+00:00",
+  "path": "articles/google/2017/dbaab29cf1c9375f2f18",
+  "classification_input_hash": "d596075b60147459a2fcd0122a9fb42c2393caa9422d974efa988bbc37028306"
+}

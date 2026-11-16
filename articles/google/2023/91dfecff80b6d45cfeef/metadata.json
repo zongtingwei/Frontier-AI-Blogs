@@ -1,0 +1,43 @@
+{
+  "id": "91dfecff80b6d45cfeef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-women-techmakers-ambassador-ux-designer",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-08-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "title": "How a 60-second video changed one designer’s career",
+  "published_at": "2023-08-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-08-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-women-techmakers-ambassador-ux-designer",
+  "description": "Alaa is a Women Techmakers Ambassador who is having an impact on gender equity in the tech industry.",
+  "author": {
+    "@type": "Person",
+    "name": "Rana Abdelhamid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "99f2944cc7cd73a4b4f9f7bf12700f20ea0993d66105dbf3f803e8376ce4ff5c",
+  "word_count": 498,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-women-techmakers-ambassador-ux-designer",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/91dfecff80b6d45cfeef",
+  "classification_input_hash": "38e1a402e6d052a6566b7ea62f4fadb0aa4eee504d6c9b60413e47ce6fbde2e9"
+}

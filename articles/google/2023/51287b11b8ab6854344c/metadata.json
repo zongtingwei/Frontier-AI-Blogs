@@ -1,0 +1,47 @@
+{
+  "id": "51287b11b8ab6854344c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/02/google-voice-sip-link-latin-america-availability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Expanding SIP Link for Google Voice to Latin America",
+  "published_at": "2023-02-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8945194312149604348",
+  "aliases": [],
+  "feed_published_at": "2023-02-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/02/google-voice-sip-link-latin-america-availability.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-02-06",
+  "content_hash": "d6e7ecff869e69b700635b2a3a49d7ab9bacffba083f232d4447802e5fe28e5f",
+  "word_count": 316,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/02/google-voice-sip-link-latin-america-availability.html",
+  "last_checked_at": "2026-11-16T11:10:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can assign them to your users, desk phones, auto-attendants, and ring groups"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:40+00:00",
+  "content_updated_at": "2026-11-16T11:10:40+00:00",
+  "path": "articles/google/2023/51287b11b8ab6854344c",
+  "classification_input_hash": "dbe589f1408eea738dc6190a3860268dd11cc71eb6d038588d8245a09c707648"
+}

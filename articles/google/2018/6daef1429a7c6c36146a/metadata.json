@@ -1,0 +1,51 @@
+{
+  "id": "6daef1429a7c6c36146a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Neural Discrete Representation Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1711.00937",
+  "canonical_url": "https://arxiv.org/pdf/1711.00937",
+  "final_url": "https://arxiv.org/pdf/1711.00937",
+  "aliases": [
+    "https://arxiv.org/pdf/1711.00937"
+  ],
+  "published_at": "2018-05-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/6daef1429a7c6c36146a",
+  "content_hash": "429d96eccec1773cf1a1f7218a5f6c6925c5c04beaa73aebed637009b78a71cf",
+  "file_hash": "d62036803c190a82718b718f59a87adb2be8b586e4887a394ad0cef15c56301e",
+  "file_path": "files/d62036803c190a82718b718f59a87adb2be8b586e4887a394ad0cef15c56301e.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d62036803c190a82718b718f59a87adb2be8b586e4887a394ad0cef15c56301e",
+      "content_hash": "429d96eccec1773cf1a1f7218a5f6c6925c5c04beaa73aebed637009b78a71cf",
+      "path": "files/d62036803c190a82718b718f59a87adb2be8b586e4887a394ad0cef15c56301e.pdf",
+      "archived_at": "2026-11-16T15:27:17+00:00"
+    }
+  ],
+  "word_count": 5763,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:17+00:00",
+  "last_checked_at": "2026-11-16T15:27:17+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:27:17+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:17+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "413e0e8152e5fcf6dcc9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/security/android-gemini-intelligence-security-privacy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:36+00:00",
+  "title": "Android’s Agentic Future: Building Gemini Intelligence on a Foundation of Security & Privacy",
+  "published_at": "2026-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-12",
+  "canonical_url": "https://blog.google/security/android-gemini-intelligence-security-privacy",
+  "description": "How Gemini Intelligence keeps your data private and you in control while helping you get tasks done",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Kleidermacher"
+  },
+  "resources": [
+    "https://github.com/google/private-compute-services",
+    "https://services.google.com/fh/files/misc/private_ai_compute_technical_brief.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/private-compute-services",
+      "label": "open-source"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/private_ai_compute_technical_brief.pdf",
+      "label": "audited by third-party experts"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "25af37174f5278c98381f3f98024ec948bd86d94e7d4e60a0dbf0d236124ee30",
+  "word_count": 978,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/security/android-gemini-intelligence-security-privacy",
+  "last_checked_at": "2026-11-16T11:34:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To counter emerging threats like prompt injection, we’re building new safeguards into Android for when Gemini takes action on your behalf"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:45+00:00",
+  "content_updated_at": "2026-11-16T11:34:45+00:00",
+  "path": "articles/google/2026/413e0e8152e5fcf6dcc9",
+  "classification_input_hash": "cb6e9f1ab65a10f65f154a03ce3f28928ad620c808278c8484a0f4a8f3e94cba"
+}

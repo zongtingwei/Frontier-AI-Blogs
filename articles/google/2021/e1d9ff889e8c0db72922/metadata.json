@@ -1,0 +1,47 @@
+{
+  "id": "e1d9ff889e8c0db72922",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/minority-mental-health-awareness-month-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-07-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "title": "Mental health trends & how they affect communities of color",
+  "published_at": "2021-07-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-07-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/minority-mental-health-awareness-month-2021",
+  "description": "For Minority Mental Health Awareness Month, Googler Asad Abdullah II and Dr. Temple chat about mental health trends & communities of color.",
+  "author": {
+    "@type": "Person",
+    "name": "Asad Abdullah II"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b6aee8a12d6c9e5425a2eee2d1fbafb9f948a9f0b5f462e61c30abe7606d25bc",
+  "word_count": 899,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/minority-mental-health-awareness-month-2021",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Exposure is one of the most helpful things to improve social anxiety. Start small and challenge yourself to build upon it every day."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/e1d9ff889e8c0db72922",
+  "classification_input_hash": "911ef5c9f9f3a4e09a09500f456d6efdc88979ea36cdf11121b0c0533d78906b"
+}

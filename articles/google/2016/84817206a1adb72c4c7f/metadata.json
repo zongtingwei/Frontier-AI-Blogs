@@ -1,0 +1,47 @@
+{
+  "id": "84817206a1adb72c4c7f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/launch-of-reminders-for-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Launch of Reminders for Google Calendar on the web",
+  "published_at": "2016-04-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3374966620150935403",
+  "aliases": [],
+  "feed_published_at": "2016-04-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/launch-of-reminders-for-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-05",
+  "content_hash": "8a4a1b522761463e169fa737b1782c07ff1a92fb92e967cf23ee69582bdb5662",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/launch-of-reminders-for-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:13:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Set a reminder for a specific time and date and get notified when it’s time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:12+00:00",
+  "content_updated_at": "2026-11-16T11:13:12+00:00",
+  "path": "articles/google/2016/84817206a1adb72c4c7f",
+  "classification_input_hash": "4a621121471ae599f20af3d6d4aa3e4de11035ac7f616f0a3af3af7e8063b7cf"
+}

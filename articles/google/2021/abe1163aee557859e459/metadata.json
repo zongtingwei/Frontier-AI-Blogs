@@ -1,0 +1,47 @@
+{
+  "id": "abe1163aee557859e459",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/alert-center-notifications-in-admin-console-toolbar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "View Alert Center notifications directly from the Admin console toolbar",
+  "published_at": "2021-09-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7241327611987253872",
+  "aliases": [],
+  "feed_published_at": "2021-09-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/alert-center-notifications-in-admin-console-toolbar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-29",
+  "content_hash": "7b48289540398f0bd78046dc44a0003f89f2a12dfe9fc7bca5f64ea119b4e1d9",
+  "word_count": 164,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/alert-center-notifications-in-admin-console-toolbar.html",
+  "last_checked_at": "2026-11-16T11:11:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now quickly access Alert Center alerts from anywhere in the Admin console from the toolbar at top of the page."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:20+00:00",
+  "content_updated_at": "2026-11-16T11:11:20+00:00",
+  "path": "articles/google/2021/abe1163aee557859e459",
+  "classification_input_hash": "0813fbd971b0a261beec77b4184acf8a5e42355f05dcae399607e3f676d2658f"
+}

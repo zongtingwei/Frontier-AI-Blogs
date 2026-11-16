@@ -1,0 +1,43 @@
+{
+  "id": "96e1acc3532e7ff5dbdf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/what-made-me-want-fight-fair-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:45+00:00",
+  "title": "What made me want to fight for fair AI",
+  "published_at": "2021-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/what-made-me-want-fight-fair-ai",
+  "description": "Googler Sarah Murphy Gray tells us what led her to pursue a career in equitable AI and  shares what motivates her fight for fairness.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Murphy Gray"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dec4f32913dd1078b3fd5f534db2abad23913ccb24ed1514decfa86a895e5090",
+  "word_count": 1195,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/what-made-me-want-fight-fair-ai",
+  "last_checked_at": "2026-11-16T11:07:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:52+00:00",
+  "content_updated_at": "2026-11-16T11:07:52+00:00",
+  "path": "articles/google/2021/96e1acc3532e7ff5dbdf",
+  "classification_input_hash": "1456317e9dd1a47ca4d56a671c8f16641f8c640c8a9df9fef4713587b9eecd79"
+}

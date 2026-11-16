@@ -1,0 +1,58 @@
+{
+  "id": "9a920072dc0ea9650b55",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
+  ],
+  "last_attempt_at": "2026-11-16T11:18:56+00:00",
+  "title": "Our vision for building a universal AI assistant",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
+  "description": "At Google I/O, we discussed how we're extending Gemini to become a world model.",
+  "author": {
+    "@type": "Person",
+    "name": "Demis Hassabis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a367add5cdc30c39867265497a95e6392b78b21fb29a8f994da7783c5be496b8",
+  "word_count": 1030,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
+  "last_checked_at": "2026-11-16T11:19:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Project Mariner now includes a system of agents that can complete up to ten different tasks at a time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:07+00:00",
+  "content_updated_at": "2026-11-16T11:19:07+00:00",
+  "path": "articles/google/2025/9a920072dc0ea9650b55",
+  "classification_input_hash": "62f3fb43f860d7cb1e3bb0eb66ee135c00254c308a7233fc3a0fa26a6b35beb2",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant",
+      "language": "zh-tw",
+      "content_hash": "09443bf32286075815367fb99865346afd455608ffed6310e60efd041e2bb8c0",
+      "file": "original.zh-cdad3852050af25593ba.md"
+    }
+  ]
+}

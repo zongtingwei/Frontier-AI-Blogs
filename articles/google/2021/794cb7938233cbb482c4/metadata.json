@@ -1,0 +1,47 @@
+{
+  "id": "794cb7938233cbb482c4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/enhancing-live-streams-in-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Enhancing live streams in Google Meet with captions and cross-domain live streams",
+  "published_at": "2021-07-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3454886849166548445",
+  "aliases": [],
+  "feed_published_at": "2021-07-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/enhancing-live-streams-in-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-01",
+  "content_hash": "317c8ac9c4fd8e73a2a579bd29fe16247de7ec13fef31e6950fff810689d7d23",
+  "word_count": 580,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/enhancing-live-streams-in-google-meet.html",
+  "last_checked_at": "2026-11-16T11:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Many companies have important meetings that require delivering a message to large groups of people, like a company-wide all-hands or onboarding training."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:23+00:00",
+  "content_updated_at": "2026-11-16T11:11:23+00:00",
+  "path": "articles/google/2021/794cb7938233cbb482c4",
+  "classification_input_hash": "d7edcb4e92fd9706f292098d590ca8ab7250f29c389601085e69f0bff96ab026"
+}

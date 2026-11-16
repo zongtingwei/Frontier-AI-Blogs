@@ -1,0 +1,47 @@
+{
+  "id": "24ad7d7a453a655ea3fc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/a-more-consistent-experience-for-google-calendar-guest-list.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "A more consistent experience for the guest list in Google Calendar",
+  "published_at": "2023-10-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3058773112955964305",
+  "aliases": [],
+  "feed_published_at": "2023-10-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/a-more-consistent-experience-for-google-calendar-guest-list.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-13",
+  "content_hash": "88495f18b7e399b64a412c8d9ecff42b054049aeec61785f619507f85dac8194",
+  "word_count": 186,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/a-more-consistent-experience-for-google-calendar-guest-list.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you’ll see more names included in the calendar invite"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/24ad7d7a453a655ea3fc",
+  "classification_input_hash": "481c8a7c2de909551cbbf242b057b5a1718399e7e5aeede9c8e4ebfd444d071b"
+}

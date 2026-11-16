@@ -1,0 +1,47 @@
+{
+  "id": "697680065f85a6f526d8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/control-request-to-join-google-chat-spaces.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Control whether users can request to join a space in Google Chat",
+  "published_at": "2025-12-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3565680166572830426",
+  "aliases": [],
+  "feed_published_at": "2025-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/control-request-to-join-google-chat-spaces.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-02",
+  "content_hash": "8974b1d4dd271e19f574807fea890aeeda220b5cd6a0f12ef74757441c1ddbe6",
+  "word_count": 236,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/control-request-to-join-google-chat-spaces.html",
+  "last_checked_at": "2026-11-16T11:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this new feature, space owners and managers can now further restrict access by disabling the \"request to join\" option."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:22+00:00",
+  "content_updated_at": "2026-11-16T11:09:22+00:00",
+  "path": "articles/google/2025/697680065f85a6f526d8",
+  "classification_input_hash": "c73dc12ca1e2b4f4b04347dcddc5b61b66c70a0efd92151bf972cd88ebb31197"
+}

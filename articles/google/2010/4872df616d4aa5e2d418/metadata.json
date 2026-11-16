@@ -1,0 +1,47 @@
+{
+  "id": "4872df616d4aa5e2d418",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/10/version-30-of-google-apps-connector-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Version 3.0 of the Google Apps Connector for Blackberry Enterprise Server is now available for download",
+  "published_at": "2010-10-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3131586880935307682",
+  "aliases": [],
+  "feed_published_at": "2010-10-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/10/version-30-of-google-apps-connector-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-10-28",
+  "content_hash": "912d3a3cc6e1c618ce255c9bd05bb2340986c24aeb3bde64c1b00429a844e00d",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/10/version-30-of-google-apps-connector-for.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Improvements to some calendar synchronization components to provide enhanced robustness and accuracy."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/4872df616d4aa5e2d418",
+  "classification_input_hash": "b5fc0949a5bd0f2cef12de2db19c33477f317bb256d874ae9e2f01008ed74f76"
+}

@@ -6,6 +6,7 @@
   "first_seen_at": "2026-11-16T07:13:25+00:00",
   "url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/visual",
     "https://seed.bytedance.com/en/research"
   ],
@@ -42,5 +43,8 @@
   "content_updated_at": "2026-11-16T07:13:39+00:00",
   "path": "articles/bytedance/2026/3d7aaab50d1518401308",
   "classification_input_hash": "281103462f244f17ad0038aa1900c326cf2ee6f62c61f191b83a848b6512c21e",
-  "feed_published_at": "2026-11-09"
+  "feed_published_at": "2026-11-09",
+  "aliases": [],
+  "source_identity": "seed:1794186749126",
+  "source_language": "en"
 }

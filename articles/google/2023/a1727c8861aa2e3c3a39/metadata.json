@@ -1,0 +1,47 @@
+{
+  "id": "a1727c8861aa2e3c3a39",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/delete-google-chat-spaces-in-bulk-with-the-space-management-tool.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Use the space management tool to bulk delete Google Chat spaces",
+  "published_at": "2023-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1626238323557486074",
+  "aliases": [],
+  "feed_published_at": "2023-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/delete-google-chat-spaces-in-bulk-with-the-space-management-tool.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-17",
+  "content_hash": "3c31cdf665c9e7a25b864335a77615763c1db77bafa7755b3928627c882c7f44",
+  "word_count": 313,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/delete-google-chat-spaces-in-bulk-with-the-space-management-tool.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can sort spaces based on their member count in descending order or based on the last activity in the space. From there, admins can select multiple spaces and delete them with one click."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/a1727c8861aa2e3c3a39",
+  "classification_input_hash": "62523b19cd82e38549ed31ab9392b970b5d948944eadbff694d283f4089411ae"
+}

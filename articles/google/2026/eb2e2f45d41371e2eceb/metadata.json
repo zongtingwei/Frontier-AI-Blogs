@@ -1,0 +1,64 @@
+{
+  "id": "eb2e2f45d41371e2eceb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-2026-kids-teens",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:32+00:00",
+  "title": "Helping kids and teens learn and grow online on Safer Internet Day",
+  "published_at": "2026-02-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-2026-kids-teens",
+  "description": "We’re sharing our latest updates designed to support families, kids and teens in the digital world.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/bia_ai-literacy-guide_en.pdf",
+    "https://services.google.com/fh/files/misc/creatingforteens.pdf",
+    "https://services.google.com/fh/files/misc/hytw_yt_content_recommendations_teens.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/hytw_yt_content_recommendations_teens.pdf",
+      "label": "limits recommendations of content"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/creatingforteens.pdf",
+      "label": "creator guide"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/bia_ai-literacy-guide_en.pdf",
+      "label": "AI literacy guide"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6746f4f31332d61d84aab412a8d00135f0a8fcbf9cf85023abcaaa6d76979b1e",
+  "word_count": 775,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-2026-kids-teens",
+  "last_checked_at": "2026-11-16T11:06:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "School time can help reduce distractions by scheduling limited phone functionality and silenced notifications during school hours."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:34+00:00",
+  "content_updated_at": "2026-11-16T11:06:34+00:00",
+  "path": "articles/google/2026/eb2e2f45d41371e2eceb",
+  "classification_input_hash": "c7b617609fb54f82afb0887d9549acdc2af3b8f60b755796b39d7a249ad021dc"
+}

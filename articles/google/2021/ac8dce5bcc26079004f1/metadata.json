@@ -1,0 +1,51 @@
+{
+  "id": "ac8dce5bcc26079004f1",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Unbiasing Fermionic Quantum Monte Carlo with a Quantum Computer",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2106.16235",
+  "canonical_url": "https://arxiv.org/pdf/2106.16235",
+  "final_url": "https://arxiv.org/pdf/2106.16235",
+  "aliases": [
+    "https://arxiv.org/pdf/2106.16235"
+  ],
+  "published_at": "2021-07-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/ac8dce5bcc26079004f1",
+  "content_hash": "33e942d2335d99aa178b240e440fbf208e5a83c2e0fb4d1a0e6d47cc5ab1697d",
+  "file_hash": "545e43aac6b013aecb94e628c912b144729003b2259c23cce059bf3968471cf7",
+  "file_path": "files/545e43aac6b013aecb94e628c912b144729003b2259c23cce059bf3968471cf7.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "545e43aac6b013aecb94e628c912b144729003b2259c23cce059bf3968471cf7",
+      "content_hash": "33e942d2335d99aa178b240e440fbf208e5a83c2e0fb4d1a0e6d47cc5ab1697d",
+      "path": "files/545e43aac6b013aecb94e628c912b144729003b2259c23cce059bf3968471cf7.pdf",
+      "archived_at": "2026-11-16T15:34:24+00:00"
+    }
+  ],
+  "word_count": 19364,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:34:24+00:00",
+  "last_checked_at": "2026-11-16T15:34:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/research/2021-year-review-google-quantum-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:34:24+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:34:24+00:00"
+}

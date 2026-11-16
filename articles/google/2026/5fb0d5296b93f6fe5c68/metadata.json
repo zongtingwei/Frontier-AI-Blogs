@@ -1,0 +1,52 @@
+{
+  "id": "5fb0d5296b93f6fe5c68",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini Robotics 2: Safety Evaluations",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf"
+  ],
+  "published_at": "2026-07-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/5fb0d5296b93f6fe5c68",
+  "content_hash": "a37853242f40ffa7ee368abdda9a46c97eb2025a9cb6af5d435644c9dec29ffe",
+  "file_hash": "0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d",
+  "file_path": "files/0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d",
+      "content_hash": "a37853242f40ffa7ee368abdda9a46c97eb2025a9cb6af5d435644c9dec29ffe",
+      "path": "files/0ce23ac5909394696970fcc9fc7777cb20033b5234b7777d3d5b1d38919baf7d.pdf",
+      "archived_at": "2026-11-16T15:32:04+00:00"
+    }
+  ],
+  "word_count": 7244,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:04+00:00",
+  "last_checked_at": "2026-11-16T15:32:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2",
+    "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots"
+  ],
+  "content_updated_at": "2026-11-16T15:32:04+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:04+00:00"
+}

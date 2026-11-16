@@ -1,0 +1,47 @@
+{
+  "id": "886ab8c62eee7c41c1e2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/google-tasks-now-available-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Google Tasks now available in Google Workspace Essentials and Enterprise Essentials",
+  "published_at": "2021-07-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5566400792144317614",
+  "aliases": [],
+  "feed_published_at": "2021-07-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/google-tasks-now-available-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-13",
+  "content_hash": "c257a5f3c5a1daa03c03de7af0cf5dd0a381ea75f2775840f13b9f5c87952445",
+  "word_count": 249,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/google-tasks-now-available-in-google.html",
+  "last_checked_at": "2026-11-16T11:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Tasks helps you keep track of your daily tasks, organize multiple lists, and set important due dates."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:23+00:00",
+  "content_updated_at": "2026-11-16T11:11:23+00:00",
+  "path": "articles/google/2021/886ab8c62eee7c41c1e2",
+  "classification_input_hash": "afbadbefd1fbf82b10409345bddd44ccab8561528e9cd8bc875ed4fd35262ede"
+}

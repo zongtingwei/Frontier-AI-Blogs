@@ -1,0 +1,47 @@
+{
+  "id": "1fe99000fc91e4be3efa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/expanding-access-to-longer-musical-tracks-in-the-Gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Expanding access to longer musical tracks in the Gemini app ",
+  "published_at": "2026-04-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5552722703990330205",
+  "aliases": [],
+  "feed_published_at": "2026-04-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/expanding-access-to-longer-musical-tracks-in-the-Gemini-app.html",
+  "language": "en",
+  "page_published_at": "2026-04-09",
+  "content_hash": "a4ba45bd68df8d4e53e3e8ddbf4692897dd419c9a706480fec108842f65398db",
+  "word_count": 407,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/expanding-access-to-longer-musical-tracks-in-the-Gemini-app.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Lyria 3 Pro better understands musical composition, so users can now prompt for specific elements like intros, verses, choruses, and bridges."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/1fe99000fc91e4be3efa",
+  "classification_input_hash": "401fab16f1db7f0c4442c1e0ed635cd03689510ba08d3fa304bea6b179481933"
+}

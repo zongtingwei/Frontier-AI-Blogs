@@ -1,0 +1,47 @@
+{
+  "id": "b2ced28007aa1308b520",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/05/pdf-viewer-and-performance-improvements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "PDF viewer and performance improvements for the Google Drive app for Android",
+  "published_at": "2015-05-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-465969840952913710",
+  "aliases": [],
+  "feed_published_at": "2015-05-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/05/pdf-viewer-and-performance-improvements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-05-13",
+  "content_hash": "a71545f4e85b4dfbe399a9a29e7fc7a5f0b0f050a792324dcf9d81264d9955b3",
+  "word_count": 85,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/05/pdf-viewer-and-performance-improvements.html",
+  "last_checked_at": "2026-11-16T11:13:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "PDF Viewer enhancement: see completed form data"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:25+00:00",
+  "content_updated_at": "2026-11-16T11:13:25+00:00",
+  "path": "articles/google/2015/b2ced28007aa1308b520",
+  "classification_input_hash": "6fab989532930d6f67162699567dd3c2108f5d545bdd396a40c16ec7d5a2e087"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b6e21c9bde51f85e14f7",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/android-chrome-play/gemini-smarts-android-devices",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:33+00:00",
+  "title": "Gemini 為更多 Android 裝置帶來智慧體驗",
+  "published_at": "2025-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-14",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/android-chrome-play/gemini-smarts-android-devices",
+  "description": "Gemini 應用範圍將從手機延伸至更多不同 Android 裝置，帶來真正智慧且實用的 AI 助理體驗，並隨時為你提供協助。",
+  "author": {
+    "@type": "Person",
+    "name": "Guemmy Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "fab1da6218190c200086a79aec0afc52af4fbfb8a6aab5910523a5384410671c",
+  "word_count": 628,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/android-chrome-play/gemini-smarts-android-devices",
+  "last_checked_at": "2026-11-16T11:19:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini 能協助摘要你所收到的訊息，甚至幫你把訊息內容翻譯成其他語言再傳送回覆。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:42+00:00",
+  "content_updated_at": "2026-11-16T11:19:42+00:00",
+  "path": "articles/google/2025/b6e21c9bde51f85e14f7",
+  "classification_input_hash": "dc595bfdf476a11ce6eb4a408c2cc350e9b238cce1614f8611fb71ef2c617cc3"
+}

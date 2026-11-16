@@ -1,0 +1,47 @@
+{
+  "id": "7d3f56a0ad838518533c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/emoji-reactions-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Express yourself and quickly respond to emails with emojis reactions in Gmail",
+  "published_at": "2025-04-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4991157563973411347",
+  "aliases": [],
+  "feed_published_at": "2025-04-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/emoji-reactions-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-29",
+  "content_hash": "b4ad02a7f73bc9450bf11764c375708a5639c50b59ae9dbee44f47f671b9a294",
+  "word_count": 293,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/emoji-reactions-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:09:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new feature allows users to quickly respond, acknowledge receipt of an email, and express themselves more authentically."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:47+00:00",
+  "content_updated_at": "2026-11-16T11:09:47+00:00",
+  "path": "articles/google/2025/7d3f56a0ad838518533c",
+  "classification_input_hash": "a07a2088d41da84a88e085b742453ddd07842cf5541420c52055a0c79e0da0ef"
+}

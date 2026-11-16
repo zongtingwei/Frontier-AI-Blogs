@@ -1,0 +1,47 @@
+{
+  "id": "47aff4eea5a1de18a4f9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/musiclm-google-ai-test-kitchen",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:37+00:00",
+  "title": "Turn ideas into music with MusicLM",
+  "published_at": "2023-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/musiclm-google-ai-test-kitchen",
+  "description": "Starting today, you can sign up to try MusicLM, a new experimental AI tool that can turn your text descriptions into music.",
+  "author": {
+    "@type": "Person",
+    "name": "Kristin Yim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "daef84344b91ac1898a290e444edfa07d4cb65795b25224505a76333e7183cc1",
+  "word_count": 201,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/musiclm-google-ai-test-kitchen",
+  "last_checked_at": "2026-11-16T11:08:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "MusicLM is an experimental text-to-music model that can generate unique songs based on your ideas or descriptions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:44+00:00",
+  "content_updated_at": "2026-11-16T11:08:44+00:00",
+  "path": "articles/google/2023/47aff4eea5a1de18a4f9",
+  "classification_input_hash": "12672aa6573c6767e0f545942c645ee62cf7d84d20c8daf72a54c9266fa06b37"
+}

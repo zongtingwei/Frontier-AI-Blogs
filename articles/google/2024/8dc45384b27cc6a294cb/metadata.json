@@ -1,0 +1,49 @@
+{
+  "id": "8dc45384b27cc6a294cb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/honeywell-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-10-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:54+00:00",
+  "title": "How Honeywell is using Google AI to prepare for the industrial future",
+  "published_at": "2024-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-10-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/honeywell-ai",
+  "description": "Industrial companies play a crucial role in our daily lives, whether it’s the airplanes we fly, the medical devices we use or the sensors that manage the air conditioning in our offices. But there’s a looming talent shortage and skills gap in the industrial sector, which could soon create massive challenges for businesses and economies worldwide.With an entire generation of workers retiring and — in many cases — no one coming behind them, industrial companies are under tremendous pressure. They are asking how they can maintain the same level of expertise with their current talent, and searching for the best tools to do the work and transition the knowledge between generations. This is essential to keep industrial systems (and the world at large) running every day.Enter Honeywell. The longtime industrial partner and technology leader for the industrial sector is collaborating with Google Cloud to further help solve the skills and labor shortages. With Vertex AI, Honeywell is helping industrial assets work harder, people work smarter and processes run more efficiently. As Suresh Venkatarayalu, Honeywell’s CTO and President of Honeywell Connected Enterprise, puts it, “We’re moving from automation to autonomy. Our goal is to equip companies with AI agents that assist workers in real time — on factory floors and in the field. With AI running both in the cloud and at the edge, we’re making sure that systems work smarter and more efficiently.”Industrial AI agents that act like workplace ‘coaches’For years, Honeywell has been collecting industrial data through Honeywell Forge, a digital platform that draws on designs, manuals, and real-world performance of Honeywell’s global install base (such as how products have behaved in different environments, where issues have occurred, and how to resolve them). Now, Honeywell is using Vertex AI and Google’s large language models (LLMs) to build AI agents, like workplace “coaches,” that make this trove of data more accessible and easier to understand.These AI-powered tools will also help automate tasks for engineers, warehouse workers, and technicians for Honeywell and its customers. For example, AI agents can troubleshoot equipment, suggest design improvements, and offer preventative maintenance insights, such as, “How did this unit perform last night?” or “Why is my system making this sound?”Edge AI tools to help devices monitor and process dataHoneywell’s devices are used worldwide in a range of settings — from data centers to hospitals to refineries to warehouses. Internet access can often be challenging, especially in remote locations. To solve this, Honeywell is exploring how to use Gemini Nano to provide AI services at the edge of the network — right on devices like scanners, sensors and controllers — so they can operate autonomously, even when they aren’t connected to the internet.Gemini&#x27;s multimodal capabilities enable understanding of text, code, images, videos and audio, allowing Honeywell devices to process various data types, from scanning to voice-based guided workflow.With Google AI-powered agents, Honeywell is helping bridge the skills gap and ensure the future of the industrial sector. The first solutions built with Google Cloud AI will be available to Honeywell’s customers in 2025. You can find out more information and see future updates on our website.",
+  "author": {
+    "@type": "Person",
+    "name": "Carrie Tharp"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e50bd8d54abd0e742b20f6963afff868bd76a39a8af1b6093706ff4251ac4e43",
+  "word_count": 603,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/honeywell-ai",
+  "last_checked_at": "2026-11-16T11:20:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Honeywell is using Vertex AI and Google’s large language models (LLMs) to build AI agents",
+    "productivity": "AI agents can troubleshoot equipment, suggest design improvements, and offer preventative maintenance insights"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:05+00:00",
+  "content_updated_at": "2026-11-16T11:20:05+00:00",
+  "path": "articles/google/2024/8dc45384b27cc6a294cb",
+  "classification_input_hash": "d6800c2928ffc47248127a47586fe8f74965ad242ed1d2f60993908769db37cb"
+}

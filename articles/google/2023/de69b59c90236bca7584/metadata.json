@@ -1,0 +1,47 @@
+{
+  "id": "de69b59c90236bca7584",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-google-workspace",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:45+00:00",
+  "title": "AI 和 Google Workspace 的新世代",
+  "published_at": "2023-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-google-workspace",
+  "description": "Google Workspace 將整合生成式 AI，協助使用者更輕鬆地撰寫電子郵件、文件、簡報等，提升工作效率。",
+  "author": {
+    "@type": "Person",
+    "name": "Johanna Voolich"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "a8b3a62b4b18c8820a46f8cbd59b2d3c3452453269d97efc23490bb9b7bd966d",
+  "word_count": 903,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-google-workspace",
+  "last_checked_at": "2026-11-16T11:19:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "撰寫草稿、回覆、摘要 Gmail 郵件並設定郵件優先順序"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:54+00:00",
+  "content_updated_at": "2026-11-16T11:19:54+00:00",
+  "path": "articles/google/2023/de69b59c90236bca7584",
+  "classification_input_hash": "24c1fda1784a165799505e72c545f0f964411d43061d5f5f709dffaf3bfc0623"
+}

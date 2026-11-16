@@ -1,0 +1,43 @@
+{
+  "id": "140d3a85e3a2b68ffacd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-resident-filmmaker",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-09-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:22+00:00",
+  "title": "We’re introducing Flow Sessions and our first filmmaker in residence.",
+  "published_at": "2025-09-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-09-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-resident-filmmaker",
+  "description": "As our new resident filmmaker, Henry Daubrez will help us shape the future of Flow, our AI filmmaking tool.",
+  "author": {
+    "@type": "Person",
+    "name": "Brianna Doyle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a20bf4032415293aa173e0b14e979eba2fc381a2ef77cf987f184d611fbdfae6",
+  "word_count": 224,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-resident-filmmaker",
+  "last_checked_at": "2026-11-16T11:19:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:33+00:00",
+  "content_updated_at": "2026-11-16T11:19:33+00:00",
+  "path": "articles/google/2025/140d3a85e3a2b68ffacd",
+  "classification_input_hash": "a179da405a7556553f2de0dacb643b615ba176431c235f3bda6c99eb20427165"
+}

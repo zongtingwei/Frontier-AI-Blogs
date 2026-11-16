@@ -1,0 +1,47 @@
+{
+  "id": "6b9cb3872fc390343ccf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-for-november",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:14+00:00",
+  "title": "Cloud covered: What was new in Google Cloud for November",
+  "published_at": "2018-12-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-for-november",
+  "description": "Cloud covered: What was new in Google Cloud for November",
+  "author": {
+    "@type": "Person",
+    "name": "The Google Cloud Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "46f417894e09d562afde5efe21e56a01fda6db3c59061c50084d9536de4f921e",
+  "word_count": 678,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-for-november",
+  "last_checked_at": "2026-11-16T11:20:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Type in doc.new, docs.new or document.new into your web browser and it’ll bring up a new Google Doc."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:24+00:00",
+  "content_updated_at": "2026-11-16T11:20:24+00:00",
+  "path": "articles/google/2018/6b9cb3872fc390343ccf",
+  "classification_input_hash": "860e95c91d5ceddee6e55879f2fb186ce8fdfbb2bdca7a8b449ea0c3de7e79e1"
+}

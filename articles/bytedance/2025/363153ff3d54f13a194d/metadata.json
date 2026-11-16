@@ -1,0 +1,48 @@
+{
+  "id": "363153ff3d54f13a194d",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/iclr-2025-workshop-征稿-推动基础模型的开源-开放-可复现",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=72&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "ICLR 2025 Workshop 征稿：推动基础模型的开源、开放、可复现",
+  "published_at": "2025-01-06",
+  "source_language": "zh",
+  "source_identity": "seed:1763523912357",
+  "aliases": [],
+  "feed_published_at": "2025-01-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/iclr-2025-workshop-%E5%BE%81%E7%A8%BF-%E6%8E%A8%E5%8A%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BC%80%E6%BA%90-%E5%BC%80%E6%94%BE-%E5%8F%AF%E5%A4%8D%E7%8E%B0",
+  "description": "ICLR 2025 Workshop 征稿：推动基础模型的开源、开放、可复现",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "59bc2bf54d25dd6e40509a12dc27ba5ebf852762159533f9ce1e68fa2d9d4695",
+  "word_count": 558,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/iclr-2025-workshop-%E5%BE%81%E7%A8%BF-%E6%8E%A8%E5%8A%A8%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%BC%80%E6%BA%90-%E5%BC%80%E6%94%BE-%E5%8F%AF%E5%A4%8D%E7%8E%B0",
+  "last_checked_at": "2026-11-16T11:19:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "预训练策略，包括数据扩展、模型架构、多模态和多任务预训练。学习算法，如元学习、模型融合、模型合并"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:45+00:00",
+  "content_updated_at": "2026-11-16T11:19:45+00:00",
+  "path": "articles/bytedance/2025/363153ff3d54f13a194d",
+  "classification_input_hash": "41552e2ac2740d578f8a030db3927cb0b91d9bed09782cdbf3e754d04428259d"
+}

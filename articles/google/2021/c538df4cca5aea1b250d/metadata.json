@@ -1,0 +1,47 @@
+{
+  "id": "c538df4cca5aea1b250d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/11/copy-select-pages-in-new-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Copy a single page or subset of pages in new Google Sites",
+  "published_at": "2021-11-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4678116822807489414",
+  "aliases": [],
+  "feed_published_at": "2021-11-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/11/copy-select-pages-in-new-google-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-11-10",
+  "content_hash": "accd9b60ffca2ae87feebed2ebf810ab107698506d0305466df60c000f6d9f02",
+  "word_count": 256,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/11/copy-select-pages-in-new-google-sites.html",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature gives site editors more control, allowing users to reuse part of a site or easily break up a large site into smaller sites."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2021/c538df4cca5aea1b250d",
+  "classification_input_hash": "90e1e35a6ae973730d7145a5cf5e755dd6d79a39773b4eb185ec120b915656f7"
+}

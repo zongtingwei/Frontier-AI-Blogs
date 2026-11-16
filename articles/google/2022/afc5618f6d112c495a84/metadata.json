@@ -1,0 +1,47 @@
+{
+  "id": "afc5618f6d112c495a84",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/google-for-education-transformation-reports-nov-2022-window.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": " Google for Education transformation reports window open for customers worldwide",
+  "published_at": "2022-11-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1269157484739666906",
+  "aliases": [],
+  "feed_published_at": "2022-11-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/google-for-education-transformation-reports-nov-2022-window.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-11-02",
+  "content_hash": "7d44cf8a2f67f8d6368d73c322210001664e29eade5ba683c3a8ff3d14b2023b",
+  "word_count": 360,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/google-for-education-transformation-reports-nov-2022-window.html",
+  "last_checked_at": "2026-11-16T11:10:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Semester-based reports track usage trends over time and make it easy to understand how your organization is using Google Workspace for Education, Chromebooks, and progressing through educator certification programs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:49+00:00",
+  "content_updated_at": "2026-11-16T11:10:49+00:00",
+  "path": "articles/google/2022/afc5618f6d112c495a84",
+  "classification_input_hash": "b1d35e069fe3bf66b39f20bf94bcf4846d24bd3090f66f945d50b8d2a15d6c76"
+}

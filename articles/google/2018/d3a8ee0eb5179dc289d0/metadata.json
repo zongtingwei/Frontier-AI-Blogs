@@ -1,0 +1,49 @@
+{
+  "id": "d3a8ee0eb5179dc289d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/ai-takes-root-helping-farmers-identity-diseased-plants",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:38+00:00",
+  "title": "AI takes root, helping farmers identify diseased plants",
+  "published_at": "2018-06-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/ai-takes-root-helping-farmers-identity-diseased-plants",
+  "description": "PlantVillage created an app called Nuru, Swahili for “light,” to assist farmers to grow better cassava, a crop in Africa that provides food for over half a billion people daily.",
+  "author": {
+    "@type": "Person",
+    "name": "Fred Alcober"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7148e906c095ccf46510fc5ea778b0d923852df45db82013778a4a62cc44838b",
+  "word_count": 396,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/ai-takes-root-helping-farmers-identity-diseased-plants",
+  "last_checked_at": "2026-11-16T11:05:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Farmers can wave their phone in front of a cassava leaf and if a plant had a disease, the app could identify it and give options on the best ways to manage it.",
+    "life-sciences": "They annotated thousands of cassava plant images, identifying and classifying diseases to train a machine learning model using TensorFlow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:45+00:00",
+  "content_updated_at": "2026-11-16T11:05:45+00:00",
+  "path": "articles/google/2018/d3a8ee0eb5179dc289d0",
+  "classification_input_hash": "270dbce999e4526615e82a57f7ea465cd6389839fcec896e2888c16e9ade3cc4"
+}

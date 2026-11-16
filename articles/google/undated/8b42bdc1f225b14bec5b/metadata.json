@@ -1,0 +1,50 @@
+{
+  "id": "8b42bdc1f225b14bec5b",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "html",
+  "title": "DiffusionGemma Model Card",
+  "description": null,
+  "url": "https://ai.google.dev/gemma/docs/diffusiongemma/model_card",
+  "canonical_url": "https://ai.google.dev/gemma/docs/diffusiongemma/model_card",
+  "final_url": "https://ai.google.dev/gemma/docs/diffusiongemma/model_card",
+  "aliases": [
+    "https://ai.google.dev/gemma/docs/diffusiongemma/model_card"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 10 June 2026",
+  "date_source": null,
+  "path": "articles/google/undated/8b42bdc1f225b14bec5b",
+  "content_hash": "2a3bc199d689ad054cf30fdbdd1c60b339c3bfda5c058064b8fe79902a612c52",
+  "file_hash": "0e542d77292d2c7c59bb45c63c86435ea4d1fe910af72f0075584d867a64c59b",
+  "file_path": "files/0e542d77292d2c7c59bb45c63c86435ea4d1fe910af72f0075584d867a64c59b.html",
+  "pages": null,
+  "extraction_quality": {
+    "pages": null
+  },
+  "revisions": [
+    {
+      "file_hash": "0e542d77292d2c7c59bb45c63c86435ea4d1fe910af72f0075584d867a64c59b",
+      "content_hash": "2a3bc199d689ad054cf30fdbdd1c60b339c3bfda5c058064b8fe79902a612c52",
+      "path": "files/0e542d77292d2c7c59bb45c63c86435ea4d1fe910af72f0075584d867a64c59b.html",
+      "archived_at": "2026-11-16T15:20:48+00:00"
+    }
+  ],
+  "word_count": 2548,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:48+00:00",
+  "last_checked_at": "2026-11-16T15:20:48+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:48+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:48+00:00"
+}

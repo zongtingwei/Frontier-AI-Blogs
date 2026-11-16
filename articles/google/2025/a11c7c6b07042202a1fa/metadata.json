@@ -1,0 +1,47 @@
+{
+  "id": "a11c7c6b07042202a1fa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/reference-google-calendar-using-gemini-in-gmail-on-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Ask Gemini in Gmail on mobile to perform Google Calendar related actions",
+  "published_at": "2025-05-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4062942864939955919",
+  "aliases": [],
+  "feed_published_at": "2025-05-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/reference-google-calendar-using-gemini-in-gmail-on-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-19",
+  "content_hash": "1bc351e5e6d813c01ce553eeec0ad544f4b9772f38a9ac11e4d0b43eb089a75e",
+  "word_count": 326,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/reference-google-calendar-using-gemini-in-gmail-on-mobile.html",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ask Gemini to create, delete or edit an event on your calendar. Tapping the pencil icon on the created event lets you easily update the event information."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/a11c7c6b07042202a1fa",
+  "classification_input_hash": "9e970eeebe2cad8f31a1220a3cbb5d8df4fd038e86344da5f54c2661748b6659"
+}

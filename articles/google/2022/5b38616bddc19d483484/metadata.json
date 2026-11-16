@@ -1,0 +1,47 @@
+{
+  "id": "5b38616bddc19d483484",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/07/working-location-enabled-by-default-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Working Location enabled by default",
+  "published_at": "2022-07-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3913830691581241977",
+  "aliases": [],
+  "feed_published_at": "2022-07-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/07/working-location-enabled-by-default-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-07-26",
+  "content_hash": "28623f0d408488e4de2d4df6e16cb13cfe18f83cf2e1e43dc75e42ae091e3a6a",
+  "word_count": 257,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/07/working-location-enabled-by-default-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you will be able to set your working location without having to first enable this feature"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/5b38616bddc19d483484",
+  "classification_input_hash": "6f5736b079305803ca2ff6dfc70150bc96e29033470df096db44a774e9f309d5"
+}

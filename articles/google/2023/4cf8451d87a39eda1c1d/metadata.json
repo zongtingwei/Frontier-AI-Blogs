@@ -1,0 +1,54 @@
+{
+  "id": "4cf8451d87a39eda1c1d",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AlphaCode 2 Technical Report",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf",
+  "aliases": [
+    "https://deepmind.google/AlphaCode2_Tech_Report.pdf",
+    "https://storage.googleapis.com/deepmind-media/AlphaCode2/AlphaCode2_Tech_Report.pdf"
+  ],
+  "published_at": "2023-12-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/4cf8451d87a39eda1c1d",
+  "content_hash": "9b6627712749cbc217510acea677ac8a6c55f8b0f8dc7484966cf34779cdc0c7",
+  "file_hash": "9685851543135291fb712aaa0023b9c03260518a453e0878c2f77ccabe4e2a9a",
+  "file_path": "files/9685851543135291fb712aaa0023b9c03260518a453e0878c2f77ccabe4e2a9a.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9685851543135291fb712aaa0023b9c03260518a453e0878c2f77ccabe4e2a9a",
+      "content_hash": "9b6627712749cbc217510acea677ac8a6c55f8b0f8dc7484966cf34779cdc0c7",
+      "path": "files/9685851543135291fb712aaa0023b9c03260518a453e0878c2f77ccabe4e2a9a.pdf",
+      "archived_at": "2026-11-16T15:22:19+00:00"
+    }
+  ],
+  "word_count": 2208,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:22:19+00:00",
+  "last_checked_at": "2026-11-16T15:33:17+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/ai/gemini-collection",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-gemini",
+    "https://deepmind.google/blog/2023-a-year-of-groundbreaking-advances-in-ai-and-computing"
+  ],
+  "content_updated_at": "2026-11-16T15:22:19+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:22:19+00:00"
+}

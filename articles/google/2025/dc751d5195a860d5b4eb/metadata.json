@@ -1,0 +1,49 @@
+{
+  "id": "dc751d5195a860d5b4eb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-ai-retailers-nrf-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:49+00:00",
+  "title": "New tools to help retailers build gen AI search and agents",
+  "published_at": "2025-01-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-ai-retailers-nrf-2025",
+  "description": "Learn how retailers are benefiting from Cloud's gen AI agents, AI-powered search and other AI technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Carrie Tharp"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ab8508a26806f0099051af8b813d331be9ba111b82b1224ac385476ede67b562",
+  "word_count": 1053,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-ai-retailers-nrf-2025",
+  "last_checked_at": "2026-11-16T11:19:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Vertex AI Search for commerce, which now uses advanced language models to improve product discovery",
+    "productivity": "automating tasks like product tagging and categorization. This not only saves them hundreds of thousands of dollars annually"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:00+00:00",
+  "content_updated_at": "2026-11-16T11:19:00+00:00",
+  "path": "articles/google/2025/dc751d5195a860d5b4eb",
+  "classification_input_hash": "0f379e8a6f58372ec4cc0471d7bd36af72ba1dc34afda25b42bde92914aaf9ce"
+}

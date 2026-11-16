@@ -1,0 +1,51 @@
+{
+  "id": "6ffacd1de440ff9af1ae",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf"
+  ],
+  "published_at": "2022-04-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/6ffacd1de440ff9af1ae",
+  "content_hash": "a4a9248206500a9274e0d24e63fa02bf854615d14ef08f860c8986eb98c4cc69",
+  "file_hash": "1ab9af1df6d6c74c0ed712bb4ebdb2edd13bd3e76590ce0cd944cbb1d43593e2",
+  "file_path": "files/1ab9af1df6d6c74c0ed712bb4ebdb2edd13bd3e76590ce0cd944cbb1d43593e2.pdf",
+  "pages": 66,
+  "extraction_quality": {
+    "pages": 66,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1ab9af1df6d6c74c0ed712bb4ebdb2edd13bd3e76590ce0cd944cbb1d43593e2",
+      "content_hash": "a4a9248206500a9274e0d24e63fa02bf854615d14ef08f860c8986eb98c4cc69",
+      "path": "files/1ab9af1df6d6c74c0ed712bb4ebdb2edd13bd3e76590ce0cd944cbb1d43593e2.pdf",
+      "archived_at": "2026-11-16T15:29:42+00:00"
+    }
+  ],
+  "word_count": 34144,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:42+00:00",
+  "last_checked_at": "2026-11-16T15:29:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/tackling-multiple-tasks-with-a-single-visual-language-model"
+  ],
+  "content_updated_at": "2026-11-16T15:29:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:42+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "63008c7ee480e7145b3e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-10-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "title": "What to expect at this year’s local DevFest conferences",
+  "published_at": "2023-10-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-10-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest-2023",
+  "description": "Beginning on October  2, sign up for an event near you to dive into Google's latest products, hands-on demos and workshops.",
+  "author": {
+    "@type": "Person",
+    "name": "Uttam Tripathi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9165761899dd7a41d28f0d1b428324c8e8f4e738fe13ba883d95dea25e69ddff",
+  "word_count": 184,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest-2023",
+  "last_checked_at": "2026-11-16T11:10:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:35+00:00",
+  "content_updated_at": "2026-11-16T11:10:35+00:00",
+  "path": "articles/google/2023/63008c7ee480e7145b3e",
+  "classification_input_hash": "45e802768c7f773e0cc3670a8f889f8f718f8ac472d6f4d2b4c61116311b3612"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "7aa1e03fc11417306f41",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/quantum-hardware-verifiable-advantage",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:20+00:00",
+  "title": "Our quantum hardware: the engine for verifiable quantum advantage",
+  "published_at": "2025-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/quantum-hardware-verifiable-advantage",
+  "description": "Michel Devorat and Yu Chen provide an overview of the quantum hardware that made the Quantum Echoes breakthrough possible.",
+  "author": {
+    "@type": "Person",
+    "name": "Yu Chen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b1a115401ee8f76be933ec699875a5b0049efb83e5baca459ee776d700c51396",
+  "word_count": 681,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/quantum-hardware-verifiable-advantage",
+  "last_checked_at": "2026-11-16T11:05:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:27+00:00",
+  "content_updated_at": "2026-11-16T11:05:27+00:00",
+  "path": "articles/google/2025/7aa1e03fc11417306f41",
+  "classification_input_hash": "bb91fc48c2941714775dce97d86bbbb67c74ab781bcb02c68395764cf1132ed0"
+}

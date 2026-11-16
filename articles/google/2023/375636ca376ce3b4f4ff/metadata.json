@@ -1,0 +1,76 @@
+{
+  "id": "375636ca376ce3b4f4ff",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/an-early-warning-system-for-novel-ai-risks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:34+00:00",
+  "title": "An early warning system for novel AI risks",
+  "published_at": "2023-05-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/an-early-warning-system-for-novel-ai-risks",
+  "description": "AI researchers already use a range of evaluation benchmarks to identify unwanted behaviours in AI systems, such as AI systems making misleading statements, biased decisions, or repeating copyrighted …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Toby Shevlane"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2206.04737",
+    "https://arxiv.org/abs/2302.08500",
+    "https://arxiv.org/abs/2305.15324",
+    "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2305.15324",
+      "label": "latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.08500",
+      "label": "model auditors"
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.04737",
+      "label": "additional evaluations"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "label": "work"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ddab7cd70e897ceb79b2898c46722f201ec1dd57875b65b5cd60b49c457c195e",
+  "word_count": 1017,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/an-early-warning-system-for-novel-ai-risks",
+  "last_checked_at": "2026-11-16T11:03:41+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "New research proposes a framework for evaluating general-purpose models against novel threats"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:41+00:00",
+  "content_updated_at": "2026-11-16T11:03:41+00:00",
+  "path": "articles/google/2023/375636ca376ce3b4f4ff",
+  "classification_input_hash": "d23065c304cb6754bc290e8562c388eea865a1fc14f94cc10b7f4b846a464446"
+}

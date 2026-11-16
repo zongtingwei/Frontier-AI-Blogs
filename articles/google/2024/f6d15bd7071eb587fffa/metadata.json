@@ -1,0 +1,49 @@
+{
+  "id": "f6d15bd7071eb587fffa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/gemini-app-extensions-calendar-keep-tasks-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Expanding Google Workspace extensions available in open beta for the Gemini app",
+  "published_at": "2024-10-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8364353521741339476",
+  "aliases": [],
+  "feed_published_at": "2024-10-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/gemini-app-extensions-calendar-keep-tasks-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-21",
+  "content_hash": "3274138736d60ada751daa5db303b28f37af52da35cde532945d388aad31418d",
+  "word_count": 563,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/gemini-app-extensions-calendar-keep-tasks-beta.html",
+  "last_checked_at": "2026-11-16T11:10:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "If your prompt includes multiple actions that require separate apps or services, but one or more of the required services are not enabled, neither of the actions will be completed.",
+    "productivity": "Create an event in Google Calendar based on specific details or based on your conversation with the Gemini app"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:03+00:00",
+  "content_updated_at": "2026-11-16T11:10:03+00:00",
+  "path": "articles/google/2024/f6d15bd7071eb587fffa",
+  "classification_input_hash": "9e758a77c8b626327c59b443a38e8e38cee9a067e03b85dea6385440a62a0eaa"
+}

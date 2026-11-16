@@ -1,0 +1,47 @@
+{
+  "id": "a8f17e60f19edcdf2c96",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/12/easier-to-schedule-events-event.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Easier to schedule events: Event time zones now in Google Calendar",
+  "published_at": "2010-12-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4982574642250364699",
+  "aliases": [],
+  "feed_published_at": "2010-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/12/easier-to-schedule-events-event.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-12-08",
+  "content_hash": "0584864f11eb8671b90f157f2d7da02dfc642ec792ee26652cedf26f44d11e1a",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/12/easier-to-schedule-events-event.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now specify the time zone for a given event."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/a8f17e60f19edcdf2c96",
+  "classification_input_hash": "7da9cb97bb5f9912fede4916f00194fda51f8ee124d66e7efdb8f390ad900939"
+}

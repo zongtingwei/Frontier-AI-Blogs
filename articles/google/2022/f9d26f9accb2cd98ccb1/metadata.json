@@ -1,0 +1,49 @@
+{
+  "id": "f9d26f9accb2cd98ccb1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/ways-ai-is-scaling-helpful",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:42+00:00",
+  "title": "3 ways AI is scaling helpful technologies worldwide",
+  "published_at": "2022-11-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/ways-ai-is-scaling-helpful",
+  "description": "Decades of research have led to today’s rapid progress in AI. Today, we’re announcing three new ways people are poised to benefit.",
+  "author": {
+    "@type": "Person",
+    "name": "Jeff Dean"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e95dd1bd58efeab48dccf094f9078b4b69154fef4e965ea855f57cc7e31cd204",
+  "word_count": 1625,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/ways-ai-is-scaling-helpful",
+  "last_checked_at": "2026-11-16T11:06:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We recently shared important breakthroughs, applying our diffusion model to video sequences and generating long coherent videos for a sequence of text prompts.",
+    "life-sciences": "We also plan to continue to partner with caregivers and public health agencies to expand access to diabetic retinopathy screening through our Automated Retinal Disease Assessment tool (ARDA)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:49+00:00",
+  "content_updated_at": "2026-11-16T11:06:49+00:00",
+  "path": "articles/google/2022/f9d26f9accb2cd98ccb1",
+  "classification_input_hash": "5d8a676cf5916579397b6ad2f06597736a273ca3622baccfef71a3e7f7935a8e"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "917635ceb3af31abadf9",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Advancing Multimodal Medical Capabilities of Gemini",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2405.03162",
+  "canonical_url": "https://arxiv.org/pdf/2405.03162",
+  "final_url": "https://arxiv.org/pdf/2405.03162",
+  "aliases": [
+    "https://arxiv.org/pdf/2405.03162"
+  ],
+  "published_at": "2024-05-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/917635ceb3af31abadf9",
+  "content_hash": "f74973ecd00e8a729c2a95f6b02ab3c419e50aa935b3785af117060b16e548f3",
+  "file_hash": "2f8d13b2cdcc68ecc3e01bd3bac480d00e470473f2e99257774d3f6f15176779",
+  "file_path": "files/2f8d13b2cdcc68ecc3e01bd3bac480d00e470473f2e99257774d3f6f15176779.pdf",
+  "pages": 62,
+  "extraction_quality": {
+    "pages": 62,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2f8d13b2cdcc68ecc3e01bd3bac480d00e470473f2e99257774d3f6f15176779",
+      "content_hash": "f74973ecd00e8a729c2a95f6b02ab3c419e50aa935b3785af117060b16e548f3",
+      "path": "files/2f8d13b2cdcc68ecc3e01bd3bac480d00e470473f2e99257774d3f6f15176779.pdf",
+      "archived_at": "2026-11-16T15:33:03+00:00"
+    }
+  ],
+  "word_count": 28795,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:03+00:00",
+  "last_checked_at": "2026-11-16T15:33:03+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/google-responsible-ai-commitment-update"
+  ],
+  "content_updated_at": "2026-11-16T15:33:03+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:03+00:00"
+}

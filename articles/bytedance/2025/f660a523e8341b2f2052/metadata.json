@@ -1,0 +1,47 @@
+{
+  "id": "f660a523e8341b2f2052",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:30:20+00:00",
+  "url": "https://seed.bytedance.com/en/blog/call-for-papers-for-iclr-2025-workshop-promoting-open-source-sharing-and-reproducibility-of-foundation-models",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true"
+  ],
+  "title": "Call for Papers for ICLR 2025 Workshop: Promoting Open-source, Sharing, and Reproducibility of Foundation Models",
+  "published_at": "2025-01-06",
+  "source_language": "en",
+  "source_identity": "seed:1763374582371",
+  "aliases": [],
+  "feed_published_at": "2025-01-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:30:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/call-for-papers-for-iclr-2025-workshop-promoting-open-source-sharing-and-reproducibility-of-foundation-models",
+  "description": "Call for Papers for ICLR 2025 Workshop: Promoting Open-source, Sharing, and Reproducibility of Foundation Models",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-06",
+  "content_hash": "c842d9e6bedd742026fa444b01a1525e8717d93da0aed6e590a57a7b664d254a",
+  "word_count": 881,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/call-for-papers-for-iclr-2025-workshop-promoting-open-source-sharing-and-reproducibility-of-foundation-models",
+  "last_checked_at": "2026-11-16T11:30:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Open Training Protocols: Training dynamics research on phenomena such as scaling laws, interpretability, complexity analysis, and emergent capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:30:45+00:00",
+  "content_updated_at": "2026-11-16T11:30:45+00:00",
+  "path": "articles/bytedance/2025/f660a523e8341b2f2052",
+  "classification_input_hash": "e7d6a53dee7d86f75b856b6f281ca974c48f2dd40a4893dbad4cd1cf5b29ae3e"
+}

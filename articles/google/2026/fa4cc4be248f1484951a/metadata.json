@@ -1,0 +1,47 @@
+{
+  "id": "fa4cc4be248f1484951a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/improvements-to-local-controls-Windows-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Improvements to local administrative access controls on Windows devices",
+  "published_at": "2026-02-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3159247105287432487",
+  "aliases": [],
+  "feed_published_at": "2026-02-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:31+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/improvements-to-local-controls-Windows-devices.html",
+  "language": "en",
+  "page_published_at": "2026-02-17",
+  "content_hash": "0ad086e951136a0bf25ed2a0a987f9af51b12bca2958fd7e7516db6e38148342",
+  "word_count": 173,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/improvements-to-local-controls-Windows-devices.html",
+  "last_checked_at": "2026-11-16T11:06:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update simplifies settings and provides greater flexibility for organizations that need to preserve local admin access while managing specific users via Google Workspace."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:31+00:00",
+  "content_updated_at": "2026-11-16T11:06:31+00:00",
+  "path": "articles/google/2026/fa4cc4be248f1484951a",
+  "classification_input_hash": "c334005ec990ebdcf09a03169af823940045450cbcc745270796961eb1242f34"
+}

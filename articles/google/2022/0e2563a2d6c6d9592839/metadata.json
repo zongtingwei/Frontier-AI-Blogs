@@ -1,0 +1,84 @@
+{
+  "id": "0e2563a2d6c6d9592839",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/predicting-the-past-with-ithaca",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:35+00:00",
+  "title": "Predicting the past with Ithaca",
+  "published_at": "2022-03-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/predicting-the-past-with-ithaca",
+  "description": "The birth of human writing marked the dawn of History and is crucial to our understanding of past civilisations and the world we live in today. For example, more than 2,500 years ago, the Greeks bega…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yannis Assael"
+    },
+    {
+      "@type": "Person",
+      "name": "Thea Sommerschield"
+    },
+    {
+      "@type": "Person",
+      "name": "Brendan Shillingford"
+    },
+    {
+      "@type": "Person",
+      "name": "Nando de Freitas"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/ithaca",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/restoring-and-attributing-ancient-texts-using-deep-neural-networks/Ancient_Texts_(Greek).pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/ithaca",
+      "label": "open sourced"
+    },
+    {
+      "url": "https://github.com/deepmind/ithaca",
+      "label": "open source"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/restoring-and-attributing-ancient-texts-using-deep-neural-networks/Ancient_Texts_(Greek).pdf",
+      "label": "Greek language translation"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f30ea63173e599dbf4c933df0ec7f96b950700cda387552560d5c106e3bd0441",
+  "word_count": 1388,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/predicting-the-past-with-ithaca",
+  "last_checked_at": "2026-11-16T11:04:42+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The sparse self-attention mechanism at the model’s core evaluates these two inputs in parallel, allowing Ithaca to evaluate inscriptions as needed.",
+    "productivity": "when using Ithaca, their performance increases to 72%, surpassing the model’s individual performance and showing the potential for human-machine cooperation to advance historical interpretation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:42+00:00",
+  "content_updated_at": "2026-11-16T11:04:42+00:00",
+  "path": "articles/google/2022/0e2563a2d6c6d9592839",
+  "classification_input_hash": "4fa05ab067299fdf961ee0b7d32210da3d7e474842d8023c97da79d511907dbc"
+}

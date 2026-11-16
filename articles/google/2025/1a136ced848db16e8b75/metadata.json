@@ -1,0 +1,49 @@
+{
+  "id": "1a136ced848db16e8b75",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:56+00:00",
+  "title": "Join the 5-day AI Agents Intensive course with Google and Kaggle.",
+  "published_at": "2025-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive",
+  "description": "Earlier this year, we launched the second iteration of our GenAI Intensive course, which attracted over 280,000 learners. Now, we're taking things to the next level with…",
+  "author": {
+    "@type": "Person",
+    "name": "Anant Nawalgaria"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d592d077d8c69553bb058e97744585a935105897d9a45a0a01d16e54333fc6d4",
+  "word_count": 173,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive",
+  "last_checked_at": "2026-11-16T11:09:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The curriculum covers agent architectures, tools, memory and evaluation, moving from prototype to production.",
+    "productivity": "Apply your new skills in a capstone project for a chance to win prizes and be featured on Google’s and Kaggle’s social channels."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:04+00:00",
+  "content_updated_at": "2026-11-16T11:09:04+00:00",
+  "path": "articles/google/2025/1a136ced848db16e8b75",
+  "classification_input_hash": "d72ee1872d8a3463f95b2b1dfcb1d3b9002051882229fbecb7685a73087c649e"
+}

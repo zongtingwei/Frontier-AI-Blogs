@@ -1,0 +1,80 @@
+{
+  "id": "23b7db5612d90fac44a9",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/chinese-clip",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:chinese-clip",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/chinese-clip"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:48+00:00",
+  "title": "Chinese CLIP: Contrastive Vision-Language Pretraining in Chinese",
+  "published_at": "2022-12-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-12-24",
+  "canonical_url": "https://qwenlm.github.io/blog/chinese-clip",
+  "description": "CLIP1 is a phenomenal playmaker in vision and multimodal representation learning. It plays not only as a foundation model but also a bridge between vision and language. It has triggered a series of research in different fields, especially text-to-image generation. However, we find that there is a necessity for a language-specific CLIP for applications, especially cross-modal retrieval, and there is no opensourced Chinese CLIP with good performance. We therefore launched this project to promote the Chinese multimodal representation learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2211.01335",
+    "https://github.com/OFA-Sys/Chinese-CLIP",
+    "https://github.com/ymcui/Chinese-BERT-wwm",
+    "https://huggingface.co/spaces/OFA-Sys/chinese-clip-zero-shot-image-classification"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2211.01335",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/OFA-Sys/Chinese-CLIP",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://huggingface.co/spaces/OFA-Sys/chinese-clip-zero-shot-image-classification",
+      "label": "Demo"
+    },
+    {
+      "url": "https://github.com/ymcui/Chinese-BERT-wwm",
+      "label": "CLIP"
+    },
+    {
+      "url": "https://github.com/ymcui/Chinese-BERT-wwm",
+      "label": "RoBERTA-wwm-Chinese"
+    },
+    {
+      "url": "https://github.com/OFA-Sys/Chinese-CLIP",
+      "label": "GitHub repo"
+    }
+  ],
+  "language": "en",
+  "content_hash": "9589eee7b6f804c4e2c0a7d862a462a28d6f54d036ca32b62b2d6c9892c9074e",
+  "word_count": 869,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/chinese-clip",
+  "last_checked_at": "2026-11-16T11:13:55+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-692b\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we propose a two-stage pretraining method that shows better performance than training from scratch. We believe this is a more cost-effective way to transfer CLIP to another language."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:55+00:00",
+  "content_updated_at": "2026-11-16T11:13:55+00:00",
+  "path": "articles/qwen/2022/23b7db5612d90fac44a9",
+  "classification_input_hash": "812c8d723128dc6df733a7b44e87aade41f9332503610f53f1d516add7119e4c"
+}

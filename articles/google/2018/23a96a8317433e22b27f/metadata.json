@@ -1,0 +1,43 @@
+{
+  "id": "23a96a8317433e22b27f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/breaking-ground-googles-first-data-center-denmark",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-11-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:35+00:00",
+  "title": "Breaking ground for Google’s first data center in Denmark",
+  "published_at": "2018-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-11-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/breaking-ground-googles-first-data-center-denmark",
+  "description": "We’re opening our first data center in Fredericia, Denmark.",
+  "author": {
+    "@type": "Person",
+    "name": "Joe Kava"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5efa7ec9d7b016f571a232cff33418ad75665688f6126e787b7f0bbd42dd7b56",
+  "word_count": 551,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/breaking-ground-googles-first-data-center-denmark",
+  "last_checked_at": "2026-11-16T11:20:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:45+00:00",
+  "content_updated_at": "2026-11-16T11:20:45+00:00",
+  "path": "articles/google/2018/23a96a8317433e22b27f",
+  "classification_input_hash": "898eaba4d1b9311e9dff08e021032a02a844863eb9b606345ff99cb0332ee9fb"
+}

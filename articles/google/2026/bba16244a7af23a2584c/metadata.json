@@ -1,0 +1,66 @@
+{
+  "id": "bba16244a7af23a2584c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:49+00:00",
+  "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+  "published_at": "2026-07-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-25",
+  "canonical_url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+  "description": "From feet to fingertips — we are teaching robots intelligent whole-body control, fine dexterity, and teamwork to complete a broad range of complex tasks.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Carolina Parada"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://huggingface.co/datasets/google/asimov_agentic/blob/main/README.md",
+    "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/google/asimov_agentic/blob/main/README.md",
+      "label": "ASIMOV-Agentic"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf",
+      "label": "Gemini Robotics 2: Safety Technical Report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8fa2c8ba51be9cdfb41a1fe2908434bc806989c63c283b51ad7b169603ac4e9d",
+  "word_count": 1828,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+  "last_checked_at": "2026-11-16T11:02:51+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our most advanced vision-language-action model (VLA) that converts vision and language input into motor control, enabling a robot to take action."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:51+00:00",
+  "content_updated_at": "2026-11-16T11:02:51+00:00",
+  "path": "articles/google/2026/bba16244a7af23a2584c",
+  "classification_input_hash": "8b59b1b868339803650164220f3f9af2bbf3d5a2ea50fc639400cc0841d12f88"
+}

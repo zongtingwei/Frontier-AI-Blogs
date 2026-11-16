@@ -9,7 +9,7 @@
   "description": null,
   "url": "https://www.anthropic.com/claude-fable-5-1-mythos-5-1-system-card",
   "canonical_url": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
-  "final_url": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
+  "final_url": "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
   "aliases": [
     "https://assets.claude.com/0339e6a7c5c7b87f5c07798616dc32c215d14235.pdf",
     "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
@@ -43,7 +43,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:53:51+00:00",
-  "last_checked_at": "2026-11-13T15:05:42+00:00",
+  "last_checked_at": "2026-11-16T15:19:00+00:00",
   "resources": [],
   "discovered_via": [
     "https://claude.com/resources/articles/reducing-cost-and-improving-performance-with-claude-platform",

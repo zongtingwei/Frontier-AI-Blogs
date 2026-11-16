@@ -1,0 +1,66 @@
+{
+  "id": "4bece2c969edcdfc2e8d",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-vl",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-vl",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-vl"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:45+00:00",
+  "title": "Qwen2.5 VL! Qwen2.5 VL! Qwen2.5 VL!",
+  "published_at": "2025-01-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-26",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-vl",
+  "description": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD\nWe release Qwen2.5-VL, the new flagship vision-language model of Qwen and also a significant leap from the previous Qwen2-VL. To try the latest model, feel free to visit Qwen Chat and choose Qwen2.5-VL-72B-Instruct. Also, we open both base and instruct models in 3 sizes, including 3B, 7B, and 72B, in both Hugging Face and ModelScope.\nThe key features include:\nUnderstand things visually: Qwen2.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2-VL",
+    "https://huggingface.co/collections/Qwen/qwen25-vl-6795ffac22b334a837c0f9a5"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2-VL",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen25-vl-6795ffac22b334a837c0f9a5",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen25-vl-6795ffac22b334a837c0f9a5",
+      "label": "Hugging Face"
+    }
+  ],
+  "language": "en",
+  "content_hash": "efbbd85ac1c2b77057dd64c4ad3d6ba0e38ce20705745b3f725bd25219b404f7",
+  "word_count": 1559,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-vl",
+  "last_checked_at": "2026-11-16T11:13:52+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-28d3a\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We trained a native dynamic resolution ViT from scratch, including stages for CLIP, vision-language model alignment, and end-to-end training."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:52+00:00",
+  "content_updated_at": "2026-11-16T11:13:52+00:00",
+  "path": "articles/qwen/2025/4bece2c969edcdfc2e8d",
+  "classification_input_hash": "1b381b82ad6cc7fa31e0b49e597fd8be6ec07f4745d924c21474bb5b31599088"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "79630d14af9f1c7dcd92",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/11/simplified-sharing-experience-extended.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Simplified sharing experience extended to Google Sites",
+  "published_at": "2010-11-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6723988612664509275",
+  "aliases": [],
+  "feed_published_at": "2010-11-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/11/simplified-sharing-experience-extended.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-11-03",
+  "content_hash": "2aa927d4d9033bf700c6764438d27227d0b95bc8e63f386f45b4eaf1ace8c9cc",
+  "word_count": 233,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/11/simplified-sharing-experience-extended.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Sites can now be set to various visibility options"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/79630d14af9f1c7dcd92",
+  "classification_input_hash": "65714dbdb8fe293b541d177675971b8f053a87561cd9108d9a30219b4ea23a21"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e658c273c005f21c72e6",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-google-ai-ultra-flow",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:26+00:00",
+  "title": "Gemini 讓照片活起來！Google AI Ultra 方案與進階影音工具 Flow 在台登場",
+  "published_at": "2025-07-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-11",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-google-ai-ultra-flow",
+  "description": "Google 宣布 Gemini 推出創新的「相片轉影片」功能，並同步在台灣引進 Google AI Ultra 方案與進階影音創作工具 Flow。了解如何透過最新 AI 技術，將你的靜態圖片化為生動影片，釋放你的創作潛力。",
+  "author": {
+    "@type": "Person",
+    "name": "David Sharon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "e95f007201446cea93755be498c8be26be413f0282ba73bff9c0ddd42a494117",
+  "word_count": 524,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-google-ai-ultra-flow",
+  "last_checked_at": "2026-11-16T11:19:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "上週，我們向台灣的 Google AI Pro 訂閱者推出了 Veo 3 影片生成模型"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:38+00:00",
+  "content_updated_at": "2026-11-16T11:19:38+00:00",
+  "path": "articles/google/2025/e658c273c005f21c72e6",
+  "classification_input_hash": "24439b95002618fcd9e025752b5f1906636dac2d25bcbd8da51004b0333cf486"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0f8fa7b6d54ff921d20d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/download-to-csv-third-party-apps-domain.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New option to download third-party apps and domain wide delegation to CSV",
+  "published_at": "2021-02-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8192195103871824015",
+  "aliases": [],
+  "feed_published_at": "2021-02-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/download-to-csv-third-party-apps-domain.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-18",
+  "content_hash": "b9fa0cfb21af89984a380ae256199c1691cd87055af6c575d7ced2b0eaaa1035",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/download-to-csv-third-party-apps-domain.html",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Having the information in CSV format may make it easier to understand and analyze how these apps and features are accessed in your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/0f8fa7b6d54ff921d20d",
+  "classification_input_hash": "8ae06cd592e9109ad1b77399f22b317fedc93d2b2cbe0505d29aa6d7bf8bb6c5"
+}

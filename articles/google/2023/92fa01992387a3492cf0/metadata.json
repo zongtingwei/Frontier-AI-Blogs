@@ -1,0 +1,47 @@
+{
+  "id": "92fa01992387a3492cf0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/03/more-availability-options-google-voice.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": " Indicate your Google Voice availability with more options",
+  "published_at": "2023-03-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8302710880098201791",
+  "aliases": [],
+  "feed_published_at": "2023-03-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/03/more-availability-options-google-voice.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-03-06",
+  "content_hash": "0d319b70157d1c01264264985ee61bf99cda379b88402b3bd322a00fa2907f4c",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/03/more-availability-options-google-voice.html",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update gives you greater flexibility to manage your Ring Group availability in Google Voice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/92fa01992387a3492cf0",
+  "classification_input_hash": "b7dc9d4842685337a2b84fe8684706186e913e9a96a5472fe949c31ebc468781"
+}

@@ -1,0 +1,17 @@
+# Mahima Pushkarna on Documenting Data Context and Decisions with Data Cards
+
+[Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2022.md) · [Chinese summary](README.md) · [Archived original](original.md)
+
+Published: 2022-06-30
+
+Through an interview with PAIR designer Mahima Pushkarna, the blog explains how Data Cards document easily overlooked human decisions and context throughout a dataset’s lifecycle, helping people from different backgrounds understand data and make informed choices. Originating in work on the Facets visualization tool, the project emphasizes documenting both known information and knowledge gaps while reducing context loss between teams; its paper had been accepted at ACM FAccT and the accompanying Data Cards Playbook had been open-sourced.
+
+## Practical use
+
+The article offers a reference for designing dataset documentation that records collection motivations, grouping choices, unknowns and decision rationales, supporting data handoffs and reviews before use.
+
+## Evidence and limitations
+
+This is an account of design principles and personal experience, without evaluations of efficiency, fairness or model performance after adopting Data Cards. The framework can help disclose context, but the article does not demonstrate that it eliminates data bias.
+
+[Source](https://blog.google/innovation-and-ai/technology/research/mahima-pushkarna-interview)

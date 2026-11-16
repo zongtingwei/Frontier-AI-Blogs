@@ -1,0 +1,47 @@
+{
+  "id": "b75950fe81aec916941a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/gamme-22.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "New version of Google Apps Migration for Microsoft Exchange available",
+  "published_at": "2011-04-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3728084854047661702",
+  "aliases": [],
+  "feed_published_at": "2011-04-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/gamme-22.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-13",
+  "content_hash": "feac0b6825871f17932d64ff447e6a672e4ad6e3b28526c17a8631b5fed56550",
+  "word_count": 60,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/gamme-22.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Improved handling of Primary and Secondary calendars from PSTs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/b75950fe81aec916941a",
+  "classification_input_hash": "7f128b5871f16b66a41e6abc619fd9876fba106bd7c1eb084e92aa7f989396b2"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a65f032e3aa23e28e50e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/data-classification-labels-for-gmail-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Data classifications labels for Gmail are now generally available",
+  "published_at": "2025-04-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3146501003941434933",
+  "aliases": [],
+  "feed_published_at": "2025-04-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/data-classification-labels-for-gmail-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-23",
+  "content_hash": "2fd27575047a6a4b89b7eebfbfad48ce1141e904e0cee24bafbe1cc191ab98a8",
+  "word_count": 677,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/data-classification-labels-for-gmail-generally-available.html",
+  "last_checked_at": "2026-11-16T11:09:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can create custom labels or leverage existing Drive labels within Gmail, enabling classification of emails based on department, document type, sensitivity, and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:47+00:00",
+  "content_updated_at": "2026-11-16T11:09:47+00:00",
+  "path": "articles/google/2025/a65f032e3aa23e28e50e",
+  "classification_input_hash": "f46011156791a37f9e284f4d3b143bd1f87f204deecc06a877486b65dcd96e87"
+}

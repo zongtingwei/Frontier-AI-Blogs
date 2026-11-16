@@ -1,0 +1,47 @@
+{
+  "id": "e5d776e88228c7383cf7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/use-stock-charts-in-sheets-to-better-visualize-price-movements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Use stock charts in Sheets to better visualize price movements",
+  "published_at": "2026-10-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8115150686338480960",
+  "aliases": [],
+  "feed_published_at": "2026-10-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/use-stock-charts-in-sheets-to-better-visualize-price-movements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-05",
+  "content_hash": "191a296a42e1396c40a8af4966deb65191b550fe7d975956b7324856d8859c23",
+  "word_count": 302,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/use-stock-charts-in-sheets-to-better-visualize-price-movements.html",
+  "last_checked_at": "2026-11-16T11:02:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Both types are built for the workflows financial analysts already run in Sheets, from tracking equities and commodities to building valuation models on historical price data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:35+00:00",
+  "content_updated_at": "2026-11-16T11:02:35+00:00",
+  "path": "articles/google/2026/e5d776e88228c7383cf7",
+  "classification_input_hash": "e0ff069c9615f6b3aaed37ac47c25920ad08c3e7571f31745dbcdbafcb6ace1a"
+}

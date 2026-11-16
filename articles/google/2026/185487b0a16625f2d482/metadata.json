@@ -1,0 +1,49 @@
+{
+  "id": "185487b0a16625f2d482",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-features-for-businesses",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:58+00:00",
+  "title": "Save time and grow your business with new Gemini tools",
+  "published_at": "2026-06-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-features-for-businesses",
+  "description": "An overview of new features in the Gemini app designed specifically to support businesses and entrepreneurs.",
+  "author": {
+    "@type": "Person",
+    "name": "Vishnu Sivaji"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "14d4560c0a71191cbfd66d3c6d0edb1147dae9a215d29f52224c7bb6f52d49f6",
+  "word_count": 667,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-features-for-businesses",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Notebooks serve as a focused space where you can organize your chats, sources and now your Google Business Profile and website. Gemini is able to reference this information so you can pick up your conversations right where you left off.",
+    "productivity": "Ask, “how did my business do this month?” and Gemini can analyze your actual search impressions, direction requests, call data and customer engagement."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/185487b0a16625f2d482",
+  "classification_input_hash": "56c58a076ed9ba68b1c8aac690e4afe80cc5bfa1ac6d59a8e5654c76b62a32dc"
+}

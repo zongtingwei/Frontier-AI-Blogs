@@ -8,7 +8,8 @@
   "title": "Qwen-AgentWorld: Language World Models for General Agents",
   "published_at": "2026-06-23",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-06-23",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:38:59+00:00",
   "content_updated_at": "2026-11-16T08:38:59+00:00",
   "path": "articles/qwen/2026/c95c66e90efeaf3c7cb1",
-  "classification_input_hash": "f39cf1c830825bb5579f655915e9b69206bcb03738d4ad4949598780e846a9be"
+  "classification_input_hash": "f39cf1c830825bb5579f655915e9b69206bcb03738d4ad4949598780e846a9be",
+  "aliases": [],
+  "source_identity": "qwen:qwen-agentworld",
+  "source_language": "en-US"
 }

@@ -1,0 +1,49 @@
+{
+  "id": "95b9d54814a371f755d3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/virtual-care-covid-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-04-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:57+00:00",
+  "title": "Connecting people to virtual care options",
+  "published_at": "2020-04-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-04-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/virtual-care-covid-19",
+  "description": "Google is rolling out new platform features to surface virtual healthcare options in searches and on providers’ Business Profiles.",
+  "author": {
+    "@type": "Person",
+    "name": "Julie Black"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "696839b4369c6bceaead49a75d6946cf8952ac38e7dd2455e58839d987dcd216",
+  "word_count": 622,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/virtual-care-covid-19",
+  "last_checked_at": "2026-11-16T11:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Healthcare providers like hospitals, doctors, and mental health professionals can now enter a virtual care offering in their Business Profile",
+    "life-sciences": "Clicking this link will take people to that provider’s virtual care website where they can find more information, and in many cases, schedule a virtual healthcare visit with a provider."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:04+00:00",
+  "content_updated_at": "2026-11-16T11:12:04+00:00",
+  "path": "articles/google/2020/95b9d54814a371f755d3",
+  "classification_input_hash": "7e526b54ecd1fee97007459f4b990ad1b50d554283284f1b6099437943429c8a"
+}

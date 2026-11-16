@@ -1,0 +1,43 @@
+{
+  "id": "e09242c9a08ae738885a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/ready-set-files-go",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-01-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:48+00:00",
+  "title": "Ready, set… Files Go! A faster way to clean up, find and share files on your phone",
+  "published_at": "2017-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-01-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/ready-set-files-go",
+  "description": "Introducing Files Go, an app that takes a mobile-first approach to freeing up space, finding files faster and easily sharing them with others.",
+  "author": {
+    "@type": "Person",
+    "name": "Caesar Sengupta"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4fd1b04886adb3604677a41390917af12dd4affb6510c6086d46c721c099f81b",
+  "word_count": 348,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/ready-set-files-go",
+  "last_checked_at": "2026-11-16T11:12:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:55+00:00",
+  "content_updated_at": "2026-11-16T11:12:55+00:00",
+  "path": "articles/google/2017/e09242c9a08ae738885a",
+  "classification_input_hash": "a67ffe18b9ffd34b61ba50e029615803b5d2bfbf9edf9c6d663874114ad24e28"
+}

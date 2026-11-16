@@ -1,0 +1,82 @@
+{
+  "id": "d4da0693e047d5a93716",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery-2020",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:09+00:00",
+  "title": "AlphaFold: Using AI for scientific discovery",
+  "published_at": "2020-01-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery-2020",
+  "description": "In our study published in Nature, we demonstrate how artificial intelligence research can drive and accelerate new scientific discoveries. We’ve built a dedicated, interdisciplinary team in hopes of …",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/deepmind/deepmind-research/tree/master/alphafold_casp13",
+    "https://github.com/dellacortelab/prospr",
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/10.1101/830273v1",
+    "https://www.biorxiv.org/content/10.1101/846279v1.full.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/alphafold_casp13",
+      "label": "here"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/846279v1.full.pdf",
+      "label": "this paper"
+    },
+    {
+      "url": "https://github.com/dellacortelab/prospr",
+      "label": "open source implementation"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/830273v1",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/alphafold_casp13",
+      "label": "on Github"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/alphafold_casp13",
+      "label": "on Github"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "59265a537cd0fbf7ca72838506d69b3ce49b130e66636ca58a832e83c1641ea4",
+  "word_count": 2149,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery-2020",
+  "last_checked_at": "2026-11-16T11:03:15+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The 3D models of proteins that AlphaFold generates are far more accurate than any that have come before - marking significant progress on one of the core challenges in biology."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:15+00:00",
+  "content_updated_at": "2026-11-16T11:03:15+00:00",
+  "path": "articles/google/2020/d4da0693e047d5a93716",
+  "classification_input_hash": "fcf4df8f40357bc2341aeaaa0d3391317710d1e36c82ae9ca5a02abad26e45ea"
+}

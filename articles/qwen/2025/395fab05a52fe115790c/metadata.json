@@ -1,0 +1,62 @@
+{
+  "id": "395fab05a52fe115790c",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/global-load-balance",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:global-load-balance",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/global-load-balance"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:46+00:00",
+  "title": "Global-batch load balance almost free lunch to improve your MoE LLM training",
+  "published_at": "2025-01-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-21",
+  "canonical_url": "https://qwenlm.github.io/blog/global-load-balance",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DISCORD\nBackground The Mixture-of-Experts (MoEs) architecture has become a popular model-parameter-scale-up technique. Typically, one MoE layer consists of a router (often parameterized as one single Linear layer) and a group of experts (for transformer-based models, each expert is one feedforward layer). Given an input, only a subset of experts will be activated, and then their outputs will be aggregated based on the scores the router assigned.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2-Math",
+    "https://huggingface.co/collections/Qwen/qwen25-math-66eaa240a1b7d5ee65f1da3e"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2-Math",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen25-math-66eaa240a1b7d5ee65f1da3e",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "ef908cdc49a4b2f0c7a09f613425cba3564491338f9fe6a753c4521fa9dc66d0",
+  "word_count": 751,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/global-load-balance",
+  "last_checked_at": "2026-11-16T11:13:53+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-63ea\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This drawback motivates us to extend the current method to the global-batch level balance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:53+00:00",
+  "content_updated_at": "2026-11-16T11:13:53+00:00",
+  "path": "articles/qwen/2025/395fab05a52fe115790c",
+  "classification_input_hash": "ec0e0d75a589eadf510a0917fa895d7342ad49851f4c6b1f7972e99f71e80375"
+}

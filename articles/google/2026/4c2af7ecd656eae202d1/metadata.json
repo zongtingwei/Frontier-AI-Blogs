@@ -1,0 +1,59 @@
+{
+  "id": "4c2af7ecd656eae202d1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:26+00:00",
+  "title": "Gemini Embedding 2: Our first natively multimodal embedding model",
+  "published_at": "2026-03-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2",
+  "description": "An overview of Gemini Embedding 2, our first fully multimodal embedding model that maps text, images, video, audio and documents into a single space.",
+  "author": {
+    "@type": "Person",
+    "name": "Min Choi"
+  },
+  "resources": [
+    "https://github.com/GoogleCloudPlatform/generative-ai/tree/main/gemini/embedding/intro_gemini_embedding.ipynb",
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Embeddings.ipynb"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Embeddings.ipynb",
+      "label": "Gemini API"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/generative-ai/tree/main/gemini/embedding/intro_gemini_embedding.ipynb",
+      "label": "Vertex AI"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "8f000a03c1a47d5a0526710a65344a81610b607813f092eceaab9cf8dbcd56a3",
+  "word_count": 1182,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-embedding-2",
+  "last_checked_at": "2026-11-16T11:18:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Embedding 2 maps text, images, videos, audio and documents into a single, unified embedding space"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:37+00:00",
+  "content_updated_at": "2026-11-16T11:18:37+00:00",
+  "path": "articles/google/2026/4c2af7ecd656eae202d1",
+  "classification_input_hash": "eec170dc39374c23b71b5ff1860254f35efebf932a269ea9f1909e27f4843dd0"
+}

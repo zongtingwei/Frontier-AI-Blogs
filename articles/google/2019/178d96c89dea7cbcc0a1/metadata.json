@@ -1,0 +1,47 @@
+{
+  "id": "178d96c89dea7cbcc0a1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/09/set-up-google-voice-desk-phones-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Set up Google Voice desk phones in batches with Google Sheets",
+  "published_at": "2019-09-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-229070136434914161",
+  "aliases": [],
+  "feed_published_at": "2019-09-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:07+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/09/set-up-google-voice-desk-phones-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-09-26",
+  "content_hash": "a4e9eac232a943903e9925357cd3a37302d81c115bd1806f7b84c45160e28ea2",
+  "word_count": 158,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/09/set-up-google-voice-desk-phones-in.html",
+  "last_checked_at": "2026-11-16T11:12:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Voice admins can now batch import desk phone information using Google Sheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:07+00:00",
+  "content_updated_at": "2026-11-16T11:12:07+00:00",
+  "path": "articles/google/2019/178d96c89dea7cbcc0a1",
+  "classification_input_hash": "a1f8dac6510c99d61eb97597989cc54698bdccf92f474ec1fce62839d7db3ec3"
+}

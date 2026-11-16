@@ -1,0 +1,47 @@
+{
+  "id": "7e7a522206d4147f30c7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-camera-how-to",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:00+00:00",
+  "title": "Here’s how to ask Gemini Live for help with anything you see.",
+  "published_at": "2026-07-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-22",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-camera-how-to",
+  "description": "Have you ever struggled to describe something you’re looking at? Whether it’s a complex manual, a blinking error code, or a unique object, sometimes you just need an exp…",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ae2faba8911afa7eee0eaa7ce4acbeb4c8c96cc04de74349f877321281c8ab32",
+  "word_count": 147,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-camera-how-to",
+  "last_checked_at": "2026-11-16T11:03:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With the Gemini app, you can skip the long descriptions and capture exactly what’s in front of you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:06+00:00",
+  "content_updated_at": "2026-11-16T11:03:06+00:00",
+  "path": "articles/google/2026/7e7a522206d4147f30c7",
+  "classification_input_hash": "67eda18ca004bf64a109809ac64fe7a974a4cb34fd347ea502cd6fd5917f67bf"
+}

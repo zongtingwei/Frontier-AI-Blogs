@@ -1,0 +1,43 @@
+{
+  "id": "9dceaf4a590f3244f3de",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/company-announcements/mrbeast-gemini-google-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "MrBeast partners with Gemini to turn impossibly big ideas into reality",
+  "published_at": "2026-09-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-02",
+  "canonical_url": "https://blog.google/company-news/inside-google/company-announcements/mrbeast-gemini-google-health",
+  "description": "Google is kicking off a multi-year partnership with Jimmy Donaldson, better known as MrBeast, across Gemini and Google Health.",
+  "author": {
+    "@type": "Person",
+    "name": "Marvin Chow"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9c367dc85c1cace4d69e024aad6ff321cf46206d9afa180cff49cbc026b6ff09",
+  "word_count": 296,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/company-announcements/mrbeast-gemini-google-health",
+  "last_checked_at": "2026-11-16T11:34:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:40+00:00",
+  "content_updated_at": "2026-11-16T11:34:40+00:00",
+  "path": "articles/google/2026/9dceaf4a590f3244f3de",
+  "classification_input_hash": "065bf5207e746bde011ca7e481378158e37aeefd45bcf6040ceab98a0275ac56"
+}

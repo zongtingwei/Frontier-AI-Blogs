@@ -1,0 +1,47 @@
+{
+  "id": "be93cd15c4b0399e6b0b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/emojis-reactions-in-gmail-will-be-on-by-default.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Emojis reactions in Gmail will now be on by default",
+  "published_at": "2026-01-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5458559796982944720",
+  "aliases": [],
+  "feed_published_at": "2026-01-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/emojis-reactions-in-gmail-will-be-on-by-default.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-09",
+  "content_hash": "5e20f9af3d5123f6998e27f41622afcf190f9a5239953553a44e67823a40bcf6",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/emojis-reactions-in-gmail-will-be-on-by-default.html",
+  "last_checked_at": "2026-11-16T11:06:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature lets users respond quickly to acknowledge receipt of an email in a fun, informal and more authentic way."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:39+00:00",
+  "content_updated_at": "2026-11-16T11:06:39+00:00",
+  "path": "articles/google/2026/be93cd15c4b0399e6b0b",
+  "classification_input_hash": "3359b189315d6ec660f9da1d3fdce362c4899dcea5fee3ea9cfad1be13996d79"
+}

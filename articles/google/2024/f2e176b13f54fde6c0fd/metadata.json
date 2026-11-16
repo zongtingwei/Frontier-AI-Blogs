@@ -1,0 +1,61 @@
+{
+  "id": "f2e176b13f54fde6c0fd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-responsible-ai-commitment-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:46+00:00",
+  "title": "Building on our commitment to delivering responsible AI",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-responsible-ai-commitment-update",
+  "description": "We’re announcing new AI safeguards and new tools that use AI to make learning more engaging and accessible.",
+  "author": {
+    "@type": "Person",
+    "name": "Lila Ibrahim"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2405.03162",
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/research-brief-ai-and-SDG.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2405.03162",
+      "label": "Med-Gemini"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/research-brief-ai-and-SDG.pdf",
+      "label": "report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "441ea80a96c1ece9f4adde9de5bcee50d387723cf1a96cfc5538c72d182983c5",
+  "word_count": 1121,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-responsible-ai-commitment-update",
+  "last_checked_at": "2026-11-16T11:06:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We are developing AI models with these capabilities to help address adversarial prompting and limit problematic outputs.",
+    "productivity": "In the Gemini app, the new Learning coach Gem will offer step-by-step study guidance, designed to build understanding rather than just give you the answer."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:53+00:00",
+  "content_updated_at": "2026-11-16T11:06:53+00:00",
+  "path": "articles/google/2024/f2e176b13f54fde6c0fd",
+  "classification_input_hash": "74c7d6e328c5fd3475c71d96f83c71b59bc0e6b3de7f7684ef7b840016beda77"
+}

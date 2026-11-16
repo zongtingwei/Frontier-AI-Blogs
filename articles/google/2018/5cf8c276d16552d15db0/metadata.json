@@ -1,0 +1,47 @@
+{
+  "id": "5cf8c276d16552d15db0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/orbitera-and-mobileiron-team-make-it-easier-buy-and-sell-apps-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-01-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:55+00:00",
+  "title": "Orbitera and MobileIron team up to make it easier to buy and sell apps in the cloud",
+  "published_at": "2018-01-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-01-31",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/orbitera-and-mobileiron-team-make-it-easier-buy-and-sell-apps-cloud",
+  "description": "We're combining MobileIron’s security and enterprise mobility management tools with Orbitera to create one place to deploy, secure, manage and analyze business applications.",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Kurc"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a64383ad9cc140c99148dce3dd6a580782013567c2da6cb22feb8b428d1d84d4",
+  "word_count": 366,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/orbitera-and-mobileiron-team-make-it-easier-buy-and-sell-apps-cloud",
+  "last_checked_at": "2026-11-16T11:21:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re creating one place to deploy, secure, manage and analyze business applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:05+00:00",
+  "content_updated_at": "2026-11-16T11:21:05+00:00",
+  "path": "articles/google/2018/5cf8c276d16552d15db0",
+  "classification_input_hash": "510c169ac31c85d895f71adeb9cda9a27ad83b2cb9a69f9483ab0dcf73859dd4"
+}

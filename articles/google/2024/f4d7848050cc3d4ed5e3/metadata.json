@@ -1,0 +1,47 @@
+{
+  "id": "f4d7848050cc3d4ed5e3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/01/pin-chat-messages-in-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Pin chat messages in Google Meet",
+  "published_at": "2024-01-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1630895221228422735",
+  "aliases": [],
+  "feed_published_at": "2024-01-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/01/pin-chat-messages-in-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-01-31",
+  "content_hash": "43297bb2ca86e2a933e168051f78d9e4756844e1cbed6d587f3a87155389e347",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/01/pin-chat-messages-in-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This makes it easy to ensure that important messages - like links to presentations - are displayed prominently and easily accessible by meeting participants."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:22+00:00",
+  "content_updated_at": "2026-11-16T11:10:22+00:00",
+  "path": "articles/google/2024/f4d7848050cc3d4ed5e3",
+  "classification_input_hash": "7747223ed60922b8365e632e5337f3475a3600fa2664167cc0943ec2beeb0481"
+}

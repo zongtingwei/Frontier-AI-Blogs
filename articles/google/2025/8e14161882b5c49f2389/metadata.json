@@ -1,0 +1,49 @@
+{
+  "id": "8e14161882b5c49f2389",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/gemini-canvas-quizzes.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Personalize learning with Quizzes, available through Canvas in the Gemini app",
+  "published_at": "2025-05-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1585057517961351032",
+  "aliases": [],
+  "feed_published_at": "2025-05-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:45+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/gemini-canvas-quizzes.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-20",
+  "content_hash": "37165d0212636cbed55cfc671a73ea7882a3fb7d44f46add85135f94806b6698",
+  "word_count": 434,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/gemini-canvas-quizzes.html",
+  "last_checked_at": "2026-11-16T11:09:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Based on the uploaded files or prompt, Gemini will generate interactive quizzes, featuring multiple-choice or true-or-false questions.",
+    "productivity": "Once you’ve completed the quiz, you’ll see an overall score, accuracy breakdown, and insights regarding areas of improvement and where to focus your study efforts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:45+00:00",
+  "content_updated_at": "2026-11-16T11:09:45+00:00",
+  "path": "articles/google/2025/8e14161882b5c49f2389",
+  "classification_input_hash": "626373b06d5cef3cf8e3248c4d7f53d61e7de2e290cebca1164b51d5c7c4e990"
+}

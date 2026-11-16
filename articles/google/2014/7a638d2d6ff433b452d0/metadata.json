@@ -1,0 +1,49 @@
+{
+  "id": "7a638d2d6ff433b452d0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/11/migration-of-older-spreadsheets-to-new.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Migration of older spreadsheets to the new Google Sheets",
+  "published_at": "2014-11-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4362422151315535855",
+  "aliases": [],
+  "feed_published_at": "2014-11-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/11/migration-of-older-spreadsheets-to-new.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-11-10",
+  "content_hash": "f30812958883c08d954b33192ef934462ac351ca83e87bda353c5fd971513401",
+  "word_count": 174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/11/migration-of-older-spreadsheets-to-new.html",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "As recently communicated, the auto-migration of older spreadsheets (those created prior to Dec 2013, including any subsequent copies) to the",
+    "productivity": "As recently communicated, the auto-migration of older spreadsheets (those created prior to Dec 2013, including any subsequent copies) to the"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2014/7a638d2d6ff433b452d0",
+  "classification_input_hash": "f6b1bbe4be3be44108050e7132513c000a6fb577db2bb938ba8d6cd83b85a569"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "145cb673cde9f92b3217",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/02/calendar-and-assistant-reminders-to-tasks-migration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Calendar and Assistant Reminders will migrate to Google Tasks soon",
+  "published_at": "2023-02-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2647211936352667267",
+  "aliases": [],
+  "feed_published_at": "2023-02-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/02/calendar-and-assistant-reminders-to-tasks-migration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-02-17",
+  "content_hash": "2aa206a4a69b949c3b3914d74d652176838054edc8420903df857fccf675a122",
+  "word_count": 523,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/02/calendar-and-assistant-reminders-to-tasks-migration.html",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "they can create tasks from other Google Workspace apps like Gmail, Docs and Chat, or directly from the Tasks app"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/145cb673cde9f92b3217",
+  "classification_input_hash": "2a88aa5200acfb2b98a3d5caaf06788d81ceadb5959e734de027c0dcc6600aa4"
+}

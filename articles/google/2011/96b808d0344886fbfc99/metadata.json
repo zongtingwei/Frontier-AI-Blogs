@@ -1,0 +1,47 @@
+{
+  "id": "96b808d0344886fbfc99",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/02/priority-inbox-now-also-in-gmail-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Priority Inbox now also in Gmail for mobile",
+  "published_at": "2011-02-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5097895146137960127",
+  "aliases": [],
+  "feed_published_at": "2011-02-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/02/priority-inbox-now-also-in-gmail-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-02-07",
+  "content_hash": "abd97946a0d77dae7500498c8689bf72d1b77b57fc255085729629aa9c0d13ea",
+  "word_count": 134,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/02/priority-inbox-now-also-in-gmail-for.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You’ll also see importance markers in your inbox, so you can quickly identify which messages are important."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/96b808d0344886fbfc99",
+  "classification_input_hash": "3d9b215ca64de33605349f00bb16c82babeefad4a2cbd442370ea8824c3828e9"
+}

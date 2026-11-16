@@ -1,0 +1,47 @@
+{
+  "id": "a1170f05fc23691f6064",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/choose-google-docs-sheets-and-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Choose the Google Docs, Sheets, and Slides files you want to access offline",
+  "published_at": "2016-04-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9036398479439812402",
+  "aliases": [],
+  "feed_published_at": "2016-04-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/choose-google-docs-sheets-and-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-18",
+  "content_hash": "372113042eb3b21a91cad8cb237412d04ef052e7633badf6b825e06877abeca2",
+  "word_count": 274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/choose-google-docs-sheets-and-slides.html",
+  "last_checked_at": "2026-11-16T11:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This will make it easy for individuals to work anywhere, anytime, even when they don’t have an internet connection."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:10+00:00",
+  "content_updated_at": "2026-11-16T11:13:10+00:00",
+  "path": "articles/google/2016/a1170f05fc23691f6064",
+  "classification_input_hash": "d83861acd33a6875d9ad2614bae04cc2f1ca631218210e56dcb1ae4472e277f6"
+}

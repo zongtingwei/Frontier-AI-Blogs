@@ -1,0 +1,60 @@
+{
+  "id": "8ed031574096e258a40e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-18",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
+  ],
+  "last_attempt_at": "2026-11-16T11:09:23+00:00",
+  "title": "Start building with Gemini 3",
+  "published_at": "2025-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
+  "description": "Gemini 3 is introducing advanced agentic coding capabilities, plus Google Antigravity, a new agentic development platform.",
+  "author": {
+    "@type": "Person",
+    "name": "Logan Kilpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4e95f5afb94f3bf3928b5612bb5bd645f323c3b004800fe8f51a6d9fd9b1bc2b",
+  "word_count": 1298,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
+  "last_checked_at": "2026-11-16T11:09:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 3 Pro scores 54.2% points on Terminal-Bench 2.0, which tests a model’s tool use ability to operate a computer via terminal.",
+    "productivity": "These agents plan and execute complex software tasks, communicating their work with the user via detailed artifacts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:29+00:00",
+  "content_updated_at": "2026-11-16T11:09:29+00:00",
+  "path": "articles/google/2025/8ed031574096e258a40e",
+  "classification_input_hash": "810e38d928acd6b9c9e03d38742aed5e97c219bc04a4a8dcff62e4da0e75357d",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers",
+      "language": "zh-tw",
+      "content_hash": "3a0524c4c5b9c863bf14ca3307410fd1f8094f2f6047b068de861f77513d02e2",
+      "file": "original.zh-8b06a6f7c9a66b2c5f9d.md"
+    }
+  ]
+}

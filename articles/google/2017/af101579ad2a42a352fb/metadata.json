@@ -1,0 +1,47 @@
+{
+  "id": "af101579ad2a42a352fb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-our-commitment-general-data-protection-regulation-gdpr",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:44+00:00",
+  "title": "Google Cloud: Our Commitment to the General Data Protection Regulation (GDPR)",
+  "published_at": "2017-05-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-our-commitment-general-data-protection-regulation-gdpr",
+  "description": "The EU General Data Protection Regulation (GDPR) is the most significant piece of European privacy legislation in the last 20 years. Google is committed to GDPR compliance across G Suite and Google Cloud Platform services.",
+  "author": {
+    "@type": "Person",
+    "name": "Suzanne Frey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c495a4c03f695cac1f18c7cc721285e0bfdc2a172b469f9e0019fb2fd7c7d2e8",
+  "word_count": 1002,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-our-commitment-general-data-protection-regulation-gdpr",
+  "last_checked_at": "2026-11-16T11:20:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Consider creating an updated and precise inventory of personal information that you process (you can use some of our tools like Data Loss Prevention"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:55+00:00",
+  "content_updated_at": "2026-11-16T11:20:55+00:00",
+  "path": "articles/google/2017/af101579ad2a42a352fb",
+  "classification_input_hash": "93dafc012b67cf914d5a89443c5c2ee45fba4a9b2857de8ce52b26259eda6208"
+}

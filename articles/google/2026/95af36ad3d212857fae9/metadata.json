@@ -1,0 +1,44 @@
+{
+  "id": "95af36ad3d212857fae9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:06+00:00",
+  "title": "Find out how AlphaEvolve has gone from research to solving real-life problems.",
+  "published_at": "2026-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-updates",
+  "description": "AlphaEvolve has become a powerful engine for scientific and societal progress.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "61b8cf77117f8626328b31ae5d5e8f882ea7e1835f1d6a4d380f332cf299df90",
+  "word_count": 214,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/alphaevolve-updates",
+  "last_checked_at": "2026-11-16T11:18:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "AlphaEvolve, a Gemini-powered evolutionary algorithm agent that iteratively discovers optimized algorithms for complex problems"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:16+00:00",
+  "content_updated_at": "2026-11-16T11:18:16+00:00",
+  "path": "articles/google/2026/95af36ad3d212857fae9",
+  "classification_input_hash": "c30cd13828e8258c687acb51ef248500a9b8e69b452f0c7a7f76eb31e2631391"
+}

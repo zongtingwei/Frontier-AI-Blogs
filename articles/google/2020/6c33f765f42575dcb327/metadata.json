@@ -1,0 +1,47 @@
+{
+  "id": "6c33f765f42575dcb327",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/verse-by-verse",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:13+00:00",
+  "title": "Find your inner poet with help from America's greats",
+  "published_at": "2020-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/verse-by-verse",
+  "description": "An AI experiment to explore how AI can be used to augment the creative process of composing poetry, with influence from classic American poets.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Uthus"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1b5b7d2f62986453544ce3954ddca54ba1e4aade33cd305e523745c218574925",
+  "word_count": 541,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/verse-by-verse",
+  "last_checked_at": "2026-11-16T11:08:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "first training our generative models on a large collection of classic poetry, then fine tuning the models on each individual poet’s body of work to try to capture their style of writing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:20+00:00",
+  "content_updated_at": "2026-11-16T11:08:20+00:00",
+  "path": "articles/google/2020/6c33f765f42575dcb327",
+  "classification_input_hash": "7b2b050bfa0cc7d5dfef627ce11b01327292aac183fa12bf304499982aa2840d"
+}

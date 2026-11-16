@@ -1,0 +1,51 @@
+{
+  "id": "a90461d0309a6306d788",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Reactor: A Fast and Sample-Efficient Actor-Critic Agent for Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1704.04651",
+  "canonical_url": "https://arxiv.org/pdf/1704.04651",
+  "final_url": "https://arxiv.org/pdf/1704.04651",
+  "aliases": [
+    "https://arxiv.org/pdf/1704.04651"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/a90461d0309a6306d788",
+  "content_hash": "d82df93116e2818b97e06f9635d9c86fc0bd17c2f06f53dfa4ec0efd19a1ab77",
+  "file_hash": "297157d8a31af59aae274be010d977f776e6e51fc63bc0bd72a1ce907d33aeab",
+  "file_path": "files/297157d8a31af59aae274be010d977f776e6e51fc63bc0bd72a1ce907d33aeab.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "297157d8a31af59aae274be010d977f776e6e51fc63bc0bd72a1ce907d33aeab",
+      "content_hash": "d82df93116e2818b97e06f9635d9c86fc0bd17c2f06f53dfa4ec0efd19a1ab77",
+      "path": "files/297157d8a31af59aae274be010d977f776e6e51fc63bc0bd72a1ce907d33aeab.pdf",
+      "archived_at": "2026-11-16T15:25:41+00:00"
+    }
+  ],
+  "word_count": 10160,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:41+00:00",
+  "last_checked_at": "2026-11-16T15:25:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
+  ],
+  "content_updated_at": "2026-11-16T15:25:41+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:41+00:00"
+}

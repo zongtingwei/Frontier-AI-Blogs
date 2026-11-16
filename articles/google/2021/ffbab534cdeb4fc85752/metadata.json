@@ -1,0 +1,47 @@
+{
+  "id": "ffbab534cdeb4fc85752",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/10/google-meet-meeting-hosts-now-have-more.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Google Meet meeting hosts now have more control of participant's audio and video feeds for smoother, more productive meetings",
+  "published_at": "2021-10-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4220025016095022022",
+  "aliases": [],
+  "feed_published_at": "2021-10-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:18+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/10/google-meet-meeting-hosts-now-have-more.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-10-21",
+  "content_hash": "b92ecbc11876ac9624c164ab4307ac08d31ba69c01bc1802b9b79ccbfc5ea34d",
+  "word_count": 413,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/10/google-meet-meeting-hosts-now-have-more.html",
+  "last_checked_at": "2026-11-16T11:11:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature gives meeting hosts more control over their meetings by letting them decide when they want to allow different levels of participation from attendees"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:18+00:00",
+  "content_updated_at": "2026-11-16T11:11:18+00:00",
+  "path": "articles/google/2021/ffbab534cdeb4fc85752",
+  "classification_input_hash": "015f5fee964ccd3cf07a5a8e6109555a7401699aa037ffd9eb1c92bb0b8ce676"
+}

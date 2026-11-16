@@ -1,0 +1,47 @@
+{
+  "id": "a9fe5672486240098d70",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/audit-log-changes-for-select-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Audit log changes for select Google Meet hardware settings",
+  "published_at": "2025-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6263085116251297015",
+  "aliases": [],
+  "feed_published_at": "2025-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/audit-log-changes-for-select-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-29",
+  "content_hash": "9190564d91842f2451cab66fadc5bb0ceb6878e8b10a3c50e2e11ac4ee502625",
+  "word_count": 229,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/audit-log-changes-for-select-google.html",
+  "last_checked_at": "2026-11-16T11:09:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Starting **August 7, 2025**, audit logs will begin to be found under (Change/Create/Delete) Application setting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:38+00:00",
+  "content_updated_at": "2026-11-16T11:09:38+00:00",
+  "path": "articles/google/2025/a9fe5672486240098d70",
+  "classification_input_hash": "f16f22f3dd2b5bdf9b78660a62a8d97ee1e02912414c952dbea5b5a00f34d29f"
+}

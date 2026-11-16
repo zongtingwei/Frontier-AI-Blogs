@@ -1,0 +1,47 @@
+{
+  "id": "7b3f7602d7ace16a8d47",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-season-new-ways-to-get-work-done-with-google-docs",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:20+00:00",
+  "title": "New season, new ways to get work done with Google Docs",
+  "published_at": "2015-09-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-season-new-ways-to-get-work-done-with-google-docs",
+  "description": "Now your documents can be as beautiful as your ideas are bold.",
+  "author": {
+    "@type": "Person",
+    "name": "Jude Flannery"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c26b062694b709ff701ec289f18931da201da5f492a9ad29aee34e03e0aca09f",
+  "word_count": 743,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-season-new-ways-to-get-work-done-with-google-docs",
+  "last_checked_at": "2026-11-16T11:21:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Simply select some data, open the Explore panel (available on the web and Android) and you'll instantly see a selection of charts and text-based insights"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:32+00:00",
+  "content_updated_at": "2026-11-16T11:21:32+00:00",
+  "path": "articles/google/2015/7b3f7602d7ace16a8d47",
+  "classification_input_hash": "6fe4a63fe64735a9580d37ae5e6042f22520ff91bc36e55c89f35762207b425b"
+}

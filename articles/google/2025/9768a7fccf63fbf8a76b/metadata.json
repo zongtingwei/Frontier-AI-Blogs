@@ -1,0 +1,60 @@
+{
+  "id": "9768a7fccf63fbf8a76b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-07",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
+  ],
+  "last_attempt_at": "2026-11-16T11:09:49+00:00",
+  "title": "5 ways to use Gemini Live with camera and screen sharing",
+  "published_at": "2025-04-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
+  "description": "Gemini Live with video and screen sharing is now rolling out to Android mobile devices.",
+  "author": {
+    "@type": "Person",
+    "name": "Isha Sheth"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0a2671435c318fd868c0e56bdd140b43a0e986de7f7331ed5cb65e831b885504",
+  "word_count": 442,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
+  "last_checked_at": "2026-11-16T11:09:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With Gemini Live’s camera input, you can show Gemini what you’re seeing in real time and get quick input while you work.",
+    "productivity": "Share your screen with Gemini and get valuable feedback on your work, whether it's your latest blog post, social media campaign or collection of photos."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:56+00:00",
+  "content_updated_at": "2026-11-16T11:09:56+00:00",
+  "path": "articles/google/2025/9768a7fccf63fbf8a76b",
+  "classification_input_hash": "b0ab34f7608f3f74c6d21831e80cbc2d5580bfb51a87402cb9e36cfbea1a85de",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips",
+      "language": "zh-tw",
+      "content_hash": "59d8184d4ada858219e494484ce5428bcfcbecd5e8b577f4a67e092dc851c344",
+      "file": "original.zh-59bf7821ea82839b5ba6.md"
+    }
+  ]
+}

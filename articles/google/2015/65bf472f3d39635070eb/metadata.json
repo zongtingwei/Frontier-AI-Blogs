@@ -1,0 +1,47 @@
+{
+  "id": "65bf472f3d39635070eb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/08/easily-change-relative-font-size-of.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Easily change the relative font size of text in Google Docs and Slides",
+  "published_at": "2015-08-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1447953092833717460",
+  "aliases": [],
+  "feed_published_at": "2015-08-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/08/easily-change-relative-font-size-of.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-08-04",
+  "content_hash": "5619239f4f29c2da9d37842e957fe7201a8a901cbaae1f37adfe52757f88a4fa",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/08/easily-change-relative-font-size-of.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "increase or decrease that selection’s font size in 1-pt increments by choosing Format > Font size"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/65bf472f3d39635070eb",
+  "classification_input_hash": "afba41a10af21137f19b2e9c4720776422f4769ef5d9ceac239d1368a8d788d0"
+}

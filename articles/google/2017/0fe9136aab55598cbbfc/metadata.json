@@ -1,0 +1,47 @@
+{
+  "id": "0fe9136aab55598cbbfc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/06/more-precise-reliable-data-and-other.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "More precise, reliable data and other new features in Google Vault",
+  "published_at": "2017-06-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3228189021476199249",
+  "aliases": [],
+  "feed_published_at": "2017-06-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/06/more-precise-reliable-data-and-other.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-06-12",
+  "content_hash": "52d91f7e73bc2044027a4724c2a7cfff8c6233a5a546437006694f7f35ac64b3",
+  "word_count": 430,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/06/more-precise-reliable-data-and-other.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When you use Google Vault for your legal and compliance needs, it’s important that you have the ability to retain exactly the data you wish and that the data you retrieve from the tool be accurate, precise, and comprehensive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/0fe9136aab55598cbbfc",
+  "classification_input_hash": "4dc8d7de4d31305fc0248d262edd694ed1a6857fa2aee4e9442e2f1f7c07c9eb"
+}

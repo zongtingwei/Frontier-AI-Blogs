@@ -1,0 +1,47 @@
+{
+  "id": "846ef930b6b45e11dde1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/timeline-update-for-migration-of-multi-location-drive-files.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "More details on migration of existing multiple-location Drive files to shortcuts and other improvements for shortcuts",
+  "published_at": "2021-12-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1851806021177203139",
+  "aliases": [],
+  "feed_published_at": "2021-12-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/timeline-update-for-migration-of-multi-location-drive-files.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-07",
+  "content_hash": "7c67fad934a0c4d4da6c9a46db95627d57f613529b3c8eabc4114f1b71c3aaa5",
+  "word_count": 1018,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/timeline-update-for-migration-of-multi-location-drive-files.html",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This change simplifies your folder and file structures and helps reduce confusion around files with multiple parent folder locations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2021/846ef930b6b45e11dde1",
+  "classification_input_hash": "abc16e5ae315bf9619dc7fda0e7d8db0192b857e8118d6be4784f99ad1b28d79"
+}

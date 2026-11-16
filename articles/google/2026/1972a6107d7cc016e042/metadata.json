@@ -6,10 +6,11 @@
   "first_seen_at": "2026-11-16T07:13:03+00:00",
   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
   "discovered_via": [
-    "https://deepmind.google/blog/"
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
   ],
   "title": "Opening the datasets behind our AI weather models",
-  "last_attempt_at": "2026-11-16T07:13:25+00:00",
+  "last_attempt_at": "2026-11-16T11:13:52+00:00",
   "published_at": "2026-11-13",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-13",
@@ -41,9 +42,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
-  "last_checked_at": "2026-11-16T07:13:28+00:00",
+  "last_checked_at": "2026-11-16T11:13:53+00:00",
   "last_error": null,
-  "etag": "\"0ol1RA\"",
+  "etag": "\"hzE7fA\"",
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
@@ -51,5 +52,7 @@
   "first_archived_at": "2026-11-16T07:13:28+00:00",
   "content_updated_at": "2026-11-16T07:13:28+00:00",
   "path": "articles/google/2026/1972a6107d7cc016e042",
-  "classification_input_hash": "73921d72938ba6f7a3c573ea1a463f004aeda0d70d93e927953ea60d589d4827"
+  "classification_input_hash": "73921d72938ba6f7a3c573ea1a463f004aeda0d70d93e927953ea60d589d4827",
+  "aliases": [],
+  "sitemap_lastmod": "2026-11-13"
 }

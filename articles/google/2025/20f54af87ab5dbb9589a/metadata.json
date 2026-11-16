@@ -1,0 +1,44 @@
+{
+  "id": "20f54af87ab5dbb9589a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:47+00:00",
+  "title": "Developers can now start building with Gemini 2.5 Flash.",
+  "published_at": "2025-04-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview",
+  "description": "Developers can start building with Gemini 2.5 Flash, our fast, cost-efficient thinking model now in preview in the Gemini API in Google AI Studio and Vertex AI.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "23ee76a8fdf5836ef2f57af763058e487d11203c39a51e1d886d5db8fe66edb3",
+  "word_count": 185,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-flash-preview",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It is our first fully hybrid reasoning model, allowing developers to turn thinking on or off"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/20f54af87ab5dbb9589a",
+  "classification_input_hash": "369cfd347214625bf0464a8d832916f2d571c1a0455800649cf0e05cb4bda804"
+}

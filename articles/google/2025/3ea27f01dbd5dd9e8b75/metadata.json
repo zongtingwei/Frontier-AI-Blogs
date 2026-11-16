@@ -1,0 +1,51 @@
+{
+  "id": "3ea27f01dbd5dd9e8b75",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The FACTS Leaderboard: A Comprehensive Benchmark for Large Language Model Factuality",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/FACTS/FACTS_benchmark_suite_paper.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/FACTS/FACTS_benchmark_suite_paper.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/FACTS/FACTS_benchmark_suite_paper.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/FACTS/FACTS_benchmark_suite_paper.pdf"
+  ],
+  "published_at": "2025-12-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/3ea27f01dbd5dd9e8b75",
+  "content_hash": "59217eac408a816cb8c832f1c547be94c0b6a9afd2c28225873c61062f729ecb",
+  "file_hash": "f079762c7a3ce79e725e79fa009fa3afd63eb3cbf77f6507c1f9901640752cb7",
+  "file_path": "files/f079762c7a3ce79e725e79fa009fa3afd63eb3cbf77f6507c1f9901640752cb7.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f079762c7a3ce79e725e79fa009fa3afd63eb3cbf77f6507c1f9901640752cb7",
+      "content_hash": "59217eac408a816cb8c832f1c547be94c0b6a9afd2c28225873c61062f729ecb",
+      "path": "files/f079762c7a3ce79e725e79fa009fa3afd63eb3cbf77f6507c1f9901640752cb7.pdf",
+      "archived_at": "2026-11-16T15:31:20+00:00"
+    }
+  ],
+  "word_count": 9172,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:20+00:00",
+  "last_checked_at": "2026-11-16T15:31:20+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/facts-benchmark-suite-systematically-evaluating-the-factuality-of-large-language-models"
+  ],
+  "content_updated_at": "2026-11-16T15:31:20+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:20+00:00"
+}

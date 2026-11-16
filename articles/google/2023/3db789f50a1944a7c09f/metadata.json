@@ -1,0 +1,54 @@
+{
+  "id": "3db789f50a1944a7c09f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/first-pangenome-reference-nature-paper-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-05-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:35+00:00",
+  "title": "A breakthrough to better represent human genetic diversity",
+  "published_at": "2023-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-05-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/first-pangenome-reference-nature-paper-ai",
+  "description": "Google contributes to a breakthrough in our understanding and representation of human genomics with the first human pangenome reference",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew Carroll"
+  },
+  "resources": [
+    "https://github.com/google/deepvariant"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/deepvariant",
+      "label": "DeepVariant"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "29b41d025e6b9e34534763a92656183e4d0f424cd8e1bfe224f0fbdf4dc8fec1",
+  "word_count": 337,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/first-pangenome-reference-nature-paper-ai",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Unlike the current human reference genome, which represents data from just one person at each point along the DNA, the pangenome reference includes data from many individuals at each position."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2023/3db789f50a1944a7c09f",
+  "classification_input_hash": "36859d918e3bcc2c2d52fd140cf9554260dab13d03e721928eb3f119f1c41156"
+}

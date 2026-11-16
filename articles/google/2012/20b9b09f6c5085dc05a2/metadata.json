@@ -1,0 +1,47 @@
+{
+  "id": "20b9b09f6c5085dc05a2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/10/scheduled-release-track-features-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Scheduled Release track features update 10/1/12",
+  "published_at": "2012-10-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-96287699201195730",
+  "aliases": [],
+  "feed_published_at": "2012-10-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/10/scheduled-release-track-features-update.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-10-03",
+  "content_hash": "988147c255ad48f30282f45c88781f31ea78992da79cab444d29ed83018ce32f",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/10/scheduled-release-track-features-update.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can now +mention others, get new comment notifications via email and respond to comments via email."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/20b9b09f6c5085dc05a2",
+  "classification_input_hash": "db7acee406aca7e15f383b4bccf6594d4044d1322b43b45ba6d9581f8e400165"
+}

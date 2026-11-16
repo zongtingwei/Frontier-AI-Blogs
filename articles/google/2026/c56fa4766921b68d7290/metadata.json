@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/automatically-apply-client-side-encryption-to-confidential-Editors-and-Drive-files-now-available-in-Beta.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files",
   "published_at": "2026-11-05",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:50+00:00",
   "content_updated_at": "2026-11-16T08:38:50+00:00",
   "path": "articles/google/2026/c56fa4766921b68d7290",
-  "classification_input_hash": "81b77a8780fa904acccae5f2ba977005545cf5c9a0a81a4adef1745f31597d68"
+  "classification_input_hash": "81b77a8780fa904acccae5f2ba977005545cf5c9a0a81a4adef1745f31597d68",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5586200335557029247",
+  "source_language": "en"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "30e517b55b5c6f42b9d2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/04/Sites-Migration-Reminder-April-2021.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Reminder: Website creation in classic Google Sites will no longer be available starting May 15, 2021",
+  "published_at": "2021-04-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7664752063040086559",
+  "aliases": [],
+  "feed_published_at": "2021-04-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/04/Sites-Migration-Reminder-April-2021.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-04-20",
+  "content_hash": "bd6740f9611efa242cc74c3dceaaceefd7479ad85a7a2d7c889cbc842d5939fa",
+  "word_count": 500,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/04/Sites-Migration-Reminder-April-2021.html",
+  "last_checked_at": "2026-11-16T11:11:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Use the Classic Sites Manager to help your users make the transition."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:28+00:00",
+  "content_updated_at": "2026-11-16T11:11:28+00:00",
+  "path": "articles/google/2021/30e517b55b5c6f42b9d2",
+  "classification_input_hash": "1cd452b46b86c3df5cc2d1a359f47e6febcc74d73c9e752d42131979bb5396df"
+}

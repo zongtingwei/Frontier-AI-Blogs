@@ -1,0 +1,43 @@
+{
+  "id": "3eceb20cebfea71ae8c1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/scams-fraud-protection",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:05+00:00",
+  "title": "Our fight against fraud: 5 ways we’re keeping you safer",
+  "published_at": "2026-05-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/scams-fraud-protection",
+  "description": "We’re committed to building AI-driven protections and collaborating with industry and governments to keep you safe from scams and fraud.",
+  "author": {
+    "@type": "Person",
+    "name": "Karen Courington"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "22ac05367f708aa4921416f856e0757d05d59b076e45a237c223bd2ea26b5b9c",
+  "word_count": 848,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/scams-fraud-protection",
+  "last_checked_at": "2026-11-16T11:05:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:12+00:00",
+  "content_updated_at": "2026-11-16T11:05:12+00:00",
+  "path": "articles/google/2026/3eceb20cebfea71ae8c1",
+  "classification_input_hash": "0f1bc69902c44a08615aeed0e84708d1eea2b5f616d484f51deb0af99a55c7ea"
+}

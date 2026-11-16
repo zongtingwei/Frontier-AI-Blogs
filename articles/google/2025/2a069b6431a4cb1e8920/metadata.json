@@ -1,0 +1,47 @@
+{
+  "id": "2a069b6431a4cb1e8920",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/family-link-updates-february-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "title": "Google Family Link brings new supervision tools for parents",
+  "published_at": "2025-02-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/family-link-updates-february-2025",
+  "description": "Google Family Link is introducing new features that help families foster healthy digital habits.",
+  "author": {
+    "@type": "Person",
+    "name": "Wendi Rieb"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "34883b53cd34d873e41eb36db4182d18a5e05c7e116545524e9d7f81e30de6db",
+  "word_count": 489,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/family-link-updates-february-2025",
+  "last_checked_at": "2026-11-16T11:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "School time can help reduce distractions, by scheduling limited phone functionality and silenced notifications during school hours."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:02+00:00",
+  "content_updated_at": "2026-11-16T11:10:02+00:00",
+  "path": "articles/google/2025/2a069b6431a4cb1e8920",
+  "classification_input_hash": "c92be02aa82c354a869728b921f18007f05dc111bcfa458b2aa4b29810f2532c"
+}

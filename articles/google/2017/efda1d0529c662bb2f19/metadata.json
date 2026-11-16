@@ -1,0 +1,47 @@
+{
+  "id": "efda1d0529c662bb2f19",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/10/new-calendar-user-interface17.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Time for a refresh: meet the new Google Calendar for web",
+  "published_at": "2017-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4226576545976149295",
+  "aliases": [],
+  "feed_published_at": "2017-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/10/new-calendar-user-interface17.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-10-17",
+  "content_hash": "f41b653dac3ba1d75544ab14c4ffed640161529d5e6bb1890764f559eba3c0a2",
+  "word_count": 762,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/10/new-calendar-user-interface17.html",
+  "last_checked_at": "2026-11-16T11:12:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help you manage your time more efficiently and get more done"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:51+00:00",
+  "content_updated_at": "2026-11-16T11:12:51+00:00",
+  "path": "articles/google/2017/efda1d0529c662bb2f19",
+  "classification_input_hash": "e290872132643d0871771927b82b994e8d257ed590794edce149e2046fe505b9"
+}

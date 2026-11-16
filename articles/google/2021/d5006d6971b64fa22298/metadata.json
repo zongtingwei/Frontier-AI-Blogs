@@ -1,0 +1,47 @@
+{
+  "id": "d5006d6971b64fa22298",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/08/view-embedded-office-files-in-your.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "View embedded Office files in your documents",
+  "published_at": "2021-08-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3618332676683411603",
+  "aliases": [],
+  "feed_published_at": "2021-08-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/08/view-embedded-office-files-in-your.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-08-31",
+  "content_hash": "d977a5eaad0d092233c497cc8fd07d87472b5c90135685b74fd42aedba626d78",
+  "word_count": 213,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/08/view-embedded-office-files-in-your.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature enables you to access embedded Office files within your existing Office files from Docs, Sheets, and Slides for a seamless work experience."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/d5006d6971b64fa22298",
+  "classification_input_hash": "e64dd33f114dadd97665ffdcc400af5c0e0ad0276472c051a34c57d03b15190a"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "6e5b9ed9048d421fbae8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/an-important-step-towards-improved-quantum-computers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-05-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:35+00:00",
+  "title": "An important step towards improved quantum computers",
+  "published_at": "2023-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-05-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/an-important-step-towards-improved-quantum-computers",
+  "description": "Google shares an overview of the world’s first observation of non-Abelian braiding.",
+  "author": {
+    "@type": "Person",
+    "name": "Trond Andersen"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2210.10255",
+    "https://arxiv.org/abs/quant-ph/9707021"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2210.10255",
+      "label": "October 2022"
+    },
+    {
+      "url": "https://arxiv.org/abs/quant-ph/9707021",
+      "label": "topological quantum computation"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ce818288d3429f6d070b68ca5112d4c05acaf4c391ca77bd20704f0fb403484e",
+  "word_count": 301,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/an-important-step-towards-improved-quantum-computers",
+  "last_checked_at": "2026-11-16T11:10:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:40+00:00",
+  "content_updated_at": "2026-11-16T11:10:40+00:00",
+  "path": "articles/google/2023/6e5b9ed9048d421fbae8",
+  "classification_input_hash": "91d5d1773f0bce02f0e80512dacaa162adb0b38252520e5cd7d7f0a87381d31f"
+}

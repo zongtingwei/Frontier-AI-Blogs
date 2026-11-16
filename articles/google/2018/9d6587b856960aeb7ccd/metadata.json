@@ -1,0 +1,63 @@
+{
+  "id": "9d6587b856960aeb7ccd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:30+00:00",
+  "title": "A major milestone for the treatment of eye disease",
+  "published_at": "2018-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-25",
+  "canonical_url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease",
+  "description": "We are delighted to announce the results of the first phase of our joint research partnership with Moorfields Eye Hospital, which could potentially transform the management of sight-threatening eye d…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-major-milestone-for-the-treatment-of-eye-disease/De%20Fauw%20et.%20al%20Nature%20Medicine%202018.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-major-milestone-for-the-treatment-of-eye-disease/De%20Fauw%20et.%20al%20Nature%20Medicine%202018.pdf",
+      "label": "initial research"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-major-milestone-for-the-treatment-of-eye-disease/De%20Fauw%20et.%20al%20Nature%20Medicine%202018.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "31cda79547f353c6baf93791811059194878d8b787edaa78421c080f0e3c5bbc",
+  "word_count": 980,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "It can correctly recommend how patients should be referred for treatment for over 50 sight-threatening eye diseases as accurately as world-leading expert doctors."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2018/9d6587b856960aeb7ccd",
+  "classification_input_hash": "a4a84a56902c2a0d9e499d72a1d0179bdc4557ee8b8b14fbdd5984c77d971e76"
+}

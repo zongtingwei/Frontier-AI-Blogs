@@ -1,0 +1,47 @@
+{
+  "id": "d80f70baabb7fa415576",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/08/new-url-and-multiple-account-sign-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "New URL and multiple account sign-in  for the Admin console",
+  "published_at": "2013-08-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2599858144392282870",
+  "aliases": [],
+  "feed_published_at": "2013-08-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/08/new-url-and-multiple-account-sign-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-08-06",
+  "content_hash": "dca4ea40798c8aa0619a6befa6fe1d775ff3ddb9335f96f8b7a947752c3f3971",
+  "word_count": 96,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/08/new-url-and-multiple-account-sign-in.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins who manage multiple domains can quickly switch between accounts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/d80f70baabb7fa415576",
+  "classification_input_hash": "6fde06c40bc48e2e840c4ad309eb2715212150d262e0ffd712c4d4dac258bdef"
+}

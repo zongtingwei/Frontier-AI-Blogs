@@ -1,0 +1,47 @@
+{
+  "id": "554c1f4b62f6c9ab1b56",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/google-meet-hardware-admin-log-event-improvements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Improving Google Meet hardware admin log events with more granular information",
+  "published_at": "2025-07-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5942873670834109085",
+  "aliases": [],
+  "feed_published_at": "2025-07-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/google-meet-hardware-admin-log-event-improvements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-01",
+  "content_hash": "74cd72edf2e0917454479cd8198be7e1d2e83cde68b64ae6726f71b9eba1bb89",
+  "word_count": 446,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/google-meet-hardware-admin-log-event-improvements.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can use the time in between to update any scripts or rules to align with the new log events."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/554c1f4b62f6c9ab1b56",
+  "classification_input_hash": "6251537ae2a3dc3fe3f167a0d2358625ec2cf2c0436caa4dd5a68236450e203d"
+}

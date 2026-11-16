@@ -1,0 +1,49 @@
+{
+  "id": "994b8aff1de5b309ab7b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/google-pics-brings-pro-level-ai-image-creation-and-editing-to-Google-Workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Pics brings pro-level AI image creation and editing to Google Workspace",
+  "published_at": "2026-09-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6928474757932951529",
+  "aliases": [],
+  "feed_published_at": "2026-09-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/google-pics-brings-pro-level-ai-image-creation-and-editing-to-Google-Workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-01",
+  "content_hash": "9fcc9500bd070d22ceb7db83e5497fc1d7f8d32f984e309ea900968075d384b0",
+  "word_count": 500,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/google-pics-brings-pro-level-ai-image-creation-and-editing-to-Google-Workspace.html",
+  "last_checked_at": "2026-11-16T11:02:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Generate or refine images using text prompts—Pics offers multiple variations to ensure you always capture the perfect visual",
+    "productivity": "Simply select an image in Google Docs or Slides, and a single click lets you edit it using Pics' full suite of precision AI tools without having to switch apps or tabs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:47+00:00",
+  "content_updated_at": "2026-11-16T11:02:47+00:00",
+  "path": "articles/google/2026/994b8aff1de5b309ab7b",
+  "classification_input_hash": "dd2efe08721c582196237f12998a7e6865f9807f6f80d841149e6f54a82d4845"
+}

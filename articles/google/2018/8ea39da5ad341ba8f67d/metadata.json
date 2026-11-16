@@ -1,0 +1,69 @@
+{
+  "id": "8ea39da5ad341ba8f67d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/scaling-streams-with-google",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:27+00:00",
+  "title": "Scaling Streams with Google",
+  "published_at": "2018-11-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/scaling-streams-with-google",
+  "description": "We’re excited to announce that the team behind Streams - our mobile app that supports doctors and nurses to deliver faster, better care to patients - will be joining Google.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    },
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1809.04430",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1809.04430",
+      "label": "planning cancer radiotherapy treatment"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "fb4cce20f746c1e96c461a374f96c5afa2012029ae10c06c1579703df4a6bb9c",
+  "word_count": 472,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/scaling-streams-with-google",
+  "last_checked_at": "2026-11-16T11:06:35+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Over the past three years we’ve built a team of experts in what it takes to deploy clinical tools in practice - engineers, clinicians, translational researchers and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:35+00:00",
+  "content_updated_at": "2026-11-16T11:06:35+00:00",
+  "path": "articles/google/2018/8ea39da5ad341ba8f67d",
+  "classification_input_hash": "a0de769c8f3ce519e23c8ac860329f2c6c8a60af1887126a0c284419b8b1830c"
+}

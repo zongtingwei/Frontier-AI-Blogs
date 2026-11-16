@@ -1,0 +1,49 @@
+{
+  "id": "9eee0c6df53fb2157442",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-cloud-media-entertainment",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:49+00:00",
+  "title": "4 ways media and entertainment companies are using Gemini",
+  "published_at": "2025-04-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-04",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-cloud-media-entertainment",
+  "description": "When Gemini helps with tedious tasks, teams can focus on creativity.",
+  "author": {
+    "@type": "Person",
+    "name": "Anshul Kapoor"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4bf39957211a262f4b0d193b4bd9df97440f590bb66747f8445144e464170138",
+  "word_count": 517,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-cloud-media-entertainment",
+  "last_checked_at": "2026-11-16T11:09:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini can help optimize content libraries, extracting important metadata from videos, images, audio files or text.",
+    "productivity": "With help from Gemini, FOX Sports automated the previously manual process of searching and tagging video content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:56+00:00",
+  "content_updated_at": "2026-11-16T11:09:56+00:00",
+  "path": "articles/google/2025/9eee0c6df53fb2157442",
+  "classification_input_hash": "9e8938e52de49de798a86df325bba6958cc8b443df88a773f7e50673c9435212"
+}

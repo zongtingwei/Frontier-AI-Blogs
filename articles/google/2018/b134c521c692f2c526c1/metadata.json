@@ -1,0 +1,47 @@
+{
+  "id": "b134c521c692f2c526c1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/01/more-menu-improvements-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "More menu improvements in Google Docs and Slides",
+  "published_at": "2018-01-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4268512614622406672",
+  "aliases": [],
+  "feed_published_at": "2018-01-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/01/more-menu-improvements-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-01-18",
+  "content_hash": "678974aa25342493b16b345d3d00af483abeffb82fec174768c204a635136330",
+  "word_count": 359,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/01/more-menu-improvements-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re making some changes to the menus and toolbars in Google Docs and Slides"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:50+00:00",
+  "content_updated_at": "2026-11-16T11:12:50+00:00",
+  "path": "articles/google/2018/b134c521c692f2c526c1",
+  "classification_input_hash": "be51b6099b173e82c0369c1943b386debf12e9ffce5acfbfb24fe2cfffadca88"
+}

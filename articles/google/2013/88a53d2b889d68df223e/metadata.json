@@ -1,0 +1,43 @@
+{
+  "id": "88a53d2b889d68df223e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/asking-us-government-to-allow-google-to",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:15+00:00",
+  "title": "Asking the U.S. government to allow Google to publish more national security request data",
+  "published_at": "2013-06-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-03-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/asking-us-government-to-allow-google-to",
+  "description": "This morning we sent the following letter to the offices of the Attorney General and the Federal Bureau of Investigation.",
+  "author": {
+    "@type": "Person",
+    "name": "David Drummond"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0859e830aae2a6dde3ea33a79c302ef76be80d2622fb7978162eda7172c4b4b6",
+  "word_count": 313,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/asking-us-government-to-allow-google-to",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2013/88a53d2b889d68df223e",
+  "classification_input_hash": "3432e35260756e5745075927040e455d1e53df61a71ce8e600e77a74d89ca5d9"
+}

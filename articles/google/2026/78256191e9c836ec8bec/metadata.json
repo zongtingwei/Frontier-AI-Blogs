@@ -1,0 +1,47 @@
+{
+  "id": "78256191e9c836ec8bec",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/convert-your-google-slides-to-videos-in-7-additional-languages.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Convert your Google Slides to videos in 7 additional languages ",
+  "published_at": "2026-07-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1724994129220633419",
+  "aliases": [],
+  "feed_published_at": "2026-07-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:03:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/convert-your-google-slides-to-videos-in-7-additional-languages.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-08",
+  "content_hash": "5482c0efac76c939a66b6842f38ba4959e738f9bd8a3a63a806b41916a16fce6",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/convert-your-google-slides-to-videos-in-7-additional-languages.html",
+  "last_checked_at": "2026-11-16T11:03:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "with AI-generated scripts, voiceovers, background music, and animations for presentations and accounts in English."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:05+00:00",
+  "content_updated_at": "2026-11-16T11:03:05+00:00",
+  "path": "articles/google/2026/78256191e9c836ec8bec",
+  "classification_input_hash": "61e8fbdf1a310d0d37232d2de312154567f9473ec08ecfceb2018a404c91b8a6"
+}

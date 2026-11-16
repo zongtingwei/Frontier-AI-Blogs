@@ -1,0 +1,47 @@
+{
+  "id": "d52c8120ed8e67469105",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/06/additional-audit-logging-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Additional audit-logging for Marketplace apps usage",
+  "published_at": "2014-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6924954967236583468",
+  "aliases": [],
+  "feed_published_at": "2014-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/06/additional-audit-logging-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-06-16",
+  "content_hash": "b794ea960d553eddae8eef81a6efcd5450b0f3f87e9e50068f5e936d47eb7bf6",
+  "word_count": 85,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/06/additional-audit-logging-for.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now view logs for whenever they install/uninstall a GAM app and when they grant/revoke data grants for an app."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/d52c8120ed8e67469105",
+  "classification_input_hash": "d527533699b618c42ebd17ccc1371a7a91b24534548f298c58259e65dbb9b1b6"
+}

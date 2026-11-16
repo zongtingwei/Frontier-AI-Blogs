@@ -1,0 +1,44 @@
+{
+  "id": "0558cf0fabf02ceec128",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/strengthening-the-google-apps-ecosystem_3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:24+00:00",
+  "title": "Strengthening the G Suite ecosystem",
+  "published_at": "2015-11-03",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/strengthening-the-google-apps-ecosystem_3",
+  "description": "Today we'll start recommending applications that help our customers get the most out of the cloud.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "71bda4e7055fdb91f5d46b4429e930e21079206f48a8a26ca111e0319d971224",
+  "word_count": 640,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/strengthening-the-google-apps-ecosystem_3",
+  "last_checked_at": "2026-11-16T11:21:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These apps are reviewed by Google and an independent third-party security firm to make sure that these solutions are safe and reliable, and meet our requirements for high quality integrations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:35+00:00",
+  "content_updated_at": "2026-11-16T11:21:35+00:00",
+  "path": "articles/google/2015/0558cf0fabf02ceec128",
+  "classification_input_hash": "b05a6c158af6516d861da10f3ff33623705d57e9adbef0256ff7c7aff32fe18c"
+}

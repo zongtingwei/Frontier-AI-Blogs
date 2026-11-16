@@ -1,0 +1,47 @@
+{
+  "id": "39da1a7a434596c0fb58",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-featured-notebooks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:43+00:00",
+  "title": "Try featured notebooks on selected topics in NotebookLM",
+  "published_at": "2025-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-featured-notebooks",
+  "description": "NotebookLM is adding featured notebooks, with works selected by partners like The Atlantic and The Economist.",
+  "author": {
+    "@type": "Person",
+    "name": "Steven Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fe48ae3eda51288d62df947a688ea887516c9ea549f753d0905d3e3e1c5ae11a",
+  "word_count": 529,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-featured-notebooks",
+  "last_checked_at": "2026-11-16T11:18:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Each collection lets you explore the content using all of NotebookLM's signature features."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:54+00:00",
+  "content_updated_at": "2026-11-16T11:18:54+00:00",
+  "path": "articles/google/2025/39da1a7a434596c0fb58",
+  "classification_input_hash": "ce9b7cd257754c766d9579bc7b66b05107cac5e8ddf15359940f81ee1cc39aa4"
+}

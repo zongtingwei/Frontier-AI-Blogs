@@ -1,0 +1,47 @@
+{
+  "id": "f8f0f20be6d374c8c11f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Find your routine next steps on the post-meeting screen in Google Meet",
+  "published_at": "2026-10-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8250866675976525898",
+  "aliases": [],
+  "feed_published_at": "2026-10-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-12",
+  "content_hash": "89abe9d6279e6c6864a1c6f103d3c1cd5a7be8822cc02804bdb743564b540215",
+  "word_count": 384,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/find-your-routine-next-steps-on-post-meeting-screen-in-Google-Meet.html",
+  "last_checked_at": "2026-11-16T11:02:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We are starting out with just two routine next steps, draft a follow-up email and add action items to Google Tasks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:32+00:00",
+  "content_updated_at": "2026-11-16T11:02:32+00:00",
+  "path": "articles/google/2026/f8f0f20be6d374c8c11f",
+  "classification_input_hash": "f32768b81520ba29fd5e4d3bec5cc79b9cdce7e6b902594c52eb51983860f53e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "1f073ac84619f9d87658",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/07/find-exactly-what-you-want-in-google_31.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Find exactly what you want in Google+ with new search options and filters",
+  "published_at": "2017-07-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6759687726987675249",
+  "aliases": [],
+  "feed_published_at": "2017-07-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/07/find-exactly-what-you-want-in-google_31.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-07-31",
+  "content_hash": "4f2e4dd8b03d89e5bb89e6cfc7c1b0f148f4e3bf80829b5a34611bbd5ec6bf43",
+  "word_count": 386,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/07/find-exactly-what-you-want-in-google_31.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can now filter content by five categories: “All,” “Posts,” “Communities,” “Collections,” and “People & Pages.”"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/1f073ac84619f9d87658",
+  "classification_input_hash": "4a25a5339d7177431304b72d76bf4f16457487134f380fc520943df305408ed9"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "3cb1a28dae7929c2fd29",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/speak-naturally-gemini-app-mac-os",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:57+00:00",
+  "title": "Gemini for macOS adds new natural language capabilities",
+  "published_at": "2026-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/speak-naturally-gemini-app-mac-os",
+  "description": "A look at how the Gemini app for macOS now lets you speak naturally to get clean transcriptions, edits, and summaries just using your voice.",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Friedman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4b2e253150b566c046f784d4293e01ed7c8b0f482589fb713b3a8d3ce504ea17",
+  "word_count": 303,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/speak-naturally-gemini-app-mac-os",
+  "last_checked_at": "2026-11-16T11:03:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "automatically removing the “ums” and “ahs,” catching mid-sentence corrections, and dropping the formatted text instantly at your cursor.",
+    "productivity": "Highlight text anywhere on your screen and use your voice to instantly rewrite it, tweak the tone, and drop the polished version right where you need it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:04+00:00",
+  "content_updated_at": "2026-11-16T11:03:04+00:00",
+  "path": "articles/google/2026/3cb1a28dae7929c2fd29",
+  "classification_input_hash": "3af953234558262900d82d47e28fd417d9966c0de103ac67efc82985e5f810b7"
+}

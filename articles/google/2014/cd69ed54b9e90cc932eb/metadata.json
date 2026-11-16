@@ -1,0 +1,47 @@
+{
+  "id": "cd69ed54b9e90cc932eb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/03/the-new-google-sheets-is-now-default.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "The new Google Sheets is now the default option",
+  "published_at": "2014-03-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8640866980199218682",
+  "aliases": [],
+  "feed_published_at": "2014-03-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/03/the-new-google-sheets-is-now-default.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-03-21",
+  "content_hash": "ec5fafa8527374f029720c30bff21fb4e554a99d7fc2d4b8417e77131ed88483",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/03/the-new-google-sheets-is-now-default.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new version is faster and can support larger spreadsheets"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/cd69ed54b9e90cc932eb",
+  "classification_input_hash": "643798b147d8186afa460cbc799e301529d8e5009eca29e0d5c78bc4a54ca069"
+}

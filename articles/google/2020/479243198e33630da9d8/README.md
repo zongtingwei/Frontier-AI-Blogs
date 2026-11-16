@@ -1,0 +1,17 @@
+# DDSP 与 Tone Transfer：将人声等声音转换为乐器音色
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2020.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2020-10-01
+
+博客介绍 Google Research 的 Magenta 团队开发的开源技术 DDSP，通过学习乐器的声音特征，将其映射到人声、口哨或其他输入声音。它直接建模音频频率，不依赖西方音乐的固定音符规则，旨在支持更广泛的音乐文化。团队当时还推出 Tone Transfer，供用户录音或使用示例体验音色转换，并强调这是一种需要创作技巧和思考的实验性工具。
+
+### 用途
+
+可用于理解音色转换与自动作曲的区别，并为音乐创作中的声音重塑、输入素材选择及工具交互设计提供参考。
+
+### 证据与限制
+
+原文明确 DDSP 不会自行创作音乐；没有给出音质评测、支持乐器的完整清单，或证明其已消除音乐文化偏差的实验结果。
+
+[原文](https://blog.google/innovation-and-ai/products/what-if-you-could-turn-your-voice-any-instrument)

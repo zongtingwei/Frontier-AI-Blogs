@@ -1,0 +1,47 @@
+{
+  "id": "81e51424c44bf0feaff9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/02/quick-access-for-docs-now-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Quick Access for Docs now available",
+  "published_at": "2018-02-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2016389303683213205",
+  "aliases": [],
+  "feed_published_at": "2018-02-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/02/quick-access-for-docs-now-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-02-28",
+  "content_hash": "e74e5cb7f59a8a09239f0080f5aaae8ee31e9e9cc2f7835e4f7489e1277d02cc",
+  "word_count": 212,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/02/quick-access-for-docs-now-available.html",
+  "last_checked_at": "2026-11-16T11:12:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Quick Access for Docs uses artificial intelligence to suggest relevant files based on signals like Drive activity and information in your documents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:46+00:00",
+  "content_updated_at": "2026-11-16T11:12:46+00:00",
+  "path": "articles/google/2018/81e51424c44bf0feaff9",
+  "classification_input_hash": "8d7cdc14f53e8ad923107cfcdeb257a9fb8231c408c0165bf9c15169f8a13ac4"
+}

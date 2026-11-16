@@ -1,0 +1,43 @@
+{
+  "id": "933e78a94f713b4cdd5e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-news-recap-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:48+00:00",
+  "title": "60 of our biggest AI announcements in 2025",
+  "published_at": "2025-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-news-recap-2025",
+  "description": "Look back on Google AI news in 2025 across Gemini, Search, Pixel and more products.",
+  "author": {
+    "@type": "Person",
+    "name": "Zahra Thompson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1110b0a16e65f16c3c418224fbc8ef65ce7ea6a1c4a2b25213d757a8b592b6d6",
+  "word_count": 858,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-news-recap-2025",
+  "last_checked_at": "2026-11-16T11:07:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:55+00:00",
+  "content_updated_at": "2026-11-16T11:07:55+00:00",
+  "path": "articles/google/2025/933e78a94f713b4cdd5e",
+  "classification_input_hash": "20e1e732b481c582e9d9465a914d70187f08f97d5c4f19ff46ea7fdbc8bea789"
+}

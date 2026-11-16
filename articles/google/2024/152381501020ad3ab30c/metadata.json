@@ -1,0 +1,47 @@
+{
+  "id": "152381501020ad3ab30c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/new-templates-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Build high-quality, modern documents faster in Google Docs with 40 new templates ",
+  "published_at": "2024-12-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6778916883795036939",
+  "aliases": [],
+  "feed_published_at": "2024-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/new-templates-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-10",
+  "content_hash": "0c0a7eaced0687a2f8bc1c398daa084104ac293c04ec1b4b83d55df146dde0f1",
+  "word_count": 321,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/new-templates-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Docs templates help users save time since they don’t have to build documents from scratch"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2024/152381501020ad3ab30c",
+  "classification_input_hash": "e7c570e793eebf482450cb5dcd124c78e27fb5ca2d30f19601a766c9246839f1"
+}

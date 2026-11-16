@@ -1,0 +1,47 @@
+{
+  "id": "132bc410a4f9f25818a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-comprehensive-audit-logs-for-Gemini-Notebook-in-the-Workspace-Admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Introducing comprehensive audit logs for Gemini Notebook in the Workspace Admin console",
+  "published_at": "2026-09-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6055179217265589427",
+  "aliases": [],
+  "feed_published_at": "2026-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/introducing-comprehensive-audit-logs-for-Gemini-Notebook-in-the-Workspace-Admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-03",
+  "content_hash": "516d7d0dc71bac61f5f0135d19bf0061e57eba1c69b490851a07082a54b99bcf",
+  "word_count": 296,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/introducing-comprehensive-audit-logs-for-Gemini-Notebook-in-the-Workspace-Admin-console.html",
+  "last_checked_at": "2026-11-16T11:02:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These audit logs can be exported and reviewed using BigQuery or accessed directly within the Admin console using the security investigation tool."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:46+00:00",
+  "content_updated_at": "2026-11-16T11:02:46+00:00",
+  "path": "articles/google/2026/132bc410a4f9f25818a6",
+  "classification_input_hash": "ff989a6a34e2103792ccb4c684dd083658114505ce398a5bc3d7c012ef1fc51d"
+}

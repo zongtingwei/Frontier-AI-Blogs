@@ -1,0 +1,47 @@
+{
+  "id": "a07586fc5cbf3c99fb91",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/enhanced-menus-google-slides-drawings .html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Enhanced menus in Google Slides and Drawings improves findability of key features ",
+  "published_at": "2022-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5901980636600348076",
+  "aliases": [],
+  "feed_published_at": "2022-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/enhanced-menus-google-slides-drawings .html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-17",
+  "content_hash": "282add5f1dedbcf3cb5dc9bc3568661b9ac8ca81f1b123663bc8e92bb14999bb",
+  "word_count": 181,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/enhanced-menus-google-slides-drawings .html",
+  "last_checked_at": "2026-11-16T11:10:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "make it easier to locate the most commonly-used features"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:51+00:00",
+  "content_updated_at": "2026-11-16T11:10:51+00:00",
+  "path": "articles/google/2022/a07586fc5cbf3c99fb91",
+  "classification_input_hash": "98b55ee6bbd095e11312f530184766bd1ccaa5c0189824458fe45a33bc2f8611"
+}

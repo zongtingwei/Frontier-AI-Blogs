@@ -1,0 +1,51 @@
+{
+  "id": "5cb223d50dcd1cfd5a78",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Pushing the frontiers of density functionals by solving the fractional electron problem",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/papers/Data_Driven_Density_Functional_Design/data_driven_density_functional_design_unformatted.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/5cb223d50dcd1cfd5a78",
+  "content_hash": "6fcd9734fb368c2887af852c0214c6e95546dd6bb5779ea404fc280a7fd6379a",
+  "file_hash": "452b855a4390aaead0ef409b4edbcc25c18f575938e80ba70d19cca5ff57e72f",
+  "file_path": "files/452b855a4390aaead0ef409b4edbcc25c18f575938e80ba70d19cca5ff57e72f.pdf",
+  "pages": 61,
+  "extraction_quality": {
+    "pages": 61,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "452b855a4390aaead0ef409b4edbcc25c18f575938e80ba70d19cca5ff57e72f",
+      "content_hash": "6fcd9734fb368c2887af852c0214c6e95546dd6bb5779ea404fc280a7fd6379a",
+      "path": "files/452b855a4390aaead0ef409b4edbcc25c18f575938e80ba70d19cca5ff57e72f.pdf",
+      "archived_at": "2026-11-16T15:25:09+00:00"
+    }
+  ],
+  "word_count": 17809,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:09+00:00",
+  "last_checked_at": "2026-11-16T15:25:09+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:25:09+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:09+00:00"
+}

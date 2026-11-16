@@ -1,0 +1,47 @@
+{
+  "id": "e50e0b5657e70d64c42a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/vmware-and-pivotal-launch-new-hybrid-kubernetes-solution-optimized-gcp",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-08-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:06+00:00",
+  "title": "Expanding Kubernetes in the enterprise: Google Container Engine + Pivotal Container Service",
+  "published_at": "2017-08-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-08-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/vmware-and-pivotal-launch-new-hybrid-kubernetes-solution-optimized-gcp",
+  "description": "Introducing Pivotal Container Service™ (PKS), a new service that enables enterprises and service providers to deliver production-ready Kubernetes on VMware vSphere and Google Cloud Platform (GCP).",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ab2f095e73118952e4a22ad3dd1a89164d53b5e05545aaf395439de7368cfdd5",
+  "word_count": 741,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/vmware-and-pivotal-launch-new-hybrid-kubernetes-solution-optimized-gcp",
+  "last_checked_at": "2026-11-16T11:21:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Release-level synchronization lets developers and operators build their applications for on-premises or public cloud targets without having to worry about platform drift or compatibility."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:17+00:00",
+  "content_updated_at": "2026-11-16T11:21:17+00:00",
+  "path": "articles/google/2017/e50e0b5657e70d64c42a",
+  "classification_input_hash": "a2c143d9c5cd08dbffa3bb269b7cbd2f558de8cdf6653298dda850fbf8f712cf"
+}

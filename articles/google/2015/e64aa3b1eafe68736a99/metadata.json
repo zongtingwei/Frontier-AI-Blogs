@@ -1,0 +1,47 @@
+{
+  "id": "e64aa3b1eafe68736a99",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/08/new-features-in-google-docs-and-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New features in the Google Docs and Sheets mobile apps",
+  "published_at": "2015-08-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3567514125522427757",
+  "aliases": [],
+  "feed_published_at": "2015-08-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/08/new-features-in-google-docs-and-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-08-20",
+  "content_hash": "49ae24b445390bd0ad001c66f51b5c2a814906d45626b2a03f1c3fa24bdfdc09",
+  "word_count": 355,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/08/new-features-in-google-docs-and-sheets.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Simply select the data you want to repeat, as well as the cells where you want to repeat that data"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/e64aa3b1eafe68736a99",
+  "classification_input_hash": "c692edaa64c9e988b005b46ec2b936d14bb61d3cdf756d62733fcde4be22d73c"
+}

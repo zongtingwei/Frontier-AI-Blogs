@@ -1,0 +1,47 @@
+{
+  "id": "053d1e27a8ee5ce9803e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/07/announcing-training-for-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Announcing Training for Google Apps ",
+  "published_at": "2016-07-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3391822726034279610",
+  "aliases": [],
+  "feed_published_at": "2016-07-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/07/announcing-training-for-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-07-20",
+  "content_hash": "0d461e381680291269d56b2a1c2bca72c5a0d2994f87a00aff14196f7249c123",
+  "word_count": 459,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/07/announcing-training-for-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Training for Google Apps acts like a virtual coach inside of the Google Apps interface."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/053d1e27a8ee5ce9803e",
+  "classification_input_hash": "d80bc1b7dcef3301d7999c28774f0f8e4b4256e899c556c0cdbd5b853eba220c"
+}

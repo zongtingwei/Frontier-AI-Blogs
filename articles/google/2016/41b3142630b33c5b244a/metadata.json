@@ -1,0 +1,43 @@
+{
+  "id": "41b3142630b33c5b244a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-tokyo-region-now-open-for-business",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-11-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:28+00:00",
+  "title": "Google Cloud Platform Tokyo region now open for business",
+  "published_at": "2016-11-08",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-tokyo-region-now-open-for-business",
+  "description": "Google Cloud Platform continues to rapidly expand our global footprint. Today, we're lighting up our latest cloud region in Tokyo – asia-northeast1.",
+  "author": {
+    "@type": "Person",
+    "name": "Varun Sakalkar"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "36d12f6e1f964a82d60e8dd85e91fdb6a3c8a2beb3ece8b67eb02f24c5664a3b",
+  "word_count": 776,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-tokyo-region-now-open-for-business",
+  "last_checked_at": "2026-11-16T11:21:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:39+00:00",
+  "content_updated_at": "2026-11-16T11:21:39+00:00",
+  "path": "articles/google/2016/41b3142630b33c5b244a",
+  "classification_input_hash": "d11a68611b757b6f68edb7fca37ca62ceeefd97764b850885b2c6171bfdb7e7e"
+}

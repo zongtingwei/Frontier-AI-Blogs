@@ -1,0 +1,107 @@
+{
+  "id": "7e9c935676c4b7f36bef",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/spurious-normativity-enhances-learning-of-compliance-and-enforcement-behavior-in-artificial-agents",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:11+00:00",
+  "title": "Spurious normativity enhances learning of compliance and enforcement behavior in artificial agents",
+  "published_at": "2022-01-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/spurious-normativity-enhances-learning-of-compliance-and-enforcement-behavior-in-artificial-agents",
+  "description": "In our recent paper we explore how multi-agent deep reinforcement learning can serve as a model of complex social interactions, like the formation of social norms. This new class of models could prov…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Raphael Koster"
+    },
+    {
+      "@type": "Person",
+      "name": "Dylan Hadfield-Menell"
+    },
+    {
+      "@type": "Person",
+      "name": "Richard Everett"
+    },
+    {
+      "@type": "Person",
+      "name": "Laura Weidinger"
+    },
+    {
+      "@type": "Person",
+      "name": "Gillian Hadfield"
+    },
+    {
+      "@type": "Person",
+      "name": "Joel Leibo"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2103.04982",
+    "https://arxiv.org/abs/2108.02755",
+    "https://arxiv.org/pdf/1702.03037.pdf",
+    "https://arxiv.org/pdf/1707.06600.pdf",
+    "https://doi.org/10.1016/S0899-8256(03)00114-3",
+    "https://doi.org/10.1038/s41893-019-0419-7",
+    "https://doi.org/10.1126/science.1172133",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://doi.org/10.1126/science.1172133",
+      "label": "social-ecological systems"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41893-019-0419-7",
+      "label": "more complex"
+    },
+    {
+      "url": "https://doi.org/10.1016/S0899-8256(03)00114-3",
+      "label": "behavior of oligopolistic firms"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1702.03037.pdf",
+      "label": "implement their strategic choices"
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.04982",
+      "label": "study"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1707.06600.pdf",
+      "label": "territoriality"
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.02755",
+      "label": "design a tax code that fosters productivity and fairness"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7a7b50a592591aabe75e2a68fcce7975caf3264940e12c862b9035a181bdfa42",
+  "word_count": 1381,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/spurious-normativity-enhances-learning-of-compliance-and-enforcement-behavior-in-artificial-agents",
+  "last_checked_at": "2026-11-16T11:04:18+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:18+00:00",
+  "content_updated_at": "2026-11-16T11:04:18+00:00",
+  "path": "articles/google/2022/7e9c935676c4b7f36bef",
+  "classification_input_hash": "a993f0391c07955376f9639d42697742320bf3a09a6639da25a95704532f773b"
+}

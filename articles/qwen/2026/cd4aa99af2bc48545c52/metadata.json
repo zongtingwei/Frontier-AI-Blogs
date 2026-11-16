@@ -8,7 +8,8 @@
   "title": "Qwen-Robot Suite: A Foundation Model Suite for Physical World Intelligence",
   "published_at": "2026-06-16",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-06-16",
   "date_source": "official_feed",
@@ -36,5 +37,8 @@
   "first_archived_at": "2026-11-16T08:39:00+00:00",
   "content_updated_at": "2026-11-16T08:39:00+00:00",
   "path": "articles/qwen/2026/cd4aa99af2bc48545c52",
-  "classification_input_hash": "0dc4a92cbb2544d8a54dfcbe1e94f0cf5b0862bb090f87450d1c22b31eb7b0a8"
+  "classification_input_hash": "0dc4a92cbb2544d8a54dfcbe1e94f0cf5b0862bb090f87450d1c22b31eb7b0a8",
+  "aliases": [],
+  "source_identity": "qwen:qwen-robotsuite",
+  "source_language": "en-US"
 }

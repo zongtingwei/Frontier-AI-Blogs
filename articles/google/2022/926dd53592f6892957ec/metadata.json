@@ -1,0 +1,43 @@
+{
+  "id": "926dd53592f6892957ec",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/helping-robots-learn-from-each-other",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:48+00:00",
+  "title": "Helping robots learn from each other",
+  "published_at": "2022-12-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/helping-robots-learn-from-each-other",
+  "description": "A look at how Transformers are helping robots become more useful.",
+  "author": {
+    "@type": "Person",
+    "name": "Vincent Vanhoucke"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a8c2470f667a71fe6471e68de16c1b7a0c5e4648e8957af5196e61b845d34607",
+  "word_count": 869,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/helping-robots-learn-from-each-other",
+  "last_checked_at": "2026-11-16T11:07:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:56+00:00",
+  "content_updated_at": "2026-11-16T11:07:56+00:00",
+  "path": "articles/google/2022/926dd53592f6892957ec",
+  "classification_input_hash": "7362a0a345e9f37e24ed5ae95509625be3d17b265c51f974c00abd5ffc6bd7ca"
+}

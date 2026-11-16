@@ -1,0 +1,47 @@
+{
+  "id": "7301d239ade4b6dd72b7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/11/Google-Vault-Now-Supports-Google-Calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Google Vault now supports Google Calendar",
+  "published_at": "2023-11-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7741848438512368510",
+  "aliases": [],
+  "feed_published_at": "2023-11-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/11/Google-Vault-Now-Supports-Google-Calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-11-29",
+  "content_hash": "2e3e2f0b166de2741e8e2f0d167f77467ed2f3ed83134d9a795aebe18254aadf",
+  "word_count": 309,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/11/Google-Vault-Now-Supports-Google-Calendar.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "customers’ Calendar events can be retained, held, searched, and exported"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/7301d239ade4b6dd72b7",
+  "classification_input_hash": "3902279dfb57080edd9c5ccdfbc22fd83072c520be226fe74c6d5ea0bcb0f6aa"
+}

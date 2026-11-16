@@ -1,0 +1,43 @@
+{
+  "id": "cc874b9eb782965a6f7f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/external-advisory-council-help-advance-responsible-development-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:10+00:00",
+  "title": "An external advisory council to help advance the responsible development of AI",
+  "published_at": "2019-03-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/external-advisory-council-help-advance-responsible-development-ai",
+  "description": "Editor&#39;s note and update as of April 4, 2019: It’s become clear that in the current environment, ATEAC can’t function as we wanted. So we’re ending the council and going back to the drawing board. We’ll continue to be responsible in our work on the important issues that AI raises, and will find different ways of getting outside opinions on these topics. Last June we announced Google’s AI Principles, an ethical charter to guide the responsible development and use of AI in our research and products. To complement the internal governance structure and processes that help us implement the principles, we’ve established an Advanced Technology External Advisory Council (ATEAC). This group will consider some of Google&#39;s most complex challenges that arise under our AI Principles, like facial recognition and fairness in machine learning, providing diverse perspectives to inform our work. We look forward to engaging with ATEAC members regarding these important issues and are honored to announce the members of the inaugural Council:",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e61e35792802112691bcf53499496b412375a6c58aeb737859059f9f3e01da0e",
+  "word_count": 647,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/external-advisory-council-help-advance-responsible-development-ai",
+  "last_checked_at": "2026-11-16T11:07:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:17+00:00",
+  "content_updated_at": "2026-11-16T11:07:17+00:00",
+  "path": "articles/google/2019/cc874b9eb782965a6f7f",
+  "classification_input_hash": "fd7cfdc376396299da780579a2c4c7b9ae2ac4ce74951eae09b483bdbca8cb22"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "93da670251520c441692",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/telegraphing-future-security",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-05-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:26+00:00",
+  "title": "Telegraphing the future of security",
+  "published_at": "2021-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-05-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/telegraphing-future-security",
+  "description": "Security experts across Google telegraph the future of security.",
+  "author": {
+    "@type": "Person",
+    "name": "Kaylin Trychon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3903e4c77bee4b6a8c5d29a76ea04cf30990f7a1b06d14908383f64f170e9b12",
+  "word_count": 1086,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/telegraphing-future-security",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/93da670251520c441692",
+  "classification_input_hash": "f5d0d40bec66e1fcbda321cd17aac546c04c3e60c4c3a2c4b3854f00e4778a73"
+}

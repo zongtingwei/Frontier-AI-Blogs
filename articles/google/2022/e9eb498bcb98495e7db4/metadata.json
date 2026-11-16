@@ -1,0 +1,75 @@
+{
+  "id": "e9eb498bcb98495e7db4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/putting-the-power-of-alphafold-into-the-worlds-hands",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:50+00:00",
+  "title": "Putting the power of AlphaFold into the world’s hands",
+  "published_at": "2022-07-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/putting-the-power-of-alphafold-into-the-worlds-hands",
+  "description": "When we announced AlphaFold 2 last December, it was hailed as a solution to the 50-year old protein folding problem. Last week, we published the scientific paper and source code explaining how we cre…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/alphafold",
+    "https://github.com/deepmind/alphafold/",
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/10.1101/2021.05.10.443524v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/alphafold/",
+      "label": "source code"
+    },
+    {
+      "url": "https://github.com/deepmind/alphafold/",
+      "label": "open-sourced AlphaFold’s code"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2021.05.10.443524v1",
+      "label": "increase their understanding of SARS-CoV-2 biology"
+    },
+    {
+      "url": "https://github.com/deepmind/alphafold",
+      "label": "open-source code to AlphaFold"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "81c6cda7db7872e2817c56369f3068b1c1b10b815a402da7737e5be46f9af7af",
+  "word_count": 1202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/putting-the-power-of-alphafold-into-the-worlds-hands",
+  "last_checked_at": "2026-11-16T11:03:58+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we’re sharing high-quality predictions for the shape of every single protein in the human body, as well as for the proteins of 20 additional organisms that scientists rely on for their research."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:58+00:00",
+  "content_updated_at": "2026-11-16T11:03:58+00:00",
+  "path": "articles/google/2022/e9eb498bcb98495e7db4",
+  "classification_input_hash": "4ddc6a78ab6d63fa97a86489586e4dc03b290f768f72c4b9f2f355df33c2c8c4"
+}

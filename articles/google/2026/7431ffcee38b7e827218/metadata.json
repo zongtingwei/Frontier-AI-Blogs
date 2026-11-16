@@ -1,0 +1,47 @@
+{
+  "id": "7431ffcee38b7e827218",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/keep-track-of-student-progress-with-learning-standards-and-skills-in-Google-Classroom.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Keep track of student progress with learning standards and skills in Google Classroom",
+  "published_at": "2026-05-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-566084500832248928",
+  "aliases": [],
+  "feed_published_at": "2026-05-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/keep-track-of-student-progress-with-learning-standards-and-skills-in-Google-Classroom.html",
+  "language": "en",
+  "page_published_at": "2026-05-29",
+  "content_hash": "d621858a8445ddaabab722508d1b44f6aa64ed8a26694c8557ab450181198a8f",
+  "word_count": 452,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/keep-track-of-student-progress-with-learning-standards-and-skills-in-Google-Classroom.html",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By tagging coursework with these goals, teachers can view analytics that visualize student performance and identify instructional gaps across individual students, entire classes, or specific learning areas."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/7431ffcee38b7e827218",
+  "classification_input_hash": "7be4364a06b0a853d82497248da5b5ca916c231d4c27ec2ffc2dd0d400012ec1"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "4c1026bb428a6670b23f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-2-5-text-to-speech",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:18+00:00",
+  "title": "Improving Gemini Text-to-Speech models for better control and capabilities",
+  "published_at": "2025-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-2-5-text-to-speech",
+  "description": "New Gemini 2.5 Flash and Gemini 2.5 Pro Text-to-Speech (TTS) preview models bring enhanced style and tone versatility, pacing control, and multi-speaker capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Ivan Solovyev"
+  },
+  "resources": [
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_TTS.ipynb"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_TTS.ipynb",
+      "label": "Gemini API Cookbook"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3af6648ef05a46f853fab317121f2ccaa948fde012d80dc74301d102453571d7",
+  "word_count": 644,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-2-5-text-to-speech",
+  "last_checked_at": "2026-11-16T11:09:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We have refined the models to maintain consistent character voices and handle the \"handoff\" between speakers more naturally during back-and-forth exchanges.",
+    "productivity": "Convo Mode, which lets anyone create life-like multi-speaker conversations with control over pacing and delivery, and Director Mode, which gives precise control over pronunciations, intonation and non-verbal cues"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:26+00:00",
+  "content_updated_at": "2026-11-16T11:09:26+00:00",
+  "path": "articles/google/2025/4c1026bb428a6670b23f",
+  "classification_input_hash": "da42dbf4b8e7f17952ab6999876f240947186e123201bf42d64b756656d82293"
+}

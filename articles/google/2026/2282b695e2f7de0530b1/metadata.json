@@ -1,0 +1,47 @@
+{
+  "id": "2282b695e2f7de0530b1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/new-refinement-capabilities-allow-custom-editing-with-Help-me-write-in-Gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "New refinement capabilities allow custom editing with Help me write in Gmail ",
+  "published_at": "2026-07-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-915338184940959125",
+  "aliases": [],
+  "feed_published_at": "2026-07-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:03:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/new-refinement-capabilities-allow-custom-editing-with-Help-me-write-in-Gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-14",
+  "content_hash": "e16075fc14961b7d1297d4fe3b93012d6a11ef4c281f092e494820054cf941cd",
+  "word_count": 227,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/new-refinement-capabilities-allow-custom-editing-with-Help-me-write-in-Gmail.html",
+  "last_checked_at": "2026-11-16T11:03:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Whether you need to add a missing detail to the second line or include a deadline for your request, simply type the instruction and Gmail will instantly update the draft for you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:01+00:00",
+  "content_updated_at": "2026-11-16T11:03:01+00:00",
+  "path": "articles/google/2026/2282b695e2f7de0530b1",
+  "classification_input_hash": "3b80b3d0be67eb72b29e3d8849c0b12574f1ccfe17bcdecf8094ec8a48e75bc0"
+}

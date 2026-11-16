@@ -1,0 +1,47 @@
+{
+  "id": "9ae3e70853727825e606",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-january-2020",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-02-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:23+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in January",
+  "published_at": "2020-02-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-02-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-january-2020",
+  "description": "Check out the latest news and stories from cloud at Google.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9af18d32c363850d1268543b1f9a0bac3eaaf286054e6621c29e446d84bed664",
+  "word_count": 555,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-january-2020",
+  "last_checked_at": "2026-11-16T11:20:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Forough started the school from scratch on her laptop and uses G Suite tools, including Hangouts Meet, Docs, Slides, and Sheets, to communicate and collaborate between the U.S. and Afghanistan."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:34+00:00",
+  "content_updated_at": "2026-11-16T11:20:34+00:00",
+  "path": "articles/google/2020/9ae3e70853727825e606",
+  "classification_input_hash": "78670759626c678b3696d27fead6f38235953a2077390ccb3f22f65eb029dc67"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c56fdc80f62fb98fe808",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/miami-dade-county-public-schools-uses-gemini-for-education-for-100000-high-school-students-and-teachers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:11+00:00",
+  "title": "Miami-Dade County Public Schools uses Gemini for Education for 100,000 high-school students and teachers.",
+  "published_at": "2025-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-13",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/miami-dade-county-public-schools-uses-gemini-for-education-for-100000-high-school-students-and-teachers",
+  "description": "Miami-Dade County Public Schools (M-DCPS), the third-largest school district in the United States, offers every high-school student and teacher access to Gemini for Educ…",
+  "author": {
+    "@type": "Person",
+    "name": "Iris Valle | Head of State of Florida K12, Google for Education"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b5b7400d56008ccf9013caef6df21c2ebe1db8db14e96b90ced8f5c42063c981",
+  "word_count": 145,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/education/miami-dade-county-public-schools-uses-gemini-for-education-for-100000-high-school-students-and-teachers",
+  "last_checked_at": "2026-11-16T11:35:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For students, Gemini acts as a personalized learning companion. It helps them organize complex ideas and provides English-language learners with real-time translation and definitions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:22+00:00",
+  "content_updated_at": "2026-11-16T11:35:22+00:00",
+  "path": "articles/google/2025/c56fdc80f62fb98fe808",
+  "classification_input_hash": "b54bcfbd6a70bd5f4631daffe75ee367c0ec32ffc7238311a8cfcecd25c4b6bf"
+}

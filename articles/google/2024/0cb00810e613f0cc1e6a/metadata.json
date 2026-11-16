@@ -1,0 +1,52 @@
+{
+  "id": "0cb00810e613f0cc1e6a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Mechanism-Based Approach to Mitigating Harms from Persuasive Generative AI",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2404.15058",
+  "canonical_url": "https://arxiv.org/pdf/2404.15058",
+  "final_url": "https://arxiv.org/pdf/2404.15058",
+  "aliases": [
+    "https://arxiv.org/pdf/2404.15058"
+  ],
+  "published_at": "2024-04-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/0cb00810e613f0cc1e6a",
+  "content_hash": "f2bec5c38bdf67f010e07195c9abe96c8a82a07fe98f7bbd855e0585984082f8",
+  "file_hash": "05c231a18fefd03fd015c892e97747b6482bb849125a337fd345ead07902a3d8",
+  "file_path": "files/05c231a18fefd03fd015c892e97747b6482bb849125a337fd345ead07902a3d8.pdf",
+  "pages": 55,
+  "extraction_quality": {
+    "pages": 55,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "05c231a18fefd03fd015c892e97747b6482bb849125a337fd345ead07902a3d8",
+      "content_hash": "f2bec5c38bdf67f010e07195c9abe96c8a82a07fe98f7bbd855e0585984082f8",
+      "path": "files/05c231a18fefd03fd015c892e97747b6482bb849125a337fd345ead07902a3d8.pdf",
+      "archived_at": "2026-11-16T15:30:54+00:00"
+    }
+  ],
+  "word_count": 23761,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:54+00:00",
+  "last_checked_at": "2026-11-16T15:30:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation",
+    "https://deepmind.google/blog/strengthening-our-frontier-safety-framework"
+  ],
+  "content_updated_at": "2026-11-16T15:30:54+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:54+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ffb6620fb6fece916e1a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/after-close-call-coding-champion",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-07-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "title": "After a \"close call,\" a coding champion",
+  "published_at": "2017-07-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-07-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/after-close-call-coding-champion",
+  "description": "Behind-the-scenes at Google’s annual Code-In contest, which introduces teenagers to the world of open source technologies.",
+  "author": {
+    "@type": "Person",
+    "name": "Carly Schwartz"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fd71f9570227bba20dabf51ac778cac7a11801bb8b7fec42f4ab80f1a268de23",
+  "word_count": 612,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/after-close-call-coding-champion",
+  "last_checked_at": "2026-11-16T11:13:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Tasks range from editing webpages to updating databases to making videos; one of Collins’ favorites, for example, was making the OpenMRS home page sensitive to keystrokes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:01+00:00",
+  "content_updated_at": "2026-11-16T11:13:01+00:00",
+  "path": "articles/google/2017/ffb6620fb6fece916e1a",
+  "classification_input_hash": "091d00d9a430a78b53e8edcd18ddeeb61ae8cd64083e96dfd1ef1f4072cccb84"
+}

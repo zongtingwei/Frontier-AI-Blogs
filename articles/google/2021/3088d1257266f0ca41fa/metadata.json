@@ -1,0 +1,91 @@
+{
+  "id": "3088d1257266f0ca41fa",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/opening-up-a-physics-simulator-for-robotics",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:16+00:00",
+  "title": "Opening up a physics simulator for robotics",
+  "published_at": "2021-10-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-11",
+  "canonical_url": "https://deepmind.google/blog/opening-up-a-physics-simulator-for-robotics",
+  "description": "When you walk, your feet make contact with the ground. When you write, your fingers make contact with the pen. Physical contacts are what makes interaction with the world possible. Yet, for such a co…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yuval Tassa"
+    },
+    {
+      "@type": "Person",
+      "name": "Saran Tunyasuvunakool"
+    },
+    {
+      "@type": "Person",
+      "name": "Nimrod Gileadi"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Erez"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrea Huber"
+    }
+  ],
+  "resources": [
+    "https://doi.org/10.1145/192161.192167",
+    "https://github.com/deepmind/dm_control",
+    "https://github.com/deepmind/mujoco",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/mujoco",
+      "label": "GitHub repository"
+    },
+    {
+      "url": "https://github.com/deepmind/dm_control",
+      "label": "dm_control"
+    },
+    {
+      "url": "https://doi.org/10.1145/192161.192167",
+      "label": "first observed"
+    },
+    {
+      "url": "https://github.com/deepmind/mujoco",
+      "label": "GitHub repository"
+    },
+    {
+      "url": "https://github.com/deepmind/dm_control",
+      "label": "dm_control"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "93c97d86e6bc62443aa750b49692073f5b80533908c0cfa92eb14a4a7105fb50",
+  "word_count": 1353,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/opening-up-a-physics-simulator-for-robotics",
+  "last_checked_at": "2026-11-16T11:06:18+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:18+00:00",
+  "content_updated_at": "2026-11-16T11:06:18+00:00",
+  "path": "articles/google/2021/3088d1257266f0ca41fa",
+  "classification_input_hash": "d768b89433469ad7018d6d9da11ce7c49b6120a8318769cdcfdc1cf2348c73ef"
+}

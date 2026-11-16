@@ -1,0 +1,49 @@
+{
+  "id": "dc5fa1b820537ba9293a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/gemini-interactive-images",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:55+00:00",
+  "title": "Develop a deeper understanding with interactive images in Gemini.",
+  "published_at": "2025-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/gemini-interactive-images",
+  "description": "Learning science consistently shows us that true learning requires active engagement. This is fundamental to how Gemini helps you learn. Going beyond simple text and sta…",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Messer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7b8b69a04b700e3272afd86274502567fa9a3676cf1059a6a794acdfeb392e60",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/gemini-interactive-images",
+  "last_checked_at": "2026-11-16T11:35:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we're now rolling out interactive images to the Gemini app — a new capability designed to help you visually explore complex academic concepts",
+    "productivity": "By being able to interact with images, Gemini is transforming studying from passive viewing into active exploration"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:05+00:00",
+  "content_updated_at": "2026-11-16T11:35:05+00:00",
+  "path": "articles/google/2025/dc5fa1b820537ba9293a",
+  "classification_input_hash": "9b4181cc4d8cb2122752d019487ebe8d4c02bed054fab9973c6e120649df714d"
+}

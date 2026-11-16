@@ -1,0 +1,47 @@
+{
+  "id": "82c36547c9dac1cd8869",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/new-admin-settings-account-recovery-information.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Control whether your users can add account recovery information with two new admin settings",
+  "published_at": "2024-12-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5854143589574327942",
+  "aliases": [],
+  "feed_published_at": "2024-12-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/new-admin-settings-account-recovery-information.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-18",
+  "content_hash": "e3dd06819ce72b716cf63ddb5a22f4eebc53b10cb5ae7f9803bf141864aa9692",
+  "word_count": 358,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/new-admin-settings-account-recovery-information.html",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update gives admins the control to decide which configuration makes the most sense for their users."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2024/82c36547c9dac1cd8869",
+  "classification_input_hash": "db4fa13c939aee4091428a364d5519ce3e6b5221b8072f1ef9332653c50cee59"
+}

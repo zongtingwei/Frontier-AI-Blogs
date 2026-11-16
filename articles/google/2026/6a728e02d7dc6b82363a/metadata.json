@@ -1,0 +1,47 @@
+{
+  "id": "6a728e02d7dc6b82363a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-docmorris-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:56+00:00",
+  "title": "A more personal digital health experience for people in Europe",
+  "published_at": "2026-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-docmorris-partnership",
+  "description": "Google and DocMorris have announced a partnership to create a more intuitive and supportive digital health experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Susan Thomas"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "30c9c4052454ef79d3b51fe17971db16f99c2f9bc34e4cea0837c65681f626c0",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-docmorris-partnership",
+  "last_checked_at": "2026-11-16T11:06:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "DocMorris is developing a digital companion to help people get support and assistance all the way from symptom onset to redeeming an e-prescription."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:03+00:00",
+  "content_updated_at": "2026-11-16T11:06:03+00:00",
+  "path": "articles/google/2026/6a728e02d7dc6b82363a",
+  "classification_input_hash": "aa032bba516612cf27cda8e61b6a2b3be61a9a1c7184aa061caef57f40eaf799"
+}

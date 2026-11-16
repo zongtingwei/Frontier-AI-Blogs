@@ -1,0 +1,43 @@
+{
+  "id": "81d599864ca7c3e4a4f2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/google-new-built-in-protections-kids-teens",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "title": "New digital protections for kids, teens and parents",
+  "published_at": "2025-02-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/google-new-built-in-protections-kids-teens",
+  "description": "We’re bringing built-in protections to more kids and teens, and equipping parents with additional tools to support safer experiences.",
+  "author": {
+    "@type": "Person",
+    "name": "Jen Fitzpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9f81071e1b37058fc0b39332ae6f960e8a80bf6a30ac6379c75565f39fa58c3e",
+  "word_count": 710,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/google-new-built-in-protections-kids-teens",
+  "last_checked_at": "2026-11-16T11:10:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:01+00:00",
+  "content_updated_at": "2026-11-16T11:10:01+00:00",
+  "path": "articles/google/2025/81d599864ca7c3e4a4f2",
+  "classification_input_hash": "3c7362e01b819ed925860ef0f9dbbe5b2caac387561e927fd75c3934a61b8971"
+}

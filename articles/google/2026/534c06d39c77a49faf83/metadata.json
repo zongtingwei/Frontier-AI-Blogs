@@ -1,0 +1,47 @@
+{
+  "id": "534c06d39c77a49faf83",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/six-new-tools-built-by-creatives",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:35+00:00",
+  "title": "6 new Google Flow Tools built by industry creatives",
+  "published_at": "2026-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/six-new-tools-built-by-creatives",
+  "description": "Explore 6 new tools in Google Flow built by creatives, for creatives.",
+  "author": {
+    "@type": "Person",
+    "name": "Arathi Sethumadhavan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "48d1c6e044f692f2bf279fc2f8f94db9a27e0fb66832fb53d696ae3839024924",
+  "word_count": 677,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/six-new-tools-built-by-creatives",
+  "last_checked_at": "2026-11-16T11:17:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Mondo Sónico generates custom background ambiance, foley, and contextual sound effects, automatically synchronized across separate, editable tracks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:44+00:00",
+  "content_updated_at": "2026-11-16T11:17:44+00:00",
+  "path": "articles/google/2026/534c06d39c77a49faf83",
+  "classification_input_hash": "0dac49416d282c3109c22ba6507dd470df75a018268f37590491be3549a7c291"
+}

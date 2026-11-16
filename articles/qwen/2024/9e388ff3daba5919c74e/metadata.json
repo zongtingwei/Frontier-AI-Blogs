@@ -1,0 +1,204 @@
+{
+  "id": "9e388ff3daba5919c74e",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Qwen2.5: A Party of Foundation Models!",
+  "published_at": "2024-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-19",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nIntroduction In the past three months since Qwen2’s release, numerous developers have built new models on the Qwen2 language models, providing us with valuable feedback. During this period, we have focused on creating smarter and more knowledgeable language models. Today, we are excited to introduce the latest addition to the Qwen family: Qwen2.5. We are announcing what might be the largest opensource release in history!",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/AutoGPTQ/AutoGPTQ",
+    "https://github.com/InternLM/xtuner",
+    "https://github.com/NVIDIA/TensorRT-LLM",
+    "https://github.com/OpenAccess-AI-Collective/axolotl",
+    "https://github.com/OpenBuddy/OpenBuddy",
+    "https://github.com/QwenLM/Qwen-Agent",
+    "https://github.com/QwenLM/Qwen2.5",
+    "https://github.com/alibaba/ChatLearn/",
+    "https://github.com/casper-hansen/AutoAWQ",
+    "https://github.com/ggerganov/llama.cpp",
+    "https://github.com/hiyouga/LLaMA-Factory",
+    "https://github.com/huggingface/peft",
+    "https://github.com/huggingface/text-generation-inference",
+    "https://github.com/intel/neural-compressor",
+    "https://github.com/linkedin/Liger-Kernel",
+    "https://github.com/ml-explore/mlx",
+    "https://github.com/modelscope/swift",
+    "https://github.com/openvinotoolkit/openvino",
+    "https://github.com/sgl-project/sglang",
+    "https://github.com/skypilot-org/skypilot",
+    "https://github.com/vllm-project/vllm",
+    "https://github.com/yangjianxin1/Firefly",
+    "https://huggingface.co/",
+    "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+    "https://huggingface.co/cognitivecomputations",
+    "https://huggingface.co/docs/transformers/main/en/chat_templating#advanced-tool-use--function-calling",
+    "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard",
+    "https://huggingface.co/spaces/Qwen/Qwen2.5"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5",
+      "label": "DEMO"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "label": "model card"
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/main/en/chat_templating#advanced-tool-use--function-calling",
+      "label": "transformers’ tool calling support"
+    },
+    {
+      "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B",
+      "label": "Nous’ Hermes"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "label": "Qwen-Agent"
+    },
+    {
+      "url": "https://huggingface.co/",
+      "label": "Hugging Face Transformers"
+    },
+    {
+      "url": "https://github.com/huggingface/peft",
+      "label": "Peft"
+    },
+    {
+      "url": "https://github.com/alibaba/ChatLearn/",
+      "label": "ChatLearn"
+    },
+    {
+      "url": "https://github.com/hiyouga/LLaMA-Factory",
+      "label": "Llama-Factory"
+    },
+    {
+      "url": "https://github.com/OpenAccess-AI-Collective/axolotl",
+      "label": "Axolotl"
+    },
+    {
+      "url": "https://github.com/yangjianxin1/Firefly",
+      "label": "Firefly"
+    },
+    {
+      "url": "https://github.com/modelscope/swift",
+      "label": "Swift"
+    },
+    {
+      "url": "https://github.com/InternLM/xtuner",
+      "label": "XTuner"
+    },
+    {
+      "url": "https://github.com/linkedin/Liger-Kernel",
+      "label": "Liger Kernel"
+    },
+    {
+      "url": "https://github.com/AutoGPTQ/AutoGPTQ",
+      "label": "AutoGPTQ"
+    },
+    {
+      "url": "https://github.com/casper-hansen/AutoAWQ",
+      "label": "AutoAWQ"
+    },
+    {
+      "url": "https://github.com/intel/neural-compressor",
+      "label": "Neural Compressor"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm",
+      "label": "vLLM"
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang",
+      "label": "SGL"
+    },
+    {
+      "url": "https://github.com/skypilot-org/skypilot",
+      "label": "SkyPilot"
+    },
+    {
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "label": "TensorRT-LLM"
+    },
+    {
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "label": "OpenVino"
+    },
+    {
+      "url": "https://github.com/huggingface/text-generation-inference",
+      "label": "TGI"
+    },
+    {
+      "url": "https://github.com/ml-explore/mlx",
+      "label": "MLX"
+    },
+    {
+      "url": "https://github.com/ggerganov/llama.cpp",
+      "label": "Llama.cpp"
+    },
+    {
+      "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard",
+      "label": "Open LLM Leaderboard"
+    },
+    {
+      "url": "https://huggingface.co/cognitivecomputations",
+      "label": "Dolphin"
+    },
+    {
+      "url": "https://github.com/OpenBuddy/OpenBuddy",
+      "label": "Openbuddy"
+    }
+  ],
+  "language": "en",
+  "content_hash": "10db3e8234caa33eb4240bd2f4a24bda140a749dfd87d820f640acea4d3c4b95",
+  "word_count": 1793,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5",
+  "last_checked_at": "2026-11-16T11:13:45+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-c818\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our latest release features the LLMs Qwen2.5, along with specialized models for coding, Qwen2.5-Coder, and mathematics, Qwen2.5-Math.",
+    "productivity": "numerous users who rely on this model for various coding tasks, such as debugging, answering coding-related questions, and providing code suggestions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:45+00:00",
+  "content_updated_at": "2026-11-16T11:13:45+00:00",
+  "path": "articles/qwen/2024/9e388ff3daba5919c74e",
+  "classification_input_hash": "cf758666e32e16ac75bacb918ac672f93c17c235e16696ee4cc820f00bf59b70"
+}

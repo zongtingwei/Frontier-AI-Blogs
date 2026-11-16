@@ -1,0 +1,67 @@
+{
+  "id": "8a18dee8ca8f941c5640",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
+  ],
+  "last_attempt_at": "2026-11-16T11:17:27+00:00",
+  "title": "Gemini 4 Argon: our next era of frontier intelligence",
+  "published_at": "2026-09-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
+  "description": "Announcing Gemini 4 Argon, our frontier model for real-world coding, enterprise knowledge work, and cyber defense, rolling out soon.",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2601.11516"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2601.11516",
+      "label": "internal activations"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "8bcd5964fb0f92c34e0855c2c461c058db45beb141cfc5cd260f444c77e3992d",
+  "word_count": 1759,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
+  "last_checked_at": "2026-11-16T11:17:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To support Gemini 4 Argon’s capabilities across longer, more complex use cases, we are significantly expanding the model’s output token limit to an industry-leading 1M tokens",
+    "productivity": "Argon is already powering our internal workflows, with thousands of Googlers highlighting the model’s strengths in specialized coding tasks, conducting deeper research, and writing quality."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:36+00:00",
+  "content_updated_at": "2026-11-16T11:17:36+00:00",
+  "path": "articles/google/2026/8a18dee8ca8f941c5640",
+  "classification_input_hash": "56d2260ec12da4146beb22efa7f8147482069727d780bf2222488127851e497a",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon",
+      "language": "zh-tw",
+      "content_hash": "ab0c0319310162e953790e0c9aea473364973e16ab6a007959d6ce8d76d224ae",
+      "file": "original.zh-956bd884bdf8eec7e404.md"
+    }
+  ]
+}

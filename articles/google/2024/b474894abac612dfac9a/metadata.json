@@ -1,0 +1,47 @@
+{
+  "id": "b474894abac612dfac9a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/in-meeting-messages-for-google-meet-live-streams.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "View in-meeting chat messages in Google Meet live streams",
+  "published_at": "2024-11-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8463484273945828607",
+  "aliases": [],
+  "feed_published_at": "2024-11-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/in-meeting-messages-for-google-meet-live-streams.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-06",
+  "content_hash": "ff1ba0cccca420bf4dc25de0bf5d6f32cc56337308cc71a680b218cfdac66be3",
+  "word_count": 326,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/in-meeting-messages-for-google-meet-live-streams.html",
+  "last_checked_at": "2026-11-16T11:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Starting today, when you’re viewing a Google Meet live stream, you will be able to see chat messages that are sent by participants who have joined via the meeting link."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:02+00:00",
+  "content_updated_at": "2026-11-16T11:10:02+00:00",
+  "path": "articles/google/2024/b474894abac612dfac9a",
+  "classification_input_hash": "536b3cb1c772169dac19b2a342af2162a33960dbd50d3fe94b82434a0b6a472e"
+}

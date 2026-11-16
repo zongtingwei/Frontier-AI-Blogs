@@ -1,0 +1,47 @@
+{
+  "id": "7c66b7b8a906617da814",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/data-loss-prevention-google-chat-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Data loss prevention for Google Chat now generally available",
+  "published_at": "2022-10-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5938616786946735822",
+  "aliases": [],
+  "feed_published_at": "2022-10-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/data-loss-prevention-google-chat-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-11",
+  "content_hash": "a099dfa8561ae3f59eb5bbd2e4584317225808f6c392ecc09efcd6aafaa63640",
+  "word_count": 449,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/data-loss-prevention-google-chat-generally-available.html",
+  "last_checked_at": "2026-11-16T11:10:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can configure the action to be taken in response to sensitive data being detected, such as: block from sending, warn before sending, and log for audit."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:52+00:00",
+  "content_updated_at": "2026-11-16T11:10:52+00:00",
+  "path": "articles/google/2022/7c66b7b8a906617da814",
+  "classification_input_hash": "875b2d10dda05f48840391cfbee85a644b8af642d00982b787dd25fdab355540"
+}

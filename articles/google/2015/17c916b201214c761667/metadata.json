@@ -1,0 +1,47 @@
+{
+  "id": "17c916b201214c761667",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/01/custom-status-messages-on-hangouts-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Custom status messages on the Hangouts iOS app",
+  "published_at": "2015-01-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3708346936795751473",
+  "aliases": [],
+  "feed_published_at": "2015-01-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/01/custom-status-messages-on-hangouts-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-01-06",
+  "content_hash": "5c587c331603a23958997e6d727e380cb867d94ad0505cbf20a5d94b598d38de",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/01/custom-status-messages-on-hangouts-ios.html",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the latest version of the Google Hangouts iOS app now includes the ability to add custom status messages"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2015/17c916b201214c761667",
+  "classification_input_hash": "54cd0c04cf2bfbcc5cd7f974b945a148a23e2c003228c0753c97ce4d9fbc55cf"
+}

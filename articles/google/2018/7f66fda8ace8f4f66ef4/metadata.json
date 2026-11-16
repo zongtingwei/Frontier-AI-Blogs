@@ -1,0 +1,47 @@
+{
+  "id": "7f66fda8ace8f4f66ef4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/11/learn-more-about-google-groups-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Learn more about Google Groups with Contacts hovercards",
+  "published_at": "2018-11-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8009161222646273715",
+  "aliases": [],
+  "feed_published_at": "2018-11-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/11/learn-more-about-google-groups-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-11-27",
+  "content_hash": "77524b05a41ee3351a3dc50ab0481c57b42565e119cadff902ecbd1a10547909",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/11/learn-more-about-google-groups-with.html",
+  "last_checked_at": "2026-11-16T11:12:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When you mouse over the name of a group in Gmail, you’ll now be able to see essential information, like group members, as well as take some actions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:28+00:00",
+  "content_updated_at": "2026-11-16T11:12:28+00:00",
+  "path": "articles/google/2018/7f66fda8ace8f4f66ef4",
+  "classification_input_hash": "4a823949f56146839a78606d1a09ed2bbba7f29cfdcadeac24705704f90503c9"
+}

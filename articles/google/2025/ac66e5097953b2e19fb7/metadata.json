@@ -1,0 +1,47 @@
+{
+  "id": "ac66e5097953b2e19fb7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-may-2025-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:13+00:00",
+  "title": "See the new ways Google Workspace with Gemini can help you at work and at home.",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-20",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-may-2025-updates",
+  "description": "New Gemini updates built directly into tools you use every day — like Gmail, Meet, Vids and Docs — are coming to Google Workspace.Gmail is getting personalized smart rep…",
+  "author": {
+    "@type": "Person",
+    "name": "Yulie Kwon Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c77e005058a8fec668e251c040334be87cabd2297f204733898af9a0f20ec2a3",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-may-2025-updates",
+  "last_checked_at": "2026-11-16T11:35:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail is getting personalized smart replies that incorporate your context and tone. Draft replies will sound authentically like you and match your typical tone"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:24+00:00",
+  "content_updated_at": "2026-11-16T11:35:24+00:00",
+  "path": "articles/google/2025/ac66e5097953b2e19fb7",
+  "classification_input_hash": "90cd66a2904978e3439c459c042f56a24f8713c2cf145ab6c2222049cf12249d"
+}

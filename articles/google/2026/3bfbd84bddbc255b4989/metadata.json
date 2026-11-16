@@ -1,0 +1,49 @@
+{
+  "id": "3bfbd84bddbc255b4989",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/full-stack-vibe-coding-google-ai-studio",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:23+00:00",
+  "title": "Introducing the new full-stack vibe coding experience in Google AI Studio",
+  "published_at": "2026-03-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-31",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/full-stack-vibe-coding-google-ai-studio",
+  "description": "Start building real apps for the modern web with the Antigravity coding agent and Firebase integration now in Google AI Studio.",
+  "author": {
+    "@type": "Person",
+    "name": "Ammaar Reshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8b7bb8e29b8c7a4a8b8615f5ad401fcaf7564456531fdcfe751d0859f990ed67",
+  "word_count": 745,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/full-stack-vibe-coding-google-ai-studio",
+  "last_checked_at": "2026-11-16T11:05:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The agent now maintains a deeper understanding of your entire project structure and chat history, enabling faster iteration and more precise multi-step code edits.",
+    "productivity": "After you approve a Firebase integration, it provisions Cloud Firestore for databases and Firebase Authentication for a secure sign-in with Google."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:31+00:00",
+  "content_updated_at": "2026-11-16T11:05:31+00:00",
+  "path": "articles/google/2026/3bfbd84bddbc255b4989",
+  "classification_input_hash": "edd519c34577c9609c624f04ec2d27c1dfec51a7fbd8825484ffca12f2d689e3"
+}

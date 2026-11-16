@@ -1,0 +1,47 @@
+{
+  "id": "b1cccdecae6e8919fddf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/weekly-recap-01-16-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - January 16, 2026",
+  "published_at": "2026-01-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6792791510393720599",
+  "aliases": [],
+  "feed_published_at": "2026-01-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/weekly-recap-01-16-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-16",
+  "content_hash": "e79bb0dbaa8b5a464cd77c329feb37a8489b2971c12a9a9beade48c0044818f0",
+  "word_count": 352,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/weekly-recap-01-16-2026.html",
+  "last_checked_at": "2026-11-16T11:06:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now edit Microsoft Office files that are password-protected, directly within Docs, Sheets, and Slides."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:36+00:00",
+  "content_updated_at": "2026-11-16T11:06:36+00:00",
+  "path": "articles/google/2026/b1cccdecae6e8919fddf",
+  "classification_input_hash": "8813ac6672801f4ef254e9e9dd5b35f96db490a50cf564cb2156504a26045444"
+}

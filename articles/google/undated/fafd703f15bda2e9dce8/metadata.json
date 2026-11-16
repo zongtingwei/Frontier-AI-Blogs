@@ -1,0 +1,52 @@
+{
+  "id": "fafd703f15bda2e9dce8",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities.",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/fafd703f15bda2e9dce8",
+  "content_hash": "2b39fa7dc7d36a11db5757971f34e32792da8d9ef3327332778eaba3d39a154b",
+  "file_hash": "d10cf3e99841b6411901de4a1fb8538a3cd9aab3cc84880941811d8dd7e86a1a",
+  "file_path": "files/d10cf3e99841b6411901de4a1fb8538a3cd9aab3cc84880941811d8dd7e86a1a.pdf",
+  "pages": 73,
+  "extraction_quality": {
+    "pages": 73,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d10cf3e99841b6411901de4a1fb8538a3cd9aab3cc84880941811d8dd7e86a1a",
+      "content_hash": "2b39fa7dc7d36a11db5757971f34e32792da8d9ef3327332778eaba3d39a154b",
+      "path": "files/d10cf3e99841b6411901de4a1fb8538a3cd9aab3cc84880941811d8dd7e86a1a.pdf",
+      "archived_at": "2026-11-16T15:30:46+00:00"
+    }
+  ],
+  "word_count": 34227,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:46+00:00",
+  "last_checked_at": "2026-11-16T15:30:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands",
+    "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world"
+  ],
+  "content_updated_at": "2026-11-16T15:30:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:46+00:00"
+}

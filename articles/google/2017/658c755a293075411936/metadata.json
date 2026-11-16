@@ -1,0 +1,62 @@
+{
+  "id": "658c755a293075411936",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/when-computers-learn-swear-using-machine-learning-better-online-conversations",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:18+00:00",
+  "title": "When computers learn to swear: Using machine learning for better online conversations",
+  "published_at": "2017-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/when-computers-learn-swear-using-machine-learning-better-online-conversations",
+  "description": "Google and Jigsaw announce the launch of Perspective, an early-stage technology that uses machine learning to identify toxic comments.",
+  "author": {
+    "@type": "Person",
+    "name": "Jared Cohen"
+  },
+  "resources": [
+    "https://www.datasociety.net/pubs/oh/Online_Harassment_2016.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.datasociety.net/pubs/oh/Online_Harassment_2016.pdf",
+      "label": "Seventy-two percent of American internet users"
+    },
+    {
+      "url": "https://www.datasociety.net/pubs/oh/Online_Harassment_2016.pdf",
+      "label": "nearly half"
+    },
+    {
+      "url": "https://www.datasociety.net/pubs/oh/Online_Harassment_2016.pdf",
+      "label": "Almost a third"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "404d5c36511f9766dc5f5cac728af74d569bcea66621c3e48d8529eff394145a",
+  "word_count": 654,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/when-computers-learn-swear-using-machine-learning-better-online-conversations",
+  "last_checked_at": "2026-11-16T11:08:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ve worked together to train models that allows Times moderators to sort through comments more quickly, and we’ll work with them to enable comments on more articles every day."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:25+00:00",
+  "content_updated_at": "2026-11-16T11:08:25+00:00",
+  "path": "articles/google/2017/658c755a293075411936",
+  "classification_input_hash": "23f4071c1fa735fd3d3087a6633273da7659e7efb9859814b3b68886d02a270f"
+}

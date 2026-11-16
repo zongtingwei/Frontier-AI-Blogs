@@ -1,0 +1,59 @@
+{
+  "id": "25800f0934b679f616df",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/sharing-open-data",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:52+00:00",
+  "title": "Doing our part to share open data responsibly",
+  "published_at": "2019-03-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/sharing-open-data",
+  "description": "Here's what Google does to make open data accessible to everyone",
+  "author": {
+    "@type": "Person",
+    "name": "Daphne Luong"
+  },
+  "resources": [
+    "https://github.com/tensorflow/privacy",
+    "https://research.google/static/documents/datasets/open-images-extended-crowdsourced.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://research.google/static/documents/datasets/open-images-extended-crowdsourced.pdf",
+      "label": "here’s"
+    },
+    {
+      "url": "https://github.com/tensorflow/privacy",
+      "label": "Differential Privacy"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "9f178c7494f6ad3dc593543682bfdd20ddb26cb59e031f21ae1767a66bbf11d0",
+  "word_count": 1037,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/sharing-open-data",
+  "last_checked_at": "2026-11-16T11:08:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For people using the platform, that means less time engineering data and more time generating insights."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:59+00:00",
+  "content_updated_at": "2026-11-16T11:08:59+00:00",
+  "path": "articles/google/2019/25800f0934b679f616df",
+  "classification_input_hash": "fe0b6c5ce04fe7c62b48f2779c086a1bd31c4634073fc719de8a25ce9f1f52b7"
+}

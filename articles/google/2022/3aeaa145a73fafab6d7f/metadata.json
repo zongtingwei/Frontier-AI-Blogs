@@ -1,0 +1,47 @@
+{
+  "id": "3aeaa145a73fafab6d7f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/07/tasks-integration-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Easily assign Tasks from Google Docs",
+  "published_at": "2022-08-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5996056316807387342",
+  "aliases": [],
+  "feed_published_at": "2022-08-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/07/tasks-integration-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-17",
+  "content_hash": "724fb83410b5aa3aba81f3acc42eba6303e11275d5f17214b3f301299f924a27",
+  "word_count": 230,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/07/tasks-integration-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In Google Docs, you can now assign a checklist item to yourself or a colleague that will then show up in the assignee’s Tasks list."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:57+00:00",
+  "content_updated_at": "2026-11-16T11:10:57+00:00",
+  "path": "articles/google/2022/3aeaa145a73fafab6d7f",
+  "classification_input_hash": "e7ad4d9febd07ec0a032f80fadffd2da2ae8ac661fb3089a681ede02e5a885dd"
+}

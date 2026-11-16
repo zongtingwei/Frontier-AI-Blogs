@@ -1,0 +1,47 @@
+{
+  "id": "43abd95cd91e038ac3b2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/06/get-g-suite-adoption-and-collaboration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Get G Suite adoption and collaboration insights with Work Insights, now generally available ",
+  "published_at": "2019-06-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8285720294204464617",
+  "aliases": [],
+  "feed_published_at": "2019-06-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/06/get-g-suite-adoption-and-collaboration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-06-04",
+  "content_hash": "d5eb8547281ad01a50f8d72feb8b29cb2cfa8c4183464523f35c7547492ea4ab",
+  "word_count": 730,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/06/get-g-suite-adoption-and-collaboration.html",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Work Insights can bring you executive-level insights into how G Suite is increasing collaboration and improving workplace culture at your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/43abd95cd91e038ac3b2",
+  "classification_input_hash": "9fd0115f9733f497a81f51eccc7239b2362d67f615f99aafee953b2cefa82c10"
+}

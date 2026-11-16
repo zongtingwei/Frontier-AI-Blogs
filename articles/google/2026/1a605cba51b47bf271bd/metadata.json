@@ -1,0 +1,58 @@
+{
+  "id": "1a605cba51b47bf271bd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-19",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
+  ],
+  "last_attempt_at": "2026-11-16T11:18:04+00:00",
+  "title": "Introducing Gemini Omni",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
+  "description": "Introducing Gemini Omni, which allows you to create anything from any input and edit naturally using conversational language.",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "27c09c6338a75a2662b3daf6c6d8bd017088b774853adcd539bc53ef8ebde0a9",
+  "word_count": 1434,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
+  "last_checked_at": "2026-11-16T11:18:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Omni is our new model that can create anything from any input — starting with video. With Omni, you can combine images, audio, video and text as input"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:15+00:00",
+  "content_updated_at": "2026-11-16T11:18:15+00:00",
+  "path": "articles/google/2026/1a605cba51b47bf271bd",
+  "classification_input_hash": "c55fc5f2c424b4372412201a0d6cbb6b272aaf22d7190c1da62869dfd4cfd8d5",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni",
+      "language": "zh-tw",
+      "content_hash": "9877f9c58dbb40fe6fe169d1bc51469d7a1b612b57dc721d7bd6f17d175c94ac",
+      "file": "original.zh-d006019324e7f00018c8.md"
+    }
+  ]
+}

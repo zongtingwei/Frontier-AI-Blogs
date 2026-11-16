@@ -1,0 +1,53 @@
+{
+  "id": "28e34c5c81d12e818fec",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evaluating Gemini in an Arena for Learning",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_may25.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_may25.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_may25.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_may25.pdf"
+  ],
+  "published_at": "2025-05-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/28e34c5c81d12e818fec",
+  "content_hash": "f2ade1448a17ff0f7e75794c80b94ceac07d80def32ade6e4f55671554ca649f",
+  "file_hash": "80735939d3ed962a3daeb60678b051d7055a3823f52a7d48fdbbab4a2e88b766",
+  "file_path": "files/80735939d3ed962a3daeb60678b051d7055a3823f52a7d48fdbbab4a2e88b766.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "80735939d3ed962a3daeb60678b051d7055a3823f52a7d48fdbbab4a2e88b766",
+      "content_hash": "f2ade1448a17ff0f7e75794c80b94ceac07d80def32ade6e4f55671554ca649f",
+      "path": "files/80735939d3ed962a3daeb60678b051d7055a3823f52a7d48fdbbab4a2e88b766.pdf",
+      "archived_at": "2026-11-16T15:35:46+00:00"
+    }
+  ],
+  "word_count": 14395,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:46+00:00",
+  "last_checked_at": "2026-11-16T15:35:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/products-and-platforms/products/education/gemini-education-italian-university-students",
+    "https://blog.google/products-and-platforms/products/education/gemini-for-education-now-has-significantly-higher-limits-to-25-pro-free-of-charge",
+    "https://blog.google/products-and-platforms/products/gemini/guided-learning-google-gemini"
+  ],
+  "content_updated_at": "2026-11-16T15:35:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:46+00:00"
+}

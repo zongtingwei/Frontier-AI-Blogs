@@ -1,0 +1,47 @@
+{
+  "id": "c96e18bdd82ab6044955",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/05/new-user-setting-to-hide-or-show-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "New user setting to hide or show Google Meet in Gmail",
+  "published_at": "2020-05-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2220987068521134433",
+  "aliases": [],
+  "feed_published_at": "2020-05-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/05/new-user-setting-to-hide-or-show-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-05-20",
+  "content_hash": "b1ee929c90865bab526c63d13b67e6b7495c980c53143e7a602d62831ec481a0",
+  "word_count": 145,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/05/new-user-setting-to-hide-or-show-meet.html",
+  "last_checked_at": "2026-11-16T11:11:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "giving users the option to hide those features"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:55+00:00",
+  "content_updated_at": "2026-11-16T11:11:55+00:00",
+  "path": "articles/google/2020/c96e18bdd82ab6044955",
+  "classification_input_hash": "6cb53134549e72dc231d0d7fd512c0e2ec568eae6e3b23312559ce7c8fa43f80"
+}

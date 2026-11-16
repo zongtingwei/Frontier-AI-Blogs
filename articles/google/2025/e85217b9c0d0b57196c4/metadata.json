@@ -1,0 +1,49 @@
+{
+  "id": "e85217b9c0d0b57196c4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/gentabs-gemini-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:20+00:00",
+  "title": "Take the web for a fresh spin with GenTabs, built with Gemini 3",
+  "published_at": "2025-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/gentabs-gemini-3",
+  "description": "GenTabs is part of a new Google Labs experiment that proactively creates custom web applications to help you navigate the web",
+  "author": {
+    "@type": "Person",
+    "name": "Manini Roy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a6a980144b2999523ace34c3defd61a1fe43dd7d63d95130b1b2950ffa90763a",
+  "word_count": 382,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/gentabs-gemini-3",
+  "last_checked_at": "2026-11-16T11:18:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "GenTabs helps you navigate the web by proactively understanding your complex tasks",
+    "productivity": "creating interactive web applications to help you complete the tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:30+00:00",
+  "content_updated_at": "2026-11-16T11:18:30+00:00",
+  "path": "articles/google/2025/e85217b9c0d0b57196c4",
+  "classification_input_hash": "3941a16edb95fe853a43174300e68dfe031e21b05c514ba1b8a2533afc1ec495"
+}

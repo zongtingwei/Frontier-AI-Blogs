@@ -1,0 +1,47 @@
+{
+  "id": "996f11b243b46ee0b97d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/07/clearer-indication-of-and-access-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Clearer indication of &#39;View&#39; and &#39;Comment&#39; access in Google Docs editors",
+  "published_at": "2015-07-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3871262752462977721",
+  "aliases": [],
+  "feed_published_at": "2015-07-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/07/clearer-indication-of-and-access-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-07-20",
+  "content_hash": "77286ab6ec34ff21fe5c3135a02d61b1be7ab77da6ec5dda3fd0ba63d592024d",
+  "word_count": 191,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/07/clearer-indication-of-and-access-in.html",
+  "last_checked_at": "2026-11-16T11:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Clicking on the button allows one to easily request edit access from the file owner"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:24+00:00",
+  "content_updated_at": "2026-11-16T11:13:24+00:00",
+  "path": "articles/google/2015/996f11b243b46ee0b97d",
+  "classification_input_hash": "3ad81c43dd4f88c57bb3eaef8720ce14e16c5978a7288a9006fbf7bd4eba12e4"
+}

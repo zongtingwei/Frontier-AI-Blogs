@@ -1,0 +1,47 @@
+{
+  "id": "1b83e97d62a72a952041",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/room-codes-google-meet-hardware-early-preview.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Connect to Google Meet hardware with room codes now in Early Preview",
+  "published_at": "2026-06-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8344465372180117659",
+  "aliases": [],
+  "feed_published_at": "2026-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/room-codes-google-meet-hardware-early-preview.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-06-23",
+  "content_hash": "3e93dd5f0f4a8040d4a469a548692e53f7019fd3e101c6a0d01a03e9159e161d",
+  "word_count": 344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/room-codes-google-meet-hardware-early-preview.html",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Meet users can now connect to nearby conference room hardware by entering a 5-character room code on their personal device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2026/1b83e97d62a72a952041",
+  "classification_input_hash": "df635bca87560fd6c9dceba2c57cea72cf491e6f813dbf66b2f27d5c9b7f3fe4"
+}

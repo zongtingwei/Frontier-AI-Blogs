@@ -1,0 +1,110 @@
+{
+  "id": "59ee92aa5098a96a40eb",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/taking-a-responsible-path-to-agi",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:21+00:00",
+  "title": "Taking a responsible path to AGI",
+  "published_at": "2025-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/taking-a-responsible-path-to-agi",
+  "description": "We’re exploring the frontiers of AGI, prioritizing technical safety, proactive risk assessment, and collaboration with the AI community.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Anca Dragan",
+      "jobTitle": "VP of AI Safety & Behavior at Google DeepMind",
+      "image": "https://lh3.googleusercontent.com/J0Ugzujxqy4s1CKf8DSVLxP6PqpVvky7roNxGKx45dgDpFhuQ3aUFISccsCabtrnsYuqEC3LREVS323qbnj6riwOBLL4CEuMdeZm3urNIRtOA7rFENc=s0"
+    },
+    {
+      "@type": "Person",
+      "name": "Rohin Shah",
+      "jobTitle": "Director, AGI Safety & Alignment at Google DeepMind",
+      "image": "https://lh3.googleusercontent.com/JjcQOJ5CpsYKyv2Xfl3nxGQA6ccfEOqH4yUJ_kqSiS-G5Dsjn0HIDDn1KrAU2a5wffexq661XvRZDQymW0nsO9cbijEpr6fzbobUR53hiHfSmqB1ru4=s0"
+    },
+    {
+      "@type": "Person",
+      "name": "Four Flynn"
+    },
+    {
+      "@type": "Person",
+      "name": "Shane Legg"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2311.02462",
+    "https://arxiv.org/abs/2403.13793",
+    "https://arxiv.org/abs/2406.13843",
+    "https://arxiv.org/abs/2407.04622",
+    "https://arxiv.org/abs/2501.13011",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2311.02462",
+      "label": "“Levels of AGI” framework"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+      "label": "This new paper, titled, An Approach to Technical AGI Safety & Security"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.13843",
+      "label": "misuse of present-day generative AI"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+      "label": "the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.13793",
+      "label": "dangerous capabilities"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.04622",
+      "label": "debate"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.13011",
+      "label": "Myopic Optimization with Nonmyopic Approval (MONA)"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+      "label": "Read the full paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "594c49961a6cc0be0da467f0917bb2cb903861814e94e2b150de241519f6675a",
+  "word_count": 1505,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/taking-a-responsible-path-to-agi",
+  "last_checked_at": "2026-11-16T11:04:28+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our work on MONA is the first to demonstrate the safety benefits of short-term optimization in LLMs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:28+00:00",
+  "content_updated_at": "2026-11-16T11:04:28+00:00",
+  "path": "articles/google/2025/59ee92aa5098a96a40eb",
+  "classification_input_hash": "eec8751537380ee22cd01c51b2571a59e2763121c16c9ef183bfa1ec86d244ad"
+}

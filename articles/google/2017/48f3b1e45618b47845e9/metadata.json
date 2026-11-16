@@ -1,0 +1,88 @@
+{
+  "id": "48f3b1e45618b47845e9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/going-beyond-average-for-reinforcement-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:24+00:00",
+  "title": "Going beyond average for reinforcement learning",
+  "published_at": "2017-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/going-beyond-average-for-reinforcement-learning",
+  "description": "Consider the commuter who toils backwards and forwards each day on a train. Most mornings, her train runs on time and she reaches her first meeting relaxed and ready. But she knows that once in awhil…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Marc Gendron-Bellemare"
+    },
+    {
+      "@type": "Person",
+      "name": "Will Dabney"
+    },
+    {
+      "@type": "Person",
+      "name": "Rémi Munos"
+    }
+  ],
+  "resources": [
+    "http://www.mit.edu/~jnt/Papers/J145-13-mv-MDP.pdf",
+    "https://arxiv.org/abs/1509.06461",
+    "https://arxiv.org/abs/1512.04860",
+    "https://arxiv.org/abs/1707.06887",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1707.06887",
+      "label": "a new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.04860",
+      "label": "empirical"
+    },
+    {
+      "url": "https://arxiv.org/abs/1509.06461",
+      "label": "evidence"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06887",
+      "label": "our new paper"
+    },
+    {
+      "url": "http://www.mit.edu/~jnt/Papers/J145-13-mv-MDP.pdf",
+      "label": "we may favour"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06887",
+      "label": "A Distributional Perspective on Reinforcement Learning"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a132e15f7dd5a241c29ac000ae37bd877f43296561b7eb47225523b660c64788",
+  "word_count": 1061,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/going-beyond-average-for-reinforcement-learning",
+  "last_checked_at": "2026-11-16T11:04:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:31+00:00",
+  "content_updated_at": "2026-11-16T11:04:31+00:00",
+  "path": "articles/google/2017/48f3b1e45618b47845e9",
+  "classification_input_hash": "c531c6809d19d5c1b66f4588f5a08183855eb942ac7e54c57ac115176604e602"
+}

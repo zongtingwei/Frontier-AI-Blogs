@@ -1,0 +1,17 @@
+# Google Workspace 2022 年 10 月 14 日周报回顾
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2022.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2022-10-14
+
+这篇周报说明当周没有新增发布，集中回顾此前公告：Meet 硬件设备可加入分组讨论室、Meet 可转写到 Google Docs、Voice 支持 SIP Link，以及 Sheets 中的文件和日历事件智能芯片。回顾还包括 Jamboard 网页端直接开会、Chat DLP 普遍可用和 Meet 自动取景。
+
+### 用途
+
+可作为管理员快速索引，按产品了解当周已发布功能及大致适用版本，再进入原公告查看配置细节。
+
+### 证据与限制
+
+文章是公告汇总，不提供各功能的完整操作说明；可用性、许可和设备条件因功能而异，且内容反映 2022 年当时状态。
+
+[原文](https://workspaceupdates.googleblog.com/2022/10/release-notes-10-14-2022.html)

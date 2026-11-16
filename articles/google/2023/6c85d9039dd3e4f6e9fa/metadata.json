@@ -1,0 +1,43 @@
+{
+  "id": "6c85d9039dd3e4f6e9fa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/why-password-managers-are-your-safety-net-during-a-data-breach",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-02-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:39+00:00",
+  "title": "Why password managers are your safety net during a data breach",
+  "published_at": "2023-02-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-02-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/why-password-managers-are-your-safety-net-during-a-data-breach",
+  "description": "We're sharing tips and tricks for getting the most out of Google’s Password Manager",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Risher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c3864cb10360487aff270795d4e6afd6f8591b4bb07e82fb7f29c68c821b4e69",
+  "word_count": 979,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/why-password-managers-are-your-safety-net-during-a-data-breach",
+  "last_checked_at": "2026-11-16T11:10:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:47+00:00",
+  "content_updated_at": "2026-11-16T11:10:47+00:00",
+  "path": "articles/google/2023/6c85d9039dd3e4f6e9fa",
+  "classification_input_hash": "90d134734a4d26856c6639fc59edf58d0058aafc790c65d72567e64e0f8befd1"
+}

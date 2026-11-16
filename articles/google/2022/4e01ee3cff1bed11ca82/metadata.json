@@ -1,0 +1,68 @@
+{
+  "id": "4e01ee3cff1bed11ca82",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/mahima-pushkarna-interview",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:31+00:00",
+  "title": "Mahima Pushkarna is making data easier to understand",
+  "published_at": "2022-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/mahima-pushkarna-interview",
+  "description": "Five years ago, Mahima Pushkarna, a multi-talented information designer, joined Google to pursue her aim to make data more widely accessible.",
+  "author": {
+    "@type": "Person",
+    "name": "Ted Klimenko"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1803.09010",
+    "https://arxiv.org/abs/1810.03993",
+    "https://arxiv.org/abs/2204.01075"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2204.01075",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.01075",
+      "label": "FAccT paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.09010",
+      "label": "Data Sheets"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.03993",
+      "label": "Model Cards"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ebdfe284e53d8531a53dd98d71660c2952b6f5bf9dbffabfb2435ca732b75188",
+  "word_count": 839,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/mahima-pushkarna-interview",
+  "last_checked_at": "2026-11-16T11:08:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The goal of Data Cards is to make both visible and invisible information about datasets available and simple to understand, so people from a variety of backgrounds can knowledgeably make decisions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:38+00:00",
+  "content_updated_at": "2026-11-16T11:08:38+00:00",
+  "path": "articles/google/2022/4e01ee3cff1bed11ca82",
+  "classification_input_hash": "9ed169b7ce65c77e2774b7d863d645db852a73c1603acdd52273d8cd1d829780"
+}

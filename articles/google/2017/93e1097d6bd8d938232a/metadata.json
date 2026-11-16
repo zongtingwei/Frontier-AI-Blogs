@@ -1,0 +1,47 @@
+{
+  "id": "93e1097d6bd8d938232a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/nab-2017-how-ai-remaking-hollywood",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-04-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:12+00:00",
+  "title": "NAB 2017: How AI is remaking Hollywood",
+  "published_at": "2017-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-04-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/nab-2017-how-ai-remaking-hollywood",
+  "description": "Greetings from Las Vegas, where the National Association of Broadcasters is having its annual conference. At NAB, 1,700 exhibitors and more than 100,000 attendees take over the Las Vegas Convention Center, representing a dozen industries including TV, movies, radio—and now, virtual reality.And everybody here agrees. This is a big year for media.Media/entertainment and cloud technologies are coming together. This changes the economics of the business, the ways people make and distribute content and how they relate to their audience. As the NAB put it introducing this year’s show, “It’s redesigning the very nature of how we live, work and play.”Large-scale computing systems, next gen software and ubiquitous networks simplify and enable the recording, editing and transmission of content to billions of personal devices. Companies now broadcast more content than ever, in a direct relationship with each audience member. The quality of this relationship relies heavily on the seamlessness and personalization of the experience. The cost benefits and ease of use of the cloud-based model is driving change in all aspects of the business.",
+  "author": {
+    "@type": "Person",
+    "name": "Tariq Shaukat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "22c2e58de632d1367c64a8af9c44043777eb2adb3fcd7c08ff429fa93158e6f7",
+  "word_count": 645,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/nab-2017-how-ai-remaking-hollywood",
+  "last_checked_at": "2026-11-16T11:21:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "machine learning allows customers to greatly scale activities that have historically been time-consuming and hard — for example, high quality translation and captioning"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:22+00:00",
+  "content_updated_at": "2026-11-16T11:21:22+00:00",
+  "path": "articles/google/2017/93e1097d6bd8d938232a",
+  "classification_input_hash": "00d642af0077de83929a92ad88089f022c5fee9d00a9e27d127a55203b369d19"
+}

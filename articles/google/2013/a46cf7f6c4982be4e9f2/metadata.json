@@ -1,0 +1,47 @@
+{
+  "id": "a46cf7f6c4982be4e9f2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/06/a-new-inbox-to-put-you-in-control.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "A new inbox to put you in control",
+  "published_at": "2013-06-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5005842524625913903",
+  "aliases": [],
+  "feed_published_at": "2013-06-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/06/a-new-inbox-to-put-you-in-control.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-06-05",
+  "content_hash": "b3505eec3058e692e91be531467326f2f1cc344feacd58be6675431232a10fd9",
+  "word_count": 115,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/06/a-new-inbox-to-put-you-in-control.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help keep different types of emails (messages from friends, social notifications, deals and offers, confirmations, receipts, etc) organized"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/a46cf7f6c4982be4e9f2",
+  "classification_input_hash": "b271767bc8138c22ccd71ebba20a7420d47d8aad05150e6b4f3651365a093205"
+}

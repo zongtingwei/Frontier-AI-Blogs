@@ -1,0 +1,47 @@
+{
+  "id": "3a1869e4c1191613004d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/workspace-security-benefits",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:30+00:00",
+  "title": "How Education Plus keeps schools safe online",
+  "published_at": "2022-11-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-02",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/workspace-security-benefits",
+  "description": "Education Plus helps to strengthen security, simplify management and improve collaboration.",
+  "author": {
+    "@type": "Person",
+    "name": "Devin Regis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1a66ee05d852f3448c7fcd3010b8dfab09014eb5669b069c8dc9c1839fe0afab",
+  "word_count": 786,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/workspace-security-benefits",
+  "last_checked_at": "2026-11-16T11:35:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "300 hours saved annually on administrative tasks: Education Plus helps administrators produce administrative, educational and security reports up to 80% faster"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:41+00:00",
+  "content_updated_at": "2026-11-16T11:35:41+00:00",
+  "path": "articles/google/2022/3a1869e4c1191613004d",
+  "classification_input_hash": "a6048f1982d71a5cafcfe2fcce0ea11ebb6c0aa647b426cd2a67e1d7d9029c19"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "e18d5234286dc29dbb22",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
+  ],
+  "last_attempt_at": "2026-11-16T11:06:57+00:00",
+  "title": "The next generation of AI for developers and Google Workspace",
+  "published_at": "2023-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
+  "description": "Introducing new generative AI capabilities in Google Cloud and Google Workspace, plus PaLM API and MakerSuite for developers.",
+  "author": {
+    "@type": "Person",
+    "name": "Thomas Kurian"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "52c5fe852ca96a686706bf08b97ebe49557aae3f9a4dc7358d750eef6f4f2584",
+  "word_count": 904,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
+  "last_checked_at": "2026-11-16T11:07:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Google Cloud customers will have the ability to discover models, create and modify prompts, fine tune them with their own data, and deploy applications that use these powerful new technologies.",
+    "productivity": "In Gmail and Google Docs, you can simply type in a topic you’d like to write about, and a draft will be instantly generated for you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:04+00:00",
+  "content_updated_at": "2026-11-16T11:07:04+00:00",
+  "path": "articles/google/2023/e18d5234286dc29dbb22",
+  "classification_input_hash": "cd31b46d02880c9c216e34463b087aa6334731c06fb1030e29bafd9751926f3d",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace",
+      "language": "zh-tw",
+      "content_hash": "bca0fc21747036e418e2a875887d77ef168999e976e0f3c0c87364967a40658a",
+      "file": "original.zh-2a0e2633ec3b27d6e9b4.md"
+    }
+  ]
+}

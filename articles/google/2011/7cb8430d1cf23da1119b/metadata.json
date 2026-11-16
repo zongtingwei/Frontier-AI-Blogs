@@ -1,0 +1,47 @@
+{
+  "id": "7cb8430d1cf23da1119b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update_15.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Scheduled Release track features update 11/15/11",
+  "published_at": "2011-11-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3820696391908610663",
+  "aliases": [],
+  "feed_published_at": "2011-11-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update_15.html",
+  "language": "en",
+  "page_published_at": "2011-11-15",
+  "content_hash": "7f74f3e4feb2df1c55afb03d73f3cfa439ba12261189ec6b08821057ccd91d8e",
+  "word_count": 400,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update_15.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Suggested times: With this new feature, a pop up will display and suggest times when guests are available."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/7cb8430d1cf23da1119b",
+  "classification_input_hash": "20c2950ebe7bea40b41ae0ea7eea2655754a15cd3c4412d13162358fea4c5c9b"
+}

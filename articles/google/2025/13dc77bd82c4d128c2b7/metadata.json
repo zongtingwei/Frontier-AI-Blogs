@@ -1,0 +1,47 @@
+{
+  "id": "13dc77bd82c4d128c2b7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/holiday-tips-prompts-ai-tools",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:08+00:00",
+  "title": "48 tips and prompts for holiday planning, travel and more",
+  "published_at": "2025-11-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/holiday-tips-prompts-ai-tools",
+  "description": "Learn more about ways to use Google tools like Gemini, Google Photos, Search and more to get things done over the holidays.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "171f143784730ea36fa8e2094db8b1bc6b067012446bc9c73a5df2ca5c85caf7",
+  "word_count": 2197,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/holiday-tips-prompts-ai-tools",
+  "last_checked_at": "2026-11-16T11:06:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It can auto-organize for you (like grouping all recipe screenshots together) or you can create categories (like “table setting inspo” and “gift ideas for the cousins”)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:15+00:00",
+  "content_updated_at": "2026-11-16T11:06:15+00:00",
+  "path": "articles/google/2025/13dc77bd82c4d128c2b7",
+  "classification_input_hash": "cf8d19f2d34c4ea3f591630031bc08dd06b3a67b735969892b37a7035bd2ea0a"
+}

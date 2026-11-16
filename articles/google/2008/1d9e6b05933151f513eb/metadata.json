@@ -1,0 +1,47 @@
+{
+  "id": "1d9e6b05933151f513eb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/10/new-google-calendar-features-launched.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "New Google Calendar features launched",
+  "published_at": "2008-10-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8557209534963354437",
+  "aliases": [],
+  "feed_published_at": "2008-10-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/10/new-google-calendar-features-launched.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-10-29",
+  "content_hash": "60e248417566a3d62d21f17be5e72f89c6bfbd455982ebfec54792a06914be7f",
+  "word_count": 208,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/10/new-google-calendar-features-launched.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now automatically find the next available time that works for all attendees and resources like conference rooms"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/1d9e6b05933151f513eb",
+  "classification_input_hash": "db8e12d5c6bf0ecfb9bffcb62451693f873d2820eb4580d84eafffde1fc4ff23"
+}

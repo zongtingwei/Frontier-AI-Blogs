@@ -1,0 +1,47 @@
+{
+  "id": "b5689f5df3fd2b9593eb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/alabama-investment-june-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:55+00:00",
+  "title": "We’re strengthening our presence in Alabama through new investments and community support.",
+  "published_at": "2026-06-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/alabama-investment-june-2026",
+  "description": "Google has announced a $1.5 billion investment for 2026 and 2027 to expand its data center campus in Jackson County, Alabama. Operating since 2019 on a repurposed former…",
+  "author": null,
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Strengthens_Alabama_Presence.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Strengthens_Alabama_Presence.pdf",
+      "label": "Read our full announcement."
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "65213cd7260a69cb48a4e197e4355520378dcf442d8a897c088ed2b83e795a1d",
+  "word_count": 155,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/alabama-investment-june-2026",
+  "last_checked_at": "2026-11-16T11:18:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:05+00:00",
+  "content_updated_at": "2026-11-16T11:18:05+00:00",
+  "path": "articles/google/2026/b5689f5df3fd2b9593eb",
+  "classification_input_hash": "932e8b21595ca53ababc193a94e7a32111f853332678f664d663fd1a8be6965c"
+}

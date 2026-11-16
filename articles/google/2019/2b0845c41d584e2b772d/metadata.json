@@ -1,0 +1,47 @@
+{
+  "id": "2b0845c41d584e2b772d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/05/google-groups-audit-logs-adminsdk-gcp-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Consolidated Google Groups audit logs now available in G Suite and GCP",
+  "published_at": "2019-05-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3205232932071342739",
+  "aliases": [],
+  "feed_published_at": "2019-05-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/05/google-groups-audit-logs-adminsdk-gcp-api.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-05-23",
+  "content_hash": "89f53608a3fed4176ec138edeefe7b8170a1531cc1420e172ad6ba3651b4737d",
+  "word_count": 533,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/05/google-groups-audit-logs-adminsdk-gcp-api.html",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "improve the security and usability of Groups as an IAM tool by streamlining administration, transparency, and access monitoring"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/2b0845c41d584e2b772d",
+  "classification_input_hash": "bdfbfbcaee7ba3e57cf8957f07e90b512e9f3757ad9eadadfbfbe8c5fce28278"
+}

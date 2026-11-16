@@ -1,0 +1,47 @@
+{
+  "id": "92fc4cf0a6613c55d1dd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/Google-Meet-recording-for-student-licenses.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Google Workspace Education Plus admins can enable Google Meet recording for users with student licenses",
+  "published_at": "2021-03-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6936838046340387951",
+  "aliases": [],
+  "feed_published_at": "2021-03-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/Google-Meet-recording-for-student-licenses.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-08",
+  "content_hash": "1746f07f10bfa2aca2a098db05d217942aaeddc23f89f7cbcafed5be3bc8b3bc",
+  "word_count": 227,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/Google-Meet-recording-for-student-licenses.html",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This can be helpful for students who want to review a lesson or class presentation later on."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/92fc4cf0a6613c55d1dd",
+  "classification_input_hash": "d766b5afe354ad2b5cacca72295ae8cb08b6b59b4799866629e370d851a3ff1e"
+}

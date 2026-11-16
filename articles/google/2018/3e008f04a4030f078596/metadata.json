@@ -1,0 +1,47 @@
+{
+  "id": "3e008f04a4030f078596",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/12/more-ways-to-collaborate-using-box-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "More ways to collaborate using Box for G Suite",
+  "published_at": "2018-12-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8820530974894369558",
+  "aliases": [],
+  "feed_published_at": "2018-12-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/12/more-ways-to-collaborate-using-box-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-12-11",
+  "content_hash": "bddf6be29fb826d8f61a20d9bbf3cb8a63e277f34b2862194ab117dea446a2ff",
+  "word_count": 109,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/12/more-ways-to-collaborate-using-box-for.html",
+  "last_checked_at": "2026-11-16T11:12:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "bringing Google's rich content creation and editing experiences directly into Box so that companies can stay productive and accelerate their work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:27+00:00",
+  "content_updated_at": "2026-11-16T11:12:27+00:00",
+  "path": "articles/google/2018/3e008f04a4030f078596",
+  "classification_input_hash": "56ad3dcbf54724a6694351a61ba46c31bb9e9a6259c82b67889ac371d32713ea"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bccb6ac729fad6c661db",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/12/standalone-contact-manager-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Standalone contact manager available",
+  "published_at": "2008-12-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7536690289503825610",
+  "aliases": [],
+  "feed_published_at": "2008-12-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/12/standalone-contact-manager-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-12-19",
+  "content_hash": "787b49f842a4980dc3d70b3bf20f744c109e8bd56ebc7200006b8b4d73a845ed",
+  "word_count": 123,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/12/standalone-contact-manager-available.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Administrators of all editions can now allow users to access their contacts outside of Gmail"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2008/bccb6ac729fad6c661db",
+  "classification_input_hash": "6c79a4c52bc6364d645c94825167434572c2065b1625285f13832ad53486bba6"
+}

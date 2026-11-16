@@ -1,0 +1,47 @@
+{
+  "id": "5bcb58e6548e8a64025a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/work-insights-google-chat-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Work Insights reporting for Google Chat and Google Meet",
+  "published_at": "2022-09-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5592688971979606226",
+  "aliases": [],
+  "feed_published_at": "2022-09-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/work-insights-google-chat-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-09-01",
+  "content_hash": "565fb1ac9dfdc4a3ba1237da0887c8c58d302ff44ebf9abfe8dbdd68bd851ca3",
+  "word_count": 304,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/work-insights-google-chat-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Work Insights allows for optimal visibility into your organization’s digital transformation journey, and helps to improve collaboration, promote growth, and much more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:55+00:00",
+  "content_updated_at": "2026-11-16T11:10:55+00:00",
+  "path": "articles/google/2022/5bcb58e6548e8a64025a",
+  "classification_input_hash": "9b0751bd66f15f23229c14a3c0ad6b8ce45d89c35ea0d311dd0d9a7a86f1552f"
+}

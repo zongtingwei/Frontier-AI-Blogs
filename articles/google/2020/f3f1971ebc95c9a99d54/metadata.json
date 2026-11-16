@@ -1,0 +1,47 @@
+{
+  "id": "f3f1971ebc95c9a99d54",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/jamboard-in-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Host collaborative brainstorms with new digital whiteboarding integration in Google Meet",
+  "published_at": "2020-09-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2407641786345147756",
+  "aliases": [],
+  "feed_published_at": "2020-09-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:45+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/jamboard-in-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-22",
+  "content_hash": "1a58bf019225bdcf81c3763ab4b54de4509a1c088c39c450d99770f0fae4c172",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/jamboard-in-meet.html",
+  "last_checked_at": "2026-11-16T11:11:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can use the Jamboard virtually to host collaborative brainstorming sessions with your coworkers or students in real-time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:45+00:00",
+  "content_updated_at": "2026-11-16T11:11:45+00:00",
+  "path": "articles/google/2020/f3f1971ebc95c9a99d54",
+  "classification_input_hash": "229073a8f0e3c9ec672e1a4a1496259143750d4a821bc05b8fb3885161a4d21e"
+}

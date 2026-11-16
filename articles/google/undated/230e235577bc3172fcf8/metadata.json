@@ -1,0 +1,44 @@
+{
+  "id": "230e235577bc3172fcf8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-collection",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:24+00:00",
+  "title": "Introducing Gemini 3",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-collection",
+  "description": "Gemini 3, our most intelligent model, combines all of Gemini’s capabilities together so you can bring any idea to life.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "57cc7436dab29f816b76e305a315643ec678c12e7a714281225bdabe90a8de8d",
+  "word_count": 87,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-collection",
+  "last_checked_at": "2026-11-16T11:09:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With Gemini 1, we introduced multimodality and long context to help AI understand our world. Gemini 2 added thinking, reasoning and native tool use to create a foundation for AI agents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:30+00:00",
+  "content_updated_at": "2026-11-16T11:09:30+00:00",
+  "path": "articles/google/undated/230e235577bc3172fcf8",
+  "classification_input_hash": "41d8fb43b580bba74633391972c2ee344176e3594badfcbeb10d0e90e95dcac7"
+}

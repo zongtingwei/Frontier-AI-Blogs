@@ -1,0 +1,47 @@
+{
+  "id": "f0d442feb89fda236a55",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/workspace-edu-updates-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:41+00:00",
+  "title": "New teaching and learning features in Google Workspace for Education",
+  "published_at": "2023-06-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/workspace-edu-updates-2023",
+  "description": "Check out Google Workspace for Education’s new teaching and learning features in Google Classroom, Drive, Meet and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Brian Hendricks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1ccb2a2f86f854fddd045a760fdaa4c07857145bf7a3083b8a7659a32ac7d910",
+  "word_count": 1902,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/workspace-edu-updates-2023",
+  "last_checked_at": "2026-11-16T11:34:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Read Along is an interactive, speech-based reading tool that helps students independently build their reading skills"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:50+00:00",
+  "content_updated_at": "2026-11-16T11:34:50+00:00",
+  "path": "articles/google/2023/f0d442feb89fda236a55",
+  "classification_input_hash": "3c5e14b65c976ecfe521e7e8d9998d0cab979448e92c1ecd5730eeb3ecdb3fc3"
+}

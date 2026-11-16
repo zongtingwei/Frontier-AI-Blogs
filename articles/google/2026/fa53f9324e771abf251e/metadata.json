@@ -1,0 +1,47 @@
+{
+  "id": "fa53f9324e771abf251e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/move-from-conversation-to-creation-with-file-generation-in-Gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Move from conversation to creation with file generation in Gemini",
+  "published_at": "2026-04-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2874957113249891720",
+  "aliases": [],
+  "feed_published_at": "2026-04-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:10+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/move-from-conversation-to-creation-with-file-generation-in-Gemini.html",
+  "language": "en",
+  "page_published_at": "2026-04-27",
+  "content_hash": "168b2d28438b490282aec1bbbbe448fc8961c996631c23e26e4ee2a2c76dd033",
+  "word_count": 317,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/move-from-conversation-to-creation-with-file-generation-in-Gemini.html",
+  "last_checked_at": "2026-11-16T11:05:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update helps users do their best work by reducing the effort of copying, pasting, and formatting text into different applications."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:10+00:00",
+  "content_updated_at": "2026-11-16T11:05:10+00:00",
+  "path": "articles/google/2026/fa53f9324e771abf251e",
+  "classification_input_hash": "9a64a04c50e353c19a2187a1957b96474310eaf5519677be9c0ad1e8ccad935e"
+}

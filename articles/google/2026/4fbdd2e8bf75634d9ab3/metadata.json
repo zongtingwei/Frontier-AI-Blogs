@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T08:38:28+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "New Gemini tools for small business owners",
   "published_at": "2026-10-20",
   "feed_published_at": "2026-10-20",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:55+00:00",
+  "last_attempt_at": "2026-11-16T11:13:56+00:00",
   "modified_at": "2026-10-20",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners",
   "description": "Streamline tasks with the new Gemini business hub. Connect Google apps, generate on-brand visuals, and get financial insights. See what’s new.",
@@ -29,7 +30,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners",
-  "last_checked_at": "2026-11-16T08:38:56+00:00",
+  "last_checked_at": "2026-11-16T11:13:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +44,7 @@
   "first_archived_at": "2026-11-16T08:38:56+00:00",
   "content_updated_at": "2026-11-16T08:38:56+00:00",
   "path": "articles/google/2026/4fbdd2e8bf75634d9ab3",
-  "classification_input_hash": "5531b43769d25cff9d9c53b8afcd7c76f5c59946fd42b1c27e694121aa860ef9"
+  "classification_input_hash": "5531b43769d25cff9d9c53b8afcd7c76f5c59946fd42b1c27e694121aa860ef9",
+  "aliases": [],
+  "sitemap_lastmod": "2026-10-20"
 }

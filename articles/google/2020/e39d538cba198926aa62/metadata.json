@@ -1,0 +1,47 @@
+{
+  "id": "e39d538cba198926aa62",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/06/google-docs-assistive-writing-autocorrect-smart-compose-education.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Google Docs assistive writing features coming to G Suite for Education and Nonprofits",
+  "published_at": "2020-06-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2811780820105782203",
+  "aliases": [],
+  "feed_published_at": "2020-06-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/06/google-docs-assistive-writing-autocorrect-smart-compose-education.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-06-01",
+  "content_hash": "857577346aff9a8cc551aa5464e62c582cd405e76c7d0d81058138b71cfa3e4f",
+  "word_count": 376,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/06/google-docs-assistive-writing-autocorrect-smart-compose-education.html",
+  "last_checked_at": "2026-11-16T11:11:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Smart Compose helps you compose high-quality content faster by cutting back on repetitive writing while reducing the chance of spelling and grammatical errors."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:53+00:00",
+  "content_updated_at": "2026-11-16T11:11:53+00:00",
+  "path": "articles/google/2020/e39d538cba198926aa62",
+  "classification_input_hash": "efa3b3e27316d8205667c90674703f3f55f61c15a3d88c4f216bd872150eddde"
+}

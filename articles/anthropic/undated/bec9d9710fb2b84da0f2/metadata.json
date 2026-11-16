@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
-  "final_url": "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
+  "final_url": "https://assets.claude.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
   "aliases": [
+    "https://assets.claude.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf",
     "https://www-cdn.anthropic.com/dc4cb293c77da3ca5e3398bdeef75ee17b42b73f.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:56+00:00",
-  "last_checked_at": "2026-11-13T15:06:20+00:00",
+  "last_checked_at": "2026-11-16T15:18:40+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/responsible-scaling-policy-v3"

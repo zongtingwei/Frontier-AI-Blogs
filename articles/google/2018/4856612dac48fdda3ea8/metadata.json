@@ -1,0 +1,47 @@
+{
+  "id": "4856612dac48fdda3ea8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/05/making-admin-quarantine-easier-quicker.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Making Admin Quarantine easier, quicker, and safer ",
+  "published_at": "2018-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1170451071269902436",
+  "aliases": [],
+  "feed_published_at": "2018-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/making-admin-quarantine-easier-quicker.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-05-16",
+  "content_hash": "15a62f5464fe894965c9cf9951c30b0d54c8403b566296185ada18bedb32fec7",
+  "word_count": 216,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/05/making-admin-quarantine-easier-quicker.html",
+  "last_checked_at": "2026-11-16T11:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "They can then review those emails and take appropriate action to protect their organization and its data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:43+00:00",
+  "content_updated_at": "2026-11-16T11:12:43+00:00",
+  "path": "articles/google/2018/4856612dac48fdda3ea8",
+  "classification_input_hash": "dd23247993cba5b1403b0e8480d22a9520d5bceb552c03cbb830ca0f0d8b0c8e"
+}

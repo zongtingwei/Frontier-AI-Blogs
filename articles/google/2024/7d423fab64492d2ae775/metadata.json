@@ -1,0 +1,49 @@
+{
+  "id": "7d423fab64492d2ae775",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/notebooklm-beginner-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:34+00:00",
+  "title": "8 expert tips for getting started with NotebookLM",
+  "published_at": "2024-10-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/notebooklm-beginner-tips",
+  "description": "NotebookLM is an AI-powered tool for more deeply understanding something — we asked a Google expert to give us a few tips on how to use it.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ffbdf2e7713eb8b7b155decfcedf64a82ecd4782ba7975c64cd87252b3328a13",
+  "word_count": 1416,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/notebooklm-beginner-tips",
+  "last_checked_at": "2026-11-16T11:06:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Then, NotebookLM uses Gemini 1.5’s multimodal capabilities to assess and make connections between the sources you’ve added.",
+    "productivity": "NotebookLM is extremely useful for situations where you need to manage, connect and synthesize information from multiple sources."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:40+00:00",
+  "content_updated_at": "2026-11-16T11:06:40+00:00",
+  "path": "articles/google/2024/7d423fab64492d2ae775",
+  "classification_input_hash": "b7c345f210cbb4656d63d0b0da6b69b500796efdd5850faac45c72d1eaa30434"
+}

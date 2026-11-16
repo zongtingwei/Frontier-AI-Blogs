@@ -1,0 +1,56 @@
+{
+  "id": "ab9a96c4efd358114da1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/making-music-using-new-sounds-generated-machine-learning",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:33+00:00",
+  "title": "Making music using new sounds generated with machine learning",
+  "published_at": "2018-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/making-music-using-new-sounds-generated-machine-learning",
+  "description": "NSynth Super is an experimental instrument for making music using new sounds generated with machine learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Douglas Eck"
+  },
+  "resources": [
+    "https://github.com/googlecreativelab/open-nsynth-super-staging"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/googlecreativelab/open-nsynth-super-staging",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "35fd618815be79b249091cc346b29dd515202dd0783031756096897f852e8ac9",
+  "word_count": 476,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/making-music-using-new-sounds-generated-machine-learning",
+  "last_checked_at": "2026-11-16T11:07:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It’s a machine learning algorithm that uses deep neural networks to learn the characteristics of sounds, and then create a completely new sound based on these characteristics.",
+    "productivity": "Using the dials, musicians can select the source sounds they would like to explore between, and drag their finger across the touchscreen to navigate the new, unique sounds which combine their acoustic qualities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:40+00:00",
+  "content_updated_at": "2026-11-16T11:07:40+00:00",
+  "path": "articles/google/2018/ab9a96c4efd358114da1",
+  "classification_input_hash": "c6e56e863286412d1bc8afff81ef6d23ae6c5280a4b66c5191ff250adc68b029"
+}

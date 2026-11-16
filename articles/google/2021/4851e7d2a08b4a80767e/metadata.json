@@ -1,0 +1,47 @@
+{
+  "id": "4851e7d2a08b4a80767e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-july-google-cloud-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-01-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:00+00:00",
+  "title": "Cloud Covered: What was new in July on Google Cloud",
+  "published_at": "2021-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-01-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-july-google-cloud-2021",
+  "description": "See what’s new from Google Cloud to help people connect, build and explore.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "74b52e0d13cf10c0ebad782baa8a963306bebf219bf423b0c2a056f2868d7d32",
+  "word_count": 940,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-july-google-cloud-2021",
+  "last_checked_at": "2026-11-16T11:20:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Recommendations AI helped IKEA customers in two ways"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:10+00:00",
+  "content_updated_at": "2026-11-16T11:20:10+00:00",
+  "path": "articles/google/2021/4851e7d2a08b4a80767e",
+  "classification_input_hash": "4ced7e3e7402cee737d043916c6d55443bf69e80009af3e074579e808b2db279"
+}

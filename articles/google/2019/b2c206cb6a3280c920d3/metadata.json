@@ -1,0 +1,71 @@
+{
+  "id": "b2c206cb6a3280c920d3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/restoring-ancient-text-using-deep-learning-a-case-study-on-greek-epigraphy",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:01+00:00",
+  "title": "Restoring ancient text using deep learning: a case study on Greek epigraphy",
+  "published_at": "2019-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/restoring-ancient-text-using-deep-learning-a-case-study-on-greek-epigraphy",
+  "description": "This work presents PYTHIA, the first ancient text restoration model that recovers missing characters from a damaged text input using deep neural networks. Its architecture is carefully designed to ha…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yannis Assael"
+    },
+    {
+      "@type": "Person",
+      "name": "Thea Sommerschield"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonathan Prag"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/sommerschield/ancient-text-restoration"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/sommerschield/ancient-text-restoration",
+      "label": "https://github.com/sommerschield/ancient-text-restoration"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e006646f9f84b12a1fb7625e79dcf5ba5b1f456a732c352407cd1256421d3aef",
+  "word_count": 945,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/restoring-ancient-text-using-deep-learning-a-case-study-on-greek-epigraphy",
+  "last_checked_at": "2026-11-16T11:04:08+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The architecture works at both the character- and word-level, thereby effectively handling long-term context information, and dealing efficiently with incomplete word representations",
+    "productivity": "the present work offers a fully automated aid to the text restoration task, providing ancient historians with multiple textual restorations, as well as the confidence level for each hypothesis."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:08+00:00",
+  "content_updated_at": "2026-11-16T11:04:08+00:00",
+  "path": "articles/google/2019/b2c206cb6a3280c920d3",
+  "classification_input_hash": "08b095bec010016b589f901c2231f8767025c5a746a27c5938a6ab29d79b97ed"
+}

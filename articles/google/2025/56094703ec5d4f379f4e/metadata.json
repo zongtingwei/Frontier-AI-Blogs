@@ -1,0 +1,54 @@
+{
+  "id": "56094703ec5d4f379f4e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Lessons from Defending Gemini Against Indirect Prompt Injections",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf"
+  ],
+  "published_at": "2025-05-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/56094703ec5d4f379f4e",
+  "content_hash": "0be3a62d73f2f98244ab5ce7ea5d2ff9a07238a46505aef7425111b8b13357b6",
+  "file_hash": "983a784dd2a2088347725c183981bee60b5e7ba94cd53053276574c022dff772",
+  "file_path": "files/983a784dd2a2088347725c183981bee60b5e7ba94cd53053276574c022dff772.pdf",
+  "pages": 52,
+  "extraction_quality": {
+    "pages": 52,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "983a784dd2a2088347725c183981bee60b5e7ba94cd53053276574c022dff772",
+      "content_hash": "0be3a62d73f2f98244ab5ce7ea5d2ff9a07238a46505aef7425111b8b13357b6",
+      "path": "files/983a784dd2a2088347725c183981bee60b5e7ba94cd53053276574c022dff772.pdf",
+      "archived_at": "2026-11-16T15:23:21+00:00"
+    }
+  ],
+  "word_count": 26222,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:21+00:00",
+  "last_checked_at": "2026-11-16T15:23:21+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025",
+    "https://blog.google/intl/zh-tw/products/android-chrome-play/gemini-in-chrome",
+    "https://blog.google/products-and-platforms/products/chrome/were-expanding-gemini-in-chrome-to-users-in-the-uk",
+    "https://deepmind.google/blog/advancing-geminis-security-safeguards"
+  ],
+  "content_updated_at": "2026-11-16T15:23:21+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:21+00:00"
+}

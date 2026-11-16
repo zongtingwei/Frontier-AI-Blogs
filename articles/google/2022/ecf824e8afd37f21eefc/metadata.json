@@ -1,0 +1,54 @@
+{
+  "id": "ecf824e8afd37f21eefc",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/kyrgyzstan-to-kings-cross-the-star-baker-cooking-up-code",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:19+00:00",
+  "title": "Kyrgyzstan to King’s Cross: the star baker cooking up code",
+  "published_at": "2022-05-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/kyrgyzstan-to-kings-cross-the-star-baker-cooking-up-code",
+  "description": "My day can vary, it really depends on which phase of the project I'm on. Let’s say we want to add a feature to our product – my tasks could range from designing solutions and working with the team to…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3cb5ca2f9602da07f3f51e32b39636bfb15028cf2513612bf63be13a01044863",
+  "word_count": 1161,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/kyrgyzstan-to-kings-cross-the-star-baker-cooking-up-code",
+  "last_checked_at": "2026-11-16T11:06:22+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Along the way, I’ll communicate changes to our stakeholders, write docs, code and test solutions, build analytics dashboards, clean-up old code, and fix bugs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:22+00:00",
+  "content_updated_at": "2026-11-16T11:06:22+00:00",
+  "path": "articles/google/2022/ecf824e8afd37f21eefc",
+  "classification_input_hash": "59d409e4c1f5dfda081f28849a30b49919ba484f7926fe7d4b7135c82ab13d91"
+}

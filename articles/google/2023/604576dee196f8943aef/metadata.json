@@ -1,0 +1,47 @@
+{
+  "id": "604576dee196f8943aef",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2023_05_io2023-duet-ai-for-google-workspace_01128897774",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:49+00:00",
+  "title": "Google Cloud 推出 Duet AI for Google Workspace",
+  "published_at": "2023-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2023_05_io2023-duet-ai-for-google-workspace_01128897774",
+  "description": "Google Workspace 整合 Duet AI，透過生成式 AI 技術，提供使用者在 Gmail、Google 文件、簡報、試算表和 Meet 等應用程式中，獲得更智慧、更有效率的協作體驗。",
+  "author": {
+    "@type": "Person",
+    "name": "Aparna Pappu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "53fe9b95745bd5cee7ce4874f2c31db3d4062003e89da3eaa3d408829bb505ef",
+  "word_count": 1344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2023_05_io2023-duet-ai-for-google-workspace_01128897774",
+  "last_checked_at": "2026-11-16T11:19:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "有了 Duet AI，就能利用自動化資料分類與自訂範本建立功能，加速分析 Google 試算表中的資料，並採取行動"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:59+00:00",
+  "content_updated_at": "2026-11-16T11:19:59+00:00",
+  "path": "articles/google/2023/604576dee196f8943aef",
+  "classification_input_hash": "6f0ef89a0e437756c72842f15e4bb879a5a5aebf2663d927da47193217891aef"
+}

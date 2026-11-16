@@ -1,0 +1,44 @@
+{
+  "id": "2b77f52adcc830d45976",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-feature-drop-gemini-google-meet",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:18+00:00",
+  "title": "Three new tools to try in Google Meet.",
+  "published_at": "2025-03-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-26",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-feature-drop-gemini-google-meet",
+  "description": "Our latest Workspace drop is here and includes some helpful Gemini updates for Google Meet business users. Here are few new things to try:The “Take notes for me” feature…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "43811b9b4fb6893046c1f2c05d52a83e82946a542307f694a107c75552500301",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-feature-drop-gemini-google-meet",
+  "last_checked_at": "2026-11-16T11:35:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The “Take notes for me” feature can capture follow-up action items from meetings with a new “Suggested next steps” section in your meeting notes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:27+00:00",
+  "content_updated_at": "2026-11-16T11:35:27+00:00",
+  "path": "articles/google/2025/2b77f52adcc830d45976",
+  "classification_input_hash": "c7d8bf359e75377207a8ee7c32e4aa7f0ddd12b199b521d67258c6ddd04c61df"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "29847c7daf9d00e6d829",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/enhanced-experience-picture-in-picture-google-meet-chrome.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Enhanced experience for picture-in-picture for Google Meet in Chrome",
+  "published_at": "2023-06-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3064398864791527575",
+  "aliases": [],
+  "feed_published_at": "2023-06-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/enhanced-experience-picture-in-picture-google-meet-chrome.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-07",
+  "content_hash": "6750f230a235bb81bdf6dda6e3241cc203dcff8fdbe8f427cb85dee61048bcb6",
+  "word_count": 158,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/enhanced-experience-picture-in-picture-google-meet-chrome.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Our new picture-in-picture experience provides greater flexibility when screen sharing or navigating to a relevant screen for a more dynamic experience."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/29847c7daf9d00e6d829",
+  "classification_input_hash": "c425fcfbc6aa5bb970eb0c36e9e6ad7cd4ede1964c7e8ce7576ef3b9787d2bb7"
+}

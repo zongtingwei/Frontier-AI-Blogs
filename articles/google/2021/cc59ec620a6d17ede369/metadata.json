@@ -1,0 +1,47 @@
+{
+  "id": "cc59ec620a6d17ede369",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/changes-to-google-drive-search.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Changes to Google Drive search operators may alter your Google Vault search results",
+  "published_at": "2021-03-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8575552732812595413",
+  "aliases": [],
+  "feed_published_at": "2021-03-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/changes-to-google-drive-search.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-22",
+  "content_hash": "71aa9f458ab555379d5042094071ce1200cebbe2f0a9de9a9500e3f0b5925aba",
+  "word_count": 388,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/changes-to-google-drive-search.html",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ve updated Google Drive Search operators to enable better results when searching for files in Google Vault."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/cc59ec620a6d17ede369",
+  "classification_input_hash": "fe209fe62a7cade8b979856610c8db66ce01a1199769915ac93815352b6e1e16"
+}

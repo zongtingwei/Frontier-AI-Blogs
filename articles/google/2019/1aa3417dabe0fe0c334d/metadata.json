@@ -1,0 +1,56 @@
+{
+  "id": "1aa3417dabe0fe0c334d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/welcome-to-the-deepmind-podcast",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:50+00:00",
+  "title": "Welcome to the DeepMind podcast",
+  "published_at": "2019-08-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/welcome-to-the-deepmind-podcast",
+  "description": "What’s AI? What can it be used for? Is it safe? And how do I get involved? These are the kinds of questions we often get asked at public events like science festivals, talks and workshops. We love an…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jonathan Fildes"
+    },
+    {
+      "@type": "Person",
+      "name": "Sylvia Christie"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5a29aae50b0da441d9a1d1e990e8fa7ce88d1684d2e4fc062a79a2029f714fb6",
+  "word_count": 900,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/welcome-to-the-deepmind-podcast",
+  "last_checked_at": "2026-11-16T11:04:57+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:57+00:00",
+  "content_updated_at": "2026-11-16T11:04:57+00:00",
+  "path": "articles/google/2019/1aa3417dabe0fe0c334d",
+  "classification_input_hash": "c958a9327f1e26279b49a7763816be046202b8ba0e3ad3b78316681862b496c8"
+}

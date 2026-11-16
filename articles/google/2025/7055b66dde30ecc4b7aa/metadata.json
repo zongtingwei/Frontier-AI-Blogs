@@ -1,0 +1,47 @@
+{
+  "id": "7055b66dde30ecc4b7aa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/protect-vault-actions-multi-party-approvals.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Protect sensitive Google Vault actions with multi-party approvals",
+  "published_at": "2025-12-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6848146453636706449",
+  "aliases": [],
+  "feed_published_at": "2025-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/protect-vault-actions-multi-party-approvals.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-10",
+  "content_hash": "b6b024588524c72c80ca542122b6fb3df3d75444beb5fcbb4b03d38b3704bbdd",
+  "word_count": 395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/protect-vault-actions-multi-party-approvals.html",
+  "last_checked_at": "2026-11-16T11:09:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The action will not be executed until a separate, authorized administrator reviews and approves the request within the Admin console."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:20+00:00",
+  "content_updated_at": "2026-11-16T11:09:20+00:00",
+  "path": "articles/google/2025/7055b66dde30ecc4b7aa",
+  "classification_input_hash": "6d456dca442f762bc6a3bfb5933180b87067366b1d621d360a3a1a20b26423ea"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "d72481d50579d62a3a5a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/the-quantum-era-is-coming-are-we-ready-to-secure-it",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:16+00:00",
+  "title": "The quantum era is coming. Are we ready to secure it?",
+  "published_at": "2026-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/the-quantum-era-is-coming-are-we-ready-to-secure-it",
+  "description": "Google shares an update on its work and suggestions for how policymakers can help everyone be more secure in the Quantum Era.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf",
+      "label": "current transition guidelines"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0180aef0fa70de7337f0c262443dce510813ca287abb49576970fc79107d7588",
+  "word_count": 904,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/the-quantum-era-is-coming-are-we-ready-to-secure-it",
+  "last_checked_at": "2026-11-16T11:05:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:23+00:00",
+  "content_updated_at": "2026-11-16T11:05:23+00:00",
+  "path": "articles/google/2026/d72481d50579d62a3a5a",
+  "classification_input_hash": "6abf52f89067043344f32053da11c2c19569b5f77b02836e5b5aeee58e6256a8"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "37748f8d153469d39d92",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/create-structured-documents-using-just-your-voice-with-Docs-Live-in-Google-Docs-on-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Create structured documents using just your voice with Docs Live in Google Docs on mobile",
+  "published_at": "2026-10-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3057441469817188008",
+  "aliases": [],
+  "feed_published_at": "2026-10-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/create-structured-documents-using-just-your-voice-with-Docs-Live-in-Google-Docs-on-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-21",
+  "content_hash": "ca0c6c5c0a542a180c66d8315f4c4ef7eb8a198025b2169962f3b4b9bc439497",
+  "word_count": 372,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/create-structured-documents-using-just-your-voice-with-Docs-Live-in-Google-Docs-on-mobile.html",
+  "last_checked_at": "2026-11-16T11:02:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Brainstorm requirements, pull context from Workspace, and generate a structured first draft using your voice in the Google Docs mobile app."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:24+00:00",
+  "content_updated_at": "2026-11-16T11:02:24+00:00",
+  "path": "articles/google/2026/37748f8d153469d39d92",
+  "classification_input_hash": "a176498976635dca52a26157ca161a398bc8f7b38fb5020a31bdf640b05debcf"
+}

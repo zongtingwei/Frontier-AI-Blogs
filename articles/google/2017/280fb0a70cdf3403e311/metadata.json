@@ -1,0 +1,43 @@
+{
+  "id": "280fb0a70cdf3403e311",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/partnering-toward-next-generation-mobile-networks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-02-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:17+00:00",
+  "title": "Partnering toward the next generation of mobile networks",
+  "published_at": "2017-02-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-02-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/partnering-toward-next-generation-mobile-networks",
+  "description": "We’re partnering with mobile operators, including Bharti Airtel and SK Telecom, and building a platform for operators to run their network services.",
+  "author": {
+    "@type": "Person",
+    "name": "Ankur Jain"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8ad8cd5869d8ada48d8763c763d800831dfdd2cb3f0b219f6e89d2b3e3936779",
+  "word_count": 542,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/partnering-toward-next-generation-mobile-networks",
+  "last_checked_at": "2026-11-16T11:21:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:27+00:00",
+  "content_updated_at": "2026-11-16T11:21:27+00:00",
+  "path": "articles/google/2017/280fb0a70cdf3403e311",
+  "classification_input_hash": "6bf20b68d033898a95aef1dc5ceb26154a8f2dcb82880a7ed524e2264adc6365"
+}

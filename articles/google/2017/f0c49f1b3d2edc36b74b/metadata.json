@@ -1,0 +1,51 @@
+{
+  "id": "f0c49f1b3d2edc36b74b",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning to Learn without Gradient Descent by Gradient Descent",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.03824",
+  "canonical_url": "https://arxiv.org/pdf/1611.03824",
+  "final_url": "https://arxiv.org/pdf/1611.03824",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.03824"
+  ],
+  "published_at": "2017-06-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/f0c49f1b3d2edc36b74b",
+  "content_hash": "48c43700b032dbe9bbe3406ddaef4d8ba96a57e6c5265b480100ac587dc60692",
+  "file_hash": "9a458f226744940538f184b9b5212606084f5b079b6eadd6fcaf4b125b832152",
+  "file_path": "files/9a458f226744940538f184b9b5212606084f5b079b6eadd6fcaf4b125b832152.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9a458f226744940538f184b9b5212606084f5b079b6eadd6fcaf4b125b832152",
+      "content_hash": "48c43700b032dbe9bbe3406ddaef4d8ba96a57e6c5265b480100ac587dc60692",
+      "path": "files/9a458f226744940538f184b9b5212606084f5b079b6eadd6fcaf4b125b832152.pdf",
+      "archived_at": "2026-11-16T15:27:58+00:00"
+    }
+  ],
+  "word_count": 6332,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:58+00:00",
+  "last_checked_at": "2026-11-16T15:27:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
+  ],
+  "content_updated_at": "2026-11-16T15:27:58+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:58+00:00"
+}

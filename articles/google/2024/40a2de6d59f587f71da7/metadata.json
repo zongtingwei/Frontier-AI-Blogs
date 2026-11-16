@@ -1,0 +1,59 @@
+{
+  "id": "40a2de6d59f587f71da7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/workspace-gemini-classroom-iste-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:48+00:00",
+  "title": "New AI tools for Google Workspace for Education",
+  "published_at": "2024-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/workspace-gemini-classroom-iste-2024",
+  "description": "Google is responsibly bringing Gemini to teen students using their school accounts to help them learn confidently and empowering educators to enhance their impact with AI tools and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Akshay Kirtikar"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/grading_features_onepager.pdf",
+    "https://services.google.com/fh/files/misc/iste24_gfe_launch_guide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/grading_features_onepager.pdf",
+      "label": "set grading periods and scales"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/iste24_gfe_launch_guide.pdf",
+      "label": "Reference this guide for each feature’s availability"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "5fdd0a8dbfbcbd9168c06f5efdea645b420e95ad513781843f9149aed2c9e476",
+  "word_count": 2343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/workspace-gemini-classroom-iste-2024",
+  "last_checked_at": "2026-11-16T11:34:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hands-on experience with generative AI will help prepare students for an AI-driven future."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:57+00:00",
+  "content_updated_at": "2026-11-16T11:34:57+00:00",
+  "path": "articles/google/2024/40a2de6d59f587f71da7",
+  "classification_input_hash": "4360183c3a54ab4c08e21f763a6ba2b4fcf9ca1a06f81c372832854b12d20f74"
+}

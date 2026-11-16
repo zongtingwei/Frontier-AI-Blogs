@@ -1,0 +1,47 @@
+{
+  "id": "f5d304628b0aa06163a9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/07/adding-more-flexibility-to-working-location-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Adding more flexibility to working locations in Google Calendar",
+  "published_at": "2023-07-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7035558584886210060",
+  "aliases": [],
+  "feed_published_at": "2023-07-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/07/adding-more-flexibility-to-working-location-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-07-07",
+  "content_hash": "64c460597e90070bf1f29eb8686051a867cf73ce2fd2abba754ae57b6ec48fa6",
+  "word_count": 370,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/07/adding-more-flexibility-to-working-location-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This will help you more accurately reflect your availability based on the physical location you set"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/f5d304628b0aa06163a9",
+  "classification_input_hash": "fb759b5b38e3e59bf94a3f2b53170e1756da81cac9d65eeafb70fcdc742d18bc"
+}

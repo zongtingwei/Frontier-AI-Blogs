@@ -1,0 +1,50 @@
+{
+  "id": "c5165e37bc780b41093c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/a-simpler-and-safer-future-without-passwords",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-05-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:26+00:00",
+  "title": "A simpler and safer future — without passwords",
+  "published_at": "2021-05-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-05-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/a-simpler-and-safer-future-without-passwords",
+  "description": "On World Password Day, we’re providing a sneak peek at a future in which, one day, you won’t need a password at all.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Risher"
+  },
+  "resources": [
+    "https://blog.google/documents/99/US_Google_Infographics_0208.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://blog.google/documents/99/US_Google_Infographics_0208.pdf",
+      "label": "increased"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "413c46afe27e8b926cb500a1b154b0cdf4a79936d0ef83197a1ec0eb0661f1ab",
+  "word_count": 800,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/a-simpler-and-safer-future-without-passwords",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/c5165e37bc780b41093c",
+  "classification_input_hash": "d1b93a15863e997554889fb005ce09176df4d0baaa7502720793f69ca4499e46"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "13db96165af6d1d9c170",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/05/more-appsheet-addons-for-google-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "AppSheet Enterprise Standard and Enterprise Plus available as add-ons to Google Workspace editions",
+  "published_at": "2022-05-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5460187388082653691",
+  "aliases": [],
+  "feed_published_at": "2022-05-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/05/more-appsheet-addons-for-google-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-05-18",
+  "content_hash": "bb611ee16d8d5f9013510c3418aa502d6c6172c1d321cd7755d694114db16b99",
+  "word_count": 207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/05/more-appsheet-addons-for-google-workspace.html",
+  "last_checked_at": "2026-11-16T11:11:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AppSheet allows users to maximize Google Workspace by building custom applications on top of Google Workspace and other services in their environment, all without writing any code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:01+00:00",
+  "content_updated_at": "2026-11-16T11:11:01+00:00",
+  "path": "articles/google/2022/13db96165af6d1d9c170",
+  "classification_input_hash": "663bade9199d5fcdc1685e9dbb0f4c4068a71b38983dc3d0afd89fe21d788d9a"
+}

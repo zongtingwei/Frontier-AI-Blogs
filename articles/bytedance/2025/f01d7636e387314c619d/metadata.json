@@ -8,6 +8,9 @@
   "title": "Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!",
   "published_at": "2025-05-28",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/frontier-research"
   ],
   "feed_published_at": "2025-05-28",
@@ -57,5 +60,10 @@
   "first_archived_at": "2026-11-16T08:39:19+00:00",
   "content_updated_at": "2026-11-16T08:39:19+00:00",
   "path": "articles/bytedance/2025/f01d7636e387314c619d",
-  "classification_input_hash": "fcdfabed740d202d3eeb13e29b8184f5c7208be05141071d94c716ececd45c68"
+  "classification_input_hash": "fcdfabed740d202d3eeb13e29b8184f5c7208be05141071d94c716ececd45c68",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-research-理解与生成统一模型-bagel-开源-all-in-one-model"
+  ],
+  "source_identity": "seed:1763522006448",
+  "source_language": "en"
 }

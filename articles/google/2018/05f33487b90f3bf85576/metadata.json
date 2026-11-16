@@ -1,0 +1,47 @@
+{
+  "id": "05f33487b90f3bf85576",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/07/propose-new-meeting-time-in-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Propose a new meeting time in Google Calendar",
+  "published_at": "2018-07-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1511879290955022797",
+  "aliases": [],
+  "feed_published_at": "2018-07-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/07/propose-new-meeting-time-in-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-07-30",
+  "content_hash": "3a4d5a04ea1f1bc2f4c0f9088ff546d108594e9c38855e32ab6214b7a3289d95",
+  "word_count": 262,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/07/propose-new-meeting-time-in-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:12:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "enables more efficient meeting scheduling"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:35+00:00",
+  "content_updated_at": "2026-11-16T11:12:35+00:00",
+  "path": "articles/google/2018/05f33487b90f3bf85576",
+  "classification_input_hash": "3c70ffb046aab3335bfc7be138e2141cc84813b751fc9d46bbfc8f06055c0f19"
+}

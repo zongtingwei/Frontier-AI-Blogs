@@ -1,0 +1,49 @@
+{
+  "id": "9506c35ae1696089dea2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/protecting-orcas",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:47+00:00",
+  "title": "AI’s killer (whale) app",
+  "published_at": "2020-01-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/protecting-orcas",
+  "description": "We're partnering with Fisheries and Oceans Canada (DFO) to apply machine learning to protect killer whales in the Salish Sea.",
+  "author": {
+    "@type": "Person",
+    "name": "Julie Cattiau"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "114d1ff4f4097577431d459ec9100365cd4cc258a990fee6fcb99f13336d5854",
+  "word_count": 354,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/protecting-orcas",
+  "last_checked_at": "2026-11-16T11:07:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "The model is used to analyze live sounds that DFO monitors across 12 locations within the Southern Resident Killer Whales’ habitat.",
+    "life-sciences": "With this information, marine mammal managers can monitor and treat whales that are injured, sick or distressed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:54+00:00",
+  "content_updated_at": "2026-11-16T11:07:54+00:00",
+  "path": "articles/google/2020/9506c35ae1696089dea2",
+  "classification_input_hash": "09b3a6afcba7499643f7ae4ee04123f6e588f9f465a6f8099a51c03f70782374"
+}

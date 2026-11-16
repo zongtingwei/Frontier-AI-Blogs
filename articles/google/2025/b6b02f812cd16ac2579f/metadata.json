@@ -1,0 +1,47 @@
+{
+  "id": "b6b02f812cd16ac2579f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/using-wear-os-gemini-raise-to-talk",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:31+00:00",
+  "title": "6 ways I spent a busy weekend with Gemini on Pixel Watch 4",
+  "published_at": "2025-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-22",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/using-wear-os-gemini-raise-to-talk",
+  "description": "Learn more about Gemini on Wear OS features like Raise to Talk and Personal Context, all accessible on Google Pixel Watch 4.",
+  "author": {
+    "@type": "Person",
+    "name": "Jean Lee"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b30164c7b4474dbce872d384ff1636fb64e8aa1791ebf2101461da7a9756182b",
+  "word_count": 865,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/using-wear-os-gemini-raise-to-talk",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It then searched for the upcoming show dates with the right dancers, added the events to my calendar and set a task for me — all from one request."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/b6b02f812cd16ac2579f",
+  "classification_input_hash": "39b8fd2a51b603938edb6afd6bf600d482f788da05e88d152d4ad6753b545b2b"
+}

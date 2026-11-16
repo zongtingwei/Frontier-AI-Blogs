@@ -1,0 +1,47 @@
+{
+  "id": "83de28a1584c84b781b8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/experimenting-machine-learning-media",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:59+00:00",
+  "title": "Experimenting with machine learning in media",
+  "published_at": "2017-08-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/experimenting-machine-learning-media",
+  "description": "Three things to keep in mind as you consider and experiment with machine learning to transform your  digital business.",
+  "author": {
+    "@type": "Person",
+    "name": "Amit Pande"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "76d5292fcdc414659f3643b8cd6281e5a17b05e9daab4a342cd871647dd0f95b",
+  "word_count": 797,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/experimenting-machine-learning-media",
+  "last_checked_at": "2026-11-16T11:19:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For example, for the Associated Press, there was an opportunity to quickly generate sports highlights from analysis of video footage."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:10+00:00",
+  "content_updated_at": "2026-11-16T11:19:10+00:00",
+  "path": "articles/google/2017/83de28a1584c84b781b8",
+  "classification_input_hash": "5c45ec1d085873091d728843b08bd85ecf4b01fe1067388ac18cf4cd272b87d0"
+}

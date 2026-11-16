@@ -1,0 +1,49 @@
+{
+  "id": "20741f8822f01be67aae",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:53+00:00",
+  "title": "Gemini Spark updates: macOS launch, connected apps and more",
+  "published_at": "2026-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026",
+  "description": "The latest Gemini Spark updates brings Spark to the macOS app, connects with your favorite apps and tracks topics in real time.",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Coimbra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "34532464f05ac466ac844c6d93bec866f7e2467bd820a398b30b48ccfed1f7c2",
+  "word_count": 548,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-june-2026",
+  "last_checked_at": "2026-11-16T11:04:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’re also rolling out support for custom Model Context Protocol (MCP), giving you the ability to connect your favorite apps directly into Spark to build a more tailored assistant.",
+    "productivity": "Gemini Spark also connects your desktop and Google Workspace, so you can simply ask it to create a budget spreadsheet using the latest invoices saved to your computer, and create a schedule to update it regularly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:55+00:00",
+  "content_updated_at": "2026-11-16T11:04:55+00:00",
+  "path": "articles/google/2026/20741f8822f01be67aae",
+  "classification_input_hash": "064685a86055d3c74c6994ac862d8a1933c2c4e2542897687fcba3bef48e830f"
+}

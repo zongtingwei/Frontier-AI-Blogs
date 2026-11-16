@@ -1,0 +1,47 @@
+{
+  "id": "3831e2d87b8cdf6fb457",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/09/new-features-new-look-for-google-admin.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New features, new look for the Google Admin mobile app",
+  "published_at": "2015-09-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7594591593775837022",
+  "aliases": [],
+  "feed_published_at": "2015-09-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/09/new-features-new-look-for-google-admin.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-09-02",
+  "content_hash": "a9cc046648959e04d19013de7b5d8473df28e3f97179ea702b0d5e22e3da7a9b",
+  "word_count": 241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/09/new-features-new-look-for-google-admin.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "manage users and groups, contact support, view audit logs and do other common administrative tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/3831e2d87b8cdf6fb457",
+  "classification_input_hash": "b31fe26c75c3d3b661cd785e4ae1aa055b37bb91fd1bdef376a58c8c38911041"
+}

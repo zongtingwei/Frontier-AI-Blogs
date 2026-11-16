@@ -1,0 +1,43 @@
+{
+  "id": "2a180f9dab99b8988ebf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/geeky-detective-work-protects-you-online-automatically",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-02-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "title": "The geeky detective-work that protects you online, automatically",
+  "published_at": "2017-02-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-02-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/geeky-detective-work-protects-you-online-automatically",
+  "description": "How our systems help keep you safe on Google and across the web—automatically.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Risher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8b345f468cc40dd6c60d7800bee46c01b49e78c5a8cabd3588604af292b0d866",
+  "word_count": 848,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/geeky-detective-work-protects-you-online-automatically",
+  "last_checked_at": "2026-11-16T11:13:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:04+00:00",
+  "content_updated_at": "2026-11-16T11:13:04+00:00",
+  "path": "articles/google/2017/2a180f9dab99b8988ebf",
+  "classification_input_hash": "e81a5809b4c9582f2721ce6d3ae663b21e2788b23f480470b60a63e4d66d5f9f"
+}

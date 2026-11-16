@@ -1,0 +1,68 @@
+{
+  "id": "cad3e83151969cc6ee1c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/decoupled-diloco",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:09+00:00",
+  "title": "Decoupled DiLoCo: A new frontier for resilient, distributed AI training",
+  "published_at": "2026-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/decoupled-diloco",
+  "description": "Google’s new distributed architecture keeps AI training runs on track across distant data centers, with exceptional efficiency – even when hardware fails.",
+  "author": {
+    "@type": "Person",
+    "name": "Arthur Douillard and the DiLoCo team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2311.08105",
+    "https://arxiv.org/abs/2604.21428v1",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2604.21428v1",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.08105",
+      "label": "DiLoCo"
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.21428v1",
+      "label": "Read our technical report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2fa2a3a7e538d56e19603f824f4abe2920188a19b63363bdeb2c7260e3cfaab9",
+  "word_count": 878,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/decoupled-diloco",
+  "last_checked_at": "2026-11-16T11:03:16+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our new distributed architecture helps to train LLMs across distant data centers - with lower bandwidth and more hardware resiliency."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:16+00:00",
+  "content_updated_at": "2026-11-16T11:03:16+00:00",
+  "path": "articles/google/2026/cad3e83151969cc6ee1c",
+  "classification_input_hash": "e7e4cdec27f3320c8431f0ab52c1af898261b6749a68a70b955e576d5766f145"
+}

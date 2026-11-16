@@ -1,0 +1,47 @@
+{
+  "id": "1ed3b0dc4a77a36a1e15",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/06/automatic-digest-emails-for-files-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Stay on top of shared Drive files with automatic digest emails",
+  "published_at": "2024-06-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-736299508377441657",
+  "aliases": [],
+  "feed_published_at": "2024-06-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/06/automatic-digest-emails-for-files-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-06-10",
+  "content_hash": "b89e2752bd3790104ddb83d71021f58b45fc1583539ef290defad5fdc6bd56a7",
+  "word_count": 253,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/06/automatic-digest-emails-for-files-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The digest email will include information about the unviewed files that were shared with you"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/1ed3b0dc4a77a36a1e15",
+  "classification_input_hash": "c21c7e13442f1f6fddfeb6889a85d2a623b12c2e2e0acff4ade6e01cb5489b5c"
+}

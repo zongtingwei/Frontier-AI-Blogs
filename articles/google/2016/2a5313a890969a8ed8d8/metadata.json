@@ -1,0 +1,47 @@
+{
+  "id": "2a5313a890969a8ed8d8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/02/a-simpler-way-to-view-teammates-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "A simpler way to view teammates and sharing settings in Google Drive shared folders",
+  "published_at": "2016-02-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3039376034827441234",
+  "aliases": [],
+  "feed_published_at": "2016-02-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/02/a-simpler-way-to-view-teammates-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-02-16",
+  "content_hash": "87a17891dbd5dbc5d864e4ca4a2967cff4b678c651904a669a9d25d5c63cd4f4",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/02/a-simpler-way-to-view-teammates-and.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "simplifies seeing who you’ve shared a folder with and gives you quick access to the sharing settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/2a5313a890969a8ed8d8",
+  "classification_input_hash": "be73b08cf85ae9ebaf28c4f91869fbd23d92c552eb08f07b1e297a54f6b31ae9"
+}

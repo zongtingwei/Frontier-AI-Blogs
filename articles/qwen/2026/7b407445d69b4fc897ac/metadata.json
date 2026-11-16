@@ -8,7 +8,8 @@
   "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
   "published_at": "2026-09-03",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-09-03",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/7b407445d69b4fc897ac",
-  "classification_input_hash": "68e05c24ca2ffb3a305f7871ab891d26d6b497778b9f5105f01cf7b1a97c429e"
+  "classification_input_hash": "68e05c24ca2ffb3a305f7871ab891d26d6b497778b9f5105f01cf7b1a97c429e",
+  "aliases": [],
+  "source_identity": "qwen:qwen-drive-1.0",
+  "source_language": "en-US"
 }

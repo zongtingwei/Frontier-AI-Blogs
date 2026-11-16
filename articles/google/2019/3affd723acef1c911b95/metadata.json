@@ -1,0 +1,118 @@
+{
+  "id": "3affd723acef1c911b95",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphastar-mastering-the-real-time-strategy-game-starcraft-ii",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:34+00:00",
+  "title": "AlphaStar: Mastering the real-time strategy game StarCraft II",
+  "published_at": "2019-01-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphastar-mastering-the-real-time-strategy-game-starcraft-ii",
+  "description": "Games have been used for decades as an important way to test and evaluate the performance of artificial intelligence systems. As capabilities have increased, the research community has sought games w…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaStar team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "http://proceedings.mlr.press/v80/oh18b/oh18b.pdf",
+    "https://arxiv.org/abs/1708.04782",
+    "https://arxiv.org/pdf/1511.06295.pdf",
+    "https://arxiv.org/pdf/1711.00832.pdf",
+    "https://arxiv.org/pdf/1802.01561.pdf",
+    "https://github.com/Blizzard/s2client-proto/blob/master/docs/protocol.md#apm",
+    "https://github.com/Blizzard/s2client-proto/tree/master/samples/replay-api",
+    "https://github.com/google-deepmind",
+    "https://link.springer.com/content/pdf/10.1023%2FA%3A1022628806385.pdf",
+    "https://papers.nips.cc/paper/5866-pointer-networks.pdf",
+    "https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf",
+    "https://papers.nips.cc/paper/7588-re-evaluating-evaluation.pdf",
+    "https://www.cs.ox.ac.uk/people/shimon.whiteson/pubs/foersteraaai18.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf",
+      "label": "transformer"
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.04782",
+      "label": "auto-regressive policy head"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/5866-pointer-networks.pdf",
+      "label": "pointer network"
+    },
+    {
+      "url": "https://www.cs.ox.ac.uk/people/shimon.whiteson/pubs/foersteraaai18.pdf",
+      "label": "centralised value baseline"
+    },
+    {
+      "url": "https://github.com/Blizzard/s2client-proto/tree/master/samples/replay-api",
+      "label": "released by Blizzard"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1711.00832.pdf",
+      "label": "multi-agent"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1802.01561.pdf",
+      "label": "off-policy actor-critic"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1023%2FA%3A1022628806385.pdf",
+      "label": "experience replay"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v80/oh18b/oh18b.pdf",
+      "label": "self-imitation learning"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1511.06295.pdf",
+      "label": "policy distillation"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/7588-re-evaluating-evaluation.pdf",
+      "label": "Nash distribution of the league"
+    },
+    {
+      "url": "https://github.com/Blizzard/s2client-proto/blob/master/docs/protocol.md#apm",
+      "label": "actions per minute"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "30adad26a0276b87de51c03e9994c986d19bdfa8981d3ffa0f60137e22199cc6",
+  "word_count": 3105,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphastar-mastering-the-real-time-strategy-game-starcraft-ii",
+  "last_checked_at": "2026-11-16T11:03:41+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:41+00:00",
+  "content_updated_at": "2026-11-16T11:03:41+00:00",
+  "path": "articles/google/2019/3affd723acef1c911b95",
+  "classification_input_hash": "061a26a4afd9c58be611ec5c40477edfcee5b9b09d78fed415a1121e8ecfe9c6"
+}

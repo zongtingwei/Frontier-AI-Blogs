@@ -1,0 +1,49 @@
+{
+  "id": "955f29f5051b93d677a6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:24+00:00",
+  "title": "Gemini 3.1 Pro: A smarter model for your most complex tasks",
+  "published_at": "2026-02-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro",
+  "description": "3.1 Pro is designed for tasks where a simple answer isn’t enough.",
+  "author": {
+    "@type": "Person",
+    "name": "Equipe do Google Gemini"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5e338a05b364d92a76daf4848bf0e98988b3f760b947f59a82155459f5982f0b",
+  "word_count": 714,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro",
+  "last_checked_at": "2026-11-16T11:18:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "3.1 Pro represents a step forward in core reasoning. 3.1 Pro is a smarter, more capable baseline for complex problem-solving.",
+    "productivity": "3.1 Pro can generate website-ready, animated SVGs directly from a text prompt."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:35+00:00",
+  "content_updated_at": "2026-11-16T11:18:35+00:00",
+  "path": "articles/google/2026/955f29f5051b93d677a6",
+  "classification_input_hash": "974aa2a29dba586052408c0b88ee304b6e074fa95579573b0acc83b8758a0445"
+}

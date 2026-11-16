@@ -1,0 +1,49 @@
+{
+  "id": "ba79d108d3e667eace46",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/create-longer-veo-videos-and-generate-multiple-at-once-in-Google-Vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Create longer Veo videos and generate multiple at once in Google Vids",
+  "published_at": "2026-06-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5958845124129212328",
+  "aliases": [],
+  "feed_published_at": "2026-06-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:57+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/create-longer-veo-videos-and-generate-multiple-at-once-in-Google-Vids.html",
+  "language": "en",
+  "page_published_at": "2026-06-17",
+  "content_hash": "11f9198e805bdb687c4200ca4e3530fe93ade2e9d91985d55bc19748ccd24a22",
+  "word_count": 275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/create-longer-veo-videos-and-generate-multiple-at-once-in-Google-Vids.html",
+  "last_checked_at": "2026-11-16T11:04:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can now extend existing video clips using Veo to create longer, more immersive content while ensuring perfect storytelling continuity across your scenes.",
+    "productivity": "Increase your productivity by kicking off multiple video generation requests at once, allowing you to explore different styles and prompts simultaneously to save time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:57+00:00",
+  "content_updated_at": "2026-11-16T11:04:57+00:00",
+  "path": "articles/google/2026/ba79d108d3e667eace46",
+  "classification_input_hash": "cc21fc243e3cae8c76a8f974013a0a67057a25cf067e754cd34e039b5674e5e8"
+}

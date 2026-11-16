@@ -1,0 +1,47 @@
+{
+  "id": "07d66818f40edef9c6a4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/09/new-ways-to-create-edit-and-share-your-Jams.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "New ways to create, edit, and share your jams on the web with the latest Jamboard release",
+  "published_at": "2018-09-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2018589419023078674",
+  "aliases": [],
+  "feed_published_at": "2018-09-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/09/new-ways-to-create-edit-and-share-your-Jams.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-09-25",
+  "content_hash": "22429ec7168417fe0bd4b6971cace9b0fb2eb71af21842215c7ef12646b66356",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/09/new-ways-to-create-edit-and-share-your-Jams.html",
+  "last_checked_at": "2026-11-16T11:12:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "creating and editing jams from the web and a “View Only” mode"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:32+00:00",
+  "content_updated_at": "2026-11-16T11:12:32+00:00",
+  "path": "articles/google/2018/07d66818f40edef9c6a4",
+  "classification_input_hash": "f1864e8e432adcd4bccb8c6b086964b7e7a6e95477ad7f56e0b03755a25bcc5f"
+}

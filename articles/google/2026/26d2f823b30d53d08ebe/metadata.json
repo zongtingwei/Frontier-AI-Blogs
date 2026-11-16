@@ -1,0 +1,51 @@
+{
+  "id": "26d2f823b30d53d08ebe",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Rapid Evidence for AI in Education: An RCT Playbook",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_playbook_jun26.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_playbook_jun26.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_playbook_jun26.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_playbook_jun26.pdf"
+  ],
+  "published_at": "2026-06-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/26d2f823b30d53d08ebe",
+  "content_hash": "d88c6d31f425c91c5f36b6f554219babac906170dcca87d3fae801dfb153015b",
+  "file_hash": "4439a8393bc56de17995ecce4a3098423f2efbdf1d2488e69002884b3a926e18",
+  "file_path": "files/4439a8393bc56de17995ecce4a3098423f2efbdf1d2488e69002884b3a926e18.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4439a8393bc56de17995ecce4a3098423f2efbdf1d2488e69002884b3a926e18",
+      "content_hash": "d88c6d31f425c91c5f36b6f554219babac906170dcca87d3fae801dfb153015b",
+      "path": "files/4439a8393bc56de17995ecce4a3098423f2efbdf1d2488e69002884b3a926e18.pdf",
+      "archived_at": "2026-11-16T15:33:35+00:00"
+    }
+  ],
+  "word_count": 7380,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:35+00:00",
+  "last_checked_at": "2026-11-16T15:33:35+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026"
+  ],
+  "content_updated_at": "2026-11-16T15:33:35+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:35+00:00"
+}

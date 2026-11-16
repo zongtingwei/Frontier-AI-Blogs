@@ -1,0 +1,47 @@
+{
+  "id": "a94ee2c19184a70f4fb2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/05/rules-gmail-confidential-mode.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Define rules to handle Gmail confidential mode messages",
+  "published_at": "2018-05-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5677968782315017731",
+  "aliases": [],
+  "feed_published_at": "2018-05-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/rules-gmail-confidential-mode.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-05-09",
+  "content_hash": "2513909a91753c634c04afdb9a6cedb8db76847e660dd963ae8004bc3d597332",
+  "word_count": 211,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/05/rules-gmail-confidential-mode.html",
+  "last_checked_at": "2026-11-16T11:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "As a G Suite admin, you can define rules to handle confidential mode messages sent from consumer users to G Suite users in your domain."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:43+00:00",
+  "content_updated_at": "2026-11-16T11:12:43+00:00",
+  "path": "articles/google/2018/a94ee2c19184a70f4fb2",
+  "classification_input_hash": "27dcf487d0459a54ccf69762313f4b263705309868c2c314fa2465d89f97483e"
+}

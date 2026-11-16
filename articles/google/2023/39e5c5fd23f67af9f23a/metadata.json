@@ -1,0 +1,49 @@
+{
+  "id": "39e5c5fd23f67af9f23a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/notebooklm-new-features-availability",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:36+00:00",
+  "title": "NotebookLM adds more than a dozen new features",
+  "published_at": "2023-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/notebooklm-new-features-availability",
+  "description": "Now available in the U.S., NotebookLM has new features to help you easily read, take notes and organize your writing projects.",
+  "author": {
+    "@type": "Person",
+    "name": "Steven Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2f191056bac15a1a0d2338d02a6d3b4ed00950ccb67c56e2467fcd2d80e5210d",
+  "word_count": 764,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/notebooklm-new-features-availability",
+  "last_checked_at": "2026-11-16T11:06:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "people particularly appreciate the way NotebookLM automatically generates summaries and suggests follow-up questions",
+    "productivity": "NotebookLM also has new tools to help you organize your curated notes into structured documents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:42+00:00",
+  "content_updated_at": "2026-11-16T11:06:42+00:00",
+  "path": "articles/google/2023/39e5c5fd23f67af9f23a",
+  "classification_input_hash": "a0a0a0e93e3196a5f03198d5ba8769ccecec4350615daf63ae9ed4ceb5a87c6b"
+}

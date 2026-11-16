@@ -1,0 +1,68 @@
+{
+  "id": "35af64855246b34fb8cc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ai-health-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:32+00:00",
+  "title": "Applying technology to understand and treat disease",
+  "published_at": "2026-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/ai-health-research",
+  "description": "Google uses AI like AlphaFold and DeepVariant to accelerate medical breakthroughs. See how these tools improve disease detection and patient care.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [
+    "https://www.biorxiv.org/content/10.1101/2025.06.10.658982v1",
+    "https://www.biorxiv.org/content/10.1101/2025.10.25.684569v1",
+    "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1.full.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.06.10.658982v1",
+      "label": "larval zebrafish"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.10.25.684569v1",
+      "label": "songbird"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.01.756017v1.full.pdf",
+      "label": "AlphaProtein Novo"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e124c3822ce433d54dc0ef0d2268c7c75a7b99972d6431867416d1286aacc7cc",
+  "word_count": 1093,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/ai-health-research",
+  "last_checked_at": "2026-11-16T11:02:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "In lab tests, it successfully designed custom enzymes to synthesize key drug motifs, and others to degrade toxic environmental plastics under extreme conditions",
+    "productivity": "conversational geospatial models replaced weeks of manual coding to help identify Ebola exposure and transmission risks sooner",
+    "life-sciences": "to search through genomic data from over 54,000 individuals, pinpointing specific variants that drive the abundance of critical proteins circulating in the human body"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:39+00:00",
+  "content_updated_at": "2026-11-16T11:02:39+00:00",
+  "path": "articles/google/2026/35af64855246b34fb8cc",
+  "classification_input_hash": "48f032905c692b16afb167cec3c1f8f481925a1052bba56b5d229741b85a43e6"
+}

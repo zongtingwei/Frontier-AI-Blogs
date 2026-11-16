@@ -1,0 +1,47 @@
+{
+  "id": "ff7b68b611c02df2bbb3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/convert-client-side-encrypted-spreadsheets-vault-takeout-export-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Available in beta: Convert your client-side encrypted spreadsheets after a Vault or Takeout export",
+  "published_at": "2024-12-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4158960297562897065",
+  "aliases": [],
+  "feed_published_at": "2024-12-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/convert-client-side-encrypted-spreadsheets-vault-takeout-export-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-03",
+  "content_hash": "ed641a80fefc6560f770e24a7700cf3c96924ae76d0c061ec09182b79724b1da",
+  "word_count": 146,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/convert-client-side-encrypted-spreadsheets-vault-takeout-export-beta.html",
+  "last_checked_at": "2026-11-16T11:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows organizations to maintain access to and analysis of sensitive data in a portable format even after it has been exported from Google Workspace."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:58+00:00",
+  "content_updated_at": "2026-11-16T11:09:58+00:00",
+  "path": "articles/google/2024/ff7b68b611c02df2bbb3",
+  "classification_input_hash": "9f94b96fd0dd4bfc9227d147cc697073a6e53cb9ef4ed255b6bc1b419a6086bf"
+}

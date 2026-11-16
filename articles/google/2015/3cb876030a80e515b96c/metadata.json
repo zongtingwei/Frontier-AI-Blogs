@@ -1,0 +1,47 @@
+{
+  "id": "3cb876030a80e515b96c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/keep-all-of-your-work-more-secure-wi",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:22+00:00",
+  "title": "Keep all of your work more secure with Google Drive",
+  "published_at": "2015-03-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/keep-all-of-your-work-more-secure-wi",
+  "description": "We’re launching new sharing controls, alerts and audit events to Google Drive and Google for Education over the next several weeks.",
+  "author": {
+    "@type": "Person",
+    "name": "Scott Johnston"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "133b05514b34b7c55e091610ccd680223c14463025ec7e4faaf620c299ad6f6a",
+  "word_count": 799,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/keep-all-of-your-work-more-secure-wi",
+  "last_checked_at": "2026-11-16T11:21:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To help manage these different sharing needs, now when you make selections in Drive settings from the Admin console, you can turn off sharing outside the domain for one organizational unit"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:33+00:00",
+  "content_updated_at": "2026-11-16T11:21:33+00:00",
+  "path": "articles/google/2015/3cb876030a80e515b96c",
+  "classification_input_hash": "c243599cfffdb4c07ba5ebd5225210dba3918b73a6a73a41892792d3c7950f42"
+}

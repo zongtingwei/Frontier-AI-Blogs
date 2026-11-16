@@ -1,0 +1,54 @@
+{
+  "id": "39a0465f72c0bd7658a4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/06/enterprise-identity-made-easy-in-g-suite-with-cloud-identity.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Enterprise Identity made easy in G Suite with Cloud Identity",
+  "published_at": "2017-06-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4405955517097499333",
+  "aliases": [],
+  "feed_published_at": "2017-06-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/06/enterprise-identity-made-easy-in-g-suite-with-cloud-identity.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://static.googleusercontent.com/media/get.google.com/en//cloudidentity/whitepaper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/get.google.com/en//cloudidentity/whitepaper.pdf",
+      "label": "Google Cloud's identity services"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2017-06-27",
+  "content_hash": "850f0e145cd28c3f96a80f721a3e05afb5775a88fb0f5671341a026c9e7a5379",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/06/enterprise-identity-made-easy-in-g-suite-with-cloud-identity.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Cloud Identity, you can easily create a unified sign-on for all your users across all enterprise cloud apps, set basic mobile device policies, and enforce multi-factor authentication with security keys."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/39a0465f72c0bd7658a4",
+  "classification_input_hash": "1180a1190fcaf494dd8da39819c05c8ef1b24b00273761cc86fdbe3bcad16f7a"
+}

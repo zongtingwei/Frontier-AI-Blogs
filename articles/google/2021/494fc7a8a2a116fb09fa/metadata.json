@@ -1,0 +1,47 @@
+{
+  "id": "494fc7a8a2a116fb09fa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/background-noise-reduction-cancellation-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Background noise reduction in Google Meet now available to more users and turning on by default",
+  "published_at": "2021-06-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6190447510273315465",
+  "aliases": [],
+  "feed_published_at": "2021-06-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/background-noise-reduction-cancellation-update.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-14",
+  "content_hash": "bf7851c4b6ed97e2af7ea9f2c3719f090f084116c2c01453b4eeec7c9d8c4721",
+  "word_count": 487,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/background-noise-reduction-cancellation-update.html",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Noise cancellation helps make calls more productive by reducing distractions that can divert attention away from the content of the meeting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/494fc7a8a2a116fb09fa",
+  "classification_input_hash": "3eca639be8dc41314acc0f4416942f55f55a6aeb20529839e67f4e55843ecc19"
+}

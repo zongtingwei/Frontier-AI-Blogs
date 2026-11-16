@@ -1,0 +1,47 @@
+{
+  "id": "5384f16053749b8a3c22",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/release-notes-09-13-2024.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Workspace Updates Weekly Recap -  September 13, 2024",
+  "published_at": "2024-09-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8595951046238022861",
+  "aliases": [],
+  "feed_published_at": "2024-09-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/release-notes-09-13-2024.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-09-13",
+  "content_hash": "2ca7167d58d41f4a37dc21cb00e4ce0b8beada94c578aa1bee8b927f65c73e29",
+  "word_count": 809,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/release-notes-09-13-2024.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This week, we’re excited to announce the ability to directly link Connected Sheets to existing Looker queries, rather than having to start from scratch in Sheets by connecting to an Explore every time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/5384f16053749b8a3c22",
+  "classification_input_hash": "bc04ab3502128b2ae1b3a0bf49aaf0cd7bd2d471161e3332c188a293ff9c384e"
+}

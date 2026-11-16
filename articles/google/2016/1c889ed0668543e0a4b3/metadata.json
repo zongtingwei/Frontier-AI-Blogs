@@ -1,0 +1,43 @@
+{
+  "id": "1c889ed0668543e0a4b3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-google-cloud-next-17",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-11-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:30+00:00",
+  "title": "Announcing Google Cloud Next ’17",
+  "published_at": "2016-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-11-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-google-cloud-next-17",
+  "description": "Mark your calendars! Next ’17, our marquee event for the Google Cloud community, will take place on March 8–10, 2017 at Moscone Center West in San Francisco.",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ee73d7440e004b8f2578a888429a47f8164d22e65bfbbf10aca2096992308f46",
+  "word_count": 255,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-google-cloud-next-17",
+  "last_checked_at": "2026-11-16T11:21:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:40+00:00",
+  "content_updated_at": "2026-11-16T11:21:40+00:00",
+  "path": "articles/google/2016/1c889ed0668543e0a4b3",
+  "classification_input_hash": "9fb883ee13db2b3748495ed81b45f0e35c3c0bd4bab8d28eb4ffb03c5c6a8aa2"
+}

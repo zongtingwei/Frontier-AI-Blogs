@@ -1,0 +1,49 @@
+{
+  "id": "60fab2a048440b1076ec",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/youtube-ai-health-content-quality",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-12-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:23+00:00",
+  "title": "How AI helps make public health truly public",
+  "published_at": "2023-12-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-12-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/youtube-ai-health-content-quality",
+  "description": "YouTube uses AI to transform and scale how high-quality, relevant and engaging health information is produced and delivered globally.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Garth Graham"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d0bb2f99acc9825dedd7a9db743d0644a862fbca06189199c3b5bba4822e6fc7",
+  "word_count": 600,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/youtube-ai-health-content-quality",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "YouTube Health will work alongside clinicians to review translations, while making sure creators have ultimate control over their dubbed videos.",
+    "life-sciences": "These principles are incorporated into products so that people see locally relevant authoritative sources of health information more prominently in search results"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/60fab2a048440b1076ec",
+  "classification_input_hash": "3d51fc676f462be56e9a15901a7b470fe952ab11ee966514ebb367ad855a813b"
+}

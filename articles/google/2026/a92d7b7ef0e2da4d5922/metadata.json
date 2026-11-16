@@ -1,0 +1,61 @@
+{
+  "id": "a92d7b7ef0e2da4d5922",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Gemini 4 Carbon: our next frontier model",
+  "published_at": "2026-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
+  "description": "Gemini 4 Carbon is our strongest model with state-of-the-art cybersecurity and long horizon capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [
+    "https://github.com/sunblaze-ucb/exploitgym",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/sunblaze-ucb/exploitgym",
+      "label": "ExploitGym"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+      "label": "Safety and Security report for Argon"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "87bf1e5b8813fbfcae48bd961ecf4f1cc9aee8b0eef3d0fe97596cf4a5fbe4dc",
+  "word_count": 1248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
+  "last_checked_at": "2026-11-16T11:17:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Carbon ranks #1 on the recently updated v5.0 of Artificial Analysis Intelligence Index at 59.",
+    "productivity": "Designed to take on much harder, long-horizon engineering problems, Carbon is built for sustained agentic workflows."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:29+00:00",
+  "content_updated_at": "2026-11-16T11:17:29+00:00",
+  "path": "articles/google/2026/a92d7b7ef0e2da4d5922",
+  "classification_input_hash": "1138914cbb9c2cc5965a500df15ef65d6ed477bce191b484987091e571f18ef7"
+}

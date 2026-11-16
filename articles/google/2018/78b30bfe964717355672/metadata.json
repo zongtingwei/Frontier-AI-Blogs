@@ -1,0 +1,47 @@
+{
+  "id": "78b30bfe964717355672",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-on-our-sap-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:47+00:00",
+  "title": "Building on our SAP partnership: Working together to help businesses thrive",
+  "published_at": "2018-06-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-on-our-sap-partnership",
+  "description": "Integrating Google Cloud with the best of SAP’s enterprise applications is only part of the story. Another development in our partnership with SAP we’re excited about is the range of co-innovation projects we’re working on to help our customers address their biggest business challenges",
+  "author": {
+    "@type": "Person",
+    "name": "Pramod Mahadevan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4053274def5b01d7b66a09e7dc33c42b1364d344e0a541566ef3bff0bef8c6ff",
+  "word_count": 1597,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-on-our-sap-partnership",
+  "last_checked_at": "2026-11-16T11:20:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using SAP and Google Machine Learning technologies, customers can implement automated invoice processing in their SAP system landscape."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:57+00:00",
+  "content_updated_at": "2026-11-16T11:20:57+00:00",
+  "path": "articles/google/2018/78b30bfe964717355672",
+  "classification_input_hash": "b1c3e87b7bcbe4aba1a11b5acbad3790c66c5619ae9e76be1b71ce6bbf9218ab"
+}

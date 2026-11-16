@@ -1,0 +1,47 @@
+{
+  "id": "af7b11509e8e067e7a97",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/04/charts-available-in-google-spreadsheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Google Spreadsheets supports charts",
+  "published_at": "2007-04-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1299519633257906491",
+  "aliases": [],
+  "feed_published_at": "2007-04-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/04/charts-available-in-google-spreadsheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-04-18",
+  "content_hash": "0a9ee3753316332967fe8fe681d3fccea6fc2cc29529adacb7191db391c35743",
+  "word_count": 49,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/04/charts-available-in-google-spreadsheets.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "open a spreadsheet and click the chart icon in the menu bar"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/af7b11509e8e067e7a97",
+  "classification_input_hash": "e86e4956cb6e69c106e35b41cbcaa6ae205e4b2ce70e5cd1d5e35333136bc68d"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "4ac0ed09a4101270e079",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/09/more-security-for-your-users-two-step.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "More security for your users: Two-step verification now available for Google Apps",
+  "published_at": "2010-09-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8529316194429715495",
+  "aliases": [],
+  "feed_published_at": "2010-09-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/09/more-security-for-your-users-two-step.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-09-21",
+  "content_hash": "dad0a4f861d3cb19bb1f0014e12c56172c5c1a36123ebe5d8d5ec3f5faecc6be",
+  "word_count": 377,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/09/more-security-for-your-users-two-step.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Two-step verification is now available for Google Apps. When enabled by an administrator, it requires two means of identification to sign in to a Google Apps account."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/4ac0ed09a4101270e079",
+  "classification_input_hash": "ba4c88e568cc1a5f7f98ce2bd78291c2eb83bffb963e59dd8d9e4fe57cafe772"
+}

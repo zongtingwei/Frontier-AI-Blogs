@@ -1,0 +1,51 @@
+{
+  "id": "ab76950ff0fbdac64bb2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 2.5 Flash-Lite Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-5-Flash-Lite-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 26 September 2025",
+  "date_source": null,
+  "path": "articles/google/undated/ab76950ff0fbdac64bb2",
+  "content_hash": "0941a6194d3c36ea065ae606190431d5a363eacaefffce13db1128997b672dcd",
+  "file_hash": "3fd8835ea1b38974d88fab496b89f1d0587e4955ab030b0c844f17652c893a7b",
+  "file_path": "files/3fd8835ea1b38974d88fab496b89f1d0587e4955ab030b0c844f17652c893a7b.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3fd8835ea1b38974d88fab496b89f1d0587e4955ab030b0c844f17652c893a7b",
+      "content_hash": "0941a6194d3c36ea065ae606190431d5a363eacaefffce13db1128997b672dcd",
+      "path": "files/3fd8835ea1b38974d88fab496b89f1d0587e4955ab030b0c844f17652c893a7b.pdf",
+      "archived_at": "2026-11-16T15:20:42+00:00"
+    }
+  ],
+  "word_count": 2273,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:42+00:00",
+  "last_checked_at": "2026-11-16T15:20:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:42+00:00"
+}

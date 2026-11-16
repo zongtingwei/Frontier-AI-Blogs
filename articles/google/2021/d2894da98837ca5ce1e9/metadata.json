@@ -1,0 +1,43 @@
+{
+  "id": "d2894da98837ca5ce1e9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/unveiling-our-new-quantum-ai-campus",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:38+00:00",
+  "title": "Unveiling our new Quantum AI campus",
+  "published_at": "2021-05-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/unveiling-our-new-quantum-ai-campus",
+  "description": "Google is unveiling a new Quantum AI campus in Santa Barbara, California.",
+  "author": {
+    "@type": "Person",
+    "name": "Erik Lucero"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "017245fca62a3c2359ab3ea34d811385e8e9033fe2abad7ab92b798be976bafa",
+  "word_count": 834,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/unveiling-our-new-quantum-ai-campus",
+  "last_checked_at": "2026-11-16T11:05:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:45+00:00",
+  "content_updated_at": "2026-11-16T11:05:45+00:00",
+  "path": "articles/google/2021/d2894da98837ca5ce1e9",
+  "classification_input_hash": "1d4131e7e8184984aa31040e76b843d143a0b6dfa9b7fad86767dceb56ca0e4a"
+}

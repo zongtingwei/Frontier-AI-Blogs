@@ -1,0 +1,47 @@
+{
+  "id": "7fd6abb25265dd845ae6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/11/collapsible-text-boxes-new-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Insert collapsible text boxes into new Google Sites",
+  "published_at": "2019-11-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1328128149785445051",
+  "aliases": [],
+  "feed_published_at": "2019-11-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/11/collapsible-text-boxes-new-google-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-11-05",
+  "content_hash": "00ccdcbc4d4a0bafdad060f401de7391ca77f4401bb004931b476d2735ef4e9a",
+  "word_count": 136,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/11/collapsible-text-boxes-new-google-sites.html",
+  "last_checked_at": "2026-11-16T11:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Site editors can now insert collapsible text boxes into a new Google Site"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:05+00:00",
+  "content_updated_at": "2026-11-16T11:12:05+00:00",
+  "path": "articles/google/2019/7fd6abb25265dd845ae6",
+  "classification_input_hash": "899207d7211510c0668e6291afb0d06271d3eb11ba74e49ee1f5b97480b674f9"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "815e328d540edfe56e2f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/02/spruce-up-your-spreadsheets-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Spruce up your spreadsheets and presentations with the latest versions of the Google Sheets and Slides apps for Android",
+  "published_at": "2016-02-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4901345775563151910",
+  "aliases": [],
+  "feed_published_at": "2016-02-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/02/spruce-up-your-spreadsheets-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-02-25",
+  "content_hash": "7e4d00f1a5a5ae56011bbb21506e7d5f4ea549ed7206ab8ab46e1255c08fa58c",
+  "word_count": 228,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/02/spruce-up-your-spreadsheets-and.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "images will now render in the Google Sheets Android app"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/815e328d540edfe56e2f",
+  "classification_input_hash": "26d6259bd16debdceb64577dec1a0b61eb4b678ab3f4673edbc11268e8c84b64"
+}

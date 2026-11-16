@@ -1,0 +1,49 @@
+{
+  "id": "7c0e3f4b9ab1999c1573",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-apps-all-up",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:01+00:00",
+  "title": "Gemini 應用程式代理能力再升級，帶來全天候主動協助",
+  "published_at": "2026-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-20",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-apps-all-up",
+  "description": "Gemini 正在成為更實用的 AI 助理，帶來更直覺的使用者介面、每日摘要，以及能全天候協助你完成任務的個人 AI 代理 Gemini Spark。",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "b503dfaa291952b2e4fda0776984a4314d8e165646857e429efd71987a38fe3e",
+  "word_count": 1386,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-apps-all-up",
+  "last_checked_at": "2026-11-16T11:18:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Omni 可以透過組合文字、圖片和影片等多元類型的輸入素材，進一步生成令人驚豔的高畫質影片。",
+    "productivity": "它會從你的 Gmail 收件匣整理出緊急的更新信件、追蹤日曆中即將到來的會議行程，並把後續的追蹤細節統整成一目了然的摘要。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:12+00:00",
+  "content_updated_at": "2026-11-16T11:18:12+00:00",
+  "path": "articles/google/2026/7c0e3f4b9ab1999c1573",
+  "classification_input_hash": "e9da8af78e25bd388c206eb55a17597412f99a4f1db41a4681ecb235c8e7851c"
+}

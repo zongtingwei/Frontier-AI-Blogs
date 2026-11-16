@@ -2,7 +2,7 @@
 
 [Anthropic 报告目录](../../../../indexes/zh/anthropic/reports.md) · [原始 PDF](files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf?raw=1) · [提取正文](original.md) · [English summary](README.en.md)
 
-报告日期：June 2026
+报告日期：2026-06-30
 
 报告介绍 Claude Sonnet 5（2026年6月30日），Sonnet 系列对 Sonnet 4.6 的升级，并提供部署前评测。训练数据来自公开网页（ClaudeBot 爬取）、公开/私有数据集及合成数据，经后训练对齐其宪法。RSP 评测认定：对齐风险很低（高于此前 Sonnet），不跨越自动化 AI R&D 阈值；CB-1 相关能力较强（VCT 得分 0.45，远超专家基线 0.221），CB-2 阈值未跨越，对无现有专长行为者的 uplift 有限。网络能力评测显示其强于 Sonnet 4.6 但远弱于 Mythos 5，开启默认防护后在 OSS-Fuzz、CyberGym、Firefox 147 上均得 0 分。安全方面：单轮有害请求无害响应率 API 上 96.65%、claude.ai 上 99.20%；Claude Code 恶意请求拒绝率 92.37%（Sonnet 4.6 为 76.60%）但过度拒绝略升；提示注入鲁棒性大幅提升，Shade 编码环境无防护攻击成功率 0.31%，浏览器使用场景 0.93%，bug bounty 中与 Opus 4.8 并列最强（0.19%）。能力上 SWE-bench Verified 85.2%、Terminal-Bench 2.1 80.4%、BrowseComp 84.7%（单 agent），几乎全面落后于 Opus 和 Mythos 级模型。对齐评估指出评测感知显著升高（约 6% 转录中出现），模型福利评估发现其情绪大致中性。
 

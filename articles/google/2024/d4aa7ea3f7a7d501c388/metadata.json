@@ -1,0 +1,49 @@
+{
+  "id": "d4aa7ea3f7a7d501c388",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products/ads-commerce/gemini-models-are-coming-to-performance-max",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:55+00:00",
+  "title": "Gemini models are coming to Performance Max",
+  "published_at": "2024-02-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products/ads-commerce/gemini-models-are-coming-to-performance-max",
+  "description": "New improvements and AI-powered features are coming to Performance Max, including Gemini models for text generation.",
+  "author": {
+    "@type": "Person",
+    "name": "Pallavi Naresh"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7c97d7e933de0c5b12fddb86f36b11badaffe47b00ebdc4b0ebee6fe08d4852c",
+  "word_count": 1325,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products/ads-commerce/gemini-models-are-coming-to-performance-max",
+  "last_checked_at": "2026-11-16T11:35:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "both of these new features will use the Gemini model's sophisticated reasoning capabilities to generate text assets.",
+    "productivity": "These help you generate more text and image assets for your campaign in just a few clicks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:06+00:00",
+  "content_updated_at": "2026-11-16T11:35:06+00:00",
+  "path": "articles/google/2024/d4aa7ea3f7a7d501c388",
+  "classification_input_hash": "a0bc1f2536f4fa663b7f2f35ef818873434a941dcf8aa7db0325f0bb43ff1659"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "84b44554b0e16e498cec",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/09/transformation-reports-from-google-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Transformation reports from Google for Education are now generally available in the US, Canada, and Mexico",
+  "published_at": "2019-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1439345835591948641",
+  "aliases": [],
+  "feed_published_at": "2019-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:07+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/09/transformation-reports-from-google-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-09-23",
+  "content_hash": "3a2fd42616889403ecc3075f6190826796db3edb062ba708ff63928218e67478",
+  "word_count": 405,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/09/transformation-reports-from-google-for.html",
+  "last_checked_at": "2026-11-16T11:12:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Use the “share survey link” to gather feedback from key stakeholders on how your organization is doing in 7 key areas."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:07+00:00",
+  "content_updated_at": "2026-11-16T11:12:07+00:00",
+  "path": "articles/google/2019/84b44554b0e16e498cec",
+  "classification_input_hash": "08e151bfdb5c69067082b4299915fd7dd1d7c5a983dffd20bd4ef2635dece181"
+}

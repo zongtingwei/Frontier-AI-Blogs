@@ -1,0 +1,47 @@
+{
+  "id": "9b7fb5e58b835c88d1c8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/highlights-first-year-dev",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-12-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:43+00:00",
+  "title": "Highlights from the first year of .dev",
+  "published_at": "2020-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-12-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/highlights-first-year-dev",
+  "description": "The Google Registry team looks back on all the creative ways the developer community has used .dev — a secure, top-level domain that launched in 2019.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Fried"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8d0dae558ba69d7c11b02dcc274cf278b7f74b92810de6133a22d5da47342ebc",
+  "word_count": 500,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/highlights-first-year-dev",
+  "last_checked_at": "2026-11-16T11:10:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "where professional developers can find online documentation, copy source code for various recipes, and engage with the Lightning Web Components community."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:51+00:00",
+  "content_updated_at": "2026-11-16T11:10:51+00:00",
+  "path": "articles/google/2020/9b7fb5e58b835c88d1c8",
+  "classification_input_hash": "f4a9e6ae3f20779e6c86c47107416bf51887ec7c0b8a47b43555a2cbe3c61eaf"
+}

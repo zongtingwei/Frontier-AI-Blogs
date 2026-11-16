@@ -1,0 +1,47 @@
+{
+  "id": "b8313df76d6bf53766b4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/suppress-email-responses-to-calendar-invitations-and-updates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Suppress email responses to calendar invitations and updates",
+  "published_at": "2026-08-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3340108133003514593",
+  "aliases": [],
+  "feed_published_at": "2026-08-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/suppress-email-responses-to-calendar-invitations-and-updates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-28",
+  "content_hash": "f72f857ba480cb5bac1d17b62ca1e56cd816007a1f305be94c764888c5413206",
+  "word_count": 273,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/suppress-email-responses-to-calendar-invitations-and-updates.html",
+  "last_checked_at": "2026-11-16T11:02:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Organizers will not receive RSVP emails from attendees using Google Calendar, but their RSVP status will still show up on the Calendar event."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:47+00:00",
+  "content_updated_at": "2026-11-16T11:02:47+00:00",
+  "path": "articles/google/2026/b8313df76d6bf53766b4",
+  "classification_input_hash": "317bd3a9e46f58578518058dfef23cc6f4c430cf3e1316d1fa955cb43156a673"
+}

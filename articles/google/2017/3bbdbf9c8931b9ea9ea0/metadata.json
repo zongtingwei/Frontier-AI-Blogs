@@ -1,0 +1,51 @@
+{
+  "id": "3bbdbf9c8931b9ea9ea0",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Population Based Training of Neural Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1711.09846",
+  "canonical_url": "https://arxiv.org/pdf/1711.09846",
+  "final_url": "https://arxiv.org/pdf/1711.09846",
+  "aliases": [
+    "https://arxiv.org/pdf/1711.09846"
+  ],
+  "published_at": "2017-11-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/3bbdbf9c8931b9ea9ea0",
+  "content_hash": "7590794ca95e74c9cb3a51e33e399c283d8c95fe0ed8629c822364f06beaf9e2",
+  "file_hash": "47db40f95ba20505e8557252bd53d6d9c9a98b8c34f8e92b6db30d59ca993e93",
+  "file_path": "files/47db40f95ba20505e8557252bd53d6d9c9a98b8c34f8e92b6db30d59ca993e93.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "47db40f95ba20505e8557252bd53d6d9c9a98b8c34f8e92b6db30d59ca993e93",
+      "content_hash": "7590794ca95e74c9cb3a51e33e399c283d8c95fe0ed8629c822364f06beaf9e2",
+      "path": "files/47db40f95ba20505e8557252bd53d6d9c9a98b8c34f8e92b6db30d59ca993e93.pdf",
+      "archived_at": "2026-11-16T15:27:00+00:00"
+    }
+  ],
+  "word_count": 11032,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:00+00:00",
+  "last_checked_at": "2026-11-16T15:27:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/population-based-training-of-neural-networks"
+  ],
+  "content_updated_at": "2026-11-16T15:27:00+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:00+00:00"
+}

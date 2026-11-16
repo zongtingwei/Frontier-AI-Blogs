@@ -1,0 +1,47 @@
+{
+  "id": "d49aaddcf54ea21aa37d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/07/easier-auto-attendant-configuration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Easier auto attendant configuration for transferred calls",
+  "published_at": "2019-07-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8656455430837116883",
+  "aliases": [],
+  "feed_published_at": "2019-07-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/07/easier-auto-attendant-configuration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-07-23",
+  "content_hash": "3689804334ceb42b5ca05576da364ecd25f3fd9581d430935fcf5e40411696ee",
+  "word_count": 266,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/07/easier-auto-attendant-configuration.html",
+  "last_checked_at": "2026-11-16T11:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To direct callers to the correct people in your organization, you can set up a menu system in Google Voice."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:10+00:00",
+  "content_updated_at": "2026-11-16T11:12:10+00:00",
+  "path": "articles/google/2019/d49aaddcf54ea21aa37d",
+  "classification_input_hash": "8743fe8fa6ce2a69c87f1657f36f0b5fe099d48757773efef2c58059181209b4"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "3de6518fd54a756a89ef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/our-efforts-fight-child-sexual-abuse-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:31+00:00",
+  "title": "Our efforts to fight child sexual abuse online",
+  "published_at": "2021-02-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/our-efforts-fight-child-sexual-abuse-online",
+  "description": "Our efforts to combat online child sexual exploitation and abuse, and how we’re supporting organizations that are committed to protecting kids online.",
+  "author": {
+    "@type": "Person",
+    "name": "Kristie Canegallo"
+  },
+  "resources": [
+    "https://www.weprotect.org/wp-content/uploads/Guide-to-Voluntary-Principles.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.weprotect.org/wp-content/uploads/Guide-to-Voluntary-Principles.pdf",
+      "label": "practical guide"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "5dd1baf7702aad598bf18d92d0a61d1e5e4a87e3757bd3f56b69aadc0c876f28",
+  "word_count": 933,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/our-efforts-fight-child-sexual-abuse-online",
+  "last_checked_at": "2026-11-16T11:11:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using AI classifiers we built for our own products, the API helps organizations classify and prioritize the most likely CSAM content for review."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:39+00:00",
+  "content_updated_at": "2026-11-16T11:11:39+00:00",
+  "path": "articles/google/2021/3de6518fd54a756a89ef",
+  "classification_input_hash": "1dca0f6e4947a10a49c010491c999674413530116fc0c5debb879c4fe62b196d"
+}

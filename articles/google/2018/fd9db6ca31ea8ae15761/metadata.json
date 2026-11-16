@@ -1,0 +1,47 @@
+{
+  "id": "fd9db6ca31ea8ae15761",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/05/making-it-even-easier-to-join-meetings.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Making it even easier to join meetings from more third-party clients",
+  "published_at": "2018-05-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3391189892049627643",
+  "aliases": [],
+  "feed_published_at": "2018-05-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/making-it-even-easier-to-join-meetings.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-05-30",
+  "content_hash": "04f383ee733003fb7515b98f125835753383070ffc57fcdce0fa9b5cdd7b9dec",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/05/making-it-even-easier-to-join-meetings.html",
+  "last_checked_at": "2026-11-16T11:12:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This text will include instructions on how to join the event through Meet or Hangouts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:42+00:00",
+  "content_updated_at": "2026-11-16T11:12:42+00:00",
+  "path": "articles/google/2018/fd9db6ca31ea8ae15761",
+  "classification_input_hash": "333de6f3a52a53c170d047a23a926fd45f36b260aeaea22889c97f4da82a1a01"
+}

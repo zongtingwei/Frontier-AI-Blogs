@@ -1,0 +1,157 @@
+{
+  "id": "34e998ca023fb8c470f5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deep-reinforcement-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:35+00:00",
+  "title": "Deep Reinforcement Learning",
+  "published_at": "2016-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/deep-reinforcement-learning",
+  "description": "Humans excel at solving a wide variety of challenging problems, from low-level motor control through to high-level cognitive tasks. Our goal at DeepMind is to create artificial agents that can achiev…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "David Silver"
+    }
+  ],
+  "resources": [
+    "http://arxiv.org/pdf/1510.09142",
+    "http://arxiv.org/pdf/1602.01783",
+    "http://jmlr.org/proceedings/papers/v32/silver14.pdf",
+    "http://proceedings.mlr.press/v37/heinrich15.pdf",
+    "http://proceedings.mlr.press/v37/schaul15.pdf",
+    "https://8109f4a4-a-62cb3a1a-s-sites.googlegroups.com/site/deeplearning2015/1.pdf?amp%3Battredirects=2&attachauth=ANoY7crMVozLCUypNspkLHOoqcYslQMCOnrt0wRXpyXexWPae2CEpYUgmI19cOvTa7r41xbYwjSYL6EBpUKiUCHKpcf1fLwvjbI5a8GVyIYEEDtqv4tbctQTqnZzJ1BWvfAdFHS-0X1ACki0HYpfwgVhkLBrp0ELPt8ivrkBdd94YyaHF-kcDoY4NsYbO9ytKG6lkcxCUcgDRaFC-ZEasOoSAl1zxWnmxw%3D%3D&attredirects=0",
+    "https://arxiv.org/abs/1606.01868",
+    "https://arxiv.org/pdf/1312.5602.pdf",
+    "https://arxiv.org/pdf/1509.02971.pdf",
+    "https://arxiv.org/pdf/1509.06461.pdf",
+    "https://arxiv.org/pdf/1511.05952.pdf",
+    "https://arxiv.org/pdf/1511.06295.pdf",
+    "https://arxiv.org/pdf/1511.06581.pdf",
+    "https://arxiv.org/pdf/1512.04860.pdf",
+    "https://arxiv.org/pdf/1602.01783.pdf",
+    "https://arxiv.org/pdf/1602.04621.pdf",
+    "https://arxiv.org/pdf/1602.07714.pdf",
+    "https://arxiv.org/pdf/1603.01121.pdf",
+    "https://arxiv.org/pdf/1606.04460.pdf",
+    "https://arxiv.org/pdf/1606.04695.pdf",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-data/assets/papers/DeepMindNature14236Paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1312.5602.pdf",
+      "label": "algorithm"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-data/assets/papers/DeepMindNature14236Paper.pdf",
+      "label": "Nature paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1509.06461.pdf",
+      "label": "learning"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1512.04860.pdf",
+      "label": "dynamics"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1511.05952.pdf",
+      "label": "replayed experiences"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1511.06581.pdf",
+      "label": "normalising"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1602.04621.pdf",
+      "label": "aggregating"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1602.07714.pdf",
+      "label": "re-scaling"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v37/schaul15.pdf",
+      "label": "single neural network"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1511.06295.pdf",
+      "label": "multiple Atari games"
+    },
+    {
+      "url": "https://8109f4a4-a-62cb3a1a-s-sites.googlegroups.com/site/deeplearning2015/1.pdf?amp%3Battredirects=2&attachauth=ANoY7crMVozLCUypNspkLHOoqcYslQMCOnrt0wRXpyXexWPae2CEpYUgmI19cOvTa7r41xbYwjSYL6EBpUKiUCHKpcf1fLwvjbI5a8GVyIYEEDtqv4tbctQTqnZzJ1BWvfAdFHS-0X1ACki0HYpfwgVhkLBrp0ELPt8ivrkBdd94YyaHF-kcDoY4NsYbO9ytKG6lkcxCUcgDRaFC-ZEasOoSAl1zxWnmxw%3D%3D&attredirects=0",
+      "label": "Gorila"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1602.01783.pdf",
+      "label": "A3C"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.01868",
+      "label": "intrinsic motivation"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1606.04695.pdf",
+      "label": "temporally abstract planning"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1606.04460.pdf",
+      "label": "alternative approach"
+    },
+    {
+      "url": "http://jmlr.org/proceedings/papers/v32/silver14.pdf",
+      "label": "DPG"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1509.02971.pdf",
+      "label": "wide"
+    },
+    {
+      "url": "http://arxiv.org/pdf/1510.09142",
+      "label": "variety"
+    },
+    {
+      "url": "http://arxiv.org/pdf/1602.01783",
+      "label": "Asynchronous RL"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v37/heinrich15.pdf",
+      "label": "game theoretic"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1603.01121.pdf",
+      "label": "deep RL"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e06d28bfc982433ed58a35a40cae764f87b2522411efe9c750c41e628536c5ed",
+  "word_count": 973,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deep-reinforcement-learning",
+  "last_checked_at": "2026-11-16T11:03:42+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:42+00:00",
+  "content_updated_at": "2026-11-16T11:03:42+00:00",
+  "path": "articles/google/2016/34e998ca023fb8c470f5",
+  "classification_input_hash": "d5b5cb9844645fcfea8653e73cd71698991741ef46d94f3392ce063c3d631227"
+}

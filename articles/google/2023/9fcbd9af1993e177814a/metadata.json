@@ -1,0 +1,43 @@
+{
+  "id": "9fcbd9af1993e177814a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/how-ai-is-improving-agriculture-sustainability-in-india",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:49+00:00",
+  "title": "How AI is improving agriculture sustainability in India",
+  "published_at": "2023-01-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/how-ai-is-improving-agriculture-sustainability-in-india",
+  "description": "A look at how AI can help agriculture and sustainable farming in India.",
+  "author": {
+    "@type": "Person",
+    "name": "Miguel de Andrés-Clavera"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eac79428b7acab6bc6adb672ded6fd258be0e19ab5a581cea6423862effd641b",
+  "word_count": 734,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/how-ai-is-improving-agriculture-sustainability-in-india",
+  "last_checked_at": "2026-11-16T11:05:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:56+00:00",
+  "content_updated_at": "2026-11-16T11:05:56+00:00",
+  "path": "articles/google/2023/9fcbd9af1993e177814a",
+  "classification_input_hash": "bff0bc52f9e038cae204204a53aed0224e1acae909bef62893d7397a93307a10"
+}

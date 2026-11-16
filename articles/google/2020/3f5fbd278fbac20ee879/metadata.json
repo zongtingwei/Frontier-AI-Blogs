@@ -1,0 +1,47 @@
+{
+  "id": "3f5fbd278fbac20ee879",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/competition-identify-bird-calls-using-machine-learning",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:42+00:00",
+  "title": "A competition to identify bird calls using machine learning",
+  "published_at": "2020-06-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/competition-identify-bird-calls-using-machine-learning",
+  "description": "Cornell’s Lab of Ornithology and Google AI for Social Good are announcing a competition to use machine learning to identify bird calls.",
+  "author": {
+    "@type": "Person",
+    "name": "Tom Denton, Software Engineer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "78335f19b45775182e473d6754baeb09fa40b90fb074c68fafbc9db4de02c593",
+  "word_count": 384,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/competition-identify-bird-calls-using-machine-learning",
+  "last_checked_at": "2026-11-16T11:08:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "With proper sound detection and classification, researchers could automatically intuit factors about an area’s quality of life based on a changing bird population."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:49+00:00",
+  "content_updated_at": "2026-11-16T11:08:49+00:00",
+  "path": "articles/google/2020/3f5fbd278fbac20ee879",
+  "classification_input_hash": "4ad97e4134974659d2e251986a18f1a4d2b0b33872aa96afdbf376f6d2909472"
+}

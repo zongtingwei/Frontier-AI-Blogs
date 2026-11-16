@@ -1,0 +1,94 @@
+{
+  "id": "3da321d6e8808f0a97e8",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/google-deepmind-research-at-icml-2023",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:22+00:00",
+  "title": "Google DeepMind’s latest research at ICML 2023",
+  "published_at": "2023-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/google-deepmind-research-at-icml-2023",
+  "description": "Google DeepMind researchers are presenting more than 80 new papers at the 40th International Conference on Machine Learning (ICML 2023), taking place 23-29 July in Honolulu, Hawai'i.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.10420#:~:text=The%20reward%20hypothesis%20posits%20that,to%20fully%20settle%20this%20hypothesis.",
+    "https://arxiv.org/abs/2212.12567",
+    "https://arxiv.org/abs/2301.07608",
+    "https://arxiv.org/abs/2301.12507",
+    "https://arxiv.org/abs/2302.01275",
+    "https://arxiv.org/abs/2302.03067",
+    "https://arxiv.org/abs/2303.01486#:~:text=We%20find%20that%20loss%20of,units%20or%20divergent%20gradient%20norms.",
+    "https://arxiv.org/abs/2303.06349",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2301.07608",
+      "label": "AdA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.12507",
+      "label": "vision-language models to help train embodied agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.10420#:~:text=The%20reward%20hypothesis%20posits%20that,to%20fully%20settle%20this%20hypothesis.",
+      "label": "settle the reward hypothesis"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.01275",
+      "label": "train reinforcement learning algorithms within constraints"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.12567",
+      "label": "imperfect information games"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.01486#:~:text=We%20find%20that%20loss%20of,units%20or%20divergent%20gradient%20norms.",
+      "label": "plasticity in neural networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.03067",
+      "label": "neural networks meta-trained on data"
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.06349",
+      "label": "(RNNs) that perform better on long-term reasoning tasks"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "aea9a7adbd1964b927a66fbb4b1b87c7e93e6a3b620cbe99fc1cec478abbe3de",
+  "word_count": 744,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/google-deepmind-research-at-icml-2023",
+  "last_checked_at": "2026-11-16T11:06:29+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We also present research that could help explain the type of in-context learning that emerges in large language models"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:29+00:00",
+  "content_updated_at": "2026-11-16T11:06:29+00:00",
+  "path": "articles/google/2023/3da321d6e8808f0a97e8",
+  "classification_input_hash": "cf285d883f86d4db7b4405d5389668d965e5e00fc4bb846a4f5548b928d2a5c1"
+}

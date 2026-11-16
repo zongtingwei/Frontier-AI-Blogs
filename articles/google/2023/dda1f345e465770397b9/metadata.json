@@ -1,0 +1,47 @@
+{
+  "id": "dda1f345e465770397b9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/build-content-quickly-in-google-docs-with-building-blocks.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Build content quickly in Google Docs with instant access to building blocks and more",
+  "published_at": "2023-10-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2515732750225117247",
+  "aliases": [],
+  "feed_published_at": "2023-10-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/build-content-quickly-in-google-docs-with-building-blocks.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-03",
+  "content_hash": "a8c8ad8410d33b37f5dc7f0b804c6ff557d4595bf329d8b928d787d911667c76",
+  "word_count": 243,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/build-content-quickly-in-google-docs-with-building-blocks.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "quickly insert building blocks for different types of content, such as meeting notes, email drafts and more"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/dda1f345e465770397b9",
+  "classification_input_hash": "2239c97add5dd052652a78bd5b7920be6a72f5c981b456b9afffaf478f58ff42"
+}

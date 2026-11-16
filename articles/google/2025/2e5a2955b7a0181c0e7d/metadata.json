@@ -1,0 +1,49 @@
+{
+  "id": "2e5a2955b7a0181c0e7d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-gemini-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:23+00:00",
+  "title": "Gemini 3 brings upgraded smarts and new capabilities to the Gemini app",
+  "published_at": "2025-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-18",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-gemini-app",
+  "description": "Today we’re unveiling a major update for the Gemini app, and it all starts with Gemini 3.",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1af203289b2baa0f56bebdaf4cb838b624162d8a4ee056688dfa2883c6d99b13",
+  "word_count": 744,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-gemini-app",
+  "last_checked_at": "2026-11-16T11:09:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Dynamic view takes a different approach, using Gemini 3’s agentic coding capabilities. Gemini designs and codes a custom user interface in real-time, perfectly suited to your prompt.",
+    "productivity": "It connects to your Google apps to manage your Calendar, add reminders, or just simply ask it to “organize my inbox\" and it prioritizes to-dos and drafts replies for your approval."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:30+00:00",
+  "content_updated_at": "2026-11-16T11:09:30+00:00",
+  "path": "articles/google/2025/2e5a2955b7a0181c0e7d",
+  "classification_input_hash": "f442e9ac71f01b52464551c243ef59f6dfc8a3473e12f1791aee60edbbdea922"
+}

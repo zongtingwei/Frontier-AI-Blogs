@@ -1,0 +1,47 @@
+{
+  "id": "a6549558a43d399f135e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/gmail-data-loss-prevention-enforcement-is-now-instantaneous.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Beta update: Data Loss Prevention enforcement in Gmail is now instantaneous",
+  "published_at": "2024-10-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6020727064976171544",
+  "aliases": [],
+  "feed_published_at": "2024-10-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/gmail-data-loss-prevention-enforcement-is-now-instantaneous.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-03",
+  "content_hash": "b07013f24f6a0393be8474390c08f2618fc0b2bb49a8de3e8aae8fda8ea14d16",
+  "word_count": 860,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/gmail-data-loss-prevention-enforcement-is-now-instantaneous.html",
+  "last_checked_at": "2026-11-16T11:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "DLP rules can be configured to block the message, warn users about sensitive information, or quarantine the message."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:05+00:00",
+  "content_updated_at": "2026-11-16T11:10:05+00:00",
+  "path": "articles/google/2024/a6549558a43d399f135e",
+  "classification_input_hash": "d083dfc4e1aae6f5ac4150f5bc4cdca35a1cd1bf621f22cd51452f90c69f204a"
+}

@@ -1,0 +1,5 @@
+# More interface consistency launched in Google Docs
+
+Source: https://workspaceupdates.googleblog.com/2009/10/enhancements-to-google-docs.html
+
+Google Docs editors are now more consistent across each product. The links, title area, menus, menu terminology, and toolbar are now nearly uniform across documents, spreadsheets and presentations.<br /><br /><b>Editions included:</b><br />Standard, Premier, Education, Team and Partner Editions<br /><br /><b>Languages included:</b><br />All languages supported by Google Docs<br /><br /><b>For more information:</b><br /><a href="http://googledocs.blogspot.com/2009/10/google-docs-now-more-consistent.html">http://googledocs.blogspot.com/2009/10/google-docs-now-more-consistent.html</a><br /><br /><a href="http://feedburner.google.com/fb/a/mailverify?uri=GoogleAppsUpdates&amp;loc=en_US"><b>Get these product update alerts by email</b></a><br /><a href="http://fusion.google.com/add?source=atgs&amp;feedurl=http%3A//feeds.feedburner.com/GoogleAppsUpdates"><b>Subscribe to the RSS feed of these updates</b></a>

@@ -1,0 +1,100 @@
+{
+  "id": "cb079442cd3ee0f3e986",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/dopamine-and-temporal-difference-learning-a-fruitful-relationship-between-neuroscience-and-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:09+00:00",
+  "title": "Dopamine and temporal difference learning: A fruitful relationship between neuroscience and AI",
+  "published_at": "2020-01-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/dopamine-and-temporal-difference-learning-a-fruitful-relationship-between-neuroscience-and-ai",
+  "description": "Learning and motivation are driven by internal and external rewards. Many of our day-to-day behaviours are guided by predicting, or anticipating, whether a given action will result in a positive (tha…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Will Dabney"
+    },
+    {
+      "@type": "Person",
+      "name": "Zeb Kurth-Nelson"
+    }
+  ],
+  "resources": [
+    "http://proceedings.mlr.press/v70/bellemare17a/bellemare17a.pdf",
+    "https://arxiv.org/abs/1207.4708",
+    "https://arxiv.org/abs/1312.5602",
+    "https://arxiv.org/abs/1812.07069",
+    "https://arxiv.org/pdf/1909.12200.pdf",
+    "https://arxiv.org/pdf/1910.02787.pdf",
+    "https://github.com/google-deepmind",
+    "https://github.com/mgbellemare/Arcade-Learning-Environment",
+    "https://www.jneurosci.org/content/jneuro/16/5/1936.full.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.jneurosci.org/content/jneuro/16/5/1936.full.pdf",
+      "label": "noticed"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.5602",
+      "label": "Since 2013"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v70/bellemare17a/bellemare17a.pdf",
+      "label": "distributional reinforcement learning"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1909.12200.pdf",
+      "label": "especially"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1910.02787.pdf",
+      "label": "real world"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.4708",
+      "label": "Atari-57 benchmark"
+    },
+    {
+      "url": "https://github.com/mgbellemare/Arcade-Learning-Environment",
+      "label": "Atari 2600 games"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.07069",
+      "label": "shaping its representation"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "25b44aeae82a4a1729536f0c150182ee9f1136fcd2506b42873c96c97b41f156",
+  "word_count": 2491,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/dopamine-and-temporal-difference-learning-a-fruitful-relationship-between-neuroscience-and-ai",
+  "last_checked_at": "2026-11-16T11:03:16+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we found that dopamine neurons in the brain were each tuned to different levels of pessimism or optimism"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:16+00:00",
+  "content_updated_at": "2026-11-16T11:03:16+00:00",
+  "path": "articles/google/2020/cb079442cd3ee0f3e986",
+  "classification_input_hash": "d3c2c9ae83f0e8eda7e603c135d4fdf54d3f94f9c6c36e3a9cfc9db3f0517717"
+}

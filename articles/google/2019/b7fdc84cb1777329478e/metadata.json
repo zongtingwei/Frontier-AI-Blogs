@@ -1,0 +1,47 @@
+{
+  "id": "b7fdc84cb1777329478e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-october-2019",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:13+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in October",
+  "published_at": "2019-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-october-2019",
+  "description": "Get the latest cloud news and tips on machine learning, secure passwords, accessible tech and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4f1bda73fabcf26c38b8b8aa6a59f72208cf837bccacf147b02bf1c5028afe93",
+  "word_count": 911,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-october-2019",
+  "last_checked_at": "2026-11-16T11:20:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It involved changing the roles of team members so they can now do fewer repetitive tasks and more of the work to solve bigger problems."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:24+00:00",
+  "content_updated_at": "2026-11-16T11:20:24+00:00",
+  "path": "articles/google/2019/b7fdc84cb1777329478e",
+  "classification_input_hash": "c42363b73ef23866c4cdb857b4acdf871eec851c781daa72e6495de5d832d2a5"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f2473a1a8c105d12afc3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/09/new-collaborative-highlighting-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "New collaborative highlighting in Google Documents",
+  "published_at": "2010-09-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5986772651008477679",
+  "aliases": [],
+  "feed_published_at": "2010-09-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/09/new-collaborative-highlighting-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-09-01",
+  "content_hash": "644235a29fa29430b3843148e047e56c42c8110729913889a36084fee29eccb0",
+  "word_count": 75,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/09/new-collaborative-highlighting-in.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When editing a document with other editors, you can now see the text that other editors are highlighting as they select it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/f2473a1a8c105d12afc3",
+  "classification_input_hash": "ba6a5f8372323d3d38bbe958487380d4e4bfe2009a01555c3550eaa165207aa0"
+}

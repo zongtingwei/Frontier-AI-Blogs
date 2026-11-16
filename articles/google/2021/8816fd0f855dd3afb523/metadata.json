@@ -1,0 +1,47 @@
+{
+  "id": "8816fd0f855dd3afb523",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/google-chat-will-automatically-suggest.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Google Chat will automatically suggest group chats based on your Google Calendar",
+  "published_at": "2021-06-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7171356631891843350",
+  "aliases": [],
+  "feed_published_at": "2021-06-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/google-chat-will-automatically-suggest.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-29",
+  "content_hash": "44f4ca8329d422d6b32a80fd95c35da6d9256079aeab3f8a14171e341c199f9c",
+  "word_count": 203,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/google-chat-will-automatically-suggest.html",
+  "last_checked_at": "2026-11-16T11:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "expanding this feature will further enable you to share information and files, and facilitate communication across Calendar meetings and in Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:23+00:00",
+  "content_updated_at": "2026-11-16T11:11:23+00:00",
+  "path": "articles/google/2021/8816fd0f855dd3afb523",
+  "classification_input_hash": "a66889f7b2f2e634ac6999e62e00c284dac5ac6875da4cd24740109d1805f471"
+}

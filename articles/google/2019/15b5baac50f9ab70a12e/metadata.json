@@ -1,0 +1,47 @@
+{
+  "id": "15b5baac50f9ab70a12e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/07/revamped-home-for-g-suite-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "A revamped home for all your G Suite apps",
+  "published_at": "2019-07-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6318887898728683636",
+  "aliases": [],
+  "feed_published_at": "2019-07-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/07/revamped-home-for-g-suite-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-07-09",
+  "content_hash": "b968a7a2f5ddc38738387a0ea0c5caca87debe1a050db0c15a55f57215a8c828",
+  "word_count": 160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/07/revamped-home-for-g-suite-apps.html",
+  "last_checked_at": "2026-11-16T11:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a search bar that allows users to quickly find apps"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:12+00:00",
+  "content_updated_at": "2026-11-16T11:12:12+00:00",
+  "path": "articles/google/2019/15b5baac50f9ab70a12e",
+  "classification_input_hash": "ec18f8770e37879a4fbc01c5eb40c701983325d2553f6163407b68f4ec0715ad"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "dca57538549a057d1147",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Accelerating Scientific Research with Gemini: Case Studies and Common Techniques",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2602.03837",
+  "canonical_url": "https://arxiv.org/pdf/2602.03837",
+  "final_url": "https://arxiv.org/pdf/2602.03837",
+  "aliases": [
+    "https://arxiv.org/pdf/2602.03837"
+  ],
+  "published_at": "2026-03-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/dca57538549a057d1147",
+  "content_hash": "b24c44697418f240f428ce546e735db4797193331c78c0193dffe05dfe238cec",
+  "file_hash": "efa04214e1cae7315caa7dc44062c0a8a15e455c165f9181c3cd48e10755a742",
+  "file_path": "files/efa04214e1cae7315caa7dc44062c0a8a15e455c165f9181c3cd48e10755a742.pdf",
+  "pages": 154,
+  "extraction_quality": {
+    "pages": 154,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "efa04214e1cae7315caa7dc44062c0a8a15e455c165f9181c3cd48e10755a742",
+      "content_hash": "b24c44697418f240f428ce546e735db4797193331c78c0193dffe05dfe238cec",
+      "path": "files/efa04214e1cae7315caa7dc44062c0a8a15e455c165f9181c3cd48e10755a742.pdf",
+      "archived_at": "2026-11-16T15:31:46+00:00"
+    }
+  ],
+  "word_count": 70874,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:46+00:00",
+  "last_checked_at": "2026-11-16T15:31:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think"
+  ],
+  "content_updated_at": "2026-11-16T15:31:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:46+00:00"
+}

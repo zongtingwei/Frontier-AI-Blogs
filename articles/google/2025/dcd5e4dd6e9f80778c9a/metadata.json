@@ -1,0 +1,47 @@
+{
+  "id": "dcd5e4dd6e9f80778c9a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/weekly-recap-09-19-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - September 19, 2025",
+  "published_at": "2025-09-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6194536299959291549",
+  "aliases": [],
+  "feed_published_at": "2025-09-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/weekly-recap-09-19-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-19",
+  "content_hash": "10fbd1a915bb156971b0a5533f55b3d9a145d964bbb03b10186fda57185596f7",
+  "word_count": 746,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/weekly-recap-09-19-2025.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can use Ask Gemini to: Summarize ongoing discussions, improve meeting outcomes by identifying key action items, or catch up on what you missed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/dcd5e4dd6e9f80778c9a",
+  "classification_input_hash": "e1a5e37c061ccff99ea9b2a5522df9f77ff8f5bbacedf6c42079095cc966e504"
+}

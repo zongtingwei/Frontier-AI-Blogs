@@ -8,7 +8,8 @@
   "title": "Qwen3-Omni-Flash-2025-12-01：Hear You. See You. Follow Smarter!",
   "published_at": "2025-12-09",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2025-12-09",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:12+00:00",
   "content_updated_at": "2026-11-16T08:39:12+00:00",
   "path": "articles/qwen/2025/0868c42cc3e918661549",
-  "classification_input_hash": "813dde8a130f147a59ac279981e16f0852c2efda45dd8094777db32480833581"
+  "classification_input_hash": "813dde8a130f147a59ac279981e16f0852c2efda45dd8094777db32480833581",
+  "aliases": [],
+  "source_identity": "qwen:qwen3-omni-flash-20251201",
+  "source_language": "en-US"
 }

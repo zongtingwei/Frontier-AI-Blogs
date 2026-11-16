@@ -1,0 +1,203 @@
+{
+  "id": "9e0c24009d08375ccc33",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:06+00:00",
+  "title": "Genie 2: A large-scale foundation world model",
+  "published_at": "2024-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model",
+  "description": "Generating unlimited diverse training environments for future general agents",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jack Parker-Holder"
+    },
+    {
+      "@type": "Person",
+      "name": "Philip Ball"
+    },
+    {
+      "@type": "Person",
+      "name": "Jake Bruce"
+    },
+    {
+      "@type": "Person",
+      "name": "Vibhavari Dasagi"
+    },
+    {
+      "@type": "Person",
+      "name": "Kristian Holsheimer"
+    },
+    {
+      "@type": "Person",
+      "name": "Christos Kaplanis"
+    },
+    {
+      "@type": "Person",
+      "name": "Alexandre Moufarek"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Scully"
+    },
+    {
+      "@type": "Person",
+      "name": "Jeremy Shar"
+    },
+    {
+      "@type": "Person",
+      "name": "Jimmy Shi"
+    },
+    {
+      "@type": "Person",
+      "name": "Stephen Spencer"
+    },
+    {
+      "@type": "Person",
+      "name": "Jessica Yung"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Dennis"
+    },
+    {
+      "@type": "Person",
+      "name": "Sultan Kenjeyev"
+    },
+    {
+      "@type": "Person",
+      "name": "Shangbang Long"
+    },
+    {
+      "@type": "Person",
+      "name": "Vlad Mnih",
+      "alternativeName": "Volodymyr Mnih"
+    },
+    {
+      "@type": "Person",
+      "name": "Harris Chan"
+    },
+    {
+      "@type": "Person",
+      "name": "Maxime Gazeau"
+    },
+    {
+      "@type": "Person",
+      "name": "Bonnie Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Fabio Pardo"
+    },
+    {
+      "@type": "Person",
+      "name": "Luyu Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Lei Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Frederic Besse"
+    },
+    {
+      "@type": "Person",
+      "name": "Tim Harley"
+    },
+    {
+      "@type": "Person",
+      "name": "Anna Mitenkova"
+    },
+    {
+      "@type": "Person",
+      "name": "Jane Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jeff Clune"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Raia Hadsell"
+    },
+    {
+      "@type": "Person",
+      "name": "Adrian Bolton"
+    },
+    {
+      "@type": "Person",
+      "name": "Satinder Singh"
+    },
+    {
+      "@type": "Person",
+      "name": "Tim Rocktäschel"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1312.6114",
+    "https://arxiv.org/abs/2207.12598",
+    "https://arxiv.org/abs/2311.02462",
+    "https://arxiv.org/abs/2404.10179",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2311.02462",
+      "label": "more general embodied agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.6114",
+      "label": "autoencoder"
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.12598",
+      "label": "classifier-free guidance"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.10179",
+      "label": "SIMA team"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f516e21cd909c6b7629e68cdf57f9e213adbaf13b276b89abd708ee6d951a409",
+  "word_count": 1799,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model",
+  "last_checked_at": "2026-11-16T11:04:14+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Genie 2 is an autoregressive latent diffusion model, trained on a large video dataset.",
+    "productivity": "concept art and drawings can be turned into fully interactive environments. This enables artists and designers to prototype quickly, which can bootstrap the creative process for environment design"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:14+00:00",
+  "content_updated_at": "2026-11-16T11:04:14+00:00",
+  "path": "articles/google/2024/9e0c24009d08375ccc33",
+  "classification_input_hash": "25ca1b985eb02c0f3c9a24a94db7e3012d596e277efc2b165b196a37966a2747"
+}

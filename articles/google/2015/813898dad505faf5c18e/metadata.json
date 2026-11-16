@@ -1,0 +1,47 @@
+{
+  "id": "813898dad505faf5c18e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/09/more-formatting-options-after-pasting_21.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "More formatting options after pasting content in Google Sheets",
+  "published_at": "2015-09-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2429384129715618690",
+  "aliases": [],
+  "feed_published_at": "2015-09-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/09/more-formatting-options-after-pasting_21.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-09-21",
+  "content_hash": "79d608d7e8e99df04c5902e658d8129d7822a5f82cc28ebacaf5cd583504bfc7",
+  "word_count": 201,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/09/more-formatting-options-after-pasting_21.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This launch gives you alternative formatting options at your fingertips, allowing you to paste only the values contained with a cell"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/813898dad505faf5c18e",
+  "classification_input_hash": "7dbb8e2a880b364d92686f4e1e4d5e3fee9f46619f21a939fe7a58819b0e84f2"
+}

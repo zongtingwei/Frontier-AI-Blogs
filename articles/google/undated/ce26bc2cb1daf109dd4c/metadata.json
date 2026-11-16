@@ -1,0 +1,46 @@
+{
+  "id": "ce26bc2cb1daf109dd4c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:33+00:00",
+  "title": "Google Cloud Next 25",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next-2025",
+  "description": "Here’s a look at what we announced at Google Cloud Next 25.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f7be88f8d0b783e9237ec55bd9ce6212ab22fa196add0eb4e145eebb116360f0",
+  "word_count": 530,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next-2025",
+  "last_checked_at": "2026-11-16T11:19:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agent Development Kit (ADK), an open-source framework for building agents while maintaining control over agent behavior",
+    "productivity": "New updates and tools for Gemini in Workspace bring even more helpful AI capabilities into tools people use every day — Docs, Sheets, Meet, Chat and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:43+00:00",
+  "content_updated_at": "2026-11-16T11:19:43+00:00",
+  "path": "articles/google/undated/ce26bc2cb1daf109dd4c",
+  "classification_input_hash": "112f1b65d4539714b381f251db6ff474a5d598e2db366b8d19e65d682cd1e2b9"
+}

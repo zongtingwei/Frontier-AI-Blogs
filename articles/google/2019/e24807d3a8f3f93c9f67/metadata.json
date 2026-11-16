@@ -1,0 +1,47 @@
+{
+  "id": "e24807d3a8f3f93c9f67",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/11/use-google-assistant-on-asus-hangouts-meet-hardware-kit.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Use the Google Assistant on Asus Hangouts Meet Hardware Kit with new beta",
+  "published_at": "2019-11-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3470139543911189134",
+  "aliases": [],
+  "feed_published_at": "2019-11-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/11/use-google-assistant-on-asus-hangouts-meet-hardware-kit.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-11-21",
+  "content_hash": "aabe8c93c64d5f1ece44a7d702abe1cbb630714abf249e6174c47640e3d9a57c",
+  "word_count": 245,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/11/use-google-assistant-on-asus-hangouts-meet-hardware-kit.html",
+  "last_checked_at": "2026-11-16T11:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This hardware can now respond to voice commands to join a meeting, exit a meeting, call a phone number, and turn on spoken feedback."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:04+00:00",
+  "content_updated_at": "2026-11-16T11:12:04+00:00",
+  "path": "articles/google/2019/e24807d3a8f3f93c9f67",
+  "classification_input_hash": "12b1e98e21729e7e2b2524fc50132c813d4846c1c3c7c5dc5d545a113699f6b1"
+}

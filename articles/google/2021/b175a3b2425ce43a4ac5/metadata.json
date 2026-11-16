@@ -1,0 +1,67 @@
+{
+  "id": "b175a3b2425ce43a4ac5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/generally-capable-agents-emerge-from-open-ended-play",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:02+00:00",
+  "title": "Generally capable agents emerge from open-ended play",
+  "published_at": "2021-07-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/generally-capable-agents-emerge-from-open-ended-play",
+  "description": "In recent years, artificial intelligence agents have succeeded in a range of complex game environments. For instance, AlphaZero beat world-champion programs in chess, shogi, and Go after starting out…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Open-Ended Learning team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2107.12808",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2107.12808",
+      "label": "Open-Ended Learning Leads to Generally Capable Agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.12808",
+      "label": "preprint of our technical paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2ea0a7a925096fa7c614d493fb15031bbd23ee40bf72511299299fa09cdd85a7",
+  "word_count": 2113,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/generally-capable-agents-emerge-from-open-ended-play",
+  "last_checked_at": "2026-11-16T11:04:09+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:09+00:00",
+  "content_updated_at": "2026-11-16T11:04:09+00:00",
+  "path": "articles/google/2021/b175a3b2425ce43a4ac5",
+  "classification_input_hash": "f6c330ce290859f0f228c2652ac7c2143ebf40e463dd0484d865101593e356d1"
+}

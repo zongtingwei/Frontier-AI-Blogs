@@ -1,0 +1,56 @@
+{
+  "id": "ea0c087279f61b704c8d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "title": "100 things we announced at I/O 2026",
+  "published_at": "2026-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements",
+  "description": "We've been busy! Here’s a rundown of the top announcements, launches and demos at I/O 2026.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [
+    "https://github.com/google-deepmind/science-skills"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/science-skills",
+      "label": "Github"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "b5f83225265d16587abf2d733472f3e917d8c42943084bcfb58852b01a25125d",
+  "word_count": 4923,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements",
+  "last_checked_at": "2026-11-16T11:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It outperforms Gemini 3.1 Pro on challenging coding and agentic benchmarks like Terminal-Bench 2.1 (76.2%), GDPval-AA (1656 Elo) and MCP Atlas (83.6%).",
+    "productivity": "You can orchestrate multiple agents to execute tasks in parallel, such as having one agent code a website while another generates brand assets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:05+00:00",
+  "content_updated_at": "2026-11-16T11:05:05+00:00",
+  "path": "articles/google/2026/ea0c087279f61b704c8d",
+  "classification_input_hash": "f38e65a4e8569bd843cbb70f17194146fc8e5c18d7c37ab4982042d85334572b"
+}

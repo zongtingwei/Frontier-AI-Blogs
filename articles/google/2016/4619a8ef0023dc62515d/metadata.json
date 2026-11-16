@@ -1,0 +1,47 @@
+{
+  "id": "4619a8ef0023dc62515d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/08/google-drive-improvements-to-pdf-microsoft-office-image-preview.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Improvements to PDF, Microsoft Office, image file previewing in Google Drive on web",
+  "published_at": "2016-08-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2883314672646343466",
+  "aliases": [],
+  "feed_published_at": "2016-08-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/08/google-drive-improvements-to-pdf-microsoft-office-image-preview.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-08-04",
+  "content_hash": "018bca7124eb3eab356fce77380c8492ddaaa58fe3b07c9a8ccf6d57f964f468",
+  "word_count": 230,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/08/google-drive-improvements-to-pdf-microsoft-office-image-preview.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "preview files you’d typically open in Microsoft Office, Adobe Acrobat, or photo editors"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/4619a8ef0023dc62515d",
+  "classification_input_hash": "450d12b7546e38b58e7d1c2b560bbd408271f2567fb6a42823c6d9e9a9524144"
+}

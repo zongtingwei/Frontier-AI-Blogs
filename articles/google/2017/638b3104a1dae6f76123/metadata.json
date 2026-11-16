@@ -1,0 +1,43 @@
+{
+  "id": "638b3104a1dae6f76123",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/now-ios-get-paid-share-your-opinion",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-10-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "title": "Now on iOS: Get paid to share your opinion",
+  "published_at": "2017-10-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-10-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/now-ios-get-paid-share-your-opinion",
+  "description": "Google Opinion Rewards is now available on iOS. It's simple: get paid to share your opinion. If you're an iOS user, you can get it right now.",
+  "author": {
+    "@type": "Person",
+    "name": "Julie Krueger"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b526c1349c8e6dad871c8b0f2629b348c437e234d2ae2cea2e60ab4a3d5a7b5c",
+  "word_count": 267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/now-ios-get-paid-share-your-opinion",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2017/638b3104a1dae6f76123",
+  "classification_input_hash": "cfbfe534a316737e219399790e6a4fa97e2868bd165e21b43484a11cd30506cb"
+}

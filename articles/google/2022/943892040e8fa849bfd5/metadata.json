@@ -1,0 +1,59 @@
+{
+  "id": "943892040e8fa849bfd5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/a-new-genome-sequencing-tool-powered-with-our-technology",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:48+00:00",
+  "title": "A new genome sequencing tool powered with our technology",
+  "published_at": "2022-10-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/a-new-genome-sequencing-tool-powered-with-our-technology",
+  "description": "PacBio introduces Revio, a tool that will help advance genomic sequencing and  incorporates our DeepConsensus technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew Carroll"
+  },
+  "resources": [
+    "https://github.com/google/deepconsensus",
+    "https://www.biorxiv.org/content/10.1101/2020.05.29.124255v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2020.05.29.124255v1",
+      "label": "pulmonary arterial hypertension"
+    },
+    {
+      "url": "https://github.com/google/deepconsensus",
+      "label": "DeepConsensus"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1780ad81973e94ff7a1db6bdee53b8c2b7ec0ff55edc4a6f6716b8368c736e2e",
+  "word_count": 319,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/a-new-genome-sequencing-tool-powered-with-our-technology",
+  "last_checked_at": "2026-11-16T11:07:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "With DeepConsensus built right into Revio, researchers can quickly and accurately identify genetic variants that cause diseases."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:55+00:00",
+  "content_updated_at": "2026-11-16T11:07:55+00:00",
+  "path": "articles/google/2022/943892040e8fa849bfd5",
+  "classification_input_hash": "67d18b3225443cb9c9bd7fbfbe4be1ff2769cb6a137a2edf1c22606fab61c58e"
+}

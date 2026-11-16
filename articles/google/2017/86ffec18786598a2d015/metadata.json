@@ -1,0 +1,58 @@
+{
+  "id": "86ffec18786598a2d015",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mobility-best-practice-connected-workspaces-tiered-access-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-04-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:12+00:00",
+  "title": "Mobility best practice in connected workspaces: tiered access at Google",
+  "published_at": "2017-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-04-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mobility-best-practice-connected-workspaces-tiered-access-google",
+  "description": "Today, we are sharing details about our tiered access approach so that IT admins can use it to deploy devices in their organizations.",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Janosko"
+  },
+  "resources": [
+    "https://lp.google-mkto.com/rs/248-TPC-286/images/eBook%202%20-%20Tiered%20Access_v5%20-%20Google%20Cloud%20Branding.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://lp.google-mkto.com/rs/248-TPC-286/images/eBook%202%20-%20Tiered%20Access_v5%20-%20Google%20Cloud%20Branding.pdf",
+      "label": "sharing details about our tiered access approach"
+    },
+    {
+      "url": "https://lp.google-mkto.com/rs/248-TPC-286/images/eBook%202%20-%20Tiered%20Access_v5%20-%20Google%20Cloud%20Branding.pdf",
+      "label": "second edition in Google Cloud’s best practice"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ebe3e336b3065a62baa1538447480d38cc1c77df39672c6479067770433242b3",
+  "word_count": 540,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mobility-best-practice-connected-workspaces-tiered-access-google",
+  "last_checked_at": "2026-11-16T11:21:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "tiered access security model that categorizes corporate services and devices into trust tiers to determine access"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:23+00:00",
+  "content_updated_at": "2026-11-16T11:21:23+00:00",
+  "path": "articles/google/2017/86ffec18786598a2d015",
+  "classification_input_hash": "b5a3c0fcfaeb667342030f5ea65c4f0f21d8872324d1277948a5ff9fe2a28ef2"
+}

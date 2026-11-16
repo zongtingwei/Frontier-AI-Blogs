@@ -1,0 +1,74 @@
+{
+  "id": "c955ca390c28cb64f43c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:59+00:00",
+  "title": "Introducing Gemma 4 12B: a unified, encoder-free multimodal model",
+  "published_at": "2026-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b",
+  "description": "An overview of Gemma 4 12B, a model designed to bring high-performance multimodal intelligence directly to your laptop.",
+  "author": {
+    "@type": "Person",
+    "name": "Olivier Lacombe"
+  },
+  "resources": [
+    "https://github.com/google-gemma/gemma-skills",
+    "https://huggingface.co/collections/ggml-org/gemma-4",
+    "https://huggingface.co/collections/google/gemma-4",
+    "https://huggingface.co/collections/mlx-community/gemma-4",
+    "https://huggingface.co/google/gemma-4-12B-it"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/google/gemma-4",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-4-12B-it",
+      "label": "Hugging Face Transformers"
+    },
+    {
+      "url": "https://huggingface.co/collections/ggml-org/gemma-4",
+      "label": "llama.cpp"
+    },
+    {
+      "url": "https://huggingface.co/collections/mlx-community/gemma-4",
+      "label": "MLX"
+    },
+    {
+      "url": "https://github.com/google-gemma/gemma-skills",
+      "label": "Skills Repository"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "058de8c874b95381c43a1795c4ccfb23207ca767db3698aacd8bd77416bdc171",
+  "word_count": 597,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b",
+  "last_checked_at": "2026-11-16T11:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We removed the audio encoder entirely and projected the raw audio signal into the same dimensional space as text tokens."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:05+00:00",
+  "content_updated_at": "2026-11-16T11:05:05+00:00",
+  "path": "articles/google/2026/c955ca390c28cb64f43c",
+  "classification_input_hash": "53095483a6e93a530d79684a27ffddfeeb3235df8bd6051e268a595a8de4dbe3"
+}

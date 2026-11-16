@@ -1,0 +1,75 @@
+{
+  "id": "bd0d7e7c23da9d53f7b1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:52+00:00",
+  "title": "Introducing Gemma 3: The most capable model you can run on a single GPU or TPU",
+  "published_at": "2025-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3",
+  "description": "Today, we're introducing Gemma 3, our most capable, portable and responsible open model yet.",
+  "author": {
+    "@type": "Person",
+    "name": "Clement Farabet"
+  },
+  "resources": [
+    "https://github.com/google-deepmind/gemma",
+    "https://github.com/google/gemma.cpp",
+    "https://huggingface.co/blog/gemma3",
+    "https://huggingface.co/collections/google/gemma-3-release-67c6c6f89c4f76621268bb6d"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/gemma.cpp",
+      "label": "Gemma.cpp"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/gemma-3-release-67c6c6f89c4f76621268bb6d",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://github.com/google-deepmind/gemma",
+      "label": "revamped codebase"
+    },
+    {
+      "url": "https://github.com/google/gemma.cpp",
+      "label": "Gemma.cpp"
+    },
+    {
+      "url": "https://huggingface.co/blog/gemma3",
+      "label": "Hugging Face"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1ba510b6d4bf60bde7bc6dccbdd8b08ab56d09cc98c4243a8801ca49d569c835",
+  "word_count": 1274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-3",
+  "last_checked_at": "2026-11-16T11:09:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemma 3 supports function calling and structured output to help you automate tasks and build agentic experiences.",
+    "productivity": "Gemma 3 offers multiple deployment options, including Vertex AI, Cloud Run, the Google GenAI API, Iocal environments and other platforms"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:59+00:00",
+  "content_updated_at": "2026-11-16T11:09:59+00:00",
+  "path": "articles/google/2025/bd0d7e7c23da9d53f7b1",
+  "classification_input_hash": "a2c641749a9827f2f60022880c2d5352f3eddfb090a45f4e71b46ed14fdbf036"
+}

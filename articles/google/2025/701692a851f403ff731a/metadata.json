@@ -1,0 +1,49 @@
+{
+  "id": "701692a851f403ff731a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-vibe-coding-in-google-ai-studio",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:07+00:00",
+  "title": "Introducing vibe coding in Google AI Studio",
+  "published_at": "2025-10-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-vibe-coding-in-google-ai-studio",
+  "description": "Introducing vibe coding in Google AI Studio",
+  "author": {
+    "@type": "Person",
+    "name": "Ammaar Reshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3b7233603af11f2cee0305d3e1193181fb0cb8c3b56f42c1d1f1b84500f5004a",
+  "word_count": 637,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-vibe-coding-in-google-ai-studio",
+  "last_checked_at": "2026-11-16T11:08:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "AI Studio understands the capabilities you need and automatically wires up the right models and APIs for you.",
+    "productivity": "Instead of painstakingly describing a change or digging through code, you can now simply highlight a part of your app and tell Gemini what to modify."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:15+00:00",
+  "content_updated_at": "2026-11-16T11:08:15+00:00",
+  "path": "articles/google/2025/701692a851f403ff731a",
+  "classification_input_hash": "cfd2ddc8552646915fd963c932f1f85655f59452be829ccfc3ed66a696218400"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "7c0bc25f093a1ffbe5f9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/computing-takes-quantum-leap-forward",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:20+00:00",
+  "title": "Computing takes a quantum leap forward",
+  "published_at": "2019-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/computing-takes-quantum-leap-forward",
+  "description": "We’re marking a major milestone in quantum computing research that opens up new possibilities for this technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Hartmut Neven"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "35bc05f56e5565efcf400b4a34dc54a707f7fc77ee15e064701437721fdd8111",
+  "word_count": 238,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/computing-takes-quantum-leap-forward",
+  "last_checked_at": "2026-11-16T11:05:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:27+00:00",
+  "content_updated_at": "2026-11-16T11:05:27+00:00",
+  "path": "articles/google/2019/7c0bc25f093a1ffbe5f9",
+  "classification_input_hash": "fb631fcc919507361e9cdcbdf680e3dd627cbfc5aa6e9effe59627b7432c5240"
+}

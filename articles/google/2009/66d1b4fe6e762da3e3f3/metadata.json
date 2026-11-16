@@ -1,0 +1,47 @@
+{
+  "id": "66d1b4fe6e762da3e3f3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/08/email-as-attachment-and-updates-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Email as attachment and updates to image export and functions in Google Docs",
+  "published_at": "2009-08-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6899465151346849879",
+  "aliases": [],
+  "feed_published_at": "2009-08-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/08/email-as-attachment-and-updates-to.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-08-14",
+  "content_hash": "dc6d61ad55767e8c6a63ed28c8cd00d37b9716bc1b6d6338eb52d9f57655e3a3",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/08/email-as-attachment-and-updates-to.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The ability to email a spreadsheet as an attachment"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/66d1b4fe6e762da3e3f3",
+  "classification_input_hash": "7c184bf2e193bf8b7ab6090cc0a4542e844c6f4c076f1e36deb15a09db1974e3"
+}

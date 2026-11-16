@@ -1,0 +1,47 @@
+{
+  "id": "6627b90e6449efa141f0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/11/spaces-in-google-chat-can-now-be-deleted.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Spaces in Google Chat can now be deleted",
+  "published_at": "2021-11-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5909519913942674274",
+  "aliases": [],
+  "feed_published_at": "2021-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/11/spaces-in-google-chat-can-now-be-deleted.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-11-16",
+  "content_hash": "9b10977a2e94fae052bacc26abde38e70296a4ca3d9cedfee5860404a5f27f5f",
+  "word_count": 324,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/11/spaces-in-google-chat-can-now-be-deleted.html",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Through deletion, you can more easily navigate to and stay on top of your most relevant spaces and eliminate clutter in Google Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2021/6627b90e6449efa141f0",
+  "classification_input_hash": "866322e5bffd2dfae41a88228f793746101be8c7da3eded8260edcfd9f1fb002"
+}

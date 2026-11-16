@@ -1,0 +1,74 @@
+{
+  "id": "b7eead5eb84ec120fdf9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-hippocampus-as-a-predictive-map",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:01+00:00",
+  "title": "The hippocampus as a predictive map",
+  "published_at": "2017-10-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/the-hippocampus-as-a-predictive-map",
+  "description": "Think about how you choose a route to work, where to move house, or even which move to make in a game like Go. All of these scenarios require you to estimate the likely future reward of your decision…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Kimberly Stachenfeld"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    },
+    {
+      "@type": "Person",
+      "name": "Samuel Gershman"
+    }
+  ],
+  "resources": [
+    "http://gershmanlab.webfactional.com/pubs/KoolCushmanGershman_CompCoop.pdf",
+    "https://arxiv.org/abs/1606.02396",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1606.02396",
+      "label": "neural network architecture"
+    },
+    {
+      "url": "http://gershmanlab.webfactional.com/pubs/KoolCushmanGershman_CompCoop.pdf",
+      "label": "a more realistic view"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f15754655fdd2545952603ea45652aaf5f36cba89534e63695806a2ba9034ce0",
+  "word_count": 860,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-hippocampus-as-a-predictive-map",
+  "last_checked_at": "2026-11-16T11:04:08+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we propose that the area of the brain known as the hippocampus offers a unique solution to this problem by compactly summarising future events using what we call a “predictive map.”"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:08+00:00",
+  "content_updated_at": "2026-11-16T11:04:08+00:00",
+  "path": "articles/google/2017/b7eead5eb84ec120fdf9",
+  "classification_input_hash": "6d406f8130026ee75371a9db1ce3253d3b315d8b85b570b979292d7893507135"
+}

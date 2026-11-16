@@ -1,0 +1,58 @@
+{
+  "id": "692373acafb2d2f8db1a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-developer-use-cases-feb-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:22+00:00",
+  "title": "Here’s how developers have been using Gemini 2.0.",
+  "published_at": "2025-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-05",
+  "canonical_url": "https://blog.google/feed/gemini-developer-use-cases-feb-2025",
+  "description": "Since December&#x27;s launch of Gemini 2.0 Flash Experimental, our developer community has been exploring its capabilities, and the results are impressive. Companies lik…",
+  "author": null,
+  "resources": [
+    "https://github.com/aliceheiman/animime",
+    "https://github.com/heyjustinai/news-fact-checker/tree/main"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/aliceheiman/animime",
+      "label": "“ANIMIME” multimodal animator"
+    },
+    {
+      "url": "https://github.com/heyjustinai/news-fact-checker/tree/main",
+      "label": "“GroundTruth” real-time fact checker"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "27c1005e57cb7a4e9bcd2d5ca75965a662fdf39482fc6e77fd9cdf87af83c510",
+  "word_count": 270,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/feed/gemini-developer-use-cases-feb-2025",
+  "last_checked_at": "2026-11-16T11:35:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Since December's launch of Gemini 2.0 Flash Experimental, our developer community has been exploring its capabilities",
+    "productivity": "Uses Gemini’s streaming capabilities to dynamically update your resume, LinkedIn and GitHub profiles."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:32+00:00",
+  "content_updated_at": "2026-11-16T11:35:32+00:00",
+  "path": "articles/google/2025/692373acafb2d2f8db1a",
+  "classification_input_hash": "f17a2304573d2bf7cda27a90e7453d74d2434c9a5de6845a867eb2039295a98c"
+}

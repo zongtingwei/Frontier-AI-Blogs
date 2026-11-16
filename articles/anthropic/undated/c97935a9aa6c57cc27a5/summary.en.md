@@ -9,10 +9,10 @@ model: authorized logged-in Codex CLI
 source_anchor: the red-teamers were unable to reidentify any users or find any violation
   of our threat model
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T15:58:10+00:00'
-  input_hash: 96df3b0778506ed800af651d1fe8c01c5777a173251289221e02afb902be8074
+  checked_at: '2026-11-16T15:56:46+00:00'
+  input_hash: 92533e6a86d02376f70c4925541df2a100686a874aabc8954a320efc70e16c5d
 ---
 
 # Appendix on Anthropic Insights Research Partnerships: Procedures, Privacy Audits, and the Threat Model

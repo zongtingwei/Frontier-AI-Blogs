@@ -1,0 +1,47 @@
+{
+  "id": "b260d9e21c9ad10d7993",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/12/bitbucket-app-for-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Introducing the Bitbucket app for Google Chat",
+  "published_at": "2023-12-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4058169754308062204",
+  "aliases": [],
+  "feed_published_at": "2023-12-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/12/bitbucket-app-for-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-12-12",
+  "content_hash": "767d178f8599cf08726ed63c461123a0c984b3f3d80d7b6c9ad39302e75c0b41",
+  "word_count": 237,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/12/bitbucket-app-for-google-chat.html",
+  "last_checked_at": "2026-11-16T11:10:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Bitbucket app for Google Chat will allow you to receive messages when events occur in your Bitbucket repositories, as well as perform quick actions, such as viewing and approving pull requests."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:24+00:00",
+  "content_updated_at": "2026-11-16T11:10:24+00:00",
+  "path": "articles/google/2023/b260d9e21c9ad10d7993",
+  "classification_input_hash": "0860b17b5d41396393dc010d7a322e636c5558953b33094c86c6731c7333e050"
+}

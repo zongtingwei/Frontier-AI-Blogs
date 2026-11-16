@@ -1,0 +1,47 @@
+{
+  "id": "6215c4251b679b10b01b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-slack-deepen-partnership-help-teams-work-better-together",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-12-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:26+00:00",
+  "title": "Google and Slack deepen partnership to help teams work better together",
+  "published_at": "2016-12-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-12-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-slack-deepen-partnership-help-teams-work-better-together",
+  "description": "Google and Slack increase joint product and engineering efforts to strengthen the link between the content in Google Drive and the communication in Slack.",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "45e67f535c1b07edad4346a5d1a609645de5558605cfe6b5cae3a101c4bc3600",
+  "word_count": 606,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-slack-deepen-partnership-help-teams-work-better-together",
+  "last_checked_at": "2026-11-16T11:21:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When a file from Google Drive is shared in a Slack channel, the system will automatically confirm that everyone in the channel has access to that file."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:36+00:00",
+  "content_updated_at": "2026-11-16T11:21:36+00:00",
+  "path": "articles/google/2016/6215c4251b679b10b01b",
+  "classification_input_hash": "c213dc0f1a88f0281949abdb08b609a7159ebc11aa51f8dabb201badbd370c7a"
+}

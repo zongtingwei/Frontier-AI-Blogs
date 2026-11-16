@@ -1,0 +1,47 @@
+{
+  "id": "32da742de9176259c194",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/resources-mental-health-support-during-covid-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-05-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:55+00:00",
+  "title": "Resources for mental health support during COVID-19",
+  "published_at": "2020-05-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-05-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/resources-mental-health-support-during-covid-19",
+  "description": "To help address the emerging mental health crisis due to COVID-19, we’re sharing resources that promote mental wellbeing.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. David Feinberg"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1b936aa1ed72e79cc95fe438ac5c7dc808f78bb0f6b5a10e848700a9ea4c073a",
+  "word_count": 677,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/resources-mental-health-support-during-covid-19",
+  "last_checked_at": "2026-11-16T11:12:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Based on a person’s answers, these self-assessment tools provide information on risk, along with links to more resources."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:03+00:00",
+  "content_updated_at": "2026-11-16T11:12:03+00:00",
+  "path": "articles/google/2020/32da742de9176259c194",
+  "classification_input_hash": "b3b8c57dc72575fe6e01231bfb104153951c724eb946901b7b83612459f102ed"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "cf231dd93240e4ecbe98",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Blazing the trails before beating the path: Sample-efficient Monte-Carlo planning",
+  "description": null,
+  "url": "https://papers.nips.cc/paper/6253-blazing-the-trails-before-beating-the-path-sample-efficient-monte-carlo-planning.pdf",
+  "canonical_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/7b4773c039d539af17c883eb9283dd14-Paper.pdf",
+  "final_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/7b4773c039d539af17c883eb9283dd14-Paper.pdf",
+  "aliases": [
+    "https://papers.nips.cc/paper/6253-blazing-the-trails-before-beating-the-path-sample-efficient-monte-carlo-planning.pdf",
+    "https://proceedings.neurips.cc/paper_files/paper/2016/file/7b4773c039d539af17c883eb9283dd14-Paper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/cf231dd93240e4ecbe98",
+  "content_hash": "091a4af8ecd0316682f8e8cf7e77b2e08059dbf8ecfb69c635aa1dd20697056d",
+  "file_hash": "45c1bd6ffe27075f91b387d8c9b3b39da96da6cc40af49d3386481206ab3221e",
+  "file_path": "files/45c1bd6ffe27075f91b387d8c9b3b39da96da6cc40af49d3386481206ab3221e.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "45c1bd6ffe27075f91b387d8c9b3b39da96da6cc40af49d3386481206ab3221e",
+      "content_hash": "091a4af8ecd0316682f8e8cf7e77b2e08059dbf8ecfb69c635aa1dd20697056d",
+      "path": "files/45c1bd6ffe27075f91b387d8c9b3b39da96da6cc40af49d3386481206ab3221e.pdf",
+      "archived_at": "2026-11-16T15:24:40+00:00"
+    }
+  ],
+  "word_count": 6081,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:40+00:00",
+  "last_checked_at": "2026-11-16T15:24:40+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-1"
+  ],
+  "content_updated_at": "2026-11-16T15:24:40+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:40+00:00"
+}

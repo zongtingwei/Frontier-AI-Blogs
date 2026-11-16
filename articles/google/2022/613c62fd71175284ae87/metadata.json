@@ -1,0 +1,68 @@
+{
+  "id": "613c62fd71175284ae87",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/accelerating-fusion-science-through-learned-plasma-control",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:05+00:00",
+  "title": "Accelerating fusion science through learned plasma control",
+  "published_at": "2022-02-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/accelerating-fusion-science-through-learned-plasma-control",
+  "description": "Successfully controlling the nuclear fusion plasma in a tokamak with deep reinforcement learning",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/2406.06718",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/torax"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/torax",
+      "label": "TORAX plasma simulator code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.06718",
+      "label": "TORAX"
+    },
+    {
+      "url": "https://github.com/google-deepmind/torax",
+      "label": "open source"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.06718",
+      "label": "TORAX: A Fast and Differentiable Tokamak Transport Simulator in JAX"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d8cb68ca33437990071586521865b3fd6e1ce24d03568675f93f81e2a75d4a52",
+  "word_count": 1386,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/accelerating-fusion-science-through-learned-plasma-control",
+  "last_checked_at": "2026-11-16T11:03:09+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:09+00:00",
+  "content_updated_at": "2026-11-16T11:03:09+00:00",
+  "path": "articles/google/2022/613c62fd71175284ae87",
+  "classification_input_hash": "decd9e5d1a8661887da23bd5107d80d44d4d8ada67c6ca0e854f93ca29466ad8"
+}

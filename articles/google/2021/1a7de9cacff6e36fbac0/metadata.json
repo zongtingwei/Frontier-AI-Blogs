@@ -1,0 +1,47 @@
+{
+  "id": "1a7de9cacff6e36fbac0",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2021_06_google-workspace-for-everyone",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:52+00:00",
+  "title": "適合所有人使用的 Google Workspace",
+  "published_at": "2021-06-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2021_06_google-workspace-for-everyone",
+  "description": "Google Workspace 宣布全面開放，讓所有人能享有 Gmail、Google Meet 等多項整合服務，無論是個人、團隊或企業，都能透過 Google Workspace 提升工作效率、促進協同合作。",
+  "author": {
+    "@type": "Person",
+    "name": "謝良承"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "c9f8be2f84e1c7b9260cdce72aedb83f578d03e2b9a61f7564c0b5d1d539b3be",
+  "word_count": 1589,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2021_06_google-workspace-for-everyone",
+  "last_checked_at": "2026-11-16T11:20:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "使用者無論身在何處、使用何種裝置，都能以安全的方式互動交流、創作內容和協同合作"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:03+00:00",
+  "content_updated_at": "2026-11-16T11:20:03+00:00",
+  "path": "articles/google/2021/1a7de9cacff6e36fbac0",
+  "classification_input_hash": "ee14e4bfa91b37dcd0565500680884f31f2950ea1c4f9115f5ff44a21035a0bc"
+}

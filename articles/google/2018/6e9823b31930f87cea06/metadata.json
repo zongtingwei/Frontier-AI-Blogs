@@ -1,0 +1,47 @@
+{
+  "id": "6e9823b31930f87cea06",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/09/g-suite-security-investigation-tool-GA.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Investigation tool in G Suite security center now generally available",
+  "published_at": "2018-09-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5567545488007977941",
+  "aliases": [],
+  "feed_published_at": "2018-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/09/g-suite-security-investigation-tool-GA.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-09-18",
+  "content_hash": "4310f751cdbf0c3779e73aaf3758b99bb395fab386278f6e07f8f7e9aa1e3d64",
+  "word_count": 333,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/09/g-suite-security-investigation-tool-GA.html",
+  "last_checked_at": "2026-11-16T11:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help G Suite admins and security analysts identify, triage, and remediate security threats within their organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:33+00:00",
+  "content_updated_at": "2026-11-16T11:12:33+00:00",
+  "path": "articles/google/2018/6e9823b31930f87cea06",
+  "classification_input_hash": "f69eb796b010af7e6da492a89a60da5111a75503b826a81edd4c5acaad81e4be"
+}

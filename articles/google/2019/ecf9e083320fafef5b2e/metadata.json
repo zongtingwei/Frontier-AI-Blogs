@@ -1,0 +1,47 @@
+{
+  "id": "ecf9e083320fafef5b2e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/08/professional-collaboration-engineer.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Professional Collaboration Engineer certification for G Suite admins",
+  "published_at": "2019-08-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7297681986013977162",
+  "aliases": [],
+  "feed_published_at": "2019-08-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:09+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/08/professional-collaboration-engineer.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-08-22",
+  "content_hash": "9e426b37b5b5862df953e6193eb37c6b1c95e42e0c9f9c76c821f830384b84a6",
+  "word_count": 57,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/08/professional-collaboration-engineer.html",
+  "last_checked_at": "2026-11-16T11:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "assesses an individual’s ability to deploy, configure, support, manage, and monitor G Suite administrative operations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:09+00:00",
+  "content_updated_at": "2026-11-16T11:12:09+00:00",
+  "path": "articles/google/2019/ecf9e083320fafef5b2e",
+  "classification_input_hash": "288214f4e7c99908b726ff4cee94ae8434e7bc227f2b067f90f33c02ccdc14eb"
+}

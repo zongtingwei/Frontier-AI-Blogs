@@ -1,0 +1,62 @@
+{
+  "id": "1810d577bc21502a4c36",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/10-years-of-alphago",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:40+00:00",
+  "title": "From games to biology and beyond: 10 years of AlphaGo’s impact",
+  "published_at": "2026-03-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/10-years-of-alphago",
+  "description": "Ten years since AlphaGo, we explore how its search and learning methods are catalyzing scientific discovery and paving a path to AGI.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0ce3d2b2ea2d7d23801524b5a9743372fba64a545c0f2d3d3b54821a5e14b548",
+  "word_count": 1333,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/10-years-of-alphago",
+  "last_checked_at": "2026-11-16T11:03:47+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "learned to prove formal mathematical statements using a combination of language models and AlphaZero’s reinforcement learning and search algorithms.",
+    "life-sciences": "We started by attempting to solve the protein folding problem, a 50-year grand challenge of predicting the 3D structure of proteins - information that is crucial for understanding diseases and developing new drugs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:47+00:00",
+  "content_updated_at": "2026-11-16T11:03:47+00:00",
+  "path": "articles/google/2026/1810d577bc21502a4c36",
+  "classification_input_hash": "68ea55fd4efebb272fdd8800db6b3fda64a9bbfeff44969f574488832013b407"
+}

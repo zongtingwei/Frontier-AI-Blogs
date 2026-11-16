@@ -1,0 +1,54 @@
+{
+  "id": "13b8caa08a57cc173166",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/company-news/outreach-initiatives/google-gemini2025-ai",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:19+00:00",
+  "title": "Google 在台推「點亮 Gemini」系列計畫：2025 助十萬人才 AI 啟航",
+  "published_at": "2025-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-22",
+  "canonical_url": "https://blog.google/intl/zh-tw/company-news/outreach-initiatives/google-gemini2025-ai",
+  "description": "Google 台灣延續培育數位人才的承諾，於 2025 年推出「點亮 Gemini」(Gemini Ignite) 系列計畫，以「扎根 AI 素養」、「深化 AI 職能」、「驅動 AI 創新」三大主軸，為學生、教育工作者、開發者、新聞媒體、公部門及企業夥伴等不同社群，提供 AI 教育資源與技能培訓。計畫內容包含教師 AI 認證、校園 AI 教材、YouTube 線上 AI 素養課程、大專院校學生 Gemini Advanced 免費方案、專業領域 AI 工作坊、開發者實作坊等。自今年初至今，已成功觸及超過 10 萬人，展現 Google 透過合作、教育和負責任創新，協助台灣人才掌握 AI 技能、共創未來的承諾。",
+  "author": {
+    "@type": "Person",
+    "name": "林雅芳"
+  },
+  "resources": [
+    "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf?_gl=1%2Atftv9s%2A_up%2AMQ..%2A_gs%2AMQ..&gclid=Cj0KCQjw4cS-BhDGARIsABg4_J06DswSQL81C5GHsElEYBNX3_oUSG5okGrvj1K4YBj0T7iKUETeH1oaAko2EALw_wcB&gbraid=0AAAAAoVy5F4S-LIUjaMKgX_jJg1PMitbD&fbclid=IwY2xjawNcK4VleHRuA2FlbQIxMQBicmlkETE2OW5Hemllb0Iyek41YnNRAR7FbY5r5VERsaZ7t5Z-hOi9j98z_uUEb8dO5dErqUrhlTV40x8I-Fj4ZgLMYA_aem_v_W0_gNBb0l0PgxO1mglAQ"
+  ],
+  "resource_links": [
+    {
+      "url": "https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf?_gl=1%2Atftv9s%2A_up%2AMQ..%2A_gs%2AMQ..&gclid=Cj0KCQjw4cS-BhDGARIsABg4_J06DswSQL81C5GHsElEYBNX3_oUSG5okGrvj1K4YBj0T7iKUETeH1oaAko2EALw_wcB&gbraid=0AAAAAoVy5F4S-LIUjaMKgX_jJg1PMitbD&fbclid=IwY2xjawNcK4VleHRuA2FlbQIxMQBicmlkETE2OW5Hemllb0Iyek41YnNRAR7FbY5r5VERsaZ7t5Z-hOi9j98z_uUEb8dO5dErqUrhlTV40x8I-Fj4ZgLMYA_aem_v_W0_gNBb0l0PgxO1mglAQ",
+      "label": "2025 年未來工作報告"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "76e7e64222c569ca34b03cdc5d1353dcce809ac35a4b5d92d73ec2bc4b580257",
+  "word_count": 1489,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/company-news/outreach-initiatives/google-gemini2025-ai",
+  "last_checked_at": "2026-11-16T11:19:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "分享如何在工作場景善用 AI 工具提高生產力"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:29+00:00",
+  "content_updated_at": "2026-11-16T11:19:29+00:00",
+  "path": "articles/google/2025/13b8caa08a57cc173166",
+  "classification_input_hash": "ed75815e6ad4d14d5b2365d879287f4998fab7470e0d46afb50d5914105a12f4"
+}

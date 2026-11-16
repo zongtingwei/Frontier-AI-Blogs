@@ -1,0 +1,49 @@
+{
+  "id": "485654c1f98a7cdcb606",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:18+00:00",
+  "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+  "published_at": "2026-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
+  "description": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
+  "author": {
+    "@type": "Person",
+    "name": "Anish Nangia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c99c63e0c416a09eec5a44320fa9e3a11b7bd9a1cd0c384a7de63cef7ae35c48",
+  "word_count": 1096,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
+  "last_checked_at": "2026-11-16T11:02:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Omni 1.2 Flash introduces native 15-second video creation, multi-turn conversational editing capabilities, and enhanced reference following.",
+    "productivity": "Multi-turn conversational editing works across full 15-second clips, making it easy to produce ad variants for different audiences and placements without re-briefing or re-generating."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:25+00:00",
+  "content_updated_at": "2026-11-16T11:02:25+00:00",
+  "path": "articles/google/2026/485654c1f98a7cdcb606",
+  "classification_input_hash": "37447e4334506500e309b4ec5bc4739b75d1b1d21ec4dab08ac5d66ffd5c52ab"
+}

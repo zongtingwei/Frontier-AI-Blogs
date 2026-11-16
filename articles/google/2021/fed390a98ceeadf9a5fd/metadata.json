@@ -1,0 +1,47 @@
+{
+  "id": "fed390a98ceeadf9a5fd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/lamda",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:39+00:00",
+  "title": "LaMDA: our breakthrough conversation technology",
+  "published_at": "2021-05-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/lamda",
+  "description": "LaMDA adds pieces to one of the most tantalizing sections of the language puzzle: conversation.",
+  "author": {
+    "@type": "Person",
+    "name": "Eli Collins"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d1b55309bfc9c94faa59ad3cdc85491b4f580ed738f63ec744785d843dded73d",
+  "word_count": 958,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/lamda",
+  "last_checked_at": "2026-11-16T11:06:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Since then, we’ve also found that, once trained, LaMDA can be fine-tuned to significantly improve the sensibleness and specificity of its responses."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:46+00:00",
+  "content_updated_at": "2026-11-16T11:06:46+00:00",
+  "path": "articles/google/2021/fed390a98ceeadf9a5fd",
+  "classification_input_hash": "11638a892e7f7d4a643910966645639b51763a7b8b330b2ed6b454e096d70f17"
+}

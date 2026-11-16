@@ -1,0 +1,51 @@
+{
+  "id": "567300970616f86224d2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work-ai-agents",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:26+00:00",
+  "title": "Customers are putting Gemini to work",
+  "published_at": "2024-09-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work-ai-agents",
+  "description": "Google Cloud customers are using generative AI across industries, from customer service to employee productivity and data analysis.",
+  "author": {
+    "@type": "Person",
+    "name": "Thomas Kurian"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dded5f0b275b0a71d71a5fda085d70c60017333a4d1d7592cba959551db51dfc",
+  "word_count": 3147,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work-ai-agents",
+  "last_checked_at": "2026-11-16T11:18:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "They can create sophisticated gen AI agents and experiences faster with our single, integrated development platform, Vertex AI.",
+    "productivity": "The employee agents we deliver through Gemini for Google Workspace, our leading collaboration and productivity tools, are helping customers get more done",
+    "life-sciences": "Intelligencia AI, a healthcare technology company, uses Cloud SQL for Postgres for the data infrastructure that powers its AI-driven drug development predictions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:37+00:00",
+  "content_updated_at": "2026-11-16T11:18:37+00:00",
+  "path": "articles/google/2024/567300970616f86224d2",
+  "classification_input_hash": "07493a818e29ec9e3346e56689abb500001f1a1b3c0c7237e0d4866782470913"
+}

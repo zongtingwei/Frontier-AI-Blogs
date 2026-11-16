@@ -1,0 +1,65 @@
+{
+  "id": "bbacc05c7b3cdae3123a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/identifying-ai-generated-images-with-synthid",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:59+00:00",
+  "title": "Identifying AI-generated images with SynthID",
+  "published_at": "2023-08-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/identifying-ai-generated-images-with-synthid",
+  "description": "Today, in partnership with Google Cloud, we’re beta launching SynthID, a new tool for watermarking and identifying AI-generated images. It’s being released to a limited number of Vertex AI customers …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Sven Gowal"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://www.whitehouse.gov/wp-content/uploads/2023/07/Ensuring-Safe-Secure-and-Trustworthy-AI.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2023/07/Ensuring-Safe-Secure-and-Trustworthy-AI.pdf",
+      "label": "we’re committed to developing safe, secure, and trustworthy approaches"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "96691dbd2360c56933f020ae16dd3277608d91f20feaca37b09f917b927cf5cf",
+  "word_count": 1160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/identifying-ai-generated-images-with-synthid",
+  "last_checked_at": "2026-11-16T11:04:07+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SynthID uses two deep learning models — for watermarking and identifying — that have been trained together on a diverse set of images."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:07+00:00",
+  "content_updated_at": "2026-11-16T11:04:07+00:00",
+  "path": "articles/google/2023/bbacc05c7b3cdae3123a",
+  "classification_input_hash": "4bc9e897aca90b939790b3c4104403b5d9bfb1a9d612a7cb9eebeecadf9c76fe"
+}

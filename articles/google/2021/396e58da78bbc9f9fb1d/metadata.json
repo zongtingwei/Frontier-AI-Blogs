@@ -1,0 +1,47 @@
+{
+  "id": "396e58da78bbc9f9fb1d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/custom-colors-for-folders-and-shortcuts-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Customize the color of your folders and shortcuts to folders in Google Drive",
+  "published_at": "2021-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8161081963886304797",
+  "aliases": [],
+  "feed_published_at": "2021-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/custom-colors-for-folders-and-shortcuts-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-03",
+  "content_hash": "92520d8e6e98051dd316fc8b75425ac91de8e65324340ff2cb1e75acbc3fe90d",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/custom-colors-for-folders-and-shortcuts-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Assigning colors to specific folders can help you visually organize your Google Drive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/396e58da78bbc9f9fb1d",
+  "classification_input_hash": "ba20d030ba5c4a4bad91ed64d6d13b7542521a0f4527070ecaa30e47d937a33f"
+}

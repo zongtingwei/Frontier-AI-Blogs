@@ -1,0 +1,47 @@
+{
+  "id": "def3704b6063f844dfce",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/09/custom-themes-in-google-forms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Custom themes in Google Forms",
+  "published_at": "2014-09-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-992077576287568094",
+  "aliases": [],
+  "feed_published_at": "2014-09-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/09/custom-themes-in-google-forms.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-09-02",
+  "content_hash": "927a42f6ce81942f86cf8c65937d60fadc7c195aa70f974f828fb428109a39b4",
+  "word_count": 175,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/09/custom-themes-in-google-forms.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "people working with Google Forms will now be able to apply custom themes to their forms"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/def3704b6063f844dfce",
+  "classification_input_hash": "ce88ac268db1f6b90a071795f0ad8c2c9e0ce689bf9a910299b52f0506b82ad5"
+}

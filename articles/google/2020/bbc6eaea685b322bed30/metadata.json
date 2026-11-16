@@ -1,0 +1,47 @@
+{
+  "id": "bbc6eaea685b322bed30",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-developer-groups",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-06-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:49+00:00",
+  "title": "Finding community and a career in a new country",
+  "published_at": "2020-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-06-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-developer-groups",
+  "description": "Meet Henna Singh and learn how she moved from India to Ireland, and how Google Developer Groups helped her find a new community and career.",
+  "author": {
+    "@type": "Person",
+    "name": "Jennifer Kohl"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "48b30ee0ce2af42e157bbe2c060ccdbb7602125982e3854c516f0bcf72586005",
+  "word_count": 546,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-developer-groups",
+  "last_checked_at": "2026-11-16T11:11:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Seeking both personal and professional development in Dublin, Henna started searching for opportunities that allowed her to learn code with others in a classroom setting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:56+00:00",
+  "content_updated_at": "2026-11-16T11:11:56+00:00",
+  "path": "articles/google/2020/bbc6eaea685b322bed30",
+  "classification_input_hash": "549711e3ad2f9498b791fc0962f2548fc99deec911732632427a3431d3686bfe"
+}

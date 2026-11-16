@@ -1,0 +1,49 @@
+{
+  "id": "91737b886a6d2f490fa7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/google-tv/new-gemini-features-march-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:40+00:00",
+  "title": "3 new Gemini features are coming to Google TV",
+  "published_at": "2026-03-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-27",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/google-tv/new-gemini-features-march-2026",
+  "description": "New Gemini features for Google TV include richer visual answers, deep dives, and sports briefs, making it easier to explore the topics you love.",
+  "author": {
+    "@type": "Person",
+    "name": "Hanwook Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6c186e6abbea8ecb220b8b8f46618749505913fec0abc0424e6a28a23a427a7f",
+  "word_count": 541,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/google-tv/new-gemini-features-march-2026",
+  "last_checked_at": "2026-11-16T11:34:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "These updates deliver richer visual answers, helpful deep dives, and timely sports updates, so you can explore the topics you love, without all the searching.",
+    "productivity": "get deep dives — narrated visual breakdowns on educational topics such as health & wellness, economics, technology"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:49+00:00",
+  "content_updated_at": "2026-11-16T11:34:49+00:00",
+  "path": "articles/google/2026/91737b886a6d2f490fa7",
+  "classification_input_hash": "a684d335df26c1d1bb9d16e4ca91b4d26d60d13830903318c72187e150b235c2"
+}

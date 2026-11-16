@@ -1,0 +1,43 @@
+{
+  "id": "831be1734b89356d53c9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-what-it-takes-for",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:11+00:00",
+  "title": "Transparency Report: What it takes for governments to access personal information",
+  "published_at": "2013-01-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-what-it-takes-for",
+  "description": "Today we’re releasing new data for the Transparency Report, showing that the steady increase in government requests for our users’ data.",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Salgado"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b789828e4c0803a7e0ce16573ae5321243127ac94c6d86e1e1fbb63b51c056e6",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-what-it-takes-for",
+  "last_checked_at": "2026-11-16T11:13:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:18+00:00",
+  "content_updated_at": "2026-11-16T11:13:18+00:00",
+  "path": "articles/google/2013/831be1734b89356d53c9",
+  "classification_input_hash": "3a2eb5f0c15e419a0fcb7a3bd1b306ac1a25f6d5f4c7a71a28d2b8a57f342dc0"
+}

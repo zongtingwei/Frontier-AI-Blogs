@@ -1,0 +1,54 @@
+{
+  "id": "df76771cd4552e53b7d3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-identity-manage-users-devices-and-apps-one-location",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-03-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:51+00:00",
+  "title": "Cloud Identity: Manage users, devices and apps in one location",
+  "published_at": "2018-03-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-03-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-identity-manage-users-devices-and-apps-one-location",
+  "description": "Whether we’re collaborating with teammates in different parts of the world, troubleshooting client issues on location, or checking email on the way to the airport, cloud apps and mobile devices have fundamentally changed the way we work. But they’ve also changed the way businesses need to approach security.Today, the average user works on three or more devices, and needs quick access to the business apps they rely on so they can work wherever, and whenever, they need to. At the same time, IT administrators are challenged to stay on top of an ever-evolving ecosystem of users, apps and devices.At Google we’ve faced these challenges firsthand, and have applied what we learned from our experience managing billions of consumer and enterprise identities to bring you Cloud Identity. With Cloud Identity, employees get simple, secure access to their business-critical apps and devices, while administrators get the tools they need to manage it all in one unified location.",
+  "author": {
+    "@type": "Person",
+    "name": "Vidya Nagarajan"
+  },
+  "resources": [
+    "https://www.citrix.com/content/dam/citrix/en_us/documents/products-solutions/citrix-mobile-analytics-report-february-2015.pdf?accessmode=direct"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.citrix.com/content/dam/citrix/en_us/documents/products-solutions/citrix-mobile-analytics-report-february-2015.pdf?accessmode=direct",
+      "label": "works on three or more devices"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "98cffeb025e6585e7d97ca182bcb28e74eb4f767b5d64eb51f15e5a8cce923ca",
+  "word_count": 872,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-identity-manage-users-devices-and-apps-one-location",
+  "last_checked_at": "2026-11-16T11:21:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "employees get simple, secure access to their business-critical apps and devices, while administrators get the tools they need to manage it all in one unified location"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:02+00:00",
+  "content_updated_at": "2026-11-16T11:21:02+00:00",
+  "path": "articles/google/2018/df76771cd4552e53b7d3",
+  "classification_input_hash": "07322b4610b4af8a6a2941e81b31fb88887303a2d8fcffa60b9ad0b5bdf783f5"
+}

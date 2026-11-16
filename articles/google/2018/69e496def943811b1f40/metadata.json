@@ -1,0 +1,47 @@
+{
+  "id": "69e496def943811b1f40",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/01/what-new-in-google-data-studio.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "What&#39;s New in Google Data Studio?",
+  "published_at": "2018-01-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6012411809250008673",
+  "aliases": [],
+  "feed_published_at": "2018-01-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/01/what-new-in-google-data-studio.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-01-10",
+  "content_hash": "828fe6348d51c3ad4086dc96ec4a29f2d520fd3948bc770e4e31be00a67fb998",
+  "word_count": 511,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/01/what-new-in-google-data-studio.html",
+  "last_checked_at": "2026-11-16T11:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Pivot tables also help you analyze relationships between data points that might otherwise be hard to spot."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:50+00:00",
+  "content_updated_at": "2026-11-16T11:12:50+00:00",
+  "path": "articles/google/2018/69e496def943811b1f40",
+  "classification_input_hash": "f687b13c065e34df9f953e88701e24dba00d39e91cd0be3dbb9a45c3779f1517"
+}

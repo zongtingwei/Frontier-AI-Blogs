@@ -6,6 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:25+00:00",
   "url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/frontier-research",
     "https://seed.bytedance.com/en/research"
   ],
@@ -57,5 +59,10 @@
   "content_updated_at": "2026-11-16T07:13:41+00:00",
   "path": "articles/bytedance/2026/b5a78c513b9beb66239a",
   "classification_input_hash": "1e77eff3634c4ed32637b63418a10cda6601f6090693b526e0aa769482191887",
-  "feed_published_at": "2026-07-07"
+  "feed_published_at": "2026-07-07",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/edgebench-衡量真实世界环境学习-发现新-scaling-law"
+  ],
+  "source_identity": "seed:1783331213945",
+  "source_language": "en"
 }

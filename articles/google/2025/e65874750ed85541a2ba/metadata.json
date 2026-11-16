@@ -1,0 +1,47 @@
+{
+  "id": "e65874750ed85541a2ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-classroom-northern-ireland",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:48+00:00",
+  "title": "How AI is giving Northern Ireland teachers time back",
+  "published_at": "2025-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-classroom-northern-ireland",
+  "description": "A six-month long pilot program with the Northern Ireland Education Authority’s C2k initiative found that integrating Gemini and other generative AI tools saved participating teachers an average of 10 hours per week.",
+  "author": {
+    "@type": "Person",
+    "name": "Lila Ibrahim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e0903b0bac52796113cd2f6474a94763e79529994d6640de56bc58def43840e9",
+  "word_count": 869,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-classroom-northern-ireland",
+  "last_checked_at": "2026-11-16T11:18:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Each participating teacher reported saving an average of 10 hours per week with the help of Gemini"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:58+00:00",
+  "content_updated_at": "2026-11-16T11:18:58+00:00",
+  "path": "articles/google/2025/e65874750ed85541a2ba",
+  "classification_input_hash": "1848a6a8237541655027d172e3fc5e93221be31cb60d6363b6d6fc0aa529f4c3"
+}

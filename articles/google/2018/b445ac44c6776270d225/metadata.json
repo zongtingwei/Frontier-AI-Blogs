@@ -1,0 +1,43 @@
+{
+  "id": "b445ac44c6776270d225",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/powering-up-connected-game-development-through-our-alliance-with-unity",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-08-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:37+00:00",
+  "title": "Powering up connected game development through our alliance with Unity",
+  "published_at": "2018-06-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-08-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/powering-up-connected-game-development-through-our-alliance-with-unity",
+  "description": "Google Cloud: Powering up connected game development through our alliance with Unity",
+  "author": {
+    "@type": "Person",
+    "name": "Tariq Shaukat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c6e275d017ebf1959974b83675304d0a52a3c5a691f33d3a5050b27b757662d9",
+  "word_count": 443,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/powering-up-connected-game-development-through-our-alliance-with-unity",
+  "last_checked_at": "2026-11-16T11:20:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:49+00:00",
+  "content_updated_at": "2026-11-16T11:20:49+00:00",
+  "path": "articles/google/2018/b445ac44c6776270d225",
+  "classification_input_hash": "1ecb65a039710b7b7ddd97a107f65509dde6756f329ab3514fc058407f9be53f"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "fcb5d1854ecface71dc4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/educators-can-now-assign-public-notebooks.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Educators can now assign public notebooks in Google Classroom",
+  "published_at": "2025-12-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3114076346815867891",
+  "aliases": [],
+  "feed_published_at": "2025-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/educators-can-now-assign-public-notebooks.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-02",
+  "content_hash": "58b9dd3c9bb4c7ae069a79028e5f007abe1de97071f83167eb8f46898669defa",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/educators-can-now-assign-public-notebooks.html",
+  "last_checked_at": "2026-11-16T11:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, teachers can attach public notebooks to assignments, in addition to the notebooks they create or own."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:22+00:00",
+  "content_updated_at": "2026-11-16T11:09:22+00:00",
+  "path": "articles/google/2025/fcb5d1854ecface71dc4",
+  "classification_input_hash": "74ad498bb90da749a10ae744c8a25f0894a4662522fa371905d1e6d85ff8845a"
+}

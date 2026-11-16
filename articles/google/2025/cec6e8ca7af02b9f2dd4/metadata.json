@@ -1,0 +1,47 @@
+{
+  "id": "cec6e8ca7af02b9f2dd4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/control-sharing-of-meeting-recordings-google-meet-learning-tootls-interoberability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Google Meet Learning Tools Interoperability™ update: control when meeting recordings are shared with a new toggle",
+  "published_at": "2025-02-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5521015923930251741",
+  "aliases": [],
+  "feed_published_at": "2025-02-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/control-sharing-of-meeting-recordings-google-meet-learning-tootls-interoberability.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-10",
+  "content_hash": "6d3f3d486c643ab2f4061a35de7a3787e17997e87f974f4bc6846ccdd9aa9788",
+  "word_count": 182,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/control-sharing-of-meeting-recordings-google-meet-learning-tootls-interoberability.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "From Meet LTI, select the “Meet artifacts” tab to toggle the “Share recordings with students” settings"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/cec6e8ca7af02b9f2dd4",
+  "classification_input_hash": "d2a53cb670b1e77c269e1e2a5cd30c34b85950a7bd9f4fbccd6d563b6911bebb"
+}

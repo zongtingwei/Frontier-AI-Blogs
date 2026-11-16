@@ -1,0 +1,47 @@
+{
+  "id": "8f49cdffb64824351265",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/06/view-files-from-docs-list-in-your.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "View files from the Docs list in your mobile browser with the Google Docs Viewer",
+  "published_at": "2010-06-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7213375611707316644",
+  "aliases": [],
+  "feed_published_at": "2010-06-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/06/view-files-from-docs-list-in-your.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-06-29",
+  "content_hash": "ac442fdc5d7ad7a89a238c9261aabf379babd367e21e39545118a722aa18fd0a",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/06/view-files-from-docs-list-in-your.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "view PDFs, .ppt, .doc and .docx files you’ve uploaded to your documents list directly in your mobile browser, without the need to download"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/8f49cdffb64824351265",
+  "classification_input_hash": "a09aa262e1e7f8dda0fe1269f535bdfea74958c8e1a7c92085716ed298550f7e"
+}

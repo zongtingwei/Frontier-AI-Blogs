@@ -1,0 +1,47 @@
+{
+  "id": "6f82e01acbab4bed23fa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/turn-your-ai-prompts-into-one-click-tools-using-skills-in-Chrome.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Turn your AI prompts into one-click tools using skills in Chrome ",
+  "published_at": "2026-05-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1156848289397871000",
+  "aliases": [],
+  "feed_published_at": "2026-05-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:07+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/turn-your-ai-prompts-into-one-click-tools-using-skills-in-Chrome.html",
+  "language": "en",
+  "page_published_at": "2026-05-06",
+  "content_hash": "99fe6ac5db4d47e3f1a98e394daa4faf4f3b77b5b19eaed686ef6ae113c8af7f",
+  "word_count": 321,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/turn-your-ai-prompts-into-one-click-tools-using-skills-in-Chrome.html",
+  "last_checked_at": "2026-11-16T11:05:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature allows you to save your most effective prompts and run them instantly with a single click, no matter where you are on the web."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:07+00:00",
+  "content_updated_at": "2026-11-16T11:05:07+00:00",
+  "path": "articles/google/2026/6f82e01acbab4bed23fa",
+  "classification_input_hash": "2353d4c569803c3f1e1ab3154bd76681a22eb960751205c0cf0ee2b9bf3c8ddf"
+}

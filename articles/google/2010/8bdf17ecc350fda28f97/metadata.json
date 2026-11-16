@@ -1,0 +1,47 @@
+{
+  "id": "8bdf17ecc350fda28f97",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/11/new-service-activity-graphs-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "New service activity graphs in the Google Apps control panel",
+  "published_at": "2010-11-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4246569172075635627",
+  "aliases": [],
+  "feed_published_at": "2010-11-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/11/new-service-activity-graphs-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-11-03",
+  "content_hash": "c4b86e7d9539c4221adabdeaf9b27e302bd2db8c677e1e07edcf30a4966ec937",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/11/new-service-activity-graphs-in-google.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "activity graphs display information about the number of active users in your organization as measured by login activity"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/8bdf17ecc350fda28f97",
+  "classification_input_hash": "6d83c44b1abb7ffea816646abaf6fe6169795845df6dace50afc7018543b013c"
+}

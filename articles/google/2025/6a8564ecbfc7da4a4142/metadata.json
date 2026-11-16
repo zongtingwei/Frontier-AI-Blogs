@@ -1,0 +1,47 @@
+{
+  "id": "6a8564ecbfc7da4a4142",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-prompts-new-years-resolutions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:11+00:00",
+  "title": "10 Gemini prompts to help you keep your New Year's resolutions",
+  "published_at": "2025-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-30",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-prompts-new-years-resolutions",
+  "description": "Turn your New Year's resolutions into a reality. Here are 10 prompts you can use with Gemini to get a head start on your goals.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Darling"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "252522d53a7bf80b4ec313c9dca3d8afd46fee2ed55989536af7b3d8e67a546c",
+  "word_count": 869,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-prompts-new-years-resolutions",
+  "last_checked_at": "2026-11-16T11:09:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Simulate a live, conversational interview with me, focusing on behavioral questions. Second, create a detailed feedback report after I upload my video rehearsal, analyzing my speaking pace, body language and use of filler words."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:18+00:00",
+  "content_updated_at": "2026-11-16T11:09:18+00:00",
+  "path": "articles/google/2025/6a8564ecbfc7da4a4142",
+  "classification_input_hash": "81a1dbc59e2db4b765b8518bb4d9aaf639409fc0a9b65d7b9e4d0c86ef7b6d56"
+}

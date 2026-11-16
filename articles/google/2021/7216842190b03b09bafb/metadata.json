@@ -1,0 +1,47 @@
+{
+  "id": "7216842190b03b09bafb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/easily-make-all-files-types-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Easily make all files types available offline in Google Drive",
+  "published_at": "2021-09-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1384369826899535604",
+  "aliases": [],
+  "feed_published_at": "2021-09-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/easily-make-all-files-types-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-02",
+  "content_hash": "e0a7ebe7904c95955a7d4c70f7b5517eeea399373daa12eebfd603d5e2b3b179",
+  "word_count": 354,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/easily-make-all-files-types-available.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can access all of their important Drive files while offline such as when they’re traveling or when there’s poor internet connectivity."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/7216842190b03b09bafb",
+  "classification_input_hash": "d8c397db4e397bbbc22e6f1fec94fb51b869dd755592a8416b659e0e7bb03703"
+}

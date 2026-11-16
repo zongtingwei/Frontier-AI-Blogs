@@ -1,0 +1,56 @@
+{
+  "id": "a75a0b6498d8b47ade3d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/transforming-the-future-of-music-creation",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:44+00:00",
+  "title": "Transforming the future of music creation",
+  "published_at": "2023-11-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/transforming-the-future-of-music-creation",
+  "description": "Announcing our most advanced music generation model and two new AI experiments, designed to open a new playground for creativity",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5e7b24dcc1ab7dfdb13532699d4d49298e6874d0f7a1f09881b654b7b95c68ab",
+  "word_count": 1327,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/transforming-the-future-of-music-creation",
+  "last_checked_at": "2026-11-16T11:04:51+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Using our Lyria model, Dream Track simultaneously generates the lyrics, backing track, and AI-generated voice in the style of the participating artist selected.",
+    "productivity": "With our music AI tools, users can create new music or instrumental sections from scratch, transform audio from one music style or instrument to another, and create instrumental and vocal accompaniments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:51+00:00",
+  "content_updated_at": "2026-11-16T11:04:51+00:00",
+  "path": "articles/google/2023/a75a0b6498d8b47ade3d",
+  "classification_input_hash": "2796b4ab901216b00cbf33859a4171a5e0919c23b59f6c652978dcb71bcb585a"
+}

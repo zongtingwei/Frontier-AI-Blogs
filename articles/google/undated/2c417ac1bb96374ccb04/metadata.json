@@ -1,0 +1,51 @@
+{
+  "id": "2c417ac1bb96374ccb04",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Open-Ended Learning Leads to Generally Capable Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2107.12808",
+  "canonical_url": "https://arxiv.org/pdf/2107.12808",
+  "final_url": "https://arxiv.org/pdf/2107.12808",
+  "aliases": [
+    "https://arxiv.org/pdf/2107.12808"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/2c417ac1bb96374ccb04",
+  "content_hash": "a88b9a0e3cb7292ad0fa3a90f6d1281a77c005a9a9d871d2145534148e945df0",
+  "file_hash": "26ec9a3be81af360b268f1a9fb3552b8be6716bebbdb3a09dc83eee0d00e7188",
+  "file_path": "files/26ec9a3be81af360b268f1a9fb3552b8be6716bebbdb3a09dc83eee0d00e7188.pdf",
+  "pages": 54,
+  "extraction_quality": {
+    "pages": 54,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "26ec9a3be81af360b268f1a9fb3552b8be6716bebbdb3a09dc83eee0d00e7188",
+      "content_hash": "a88b9a0e3cb7292ad0fa3a90f6d1281a77c005a9a9d871d2145534148e945df0",
+      "path": "files/26ec9a3be81af360b268f1a9fb3552b8be6716bebbdb3a09dc83eee0d00e7188.pdf",
+      "archived_at": "2026-11-16T15:31:46+00:00"
+    }
+  ],
+  "word_count": 38549,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:46+00:00",
+  "last_checked_at": "2026-11-16T15:31:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/generally-capable-agents-emerge-from-open-ended-play"
+  ],
+  "content_updated_at": "2026-11-16T15:31:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:46+00:00"
+}

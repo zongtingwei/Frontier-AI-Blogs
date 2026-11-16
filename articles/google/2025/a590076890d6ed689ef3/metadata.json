@@ -1,0 +1,77 @@
+{
+  "id": "a590076890d6ed689ef3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/bringing-ai-to-the-next-generation-of-fusion-energy",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:15+00:00",
+  "title": "Bringing AI to the next generation of fusion energy",
+  "published_at": "2025-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/bringing-ai-to-the-next-generation-of-fusion-energy",
+  "description": "We’re announcing our research partnership with Commonwealth Fusion Systems (CFS) to bring clean, safe, limitless fusion energy closer to reality with our advanced AI systems. This partnership builds …",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Fusion team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/fusion_surrogates/",
+    "https://github.com/google-deepmind/torax",
+    "https://github.com/plasmapotential/HEAT)"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/fusion_surrogates/",
+      "label": "including our own"
+    },
+    {
+      "url": "https://github.com/plasmapotential/HEAT)",
+      "label": "https://github.com/plasmapotential/HEAT)"
+    },
+    {
+      "url": "https://github.com/google-deepmind/torax",
+      "label": "Download the TORAX code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c5449e00f968704d13a0ec24d7922c8e40d2e15ab448129487f93e7d740f3180",
+  "word_count": 1383,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/bringing-ai-to-the-next-generation-of-fusion-energy",
+  "last_checked_at": "2026-11-16T11:03:22+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This software has become a linchpin in CFS’s daily workflows, helping them understand how the plasma will behave under different conditions, saving precious time and resources."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:22+00:00",
+  "content_updated_at": "2026-11-16T11:03:22+00:00",
+  "path": "articles/google/2025/a590076890d6ed689ef3",
+  "classification_input_hash": "e1a66b100fd265b5aefc80e734f01daa0aea491e9fca7bf81926fe34c5264912"
+}

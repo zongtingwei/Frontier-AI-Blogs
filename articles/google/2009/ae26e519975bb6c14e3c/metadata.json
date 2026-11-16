@@ -1,0 +1,47 @@
+{
+  "id": "ae26e519975bb6c14e3c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/12/offline-gmail-graduates-from-gmail-labs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Offline Gmail graduates from Gmail Labs",
+  "published_at": "2009-12-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6895047815481944575",
+  "aliases": [],
+  "feed_published_at": "2009-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/12/offline-gmail-graduates-from-gmail-labs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-12-08",
+  "content_hash": "3147e1951e9e7d91dd1707d765ffff736f4d28e2cba7a5c2dbe33fcbeddb2527",
+  "word_count": 132,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/12/offline-gmail-graduates-from-gmail-labs.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Offline Gmail is now a regular feature of Gmail and is no longer enabled as part of Gmail Labs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/ae26e519975bb6c14e3c",
+  "classification_input_hash": "d0c203002be3cb22309d2f4e07a77284612c1ae57cdd16487b14b0661adf6919"
+}

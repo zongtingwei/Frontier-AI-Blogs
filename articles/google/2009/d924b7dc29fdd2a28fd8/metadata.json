@@ -1,0 +1,47 @@
+{
+  "id": "d924b7dc29fdd2a28fd8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/06/solve-feature-and-other-improvements-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Solve feature and other improvements to Forms in Google Spreadsheets",
+  "published_at": "2009-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-78753951601302618",
+  "aliases": [],
+  "feed_published_at": "2009-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/06/solve-feature-and-other-improvements-to.html",
+  "language": "en",
+  "page_published_at": "2009-06-25",
+  "content_hash": "3666a3186dbe35b8fa7240c801698dd64fae77b5ab4fe9187ca5318f3911c802",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/06/solve-feature-and-other-improvements-to.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new solve feature allows you to optimize linear models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/d924b7dc29fdd2a28fd8",
+  "classification_input_hash": "f72bc12303ed8106925990f1ec376342beab5786e60e7aeb858f6b0a656f0fc3"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "97c2a9c61779951527f4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:18+00:00",
+  "title": "Exploring the beauty of pure mathematics in novel ways",
+  "published_at": "2021-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways",
+  "description": "More than a century ago, Srinivasa Ramanujan shocked the mathematical world with his extraordinary ability to see remarkable patterns in numbers that no one else could see. The self-taught mathematic…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/2111.15161",
+    "https://arxiv.org/abs/2111.15323",
+    "https://github.com/deepmind/mathematics_conjectures",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2111.15161",
+      "label": "permutations paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2111.15323",
+      "label": "knots paper"
+    },
+    {
+      "url": "https://github.com/deepmind/mathematics_conjectures",
+      "label": "interactive notebooks"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "853b03967ff6601d6c8dbb18e0b94125a37b9ff7697e1ea5ed35dc88effe6590",
+  "word_count": 1250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways",
+  "last_checked_at": "2026-11-16T11:03:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Our results suggest that ML can complement maths research to guide intuition about a problem by detecting the existence of hypothesised patterns with supervised learning and giving insight into these patterns with attribution techniques from machine learning:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:26+00:00",
+  "content_updated_at": "2026-11-16T11:03:26+00:00",
+  "path": "articles/google/2021/97c2a9c61779951527f4",
+  "classification_input_hash": "5a3774587a9a5ff969b0b1ec5337761c2c706a20e60faba1fa04f89508546a12"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "73f69ad32034073eaf19",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/new-data-loss-prevention-capabilities-for-file-attachments-and-proximity-conditions-are-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "New data loss prevention capabilities for file attachments and proximity conditions are generally available",
+  "published_at": "2026-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4425868995970182593",
+  "aliases": [],
+  "feed_published_at": "2026-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/new-data-loss-prevention-capabilities-for-file-attachments-and-proximity-conditions-are-generally-available.html",
+  "language": "en",
+  "page_published_at": "2026-06-03",
+  "content_hash": "3d5a4c8ec57b81b24dcd0384f9362ab2bf404405ac47a58d6ee2de783801510d",
+  "word_count": 417,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/new-data-loss-prevention-capabilities-for-file-attachments-and-proximity-conditions-are-generally-available.html",
+  "last_checked_at": "2026-11-16T11:05:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can also select the option of proximity matching to set a maximum distance between two pieces of matched texts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:00+00:00",
+  "content_updated_at": "2026-11-16T11:05:00+00:00",
+  "path": "articles/google/2026/73f69ad32034073eaf19",
+  "classification_input_hash": "48f1fd52c0150988623078e40bc8222d545429de159435572ddd351721411d90"
+}

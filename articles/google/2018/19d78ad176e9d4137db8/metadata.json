@@ -1,0 +1,47 @@
+{
+  "id": "19d78ad176e9d4137db8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/group-users-into-multiple-directories.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Group users into multiple directories in G Suite",
+  "published_at": "2018-04-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5990319526300833739",
+  "aliases": [],
+  "feed_published_at": "2018-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:45+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/group-users-into-multiple-directories.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-10",
+  "content_hash": "b9514a1599bcc903d2316f86f27899eb6ec8418550c8be59ca5f660b399d6361",
+  "word_count": 256,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/group-users-into-multiple-directories.html",
+  "last_checked_at": "2026-11-16T11:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The G Suite Directory surfaces profile information to users in your organization, allowing them to easily find and learn about one another while they work in G Suite apps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:45+00:00",
+  "content_updated_at": "2026-11-16T11:12:45+00:00",
+  "path": "articles/google/2018/19d78ad176e9d4137db8",
+  "classification_input_hash": "36dc00e3eae160523a9f65da3be7c633511523b92a978edc9baf0737b2475d87"
+}

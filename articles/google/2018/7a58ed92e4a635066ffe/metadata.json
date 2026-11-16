@@ -1,0 +1,43 @@
+{
+  "id": "7a58ed92e4a635066ffe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/safety-center-helping-you-stay-safe-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-09-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:32+00:00",
+  "title": "Safety Center: helping you stay safe online",
+  "published_at": "2018-09-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-09-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/safety-center-helping-you-stay-safe-online",
+  "description": "Our newly expanded Google Safety Center is dedicated to educating people on topics like data security, privacy controls, and online protections for all of our users.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Risher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "632858407e33f0c4615c3b0a8536f93cefff5ce98029c38f960ff3b462f9d6d8",
+  "word_count": 322,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/safety-center-helping-you-stay-safe-online",
+  "last_checked_at": "2026-11-16T11:12:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:40+00:00",
+  "content_updated_at": "2026-11-16T11:12:40+00:00",
+  "path": "articles/google/2018/7a58ed92e4a635066ffe",
+  "classification_input_hash": "f36e7e89b38e2ebc316be4c5882232988b3ad330f3fcc9af123f55528cb6af00"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "3b1df2a3952a2eeb28f0",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Unsupervised Learning of 3D Structure from Images",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1607.00662",
+  "canonical_url": "https://arxiv.org/pdf/1607.00662",
+  "final_url": "https://arxiv.org/pdf/1607.00662",
+  "aliases": [
+    "https://arxiv.org/pdf/1607.00662"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/3b1df2a3952a2eeb28f0",
+  "content_hash": "32968cb65382bcbc0a6d975b5675ab547aff648c75c70a8696cb6ace7363b177",
+  "file_hash": "fb21598beeb30d0eb2b7cad44697d549b78dc1fef9b4d16d3550d2c67ed89251",
+  "file_path": "files/fb21598beeb30d0eb2b7cad44697d549b78dc1fef9b4d16d3550d2c67ed89251.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fb21598beeb30d0eb2b7cad44697d549b78dc1fef9b4d16d3550d2c67ed89251",
+      "content_hash": "32968cb65382bcbc0a6d975b5675ab547aff648c75c70a8696cb6ace7363b177",
+      "path": "files/fb21598beeb30d0eb2b7cad44697d549b78dc1fef9b4d16d3550d2c67ed89251.pdf",
+      "archived_at": "2026-11-16T15:24:14+00:00"
+    }
+  ],
+  "word_count": 7351,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:14+00:00",
+  "last_checked_at": "2026-11-16T15:24:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-2"
+  ],
+  "content_updated_at": "2026-11-16T15:24:14+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:14+00:00"
+}

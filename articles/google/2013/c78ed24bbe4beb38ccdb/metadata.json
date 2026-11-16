@@ -1,0 +1,47 @@
+{
+  "id": "c78ed24bbe4beb38ccdb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/06/print-google-forms-in-fillable-format.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Print Google Forms in a fillable format",
+  "published_at": "2013-06-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1146204769310792580",
+  "aliases": [],
+  "feed_published_at": "2013-06-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/06/print-google-forms-in-fillable-format.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-06-28",
+  "content_hash": "9cf120da852093de47ffb7f47a9a2fc0dd8be47f5e290cfbb34d66d422e199f3",
+  "word_count": 80,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/06/print-google-forms-in-fillable-format.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When you print a form, each question is formatted in a way that makes it simple for people to fill in when printed on paper."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/c78ed24bbe4beb38ccdb",
+  "classification_input_hash": "f215ccc0d25748328c41e28837f4efca0dd41c195da04efc556e32c4b5f69e9b"
+}

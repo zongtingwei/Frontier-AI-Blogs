@@ -1,0 +1,47 @@
+{
+  "id": "ee101aab11e46f66c8fa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/wear-os/gemini-wear-os-watches",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:12+00:00",
+  "title": "Gemini is coming to your Wear OS smartwatch",
+  "published_at": "2025-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-11",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/wear-os/gemini-wear-os-watches",
+  "description": "Gemini is coming to Wear OS smartwatches — here’s how you can use it.",
+  "author": {
+    "@type": "Person",
+    "name": "Jaime Williams"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8e08aba85d9496b634ff4649b67c1f310c7250d554b76b1b53a35cb010c2a09e",
+  "word_count": 656,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/wear-os/gemini-wear-os-watches",
+  "last_checked_at": "2026-11-16T11:35:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Your watch can now handle complex tasks that once required multiple steps on your phone."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:23+00:00",
+  "content_updated_at": "2026-11-16T11:35:23+00:00",
+  "path": "articles/google/2025/ee101aab11e46f66c8fa",
+  "classification_input_hash": "77fc93aeaefbb7bdd6e9138384279d0feb6075893db186639977f9178ed8182e"
+}

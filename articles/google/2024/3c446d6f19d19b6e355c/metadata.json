@@ -1,0 +1,49 @@
+{
+  "id": "3c446d6f19d19b6e355c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-october-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:43+00:00",
+  "title": "7 pieces of AI news we announced in October",
+  "published_at": "2024-11-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-october-2024",
+  "description": "Here are 7 of Google’s latest AI updates from October.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "64407fa3d34f2ca85848a5f78eb781b979f98bef786fd58def15988ab9e5177a",
+  "word_count": 949,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-october-2024",
+  "last_checked_at": "2026-11-16T11:08:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "AI will make sense of the video and produce an AI Overview, along with helpful resources from across the web.",
+    "productivity": "You can upload PDFs, Google Docs, websites, YouTube videos and more to NotebookLM to glean new insights and get deeper dives on new topics"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:51+00:00",
+  "content_updated_at": "2026-11-16T11:08:51+00:00",
+  "path": "articles/google/2024/3c446d6f19d19b6e355c",
+  "classification_input_hash": "52654ae90a19deb4ba5b799e2c68a66099cb8b56b13ec8b77a372720e5aaaaa7"
+}

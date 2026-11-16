@@ -1,0 +1,47 @@
+{
+  "id": "0d203e770a0544d158c5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/02/expanding-power-of-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Expanding the power of Google Sheets with localized formatting and improved CSV imports  ",
+  "published_at": "2023-02-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6255924475700515841",
+  "aliases": [],
+  "feed_published_at": "2023-02-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/02/expanding-power-of-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-02-07",
+  "content_hash": "d9c596580e2de6170687f0cca6960b56a9d5243ce0509ddabed77228b03b6810",
+  "word_count": 241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/02/expanding-power-of-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re making it easier to import CSV files into Sheets"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:40+00:00",
+  "content_updated_at": "2026-11-16T11:10:40+00:00",
+  "path": "articles/google/2023/0d203e770a0544d158c5",
+  "classification_input_hash": "288f3cf9ec4200273a308301a1be47b60e2a63d6020d99e01d6e2df3e825ef1e"
+}

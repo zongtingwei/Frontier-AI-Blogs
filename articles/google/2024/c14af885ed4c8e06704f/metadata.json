@@ -1,0 +1,47 @@
+{
+  "id": "c14af885ed4c8e06704f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/google-meet-ecdn-client-debug-logs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Improve Google Meet livestreaming experience with more insight on eCDN performance",
+  "published_at": "2024-10-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9081131585470247000",
+  "aliases": [],
+  "feed_published_at": "2024-10-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/google-meet-ecdn-client-debug-logs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-11",
+  "content_hash": "7e930e638d4ce91b8d15b1b673dbf3481ddc7b088d2d2d5af9bf8171800d7b39",
+  "word_count": 299,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/google-meet-ecdn-client-debug-logs.html",
+  "last_checked_at": "2026-11-16T11:10:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Access to detailed information lets administrators deploy eCDN faster across their subnets while all the time being able to monitor that their rules have the intended effect."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:03+00:00",
+  "content_updated_at": "2026-11-16T11:10:03+00:00",
+  "path": "articles/google/2024/c14af885ed4c8e06704f",
+  "classification_input_hash": "e5d67eb20d20135f7557fa7d5bf6a2dfe4ba364e4da190aca986b36adc2bd978"
+}

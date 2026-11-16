@@ -1,0 +1,59 @@
+{
+  "id": "c0c675701eabbdf64c59",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/computational-predictions-of-protein-structures-associated-with-covid-19",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:12+00:00",
+  "title": "Computational predictions of protein structures associated with COVID-19",
+  "published_at": "2020-08-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/computational-predictions-of-protein-structures-associated-with-covid-19",
+  "description": "The scientific community has galvanised in response to the recent COVID-19 outbreak, building on decades of basic research characterising this virus family. Labs at the forefront of the outbreak resp…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/10.1101/2020.06.17.156554v1.full.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2020.06.17.156554v1.full.pdf",
+      "label": "experimental structure"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0fc991734cf17840c5c0c14f34ea5f09da4d6d6d228803aa47aef682f50675bc",
+  "word_count": 1036,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/computational-predictions-of-protein-structures-associated-with-covid-19",
+  "last_checked_at": "2026-11-16T11:03:19+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The protein structure predictions we're releasing are for SARS-CoV-2 membrane protein, protein 3a, Nsp2, Nsp4, Nsp6, and Papain-like proteinase (C terminal domain)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:19+00:00",
+  "content_updated_at": "2026-11-16T11:03:19+00:00",
+  "path": "articles/google/2020/c0c675701eabbdf64c59",
+  "classification_input_hash": "ced6eccc3d3bd3d0fca26d55d2a94eebcfda7c22a50be85a8da6211b507d34c6"
+}

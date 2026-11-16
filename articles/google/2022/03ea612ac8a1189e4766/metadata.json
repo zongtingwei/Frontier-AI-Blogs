@@ -1,0 +1,47 @@
+{
+  "id": "03ea612ac8a1189e4766",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/storage-management-updates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Updates to storage management tools in the Admin console",
+  "published_at": "2022-10-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-968842906621409706",
+  "aliases": [],
+  "feed_published_at": "2022-10-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/storage-management-updates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-18",
+  "content_hash": "b0b4aff988778cd9b7d0ab625c3fb0e8d8fd740a676cb46ce32906414f96501b",
+  "word_count": 433,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/storage-management-updates.html",
+  "last_checked_at": "2026-11-16T11:10:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "additional insights and control to manage storage usage across users, groups, and their entire organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:51+00:00",
+  "content_updated_at": "2026-11-16T11:10:51+00:00",
+  "path": "articles/google/2022/03ea612ac8a1189e4766",
+  "classification_input_hash": "f0ae81ee17f18ff8a3d4f257197718a1e883ed46be54fb2fa69e28590934e373"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "4ce645490d2fea4b7572",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/health-equity-and-generative-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-11-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "title": "4 ways we think about health equity and AI",
+  "published_at": "2023-11-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-11-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/health-equity-and-generative-ai",
+  "description": "Here are four key health equity elements to consider when building AI models so everyone, everywhere can live a healthier life.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Ivor Horn"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b12eaa4425caafb4ca6ae989593316609e6a451891c5d4ae44e0ca7c5afa6fa8",
+  "word_count": 790,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/health-equity-and-generative-ai",
+  "last_checked_at": "2026-11-16T11:10:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "think deeply about the model development and evaluation process where we consider what data goes into a large language model and how to evaluate its performance.",
+    "life-sciences": "The [first Pangenome release](https://www.youtube.com/watch?v=swNtGe9QWAQ) includes 47 people of diverse ancestries"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:34+00:00",
+  "content_updated_at": "2026-11-16T11:10:34+00:00",
+  "path": "articles/google/2023/4ce645490d2fea4b7572",
+  "classification_input_hash": "7c9e924c5ad91e7e4f061f8fde5305a7704fe6ee552aadda797b91805f5986d3"
+}

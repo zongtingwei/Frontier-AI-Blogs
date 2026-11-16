@@ -1,0 +1,47 @@
+{
+  "id": "f3cb107ed6d51ad09d0f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-16-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - May 16, 2025",
+  "published_at": "2025-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-271015826630572591",
+  "aliases": [],
+  "feed_published_at": "2025-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-16-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-16",
+  "content_hash": "9e5117c9978740606c4c79d98c8772dfe25375d0077767f0d0c4e60abd96fc24",
+  "word_count": 1400,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-16-2025.html",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "After asking Gemini a question, click the ‘Export to Doc’ or ‘Export to Sheet’ button, and you’ll have an artifact that you can continue working on or share with others."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/f3cb107ed6d51ad09d0f",
+  "classification_input_hash": "f1303f4bc3962bfc35e5288e761f06fe9f2e662c0a47593fee6c98568e19b11c"
+}

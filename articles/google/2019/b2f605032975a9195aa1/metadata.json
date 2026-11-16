@@ -1,0 +1,50 @@
+{
+  "id": "b2f605032975a9195aa1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/io19-helpful-google-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:28+00:00",
+  "title": "At I/O '19: Building a more helpful Google for everyone",
+  "published_at": "2019-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/io19-helpful-google-everyone",
+  "description": "Our biggest updates from I/O 2019.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "https://github.com/tensorflow/tcav"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/tensorflow/tcav",
+      "label": "open-sourced TCAV"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "80d49951c04193760cc32870c3755e83f687bc93e25ae156b564f944e08711ca",
+  "word_count": 1177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/io19-helpful-google-everyone",
+  "last_checked_at": "2026-11-16T11:07:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:35+00:00",
+  "content_updated_at": "2026-11-16T11:07:35+00:00",
+  "path": "articles/google/2019/b2f605032975a9195aa1",
+  "classification_input_hash": "df754a26f839f21ab688aefb1333100b8b47e33e41a94f82be79013ca9dfa73e"
+}

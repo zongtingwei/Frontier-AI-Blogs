@@ -1,0 +1,73 @@
+{
+  "id": "ae6aecb5d20248b4fdc2",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/game-theory-insights-into-asymmetric-multi-agent-games",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:14+00:00",
+  "title": "Game-theory insights into asymmetric multi-agent games",
+  "published_at": "2018-01-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/game-theory-insights-into-asymmetric-multi-agent-games",
+  "description": "As AI systems start to play an increasing role in the real world it is important to understand how different systems will interact with one another.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Karl Tuyls"
+    },
+    {
+      "@type": "Person",
+      "name": "Marc Lanctot"
+    },
+    {
+      "@type": "Person",
+      "name": "Julien Perolat"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1803.06376",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1803.06376",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.06376",
+      "label": "latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.06376",
+      "label": "A Generalised Method for Empirical Game Theoretic Analysis"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7ffa536e73ca6fcb18127351db6d366d6d30749cf9a716eff8c1194a901c63b5",
+  "word_count": 892,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/game-theory-insights-into-asymmetric-multi-agent-games",
+  "last_checked_at": "2026-11-16T11:03:21+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:21+00:00",
+  "content_updated_at": "2026-11-16T11:03:21+00:00",
+  "path": "articles/google/2018/ae6aecb5d20248b4fdc2",
+  "classification_input_hash": "70b61935ea20025bd704ea8cedec1fa88a29c8b1d53a800a0a43e6867fb46f0c"
+}

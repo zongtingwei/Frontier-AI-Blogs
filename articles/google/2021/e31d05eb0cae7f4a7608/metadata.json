@@ -1,0 +1,47 @@
+{
+  "id": "e31d05eb0cae7f4a7608",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/block-shares-google-drive-trusted-domains.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Preventing users from blocking users in trusted domains",
+  "published_at": "2021-09-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6571796839910565064",
+  "aliases": [],
+  "feed_published_at": "2021-09-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/block-shares-google-drive-trusted-domains.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-17",
+  "content_hash": "d3d94acf4c2764b0095f2392b6a4e7e46eb85adbe9be0912377a0f174b33a147",
+  "word_count": 166,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/block-shares-google-drive-trusted-domains.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "user blocks will no longer work with users in trusted domains"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/e31d05eb0cae7f4a7608",
+  "classification_input_hash": "1c16cad2744bba8df6c03f80fffe3baf078985dbec3aed42ad451a85759c76be"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "63e36540e96fb391d89c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/12/table-cell-merging-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Table cell merging in Google Docs",
+  "published_at": "2014-12-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-582079902162764856",
+  "aliases": [],
+  "feed_published_at": "2014-12-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/12/table-cell-merging-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-12-01",
+  "content_hash": "77c13121f88581af537664d3428cec33718842616baaec96ad310d9ec1fbb06a",
+  "word_count": 114,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/12/table-cell-merging-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This launch adds the ability to merge the cells of a table in Google Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2014/63e36540e96fb391d89c",
+  "classification_input_hash": "d6e58d1558eb4c4094b1ed1b9a790f2b012496d87a370a569028a2f8b1d7b4fe"
+}

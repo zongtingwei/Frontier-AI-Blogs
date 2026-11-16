@@ -1,0 +1,66 @@
+{
+  "id": "240f2f3ae04cc3dad751",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/bringing-streams-to-yeovil-district-hospital-nhs-foundation-trust",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:30+00:00",
+  "title": "Bringing Streams to Yeovil District Hospital NHS Foundation Trust",
+  "published_at": "2017-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/bringing-streams-to-yeovil-district-hospital-nhs-foundation-trust",
+  "description": "We’re excited to announce that we’ve agreed a five year partnership with Yeovil District Hospital NHS Foundation Trust. We’ll be providing them with Streams, our secure mobile app that helps nurses a…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/bringing-streams-to-yeovil-district-hospital-nhs-foundation-trust/Yeovil_DMH_Signed%20Contract_FINAL%20REDACTIONS_A.pdf",
+    "https://www.yeovilhospital.co.uk/wp-content/uploads/2017/11/PRIVACY-IMPACT-ASSESSMENT.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/bringing-streams-to-yeovil-district-hospital-nhs-foundation-trust/Yeovil_DMH_Signed%20Contract_FINAL%20REDACTIONS_A.pdf",
+      "label": "our legal agreement with Yeovil"
+    },
+    {
+      "url": "https://www.yeovilhospital.co.uk/wp-content/uploads/2017/11/PRIVACY-IMPACT-ASSESSMENT.pdf",
+      "label": "Privacy Impact Assessment"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6b070cff925f89be2a4aef19582751870ea3dd8e3e7437c80648e04cee6d5af5",
+  "word_count": 950,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/bringing-streams-to-yeovil-district-hospital-nhs-foundation-trust",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "By putting together all the information a clinician needs, we think Streams can reduce the time nurses and doctors currently spend on administrative tasks.",
+    "life-sciences": "Doctors and nurses at Yeovil will be able to use Streams for a range of functions, including vital signs observations - entering information such as heart rate, blood pressure, respiratory rate and temperature into the app"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2017/240f2f3ae04cc3dad751",
+  "classification_input_hash": "ccdf99e34ff4635470b3e58c434fe76cb8bc70bdc021761712401a52c005b581"
+}

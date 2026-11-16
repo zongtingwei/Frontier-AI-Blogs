@@ -1,0 +1,43 @@
+{
+  "id": "a144cef2d7f1c1df3ccc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/safety-first-ai-autonomous-data-center-cooling-and-industrial-control",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:24+00:00",
+  "title": "Safety-first AI for autonomous data center cooling and industrial control",
+  "published_at": "2018-08-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/safety-first-ai-autonomous-data-center-cooling-and-industrial-control",
+  "description": "A first-of-its-kind cloud-based AI control system is now safely delivering energy savings in multiple Google data centers.",
+  "author": {
+    "@type": "Person",
+    "name": "Amanda Gasparik"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1e99f1c7bab3b6df74df9b30e9fe331231852f594d16c59486904b9fc8c2d2de",
+  "word_count": 1022,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/safety-first-ai-autonomous-data-center-cooling-and-industrial-control",
+  "last_checked_at": "2026-11-16T11:18:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:34+00:00",
+  "content_updated_at": "2026-11-16T11:18:34+00:00",
+  "path": "articles/google/2018/a144cef2d7f1c1df3ccc",
+  "classification_input_hash": "890591c728573ffa3002676adb32d717eb8adf65c282b68e4013df1e444cdd30"
+}

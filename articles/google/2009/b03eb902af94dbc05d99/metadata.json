@@ -1,0 +1,47 @@
+{
+  "id": "b03eb902af94dbc05d99",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/07/send-emails-from-another-address.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Send emails from another address without displaying &quot;on behalf of&quot; in Gmail",
+  "published_at": "2009-07-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9167499445524422035",
+  "aliases": [],
+  "feed_published_at": "2009-07-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/07/send-emails-from-another-address.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-07-30",
+  "content_hash": "226b8cf09d8f528e30ccdc1c107fc49ec56c6a5174ec69f1ebc8d2a36c01b2ce",
+  "word_count": 83,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/07/send-emails-from-another-address.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "send an email using another address within your domain"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/b03eb902af94dbc05d99",
+  "classification_input_hash": "d065455f0cae7fff9fbb58b92c4cdccc1b6e564ef56721a1e7251526aacaa750"
+}

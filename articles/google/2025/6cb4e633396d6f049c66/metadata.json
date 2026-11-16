@@ -1,0 +1,51 @@
+{
+  "id": "6cb4e633396d6f049c66",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Search for Squawk: Agile Modeling in Bioacoustics",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2505.03071",
+  "canonical_url": "https://arxiv.org/pdf/2505.03071",
+  "final_url": "https://arxiv.org/pdf/2505.03071",
+  "aliases": [
+    "https://arxiv.org/pdf/2505.03071"
+  ],
+  "published_at": "2025-06-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/6cb4e633396d6f049c66",
+  "content_hash": "0129190b675685430aec7c971b55defaf1c476b21052e46365de0fa7cc2c837d",
+  "file_hash": "9257bfd7cbc4f8ba39afcbd909502be83e725fcd8e3ca84ce6c0fe903cc6de46",
+  "file_path": "files/9257bfd7cbc4f8ba39afcbd909502be83e725fcd8e3ca84ce6c0fe903cc6de46.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9257bfd7cbc4f8ba39afcbd909502be83e725fcd8e3ca84ce6c0fe903cc6de46",
+      "content_hash": "0129190b675685430aec7c971b55defaf1c476b21052e46365de0fa7cc2c837d",
+      "path": "files/9257bfd7cbc4f8ba39afcbd909502be83e725fcd8e3ca84ce6c0fe903cc6de46.pdf",
+      "archived_at": "2026-11-16T15:31:22+00:00"
+    }
+  ],
+  "word_count": 13507,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:22+00:00",
+  "last_checked_at": "2026-11-16T15:31:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species"
+  ],
+  "content_updated_at": "2026-11-16T15:31:22+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:22+00:00"
+}

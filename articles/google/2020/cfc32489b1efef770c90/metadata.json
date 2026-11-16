@@ -1,0 +1,47 @@
+{
+  "id": "cfc32489b1efef770c90",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/01/manage-hangouts-meet-and-classic.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Manage Hangouts Meet and classic Hangouts video calls with one setting",
+  "published_at": "2020-01-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8962405468387236089",
+  "aliases": [],
+  "feed_published_at": "2020-01-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/01/manage-hangouts-meet-and-classic.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-01-07",
+  "content_hash": "192767e04af08191263cacd3fe3b38a61c0589e16b4eb8ced921fbe18273c081",
+  "word_count": 176,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/01/manage-hangouts-meet-and-classic.html",
+  "last_checked_at": "2026-11-16T11:12:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By combining these settings, we’re making it easier for you to manage all video calling within your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:02+00:00",
+  "content_updated_at": "2026-11-16T11:12:02+00:00",
+  "path": "articles/google/2020/cfc32489b1efef770c90",
+  "classification_input_hash": "fb437fc2ce3f396688449e20b42954d405f637f4a36d8b9a9bd0c3a2139032f6"
+}

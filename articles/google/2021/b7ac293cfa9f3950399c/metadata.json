@@ -1,0 +1,55 @@
+{
+  "id": "b7ac293cfa9f3950399c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Ethical and social risks of harm from Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2112.04359",
+  "canonical_url": "https://arxiv.org/pdf/2112.04359",
+  "final_url": "https://arxiv.org/pdf/2112.04359",
+  "aliases": [
+    "https://arxiv.org/pdf/2112.04359"
+  ],
+  "published_at": "2021-12-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/b7ac293cfa9f3950399c",
+  "content_hash": "6dc447f4049dd3903cabea77d25faf6737c43111f05c10c7d0aabd94add0ca07",
+  "file_hash": "515dd05c875f2d329cc035f081fcb1982d6a38884fa3476cc08ba8d6d850a2c1",
+  "file_path": "files/515dd05c875f2d329cc035f081fcb1982d6a38884fa3476cc08ba8d6d850a2c1.pdf",
+  "pages": 64,
+  "extraction_quality": {
+    "pages": 64,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "515dd05c875f2d329cc035f081fcb1982d6a38884fa3476cc08ba8d6d850a2c1",
+      "content_hash": "6dc447f4049dd3903cabea77d25faf6737c43111f05c10c7d0aabd94add0ca07",
+      "path": "files/515dd05c875f2d329cc035f081fcb1982d6a38884fa3476cc08ba8d6d850a2c1.pdf",
+      "archived_at": "2026-11-16T15:29:55+00:00"
+    }
+  ],
+  "word_count": 36386,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:55+00:00",
+  "last_checked_at": "2026-11-16T15:29:55+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/a-shared-agenda-for-responsible-ai-progress",
+    "https://blog.google/innovation-and-ai/products/google-responsible-ai-io-2023",
+    "https://blog.google/innovation-and-ai/technology/safety-security/designing-for-privacy-in-an-ai-world",
+    "https://deepmind.google/blog/gophercite-teaching-language-models-to-support-answers-with-verified-quotes",
+    "https://deepmind.google/blog/unlocking-high-accuracy-differentially-private-image-classification-through-scale"
+  ],
+  "content_updated_at": "2026-11-16T15:29:55+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:55+00:00"
+}

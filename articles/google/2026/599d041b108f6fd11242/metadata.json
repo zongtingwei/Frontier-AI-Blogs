@@ -1,0 +1,47 @@
+{
+  "id": "599d041b108f6fd11242",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-emails-from-any-IMAP-server-to-Google-Workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Seamlessly import your emails from any IMAP server to Google Workspace ",
+  "published_at": "2026-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4416908002284316580",
+  "aliases": [],
+  "feed_published_at": "2026-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-emails-from-any-IMAP-server-to-Google-Workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-23",
+  "content_hash": "e3cea3facf352dc27e7bd1647ee311278e1ddea02f0047aea17fb4b53382e561",
+  "word_count": 284,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-emails-from-any-IMAP-server-to-Google-Workspace.html",
+  "last_checked_at": "2026-11-16T11:02:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The data import process runs in the background while you can continue with your Workspace setup."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:38+00:00",
+  "content_updated_at": "2026-11-16T11:02:38+00:00",
+  "path": "articles/google/2026/599d041b108f6fd11242",
+  "classification_input_hash": "f4c4f4c70a7e880b8e9fc3e3d50a1585670941a45658fa198b132192947ae184"
+}

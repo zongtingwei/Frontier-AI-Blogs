@@ -1,0 +1,47 @@
+{
+  "id": "cbb271590d7123f77cfa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/05/enforce-password-policy-on-android-work-profiles.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Enforce a password policy on Android work profiles with Google Mobile Management",
+  "published_at": "2018-05-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5153119127087717197",
+  "aliases": [],
+  "feed_published_at": "2018-05-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/enforce-password-policy-on-android-work-profiles.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-05-22",
+  "content_hash": "c528f7abe38d9081b4b29e9ea0c358cf4786a891e44ca33bea72f0703f56f6db",
+  "word_count": 324,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/05/enforce-password-policy-on-android-work-profiles.html",
+  "last_checked_at": "2026-11-16T11:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins will be able to mandate a password policy on just the apps within these work profiles"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:43+00:00",
+  "content_updated_at": "2026-11-16T11:12:43+00:00",
+  "path": "articles/google/2018/cbb271590d7123f77cfa",
+  "classification_input_hash": "31b8b451018783419635374e256059e2377e0086b45f2988337eb930ffd3863d"
+}

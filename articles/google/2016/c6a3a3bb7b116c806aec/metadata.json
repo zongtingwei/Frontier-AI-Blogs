@@ -1,0 +1,60 @@
+{
+  "id": "c6a3a3bb7b116c806aec",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-security-and-privacy-certifications-give-more-transparency-how-google-handles-your-data-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-10-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:30+00:00",
+  "title": "New security and privacy certifications give more transparency on how Google handles your data in the cloud",
+  "published_at": "2016-04-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-10-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-security-and-privacy-certifications-give-more-transparency-how-google-handles-your-data-cloud",
+  "description": "Our new certifications ensure that you're in control of your cloud data and privacy.",
+  "author": {
+    "@type": "Person",
+    "name": "Matthew O&#x27;Connor"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/blogs/googleapps_cloud_certificate_2016_iso27001.pdf",
+    "http://services.google.com/fh/files/blogs/googleapps_cloud_certificate_2016_iso27017.pdf",
+    "http://services.google.com/fh/files/blogs/googleapps_cloud_certificate_2016_iso27018.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/blogs/googleapps_cloud_certificate_2016_iso27017.pdf",
+      "label": "ISO 27017"
+    },
+    {
+      "url": "http://services.google.com/fh/files/blogs/googleapps_cloud_certificate_2016_iso27018.pdf",
+      "label": "ISO 27018"
+    },
+    {
+      "url": "http://services.google.com/fh/files/blogs/googleapps_cloud_certificate_2016_iso27001.pdf",
+      "label": "ISO 27001 certification"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "27335c166254b72d7b8c3bdc01a85d1bd57332e2e4b383b96aeab3e04e661960",
+  "word_count": 405,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-security-and-privacy-certifications-give-more-transparency-how-google-handles-your-data-cloud",
+  "last_checked_at": "2026-11-16T11:21:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:41+00:00",
+  "content_updated_at": "2026-11-16T11:21:41+00:00",
+  "path": "articles/google/2016/c6a3a3bb7b116c806aec",
+  "classification_input_hash": "42433bb8acf4559a1602403d9bf00525de6ef0fd5c9982913eb5926d4862184e"
+}

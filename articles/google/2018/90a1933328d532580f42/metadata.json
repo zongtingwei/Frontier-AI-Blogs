@@ -1,0 +1,47 @@
+{
+  "id": "90a1933328d532580f42",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/02/an-invitation-youll-want-to-accept.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "An invitation you’ll want to accept: updates to G Suite meeting room hardware",
+  "published_at": "2018-02-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4095156083358060868",
+  "aliases": [],
+  "feed_published_at": "2018-02-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/02/an-invitation-youll-want-to-accept.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-02-06",
+  "content_hash": "f4c0fee0a2b633b4da17affb9aba3d01980f48991d3dec5ae0ba6a9b5e830086",
+  "word_count": 660,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/02/an-invitation-youll-want-to-accept.html",
+  "last_checked_at": "2026-11-16T11:12:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re announcing updates to make these meeting solutions even better for enterprises"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:47+00:00",
+  "content_updated_at": "2026-11-16T11:12:47+00:00",
+  "path": "articles/google/2018/90a1933328d532580f42",
+  "classification_input_hash": "307645443f5d9277d845083d9acaef37537f7891255c22121b9f607645024239"
+}

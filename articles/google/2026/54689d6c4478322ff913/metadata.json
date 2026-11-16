@@ -1,0 +1,56 @@
+{
+  "id": "54689d6c4478322ff913",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/opening-new-paths-in-aging-research",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:21+00:00",
+  "title": "Opening new paths in aging research",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/opening-new-paths-in-aging-research",
+  "description": "Calico Life Sciences uses Co-Scientist to identify new research ideas and test novel hypotheses about the integrated stress response and aging.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ad8c69f3eed87042160eff5ece99cb4282e5fd5b37891343d586d83b936ee8f4",
+  "word_count": 281,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/opening-new-paths-in-aging-research",
+  "last_checked_at": "2026-11-16T11:04:28+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Researchers also interacted with Co-Scientist to refine the experimental design to test the hypothesis and feed in new information as results emerged.",
+    "life-sciences": "The Calico team used Co-Scientist to generate a novel yet plausible hypothesis about how the ISR is regulated by metabolism, which is known to change with age and in various diseases."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:28+00:00",
+  "content_updated_at": "2026-11-16T11:04:28+00:00",
+  "path": "articles/google/2026/54689d6c4478322ff913",
+  "classification_input_hash": "e11f772a0ce6842ae6d735b1bbb698175c2fd62e94b41f6558387275c35f4f81"
+}

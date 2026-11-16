@@ -1,0 +1,148 @@
+{
+  "id": "0ce812d02ecb2e0d0351",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen1.5",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen1.5",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen1.5"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:51+00:00",
+  "title": "Introducing Qwen1.5",
+  "published_at": "2024-02-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-02-04",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen1.5",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nIntroduction In recent months, our focus has been on developing a “good” model while optimizing the developer experience. As we progress towards Qwen1.5, the next iteration in our Qwen series, this update arrives just before the Chinese New Year.\nWith Qwen1.5, we are open-sourcing base and chat models across six sizes: 0.5B, 1.8B, 4B, 7B, 14B, 32B, 72B, and 110B, and also an MoE model (see blog for more information).",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2309.01431",
+    "https://github.com/AutoGPTQ/AutoGPTQ",
+    "https://github.com/Mozilla-Ocho/llamafile",
+    "https://github.com/OpenAccess-AI-Collective/axolotl",
+    "https://github.com/OpenLMLab/LEval",
+    "https://github.com/QwenLM/Qwen-Agent/tree/main/benchmark",
+    "https://github.com/QwenLM/Qwen/blob/main/assets/wechat.png",
+    "https://github.com/QwenLM/Qwen/blob/main/eval/evaluate_plugin.py",
+    "https://github.com/QwenLM/Qwen1.5",
+    "https://github.com/casper-hansen/AutoAWQ",
+    "https://github.com/ggerganov/llama.cpp",
+    "https://github.com/hiyouga/LLaMA-Factory",
+    "https://github.com/oobabooga/text-generation-webui",
+    "https://github.com/sgl-project/sglang",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/spaces/Qwen/Qwen1.5-72B-Chat"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen1.5",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen1.5-72B-Chat",
+      "label": "DEMO"
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang",
+      "label": "SGLang"
+    },
+    {
+      "url": "https://github.com/casper-hansen/AutoAWQ",
+      "label": "AutoAWQ"
+    },
+    {
+      "url": "https://github.com/AutoGPTQ/AutoGPTQ",
+      "label": "AutoGPTQ"
+    },
+    {
+      "url": "https://github.com/OpenAccess-AI-Collective/axolotl",
+      "label": "Axolotl"
+    },
+    {
+      "url": "https://github.com/hiyouga/LLaMA-Factory",
+      "label": "LLaMA-Factory"
+    },
+    {
+      "url": "https://github.com/ggerganov/llama.cpp",
+      "label": "llama.cpp"
+    },
+    {
+      "url": "https://github.com/OpenLMLab/LEval",
+      "label": "L-Eval benchmark"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.01431",
+      "label": "RGB"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen/blob/main/eval/evaluate_plugin.py",
+      "label": "benchmark"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Agent/tree/main/benchmark",
+      "label": "benchmark"
+    },
+    {
+      "url": "https://github.com/casper-hansen/AutoAWQ",
+      "label": "AWQ"
+    },
+    {
+      "url": "https://github.com/AutoGPTQ/AutoGPTQ",
+      "label": "GPTQ"
+    },
+    {
+      "url": "https://github.com/Mozilla-Ocho/llamafile",
+      "label": "llamafile"
+    },
+    {
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "label": "Text generation web UI"
+    },
+    {
+      "url": "https://github.com/hiyouga/LLaMA-Factory",
+      "label": "LLaMA-Factory"
+    },
+    {
+      "url": "https://github.com/OpenAccess-AI-Collective/axolotl",
+      "label": "Axolotl"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen/blob/main/assets/wechat.png",
+      "label": "WeChat"
+    }
+  ],
+  "language": "en",
+  "content_hash": "fbfc3c721960c5321630c56856a80027ab3b1760ca032906b4e3bf67e57c4439",
+  "word_count": 3827,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen1.5",
+  "last_checked_at": "2026-11-16T11:13:58+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-14d40\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we effectively employed techniques such as Direct Policy Optimization (DPO) and Proximal Policy Optimization (PPO) in aligning the latest Qwen series."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:58+00:00",
+  "content_updated_at": "2026-11-16T11:13:58+00:00",
+  "path": "articles/qwen/2024/0ce812d02ecb2e0d0351",
+  "classification_input_hash": "7c0bcdd16bbce0374cae74acf7d513a6bcec4832296b8bbeee10d4e17058592a"
+}

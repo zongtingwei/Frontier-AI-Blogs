@@ -1,0 +1,69 @@
+{
+  "id": "ba4ed5b3aeb832e0eb1b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/googles-hash-code-2020",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-01-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:01+00:00",
+  "title": "Google’s Hash Code competition is back",
+  "published_at": "2020-01-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-01-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/googles-hash-code-2020",
+  "description": "Hash Code, a team programming competition modeled on software engineering at Google, is back for 2020. Register today at g.co/hashcode.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsay Taub"
+  },
+  "resources": [
+    "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2014/hashcode2014_final_task.pdf",
+    "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2015/hashcode2015_qualification_task.pdf",
+    "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2017/hashcode2017_qualification_task.pdf",
+    "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2019/hashcode2019_final_task.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2014/hashcode2014_final_task.pdf",
+      "label": "first ever Hash Code challenge"
+    },
+    {
+      "url": "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2015/hashcode2015_qualification_task.pdf",
+      "label": "design the layout of a Google data center"
+    },
+    {
+      "url": "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2017/hashcode2017_qualification_task.pdf",
+      "label": "perfect video streaming on YouTube"
+    },
+    {
+      "url": "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2019/hashcode2019_final_task.pdf",
+      "label": "compile code at Google scale"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "abefd64cd78959fd24a8ae2aac5f4c2828429f33912a59f8343e69a10cb5253d",
+  "word_count": 469,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/googles-hash-code-2020",
+  "last_checked_at": "2026-11-16T11:12:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Your team should submit early and often during the competition so you can test your solutions and keep improving them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:08+00:00",
+  "content_updated_at": "2026-11-16T11:12:08+00:00",
+  "path": "articles/google/2020/ba4ed5b3aeb832e0eb1b",
+  "classification_input_hash": "2e4731d95ade1526288f55d959bc723fb93503f637accb66d68bef6b2199d443"
+}

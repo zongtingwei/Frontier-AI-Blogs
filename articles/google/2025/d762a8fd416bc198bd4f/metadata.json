@@ -1,0 +1,47 @@
+{
+  "id": "d762a8fd416bc198bd4f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/temporary-chats-privacy-controls",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:36+00:00",
+  "title": "Gemini adds Temporary Chats and new personalization features",
+  "published_at": "2025-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-13",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/temporary-chats-privacy-controls",
+  "description": "Today, we are updating the Gemini app so that it learns about your preferences the more you use it.",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Siliski"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "640cf6089c1258344965ee4fc519fd98fbc34a4bb8846c6e0210ec56640cf0c5",
+  "word_count": 927,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/temporary-chats-privacy-controls",
+  "last_checked_at": "2026-11-16T11:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "When this setting is on, Gemini remembers key details and preferences you've shared, leading to more natural and relevant conversations, as if you're collaborating with a partner who's already up to speed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:43+00:00",
+  "content_updated_at": "2026-11-16T11:09:43+00:00",
+  "path": "articles/google/2025/d762a8fd416bc198bd4f",
+  "classification_input_hash": "f56bada36d35e29970dae45ede19ffa0a3a8c196be6695dd9a67f229f4350a31"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "905a61d3474651e104e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/gemini-google-workspace-back-to-school",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "7 ways to kick-start back to school using Gemini in Workspace",
+  "published_at": "2026-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-26",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/gemini-google-workspace-back-to-school",
+  "description": "Get a jump on this semester by using Gemini in Google Workspace to organize your notes, track deadlines, prep for projects, and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Yulie Kwon Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "73d59c38809fb0d5069339e5d236f4714eaf9c4a7e7b9fc5b003f5a652792eff",
+  "word_count": 1626,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/gemini-google-workspace-back-to-school",
+  "last_checked_at": "2026-11-16T11:34:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "7 ways to kick-start back to school using Gemini in Workspace",
+    "productivity": "7 ways to kick-start back to school using Gemini in Workspace",
+    "life-sciences": "7 ways to kick-start back to school using Gemini in Workspace"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:40+00:00",
+  "content_updated_at": "2026-11-16T11:34:40+00:00",
+  "path": "articles/google/2026/905a61d3474651e104e6",
+  "classification_input_hash": "30b7fb47c202671494cf66a8a0813800f8f717474ba32da35025db9350027ba7"
+}

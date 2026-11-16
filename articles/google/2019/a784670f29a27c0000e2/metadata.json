@@ -1,0 +1,55 @@
+{
+  "id": "a784670f29a27c0000e2",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-podcast-episode-6-ai-for-everyone",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:43+00:00",
+  "title": "The Podcast: Episode 6: AI for everyone",
+  "published_at": "2019-09-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/the-podcast-episode-6-ai-for-everyone",
+  "description": "While there is a lot of excitement about AI research, there are also concerns about the way it might be implemented, used and abused.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://www.fhi.ox.ac.uk/wp-content/uploads/GovAIAgenda.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.fhi.ox.ac.uk/wp-content/uploads/GovAIAgenda.pdf",
+      "label": "Future of Humanity Institute: AI Governance:A Research Agenda"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3de16e973e5f12e09f39220ba8cb0da42faab3645360ddf17776142412692915",
+  "word_count": 199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-podcast-episode-6-ai-for-everyone",
+  "last_checked_at": "2026-11-16T11:04:50+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:50+00:00",
+  "content_updated_at": "2026-11-16T11:04:50+00:00",
+  "path": "articles/google/2019/a784670f29a27c0000e2",
+  "classification_input_hash": "af2e21214b960f91b2faf724c7214b68e37cbd895454ea7b3c0e7318644281e6"
+}

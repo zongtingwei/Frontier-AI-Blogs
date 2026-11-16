@@ -3,14 +3,15 @@
   "publisher": "anthropic",
   "source": "model-reports",
   "kind": "model_report",
-  "report_kind": "system_card",
+  "report_kind": "technical_report",
   "format": "pdf",
   "title": "Risk Report: August 2026",
   "description": null,
   "url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
-  "final_url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf",
+  "final_url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
   "aliases": [
+    "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
     "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:23+00:00",
-  "last_checked_at": "2026-11-13T15:06:08+00:00",
+  "last_checked_at": "2026-11-16T15:18:08+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2026/reward-seeker",

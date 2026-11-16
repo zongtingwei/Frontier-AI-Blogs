@@ -1,0 +1,50 @@
+{
+  "id": "740aa8b36f962c482d6b",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen-vlo",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen-vlo",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen-vlo"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:43+00:00",
+  "title": "Qwen VLo: From \"Understanding\" the World to \"Depicting\" It",
+  "published_at": "2025-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-06-26",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen-vlo",
+  "description": "QWEN CHAT DISCORD\nIntroduction The evolution of multimodal large models is continually pushing the boundaries of what we believe technology can achieve. From the initial QwenVL to the latest Qwen2.5 VL, we have made progress in enhancing the model’s ability to understand image content. Today, we are excited to introduce a new model, Qwen VLo, a unified multimodal understanding and generation model. This newly upgraded model not only “understands” the world but also generates high-quality recreations based on that understanding, truly bridging the gap between perception and creation.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "91ad2eb7dbba8724160398b824fea4de712ece1d7e71a867fe491ae7da1677f7",
+  "word_count": 1602,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen-vlo",
+  "last_checked_at": "2026-11-16T11:13:49+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-167b9\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen VLo, a unified multimodal understanding and generation model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:49+00:00",
+  "content_updated_at": "2026-11-16T11:13:49+00:00",
+  "path": "articles/qwen/2025/740aa8b36f962c482d6b",
+  "classification_input_hash": "90190684ab596094e5328842ea9bde6b3388b11bdd4158c5d917d93c70909bc9"
+}

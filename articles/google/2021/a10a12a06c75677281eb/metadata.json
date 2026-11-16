@@ -1,0 +1,47 @@
+{
+  "id": "a10a12a06c75677281eb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/new-and-improved-google-chat-ui-on-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New and improved Google Chat UI on the web",
+  "published_at": "2021-03-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-366066906692179581",
+  "aliases": [],
+  "feed_published_at": "2021-03-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/new-and-improved-google-chat-ui-on-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-22",
+  "content_hash": "1e6e3ce7ab54a7a3aa5c275f200415555c6043f259943ec0ac0f42661f0c5647",
+  "word_count": 465,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/new-and-improved-google-chat-ui-on-web.html",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ve also added some new integrations to help your users be more productive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/a10a12a06c75677281eb",
+  "classification_input_hash": "e50de596c66ed797fc8737be5d01e2d71d747162d6d75506be2fc1a98f00912e"
+}

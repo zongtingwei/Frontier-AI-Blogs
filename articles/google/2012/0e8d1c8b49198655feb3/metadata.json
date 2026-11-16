@@ -1,0 +1,47 @@
+{
+  "id": "0e8d1c8b49198655feb3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/01/new-delete-option-when-using-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New delete option when using Google Sync on iOS devices",
+  "published_at": "2012-01-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8457961069869368653",
+  "aliases": [],
+  "feed_published_at": "2012-01-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/01/new-delete-option-when-using-google.html",
+  "language": "en",
+  "page_published_at": "2012-01-12",
+  "content_hash": "9a30c9489834353f56e4e62611dc1c74e7f528555718d7be404bdc14ef48e681",
+  "word_count": 134,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/01/new-delete-option-when-using-google.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "pressing Delete in your iOS Mail app will delete that email from your device and send it to your Gmail Trash."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/0e8d1c8b49198655feb3",
+  "classification_input_hash": "af3a1aa5ba437ec98522c77fd11f1ff08320182b07239af79becef775c2a7693"
+}

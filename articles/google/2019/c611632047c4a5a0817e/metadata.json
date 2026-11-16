@@ -1,0 +1,47 @@
+{
+  "id": "c611632047c4a5a0817e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/breast-cancer-and-tech-optimism",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:06+00:00",
+  "title": "Breast cancer and tech...a reason for optimism",
+  "published_at": "2019-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/breast-cancer-and-tech-optimism",
+  "description": "I was diagnosed with breast cancer twice. Thanks to early detection and extraordinary care, I’m still here and able to write this piece.",
+  "author": {
+    "@type": "Person",
+    "name": "Ruth Porat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a37e583032e4547cce04d0ecfc679dcc3f0062fecdf2f0b504dd9208a707f5e2",
+  "word_count": 906,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/breast-cancer-and-tech-optimism",
+  "last_checked_at": "2026-11-16T11:12:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "A process called staging helps determine how far the cancer has spread, which impacts the course of treatment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:13+00:00",
+  "content_updated_at": "2026-11-16T11:12:13+00:00",
+  "path": "articles/google/2019/c611632047c4a5a0817e",
+  "classification_input_hash": "1209ad6bef3970bf095a2c3721a2dcabdf592a1eb8e44860efdd53d9dabf0de3"
+}

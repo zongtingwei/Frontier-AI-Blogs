@@ -1,0 +1,47 @@
+{
+  "id": "e31c469de74ceefb71b3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/06/edit-form-responses-after-you-submit.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Edit form responses after you submit them in Google Spreadsheets",
+  "published_at": "2010-06-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7028616788849035227",
+  "aliases": [],
+  "feed_published_at": "2010-06-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/06/edit-form-responses-after-you-submit.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-06-17",
+  "content_hash": "f6dc0ce9d3df93547cf074631d5c10c60c5621f243262ce121468333caa55863",
+  "word_count": 154,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/06/edit-form-responses-after-you-submit.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now edit your response to a form after you’ve submitted it"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/e31c469de74ceefb71b3",
+  "classification_input_hash": "d2754696360fabd87a692bf5fcfb471e3646b17c65f91838415c2b652212aee5"
+}

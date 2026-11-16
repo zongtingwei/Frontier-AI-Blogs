@@ -1,0 +1,47 @@
+{
+  "id": "e20cd60d6826225f78bc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/operating-system-device-management-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "See OS version for devices with basic mobile management",
+  "published_at": "2019-04-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5239839010619444365",
+  "aliases": [],
+  "feed_published_at": "2019-04-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/operating-system-device-management-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-04",
+  "content_hash": "5928a1ec33a5d11cdffff0412ad6e39dfa9a127c46311f1615a250b6d6b2e311",
+  "word_count": 347,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/operating-system-device-management-google.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins will be able to see the operating system (OS) version for devices with basic mobile management."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/e20cd60d6826225f78bc",
+  "classification_input_hash": "1934dc666b91bc0fe46dd585f65fa93e7b1f7b804a33bbb645e23df02857bd0c"
+}

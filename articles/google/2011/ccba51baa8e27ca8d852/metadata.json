@@ -1,0 +1,47 @@
+{
+  "id": "ccba51baa8e27ca8d852",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/08/want-to-give-access-to-site-but-not-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Want to give access to a site but not to specific pages? Page-level sharing permissions now in Google Sites",
+  "published_at": "2011-08-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9025823773168237873",
+  "aliases": [],
+  "feed_published_at": "2011-08-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/08/want-to-give-access-to-site-but-not-to.html",
+  "language": "en",
+  "page_published_at": "2011-08-19",
+  "content_hash": "58cf2a333d9af455e25836e93f4bdc31ffaf1406c5c0d11583e1cb53a41a5a0e",
+  "word_count": 253,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/08/want-to-give-access-to-site-but-not-to.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Page-level permissions is now available in Google sites, allowing you to control who can view and edit the site on a page by page basis."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/ccba51baa8e27ca8d852",
+  "classification_input_hash": "7dee53ecd4c5969deaa52d0ee3551a99ad2952a7ef2e92f0b94a2c6b8cf84330"
+}

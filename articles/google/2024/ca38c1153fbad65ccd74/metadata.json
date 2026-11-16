@@ -1,0 +1,56 @@
+{
+  "id": "ca38c1153fbad65ccd74",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_bard-becomes-gemini",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:46+00:00",
+  "title": "Bard 進化為 Gemini，一起試用 Ultra 1.0 版本和全新行動應用程式",
+  "published_at": "2024-02-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_bard-becomes-gemini",
+  "description": "Google 的 AI 聊天機器人 Bard 正式更名為 Gemini，並推出更強大的 Gemini Advanced 版本和專屬行動應用程式，讓使用者能更輕鬆地使用 AI 助手。",
+  "author": {
+    "@type": "Person",
+    "name": "蕭令怡"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+      "label": "Gemini 技術報告"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "f7e7dc144d383bcfad338b9363fe2b06420fc3293d40e90d499adef091c91046",
+  "word_count": 1106,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_bard-becomes-gemini",
+  "last_checked_at": "2026-11-16T11:19:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "透過 Ultra 1.0 模型，Gemini Advanced 能夠處理更複雜的任務與指令，像是程式編寫、邏輯推理",
+    "productivity": "它可以幫助你處理更進階的程式編碼的情境，成為激盪想法的夥伴"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:56+00:00",
+  "content_updated_at": "2026-11-16T11:19:56+00:00",
+  "path": "articles/google/2024/ca38c1153fbad65ccd74",
+  "classification_input_hash": "be4b3a8ed1329e2c93656baa7e98a88347a29667357b72dae7b307f981448276"
+}

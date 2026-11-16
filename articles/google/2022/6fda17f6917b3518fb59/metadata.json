@@ -1,0 +1,54 @@
+{
+  "id": "6fda17f6917b3518fb59",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/our-new-quantum-virtual-machine-will-accelerate-research-and-help-people-learn-quantum-computing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:20+00:00",
+  "title": "Our new Quantum Virtual Machine will accelerate research and help people learn quantum computing",
+  "published_at": "2022-07-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/our-new-quantum-virtual-machine-will-accelerate-research-and-help-people-learn-quantum-computing",
+  "description": "Google announces its new Quantum Virtual Machine",
+  "author": {
+    "@type": "Person",
+    "name": "Catherine Vollgraff Heidweiller"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2111.02396"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2111.02396",
+      "label": "on this site"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "73b06979c85e8c0a487f2ff6e5f2505eb482331e5c3f34666e54765f38530318",
+  "word_count": 592,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/our-new-quantum-virtual-machine-will-accelerate-research-and-help-people-learn-quantum-computing",
+  "last_checked_at": "2026-11-16T11:05:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This, combined with processor-like output makes the QVM a great tool for prototyping, testing and optimizing your quantum circuit for near term quantum hardware."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:27+00:00",
+  "content_updated_at": "2026-11-16T11:05:27+00:00",
+  "path": "articles/google/2022/6fda17f6917b3518fb59",
+  "classification_input_hash": "bfd11cb930b0e6097a4eb66685f86dd40755b7e54558e9b262681d1157e5ce75"
+}

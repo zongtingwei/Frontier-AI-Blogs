@@ -1,0 +1,47 @@
+{
+  "id": "21c8530d3e848bc9a45e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/01/google-credential-provider-windows-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Deploy and manage Google Credential Provider for Windows via the Admin console",
+  "published_at": "2021-01-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4094085257607147235",
+  "aliases": [],
+  "feed_published_at": "2021-01-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/01/google-credential-provider-windows-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-01-11",
+  "content_hash": "a09c890fafb227be17562867a5e1d12c9fcfac7ebf21f69f2c5b6e28b3c40db8",
+  "word_count": 505,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/01/google-credential-provider-windows-admin-console.html",
+  "last_checked_at": "2026-11-16T11:11:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This can make setting up and updating GCPW deployments less manual and time-consuming for if you don’t have standard software deployment tools."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:37+00:00",
+  "content_updated_at": "2026-11-16T11:11:37+00:00",
+  "path": "articles/google/2021/21c8530d3e848bc9a45e",
+  "classification_input_hash": "a0505c0ba43f8f9c50e22d34c0d4bafb7bc7d32967d9fee893e10896cd9a96ca"
+}

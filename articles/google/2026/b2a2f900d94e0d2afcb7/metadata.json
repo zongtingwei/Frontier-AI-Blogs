@@ -1,0 +1,54 @@
+{
+  "id": "b2a2f900d94e0d2afcb7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/bett-2026-gemini-classroom-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:45+00:00",
+  "title": "Transform teaching and learning with updates to Gemini and Google Classroom",
+  "published_at": "2026-01-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/bett-2026-gemini-classroom-updates",
+  "description": "Save time and do your best work with new capabilities, like practice SATs in Gemini, and audio and video recordings in Google Classroom.",
+  "author": {
+    "@type": "Person",
+    "name": "Brittany Mennuti"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/gfe_bett26_launch_guide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/gfe_bett26_launch_guide.pdf",
+      "label": "announcing updates"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "15d38b8b682082bb6908456634512630ceec9f506f81b9c6a994b4bbf1fca434",
+  "word_count": 1130,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/bett-2026-gemini-classroom-updates",
+  "last_checked_at": "2026-11-16T11:34:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "drafting assignments or summarizing student progress"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:55+00:00",
+  "content_updated_at": "2026-11-16T11:34:55+00:00",
+  "path": "articles/google/2026/b2a2f900d94e0d2afcb7",
+  "classification_input_hash": "84bd57b2c0a636eaf7410cb117c53933c9b2825c3ffc8560084e952a30c6eb67"
+}

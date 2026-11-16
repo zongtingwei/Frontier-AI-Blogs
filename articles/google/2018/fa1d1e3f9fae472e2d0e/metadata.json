@@ -1,0 +1,47 @@
+{
+  "id": "fa1d1e3f9fae472e2d0e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/12/use-organizational-units-to-compare-g-suite-admin.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Compare G Suite adoption and use between organizational units",
+  "published_at": "2018-12-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5959353216869942515",
+  "aliases": [],
+  "feed_published_at": "2018-12-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/12/use-organizational-units-to-compare-g-suite-admin.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-12-18",
+  "content_hash": "7cbdfa6500781c30d46d21f82d229d07dbf9ea66f030ecfafb4c1eea76197866",
+  "word_count": 265,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/12/use-organizational-units-to-compare-g-suite-admin.html",
+  "last_checked_at": "2026-11-16T11:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Compare G Suite usage across OUs - You can drill down to see metrics such as drive storage, active users, and more at an OU level"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:26+00:00",
+  "content_updated_at": "2026-11-16T11:12:26+00:00",
+  "path": "articles/google/2018/fa1d1e3f9fae472e2d0e",
+  "classification_input_hash": "4ad805b3be2fa78068d793486fa5430e9fc0113a002d521ecb85f38043db1c84"
+}

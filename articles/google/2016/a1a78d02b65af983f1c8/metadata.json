@@ -1,0 +1,47 @@
+{
+  "id": "a1a78d02b65af983f1c8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/09/improving-deduplication-flow-when.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Improving the deduplication flow when uploading to Google Drive",
+  "published_at": "2016-09-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3357447849019598449",
+  "aliases": [],
+  "feed_published_at": "2016-09-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/09/improving-deduplication-flow-when.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-09-06",
+  "content_hash": "26bad0cee45e4b858ceba178c090df23798f98aadf253ec4a39e1db530c922c3",
+  "word_count": 236,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/09/improving-deduplication-flow-when.html",
+  "last_checked_at": "2026-11-16T11:13:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "when users upload files that have the same filename as an existing file, they’ll be deduplicated, and the old file will be in revision history"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:00+00:00",
+  "content_updated_at": "2026-11-16T11:13:00+00:00",
+  "path": "articles/google/2016/a1a78d02b65af983f1c8",
+  "classification_input_hash": "b7ca89a217449bd37fb0a4e079684064d8c5012533e360ae230c22c46b704393"
+}

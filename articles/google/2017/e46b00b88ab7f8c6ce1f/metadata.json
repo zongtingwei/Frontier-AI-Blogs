@@ -1,0 +1,47 @@
+{
+  "id": "e46b00b88ab7f8c6ce1f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/10/8-swift-steps-g-suite-admins-can-take.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "8 swift steps G Suite admins can take to secure business data",
+  "published_at": "2017-10-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8964602193354691506",
+  "aliases": [],
+  "feed_published_at": "2017-10-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/10/8-swift-steps-g-suite-admins-can-take.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-10-12",
+  "content_hash": "fde7a807420759d88b9f0b9f6d688be920dc5f5def0769b199b8ce432b5aa643",
+  "word_count": 683,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/10/8-swift-steps-g-suite-admins-can-take.html",
+  "last_checked_at": "2026-11-16T11:12:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "key security controls that you can deploy with just a few clicks to get more fine-grained control of your organization's security"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:51+00:00",
+  "content_updated_at": "2026-11-16T11:12:51+00:00",
+  "path": "articles/google/2017/e46b00b88ab7f8c6ce1f",
+  "classification_input_hash": "9237d97746bb182996a37c0f595848705a9ee99ae0858738a5e416eef52428fd"
+}

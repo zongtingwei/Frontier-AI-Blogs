@@ -1,0 +1,46 @@
+{
+  "id": "1739a6e8f9b8d2ab9c20",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-drop-december-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:15+00:00",
+  "title": "Find out what’s new in the Gemini app in December's Gemini Drop.",
+  "published_at": "2025-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-drop-december-2025",
+  "description": "Gemini Drops is our regular monthly update on how to get the most out of the Gemini app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7922c5994b034b009b71b1f0b8723de3da666b7551e85178d4e66ab803fe481a",
+  "word_count": 164,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-drop-december-2025",
+  "last_checked_at": "2026-11-16T11:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Use your finger or cursor to circle, draw, or annotate directly on an image to tell Gemini where to make changes.",
+    "productivity": "you can now add notebooks as sources. Combine them with notes and research for more grounded responses."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:22+00:00",
+  "content_updated_at": "2026-11-16T11:09:22+00:00",
+  "path": "articles/google/2025/1739a6e8f9b8d2ab9c20",
+  "classification_input_hash": "ad882ca7c3e4165f9506e692bf8756d925d4d5ff80f1ac7e74413b7d0b20d401"
+}

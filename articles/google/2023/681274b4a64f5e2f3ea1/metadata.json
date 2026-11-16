@@ -1,0 +1,50 @@
+{
+  "id": "681274b4a64f5e2f3ea1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/12/turn-client-side-encryption-on-by-default.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Set client-side encryption as the default mode for new emails, events, and files ",
+  "published_at": "2023-12-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4907839906718242532",
+  "aliases": [],
+  "feed_published_at": "2023-12-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/12/turn-client-side-encryption-on-by-default.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/google-workspace-encryption-wp.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/google-workspace-encryption-wp.pdf",
+      "label": "at rest and in transit between our facilities"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2023-12-05",
+  "content_hash": "4d7bfa0854ee0d0d746f805b5d94b1446b89bee9a771954117b56c6422a1e5b8",
+  "word_count": 460,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/12/turn-client-side-encryption-on-by-default.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/681274b4a64f5e2f3ea1",
+  "classification_input_hash": "73e299dae5cf25dbfd5ba46a5db12a73daf432fd126fe2216733929163dc6654"
+}

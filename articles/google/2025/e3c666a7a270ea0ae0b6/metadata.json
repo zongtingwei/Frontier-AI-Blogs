@@ -1,0 +1,47 @@
+{
+  "id": "e3c666a7a270ea0ae0b6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:18+00:00",
+  "title": "Create on-brand marketing content for your business with Pomelli",
+  "published_at": "2025-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli",
+  "description": "Pomelli, our newest experiment from Google Labs and DeepMind, is here to help you create on-brand marketing content.",
+  "author": {
+    "@type": "Person",
+    "name": "Daniel Adonai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f92bd64ccb77fe951f7ba0591b9e32d98e55e43b42bb867ef857875c9049596c",
+  "word_count": 463,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli",
+  "last_checked_at": "2026-11-16T11:19:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Pomelli is an AI marketing tool designed to help SMBs more easily generate scalable, on-brand social media campaigns"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:27+00:00",
+  "content_updated_at": "2026-11-16T11:19:27+00:00",
+  "path": "articles/google/2025/e3c666a7a270ea0ae0b6",
+  "classification_input_hash": "31edc7a7a2c358921958c58f2cac2e20197567104af93e34dfd553c5e6038162"
+}

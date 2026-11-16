@@ -1,0 +1,47 @@
+{
+  "id": "6aa8e5782ab59b9ef0e4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/google-meet-call-control-usb-peripheral-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Google Meet call control for USB peripheral devices",
+  "published_at": "2022-08-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7469413734751869701",
+  "aliases": [],
+  "feed_published_at": "2022-08-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/google-meet-call-control-usb-peripheral-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-12",
+  "content_hash": "00f5a52a5a45c51bd0d4465f182e1956bf18f3b709ccaf61fb433f5becfb4aa8",
+  "word_count": 365,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/google-meet-call-control-usb-peripheral-devices.html",
+  "last_checked_at": "2026-11-16T11:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can conveniently mute or unmute yourself using USB peripheral devices"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:57+00:00",
+  "content_updated_at": "2026-11-16T11:10:57+00:00",
+  "path": "articles/google/2022/6aa8e5782ab59b9ef0e4",
+  "classification_input_hash": "316ad2f9dd19c915fc84397736533e2f2079cc16991869c11ef2ab17e661cf54"
+}

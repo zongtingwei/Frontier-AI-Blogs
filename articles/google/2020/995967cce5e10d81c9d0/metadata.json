@@ -1,0 +1,43 @@
+{
+  "id": "995967cce5e10d81c9d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/can-ai-make-me-trendier",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:58+00:00",
+  "title": "Can AI make me trendier?",
+  "published_at": "2020-12-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/can-ai-make-me-trendier",
+  "description": "I recently found myself wondering if I could build an app that combined trendsetters’ sense of style with AI’s efficiency to help me out a little.",
+  "author": {
+    "@type": "Person",
+    "name": "Dale Markowitz"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1d0a6a8bdf635f4cab9d05e70194382355b0489f953c546b46559f2372334d38",
+  "word_count": 687,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/can-ai-make-me-trendier",
+  "last_checked_at": "2026-11-16T11:19:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:08+00:00",
+  "content_updated_at": "2026-11-16T11:19:08+00:00",
+  "path": "articles/google/2020/995967cce5e10d81c9d0",
+  "classification_input_hash": "0d512a18a6f27ef6eee6ff15b54a86fdf3c53cda1cb1f96521a74d7ab8094835"
+}

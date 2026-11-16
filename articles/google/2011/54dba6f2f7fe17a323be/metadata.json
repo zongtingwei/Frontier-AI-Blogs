@@ -1,0 +1,47 @@
+{
+  "id": "54dba6f2f7fe17a323be",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "More control for Administrators for Google Cloud Connect for Microsoft Office",
+  "published_at": "2011-04-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-218589813379530545",
+  "aliases": [],
+  "feed_published_at": "2011-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-14",
+  "content_hash": "abe5c458e6b44975a06fa15a728f4020018a643afe5341d16215d4c6869e11e8",
+  "word_count": 145,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins to control a user’s ability to install the Google Cloud Connect for Microsoft Office plugin."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/54dba6f2f7fe17a323be",
+  "classification_input_hash": "ceb636dce26dabbbb6435c882392ba1cfdb5d826a94573f2eb07d32be12d24dd"
+}

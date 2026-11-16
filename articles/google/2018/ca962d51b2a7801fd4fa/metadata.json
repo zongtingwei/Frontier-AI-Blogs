@@ -1,0 +1,43 @@
+{
+  "id": "ca962d51b2a7801fd4fa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/engineered-renewal-google-cloud-etsy-and-sustainability",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-10-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:36+00:00",
+  "title": "Engineered for renewal: Google Cloud, Etsy and sustainability",
+  "published_at": "2018-04-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-10-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/engineered-renewal-google-cloud-etsy-and-sustainability",
+  "description": "To deliver a buying and selling experience that currently supports approximately 1.9 million entrepreneurs, Etsy recently committed to Google Cloud Platform to help them scale and connect Etsy buyers and sellers globally. Sustainability played a major part in their decision.",
+  "author": {
+    "@type": "Person",
+    "name": "Quentin Hardy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "25c6d47536fcf9e0ab680ec9050c53410322dbe9994219b589afe782aa4c1b7a",
+  "word_count": 1384,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/engineered-renewal-google-cloud-etsy-and-sustainability",
+  "last_checked_at": "2026-11-16T11:20:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:47+00:00",
+  "content_updated_at": "2026-11-16T11:20:47+00:00",
+  "path": "articles/google/2018/ca962d51b2a7801fd4fa",
+  "classification_input_hash": "4f88fc7f7c26751b9d7f0b6523984538f1750ebae45cb4ad458138c8f3c4b387"
+}

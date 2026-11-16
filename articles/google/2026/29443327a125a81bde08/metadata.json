@@ -1,0 +1,49 @@
+{
+  "id": "29443327a125a81bde08",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/hotai-motor-accelerates-digital-transformation-with-gemini-enterprise",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:16+00:00",
+  "title": "和泰汽車導入 Gemini Enterprise 將 AI 代理轉化為驅動企業數位轉型的關鍵引擎",
+  "published_at": "2026-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-30",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/hotai-motor-accelerates-digital-transformation-with-gemini-enterprise",
+  "description": "和泰汽車與 Google Cloud 合作，啟動「AI First」轉型願景。透過導入 Gemini Enterprise 企業級 AI 平台，藉由 AI 代理協助員工處理繁瑣庶務並優化工作流程 ，不僅成功落實了「全員 AI 賦能」的企業文化 ，更成功地讓員工心力更專注於具高價值與創造性的策略思維，實現「降本增效」與「精準決策」的營運目標 。",
+  "author": {
+    "@type": "Person",
+    "name": "陳愷新"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "34736f2f268d74ff7f98cf29ee8223c24c831c809322f6ce21341b663bfc8529",
+  "word_count": 1034,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/hotai-motor-accelerates-digital-transformation-with-gemini-enterprise",
+  "last_checked_at": "2026-11-16T11:18:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "AI 中台整合了 Google Cloud 強大的模型資源與彈性的運算能力，協助 IT 團隊能針對零件需求預測、維修進度優化等不同業務場景，進行精準的模型訓練與部署",
+    "productivity": "透過 Gemini Enterprise 中無程式碼的 Agent Designer，讓員工將其對市場動態、商品資訊與法規細節等專業知識打造為專業領域的「AI 助手」"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:26+00:00",
+  "content_updated_at": "2026-11-16T11:18:26+00:00",
+  "path": "articles/google/2026/29443327a125a81bde08",
+  "classification_input_hash": "d0595f08aa1408f93e08024bffb3886003d147fbadac9b624b60efb893648cb2"
+}

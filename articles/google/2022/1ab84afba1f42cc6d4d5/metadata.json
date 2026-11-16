@@ -1,0 +1,69 @@
+{
+  "id": "1ab84afba1f42cc6d4d5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:39+00:00",
+  "title": "AlphaFold: Using AI for scientific discovery",
+  "published_at": "2022-01-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery",
+  "description": "We’re excited to share DeepMind’s first significant milestone in demonstrating how artificial intelligence research can drive and accelerate new scientific discoveries. With a strongly interdisciplin…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Andrew Senior"
+    },
+    {
+      "@type": "Person",
+      "name": "John Jumper"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-using-ai-for-scientific-discovery/A7D_AlphaFold.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-using-ai-for-scientific-discovery/A7D_AlphaFold.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c74c4a5751031ca55d2df49efdcbbf226de44b9c3d2f63fa9a3b689d256ab3df",
+  "word_count": 1484,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery",
+  "last_checked_at": "2026-11-16T11:03:46+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The 3D models of proteins that AlphaFold generates are far more accurate than any that have come before—making significant progress on one of the core challenges in biology."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:46+00:00",
+  "content_updated_at": "2026-11-16T11:03:46+00:00",
+  "path": "articles/google/2022/1ab84afba1f42cc6d4d5",
+  "classification_input_hash": "01a359494b4cc589b5ec0b7dbee5e501664afd238623b297710bfa9559fa512a"
+}

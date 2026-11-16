@@ -1,0 +1,80 @@
+{
+  "id": "72c4be3a0e5521caebf8",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:15+00:00",
+  "title": "How AlphaChip transformed computer chip design",
+  "published_at": "2024-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design",
+  "description": "Our AI method has accelerated and optimized chip design, and its superhuman chip layouts are used in hardware around the world. AlphaChip was one of the first reinforcement learning approaches used t…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Anna Goldie"
+    },
+    {
+      "@type": "Person",
+      "name": "Azalia Mirhoseini"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/pdf/2004.10746",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-research/circuit_training",
+    "https://github.com/google-research/circuit_training/?tab=readme-ov-file#PreTrainedModelCheckpoint",
+    "https://github.com/google-research/circuit_training/blob/main/docs/PRETRAINING.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2004.10746",
+      "label": "preprint"
+    },
+    {
+      "url": "https://github.com/google-research/circuit_training",
+      "label": "open sourced"
+    },
+    {
+      "url": "https://github.com/google-research/circuit_training/?tab=readme-ov-file#PreTrainedModelCheckpoint",
+      "label": "pre-trained checkpoint"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2004.10746",
+      "label": "Read our 2020 preprint"
+    },
+    {
+      "url": "https://github.com/google-research/circuit_training/blob/main/docs/PRETRAINING.md",
+      "label": "See our pre-training tutorial"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6d1712505f71131fe7010763b7da323893a4664a71e954054c87c1165add3e1a",
+  "word_count": 1386,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design",
+  "last_checked_at": "2026-11-16T11:04:21+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:21+00:00",
+  "content_updated_at": "2026-11-16T11:04:21+00:00",
+  "path": "articles/google/2024/72c4be3a0e5521caebf8",
+  "classification_input_hash": "449008221b2adf8d3d2ff1b33b2b5644172c3b252d23bdcabbef9430dfba7cbe"
+}

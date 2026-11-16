@@ -1,0 +1,44 @@
+{
+  "id": "ad5fe7a1566c3140aa4d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/mixboard",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:22+00:00",
+  "title": "Mixboard is a new way to visualize your ideas from Google Labs.",
+  "published_at": "2025-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/mixboard",
+  "description": "Mixboard is an experimental, AI-powered visual brainstorming tool that helps you explore, expand and refine ideas.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e9e088610b580f218b7d5ede584c7d01ad5d1af8ed9f6026b0d6a60df78aa0c7",
+  "word_count": 458,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/mixboard",
+  "last_checked_at": "2026-11-16T11:18:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Edit your boards with natural language to do things like make small changes, combine images and more, with our new image editing model Nano Banana"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:33+00:00",
+  "content_updated_at": "2026-11-16T11:18:33+00:00",
+  "path": "articles/google/2025/ad5fe7a1566c3140aa4d",
+  "classification_input_hash": "b04cec1722ba328a77f1328722eb1e31aeadf51fec3e02a2274b0cb431f95649"
+}

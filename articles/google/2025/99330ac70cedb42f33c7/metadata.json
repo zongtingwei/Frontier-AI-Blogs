@@ -1,0 +1,43 @@
+{
+  "id": "99330ac70cedb42f33c7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-earth-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:43+00:00",
+  "title": "Google Earth AI: Our state-of-the-art geospatial AI models",
+  "published_at": "2025-07-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-earth-ai",
+  "description": "Google Earth AI is our collection of geospatial models and datasets to help tackle the planet's most critical needs.",
+  "author": {
+    "@type": "Person",
+    "name": "Chris Phillips"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bc494c179541a610abd326e551f996e0071b418e3b5e56e0547e389eb37a3464",
+  "word_count": 160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-earth-ai",
+  "last_checked_at": "2026-11-16T11:07:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:50+00:00",
+  "content_updated_at": "2026-11-16T11:07:50+00:00",
+  "path": "articles/google/2025/99330ac70cedb42f33c7",
+  "classification_input_hash": "8f4f18413806f56f8d241d357a8cb86d2ce6420c378fec6cb572d679e9163842"
+}

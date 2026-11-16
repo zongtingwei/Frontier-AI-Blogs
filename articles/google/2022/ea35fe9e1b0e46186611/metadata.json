@@ -1,0 +1,43 @@
+{
+  "id": "ea35fe9e1b0e46186611",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/sign-up-today-for-code-jams-2022-competitions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:07+00:00",
+  "title": "Sign up today for Code Jam’s 2022 competitions",
+  "published_at": "2022-03-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/sign-up-today-for-code-jams-2022-competitions",
+  "description": "Register today for Code Jam's 2022 programming competitions.",
+  "author": {
+    "@type": "Person",
+    "name": "Chelsea Lieb"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6e9d3d3af3b08b8aa13e1b296e5d294773eb0d4b6b68649e84ce76e37df85dae",
+  "word_count": 345,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/sign-up-today-for-code-jams-2022-competitions",
+  "last_checked_at": "2026-11-16T11:11:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:15+00:00",
+  "content_updated_at": "2026-11-16T11:11:15+00:00",
+  "path": "articles/google/2022/ea35fe9e1b0e46186611",
+  "classification_input_hash": "e3de472c16655fcaf22b4262a80eab577788f983bda77b035dce4a877c5ac89a"
+}

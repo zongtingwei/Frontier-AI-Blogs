@@ -1,0 +1,51 @@
+{
+  "id": "625615e2d52048ff0eea",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gram: Assessing sabotage propensities via automated alignment auditing",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2605.30322",
+  "canonical_url": "https://arxiv.org/pdf/2605.30322",
+  "final_url": "https://arxiv.org/pdf/2605.30322",
+  "aliases": [
+    "https://arxiv.org/pdf/2605.30322"
+  ],
+  "published_at": "2026-05-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/625615e2d52048ff0eea",
+  "content_hash": "f7fef39fcb846046d4a26118c83ce85c2c8d9c0513553162597c4164e1b4e08d",
+  "file_hash": "f2cc1131ca0ad4e087a7622bb8a5424b137be73a060508d38588463ebde6b35e",
+  "file_path": "files/f2cc1131ca0ad4e087a7622bb8a5424b137be73a060508d38588463ebde6b35e.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f2cc1131ca0ad4e087a7622bb8a5424b137be73a060508d38588463ebde6b35e",
+      "content_hash": "f7fef39fcb846046d4a26118c83ce85c2c8d9c0513553162597c4164e1b4e08d",
+      "path": "files/f2cc1131ca0ad4e087a7622bb8a5424b137be73a060508d38588463ebde6b35e.pdf",
+      "archived_at": "2026-11-16T15:32:04+00:00"
+    }
+  ],
+  "word_count": 15383,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:04+00:00",
+  "last_checked_at": "2026-11-16T15:32:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/securing-the-future-of-ai-agents"
+  ],
+  "content_updated_at": "2026-11-16T15:32:04+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:04+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "418852e96158dd63c713",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/titan-security-key-google-store",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:03+00:00",
+  "title": "The latest Titan Security Key is in the Google Store",
+  "published_at": "2023-11-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/titan-security-key-google-store",
+  "description": "During today’s Aspen Cyber Summit in New York City, we rolled out the latest version of our Titan Security Key — now available on the Google Store. Throughout 2024, we’ll also begin distributing 100,000 of these new security keys at no cost to global high risk users alongside our industry partners.Why we started with security keysStolen passwords are one of the biggest threats to online security, and we first introduced the Titan Security Key in 2018 to defend against phishing attacks, stopping bad actors from accessing your Google Account. However, we think the best way to eliminate the risks of passwords is to get rid of them altogether. That’s why we helped develop passkeys and announced support for passkeys across all Google Accounts earlier this year. Passkeys are a simpler, safer way to sign into your accounts — without the need for a password. They use FIDO2 credentials and cryptography, so you can use your existing devices to securely confirm who you are.The passkey friendly Titan Security KeyWe’re excited about the potential of passkeys, but know there’s no security silver bullet for everyone. Some people require a solution not dependent on smartphones or use devices that don’t support passkeys — everyone has different approaches to security, but we all share one goal: stop attacks. That’s why we intentionally designed the latest Titan Security Keys to encompass the secure cryptography of passkeys on a portable piece of hardware.The two newly introduced models will replace our current USB-A and USB-C devices — and both will provide NFC capabilities for easy and fast connections with mobile devices. The new keys are also able to store more than 250 unique passkeys — enough storage for users to register them with all their favorite services supporting passkeys — which makes them best-in-class among FIDO2 security keys.",
+  "author": {
+    "@type": "Person",
+    "name": "Christiaan Brand"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a0f03987509face4254ce84c01877cc969c332c1b8699f82d9885bd86d68f7ba",
+  "word_count": 812,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/titan-security-key-google-store",
+  "last_checked_at": "2026-11-16T11:06:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:10+00:00",
+  "content_updated_at": "2026-11-16T11:06:10+00:00",
+  "path": "articles/google/2023/418852e96158dd63c713",
+  "classification_input_hash": "f4101c76c037fb6ed252ad4d2e67a86126cd02b69a9371ebc4bb5040c6098842"
+}

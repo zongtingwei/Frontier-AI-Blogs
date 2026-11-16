@@ -8,7 +8,8 @@
   "title": "Qwen3.8-LiveTranslate: Names the speaker. Carries the meaning.",
   "published_at": "2026-09-18",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-09-18",
   "date_source": "official_feed",
@@ -42,5 +43,8 @@
   "first_archived_at": "2026-11-16T07:13:35+00:00",
   "content_updated_at": "2026-11-16T07:13:35+00:00",
   "path": "articles/qwen/2026/f85b577ab6aee0260a32",
-  "classification_input_hash": "62be2ff140abdca3c1b92bf3b1592ad3ee275ee6ae2237f8026cd1bc54dfe6f9"
+  "classification_input_hash": "62be2ff140abdca3c1b92bf3b1592ad3ee275ee6ae2237f8026cd1bc54dfe6f9",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.8-livetranslate",
+  "source_language": "en-US"
 }

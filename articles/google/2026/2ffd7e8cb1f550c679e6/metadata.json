@@ -1,0 +1,61 @@
+{
+  "id": "2ffd7e8cb1f550c679e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Introducing the Multimodal Knowledge Agent benchmark",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark",
+  "description": "Google introduces the MKA benchmark to evaluate how agents reason across complex visual tasks. See how Gemini 4 Carbon performs. Read the report.",
+  "author": {
+    "@type": "Person",
+    "name": "Rohan Doshi"
+  },
+  "resources": [
+    "https://huggingface.co/datasets/google/multimodal-knowledge-agent",
+    "https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/datasets/google/multimodal-knowledge-agent",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf",
+      "label": "technical report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0aa53fc8862050f839094fd701f754be97f543c24f43a9991675fd5ad215f2b1",
+  "word_count": 712,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark",
+  "last_checked_at": "2026-11-16T11:17:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we're launching MKA (Multimodal Knowledge Agent), a new benchmark built to evaluate how agents reason across visually complex files",
+    "productivity": "Across many industries, day-to-day work is deeply visual — from cross-referencing architectural blueprints and tracing engineering schematics to synthesizing findings into polished decks, reports, and spreadsheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:30+00:00",
+  "content_updated_at": "2026-11-16T11:17:30+00:00",
+  "path": "articles/google/2026/2ffd7e8cb1f550c679e6",
+  "classification_input_hash": "e3c2ac953242a74ffa2c6b1cfaedfc1ceddb5964d92b9dba2c41bf9b606830f3"
+}

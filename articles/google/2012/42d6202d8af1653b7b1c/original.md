@@ -1,0 +1,5 @@
+# Gmail is now available in Welsh and Latin American Spanish
+
+Source: https://workspaceupdates.googleblog.com/2012/05/gmail-is-now-available-in-welsh-and.html
+
+End-users can now select Welsh and Latin American Spanish as the default language in Gmail Settings.<br><br><b>Release track:</b><br>Rapid <br><br><b>Editions included:</b><br>Google Apps, Google Apps for Business, Government and Education <br><br><b>Languages included:</b><br>All languages supported <br><br><b>For more information:</b><br><a href="http://gmailblog.blogspot.com/2012/05/gmail-now-available-in-welsh-and-latin.html">http://gmailblog.blogspot.com/2012/05/gmail-now-available-in-welsh-and-latin.html</a><br><br><a href="http://whatsnew.googleapps.com"><b>whatsnew.googleapps.com</b></a><br><a href="http://feedburner.google.com/fb/a/mailverify?uri=GoogleAppsUpdates&amp;loc=en_US"><b>Get these product update alerts by email</b></a><br><a href="http://fusion.google.com/add?source=atgs&feedurl=http%3A//feeds.feedburner.com/GoogleAppsUpdates"><b>Subscribe to the RSS feed of these updates</b></a>

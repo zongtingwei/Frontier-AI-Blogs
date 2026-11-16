@@ -1,0 +1,47 @@
+{
+  "id": "f22571323903e5c9f457",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/08/check-out-most-recent-g-suite-launches_30.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Check out the most recent G Suite launches",
+  "published_at": "2017-08-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1463649727433628872",
+  "aliases": [],
+  "feed_published_at": "2017-08-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/08/check-out-most-recent-g-suite-launches_30.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-08-30",
+  "content_hash": "9f2ed61537b0f4036967b14a67331704004f10780fec372bec911cb082b977d1",
+  "word_count": 57,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/08/check-out-most-recent-g-suite-launches_30.html",
+  "last_checked_at": "2026-11-16T11:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a new resource for admins: What’s new in G Suite? Don’t forget to visit the page regularly for a list of the most recent launches"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:52+00:00",
+  "content_updated_at": "2026-11-16T11:12:52+00:00",
+  "path": "articles/google/2017/f22571323903e5c9f457",
+  "classification_input_hash": "54e0cc508fd42bf7d47c81df158fc985795f7328edcaacff2e0497910fc04a03"
+}

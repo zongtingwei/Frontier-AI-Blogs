@@ -1,0 +1,47 @@
+{
+  "id": "f45ea57bacbe96edfb92",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/08/google-classroom-improvements-invite-link-sis-export.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Improvements to Google Classroom: class links, SIS export, Applied Digital Skills integration, and more",
+  "published_at": "2020-08-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2441147514245741108",
+  "aliases": [],
+  "feed_published_at": "2020-08-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/08/google-classroom-improvements-invite-link-sis-export.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-08-11",
+  "content_hash": "e64acfb269ac5959bd289ff3d5e35f813b560ef0a189a088fd2d5dc4ff57b4ef",
+  "word_count": 336,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/08/google-classroom-improvements-invite-link-sis-export.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "New to-do widgets: We’re adding a to-do widget for students and a to-review widget for teachers to help keep track of work in Google Classroom."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/f45ea57bacbe96edfb92",
+  "classification_input_hash": "655441078dd8c1f7c56a2d38eb03c2eafe0e5198dd28948af716d7e32a17606d"
+}

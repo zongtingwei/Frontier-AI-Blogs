@@ -1,0 +1,47 @@
+{
+  "id": "d74c99e400450b6bf383",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Easily find and set time zones in Google Calendar by searching for city or country",
+  "published_at": "2026-03-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-783682983966123670",
+  "aliases": [],
+  "feed_published_at": "2026-03-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:12+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html",
+  "language": "en",
+  "page_published_at": "2026-03-16",
+  "content_hash": "ee8cafaf52aa5493e462978098bc81b574bbc49dc7fe026cada3dc4ccda6775d",
+  "word_count": 204,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/easily-find-and-set-time-zones-in-Google-Calendar-by-searching-for-city-or-country.html",
+  "last_checked_at": "2026-11-16T11:06:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now simply search for and select a specific city or country, making it easier to coordinate and schedule with others in different time zones."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:12+00:00",
+  "content_updated_at": "2026-11-16T11:06:12+00:00",
+  "path": "articles/google/2026/d74c99e400450b6bf383",
+  "classification_input_hash": "c949c840d13cce2db493b99138e393285a4be6bdfa4969d03631c805bf358393"
+}

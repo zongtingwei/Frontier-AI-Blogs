@@ -1,0 +1,56 @@
+{
+  "id": "7103393a830a13cdb224",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:35+00:00",
+  "title": "NotebookLM now lets you listen to a conversation about your sources",
+  "published_at": "2024-09-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews",
+  "description": "NotebookLM is releasing Audio Overviews, which turns your sources into an engaging discussion.",
+  "author": {
+    "@type": "Person",
+    "name": "Biao Wang"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/NotebookLM_Audio_Overview_Sample_Transcript.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/NotebookLM_Audio_Overview_Sample_Transcript.pdf",
+      "label": "You can read the transcript at this link."
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "aea49080b873bec2f3c4a157079feb0a3de6aed602b8295ec3b7c5af1976f2b3",
+  "word_count": 403,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-overviews",
+  "last_checked_at": "2026-11-16T11:06:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With one click, two AI hosts start up a lively “deep dive” discussion based on your sources. They summarize your material, make connections between topics, and banter back and forth.",
+    "productivity": "In your Notebook guide, click on the “Generate” button to create an Audio Overview."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:40+00:00",
+  "content_updated_at": "2026-11-16T11:06:40+00:00",
+  "path": "articles/google/2024/7103393a830a13cdb224",
+  "classification_input_hash": "a0805e1e96bec1f7e3c701e43e7c00ffe0e75f4d1cb356c45546ee409c860186"
+}

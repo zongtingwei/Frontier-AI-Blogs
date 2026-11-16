@@ -1,0 +1,73 @@
+{
+  "id": "a4f43e9d9f077074e467",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/navigating-with-grid-like-representations-in-artificial-agents",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:04+00:00",
+  "title": "Navigating with grid-like representations in artificial agents",
+  "published_at": "2018-05-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/navigating-with-grid-like-representations-in-artificial-agents",
+  "description": "Most animals, including humans, are able to flexibly navigate the world they live in – exploring new areas, returning quickly to remembered places, and taking shortcuts. Indeed, these abilities feel …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Andrea Banino"
+    },
+    {
+      "@type": "Person",
+      "name": "Dharshan Kumaran"
+    },
+    {
+      "@type": "Person",
+      "name": "Caswell Barry"
+    },
+    {
+      "@type": "Person",
+      "name": "Benigno Uria"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/navigating-with-grid-like-representations-in-artificial-agents/Vector-based%20Navigation%20using%20Grid-like%20Representations%20in%20Artificial%20Agents.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/navigating-with-grid-like-representations-in-artificial-agents/Vector-based%20Navigation%20using%20Grid-like%20Representations%20in%20Artificial%20Agents.pdf",
+      "label": "PDF"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f1c17b3361421fd2ead2bf61f5526698bd91b61751bfc227c6517db9d2dc949a",
+  "word_count": 1253,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/navigating-with-grid-like-representations-in-artificial-agents",
+  "last_checked_at": "2026-11-16T11:04:11+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we developed an artificial agent to test the theory that grid cells support vector-based navigation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:11+00:00",
+  "content_updated_at": "2026-11-16T11:04:11+00:00",
+  "path": "articles/google/2018/a4f43e9d9f077074e467",
+  "classification_input_hash": "01f3e5cc8a73511b0636a68040491333d6f4c1ad76486448d2e306ca8d675cdf"
+}

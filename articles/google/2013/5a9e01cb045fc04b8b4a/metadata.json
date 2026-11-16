@@ -1,0 +1,43 @@
+{
+  "id": "5a9e01cb045fc04b8b4a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/design/art-copy-code-series-of-experiments-to",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:13+00:00",
+  "title": "Art, Copy & Code: a series of experiments to re-imagine advertising",
+  "published_at": "2013-03-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/design/art-copy-code-series-of-experiments-to",
+  "description": "Art, Copy & Code is a series of projects and experiments to show how creativity and technology can work hand in hand.",
+  "author": {
+    "@type": "Person",
+    "name": "Aman Govil"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c56d9686e3b9981f89c283f5210f6d865093975e865c8fa63b388fc34d9e5a12",
+  "word_count": 443,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/design/art-copy-code-series-of-experiments-to",
+  "last_checked_at": "2026-11-16T11:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:21+00:00",
+  "content_updated_at": "2026-11-16T11:13:21+00:00",
+  "path": "articles/google/2013/5a9e01cb045fc04b8b4a",
+  "classification_input_hash": "82a48ee1ff15176de90b197b2efcf15f1bdc4a60401873e92fd86afa872b06a7"
+}

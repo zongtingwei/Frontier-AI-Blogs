@@ -1,0 +1,47 @@
+{
+  "id": "ccd633b19ea8fd50f097",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/09/release-1619-of-google-apps-directory.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Release 1.6.19 of Google Apps Directory Sync now available",
+  "published_at": "2010-09-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1881238208744323193",
+  "aliases": [],
+  "feed_published_at": "2010-09-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/09/release-1619-of-google-apps-directory.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-09-15",
+  "content_hash": "5ac74fd24f371d2fd4c695f2f8d2821ae8b8bdc071f7fa28bf778e367379e5d3",
+  "word_count": 124,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/09/release-1619-of-google-apps-directory.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If you have Google Apps users who should not be deleted, moved or modified during synchronization, you can specify those users as match rules on alias email address."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/ccd633b19ea8fd50f097",
+  "classification_input_hash": "b5fe602824f80407f50217a802bfc73ba292bc157249802f78ef00519a6128dc"
+}

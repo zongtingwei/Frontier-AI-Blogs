@@ -1,0 +1,47 @@
+{
+  "id": "9e85a162cbfd3b392587",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/drive-labels-automated-classification-dlp-betas.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Enhanced content classification and DLP with Drive labels beta ",
+  "published_at": "2021-06-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8463222645609890344",
+  "aliases": [],
+  "feed_published_at": "2021-06-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/drive-labels-automated-classification-dlp-betas.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-14",
+  "content_hash": "9755ea7f478123ddb3005327ba890f0fbf4aa4fa6fbdeb4bfa59145b8a3a40bf",
+  "word_count": 585,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/drive-labels-automated-classification-dlp-betas.html",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Automated classification can help organizations automatically add Drive labels to content based on administrator-defined rules"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/9e85a162cbfd3b392587",
+  "classification_input_hash": "75562a94fa45fe743975d57038bbbd3a5c26ccc9def1762802b3f0613064e272"
+}

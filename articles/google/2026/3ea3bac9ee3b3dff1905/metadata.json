@@ -1,0 +1,49 @@
+{
+  "id": "3ea3bac9ee3b3dff1905",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:08+00:00",
+  "title": "Deep Research Max: a step change for autonomous research agents",
+  "published_at": "2026-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research",
+  "description": "Introducing Deep Research and Deep Research Max, the next generation of Google’s autonomous research agents.",
+  "author": {
+    "@type": "Person",
+    "name": "Lukas Haas"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "40a8c9fa489a6afa3cd9a14a49e0cbd004d22b459e8f0ac582cdb07c7988368a",
+  "word_count": 1265,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/next-generation-gemini-deep-research",
+  "last_checked_at": "2026-11-16T11:18:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Max leverages extended test-time compute to iteratively reason, search and refine the final report.",
+    "productivity": "With a single API call, developers can now trigger exhaustive research workflows"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:19+00:00",
+  "content_updated_at": "2026-11-16T11:18:19+00:00",
+  "path": "articles/google/2026/3ea3bac9ee3b3dff1905",
+  "classification_input_hash": "f73c180604592a9ba7f4f985d7e6512cdb451db6ec7062d554a8fa26368f3d5c"
+}

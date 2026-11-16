@@ -1,0 +1,47 @@
+{
+  "id": "9a7a983303c30d74df84",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/drive-trash-auto-delete-30-days.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Google Drive trash items will be automatically deleted after 30 days starting on October 13, 2020",
+  "published_at": "2020-09-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5979169576184343125",
+  "aliases": [],
+  "feed_published_at": "2020-09-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/drive-trash-auto-delete-30-days.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-15",
+  "content_hash": "f56a81cfcee901c4db24ef5936fd475638ad9e87b77e87c6ebb4f653baae993f",
+  "word_count": 419,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/drive-trash-auto-delete-30-days.html",
+  "last_checked_at": "2026-11-16T11:11:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This will help ensure behavior is consistent and predictable for users across G Suite products"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:46+00:00",
+  "content_updated_at": "2026-11-16T11:11:46+00:00",
+  "path": "articles/google/2020/9a7a983303c30d74df84",
+  "classification_input_hash": "7557632d8eb1d38b96dba7fe09e1a2c303ff3919fc62fce48bca5cc4c93a58f3"
+}

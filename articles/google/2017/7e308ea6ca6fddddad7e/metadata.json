@@ -1,0 +1,43 @@
+{
+  "id": "7e308ea6ca6fddddad7e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/see-our-latest-data-center-murals",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:25+00:00",
+  "title": "See our latest data center murals",
+  "published_at": "2017-03-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/see-our-latest-data-center-murals",
+  "description": "As part of The Data Center Mural Project, two artists transformed the exteriors of Google data centers in Council Bluffs, Iowa and Dublin, Ireland.",
+  "author": {
+    "@type": "Person",
+    "name": "Joe Kava"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f2a5eebbd65caa325263aad517e31ab2810fe99ce93bdd673e0fa0eded40f37f",
+  "word_count": 362,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/see-our-latest-data-center-murals",
+  "last_checked_at": "2026-11-16T11:18:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:36+00:00",
+  "content_updated_at": "2026-11-16T11:18:36+00:00",
+  "path": "articles/google/2017/7e308ea6ca6fddddad7e",
+  "classification_input_hash": "56285e6599aafdfb8539c2faea1c48e3af92783cd6b3780c564180b76332adb9"
+}

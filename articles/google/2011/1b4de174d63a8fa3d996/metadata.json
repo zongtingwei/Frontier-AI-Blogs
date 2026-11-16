@@ -1,0 +1,47 @@
+{
+  "id": "1b4de174d63a8fa3d996",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/09/gmail-calendar-and-docs-without.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Gmail, Calendar and Docs without an internet connection",
+  "published_at": "2011-09-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2881809056111196011",
+  "aliases": [],
+  "feed_published_at": "2011-09-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/09/gmail-calendar-and-docs-without.html",
+  "language": "en",
+  "page_published_at": "2011-09-12",
+  "content_hash": "907432b132a8883a1ffa68f86815c9567d99b1fdbd802bb5fb033a5c6fc6cd07",
+  "word_count": 200,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/09/gmail-calendar-and-docs-without.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Offline access to Gmail, Calendar and Docs has recently been made available to Google Apps domains"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/1b4de174d63a8fa3d996",
+  "classification_input_hash": "4e9e03612a898c6208c997a4ab7d3ba8e65ee10b88af3365406eb63b86eca8fb"
+}

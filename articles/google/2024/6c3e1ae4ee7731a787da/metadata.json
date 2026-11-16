@@ -1,0 +1,84 @@
+{
+  "id": "6c3e1ae4ee7731a787da",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-gemma-2",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:13+00:00",
+  "title": "Gemma 2 is now available to researchers and developers",
+  "published_at": "2024-06-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-gemma-2",
+  "description": "Gemma 2, our next generation of open models, is now available globally for researchers and developers.",
+  "author": {
+    "@type": "Person",
+    "name": "Clement Farabet"
+  },
+  "resources": [
+    "http://huggingface.co/google/gemma-2-9b",
+    "https://github.com/ggerganov/llama.cpp",
+    "https://github.com/google-gemini/gemma-cookbook",
+    "https://github.com/google/gemma.cpp",
+    "https://github.com/pair-code/llm-comparator"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/gemma.cpp",
+      "label": "Gemma.cpp"
+    },
+    {
+      "url": "http://huggingface.co/google/gemma-2-9b",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://github.com/google/gemma.cpp",
+      "label": "Gemma.cpp"
+    },
+    {
+      "url": "https://github.com/ggerganov/llama.cpp",
+      "label": "Llama.cpp"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemma-cookbook",
+      "label": "Gemma Cookbook"
+    },
+    {
+      "url": "https://github.com/pair-code/llm-comparator",
+      "label": "LLM Comparator"
+    },
+    {
+      "url": "http://huggingface.co/google/gemma-2-9b",
+      "label": "Hugging Face Models"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7cdd4f115a8c5edc568380816651f4215390828b8e2819481bbe3ea7356358cf",
+  "word_count": 984,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-gemma-2",
+  "last_checked_at": "2026-11-16T11:08:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We built Gemma 2 on a redesigned architecture, engineered for both exceptional performance and inference efficiency.",
+    "productivity": "You can fine-tune today with Keras and Hugging Face. We are actively working to enable additional parameter-efficient fine-tuning options."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:20+00:00",
+  "content_updated_at": "2026-11-16T11:08:20+00:00",
+  "path": "articles/google/2024/6c3e1ae4ee7731a787da",
+  "classification_input_hash": "8b6cb9ecec5f7d3e7096900934c3910d5f815a220c1f32b57ebfd67c4b4ae15b"
+}

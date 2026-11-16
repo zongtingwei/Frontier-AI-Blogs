@@ -1,0 +1,47 @@
+{
+  "id": "c572fcd14d0830d9bc8d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/i-make-apps/creating-stargazing-apps-and-perfect-loaf",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-12-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:27+00:00",
+  "title": "Creating stargazing apps and the perfect loaf",
+  "published_at": "2019-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-12-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/i-make-apps/creating-stargazing-apps-and-perfect-loaf",
+  "description": "Maurizio Leo created The Perfect Loaf to share his passion for baking. He also created SkyView, a stargazing app with 30 million installs.",
+  "author": {
+    "@type": "Person",
+    "name": "Leticia Lago"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "395b9bfc00804618eb6bed910601a9c3908e69a16ba3b8f3898177c0539d631f",
+  "word_count": 635,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/i-make-apps/creating-stargazing-apps-and-perfect-loaf",
+  "last_checked_at": "2026-11-16T11:20:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "good editing, debugging and reporting tools, and a thoughtful testing framework, we've been able to update and release SkyView"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:36+00:00",
+  "content_updated_at": "2026-11-16T11:20:36+00:00",
+  "path": "articles/google/2019/c572fcd14d0830d9bc8d",
+  "classification_input_hash": "0991b7ce3c19e74a1d344d62ac6a132b489fb8ee376801d11666186dd91948e9"
+}

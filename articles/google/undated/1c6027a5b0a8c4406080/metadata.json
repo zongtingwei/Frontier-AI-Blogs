@@ -1,0 +1,53 @@
+{
+  "id": "1c6027a5b0a8c4406080",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AI system for fetal ultrasound in low-resource settings",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2203.10139",
+  "canonical_url": "https://arxiv.org/pdf/2203.10139",
+  "final_url": "https://arxiv.org/pdf/2203.10139",
+  "aliases": [
+    "https://arxiv.org/pdf/2203.10139"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/1c6027a5b0a8c4406080",
+  "content_hash": "a191bbca2c14b8e89cb7f18296e985ba63c0634c028eb5082761feabb4bb7a14",
+  "file_hash": "d4420ae053b4710b274bfe177c5374f4bf13020b5051efc35d6b48312724bb99",
+  "file_path": "files/d4420ae053b4710b274bfe177c5374f4bf13020b5051efc35d6b48312724bb99.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": [
+      10
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "d4420ae053b4710b274bfe177c5374f4bf13020b5051efc35d6b48312724bb99",
+      "content_hash": "a191bbca2c14b8e89cb7f18296e985ba63c0634c028eb5082761feabb4bb7a14",
+      "path": "files/d4420ae053b4710b274bfe177c5374f4bf13020b5051efc35d6b48312724bb99.pdf",
+      "archived_at": "2026-11-16T15:35:17+00:00"
+    }
+  ],
+  "word_count": 7493,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:17+00:00",
+  "last_checked_at": "2026-11-16T15:35:17+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/check-up-ai-developments-2022"
+  ],
+  "content_updated_at": "2026-11-16T15:35:17+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:17+00:00"
+}

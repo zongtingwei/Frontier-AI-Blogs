@@ -1,0 +1,47 @@
+{
+  "id": "badc287e5344a2c8931a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/pick-up-where-you-left-off-with-persistent-drafts-in-Google-Chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Pick up where you left off with persistent drafts in Google Chat",
+  "published_at": "2026-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4386046806800284596",
+  "aliases": [],
+  "feed_published_at": "2026-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/pick-up-where-you-left-off-with-persistent-drafts-in-Google-Chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-08",
+  "content_hash": "bca7e8512a654b9ae7a0c84e463535310d1cd39ee82cd16ab8d5225d181cf0c1",
+  "word_count": 391,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/pick-up-where-you-left-off-with-persistent-drafts-in-Google-Chat.html",
+  "last_checked_at": "2026-11-16T11:02:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this update, you can start typing a message and finish later, even if you close Chat or reboot your device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:46+00:00",
+  "content_updated_at": "2026-11-16T11:02:46+00:00",
+  "path": "articles/google/2026/badc287e5344a2c8931a",
+  "classification_input_hash": "3d3e003590e80e4e28badc9a05ff9688e254b0e415fa829d6e5111f46971064f"
+}

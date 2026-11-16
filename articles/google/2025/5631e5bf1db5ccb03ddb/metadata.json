@@ -1,0 +1,47 @@
+{
+  "id": "5631e5bf1db5ccb03ddb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/flashcards-in-gemini-are-now-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Flashcards in Gemini are now available to users of all ages ",
+  "published_at": "2025-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1491808617179735697",
+  "aliases": [],
+  "feed_published_at": "2025-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/flashcards-in-gemini-are-now-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-17",
+  "content_hash": "85064bb887d35172c6cbe716bc397457d3fcd79f1d9a2de56e5bf4b1761c2346",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/flashcards-in-gemini-are-now-available.html",
+  "last_checked_at": "2026-11-16T11:09:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Get personalized study guidance - complete a quiz within Gemini and create flashcards based off of the results to hone in on subject areas that need more attention."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:32+00:00",
+  "content_updated_at": "2026-11-16T11:09:32+00:00",
+  "path": "articles/google/2025/5631e5bf1db5ccb03ddb",
+  "classification_input_hash": "3cc2ff37b6bf49f71b881ff9b1c794c5f27a8c41ee7625fac6f151a0a9ba6409"
+}

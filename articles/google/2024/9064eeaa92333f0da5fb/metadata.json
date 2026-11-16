@@ -1,0 +1,65 @@
+{
+  "id": "9064eeaa92333f0da5fb",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:08+00:00",
+  "title": "GenCast predicts weather and the risks of extreme conditions with state-of-the-art accuracy",
+  "published_at": "2024-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy",
+  "description": "New AI model advances the prediction of weather uncertainties and risks, delivering faster, more accurate forecasts up to 15 days ahead",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ilan Price"
+    },
+    {
+      "@type": "Person",
+      "name": "Matthew Willson"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/graphcast"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/graphcast",
+      "label": "code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7f75e0f0e37bb768245e0c66f9d7134de3ea255a65942cae24cfe045a41a609b",
+  "word_count": 1157,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy",
+  "last_checked_at": "2026-11-16T11:04:15+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GenCast is a diffusion model, the type of generative AI model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:15+00:00",
+  "content_updated_at": "2026-11-16T11:04:15+00:00",
+  "path": "articles/google/2024/9064eeaa92333f0da5fb",
+  "classification_input_hash": "9cee37f8ac3bd0fb2e2568853928c8d2a5be1a7542675d99dcc789eef7020879"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f21aa83edac43c7db5f9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/11/dynamic-mail-android-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Dynamic email in Gmail available on Android and iOS",
+  "published_at": "2019-11-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8481125440956332446",
+  "aliases": [],
+  "feed_published_at": "2019-11-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/11/dynamic-mail-android-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-11-21",
+  "content_hash": "c0cda84769d5f3114a510e0ed64f974144755122273c208706eb7adde93ad1f9",
+  "word_count": 227,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/11/dynamic-mail-android-ios.html",
+  "last_checked_at": "2026-11-16T11:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can respond to a comment, RSVP to an event, manage subscription preferences, and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:04+00:00",
+  "content_updated_at": "2026-11-16T11:12:04+00:00",
+  "path": "articles/google/2019/f21aa83edac43c7db5f9",
+  "classification_input_hash": "fa47584d80572802d05ec3f7274fb0422cc71a347145c79a37502b0d9e429cb6"
+}

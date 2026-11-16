@@ -1,0 +1,47 @@
+{
+  "id": "6bd059f357510bf8b0f5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/require-explicit-consent-for-take-notes-with-Gemini-recordings-and-transcripts-in-Google-Meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Require explicit consent for Take Notes with Gemini, recordings, and transcripts in Google Meet",
+  "published_at": "2026-05-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1913060087125303869",
+  "aliases": [],
+  "feed_published_at": "2026-05-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:07+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/require-explicit-consent-for-take-notes-with-Gemini-recordings-and-transcripts-in-Google-Meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-05-05",
+  "content_hash": "b194d092675d98aef87627e4b9a05dcd809ed74a943fd8dc03dd6bfe884ada93",
+  "word_count": 249,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/require-explicit-consent-for-take-notes-with-Gemini-recordings-and-transcripts-in-Google-Meet.html",
+  "last_checked_at": "2026-11-16T11:05:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re introducing a new feature that allows administrators to require explicit consent from meeting participants before automatic note-taking, recording, and/or transcription begins."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:07+00:00",
+  "content_updated_at": "2026-11-16T11:05:07+00:00",
+  "path": "articles/google/2026/6bd059f357510bf8b0f5",
+  "classification_input_hash": "43957abe8778aa6942da19879c75484da586f0b4cd7075c46579f63674bb78fd"
+}

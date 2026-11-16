@@ -1,0 +1,64 @@
+{
+  "id": "bca1cbd37150b6b4ae8b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/male-fruit-fly-brain-map",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:38+00:00",
+  "title": "5 amazing visuals show how the male fruit fly’s brain map is advancing neuroscience",
+  "published_at": "2026-09-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/male-fruit-fly-brain-map",
+  "description": "HHMI Janelia, Google and partners mapped the brain and central nervous system of a male fruit fly, a key model organism in science.",
+  "author": {
+    "@type": "Person",
+    "name": "Michał Januszewski"
+  },
+  "resources": [
+    "https://doi.org/10.1016/j.cell.2026.08.014",
+    "https://doi.org/10.1016/j.cell.2026.08.016",
+    "https://doi.org/10.1016/j.cub.2026.08.013"
+  ],
+  "resource_links": [
+    {
+      "url": "https://doi.org/10.1016/j.cell.2026.08.014",
+      "label": "visual systems"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cell.2026.08.016",
+      "label": "taste"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.cub.2026.08.013",
+      "label": "social behavior"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "f975cb13b9f58bd3841e2e47f97bf97933d4c8a90fb6aab5cec957f310a3a162",
+  "word_count": 717,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/male-fruit-fly-brain-map",
+  "last_checked_at": "2026-11-16T11:02:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "For the first time, scientists have mapped every single neural connection in the brain and central nervous system of an adult male fruit fly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:45+00:00",
+  "content_updated_at": "2026-11-16T11:02:45+00:00",
+  "path": "articles/google/2026/bca1cbd37150b6b4ae8b",
+  "classification_input_hash": "2dde63c501e67961681cacd9ef857de19b82ef3fdc4b1057044a676ba0209f65"
+}

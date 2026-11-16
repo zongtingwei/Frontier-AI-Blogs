@@ -1,0 +1,47 @@
+{
+  "id": "f9e9a7a81ced797eeecb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/improved-join-permission-logging-for-Meet-audit-events.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Improved join permission logging for Google Meet Audit events",
+  "published_at": "2026-03-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2432096631642368262",
+  "aliases": [],
+  "feed_published_at": "2026-03-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:23+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/improved-join-permission-logging-for-Meet-audit-events.html",
+  "language": "en",
+  "page_published_at": "2026-03-02",
+  "content_hash": "b84f3de1ca516f8555bf51142ab51dbab247c6e269193163ee7e9accd2c3009b",
+  "word_count": 201,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/improved-join-permission-logging-for-Meet-audit-events.html",
+  "last_checked_at": "2026-11-16T11:06:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For users who asked to join a meeting, the audit event will show which of the other meeting participants admitted them"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:23+00:00",
+  "content_updated_at": "2026-11-16T11:06:23+00:00",
+  "path": "articles/google/2026/f9e9a7a81ced797eeecb",
+  "classification_input_hash": "51bcf524e3a348275afbf605442ce65367852cb84401352cc698d61f6957db96"
+}

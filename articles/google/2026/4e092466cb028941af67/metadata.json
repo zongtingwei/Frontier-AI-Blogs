@@ -1,0 +1,47 @@
+{
+  "id": "4e092466cb028941af67",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/lyria-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:30+00:00",
+  "title": "A new way to express yourself: Gemini can now create music",
+  "published_at": "2026-02-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/lyria-3",
+  "description": "Lyria 3 is now available in the Gemini app. Create custom, high-quality 30-second tracks from text and images.",
+  "author": {
+    "@type": "Person",
+    "name": "Joël Yawili"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0eb846c5f12cd587826698ebc9102496634a08afe61dc25bc0ab69301cf2e767",
+  "word_count": 726,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/lyria-3",
+  "last_checked_at": "2026-11-16T11:06:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Upload a photo or video and watch Gemini use the content to compose a track with lyrics that fit the mood perfectly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:32+00:00",
+  "content_updated_at": "2026-11-16T11:06:32+00:00",
+  "path": "articles/google/2026/4e092466cb028941af67",
+  "classification_input_hash": "0424d755994e37ce2379dc6d3d3c447ba3a97c2ca4f1b9f94150758786979c90"
+}

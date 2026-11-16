@@ -1,0 +1,47 @@
+{
+  "id": "d8f3ee9916564b2313ef",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/11/1to1-video-calling-in-google-meet-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "1:1 video calling in the Google Meet mobile app is now available ",
+  "published_at": "2023-11-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4086654842875004452",
+  "aliases": [],
+  "feed_published_at": "2023-11-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/11/1to1-video-calling-in-google-meet-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-11-02",
+  "content_hash": "3711b38162604ffd12806449f77dd4f4e9c82caac8d0cc723b1c276628208427",
+  "word_count": 390,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/11/1to1-video-calling-in-google-meet-mobile.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now you can place a Meet call on your mobile app directly to a colleague, ringing their mobile device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/d8f3ee9916564b2313ef",
+  "classification_input_hash": "54dfa1278823d4795939eabf6861e2eabe32a3eb7a839586664952c4fe3ae5b7"
+}

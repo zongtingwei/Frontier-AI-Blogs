@@ -1,0 +1,56 @@
+{
+  "id": "8e203016d3e62740f628",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/8-impressions-from-co-creating-the-sounds-of-the-future",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:53+00:00",
+  "title": "8 impressions from co-creating the sounds of the future",
+  "published_at": "2024-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/8-impressions-from-co-creating-the-sounds-of-the-future",
+  "description": "Google is releasing a report on music AI technology insights from co-creation sessions with artists, musicians and producers.",
+  "author": {
+    "@type": "Person",
+    "name": "Mira Lane"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Sounds_of_Tomorrow.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Sounds_of_Tomorrow.pdf",
+      "label": "a new report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "af4462463fc622e4e590bd8a08603b435781904d0f81452dd17c75fab20425db",
+  "word_count": 893,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/8-impressions-from-co-creating-the-sounds-of-the-future",
+  "last_checked_at": "2026-11-16T11:08:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This feedback led us to explore alternative interfaces, such as converting humming and mumble tracks into digital melodies.",
+    "productivity": "Artists found that AI made it easier to experiment with complex sounds, such as crowds chanting or choirs singing, to generate placeholders and get a feel for how a piece might work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:00+00:00",
+  "content_updated_at": "2026-11-16T11:08:00+00:00",
+  "path": "articles/google/2024/8e203016d3e62740f628",
+  "classification_input_hash": "cd0e0d95d1cbb48389f5098a89716a93836f2f0b00c9dc8be6b99d702b6c5e71"
+}

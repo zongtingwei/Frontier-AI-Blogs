@@ -1,0 +1,47 @@
+{
+  "id": "5d3514f92b8659760679",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/10/new-logs-for-jamboard-admins.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "New settings and connectivity logs improve Jamboard fleet management",
+  "published_at": "2018-10-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6614135760359291984",
+  "aliases": [],
+  "feed_published_at": "2018-10-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/10/new-logs-for-jamboard-admins.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-10-22",
+  "content_hash": "e47bb7d6438ccb3f2b610a7711c5e60d5339fb150fc4ed2412b01d971246b618",
+  "word_count": 352,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/10/new-logs-for-jamboard-admins.html",
+  "last_checked_at": "2026-11-16T11:12:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins will be able to search within and filter these logs to quickly see important information about the status of their Jamboards"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:29+00:00",
+  "content_updated_at": "2026-11-16T11:12:29+00:00",
+  "path": "articles/google/2018/5d3514f92b8659760679",
+  "classification_input_hash": "d35e617318f30df2bb0f558a8a60dee6679c771b2f71cccbde63ac3e6f6ba58d"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "29eb48b88e1cab1aaa1d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/privacy-security-tools-improvements",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-09-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:00+00:00",
+  "title": "Keeping your personal information private and safe—and putting you in control",
+  "published_at": "2015-06-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-09-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/privacy-security-tools-improvements",
+  "description": "Today, we’re rolling out two significant improvements to our privacy and security tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Guemmy Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "42032828f5f2f62b246c36c9e7232ec654ec5af03c9cf35abfdbf421665a8891",
+  "word_count": 654,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/privacy-security-tools-improvements",
+  "last_checked_at": "2026-11-16T11:13:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:07+00:00",
+  "content_updated_at": "2026-11-16T11:13:07+00:00",
+  "path": "articles/google/2015/29eb48b88e1cab1aaa1d",
+  "classification_input_hash": "9edb4a0a2a1fa17bda0e9c78d554e5f800807e1457a82b190c25cc96e9812236"
+}

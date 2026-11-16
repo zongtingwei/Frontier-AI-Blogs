@@ -1,0 +1,47 @@
+{
+  "id": "4c3e45986664dfd9a3fb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/picture-in-picture-multi-pinning-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Picture-in-Picture and multi-pinning available for Google Meet in Chrome",
+  "published_at": "2022-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5093504613972498668",
+  "aliases": [],
+  "feed_published_at": "2022-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/picture-in-picture-multi-pinning-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-16",
+  "content_hash": "e524b4fc22fe49bc0681e2a884f182da2e8c80f20015bb186cceb467ea9105ca",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/picture-in-picture-multi-pinning-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You’ll be able to see up to four video tiles of meeting attendees in a floating window on top of other applications."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:59+00:00",
+  "content_updated_at": "2026-11-16T11:10:59+00:00",
+  "path": "articles/google/2022/4c3e45986664dfd9a3fb",
+  "classification_input_hash": "9e02fda4500f979386da0ec68b2642e56be5a7f89bc8232438c30abfca328a8c"
+}

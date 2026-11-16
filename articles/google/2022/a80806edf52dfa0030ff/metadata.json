@@ -1,0 +1,47 @@
+{
+  "id": "a80806edf52dfa0030ff",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/release-notes-08-19-2022.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - August 19, 2022 ",
+  "published_at": "2022-08-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1623812148200169237",
+  "aliases": [],
+  "feed_published_at": "2022-08-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/release-notes-08-19-2022.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-19",
+  "content_hash": "7a4362e0fbb8a177446eeaf86d9c7c5f0742a5a8e0c071919a7d1f6681c41244",
+  "word_count": 525,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/release-notes-08-19-2022.html",
+  "last_checked_at": "2026-11-16T11:10:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Easily assign Tasks from Google Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:56+00:00",
+  "content_updated_at": "2026-11-16T11:10:56+00:00",
+  "path": "articles/google/2022/a80806edf52dfa0030ff",
+  "classification_input_hash": "0ccc1ae7fd10d0c7fc39b69892e61b56848c6275115c3f0b01caf226ca82bf4b"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "44bb4fde1b6e6d0fb1cc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/11/right-to-left-support-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Right-to-left language support available for new Google Sites",
+  "published_at": "2019-11-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8829649509140462104",
+  "aliases": [],
+  "feed_published_at": "2019-11-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/11/right-to-left-support-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-11-12",
+  "content_hash": "cc1f246b4f54f456ad930004d36e81c6db7d7642b5484629831bc4098118b744",
+  "word_count": 124,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/11/right-to-left-support-sites.html",
+  "last_checked_at": "2026-11-16T11:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When a site editor has their language set to one of the above, the site editing experience will adjust to place the editing sidebars and menus on the left-hand side of the screen."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:05+00:00",
+  "content_updated_at": "2026-11-16T11:12:05+00:00",
+  "path": "articles/google/2019/44bb4fde1b6e6d0fb1cc",
+  "classification_input_hash": "7c84aa48cd7abe34560c5357e649a77dc7cdcb68ad41dc520e6b46de5fdfc21d"
+}

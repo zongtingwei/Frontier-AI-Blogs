@@ -1,0 +1,60 @@
+{
+  "id": "eb38c9d37fb5f4b72ccc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-3"
+  ],
+  "last_attempt_at": "2026-11-16T11:05:33+00:00",
+  "title": "A new era of intelligence with Gemini 3",
+  "published_at": "2025-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3",
+  "description": "Today we’re releasing Gemini 3 – our most intelligent model that helps you bring any idea to life.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "77c229a23aa56f33bd5b56011c96641890c0bbf4a4369ef09388626a104b35c8",
+  "word_count": 2174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3",
+  "last_checked_at": "2026-11-16T11:05:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Beyond text, Gemini 3 Pro redefines multimodal reasoning with 81% on MMMU-Pro and 87.6% on Video-MMMU.",
+    "productivity": "Now, agents can autonomously plan and execute complex, end-to-end software tasks simultaneously on your behalf while validating their own code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:40+00:00",
+  "content_updated_at": "2026-11-16T11:05:40+00:00",
+  "path": "articles/google/2025/eb38c9d37fb5f4b72ccc",
+  "classification_input_hash": "834fcbd2dc9eee1496d0c2063ceccc23c73c3ab9a1512aa0015e11dfed7b7a2a",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-3",
+      "language": "zh-tw",
+      "content_hash": "5980f421c642c4dc8d317a32bd6e339628094255be781043e00d43da8b7fa960",
+      "file": "original.zh-b11a28311436a9b2608b.md"
+    }
+  ]
+}

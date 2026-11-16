@@ -1,0 +1,47 @@
+{
+  "id": "144e7f62896c2d99ee6d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/02/import-convert-excel-files-into-client-side-encrypted-google-sheets-now-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Now generally available: Import and convert sensitive Excel files into client-side encrypted Google Sheets",
+  "published_at": "2024-02-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5396194201332325621",
+  "aliases": [],
+  "feed_published_at": "2024-02-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/02/import-convert-excel-files-into-client-side-encrypted-google-sheets-now-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-02-26",
+  "content_hash": "d9957012ba0517f55ba4680e1930b82c0be6084db197b611a61533bdbd16c929",
+  "word_count": 253,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/02/import-convert-excel-files-into-client-side-encrypted-google-sheets-now-generally-available.html",
+  "last_checked_at": "2026-11-16T11:10:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now import and convert sensitive Excel files into Google Sheets with client-side encryption."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:22+00:00",
+  "content_updated_at": "2026-11-16T11:10:22+00:00",
+  "path": "articles/google/2024/144e7f62896c2d99ee6d",
+  "classification_input_hash": "9cc3d108216521e57771bf73f9e11dd31c134dde730f5014c9ee09c55fa145c1"
+}

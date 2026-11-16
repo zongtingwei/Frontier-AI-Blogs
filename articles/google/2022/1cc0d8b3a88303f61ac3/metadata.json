@@ -1,0 +1,56 @@
+{
+  "id": "1cc0d8b3a88303f61ac3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/building-a-culture-of-pioneering-responsibly",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:38+00:00",
+  "title": "Building a culture of pioneering responsibly",
+  "published_at": "2022-05-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/building-a-culture-of-pioneering-responsibly",
+  "description": "When I joined DeepMind as COO, I did so in large part because I could tell that the founders and team had the same focus on positive social impact. In fact, at DeepMind, we now champion a term that p…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lila Ibrahim"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "32bbd8a01313cff45b77e248481db97919d5e83e6abd11e88ea8c7115f25561b",
+  "word_count": 1355,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/building-a-culture-of-pioneering-responsibly",
+  "last_checked_at": "2026-11-16T11:03:45+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "So we pivoted again, to a format where course sessions start several times a month, and learners work toward suggested weekly milestones."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:45+00:00",
+  "content_updated_at": "2026-11-16T11:03:45+00:00",
+  "path": "articles/google/2022/1cc0d8b3a88303f61ac3",
+  "classification_input_hash": "2c6d9716c82bd11404f705668320b9d2b31bc1f470c3789a9d48acd653069057"
+}

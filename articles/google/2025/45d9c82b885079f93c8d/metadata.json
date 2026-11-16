@@ -1,0 +1,47 @@
+{
+  "id": "45d9c82b885079f93c8d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/project-starline-google-beam-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:02+00:00",
+  "title": "Google Beam: Our AI-first 3D video communication platform",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/project-starline-google-beam-update",
+  "description": "Project Starline is becoming Google Beam, a platform that uses AI to turn 2D video streams into realistic, immersive video calls.",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew Nartker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1130f4bdb74c6c72110922c448fa5cda46377afa3141c4cbf6ff28246f10a596",
+  "word_count": 468,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/project-starline-google-beam-update",
+  "last_checked_at": "2026-11-16T11:06:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our state-of-the-art AI volumetric video model is what makes these calls appear fully 3D from any perspective. It transforms standard 2D video streams into realistic 3D experiences"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:10+00:00",
+  "content_updated_at": "2026-11-16T11:06:10+00:00",
+  "path": "articles/google/2025/45d9c82b885079f93c8d",
+  "classification_input_hash": "a57edf2adbc0dce8252506674091c83880af5838bad16070e5db9644589c0627"
+}

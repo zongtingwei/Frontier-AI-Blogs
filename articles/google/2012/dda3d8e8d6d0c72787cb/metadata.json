@@ -1,0 +1,47 @@
+{
+  "id": "dda3d8e8d6d0c72787cb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/10/new-compose-gmail-experience.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "New Compose Gmail Experience",
+  "published_at": "2012-10-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4959088832311908488",
+  "aliases": [],
+  "feed_published_at": "2012-10-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/10/new-compose-gmail-experience.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-10-30",
+  "content_hash": "c0448650d517745e28042ca6ef86f723b287e332a7f2f1f9f18b7077b199f858",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/10/new-compose-gmail-experience.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can compose multiple messages at once, search through your inbox and even reply to other messages all while keeping your new draft open"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2012/dda3d8e8d6d0c72787cb",
+  "classification_input_hash": "f1d4eddc129b0174def1c70738817f6ed8d358595cd53b61da64347f03e550dd"
+}

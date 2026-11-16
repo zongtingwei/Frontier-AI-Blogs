@@ -1,0 +1,79 @@
+{
+  "id": "6f24038c7d204f76b494",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:16+00:00",
+  "title": "RT-2: New model translates vision and language into action",
+  "published_at": "2023-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action",
+  "description": "Introducing Robotic Transformer 2 (RT-2), a novel vision-language-action (VLA) model that learns from both web and robotics data, and translates this knowledge into generalised instructions for robot…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yevgen Chebotar"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianhe Yu"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-research/language-table",
+    "https://github.com/google/sentencepiece",
+    "https://robotics-transformer2.github.io/assets/rt2.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://robotics-transformer2.github.io/assets/rt2.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google/sentencepiece",
+      "label": "natural language tokenizers"
+    },
+    {
+      "url": "https://github.com/google-research/language-table",
+      "label": "Language Table"
+    },
+    {
+      "url": "https://robotics-transformer2.github.io/assets/rt2.pdf",
+      "label": "‍ Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "36be62c46249852b2fbde6b32f5373de66558f1939028e689644dceb4af29e2b",
+  "word_count": 1483,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action",
+  "last_checked_at": "2026-11-16T11:04:23+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "RT-2 architecture and training: We co-fine-tune a pre-trained VLM model on robotics and web data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:23+00:00",
+  "content_updated_at": "2026-11-16T11:04:23+00:00",
+  "path": "articles/google/2023/6f24038c7d204f76b494",
+  "classification_input_hash": "6f392079650cbf847541f0e31098791a3f05b866fd6e9c6ccc31d393379737f0"
+}

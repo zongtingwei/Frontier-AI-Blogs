@@ -1,0 +1,57 @@
+{
+  "id": "b98bef9914392e12f875",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Automated Curriculum Learning for Neural Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1704.03003",
+  "canonical_url": "https://arxiv.org/pdf/1704.03003",
+  "final_url": "https://arxiv.org/pdf/1704.03003",
+  "aliases": [
+    "https://arxiv.org/pdf/1704.03003"
+  ],
+  "published_at": "2017-04-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/b98bef9914392e12f875",
+  "content_hash": "a2545a6e7f32cc458c038ad8ed157604a43c2df3ed58586692c8fcd24ab37164",
+  "file_hash": "eb558554d39f15a7c5d6d07924f36bca82235b66a2907670cef4f0a9c494f45b",
+  "file_path": "files/eb558554d39f15a7c5d6d07924f36bca82235b66a2907670cef4f0a9c494f45b.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "eb558554d39f15a7c5d6d07924f36bca82235b66a2907670cef4f0a9c494f45b",
+      "content_hash": "a2545a6e7f32cc458c038ad8ed157604a43c2df3ed58586692c8fcd24ab37164",
+      "path": "files/eb558554d39f15a7c5d6d07924f36bca82235b66a2907670cef4f0a9c494f45b.pdf",
+      "archived_at": "2026-11-16T15:27:43+00:00"
+    }
+  ],
+  "word_count": 6635,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:43+00:00",
+  "last_checked_at": "2026-11-16T15:27:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
+  ],
+  "content_updated_at": "2026-11-16T15:27:43+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:27:43+00:00",
+  "tag_evidence": {
+    "llm": "Automated Curriculum Learning for Neural Networks"
+  },
+  "classification_input_hash": "7e03206ba2b7badb300bd63a0f36d3afde53ab3a6a1591406058aaee692172c6"
+}

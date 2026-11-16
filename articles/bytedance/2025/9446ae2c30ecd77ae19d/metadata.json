@@ -1,0 +1,58 @@
+{
+  "id": "9446ae2c30ecd77ae19d",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "Doubao Text-to-Image Technical Report Released! Full Disclosure of Data Processing, Pre-training, and RLHF Workflow",
+  "published_at": "2025-03-12",
+  "source_language": "en",
+  "source_identity": "seed:1763522369096",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seedream-2-0-技术报告发布-数据处理-预训练-rlhf全流程公开"
+  ],
+  "feed_published_at": "2025-03-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow",
+  "description": "Doubao Text-to-Image Technical Report Released! Full Disclosure of Data Processing, Pre-training, and RLHF Workflow",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2503.07703"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2503.07703",
+      "label": "https://arxiv.org/pdf/2503.07703"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-03-12",
+  "content_hash": "b67140d5cdebc8de9250c28f7a39d55918f14ab7ff778508bf0e47b8c2a59947",
+  "word_count": 2267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/doubao-text-to-image-technical-report-released-full-disclosure-of-data-processing-pre-training-and-rlhf-workflow",
+  "last_checked_at": "2026-11-16T11:19:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the technical details of the Seedream 2.0 image generation model for the first time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:44+00:00",
+  "content_updated_at": "2026-11-16T11:19:44+00:00",
+  "path": "articles/bytedance/2025/9446ae2c30ecd77ae19d",
+  "classification_input_hash": "d0b0207e7de600a764e417f7773e01e4455662386ffb198a1a9bef0d19472f00"
+}

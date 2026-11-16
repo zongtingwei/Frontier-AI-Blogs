@@ -1,0 +1,47 @@
+{
+  "id": "d54f8abe578ec0491b60",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/Gemini-for-Google-Workspace-For-Education.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Introducing Gemini offerings for Google Workspace for Education customers",
+  "published_at": "2024-05-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5967436379196254189",
+  "aliases": [],
+  "feed_published_at": "2024-05-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/Gemini-for-Google-Workspace-For-Education.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-23",
+  "content_hash": "5be002f09ecd1f890a90e94e655148a701ec8a77265506715a1492adcc47761f",
+  "word_count": 797,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/Gemini-for-Google-Workspace-For-Education.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Turning a blank page into a lesson plan template or a grant proposal in Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/d54f8abe578ec0491b60",
+  "classification_input_hash": "d64a541bd9a71df080d04c320e537d0c0582a73aec0d73f3af04a0060e561166"
+}

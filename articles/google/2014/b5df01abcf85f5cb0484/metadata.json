@@ -1,0 +1,47 @@
+{
+  "id": "b5df01abcf85f5cb0484",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/06/improved-accessibility-editing-and-ease.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Improved accessibility, editing and ease of use in Google Sites",
+  "published_at": "2014-06-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6868746837974886800",
+  "aliases": [],
+  "feed_published_at": "2014-06-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/06/improved-accessibility-editing-and-ease.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-06-04",
+  "content_hash": "0135c2ea6523b7259e7a439fd2681217280a444ac9006d39de760df61add6128",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/06/improved-accessibility-editing-and-ease.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Several accessibility improvements have been made to Google Sites, ranging from new keyboard shortcuts for editors"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/b5df01abcf85f5cb0484",
+  "classification_input_hash": "db78ac689523222fa6df592bafa4a785a1cf477d1378b672f50e4bf0760a0212"
+}

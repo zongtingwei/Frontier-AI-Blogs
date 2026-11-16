@@ -1,0 +1,47 @@
+{
+  "id": "3c06dab5ddc02de26b9c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/migrate-files-dropbox-to-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Now generally available: Migrate files from Dropbox to Google Drive",
+  "published_at": "2026-01-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8320701711205160912",
+  "aliases": [],
+  "feed_published_at": "2026-01-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/migrate-files-dropbox-to-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-05",
+  "content_hash": "d1eaf76edfb8aafc696d051990d900a8a1ab7f82f8d7e3b10519035712611c09",
+  "word_count": 228,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/migrate-files-dropbox-to-google-drive.html",
+  "last_checked_at": "2026-11-16T11:09:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can find comprehensive reporting on migration progress, including site and file counts (migrated/skipped). You can also export migration reports for error investigation and troubleshooting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:10+00:00",
+  "content_updated_at": "2026-11-16T11:09:10+00:00",
+  "path": "articles/google/2026/3c06dab5ddc02de26b9c",
+  "classification_input_hash": "956ace5bb886823d884c27c1e254557648d697ea23638e4d107d26ae2d1c0f6e"
+}

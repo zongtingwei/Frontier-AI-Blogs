@@ -6,10 +6,11 @@
   "first_seen_at": "2026-11-16T07:24:21+00:00",
   "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
   "discovered_via": [
-    "https://deepmind.google/blog/"
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
   ],
   "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "last_attempt_at": "2026-11-16T11:13:56+00:00",
   "published_at": "2026-10-15",
   "date_source": "structured_metadata",
   "modified_at": "2026-10-16",
@@ -52,9 +53,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
-  "last_checked_at": "2026-11-16T07:24:39+00:00",
+  "last_checked_at": "2026-11-16T11:13:58+00:00",
   "last_error": null,
-  "etag": "\"0ol1RA\"",
+  "etag": "\"hzE7fA\"",
   "http_last_modified": null,
   "tags": [
     "productivity",
@@ -68,5 +69,7 @@
   "first_archived_at": "2026-11-16T07:24:39+00:00",
   "content_updated_at": "2026-11-16T07:24:39+00:00",
   "path": "articles/google/2026/3b88e631408680364ea9",
-  "classification_input_hash": "bd03268acd3bd0dc08dfdf69dd34dbb9006d3378bb204007cf87b32f06edc2f1"
+  "classification_input_hash": "bd03268acd3bd0dc08dfdf69dd34dbb9006d3378bb204007cf87b32f06edc2f1",
+  "aliases": [],
+  "sitemap_lastmod": "2026-10-16"
 }

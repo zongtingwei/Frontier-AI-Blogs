@@ -1,0 +1,47 @@
+{
+  "id": "1d710e9c30061c7173f6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana-us-expansion",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:55+00:00",
+  "title": "The Gemini app is bringing personalized image creation to more users.",
+  "published_at": "2026-06-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana-us-expansion",
+  "description": "Personal Intelligence makes the Gemini app feel tailored to you. With your permission, it pulls from Google tools like Gmail, Google Photos, YouTube and Search to provid…",
+  "author": {
+    "@type": "Person",
+    "name": "David Sharon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9fbe7b3d9366df4f17455970f52cbf3c596099736d2bf7e7c245b9b5592173f2",
+  "word_count": 190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana-us-expansion",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "And because Gemini can pull actual images of you from Google Photos, you no longer need to manually upload photos when prompting \"create an illustration of me and my favorite things.\""
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2026/1d710e9c30061c7173f6",
+  "classification_input_hash": "9227e1b00a92101031a34e18f6cff03606aed546d85570e96c2be4a270cc4250"
+}

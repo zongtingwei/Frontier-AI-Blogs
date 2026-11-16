@@ -1,0 +1,56 @@
+{
+  "id": "9e4544170f744d7eb2e9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:05+00:00",
+  "title": "Accelerating discovery of liver disease mechanisms",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms",
+  "description": "Filippo Menolascina uses Co-Scientist to identify novel drug combinations and help researchers understand why approved treatments like resmetirom only benefit certain patients.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "64a13b6164c4db1672af91f771aea4eca81f1c5a58d8680fe6867d61180e2947",
+  "word_count": 246,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms",
+  "last_checked_at": "2026-11-16T11:03:08+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "In his hands, Co‑Scientist synthesised evidence across liver biology and pharmacology, highlighted mechanisms worth focusing on, and flagged candidate combination therapies that his team could test.",
+    "life-sciences": "The system produced a hypothesis pinpointing the NLRP3 inflammasome as the specific molecular bridge coupling inflammation and metabolism in the disease"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:08+00:00",
+  "content_updated_at": "2026-11-16T11:03:08+00:00",
+  "path": "articles/google/2026/9e4544170f744d7eb2e9",
+  "classification_input_hash": "faa1186784961bdda1bcd73fc647a80d83ec87df3c8fe8a3b4ee485103e8cd3c"
+}

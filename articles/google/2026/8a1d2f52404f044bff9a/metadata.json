@@ -1,0 +1,47 @@
+{
+  "id": "8a1d2f52404f044bff9a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/ai-navigate-bureaucracy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:45+00:00",
+  "title": "4 ways Gemini makes administrative chores quick and easy",
+  "published_at": "2026-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-09",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/ai-navigate-bureaucracy",
+  "description": "People are turning to Gemini for help with complex government tasks, like filing taxes, preparing fines, and accessing social services.",
+  "author": {
+    "@type": "Person",
+    "name": "Sarah Armstrong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "546deebb730fd9e68c6bce771a5ca4c159126f8cbbb4fd9df6cb1f1a4c37095e",
+  "word_count": 572,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/ai-navigate-bureaucracy",
+  "last_checked_at": "2026-11-16T11:02:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini acts as a translator for government language, helping you break down step-by-step requirements before you fill out forms or head to a local agency."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:52+00:00",
+  "content_updated_at": "2026-11-16T11:02:52+00:00",
+  "path": "articles/google/2026/8a1d2f52404f044bff9a",
+  "classification_input_hash": "da3d6e56976d8132fb07a5b4f5abc3323b908e5d27acd28cffad8b275f7a2321"
+}

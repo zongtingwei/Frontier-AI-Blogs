@@ -1,0 +1,47 @@
+{
+  "id": "fa292a700e3fe3c857a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/new-layouts-hangouts-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Stay organized and on-top of conversations with Hangouts Chat improvements",
+  "published_at": "2019-04-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7246669213594472415",
+  "aliases": [],
+  "feed_published_at": "2019-04-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/new-layouts-hangouts-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-04",
+  "content_hash": "ee9799884e14906079c7fdf047b1a0c47ca0732279037536e8e34aedcc9b33b6",
+  "word_count": 157,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/new-layouts-hangouts-chat.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These sections will better organize your chats, making it easy to find specific chats and see where there are items that need attention."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/fa292a700e3fe3c857a6",
+  "classification_input_hash": "42bede6f45d445871083cab1f54d438812618ba300fcc4ef8807bec51200f208"
+}

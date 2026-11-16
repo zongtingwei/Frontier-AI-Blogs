@@ -1,0 +1,47 @@
+{
+  "id": "1ba3cbc9b2d281468b90",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/02/google-docs-available-in-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Google Apps includes Google Docs",
+  "published_at": "2007-02-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5705040855819801540",
+  "aliases": [],
+  "feed_published_at": "2007-02-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/02/google-docs-available-in-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-02-27",
+  "content_hash": "6e810a5711e5f225c978dedb4e583e24f0336abc2b8065aca8d954da3d7a650c",
+  "word_count": 44,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/02/google-docs-available-in-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Docs is now available in all editions of Google Apps for creating and collaborating on documents and spreadsheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/1ba3cbc9b2d281468b90",
+  "classification_input_hash": "aa2707b585496133b993e5a5a9c71bdb51b7f82e90d8a854edb5edfb764318cb"
+}

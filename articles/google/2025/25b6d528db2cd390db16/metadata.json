@@ -1,0 +1,49 @@
+{
+  "id": "25b6d528db2cd390db16",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/grounding-google-maps-gemini-api",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "title": "Grounding with Google Maps: Now available in the Gemini API",
+  "published_at": "2025-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/grounding-google-maps-gemini-api",
+  "description": "Learn more about how Grounding for Google Maps in the Gemini API allows developers to bring rich and up-to-date geospatial-based data to their AI apps.",
+  "author": {
+    "@type": "Person",
+    "name": "James Harrison"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "246b23ef1c5ce8c137271f5ca96ffaa6a4d74aadeb77d5897fbdc2ed1c08fb75",
+  "word_count": 738,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/grounding-google-maps-gemini-api",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The model automatically detects when a query has geographical context and uses Google Maps data to provide a grounded response.",
+    "productivity": "To get started, enable the Grounding with Google Maps tool in your Gemini API request."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/25b6d528db2cd390db16",
+  "classification_input_hash": "c4d0e90cf43023806c24cf936ff21e3c2b4f18ff71f378f9363e1790e35cb1ff"
+}

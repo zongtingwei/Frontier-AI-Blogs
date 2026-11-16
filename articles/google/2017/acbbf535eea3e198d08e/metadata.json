@@ -1,0 +1,53 @@
+{
+  "id": "acbbf535eea3e198d08e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Variational Memory Addressing in Generative Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1709.07116",
+  "canonical_url": "https://arxiv.org/pdf/1709.07116",
+  "final_url": "https://arxiv.org/pdf/1709.07116",
+  "aliases": [
+    "https://arxiv.org/pdf/1709.07116"
+  ],
+  "published_at": "2017-09-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/acbbf535eea3e198d08e",
+  "content_hash": "502b864023b06984eb27673ba6cc51f9db8be93facddf8f8a2c96d8864937a32",
+  "file_hash": "cc74d9d6451e5d31d21236751ab9ccd64190351d55c0245939426a62c8b6a1c8",
+  "file_path": "files/cc74d9d6451e5d31d21236751ab9ccd64190351d55c0245939426a62c8b6a1c8.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": [
+      12
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "cc74d9d6451e5d31d21236751ab9ccd64190351d55c0245939426a62c8b6a1c8",
+      "content_hash": "502b864023b06984eb27673ba6cc51f9db8be93facddf8f8a2c96d8864937a32",
+      "path": "files/cc74d9d6451e5d31d21236751ab9ccd64190351d55c0245939426a62c8b6a1c8.pdf",
+      "archived_at": "2026-11-16T15:26:08+00:00"
+    }
+  ],
+  "word_count": 5548,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:08+00:00",
+  "last_checked_at": "2026-11-16T15:26:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:08+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:08+00:00"
+}

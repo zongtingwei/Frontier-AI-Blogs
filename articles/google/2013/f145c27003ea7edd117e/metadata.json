@@ -1,0 +1,47 @@
+{
+  "id": "f145c27003ea7edd117e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/05/new-hangouts-experience.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "New Hangouts experience",
+  "published_at": "2013-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7931309286885422227",
+  "aliases": [],
+  "feed_published_at": "2013-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/05/new-hangouts-experience.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-05-16",
+  "content_hash": "39a65884303660221f8d81ec589fb793496176baf7ce179cc05c8138e02d25ef",
+  "word_count": 108,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/05/new-hangouts-experience.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Apps customers can invite up to 15 colleagues to a video call."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/f145c27003ea7edd117e",
+  "classification_input_hash": "18c43cfa524d7dda2487a3a654f3dd4824bb738deadbaa32f50b9b04fde3a6a9"
+}

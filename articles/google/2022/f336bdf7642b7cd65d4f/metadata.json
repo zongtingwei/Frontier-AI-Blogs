@@ -1,0 +1,47 @@
+{
+  "id": "f336bdf7642b7cd65d4f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/02/manage-overdue-tasks-in-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Manage overdue tasks in Google Calendar",
+  "published_at": "2022-02-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6288042910652243647",
+  "aliases": [],
+  "feed_published_at": "2022-02-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/02/manage-overdue-tasks-in-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-02-07",
+  "content_hash": "dfe23c1b944bce29b0099d83fd3c22961afa1980932319da142eecaa930a35e8",
+  "word_count": 277,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/02/manage-overdue-tasks-in-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:11:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Clicking on that entry brings up the list of these pending tasks and you can directly edit or mark them as complete from this list."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:14+00:00",
+  "content_updated_at": "2026-11-16T11:11:14+00:00",
+  "path": "articles/google/2022/f336bdf7642b7cd65d4f",
+  "classification_input_hash": "4f0d2e4da40ced1d3801128da07c33f3499c28c58ebe56b31361f6cb8399176d"
+}

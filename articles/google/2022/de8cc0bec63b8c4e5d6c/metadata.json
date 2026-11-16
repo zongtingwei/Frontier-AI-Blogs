@@ -1,0 +1,47 @@
+{
+  "id": "de8cc0bec63b8c4e5d6c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/rich-text-formatting-in-forms-editor .html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Rich text formatting in Google Forms titles and descriptions",
+  "published_at": "2022-06-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1329276612296656268",
+  "aliases": [],
+  "feed_published_at": "2022-06-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/rich-text-formatting-in-forms-editor .html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-28",
+  "content_hash": "86c9bf0da1114ee9f46b60d1922d0839d5df2bf3728b31741771928a5af61311",
+  "word_count": 171,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/rich-text-formatting-in-forms-editor .html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "enabling you to customize and add emphasis to your forms"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/de8cc0bec63b8c4e5d6c",
+  "classification_input_hash": "d4d6e5c6a217c9832e92e5d4498352b9de6691a74c40fff21cdbe27df05cd79d"
+}

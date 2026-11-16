@@ -1,0 +1,49 @@
+{
+  "id": "a2748a1ffd13c33a1693",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/unlocking-the-potential-of-technology-to-support-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:47+00:00",
+  "title": "Unlocking the potential of technology to support health",
+  "published_at": "2022-11-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/unlocking-the-potential-of-technology-to-support-health",
+  "description": "Google Health shares updates at the 2022 HLTH Conference from Google Cloud, Care Studio, and Health Connect and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b341d397204514b6ccce129ff0948e2fbc56003e784513a6987669a5e9253e7c",
+  "word_count": 906,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/unlocking-the-potential-of-technology-to-support-health",
+  "last_checked_at": "2026-11-16T11:10:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "This includes organizing patient records from different sources into a longitudinal view",
+    "life-sciences": "Fitbit Health Solutions is bringing our technology to healthcare partners, incorporating Fitbit devices, services and insights into programs focused on managing chronic conditions like diabetes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:54+00:00",
+  "content_updated_at": "2026-11-16T11:10:54+00:00",
+  "path": "articles/google/2022/a2748a1ffd13c33a1693",
+  "classification_input_hash": "6c65c248445652e381a88cae5bec6dc387e11c11c051f0022168fe67b294c299"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "c341b3feaa419c641600",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/10/manage-multiple-saml-and-oidc-based.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Manage multiple SAML and OIDC-based cloud services and custom apps with Google Apps Single Sign-On",
+  "published_at": "2015-10-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5631863613318789526",
+  "aliases": [],
+  "feed_published_at": "2015-10-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/10/manage-multiple-saml-and-oidc-based.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "http://services.google.com/fh/files/misc/v4_google_identity_takeaway.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/misc/v4_google_identity_takeaway.pdf",
+      "label": "Identity whitepaper"
+    },
+    {
+      "url": "http://services.google.com/fh/files/misc/v4_google_identity_takeaway.pdf",
+      "label": "Identity Whitepaper"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2015-10-13",
+  "content_hash": "0d6970421783e28fe49cff8164dff06e8f20afefecfd1d407acb9e3cb9304e16",
+  "word_count": 276,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/10/manage-multiple-saml-and-oidc-based.html",
+  "last_checked_at": "2026-11-16T11:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These new features allow admins to greatly reduce the time investment with managing multiple cloud applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:22+00:00",
+  "content_updated_at": "2026-11-16T11:13:22+00:00",
+  "path": "articles/google/2015/c341b3feaa419c641600",
+  "classification_input_hash": "54124733c4a7e7160d29172f8d12fb23b369e7ea5db560f7320b44e4f2a43a40"
+}

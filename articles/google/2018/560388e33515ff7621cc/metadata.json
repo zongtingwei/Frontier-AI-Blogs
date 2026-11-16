@@ -1,0 +1,47 @@
+{
+  "id": "560388e33515ff7621cc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/we-need-embrace-technological-breakthroughs",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:34+00:00",
+  "title": "We need to embrace technological breakthroughs",
+  "published_at": "2018-07-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-31",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/we-need-embrace-technological-breakthroughs",
+  "description": "The world would be a very different and much poorer place today if our ancestors had given up on fire or language or the wheel.",
+  "author": {
+    "@type": "Person",
+    "name": "Caesar Sengupta"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a441293fd0d2e2756253b4257d3191f47f87655970ed3722591c44790b0e23fc",
+  "word_count": 708,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/we-need-embrace-technological-breakthroughs",
+  "last_checked_at": "2026-11-16T11:12:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Today, they’ve reached new customers with digital advertising and other digital tools like YouTube videos that show the company’s work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:41+00:00",
+  "content_updated_at": "2026-11-16T11:12:41+00:00",
+  "path": "articles/google/2018/560388e33515ff7621cc",
+  "classification_input_hash": "45e0efb3d63d8faebb0739a71d048ac32adf7b843e0fefa7b9a6737d021d8fa1"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f5b02c19b5479b738389",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/prevent-accidental-disclosures-with-new-Reply-All-BCC-warnings-in-Gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Prevent accidental disclosures with new Reply All warnings in Gmail",
+  "published_at": "2026-07-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-766662026974825793",
+  "aliases": [],
+  "feed_published_at": "2026-07-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/prevent-accidental-disclosures-with-new-Reply-All-BCC-warnings-in-Gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-30",
+  "content_hash": "d425e89c50210fb15ec4632df38e01d307bc06add28fdd5a03266fa0de409d4f",
+  "word_count": 267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/prevent-accidental-disclosures-with-new-Reply-All-BCC-warnings-in-Gmail.html",
+  "last_checked_at": "2026-11-16T11:02:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature is available by default and will trigger automatically when a recipient not listed on the To or CC line attempts to \"Reply All\" on a thread."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:56+00:00",
+  "content_updated_at": "2026-11-16T11:02:56+00:00",
+  "path": "articles/google/2026/f5b02c19b5479b738389",
+  "classification_input_hash": "742a488783116619acfc85d75d74dc0097544b0068d602a1c89297b29f3c38db"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "0ea16d57eff7fbd360ac",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/a-power-plant-for-internet-our-newest",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:32+00:00",
+  "title": "A power plant for the Internet: our newest data center in Alabama",
+  "published_at": "2015-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-08-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/a-power-plant-for-internet-our-newest",
+  "description": "Every time you check your Gmail, search on Google for a nearby restaurant, or watch a YouTube video, a server whirs to life in one of our data centers. Data centers are the engines of the Internet, bringing the power of the web to millions of people around the world. And as millions more people come online, our data centers are growing, too.We’ve recently expanded our data centers in Iowa, Georgia, Singapore and Belgium. And today we’re announcing a new data center in Alabama—our 14th site globally.This time, we’re doing something we’ve never done before: we’ll be building on the grounds of the Widows Creek coal power plant in Jackson County, which has been scheduled for shutdown. Data centers need a lot of infrastructure to run 24/7, and there’s a lot of potential in redeveloping large industrial sites like former coal power plants. Decades of investment shouldn’t go to waste just because a site has closed; we can repurpose existing electric and other infrastructure to make sure our data centers are reliably serving our users around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Patrick Gammons"
+  },
+  "resources": [
+    "http://www.rmi.org/Content/Files/2015_04_13_BNEF_Presentation_by_Herve_Touati.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://www.rmi.org/Content/Files/2015_04_13_BNEF_Presentation_by_Herve_Touati.pdf",
+      "label": "catching on"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "9801615c5cbee44cc43ac0c3596bc60006ca814ae2186c6abb9199f283f31ddf",
+  "word_count": 673,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/a-power-plant-for-internet-our-newest",
+  "last_checked_at": "2026-11-16T11:21:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:42+00:00",
+  "content_updated_at": "2026-11-16T11:21:42+00:00",
+  "path": "articles/google/2015/0ea16d57eff7fbd360ac",
+  "classification_input_hash": "96aaa6e9211aa6e43132cb4297921c091d805259fbb7d380671372f9fa56ac09"
+}

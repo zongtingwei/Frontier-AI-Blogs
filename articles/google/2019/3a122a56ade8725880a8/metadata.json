@@ -1,0 +1,47 @@
+{
+  "id": "3a122a56ade8725880a8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/09/updated-working-hours-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Updated Working Hours in Calendar helps colleagues know your schedule",
+  "published_at": "2019-09-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3114513293518085701",
+  "aliases": [],
+  "feed_published_at": "2019-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:09+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/09/updated-working-hours-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-09-03",
+  "content_hash": "1160a9e8186da81b1871760b067c611f1360e648b7cab53c4d116cb88e40973a",
+  "word_count": 352,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/09/updated-working-hours-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This can help reduce back and forth when finding the right time for a meeting, and help make sure that meetings are scheduled at convenient and productive times for all participants."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:09+00:00",
+  "content_updated_at": "2026-11-16T11:12:09+00:00",
+  "path": "articles/google/2019/3a122a56ade8725880a8",
+  "classification_input_hash": "7c8cebd2a05ce6fd69861b60fa9309a5cb23092a06034f393fab70929d3fed46"
+}

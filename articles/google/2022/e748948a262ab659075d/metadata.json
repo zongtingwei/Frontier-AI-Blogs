@@ -1,0 +1,47 @@
+{
+  "id": "e748948a262ab659075d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/google-drive-label-locking.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Workspace Admins are now notified when Label editing is restricted by set rules",
+  "published_at": "2022-10-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4101439489005036822",
+  "aliases": [],
+  "feed_published_at": "2022-10-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/google-drive-label-locking.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-17",
+  "content_hash": "7b277a51ade9ebae91348de9b9ac347a6d7e6e3bb766eb32aa740bd0e473d8a2",
+  "word_count": 287,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/google-drive-label-locking.html",
+  "last_checked_at": "2026-11-16T11:10:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a message identifying and linking the label to the exact rule(s) will now appear in the Label Manager"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:51+00:00",
+  "content_updated_at": "2026-11-16T11:10:51+00:00",
+  "path": "articles/google/2022/e748948a262ab659075d",
+  "classification_input_hash": "db941028d2b366f24252975fe0df4bf5e1cff835aa9269aff1f76263de56c459"
+}

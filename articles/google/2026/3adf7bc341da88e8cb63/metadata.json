@@ -1,0 +1,47 @@
+{
+  "id": "3adf7bc341da88e8cb63",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/improved-file-import-google-sheets-tables.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Improved file importing in Google Sheets with tables and linked pivot tables",
+  "published_at": "2026-08-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7409768554622210590",
+  "aliases": [],
+  "feed_published_at": "2026-08-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/improved-file-import-google-sheets-tables.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-11",
+  "content_hash": "2ea6a083f5c9612d02fc59881214c7891186131149039cedea89148acfe51fff",
+  "word_count": 236,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/improved-file-import-google-sheets-tables.html",
+  "last_checked_at": "2026-11-16T11:02:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Second, Sheets now fully supports importing Excel pivot tables that are backed by table ranges."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:54+00:00",
+  "content_updated_at": "2026-11-16T11:02:54+00:00",
+  "path": "articles/google/2026/3adf7bc341da88e8cb63",
+  "classification_input_hash": "e1d2f4b69b83a5e4be435336791fb3901b042dd82c1a8b6d58c0b28103573a4e"
+}

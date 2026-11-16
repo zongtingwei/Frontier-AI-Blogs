@@ -1,0 +1,43 @@
+{
+  "id": "830035f801902b8e4f76",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/world-password-day-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:06+00:00",
+  "title": "5 helpful tools from Google to keep your accounts safe",
+  "published_at": "2026-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/world-password-day-2026",
+  "description": "Sign in securely and keep your account accessible with passkeys, Recovery Contacts, Sign in with Google, Password Manager and 2-Step Verification.",
+  "author": {
+    "@type": "Person",
+    "name": "Sriram Karra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "863be8790b9a83015850df9b5f8523ce42ccb66dcedf2a3ac54973f55193687d",
+  "word_count": 682,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/world-password-day-2026",
+  "last_checked_at": "2026-11-16T11:05:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:13+00:00",
+  "content_updated_at": "2026-11-16T11:05:13+00:00",
+  "path": "articles/google/2026/830035f801902b8e4f76",
+  "classification_input_hash": "ec90e5175ced43085bab952e1b95fab9269da08ed7938085643596e56b7a82b1"
+}

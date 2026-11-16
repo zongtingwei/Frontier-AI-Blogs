@@ -1,0 +1,43 @@
+{
+  "id": "6e675418f355d1d2b9fd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ask-a-techspert-whats-a-neural-network",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:10+00:00",
+  "title": "Ask a Techspert: What’s a neural network?",
+  "published_at": "2021-07-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ask-a-techspert-whats-a-neural-network",
+  "description": "Neural networks can train computers to learn in a way similar to humans. Googler Maithra Raghu explains how they work.",
+  "author": {
+    "@type": "Person",
+    "name": "Aryn Sanderson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "beb508828c888c1d5499587bb410337aefe710e4609632485f596f5c20a9f508",
+  "word_count": 841,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ask-a-techspert-whats-a-neural-network",
+  "last_checked_at": "2026-11-16T11:08:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:17+00:00",
+  "content_updated_at": "2026-11-16T11:08:17+00:00",
+  "path": "articles/google/2021/6e675418f355d1d2b9fd",
+  "classification_input_hash": "3faaaa0a330a62b2f23fda54196b4e08995211ea70e175bfaa945dfe9491f13b"
+}

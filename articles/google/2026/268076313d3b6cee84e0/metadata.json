@@ -1,0 +1,49 @@
+{
+  "id": "268076313d3b6cee84e0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-in-chrome-android-auto-browse",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Tap into the power of Gemini in Chrome on Android.",
+  "published_at": "2026-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-18",
+  "canonical_url": "https://blog.google/products-and-platforms/products/chrome/gemini-in-chrome-android-auto-browse",
+  "description": "Gemini in Chrome is now available to all Android users in the U.S.",
+  "author": {
+    "@type": "Person",
+    "name": "Charmaine Dsilva"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "28e2fde0b19b091d3815340576b3b216a7dd101f3df5a15f5819d774de3e2f04",
+  "word_count": 224,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/chrome/gemini-in-chrome-android-auto-browse",
+  "last_checked_at": "2026-11-16T11:34:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "our models are trained to detect known threats, such as prompt injection",
+    "productivity": "Auto browse can handle tedious everyday tasks for you, helping you do things like book parking for an event, update a recurring online order, or organize travel for your next vacation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:39+00:00",
+  "content_updated_at": "2026-11-16T11:34:39+00:00",
+  "path": "articles/google/2026/268076313d3b6cee84e0",
+  "classification_input_hash": "1e043deac4fac2a6d2d0fd6b57e052371022a942ac2613b84be7648c70f26011"
+}

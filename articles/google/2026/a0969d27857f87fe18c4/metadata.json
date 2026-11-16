@@ -1,0 +1,47 @@
+{
+  "id": "a0969d27857f87fe18c4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:02+00:00",
+  "title": "Simulate real-world places with Project Genie and Street View",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands",
+  "description": "We’re connecting Project Genie with nearly 20 years of Google Street View imagery so you can create new worlds anchored in reality.",
+  "author": {
+    "@type": "Person",
+    "name": "Diego Rivas"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3903cb1df3eb461c427d780b782a27cc043800dc90d5bb8aa8249f2150b47429",
+  "word_count": 580,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie-expands",
+  "last_checked_at": "2026-11-16T11:18:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Genie is our general-purpose world model capable of generating diverse, interactive environments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:13+00:00",
+  "content_updated_at": "2026-11-16T11:18:13+00:00",
+  "path": "articles/google/2026/a0969d27857f87fe18c4",
+  "classification_input_hash": "8e65832eb626edee389c78da34f3035b7568afe1621443b8a14086e6d1842ec3"
+}

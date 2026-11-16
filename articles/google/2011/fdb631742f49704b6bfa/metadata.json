@@ -1,0 +1,47 @@
+{
+  "id": "fdb631742f49704b6bfa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Scheduled Release track features update 3/15/11",
+  "published_at": "2011-03-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2246683700625304206",
+  "aliases": [],
+  "feed_published_at": "2011-03-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-03-15",
+  "content_hash": "63f5a82043b4cb1a06e05b654620e4c63184c1a2dfe1c9ef29791d0dd99f00e4",
+  "word_count": 225,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Priority inbox cleanup: If users have enabled Priority Inbox but have not used it in a while, they will see a \"clean up\" button"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/fdb631742f49704b6bfa",
+  "classification_input_hash": "c465ed0ac0471cded03efe4d68bd31c045372858d3f22a20ca6717e9adc57527"
+}

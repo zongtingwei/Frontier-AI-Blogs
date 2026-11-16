@@ -1,0 +1,47 @@
+{
+  "id": "c10906dc2179f438b844",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/assign-google-calendars-to-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Assign Google Calendars to Google Meet hardware in bulk",
+  "published_at": "2026-03-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8215017583599498555",
+  "aliases": [],
+  "feed_published_at": "2026-03-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:17+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/assign-google-calendars-to-google-meet.html",
+  "language": "en",
+  "page_published_at": "2026-03-09",
+  "content_hash": "6f679dc523aae0986e8ce2063d509ffd6a59b104822ea9101453e9ecf85c5464",
+  "word_count": 397,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/assign-google-calendars-to-google-meet.html",
+  "last_checked_at": "2026-11-16T11:06:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now assign or unassign Google Calendars to your Meet hardware devices in bulk by uploading a CSV file."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:17+00:00",
+  "content_updated_at": "2026-11-16T11:06:17+00:00",
+  "path": "articles/google/2026/c10906dc2179f438b844",
+  "classification_input_hash": "bcc46498e3c74f0d4a3df0678274988c18c8a3ee16e4ed95ec4eb22e357c101b"
+}

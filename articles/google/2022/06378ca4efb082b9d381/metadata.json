@@ -1,0 +1,43 @@
+{
+  "id": "06378ca4efb082b9d381",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/a-conversation-with-thomas-friedman-about-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:05+00:00",
+  "title": "A conversation with Thomas Friedman about AI",
+  "published_at": "2022-11-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/a-conversation-with-thomas-friedman-about-ai",
+  "description": "Watch Thomas Friedman and James Manyika discuss AI",
+  "author": {
+    "@type": "Person",
+    "name": "James Manyika"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0b04b230bbe3ead6e0ec4b76bc8fab3571c877f65e0987d35e7c1e52be8385f8",
+  "word_count": 345,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/a-conversation-with-thomas-friedman-about-ai",
+  "last_checked_at": "2026-11-16T11:09:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:12+00:00",
+  "content_updated_at": "2026-11-16T11:09:12+00:00",
+  "path": "articles/google/2022/06378ca4efb082b9d381",
+  "classification_input_hash": "4d703c7ca32d98a3fd8611ff8290ee5f79811213cc6756ee987e191fabba033d"
+}

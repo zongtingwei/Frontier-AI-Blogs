@@ -1,0 +1,47 @@
+{
+  "id": "f334cfc893e5d32be995",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-03-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:29+00:00",
+  "title": "Google Workspace for everyone",
+  "published_at": "2021-06-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-03-01",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-everyone",
+  "description": "By bringing Google Workspace to everyone, we’re making it easy for people to stay connected, get organized and achieve more together.",
+  "author": {
+    "@type": "Person",
+    "name": "Kelly Waldher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "13c2a3ea6f2b8557b0b86d573ab788fbf4d063b60201fbbf778a185edcadc9a8",
+  "word_count": 1064,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-everyone",
+  "last_checked_at": "2026-11-16T11:35:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "all of Google Workspace is available to anyone with a Google account"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:41+00:00",
+  "content_updated_at": "2026-11-16T11:35:41+00:00",
+  "path": "articles/google/2021/f334cfc893e5d32be995",
+  "classification_input_hash": "0a880a4aeec4f3e0ba89af987484caeb995b97f69084ec71aba389d38bafb8f8"
+}

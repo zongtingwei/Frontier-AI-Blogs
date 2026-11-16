@@ -1,0 +1,47 @@
+{
+  "id": "43b19f8d07e3a8b49cd3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/new-cartoon-avatars-in-google-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "New cartoon avatars in Google Vids",
+  "published_at": "2026-02-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6984039065742661855",
+  "aliases": [],
+  "feed_published_at": "2026-02-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:30+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/new-cartoon-avatars-in-google-vids.html",
+  "language": "en",
+  "page_published_at": "2026-02-24",
+  "content_hash": "e89a265694cb102f2d19817a15b00e9f2ba78b44ef1feff41776af39a98cc6c2",
+  "word_count": 526,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/new-cartoon-avatars-in-google-vids.html",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Use \"fun recaps\" to summarize project results with a more approachable, lighthearted character."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2026/43b19f8d07e3a8b49cd3",
+  "classification_input_hash": "17f4764c9aad1e48e3ab7ece2b054dd685847fe42341159d336698b9f8d13048"
+}

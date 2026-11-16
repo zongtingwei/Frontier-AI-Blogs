@@ -1,0 +1,43 @@
+{
+  "id": "e18a4c02f54b060ad6d9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/advancing-public-private-partnerships-sharethemicincyber",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:18+00:00",
+  "title": "Advancing public-private partnerships with #ShareTheMicInCyber",
+  "published_at": "2021-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/advancing-public-private-partnerships-sharethemicincyber",
+  "description": "Cybersecurity practitioners across Google and industry are elevating the voices and expertise of Black security practitioners as part of #ShareTheMicInCyber’s public and private partnerships campaign.",
+  "author": {
+    "@type": "Person",
+    "name": "Kate Charlet"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4a5d75d5871f367fbddeb1d8646257061c3bdff1de04ff4064096cef36bb36b0",
+  "word_count": 805,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/advancing-public-private-partnerships-sharethemicincyber",
+  "last_checked_at": "2026-11-16T11:11:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:25+00:00",
+  "content_updated_at": "2026-11-16T11:11:25+00:00",
+  "path": "articles/google/2021/e18a4c02f54b060ad6d9",
+  "classification_input_hash": "136deee7fa0462573a374bb0587e4f17a53f86e861acd69b4bea33e7ea55d101"
+}

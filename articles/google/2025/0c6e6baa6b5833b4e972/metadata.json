@@ -1,0 +1,47 @@
+{
+  "id": "0c6e6baa6b5833b4e972",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mlb-all-star-game-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:26+00:00",
+  "title": "AI from Google Cloud steps up to the plate at the MLB All-Star Game",
+  "published_at": "2025-07-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mlb-all-star-game-2025",
+  "description": "Google Cloud will use AI to predict where home runs may land in the stands, based on historic stats of players.",
+  "author": {
+    "@type": "Person",
+    "name": "Hussain Chinoy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9f18828cf0c90fa8a1874dbf3feb60b8f395a8f500619bf582178ead634886ce",
+  "word_count": 905,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mlb-all-star-game-2025",
+  "last_checked_at": "2026-11-16T11:19:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Once a section has been determined, the stats are run back through our most powerful AI model, Gemini 2.5 Pro."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:35+00:00",
+  "content_updated_at": "2026-11-16T11:19:35+00:00",
+  "path": "articles/google/2025/0c6e6baa6b5833b4e972",
+  "classification_input_hash": "8f20fdf3b1afeb47ca15bc6110f930af4509b70b5748276c41019443d97caaac"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "2afbed42482e311c5d08",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-api-developers-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:50+00:00",
+  "title": "It’s time for developers and enterprises to build with Gemini Pro",
+  "published_at": "2023-12-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-api-developers-cloud",
+  "description": "Gemini Pro is now available for developers and enterprises to build AI applications.",
+  "author": {
+    "@type": "Person",
+    "name": "Jeanine Banks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "28195bf52656217d7427ea3b9b8c41ecdc50a84547e6f0ce905b73d9039bfb10",
+  "word_count": 862,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-api-developers-cloud",
+  "last_checked_at": "2026-11-16T11:08:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It comes with a range of features: function calling, embeddings, semantic retrieval and custom knowledge grounding, and chat functionality.",
+    "productivity": "When you’re ready, you can simply click on “Get code” to transfer your work to your IDE of choice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:57+00:00",
+  "content_updated_at": "2026-11-16T11:08:57+00:00",
+  "path": "articles/google/2023/2afbed42482e311c5d08",
+  "classification_input_hash": "7c5c0efee921a0ea48ecded583b539dbbca45c863e41c193985b4244954958da"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0f1b0bfb8f3e73ad9e6c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/05/gmail-allows-20-mb-attachments.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Gmail allows 20 MB attachments",
+  "published_at": "2007-05-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2317634476950316350",
+  "aliases": [],
+  "feed_published_at": "2007-05-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/05/gmail-allows-20-mb-attachments.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-05-18",
+  "content_hash": "52e8e9942bbb7fc48a7de5a80ab7af99ec79a449825a5499718c13a465e535e9",
+  "word_count": 47,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/05/gmail-allows-20-mb-attachments.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail now lets you send and receive attachments up to 20 MB in size."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/0f1b0bfb8f3e73ad9e6c",
+  "classification_input_hash": "296b97e826e4589075c89319d7c2a3439f34a808e9b9be5040acad9458ccf128"
+}

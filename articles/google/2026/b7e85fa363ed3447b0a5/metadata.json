@@ -1,0 +1,49 @@
+{
+  "id": "b7e85fa363ed3447b0a5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:02+00:00",
+  "title": "Introducing Managed Agents in the Gemini API",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api",
+  "description": "Build and deploy managed agents on the Gemini API. Define agents as files, run them in secure cloud sandboxes.",
+  "author": {
+    "@type": "Person",
+    "name": "Ali Çevik"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c20364dc9b65e3a5cc86e3c487d32dfaf7919124f1397bc9374834505c4548e4",
+  "word_count": 505,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/managed-agents-gemini-api",
+  "last_checked_at": "2026-11-16T11:05:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With a single call, you can now spin up an agent that reasons, uses tools and executes code in an isolated, ephemeral Linux environment.",
+    "productivity": "Instead of writing complex orchestration code, you can define everything in markdown files like AGENTS.md and SKILL.md and register them as a managed agent."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:09+00:00",
+  "content_updated_at": "2026-11-16T11:05:09+00:00",
+  "path": "articles/google/2026/b7e85fa363ed3447b0a5",
+  "classification_input_hash": "cd8ba05d4fcf13b8fdfab4faf12fd9dc0d30ca97989f7e4f3055cc2d2eb8a1d3"
+}

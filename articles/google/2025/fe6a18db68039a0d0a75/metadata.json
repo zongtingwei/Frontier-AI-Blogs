@@ -1,0 +1,51 @@
+{
+  "id": "fe6a18db68039a0d0a75",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/sundar-pichai-ai-action-summit",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:40+00:00",
+  "title": "The AI Action Summit: A golden age of innovation",
+  "published_at": "2025-02-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/sundar-pichai-ai-action-summit",
+  "description": "CEO Sundar Pichai spoke in Paris, France at the AI Action Summit. Read a transcript of his speech.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0afd84c6beebef389e0fe5e2212dffde6a2dffde2e7cdbdb9b13554b697c217b",
+  "word_count": 2542,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/sundar-pichai-ai-action-summit",
+  "last_checked_at": "2026-11-16T11:06:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "This infrastructure enables frontier models like Gemini, with breakthroughs in processing multimodal information across text, image, video, audio and code — as well as long context and agentic capabilities.",
+    "productivity": "Businesses are using it to create a centralized knowledge repository that acts like an internal expert on policies, procedures, customers and more.",
+    "life-sciences": "They’re using machine learning in the drug design process to improve the success rates of therapies, while reducing overall time and cost."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:47+00:00",
+  "content_updated_at": "2026-11-16T11:06:47+00:00",
+  "path": "articles/google/2025/fe6a18db68039a0d0a75",
+  "classification_input_hash": "6b331889459241bc92367de90f863b91d8fb112504541013191aa0b4445b7e3e"
+}

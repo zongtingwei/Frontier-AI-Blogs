@@ -1,0 +1,47 @@
+{
+  "id": "e82e109a00a9a111fb58",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/12/scheduled-release-track-features-update_28.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Scheduled Release track features update 12/28/11",
+  "published_at": "2011-12-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5375481385473781821",
+  "aliases": [],
+  "feed_published_at": "2011-12-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/12/scheduled-release-track-features-update_28.html",
+  "language": "en",
+  "page_published_at": "2011-12-28",
+  "content_hash": "32e1c132b10f788b3dc980fd855a4eb2b23e9ba555b3002b35decebee004f95c",
+  "word_count": 205,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/12/scheduled-release-track-features-update_28.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new look for Gmail starts to roll out as the default interface"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/e82e109a00a9a111fb58",
+  "classification_input_hash": "915c7ddf2b39a7d1e5d448d881ea43cb041a8551cbc4d88106677c0f89e73b0f"
+}

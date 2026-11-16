@@ -1,0 +1,47 @@
+{
+  "id": "0560403cacf5a7a127ad",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Create, edit and star in videos with two Google Vids updates",
+  "published_at": "2026-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-16",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars",
+  "description": "Gemini Omni and personal avatars in Google Vids make video creation easier than ever.",
+  "author": {
+    "@type": "Person",
+    "name": "Justin Luk"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3e0d7771dc5ad9290a9075aaf89119ca6ffee92e74a9e8c8d2281fe626cf9608",
+  "word_count": 545,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-personal-avatars",
+  "last_checked_at": "2026-11-16T11:34:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "create and edit high-quality videos just by describing what you want to see"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:42+00:00",
+  "content_updated_at": "2026-11-16T11:34:42+00:00",
+  "path": "articles/google/2026/0560403cacf5a7a127ad",
+  "classification_input_hash": "4239b1b2fd20b9758ef014291c031425f04dbb1d0e892f46ce1742943ce48d54"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "375cc4f15aa98b16ccbd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-check-up-health-ai-updates-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:12+00:00",
+  "title": "How Google is using AI to improve health for everyone",
+  "published_at": "2026-03-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-check-up-health-ai-updates-2026",
+  "description": "At The Check Up, Google announced a $10M investment in clinician AI training and how AI is upgrading Search and Fitbit for better health data.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Michael Howell"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/google_for_health_innovating_together_for_rural_health.pdf?linkId=18042817"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/google_for_health_innovating_together_for_rural_health.pdf?linkId=18042817",
+      "label": "investments and collaborations in rural health"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/google_for_health_innovating_together_for_rural_health.pdf?linkId=18042817",
+      "label": "2 billion people in these regions"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "32eb46399851cfe8d58d66e138ca235cb8a30c8ee4f0243bf774dcbdcc5a863d",
+  "word_count": 705,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-check-up-health-ai-updates-2026",
+  "last_checked_at": "2026-11-16T11:06:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "This allows the coach to provide personalized wellness guidance for complex questions, like how to improve your cholesterol, based on your actual clinical data.",
+    "life-sciences": "You can then ask the coach how a specific workout or meal affects your glucose levels to better understand your metabolic health."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:19+00:00",
+  "content_updated_at": "2026-11-16T11:06:19+00:00",
+  "path": "articles/google/2026/375cc4f15aa98b16ccbd",
+  "classification_input_hash": "cf952f0d06ce4b116b3774157945b6a8a5118fc49c71aefa1244acd87df3573b"
+}

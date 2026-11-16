@@ -1,0 +1,47 @@
+{
+  "id": "1935bb7b37c66bae68a3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:32+00:00",
+  "title": "New ways to create and refine content in Flow",
+  "published_at": "2026-02-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026",
+  "description": "We're introducing a handful of new features and capabilities to Flow.",
+  "author": {
+    "@type": "Person",
+    "name": "Anika Ahluwalia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b3f67633f1a2991fb3c76a1d01a9b367cc1110b7230f3c7a02e8be017ead9128",
+  "word_count": 572,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates-february-2026",
+  "last_checked_at": "2026-11-16T11:18:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Flow’s new asset grid makes it easier to search, filter and sort across your images and videos, and group your assets into collections."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:42+00:00",
+  "content_updated_at": "2026-11-16T11:18:42+00:00",
+  "path": "articles/google/2026/1935bb7b37c66bae68a3",
+  "classification_input_hash": "2ffbd9e43a45c31d6dfcb8f8281257be020245ec5d53751ef034a813ace5f85c"
+}

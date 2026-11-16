@@ -1,0 +1,47 @@
+{
+  "id": "128325a6fe3c9d218b69",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebook-lm-audio-video-overviews-more-languages-longer-content",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:45+00:00",
+  "title": "NotebookLM's Video Overviews are now available in 80 languages",
+  "published_at": "2025-08-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebook-lm-audio-video-overviews-more-languages-longer-content",
+  "description": "Learn more about updates to NotebookLM’s Audio and Video Overview tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Sam Dealy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7432585ebd0ca1debb14671eb519fb2f27b1b9d9c166e2a12ef1d9d6552c5dcb",
+  "word_count": 396,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebook-lm-audio-video-overviews-more-languages-longer-content",
+  "last_checked_at": "2026-11-16T11:18:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Overviews in NotebookLM are summaries of your notebook’s contents, and a great way to more deeply understand them. They help you quickly grasp the key concepts from your sources"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:55+00:00",
+  "content_updated_at": "2026-11-16T11:18:55+00:00",
+  "path": "articles/google/2025/128325a6fe3c9d218b69",
+  "classification_input_hash": "48abbd182120b5b38c636a5614f9f260a11a4b7c1d64e9887ae93144574037c1"
+}

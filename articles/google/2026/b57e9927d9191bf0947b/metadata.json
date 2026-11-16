@@ -1,0 +1,47 @@
+{
+  "id": "b57e9927d9191bf0947b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "An easier way to customize how Gemini works for you",
+  "published_at": "2026-10-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2225966020119714813",
+  "aliases": [],
+  "feed_published_at": "2026-10-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-21",
+  "content_hash": "c825be866b80597e639d45d993d610b082b8c1383e14b485a15666ada79e6c50",
+  "word_count": 339,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/an-easier-way-to-customize-how-gemini-works-for-you.html",
+  "last_checked_at": "2026-11-16T11:02:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can discover apps and add skills to automate repetitive workflows such as adapting to your personal writing style or adhering to specific formatting guidelines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:24+00:00",
+  "content_updated_at": "2026-11-16T11:02:24+00:00",
+  "path": "articles/google/2026/b57e9927d9191bf0947b",
+  "classification_input_hash": "89898c0881199e4875b2351e00e6f302acb9c9b2903a1f169cd3921aaf4b3550"
+}

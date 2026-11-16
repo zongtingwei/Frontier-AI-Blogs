@@ -1,0 +1,47 @@
+{
+  "id": "622c7f05bb7efc5af148",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/think-macro-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Think macro: record actions in Google Sheets to skip repetitive work ",
+  "published_at": "2018-04-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2302918724407906865",
+  "aliases": [],
+  "feed_published_at": "2018-04-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:45+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/think-macro-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-11",
+  "content_hash": "ad08e523f42f80e5f61cc6981b0798ebe46060c6b258b96e8807ea46b6d61ed1",
+  "word_count": 574,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/think-macro-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the Sheets macro recorder lets you record those actions and play them back on command without having to write any code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:45+00:00",
+  "content_updated_at": "2026-11-16T11:12:45+00:00",
+  "path": "articles/google/2018/622c7f05bb7efc5af148",
+  "classification_input_hash": "a63cb869e901043e72b069b868293faa18d3acb7a3bb29fa2a59474cc78c7858"
+}

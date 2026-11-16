@@ -1,0 +1,61 @@
+{
+  "id": "cc46130e7a591d2a15f5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/event-driven-webhooks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:08+00:00",
+  "title": "Reduce friction and latency for long-running jobs with Webhooks in Gemini API",
+  "published_at": "2026-05-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/event-driven-webhooks",
+  "description": "Event-Driven Webhooks are a push-based notification system that eliminates the need for inefficient polling.",
+  "author": {
+    "@type": "Person",
+    "name": "Lucia Loher"
+  },
+  "resources": [
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Webhooks.ipynb",
+    "https://github.com/standard-webhooks/standard-webhooks"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/standard-webhooks/standard-webhooks",
+      "label": "Standard Webhooks"
+    },
+    {
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Webhooks.ipynb",
+      "label": "Cookbook"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1804ebbb862fb4bf5927822b9d28bebed480b7f6829d7a9a1fa8c0a792d7987e",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/event-driven-webhooks",
+  "last_checked_at": "2026-11-16T11:05:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today, we're making it easier and more efficient to build complex, long-running agentic applications with the Gemini API.",
+    "productivity": "Now, the Gemini API can simply push a real-time HTTP POST payload to your server the instant a task finishes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:15+00:00",
+  "content_updated_at": "2026-11-16T11:05:15+00:00",
+  "path": "articles/google/2026/cc46130e7a591d2a15f5",
+  "classification_input_hash": "ee184adfff2fdf6ae4c02dafddf4f5f139b8007c887fcba7f6618be4e5da771f"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "d3c49b5a82ff9e54a599",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:04+00:00",
+  "title": "Our 10 biggest AI moments so far",
+  "published_at": "2023-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline",
+  "description": "A round-up of our top 10 AI moments of the last 25 years.",
+  "author": {
+    "@type": "Person",
+    "name": "Rachel Hespell"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1706.03762"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "Attention Is All You Need"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "48e90197ee2f4e20fd22b0e472ec3955829c143e90b02de96c4d0801f9396f1f",
+  "word_count": 1161,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline",
+  "last_checked_at": "2026-11-16T11:07:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "The Transformer hugely improved this and has become the bedrock of today’s most impressive language understanding and generative AI systems.",
+    "life-sciences": "For 50 years, scientists had been trying to predict how a protein would fold to help understand and treat diseases. AlphaFold did just that."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:12+00:00",
+  "content_updated_at": "2026-11-16T11:07:12+00:00",
+  "path": "articles/google/2023/d3c49b5a82ff9e54a599",
+  "classification_input_hash": "7e436726e2df795e32a41b7f97c1ba20ab37ec5a1dc8f549a7516a9353156570"
+}

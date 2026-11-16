@@ -1,0 +1,47 @@
+{
+  "id": "191c8c55a104acaecb7b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/security-advisor-for-workspace-business-editions.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Introducing security advisor, a new set of tools and insights to help small businesses protect their organization against cyber attacks",
+  "published_at": "2024-09-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7489827779244708338",
+  "aliases": [],
+  "feed_published_at": "2024-09-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/security-advisor-for-workspace-business-editions.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-09-24",
+  "content_hash": "15450652e429938299e754b101b1f2ee834480c032e90abda40fa4a807b9d424",
+  "word_count": 293,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/security-advisor-for-workspace-business-editions.html",
+  "last_checked_at": "2026-11-16T11:10:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Security advisor offers tailored security insights, actionable guidance in the admin console, and simplified data protection controls"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:10+00:00",
+  "content_updated_at": "2026-11-16T11:10:10+00:00",
+  "path": "articles/google/2024/191c8c55a104acaecb7b",
+  "classification_input_hash": "110c9a244887a6841340977f4bb9b0a47f034330f328fe605ebb35c8fd389d27"
+}

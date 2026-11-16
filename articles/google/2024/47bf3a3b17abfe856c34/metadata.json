@@ -1,0 +1,50 @@
+{
+  "id": "47bf3a3b17abfe856c34",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-global-flood-forecasting",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:37+00:00",
+  "title": "How we are using AI for reliable flood forecasting at a global scale",
+  "published_at": "2024-03-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-global-flood-forecasting",
+  "description": "An overview of our paper in Nature on how we are using AI to help scale flood forecasting to vulnerable communities around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1901.09583"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1901.09583",
+      "label": "hypothesis"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "89d7081eb4a51a5a25f57096a5a39486b105d825c01fdc2ade8f21452646722c",
+  "word_count": 1172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-global-flood-forecasting",
+  "last_checked_at": "2026-11-16T11:08:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:44+00:00",
+  "content_updated_at": "2026-11-16T11:08:44+00:00",
+  "path": "articles/google/2024/47bf3a3b17abfe856c34",
+  "classification_input_hash": "315656ec281949c392c9a48547d4e2a79e9a64a6140fd0acc15689439ed70789"
+}

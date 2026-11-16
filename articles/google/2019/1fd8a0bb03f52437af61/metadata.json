@@ -1,0 +1,47 @@
+{
+  "id": "1fd8a0bb03f52437af61",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-june",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:17+00:00",
+  "title": "Cloud Covered: What was new in Google Cloud in June",
+  "published_at": "2019-07-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-june",
+  "description": "Here’s what was new in Google Cloud in June ‘19, from the Looker acquisition and data warehouse partnership with Snowflake to Gmail security and blockchain.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b0741d2e6997985d5bc0a02811faf1fe30d21f1fda841390e12c2ebf817d2c27",
+  "word_count": 828,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-june",
+  "last_checked_at": "2026-11-16T11:20:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "including a security sandbox, which lets IT teams analyze email attachments that might be malicious"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:30+00:00",
+  "content_updated_at": "2026-11-16T11:20:30+00:00",
+  "path": "articles/google/2019/1fd8a0bb03f52437af61",
+  "classification_input_hash": "1aa8d2b6a36579cc7a0e540ee214e13023e13574fa8fdadadb79f63f03244547"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "db0747942f872a1d1b6c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/el-dia-de-accion-de-gracias-covid-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:41+00:00",
+  "title": "Cómo estoy dando gracias (y manteniéndome a salvo) este Día de Acción de Gracias",
+  "published_at": "2020-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/el-dia-de-accion-de-gracias-covid-19",
+  "description": "\"Este Día de Acción de Gracias, veo que quedarse en casa es la mejor forma de agradecer y mostrar amor a tu familia.\"",
+  "author": {
+    "@type": "Person",
+    "name": "Karen DeSalvo, MD, M.P.H."
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ed951b2a9ebc86fa1d6a38ee526d7ca717fd03e7eca6f2c18f017c088ee37d3d",
+  "word_count": 796,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/el-dia-de-accion-de-gracias-covid-19",
+  "last_checked_at": "2026-11-16T11:11:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Las pruebas suelen ser negativas en las primeras etapas del curso de la enfermedad, lo que significa que puede dar negativo hoy pero ser muy infeccioso mañana."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:48+00:00",
+  "content_updated_at": "2026-11-16T11:11:48+00:00",
+  "path": "articles/google/2020/db0747942f872a1d1b6c",
+  "classification_input_hash": "341cc5632bdfb5ce9d532ec41b6ef27788e6fba998c18190411056342ce50453"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "582b804b1b4de26dd080",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/gmail-q-and-a-now-available-on-ios-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Gmail Q&A now available on iOS devices ",
+  "published_at": "2024-10-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1669900198947579869",
+  "aliases": [],
+  "feed_published_at": "2024-10-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/gmail-q-and-a-now-available-on-ios-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-03",
+  "content_hash": "76536e94f48b70ec7581de7298738926d778e746b8a334808081a8863a490aa4",
+  "word_count": 295,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/gmail-q-and-a-now-available-on-ios-devices.html",
+  "last_checked_at": "2026-11-16T11:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Open Gemini in the Gmail app via the black Gemini star at the top right of your app or from a “summarize this email” chip."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:05+00:00",
+  "content_updated_at": "2026-11-16T11:10:05+00:00",
+  "path": "articles/google/2024/582b804b1b4de26dd080",
+  "classification_input_hash": "502acb95663efe166da0c3a014d9539626cbf351bef4f4e999eb83d794c964a0"
+}

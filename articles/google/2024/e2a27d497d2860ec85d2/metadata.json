@@ -1,0 +1,56 @@
+{
+  "id": "e2a27d497d2860ec85d2",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/images-altered-to-trick-machine-vision-can-influence-humans-too",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:19+00:00",
+  "title": "Images altered to trick machine vision can influence humans too",
+  "published_at": "2024-01-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/images-altered-to-trick-machine-vision-can-influence-humans-too",
+  "description": "In a series of experiments published in Nature Communications, we found evidence that human judgments are indeed systematically influenced by adversarial perturbations.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Gamaleldin Elsayed"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Mozer"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "adbb4bd72abc0803db05d3127caab6054bc9e23b387ffab263883a26dff9e1ba",
+  "word_count": 1037,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/images-altered-to-trick-machine-vision-can-influence-humans-too",
+  "last_checked_at": "2026-11-16T11:06:22+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:22+00:00",
+  "content_updated_at": "2026-11-16T11:06:22+00:00",
+  "path": "articles/google/2024/e2a27d497d2860ec85d2",
+  "classification_input_hash": "8cea4df320e102c2458da3c336a4661eaa15b172993db34892c9304b8f93be85"
+}

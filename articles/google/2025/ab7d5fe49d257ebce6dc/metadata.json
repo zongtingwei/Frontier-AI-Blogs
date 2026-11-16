@@ -1,0 +1,43 @@
+{
+  "id": "ab7d5fe49d257ebce6dc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-google-home-podcast",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:09+00:00",
+  "title": "Listen to a deep dive on Gemini for Home and our newest devices.",
+  "published_at": "2025-10-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-09",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-google-home-podcast",
+  "description": "The Google Home ecosystem gets a major upgrade with Gemini for all devices, a new app, a new subscription, and new hardware.",
+  "author": {
+    "@type": "Person",
+    "name": "TK Breuer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0fddcdee79c8964fc96b54ecba10ccf5a38a2ebc78b2029c0a2a095ab03c58d1",
+  "word_count": 216,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-google-home-podcast",
+  "last_checked_at": "2026-11-16T11:35:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:19+00:00",
+  "content_updated_at": "2026-11-16T11:35:19+00:00",
+  "path": "articles/google/2025/ab7d5fe49d257ebce6dc",
+  "classification_input_hash": "a41d19d8ad8d4f5052cef745430ea8bd27defc30b89a89f9f3c9863d666a250e"
+}

@@ -8,6 +8,9 @@
   "title": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
   "published_at": "2025-12-24",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=12&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=20&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/foundation"
   ],
   "feed_published_at": "2025-12-24",
@@ -40,5 +43,10 @@
   "first_archived_at": "2026-11-16T07:24:45+00:00",
   "content_updated_at": "2026-11-16T07:24:45+00:00",
   "path": "articles/bytedance/2025/f066aa8a1b240b40e6bc",
-  "classification_input_hash": "a3b81ba99b882ac6c2e96836991082f078024d21de5c7f97ebdc9af8a0d1248b"
+  "classification_input_hash": "a3b81ba99b882ac6c2e96836991082f078024d21de5c7f97ebdc9af8a0d1248b",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-prover-1-5-全新-agentic-架构-更强数学推理表现"
+  ],
+  "source_identity": "seed:1766549460878",
+  "source_language": "en"
 }

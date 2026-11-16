@@ -1,0 +1,49 @@
+{
+  "id": "bb53f658a8fdf9f1940e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/gemini-help-communities-predict-crisis",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:59+00:00",
+  "title": "Groundsource: using AI to help communities better predict natural disasters",
+  "published_at": "2026-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/gemini-help-communities-predict-crisis",
+  "description": "Groundsource is a new AI-powered methodology from Google Research that transforms millions of public records into actionable data.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1f9d73b80d94f7e69b135e2ece78df1d87ee1b68949ff7936c782c6094405340",
+  "word_count": 370,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/gemini-help-communities-predict-crisis",
+  "last_checked_at": "2026-11-16T11:05:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Groundsource used Gemini to analyze decades of public reports and identified over 2.6 million historical flood events spanning more than 150 countries.",
+    "productivity": "It then used Google Maps to determine precise geographic boundaries for each event to create a dataset focused on flash floods."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:03+00:00",
+  "content_updated_at": "2026-11-16T11:05:03+00:00",
+  "path": "articles/google/2026/bb53f658a8fdf9f1940e",
+  "classification_input_hash": "58f185e96561bdaab64d93cdeab2fc7fb0888e748fc282ce4c8c08852c417e5c"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "26b41cadf9d26ef5b3d5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/04/warning-banners-for-suspicious-docs-sheets-slides-files.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Warning banners alert users of suspicious Google Docs, Sheets, or Slides files on web",
+  "published_at": "2022-04-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5825126738369997983",
+  "aliases": [],
+  "feed_published_at": "2022-04-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/04/warning-banners-for-suspicious-docs-sheets-slides-files.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-04-27",
+  "content_hash": "dc001a47c74e8760acc8b79b50c0d4c2a8cdfbf229663693b92653b4cc79289a",
+  "word_count": 138,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/04/warning-banners-for-suspicious-docs-sheets-slides-files.html",
+  "last_checked_at": "2026-11-16T11:11:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "if you open a Google Docs, Sheets, or Slides file on the web, you’ll see these warnings"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:05+00:00",
+  "content_updated_at": "2026-11-16T11:11:05+00:00",
+  "path": "articles/google/2022/26b41cadf9d26ef5b3d5",
+  "classification_input_hash": "3ea14e427ed762cd496aced1e80421591ed4d31318ec42e0bad4751fdaa3fd06"
+}

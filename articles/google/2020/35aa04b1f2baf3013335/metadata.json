@@ -1,0 +1,47 @@
+{
+  "id": "35aa04b1f2baf3013335",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/08/ring-groups-google-voice.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Ring groups in Google Voice now generally available",
+  "published_at": "2020-08-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4081535589217061194",
+  "aliases": [],
+  "feed_published_at": "2020-08-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/08/ring-groups-google-voice.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-08-07",
+  "content_hash": "c700cceb2d1afee2e87524eafef0a5bfdada39dec01c5a9aa434664d7d77c7cc",
+  "word_count": 251,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/08/ring-groups-google-voice.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A ring group is a way for a team to intelligently route incoming calls to the correct person or device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/35aa04b1f2baf3013335",
+  "classification_input_hash": "5ec2a62e9023f6a0544c8d773b32d46d073859305e3542c9737103706c774192"
+}

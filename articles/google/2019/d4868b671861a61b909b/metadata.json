@@ -1,0 +1,47 @@
+{
+  "id": "d4868b671861a61b909b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/06/bulk-export-hangouts-meet-hardware.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Bulk-export Hangouts Meet hardware fleet information",
+  "published_at": "2019-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8417549363280785435",
+  "aliases": [],
+  "feed_published_at": "2019-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/06/bulk-export-hangouts-meet-hardware.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-06-03",
+  "content_hash": "09c0485e628e5667617eb90f8e003e285f654d407c516e8a5396a923b5da2709",
+  "word_count": 213,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/06/bulk-export-hangouts-meet-hardware.html",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Auditing organization-wide peripherals usage"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/d4868b671861a61b909b",
+  "classification_input_hash": "99ea1bc979c7b2b6a625b87c38738154d3a8556ed7a8e3994ee6594b905e54b9"
+}

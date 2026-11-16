@@ -1,0 +1,47 @@
+{
+  "id": "d9486ab436426cbb97a8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/jacob-collier-labs-sessions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:03+00:00",
+  "title": "How Jacob Collier helped shape the new MusicFX DJ",
+  "published_at": "2024-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/jacob-collier-labs-sessions",
+  "description": "Google Labs worked with Jacob Collier to improve and simplify MusicFX DJ.",
+  "author": {
+    "@type": "Person",
+    "name": "Jamie Barrar"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c3d31b87871db4d1911b920879ee97e11fd3f63bae2773a7ae87d81d997dfab6",
+  "word_count": 441,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/jacob-collier-labs-sessions",
+  "last_checked_at": "2026-11-16T11:07:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "By mixing prompts like instruments, genres and even emotions, MusicFX DJ lets anyone steer a continuous flow of music, to spark ideas or sample within one’s own music creations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:10+00:00",
+  "content_updated_at": "2026-11-16T11:07:10+00:00",
+  "path": "articles/google/2024/d9486ab436426cbb97a8",
+  "classification_input_hash": "12a382a48e440767996a934fe015beb132877f6cc41a9a6b5e99f6704ae364a0"
+}

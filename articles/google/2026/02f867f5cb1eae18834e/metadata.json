@@ -1,0 +1,49 @@
+{
+  "id": "02f867f5cb1eae18834e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tooling-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:11+00:00",
+  "title": "Gemini API tooling updates: context circulation, tool combos and Maps grounding for Gemini 3",
+  "published_at": "2026-03-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tooling-updates",
+  "description": "Developers can now combine function calling with built-in tools such as Google Search in a single Gemini API call to build agentic and complex tool-use applications.",
+  "author": {
+    "@type": "Person",
+    "name": "Mariano Cocirio"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "736b1054f69bbf3baeed0072ff8182b602a63d1540f0503e99d822d21107b87b",
+  "word_count": 651,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tooling-updates",
+  "last_checked_at": "2026-11-16T11:06:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "for built-in tools preserves every tool call and its response in the model's context, so follow-up steps can access and reason over that data.",
+    "productivity": "This allows Gemini to easily pivot between fetching public data via Google Search then calling your backend without separate orchestration steps, reducing end-to-end latency and simplifying agent architectures."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:17+00:00",
+  "content_updated_at": "2026-11-16T11:06:17+00:00",
+  "path": "articles/google/2026/02f867f5cb1eae18834e",
+  "classification_input_hash": "827931738fe10809d2de2ac447add3ca5add4561a86bfc91fcf99c5800f4a95e"
+}

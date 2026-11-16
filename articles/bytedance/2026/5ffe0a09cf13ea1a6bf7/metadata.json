@@ -8,6 +8,7 @@
   "title": "Seed-2.1-Preview Model Release on Arena",
   "published_at": "2026-06-19",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/foundation"
   ],
   "feed_published_at": "2026-06-19",
@@ -36,5 +37,8 @@
   "first_archived_at": "2026-11-16T07:24:42+00:00",
   "content_updated_at": "2026-11-16T07:24:42+00:00",
   "path": "articles/bytedance/2026/5ffe0a09cf13ea1a6bf7",
-  "classification_input_hash": "056958710373ca816aeaf3c775cabed7d0f7e98d97a989d98dcfaaa78335f753"
+  "classification_input_hash": "056958710373ca816aeaf3c775cabed7d0f7e98d97a989d98dcfaaa78335f753",
+  "aliases": [],
+  "source_identity": "seed:1781842905289",
+  "source_language": "en"
 }

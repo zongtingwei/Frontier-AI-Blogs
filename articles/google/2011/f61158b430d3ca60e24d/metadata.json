@@ -1,0 +1,49 @@
+{
+  "id": "f61158b430d3ca60e24d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/07/scheduled-release-track-features-update_19.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Scheduled Release track features update 7/19/11",
+  "published_at": "2011-07-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7138670947068001226",
+  "aliases": [],
+  "feed_published_at": "2011-07-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/07/scheduled-release-track-features-update_19.html",
+  "language": "en",
+  "page_published_at": "2011-07-19",
+  "content_hash": "83c894db20e9adc1d822050a1eb7f09f71c3d3a81e2461e5d76736e90715da97",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/07/scheduled-release-track-features-update_19.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The following features are now available to these domains:",
+    "productivity": "The following features are now available to these domains:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/f61158b430d3ca60e24d",
+  "classification_input_hash": "7bc333e7feccc4fb7bde3778dcf80775d52f12f245bed7fe5eabd4d61234e572"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "f552c29a1ef771893c76",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/waze/waze-updates-gemini-motorcycle-mode",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:30+00:00",
+  "title": "Waze rolls out new customization features and more Gemini updates",
+  "published_at": "2026-07-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-13",
+  "canonical_url": "https://blog.google/waze/waze-updates-gemini-motorcycle-mode",
+  "description": "Whether you're riding a motorcycle or want fewer voice prompts, the latest features — including Gemini updates — give you more flexibility.",
+  "author": {
+    "@type": "Person",
+    "name": "Gai Berkovich"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a2939a73c0c5a80a8d472fb413ea5691dd4c01f90e4e8faa9957712d9562cbeb",
+  "word_count": 623,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/waze/waze-updates-gemini-motorcycle-mode",
+  "last_checked_at": "2026-11-16T11:34:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:41+00:00",
+  "content_updated_at": "2026-11-16T11:34:41+00:00",
+  "path": "articles/google/2026/f552c29a1ef771893c76",
+  "classification_input_hash": "33f522a04847ad7d34306ceed1d2b3a4e28bfd9bc55f9744c6aaa78d2b15556d"
+}

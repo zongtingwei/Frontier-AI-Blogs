@@ -1,0 +1,47 @@
+{
+  "id": "5f44cf6511c71f357439",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/convert-rubric-files-and-images-into-Google-Classroom-rubrics-with-help-from-Gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Convert rubric files and images into Google Classroom rubrics with help from Gemini",
+  "published_at": "2026-06-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6855656302416297866",
+  "aliases": [],
+  "feed_published_at": "2026-06-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:59+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/convert-rubric-files-and-images-into-Google-Classroom-rubrics-with-help-from-Gemini.html",
+  "language": "en",
+  "page_published_at": "2026-06-08",
+  "content_hash": "3f57658a940115363c7c7e44d865ff008bb0584a9237cfc4c044f536ade23e71",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/convert-rubric-files-and-images-into-Google-Classroom-rubrics-with-help-from-Gemini.html",
+  "last_checked_at": "2026-11-16T11:04:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This Gemini-powered automation reduces manual data entry and helps educators maintain consistent grading standards across their assignments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:59+00:00",
+  "content_updated_at": "2026-11-16T11:04:59+00:00",
+  "path": "articles/google/2026/5f44cf6511c71f357439",
+  "classification_input_hash": "f1ab6777eec3c45fadd956603f4dc0f51120c635188be2ec80cc1bcfb7fbe987"
+}

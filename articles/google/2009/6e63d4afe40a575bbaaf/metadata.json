@@ -1,0 +1,47 @@
+{
+  "id": "6e63d4afe40a575bbaaf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/10/new-features-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "New export options and more launched in Google Docs",
+  "published_at": "2009-10-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8894444114437225717",
+  "aliases": [],
+  "feed_published_at": "2009-10-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/10/new-features-in-google-docs.html",
+  "language": "en",
+  "page_published_at": "2009-10-27",
+  "content_hash": "fdd27da8637a4212fe3162a983ee48237799d1ef640afdd1d558599822cd80b0",
+  "word_count": 277,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/10/new-features-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "New export features which allow you to select multiple documents, convert them into your chosen format and download them as a zip file."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/6e63d4afe40a575bbaaf",
+  "classification_input_hash": "306029ce26e1c92b97d4d23c3a9ceed732e0070d65d68b61c81f740239c730fd"
+}

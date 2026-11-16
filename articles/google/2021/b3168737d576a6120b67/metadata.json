@@ -1,0 +1,47 @@
+{
+  "id": "b3168737d576a6120b67",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/04/external-label-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Email threads with recipients outside your organization will be labeled “External” ",
+  "published_at": "2021-04-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5888754230714579706",
+  "aliases": [],
+  "feed_published_at": "2021-04-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/04/external-label-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-04-29",
+  "content_hash": "0b81b12ab25259c0a6798ff0d1a64ab7f5abb85ba9ca38b1863e3e9c398fce7b",
+  "word_count": 261,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/04/external-label-gmail.html",
+  "last_checked_at": "2026-11-16T11:11:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This can help avoid unintentionally sharing confidential information with recipients outside of their organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:28+00:00",
+  "content_updated_at": "2026-11-16T11:11:28+00:00",
+  "path": "articles/google/2021/b3168737d576a6120b67",
+  "classification_input_hash": "18c0db227bf46743af5a1d61105a6e6667e04ac09bb8b299b9d497606f19f8a0"
+}

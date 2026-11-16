@@ -1,0 +1,47 @@
+{
+  "id": "66efb03b1fbed1f9a4da",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/fast-drawing-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:17+00:00",
+  "title": "Fast Drawing for Everyone",
+  "published_at": "2017-04-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/fast-drawing-everyone",
+  "description": "AutoDraw is a new A.I. Experiment, built by Google Creative Lab, which uses machine learning and artists’ drawings, to help everyone create anything visual, fast.",
+  "author": {
+    "@type": "Person",
+    "name": "Dan Motzenbecker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "238428cd9f2c94fe184591a60e167a9ce51e2518e048e8f1cb7f1ce1d30a53b9",
+  "word_count": 187,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/fast-drawing-everyone",
+  "last_checked_at": "2026-11-16T11:08:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a new web-based tool that pairs machine learning with drawings created by talented artists to help you draw."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:24+00:00",
+  "content_updated_at": "2026-11-16T11:08:24+00:00",
+  "path": "articles/google/2017/66efb03b1fbed1f9a4da",
+  "classification_input_hash": "f3e831b9868339467c739210f88b51dc41aeb831d0f3f5df6f1d080a7ef42611"
+}

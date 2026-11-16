@@ -1,0 +1,88 @@
+{
+  "id": "76a54a4733229580071a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/introducing-googles-secure-ai-framework",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:05+00:00",
+  "title": "Introducing Google’s Secure AI Framework",
+  "published_at": "2023-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/introducing-googles-secure-ai-framework",
+  "description": "Today Google released released the Secure AI Framework to help collaboratively secure AI technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2004.15015",
+    "https://arxiv.org/abs/2012.07805",
+    "https://arxiv.org/abs/2302.10149",
+    "https://arxiv.org/abs/2302.12173",
+    "https://services.google.com/fh/files/blogs/google_secure_ai_framework_approach.pdf",
+    "https://services.google.com/fh/files/blogs/google_secure_ai_framework_summary.pdf",
+    "https://services.google.com/fh/files/misc/google-cloud-security-foundations-guide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_secure_ai_framework_summary.pdf",
+      "label": "this PDF"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_secure_ai_framework_approach.pdf",
+      "label": "this PDF"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.15015",
+      "label": "stealing the model"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.10149",
+      "label": "data poisoning of the training data"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.12173",
+      "label": "prompt injection"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.07805",
+      "label": "extracting confidential information"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/google-cloud-security-foundations-guide.pdf",
+      "label": "built over the last two decades"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.12173",
+      "label": "prompt injection style attacks"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "b6fc8c65f17cd941f965460738197a728b4daf23a3064625b6e13654881d35f0",
+  "word_count": 1247,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/introducing-googles-secure-ai-framework",
+  "last_checked_at": "2026-11-16T11:08:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "For organizations, this includes monitoring inputs and outputs of generative AI systems to detect anomalies"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:12+00:00",
+  "content_updated_at": "2026-11-16T11:08:12+00:00",
+  "path": "articles/google/2023/76a54a4733229580071a",
+  "classification_input_hash": "9b3b9814d6ba7d3265ade66f45fea565a10715c9c3ff44dac1dfa0f5beaeda3d"
+}

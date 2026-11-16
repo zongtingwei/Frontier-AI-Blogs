@@ -1,0 +1,47 @@
+{
+  "id": "2da11da4d8130be1a77a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/improved-trash-support-and-folder.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Improved Trash support and folder colors in the Google Drive for iOS app",
+  "published_at": "2016-03-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7827774316641536190",
+  "aliases": [],
+  "feed_published_at": "2016-03-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/improved-trash-support-and-folder.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-09",
+  "content_hash": "c3151b27115e4f54178852372fad210fe633d8c268c456e05850d77df3bf9985",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/improved-trash-support-and-folder.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You’ll now have the ability to view, restore and delete items in your trash from within the iOS app."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/2da11da4d8130be1a77a",
+  "classification_input_hash": "4b9a01f3ea0871cc2051751e52e38a1ba6b21625656d5d12bd4c55f68f0b08d5"
+}

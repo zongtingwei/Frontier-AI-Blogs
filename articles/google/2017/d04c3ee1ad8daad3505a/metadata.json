@@ -1,0 +1,71 @@
+{
+  "id": "d04c3ee1ad8daad3505a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepminds-work-in-2016-a-round-up",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:25+00:00",
+  "title": "DeepMind’s work in 2016: a round-up",
+  "published_at": "2017-01-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/deepminds-work-in-2016-a-round-up",
+  "description": "In a world of fiercely complex, emergent, and hard-to-master systems - from our climate to the diseases we strive to conquer - we believe that intelligent programs will help unearth new scientific kn…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    },
+    {
+      "@type": "Person",
+      "name": "Shane Legg"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1606.05328",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1606.05328",
+      "label": "PixelCNN"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e300cba62e94de23260d135cd303a27613019c6d046630db54e916614e1ae0cb",
+  "word_count": 944,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepminds-work-in-2016-a-round-up",
+  "last_checked_at": "2026-11-16T11:06:32+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "our paper on WaveNet demonstrated the usefulness of generative audio, achieving the world’s most life-like speech synthesis by imaginatively creating raw waveforms",
+    "productivity": "used AlphaGo-like techniques to discover creative new methods of managing cooling, leading to a remarkable 15% improvement in the buildings’ energy efficiency"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:32+00:00",
+  "content_updated_at": "2026-11-16T11:06:32+00:00",
+  "path": "articles/google/2017/d04c3ee1ad8daad3505a",
+  "classification_input_hash": "16ecd6d3d52d251f7a8ba017ebf0b474d3fa4c34abbf083a3fefe09b68aeceec"
+}

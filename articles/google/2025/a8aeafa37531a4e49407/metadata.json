@@ -1,0 +1,47 @@
+{
+  "id": "a8aeafa37531a4e49407",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/all-ages-image-generation-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Users of all ages can now generate images in the Gemini app when signed into their Workspace account",
+  "published_at": "2025-12-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3581890376607253880",
+  "aliases": [],
+  "feed_published_at": "2025-12-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/all-ages-image-generation-gemini.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-19",
+  "content_hash": "a873874e4cdadaf6fdd895dac77f2590a39dccb73577d7db115dfa099d08ac7e",
+  "word_count": 386,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/all-ages-image-generation-gemini.html",
+  "last_checked_at": "2026-11-16T11:09:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve trained Gemini to recognize areas that are inappropriate to youth, and implemented safety features and guardrails, including content filters, to help prevent unsafe content"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:14+00:00",
+  "content_updated_at": "2026-11-16T11:09:14+00:00",
+  "path": "articles/google/2025/a8aeafa37531a4e49407",
+  "classification_input_hash": "153b9259fd5077e5c0ddae7bcca66b3151ab4195a21a055a04631eaa77b0c203"
+}

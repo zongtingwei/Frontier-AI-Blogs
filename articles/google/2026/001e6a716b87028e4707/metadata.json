@@ -1,0 +1,63 @@
+{
+  "id": "001e6a716b87028e4707",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/partnering-with-industry-leaders-to-accelerate-ai-transformation",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:12+00:00",
+  "title": "Partnering with industry leaders to accelerate AI transformation",
+  "published_at": "2026-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-22",
+  "canonical_url": "https://deepmind.google/blog/partnering-with-industry-leaders-to-accelerate-ai-transformation",
+  "description": "Google DeepMind is partnering with leading consultancies to bridge the AI adoption gap and drive agentic transformation with frontier models and expert research.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "David Thacker",
+      "jobTitle": "VP Product"
+    }
+  ],
+  "resources": [
+    "https://aigovernance.co.uk/wp-content/uploads/2023/01/pwc-ai-analysis-sizing-the-prize-report.pdf",
+    "https://github.com/google-deepmind",
+    "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2026/state-of-ai-2026.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://aigovernance.co.uk/wp-content/uploads/2023/01/pwc-ai-analysis-sizing-the-prize-report.pdf",
+      "label": "$15.7 trillion"
+    },
+    {
+      "url": "https://www.deloitte.com/content/dam/assets-zone3/us/en/docs/services/consulting/2026/state-of-ai-2026.pdf",
+      "label": "25% of organizations"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c9eebad7a53f938ff389e7c75fa0f0eb746e7a3a1ed262344615ca43c1903709",
+  "word_count": 424,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/partnering-with-industry-leaders-to-accelerate-ai-transformation",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/001e6a716b87028e4707",
+  "classification_input_hash": "b70693f0a95ab50880625912f2232ee035dd8358e7a87c568f56f7c2f8e034a5"
+}

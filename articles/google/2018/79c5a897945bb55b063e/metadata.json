@@ -1,0 +1,47 @@
+{
+  "id": "79c5a897945bb55b063e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-a-global-biomedical-data-ecosystem-with-the-national-institutes-of-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:29+00:00",
+  "title": "Building a global biomedical data ecosystem with the National Institutes of Health",
+  "published_at": "2018-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-a-global-biomedical-data-ecosystem-with-the-national-institutes-of-health",
+  "description": "Building a global biomedical data ecosystem with the National Institutes of Health",
+  "author": {
+    "@type": "Person",
+    "name": "Jonathan Sheffi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6d0a26c1dbf67dc9451b29a8a502acb9ba875903113a04886a382c6014db99bd",
+  "word_count": 502,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-a-global-biomedical-data-ecosystem-with-the-national-institutes-of-health",
+  "last_checked_at": "2026-11-16T11:20:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Biomedical research faces enormous challenges as the volume of genomic, transcriptomic, metabolomic, phenotypic, and other data generated in research labs across the world continues to grow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:39+00:00",
+  "content_updated_at": "2026-11-16T11:20:39+00:00",
+  "path": "articles/google/2018/79c5a897945bb55b063e",
+  "classification_input_hash": "ce1ecf6e2d8648773631d9ed701ff6cbd85aaf715518a4d0e7f7864f49b3a9d5"
+}

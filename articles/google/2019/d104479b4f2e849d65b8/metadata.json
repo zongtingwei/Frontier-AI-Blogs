@@ -1,0 +1,90 @@
+{
+  "id": "d104479b4f2e849d65b8",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/learning-human-objectives-by-evaluating-hypothetical-behaviours",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:56+00:00",
+  "title": "Learning human objectives by evaluating hypothetical behaviours",
+  "published_at": "2019-12-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/learning-human-objectives-by-evaluating-hypothetical-behaviours",
+  "description": "When we train reinforcement learning (RL) agents in the real world, we don’t want them to explore unsafe states, such as driving a mobile robot into a ditch or writing an embarrassing email to one’s …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jan Leike"
+    },
+    {
+      "@type": "Person",
+      "name": "Siddharth Reddy"
+    }
+  ],
+  "resources": [
+    "http://www.jmlr.org/papers/volume16/garcia15a/garcia15a.pdf",
+    "https://arxiv.org/abs/1701.06049",
+    "https://arxiv.org/abs/1709.10163",
+    "https://arxiv.org/abs/1811.06521",
+    "https://arxiv.org/abs/1912.05652",
+    "https://github.com/google-deepmind",
+    "https://github.com/rddy/ReQueST"
+  ],
+  "resource_links": [
+    {
+      "url": "http://www.jmlr.org/papers/volume16/garcia15a/garcia15a.pdf",
+      "label": "safe exploration problem"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.10163",
+      "label": "methods"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06049",
+      "label": "for"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.06521",
+      "label": "training"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.05652",
+      "label": "latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.05652",
+      "label": "preprint on arXiv"
+    },
+    {
+      "url": "https://github.com/rddy/ReQueST",
+      "label": "code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0a2710b4eb688b8379912774000abcfac75a97f25c77ee5d90b1a355beec3b33",
+  "word_count": 1536,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/learning-human-objectives-by-evaluating-hypothetical-behaviours",
+  "last_checked_at": "2026-11-16T11:04:03+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:03+00:00",
+  "content_updated_at": "2026-11-16T11:04:03+00:00",
+  "path": "articles/google/2019/d104479b4f2e849d65b8",
+  "classification_input_hash": "8ef6f86bf3f11d583465c49eea99a2648bebbdc189de7958a75dfb3d4b61b423"
+}

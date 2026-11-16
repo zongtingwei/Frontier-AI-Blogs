@@ -1,0 +1,47 @@
+{
+  "id": "91556fe9a0fb756cb192",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/tools-language-access-covid-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:50+00:00",
+  "title": "Tools for language access during COVID-19",
+  "published_at": "2020-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/tools-language-access-covid-19",
+  "description": "To better understand the challenges in addressing translation needs, we conducted a research study, and interviewed health and government officials responsible for disseminating critical information.",
+  "author": {
+    "@type": "Person",
+    "name": "Michal Lahav"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b52da3e4ed989bc5f2f35abab5f0f9252123486cb09c8b1b0aac3e4852b902aa",
+  "word_count": 533,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/tools-language-access-covid-19",
+  "last_checked_at": "2026-11-16T11:07:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By simply uploading the document, you can get a translated version in the language that you choose."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:57+00:00",
+  "content_updated_at": "2026-11-16T11:07:57+00:00",
+  "path": "articles/google/2020/91556fe9a0fb756cb192",
+  "classification_input_hash": "e3e038f7bfa78209aa7a980ecfd14eefb59010f81411148a67577b6fc00f8f74"
+}

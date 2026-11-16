@@ -1,0 +1,47 @@
+{
+  "id": "f549a63530b8499673f6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/new-google-meet-global-dialing.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": " New Google Meet Global Dialing subscription expands telephony coverage for Meet",
+  "published_at": "2021-03-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1200776132225657620",
+  "aliases": [],
+  "feed_published_at": "2021-03-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/new-google-meet-global-dialing.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-08",
+  "content_hash": "9350237b1dad3d69220875e4bc4fe72fc3c0c4edf28cd650b89fe81032947a87",
+  "word_count": 357,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/new-google-meet-global-dialing.html",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Make it easy for admins to monitor and audit call usage with the Google Voice audit log."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/f549a63530b8499673f6",
+  "classification_input_hash": "c9a1f4a778e4aa1ebd84a9649d7e5f34e1edd8ff1794aa6704d1442e7af9f551"
+}

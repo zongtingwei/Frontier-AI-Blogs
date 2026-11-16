@@ -9,10 +9,10 @@ model: authorized logged-in Codex CLI
 source_anchor: On the analytical decisions, participants went with the agent's lean
   86% of the time
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T15:58:11+00:00'
-  input_hash: f3a1af681c331fac490a4a5e5b63025ad6a0f9ac3c4444f9cbcc192ad8c5a69c
+  checked_at: '2026-11-16T15:56:46+00:00'
+  input_hash: 16f13b76c11d108d1b47e4e06bcaf89e961dbc628a433409b14b9c87e2501eab
 ---
 
 # How AI Agents Shape Experts' Research Judgment Calls: A Randomized Controlled Trial

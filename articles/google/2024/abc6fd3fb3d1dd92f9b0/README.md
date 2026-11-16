@@ -1,0 +1,17 @@
+# Google Classroom 支持从 SIS 导入成绩类别和协同教师
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2024-06-13
+
+博客介绍，Google Classroom 在既有 OneRoster 学生名册导入和成绩导出基础上，新增从已连接的学生信息系统（SIS）导入成绩类别和协同教师。管理员建立地区 SIS 与 Classroom 的连接后，教师可将新建或现有班级手动关联到 SIS，并使用相关导入功能。该功能当时面向 Aspen、Infinite Campus、Skyward SMS 和 Skyward Qmlativ 合作方连接的域，2024 年 6 月 13 日起分阶段推出。
+
+### 用途
+
+学校可减少手动维护成绩分类、协同教师和学生名册的工作，并在 Classroom 与 SIS 之间保持课程数据衔接。
+
+### 证据与限制
+
+仅适用于连接指定 SIS 合作方的 Google Workspace Education Plus 和 Teaching & Learning Upgrade 域；博客只说明功能上线和分阶段发布，不提供导入准确率或其他效果评测。
+
+[原文](https://workspaceupdates.googleblog.com/2024/06/google-classroom-now-supports-grade.html)

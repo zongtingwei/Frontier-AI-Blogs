@@ -1,0 +1,54 @@
+{
+  "id": "184ae09a1670ad0ecd87",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/google-chat-api-space-management-functionality-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Admin features for space management via the Chat API are now generally available",
+  "published_at": "2024-09-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8476477862201015809",
+  "aliases": [],
+  "feed_published_at": "2024-09-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/google-chat-api-space-management-functionality-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/GAM-team/GAM?tab=readme-ov-file"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/GAM-team/GAM?tab=readme-ov-file",
+      "label": "Google Apps Manager (GAM)"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2024-09-19",
+  "content_hash": "c823a6ee9c62800151c71be81fe2a64cb164dc2cd6a24f362fee36742b034008",
+  "word_count": 430,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/google-chat-api-space-management-functionality-generally-available.html",
+  "last_checked_at": "2026-11-16T11:10:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The tool can be used to automate space management tasks with command-line scripts, helping to reduce admin overhead and potential errors when using APIs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:10+00:00",
+  "content_updated_at": "2026-11-16T11:10:10+00:00",
+  "path": "articles/google/2024/184ae09a1670ad0ecd87",
+  "classification_input_hash": "dd3ab0b17052d91a05d8ebdf09f2be8cb9daeb3f6dc55795d4cc59d6d60457c2"
+}

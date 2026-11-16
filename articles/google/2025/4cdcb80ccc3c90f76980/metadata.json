@@ -1,0 +1,51 @@
+{
+  "id": "4cdcb80ccc3c90f76980",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "ZAPBench: A Benchmark for Whole-Brain Activity Prediction in Zebrafish",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2503.02618",
+  "canonical_url": "https://arxiv.org/pdf/2503.02618",
+  "final_url": "https://arxiv.org/pdf/2503.02618",
+  "aliases": [
+    "https://arxiv.org/pdf/2503.02618"
+  ],
+  "published_at": "2025-03-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/4cdcb80ccc3c90f76980",
+  "content_hash": "816ca5b1402b6970ae79f9cf3230d1e9afc34f3ce3b41f367fe69e51a3f56b9c",
+  "file_hash": "5268b52ac5613c6f421ffd943c08f28d0704ec4fe480e025df3a79b8ff54feff",
+  "file_path": "files/5268b52ac5613c6f421ffd943c08f28d0704ec4fe480e025df3a79b8ff54feff.pdf",
+  "pages": 38,
+  "extraction_quality": {
+    "pages": 38,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5268b52ac5613c6f421ffd943c08f28d0704ec4fe480e025df3a79b8ff54feff",
+      "content_hash": "816ca5b1402b6970ae79f9cf3230d1e9afc34f3ce3b41f367fe69e51a3f56b9c",
+      "path": "files/5268b52ac5613c6f421ffd943c08f28d0704ec4fe480e025df3a79b8ff54feff.pdf",
+      "archived_at": "2026-11-16T15:34:15+00:00"
+    }
+  ],
+  "word_count": 14552,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:34:15+00:00",
+  "last_checked_at": "2026-11-16T15:34:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/research/google-research-scientific-discovery"
+  ],
+  "content_updated_at": "2026-11-16T15:34:15+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:34:15+00:00"
+}

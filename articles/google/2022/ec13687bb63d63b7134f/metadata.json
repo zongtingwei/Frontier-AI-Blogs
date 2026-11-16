@@ -1,0 +1,51 @@
+{
+  "id": "ec13687bb63d63b7134f",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Emergent Bartering Behaviour in Multi-Agent Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2205.06760",
+  "canonical_url": "https://arxiv.org/pdf/2205.06760",
+  "final_url": "https://arxiv.org/pdf/2205.06760",
+  "aliases": [
+    "https://arxiv.org/pdf/2205.06760"
+  ],
+  "published_at": "2022-05-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/ec13687bb63d63b7134f",
+  "content_hash": "13f1456ab28b8cbfe100bf24afdd206830901691b36e4eb55a95bf2c0df29fc0",
+  "file_hash": "ac975adc6abb8a869285c2c14d45a0289f2adcba00341159e64bb8cb4306a207",
+  "file_path": "files/ac975adc6abb8a869285c2c14d45a0289f2adcba00341159e64bb8cb4306a207.pdf",
+  "pages": 114,
+  "extraction_quality": {
+    "pages": 114,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ac975adc6abb8a869285c2c14d45a0289f2adcba00341159e64bb8cb4306a207",
+      "content_hash": "13f1456ab28b8cbfe100bf24afdd206830901691b36e4eb55a95bf2c0df29fc0",
+      "path": "files/ac975adc6abb8a869285c2c14d45a0289f2adcba00341159e64bb8cb4306a207.pdf",
+      "archived_at": "2026-11-16T15:29:49+00:00"
+    }
+  ],
+  "word_count": 54441,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:49+00:00",
+  "last_checked_at": "2026-11-16T15:29:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/emergent-bartering-behaviour-in-multi-agent-reinforcement-learning"
+  ],
+  "content_updated_at": "2026-11-16T15:29:49+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:49+00:00"
+}

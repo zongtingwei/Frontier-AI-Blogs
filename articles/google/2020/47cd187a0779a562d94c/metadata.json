@@ -1,0 +1,47 @@
+{
+  "id": "47cd187a0779a562d94c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/08/visitor-sharing-non-google-accounts-drive-docs-sheets-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Collaborate with people who are not using a Google account in Drive, Docs, Sheets, Slides, and Sites",
+  "published_at": "2020-08-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1922958816243660125",
+  "aliases": [],
+  "feed_published_at": "2020-08-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/08/visitor-sharing-non-google-accounts-drive-docs-sheets-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-08-31",
+  "content_hash": "755cfa09009d7cdb2b32d48ca41d19cb2e94d8b35591d63dc75e74f9ead15093",
+  "word_count": 678,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/08/visitor-sharing-non-google-accounts-drive-docs-sheets-slides.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Rich collaboration—including comments, edits, and more—with anyone you need to work with"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/47cd187a0779a562d94c",
+  "classification_input_hash": "206904da09bca14a7805e3ffbff422f07788f327d40d38c89a9acb3613202ea6"
+}

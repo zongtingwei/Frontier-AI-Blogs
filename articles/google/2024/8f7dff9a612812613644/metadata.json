@@ -1,0 +1,47 @@
+{
+  "id": "8f7dff9a612812613644",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/migrate-email-from-one-google-workspace-account-to-another-general-availability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Now generally available: Migrate users’ emails from Google Workspace, Gmail and other IMAP enabled mail servers",
+  "published_at": "2024-10-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-479272550397294760",
+  "aliases": [],
+  "feed_published_at": "2024-10-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/migrate-email-from-one-google-workspace-account-to-another-general-availability.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-15",
+  "content_hash": "0eeafc3aeb74a757a239e6b0daad446e4ee82bec27fbc62a151ae0a106c63255",
+  "word_count": 278,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/migrate-email-from-one-google-workspace-account-to-another-general-availability.html",
+  "last_checked_at": "2026-11-16T11:10:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This includes the ability to run delta migrations, to smartly bring over newly generated or modified emails from the source without duplicating previously migrated content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:03+00:00",
+  "content_updated_at": "2026-11-16T11:10:03+00:00",
+  "path": "articles/google/2024/8f7dff9a612812613644",
+  "classification_input_hash": "de262065825d25daee49f5710cca51294af03d716e06453d645180b4945c4d08"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7a1a1410735e1ab77084",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/discovering-new-solutions-to-century-old-problems-in-fluid-dynamics",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:22+00:00",
+  "title": "Discovering new solutions to century-old problems in fluid dynamics",
+  "published_at": "2025-09-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/discovering-new-solutions-to-century-old-problems-in-fluid-dynamics",
+  "description": "Our new method could help mathematicians leverage AI techniques to tackle long-standing challenges in mathematics, physics and engineering.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yongji Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Sam Blackwell"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2509.14185",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2509.14185",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.14185",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e95f7d0f6e263b96b8b4a5fb0568ed6417e9ff3804e302e8bbe733303cdb7f90",
+  "word_count": 832,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/discovering-new-solutions-to-century-old-problems-in-fluid-dynamics",
+  "last_checked_at": "2026-11-16T11:03:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:30+00:00",
+  "content_updated_at": "2026-11-16T11:03:30+00:00",
+  "path": "articles/google/2025/7a1a1410735e1ab77084",
+  "classification_input_hash": "f94f57d36a15435ec36518045e727ac11de2b38d5ea53d60c8be2cb0eccc06f3"
+}

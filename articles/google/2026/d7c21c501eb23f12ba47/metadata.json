@@ -1,0 +1,61 @@
+{
+  "id": "d7c21c501eb23f12ba47",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Introducing Gemini 4 Hydrogen",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+  "description": "Google introduces Gemini 4 Hydrogen, a fast, cost-efficient model built for reliable agentic workflows and everyday tasks. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [
+    "https://github.com/google-gemini/demolab",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/demolab",
+      "label": "front end design skill"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf",
+      "label": "model card"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "bf0d5129421cb359506450fec7aea52c44d78cf706fcb5d7b0aaaf8aa220ded7",
+  "word_count": 2414,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+  "last_checked_at": "2026-11-16T11:17:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Hydrogen surpasses Argon on the Artificial Analysis Intelligence Index at its default high thinking level (51 vs. 50, and reaching 54 at its highest xhigh thinking setting)",
+    "productivity": "Iterative repository coding and debugging: Hydrogen handles issue resolution, debugging, rapid iteration, and codebase Q&A with focused, surgical edits"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:26+00:00",
+  "content_updated_at": "2026-11-16T11:17:26+00:00",
+  "path": "articles/google/2026/d7c21c501eb23f12ba47",
+  "classification_input_hash": "eb87e229e9bc6d82fc24a64aaf8535f8209761c6c80b720ce63ed6fcfd86de85"
+}

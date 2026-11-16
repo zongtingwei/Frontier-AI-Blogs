@@ -1,0 +1,43 @@
+{
+  "id": "1fbe214f37f590b439c3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/where-the-internet-lives-podcast-season-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-03-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:59+00:00",
+  "title": "Hear how data centers change the world around them",
+  "published_at": "2023-03-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-03-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/where-the-internet-lives-podcast-season-3",
+  "description": "Season 3 of the Where the Internet Lives podcast explores how data centers change the world around them in surprising & beneficial ways.",
+  "author": {
+    "@type": "Person",
+    "name": "Stephanie Wong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e887b346463b871c1a327a0470b022816b408bbeb4a171269f3a0ee2ce35688c",
+  "word_count": 295,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/where-the-internet-lives-podcast-season-3",
+  "last_checked_at": "2026-11-16T11:20:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:10+00:00",
+  "content_updated_at": "2026-11-16T11:20:10+00:00",
+  "path": "articles/google/2023/1fbe214f37f590b439c3",
+  "classification_input_hash": "2ecfda1c71b1652736be3af8dde29b4ff740fe2f28abe20a6145a53934247a55"
+}

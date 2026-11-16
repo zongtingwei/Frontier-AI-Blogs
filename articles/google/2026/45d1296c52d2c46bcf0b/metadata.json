@@ -1,0 +1,58 @@
+{
+  "id": "45d1296c52d2c46bcf0b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-19",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/cloud/workspace-updates"
+  ],
+  "last_attempt_at": "2026-11-16T11:34:35+00:00",
+  "title": "New ways to create and get things done in Google Workspace",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-updates",
+  "description": "Announcing new voice capabilities in Gmail, Docs and Keep, a new design tool called Google Pics and updates to AI Inbox.",
+  "author": {
+    "@type": "Person",
+    "name": "Yulie Kwon Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b466b4ad2492bd294c1400304e92500f9a84f852ce22d69cc07d7be4fcea8c83",
+  "word_count": 1408,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-updates",
+  "last_checked_at": "2026-11-16T11:34:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "New conversational features that help you brainstorm, organize your thoughts and get things done in Gmail, Docs and Keep with just your voice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:44+00:00",
+  "content_updated_at": "2026-11-16T11:34:44+00:00",
+  "path": "articles/google/2026/45d1296c52d2c46bcf0b",
+  "classification_input_hash": "f9dc6c05fdb3b3c470992c68da597ece78e2f198f61e9f89cfaf79c4bb843d9d",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/cloud/workspace-updates",
+      "language": "zh-tw",
+      "content_hash": "8094497748ec0e6e5ec3a302f5fe4384c1f0003c3ebacbd515ee9faf4d30d302",
+      "file": "original.zh-d3d0b46a7c5912e5bf80.md"
+    }
+  ]
+}

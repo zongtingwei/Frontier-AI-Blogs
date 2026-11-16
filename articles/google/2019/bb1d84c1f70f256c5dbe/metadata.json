@@ -1,0 +1,47 @@
+{
+  "id": "bb1d84c1f70f256c5dbe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/connected-sheets-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Work with billions of rows of BigQuery data with connected sheets, launching in beta",
+  "published_at": "2019-04-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3062785597547286683",
+  "aliases": [],
+  "feed_published_at": "2019-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/connected-sheets-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-10",
+  "content_hash": "c6c2381e0bb758923f86f45f2cfdcdb6300d65e8dd921041fdf755948c841dba",
+  "word_count": 304,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/connected-sheets-beta.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allow users to access, analyze, visualize, and collaborate on up to 10 billion rows of BigQuery data without the need for SQL scripts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/bb1d84c1f70f256c5dbe",
+  "classification_input_hash": "d6ce681125fd0a2e75fb88808d99a5d80160538b64fdfcdd18259663dc0f08a8"
+}

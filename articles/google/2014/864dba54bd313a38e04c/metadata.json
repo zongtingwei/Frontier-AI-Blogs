@@ -1,0 +1,47 @@
+{
+  "id": "864dba54bd313a38e04c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-security-tools-to-help-improve",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-08-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:37+00:00",
+  "title": "New security tools to help improve online security",
+  "published_at": "2014-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-08-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-security-tools-to-help-improve",
+  "description": "Today we’re announcing new security tools to help G Suite users take more control of their security online.",
+  "author": {
+    "@type": "Person",
+    "name": "Eran Feigenbaum"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0dc77ff8439e2009b3dbd1fb6069116fccfae57a684894490ca291f71c4ec123",
+  "word_count": 325,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-security-tools-to-help-improve",
+  "last_checked_at": "2026-11-16T11:20:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "As an IT manager, we realize you spend a lot of time managing devices, applications and security settings for everyone at your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:48+00:00",
+  "content_updated_at": "2026-11-16T11:20:48+00:00",
+  "path": "articles/google/2014/864dba54bd313a38e04c",
+  "classification_input_hash": "83ad7ce475e8bbecc1f094af99ba08bf58c4ac8260005dc28fab92847d39cea5"
+}

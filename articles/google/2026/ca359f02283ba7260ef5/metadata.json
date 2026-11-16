@@ -1,0 +1,47 @@
+{
+  "id": "ca359f02283ba7260ef5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:33+00:00",
+  "title": "Introducing Gemini 3.8 Live with Live Avatar",
+  "published_at": "2026-09-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar",
+  "description": "Gemini 3.8 Live with Live Avatar brings near real-time visual presence to Gemini’s conversational AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Shuo-yiin Chang"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4beffcc53e212ad02ef8ba8337c44f89b5922d3e44cc496ba1b3a0d49eb324e2",
+  "word_count": 649,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-with-live-avatar",
+  "last_checked_at": "2026-11-16T11:17:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "By pairing near real-time video generation with speech, the Live Avatar feature creates an experience that listens, sees, and speaks with a dynamic visual persona."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:43+00:00",
+  "content_updated_at": "2026-11-16T11:17:43+00:00",
+  "path": "articles/google/2026/ca359f02283ba7260ef5",
+  "classification_input_hash": "03d482d228fd2214725bd0bcfc19aa344211d31600ed3c8f5016ea5e21d6eed8"
+}

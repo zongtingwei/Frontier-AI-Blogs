@@ -1,0 +1,84 @@
+{
+  "id": "7bfb377290f89be06fc7",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/specifying-ai-safety-problems-in-simple-environments",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:12+00:00",
+  "title": "Specifying AI safety problems in simple environments",
+  "published_at": "2017-11-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/specifying-ai-safety-problems-in-simple-environments",
+  "description": "As AI systems become more general and more useful in the real world, ensuring they behave safely will become even more important. To date, the majority of technical AI safety research has focused on …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jan Leike"
+    },
+    {
+      "@type": "Person",
+      "name": "Victoria Krakovna"
+    },
+    {
+      "@type": "Person",
+      "name": "Laurent Orseau"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1606.06565",
+    "https://arxiv.org/abs/1711.09883",
+    "https://github.com/deepmind/ai-safety-gridworlds",
+    "https://github.com/deepmind/pycolab",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1711.09883",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "label": "Concrete Problems in AI Safety"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.09883",
+      "label": "full paper"
+    },
+    {
+      "url": "https://github.com/deepmind/ai-safety-gridworlds",
+      "label": "gridworlds"
+    },
+    {
+      "url": "https://github.com/deepmind/pycolab",
+      "label": "pycolab framework"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "34425a33240f8b09dbe125891c59564737be9b67d2c48f653b78dd3be63b8b15",
+  "word_count": 1315,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/specifying-ai-safety-problems-in-simple-environments",
+  "last_checked_at": "2026-11-16T11:04:19+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:19+00:00",
+  "content_updated_at": "2026-11-16T11:04:19+00:00",
+  "path": "articles/google/2017/7bfb377290f89be06fc7",
+  "classification_input_hash": "42556ee97427fa75f5530f5dbc5d3d4c78b02532218bcb7b6098392f20b8e6a3"
+}

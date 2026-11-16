@@ -1,0 +1,47 @@
+{
+  "id": "95110972654c043573d9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/12/improve-gsuite-security-center-custom-dashboard-email-logs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Improving the security center with custom dashboard charts and new email logs",
+  "published_at": "2018-12-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8693593568362612943",
+  "aliases": [],
+  "feed_published_at": "2018-12-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/12/improve-gsuite-security-center-custom-dashboard-email-logs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-12-13",
+  "content_hash": "4900dfbd044df05ac1bcbfc913c433e206d4ee4cf51c312136e5cc22e08a6cd9",
+  "word_count": 364,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/12/improve-gsuite-security-center-custom-dashboard-email-logs.html",
+  "last_checked_at": "2026-11-16T11:12:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "New events include: Open, Mark Unread, Reply, Autoforward, Move to Inbox, Move to Trash, Move out of Trash, Link Click, Attachment Download"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:27+00:00",
+  "content_updated_at": "2026-11-16T11:12:27+00:00",
+  "path": "articles/google/2018/95110972654c043573d9",
+  "classification_input_hash": "e7f7bee618b997e061969679f6b0466b7de3bbd66e0de26f89b7f0069eb0b188"
+}

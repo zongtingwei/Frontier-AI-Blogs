@@ -1,0 +1,17 @@
+# Google Meet 更新会议控件设计
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2024-06-11
+
+Google Meet 使用 Material 3 设计系统更新通话中底部控件栏，调整颜色和动态形状，以突出静音或控件激活状态。此次仅改变视觉设计，不改变功能，适用于网页、画中画、Docs 或 Slides 内嵌 Meet、浏览器直播及会议室硬件。
+
+### 用途
+
+适合用户熟悉新版控件的视觉提示，并帮助管理员了解此次更新无需配置或迁移。
+
+### 证据与限制
+
+文章明确说明没有功能变化；发布时间和完成时间是当时的 rollout 预期，个人账号、Workspace 域和会议室硬件的时间不同。
+
+[原文](https://workspaceupdates.googleblog.com/2024/06/updated-design-for-meeting-controls-google-meet.html)

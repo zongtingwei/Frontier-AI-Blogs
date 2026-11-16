@@ -1,0 +1,51 @@
+{
+  "id": "13b5e4a9c5d03e32df25",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Simulations of Quantum Circuits with Approximate Noise using qsim and Cirq",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2111.02396",
+  "canonical_url": "https://arxiv.org/pdf/2111.02396",
+  "final_url": "https://arxiv.org/pdf/2111.02396",
+  "aliases": [
+    "https://arxiv.org/pdf/2111.02396"
+  ],
+  "published_at": "2021-11-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/13b5e4a9c5d03e32df25",
+  "content_hash": "b8c7f9c9edbfaff621f5c92ef1156791c13fed774e679f1bc47da0be7dca4f80",
+  "file_hash": "bf0b284782accee60826c5163c45014d7738a7855097d5cd6d49fdfb76a17956",
+  "file_path": "files/bf0b284782accee60826c5163c45014d7738a7855097d5cd6d49fdfb76a17956.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "bf0b284782accee60826c5163c45014d7738a7855097d5cd6d49fdfb76a17956",
+      "content_hash": "b8c7f9c9edbfaff621f5c92ef1156791c13fed774e679f1bc47da0be7dca4f80",
+      "path": "files/bf0b284782accee60826c5163c45014d7738a7855097d5cd6d49fdfb76a17956.pdf",
+      "archived_at": "2026-11-16T15:34:23+00:00"
+    }
+  ],
+  "word_count": 9891,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:34:23+00:00",
+  "last_checked_at": "2026-11-16T15:34:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/research/our-new-quantum-virtual-machine-will-accelerate-research-and-help-people-learn-quantum-computing"
+  ],
+  "content_updated_at": "2026-11-16T15:34:23+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:34:23+00:00"
+}

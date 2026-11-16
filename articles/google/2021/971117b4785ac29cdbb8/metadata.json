@@ -1,0 +1,55 @@
+{
+  "id": "971117b4785ac29cdbb8",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Deep learning to achieve clinically applicable segmentation of head and neck anatomy for radiotherapy",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1809.04430",
+  "canonical_url": "https://arxiv.org/pdf/1809.04430",
+  "final_url": "https://arxiv.org/pdf/1809.04430",
+  "aliases": [
+    "https://arxiv.org/pdf/1809.04430"
+  ],
+  "published_at": "2021-01-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/971117b4785ac29cdbb8",
+  "content_hash": "59166db449ed1854de3ae791bc9aa281ef5a8db790210382491b4296ee1ce954",
+  "file_hash": "1d39dd8cc3cc44d54b3a87e36c9fae3945c92aa98de3441d1a71e1e794893cbe",
+  "file_path": "files/1d39dd8cc3cc44d54b3a87e36c9fae3945c92aa98de3441d1a71e1e794893cbe.pdf",
+  "pages": 45,
+  "extraction_quality": {
+    "pages": 45,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1d39dd8cc3cc44d54b3a87e36c9fae3945c92aa98de3441d1a71e1e794893cbe",
+      "content_hash": "59166db449ed1854de3ae791bc9aa281ef5a8db790210382491b4296ee1ce954",
+      "path": "files/1d39dd8cc3cc44d54b3a87e36c9fae3945c92aa98de3441d1a71e1e794893cbe.pdf",
+      "archived_at": "2026-11-16T15:28:37+00:00"
+    }
+  ],
+  "word_count": 22907,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:37+00:00",
+  "last_checked_at": "2026-11-16T15:28:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/deepmind-health-joins-google-health",
+    "https://blog.google/innovation-and-ai/technology/health/exploring-ai-radiotherapy-planning-mayo-clinic",
+    "https://deepmind.google/blog/deepminds-health-team-joins-google-health",
+    "https://deepmind.google/blog/scaling-streams-with-google",
+    "https://deepmind.google/blog/using-ai-to-plan-head-and-neck-cancer-treatments"
+  ],
+  "content_updated_at": "2026-11-16T15:28:37+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:37+00:00"
+}

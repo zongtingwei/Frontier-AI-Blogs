@@ -1,0 +1,47 @@
+{
+  "id": "d0a3b6aac5d476091426",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/03/not-near-your-computer-mobile-editing.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Not near your computer? Mobile editing in Google Docs now in 45 languages",
+  "published_at": "2011-03-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6636538899945733431",
+  "aliases": [],
+  "feed_published_at": "2011-03-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/03/not-near-your-computer-mobile-editing.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-03-02",
+  "content_hash": "e3cc3174a41442e39f75dc66931fe28ff35179087dc12ad6ac524d994abbb8d6",
+  "word_count": 129,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/03/not-near-your-computer-mobile-editing.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now edit your documents on the go in 45 languages on Android with Froyo (version 2.2) and on iOS devices (version 3.0+) including the iPad."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/d0a3b6aac5d476091426",
+  "classification_input_hash": "e27f1bb46902b93b915ff9fa4f5860cf70cc9369572341b42fef3225719a154b"
+}

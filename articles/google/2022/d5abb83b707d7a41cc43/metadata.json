@@ -1,0 +1,47 @@
+{
+  "id": "d5abb83b707d7a41cc43",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/11/improved-meeting-quality-for-virtual-machines.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Improved meeting quality when joining on virtual machines",
+  "published_at": "2022-11-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-476558290062288284",
+  "aliases": [],
+  "feed_published_at": "2022-11-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/11/improved-meeting-quality-for-virtual-machines.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-11-30",
+  "content_hash": "1e82db686663d1baa471606d126fa9a2a8d0febe4ac4788aa5c4049cfac16f35",
+  "word_count": 195,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/11/improved-meeting-quality-for-virtual-machines.html",
+  "last_checked_at": "2026-11-16T11:10:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Meet will now detect whether you’re joining from a VDI and automatically adjust for the best performance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:44+00:00",
+  "content_updated_at": "2026-11-16T11:10:44+00:00",
+  "path": "articles/google/2022/d5abb83b707d7a41cc43",
+  "classification_input_hash": "b8b1f4864c332e825bd2e5566dab52e06a22714c38215935fca3fd28bcb4a08a"
+}

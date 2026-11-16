@@ -1,0 +1,47 @@
+{
+  "id": "4f611229c1324aa498dd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-individual-storage",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:30+00:00",
+  "title": "Workspace Individual adds storage, mail merge and global regions",
+  "published_at": "2022-10-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-10-25",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-individual-storage",
+  "description": "Announcing new countries and features for Google Workspace Individual.",
+  "author": {
+    "@type": "Person",
+    "name": "John Shriver-Blake"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5e3cd91564547cf6dd8c2fa5fa6e193e327862387cccee001311aebfc1e8e5c5",
+  "word_count": 790,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-individual-storage",
+  "last_checked_at": "2026-11-16T11:35:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Business owners have told us the familiarity of our tools helps them get more done. And today, we’re offering even more features for Workspace Individual users."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:40+00:00",
+  "content_updated_at": "2026-11-16T11:35:40+00:00",
+  "path": "articles/google/2022/4f611229c1324aa498dd",
+  "classification_input_hash": "d7e775d0cb5b06259608a22d158b15af51781de25b88738ce7519dc0490e555d"
+}

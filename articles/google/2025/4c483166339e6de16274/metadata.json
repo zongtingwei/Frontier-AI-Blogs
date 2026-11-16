@@ -1,0 +1,74 @@
+{
+  "id": "4c483166339e6de16274",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-gemma-ai-cancer-therapy-discovery",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:32+00:00",
+  "title": "How a Gemma model helped discover a new potential cancer therapy pathway",
+  "published_at": "2025-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-gemma-ai-cancer-therapy-discovery",
+  "description": "C2S-Scale 27B, a new foundation model built on Gemma AI and validated in the lab, is transforming single-cell analysis and may help provide a novel pathway for cancer therapy.",
+  "author": {
+    "@type": "Person",
+    "name": "Shekoofeh Azizi"
+  },
+  "resources": [
+    "https://github.com/vandijklab/cell2sentence",
+    "https://huggingface.co/vandijklab/C2S-Scale-Gemma-2-27B",
+    "https://www.biorxiv.org/content/10.1101/2025.04.14.648850"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850",
+      "label": "Cell2Sentence-Scale 27B (C2S-Scale)"
+    },
+    {
+      "url": "https://huggingface.co/vandijklab/C2S-Scale-Gemma-2-27B",
+      "label": "C2S-Scale 27B"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2025.04.14.648850",
+      "label": "full scientific preprint on bioRxiv"
+    },
+    {
+      "url": "https://huggingface.co/vandijklab/C2S-Scale-Gemma-2-27B",
+      "label": "Hugging Face."
+    },
+    {
+      "url": "https://github.com/vandijklab/cell2sentence",
+      "label": "GitHub."
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d0f9fbc48dd0a1aa92c03d2a5595c8364553e95902e9c8d82b05520bd23977bf",
+  "word_count": 965,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-gemma-ai-cancer-therapy-discovery",
+  "last_checked_at": "2026-11-16T11:08:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "This required a level of conditional reasoning that appeared to be an emergent capability of scale; our smaller models could not resolve this context-dependent effect.",
+    "life-sciences": "Treating the cells with both silmitasertib and low-dose interferon produced a marked, synergistic amplification of antigen presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:39+00:00",
+  "content_updated_at": "2026-11-16T11:08:39+00:00",
+  "path": "articles/google/2025/4c483166339e6de16274",
+  "classification_input_hash": "af2bef26f3dc3de45a1d9b862a5517cd8fdeca0ec5befc8db58338a9789a85aa"
+}

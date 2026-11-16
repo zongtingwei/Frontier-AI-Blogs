@@ -1,0 +1,47 @@
+{
+  "id": "f2fbe901caaf120d9425",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/select-multiple-tabs-in-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Select multiple tabs in Google Sheets and perform basic actions on the selection",
+  "published_at": "2021-07-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4161869014353767793",
+  "aliases": [],
+  "feed_published_at": "2021-07-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/select-multiple-tabs-in-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-22",
+  "content_hash": "2955783dd6dcd6f27069f06fa9bd74741e5d0a382f0e0b95a0e66fa5b8f0e241",
+  "word_count": 203,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/select-multiple-tabs-in-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "select multiple tabs in Google Sheets and perform basic actions on the selection"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/f2fbe901caaf120d9425",
+  "classification_input_hash": "f9a6ed82d5ec9ba56ee92a374af6c3f476c84f8e433eac21cd4abd3450d4206a"
+}

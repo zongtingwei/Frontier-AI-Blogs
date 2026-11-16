@@ -1,0 +1,47 @@
+{
+  "id": "d4512a3c246e1bceb7d4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/11/saml-partial-sso-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Assign SSO profile to organizational units or groups with the SAML Partial SSO feature, now generally available",
+  "published_at": "2021-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7383733584488415152",
+  "aliases": [],
+  "feed_published_at": "2021-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/11/saml-partial-sso-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-11-19",
+  "content_hash": "d591c5abc57dc194f8226a38c4fbc5e3d14224c7cf1b48ec48925b3719ba417f",
+  "word_count": 238,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/11/saml-partial-sso-generally-available.html",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allows admins to specify groups or organizational units (OUs) to authenticate a subset of your users using Google."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2021/d4512a3c246e1bceb7d4",
+  "classification_input_hash": "19c90fa8fa267caf51a1be75436ea01b81aa24612b118f9ca0d736a6d2e70f41"
+}

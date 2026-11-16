@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Extract audio tracks in Google Vids",
   "published_at": "2026-10-23",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:56+00:00",
   "content_updated_at": "2026-11-16T08:38:56+00:00",
   "path": "articles/google/2026/969a7c2b77873a8f1c85",
-  "classification_input_hash": "336d3f42ad05676293d25c09a15283e3da12bd65e731ebf14a20e03565d8644f"
+  "classification_input_hash": "336d3f42ad05676293d25c09a15283e3da12bd65e731ebf14a20e03565d8644f",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3489562556752981599",
+  "source_language": "en"
 }

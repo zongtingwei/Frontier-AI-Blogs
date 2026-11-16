@@ -1,0 +1,70 @@
+{
+  "id": "0804c31f01e2ba8d0883",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/best-practices-for-data-enrichment",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:44+00:00",
+  "title": "Best practices for data enrichment",
+  "published_at": "2022-11-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/best-practices-for-data-enrichment",
+  "description": "At DeepMind, our goal is to make sure everything we do meets the highest standards of safety and ethics, in line with our Operating Principles. One of the most important places this starts with is ho…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Antonia Paterson"
+    },
+    {
+      "@type": "Person",
+      "name": "Will Hawkins"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://partnershiponai.org/wp-content/uploads/2022/11/case-study_deepmind.pdf",
+    "https://partnershiponai.org/wp-content/uploads/2022/11/data-enrichment-guidelines.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://partnershiponai.org/wp-content/uploads/2022/11/data-enrichment-guidelines.pdf",
+      "label": "PAI’s Data Enrichment Sourcing Guidelines"
+    },
+    {
+      "url": "https://partnershiponai.org/wp-content/uploads/2022/11/case-study_deepmind.pdf",
+      "label": "Implementing Responsible Data Enrichment Practices at an AI Developer: The Example of DeepMind"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "9d92814891de2872cf1bbf3a5d31a2a6d961ec7d9f5428ef162e232d39c80306",
+  "word_count": 743,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/best-practices-for-data-enrichment",
+  "last_checked_at": "2026-11-16T11:03:51+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These documents provide more clarity around how best to set up data enrichment tasks at DeepMind, improving our researchers' confidence in study design and execution."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:51+00:00",
+  "content_updated_at": "2026-11-16T11:03:51+00:00",
+  "path": "articles/google/2022/0804c31f01e2ba8d0883",
+  "classification_input_hash": "d1606c31d27be01a9d9efaf288c97485faaafee313218ec8510bcd0af76ada84"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6971910218f56de243ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-your-next-ios-and-android-app-flutter",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-03-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:20+00:00",
+  "title": "Build your next iOS and Android app with Flutter",
+  "published_at": "2019-03-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-03-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-your-next-ios-and-android-app-flutter",
+  "description": "Flutter is Google’s toolkit to build native apps from a single codebase, used by brands like Hamilton, Groupon and Capital One.",
+  "author": {
+    "@type": "Person",
+    "name": "Martin Aguinis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "949b39a66d863ae53f71629801cce8df416d50ea66071c8809a8bd0482631591",
+  "word_count": 899,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-your-next-ios-and-android-app-flutter",
+  "last_checked_at": "2026-11-16T11:12:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Stateful Hot Reload also allows better collaboration between developers and designers when they want to improve the app design and immediately see the effects."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:27+00:00",
+  "content_updated_at": "2026-11-16T11:12:27+00:00",
+  "path": "articles/google/2019/6971910218f56de243ba",
+  "classification_input_hash": "2c50d20d28c043b276e02f5581e6bd931bfdd218db70397f2614f7f4a5dafe85"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "8fcffb5ce1f7202f7522",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/googles-approach-to-government-requests",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:11+00:00",
+  "title": "Google’s approach to government requests for user data",
+  "published_at": "2013-01-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/googles-approach-to-government-requests",
+  "description": "Today, January 28, is Data Privacy Day, when the world recognizes the importance of preserving your online privacy and security.",
+  "author": {
+    "@type": "Person",
+    "name": "David Drummond"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6ce2cdbfb03217864a9e1c6f859725659f3e284f39708407eb0be3ac97cf72c5",
+  "word_count": 542,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/googles-approach-to-government-requests",
+  "last_checked_at": "2026-11-16T11:13:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:18+00:00",
+  "content_updated_at": "2026-11-16T11:13:18+00:00",
+  "path": "articles/google/2013/8fcffb5ce1f7202f7522",
+  "classification_input_hash": "427243bb67fc14c3ed8cfe9760f04b49f893e9e75d85a3ecab7d4dabfe4df3e8"
+}

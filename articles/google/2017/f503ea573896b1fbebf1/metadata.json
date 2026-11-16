@@ -1,0 +1,47 @@
+{
+  "id": "f503ea573896b1fbebf1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/03/sales-cloud-integration-with-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Sales Cloud integration with Google Sheets",
+  "published_at": "2017-03-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9063863587280078701",
+  "aliases": [],
+  "feed_published_at": "2017-03-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/03/sales-cloud-integration-with-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-03-15",
+  "content_hash": "9ea01a1e8476da252195b4d6a6efd9e18c376d9b6e011dd16cf9701f49e4764d",
+  "word_count": 129,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/03/sales-cloud-integration-with-google.html",
+  "last_checked_at": "2026-11-16T11:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Sales reps can simply export a Salesforce Opportunity List View to Sheets to bulk edit data"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:57+00:00",
+  "content_updated_at": "2026-11-16T11:12:57+00:00",
+  "path": "articles/google/2017/f503ea573896b1fbebf1",
+  "classification_input_hash": "01de2aeddbf765c126a64ed93b027b7525fee6802487a8a9c5d1eb33e87fd22b"
+}

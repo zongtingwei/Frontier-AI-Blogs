@@ -1,0 +1,47 @@
+{
+  "id": "77782370327b5ed7ea65",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/easily-see-which-account-youre.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Easily see which account you’re currently using in Google Calendar on mobile",
+  "published_at": "2021-12-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3240069488868462678",
+  "aliases": [],
+  "feed_published_at": "2021-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/easily-see-which-account-youre.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-14",
+  "content_hash": "e11c376e46cbeae17a1589e0ce250f438e68239a239f6512b0cb8f82d4221314",
+  "word_count": 245,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/easily-see-which-account-youre.html",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This visual cue will also make it easier to tell what account you’re creating an event under in Calendar"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2021/77782370327b5ed7ea65",
+  "classification_input_hash": "ca958fd634237d8688fb53284c2cccffc71cf6dbbad02c4be4b4173ec84a0b4d"
+}

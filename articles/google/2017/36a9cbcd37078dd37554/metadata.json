@@ -1,0 +1,43 @@
+{
+  "id": "36a9cbcd37078dd37554",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/direct-your-own-movies-toontastic-3d-our-new-cars-3-and-fruit-ninja-themes",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-06-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "title": "Direct your own movies in Toontastic 3D with our new Cars 3 and Fruit Ninja themes!",
+  "published_at": "2017-06-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-06-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/direct-your-own-movies-toontastic-3d-our-new-cars-3-and-fruit-ninja-themes",
+  "description": "To create your own Cars 3 inspired cartoons and Fruit Ninja adventures, download the updated release of Toontastic 3D today.",
+  "author": {
+    "@type": "Person",
+    "name": "Andy Russell"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ab762efa101f39728eacf0b0504fad915a8be31666c6389dceeb038f665267f2",
+  "word_count": 387,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/direct-your-own-movies-toontastic-3d-our-new-cars-3-and-fruit-ninja-themes",
+  "last_checked_at": "2026-11-16T11:13:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:01+00:00",
+  "content_updated_at": "2026-11-16T11:13:01+00:00",
+  "path": "articles/google/2017/36a9cbcd37078dd37554",
+  "classification_input_hash": "b5c521674721ddb4d14875a6d7791f6b108ca315264d8aff9d54d454c284ee93"
+}

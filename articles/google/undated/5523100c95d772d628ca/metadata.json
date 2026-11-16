@@ -1,0 +1,51 @@
+{
+  "id": "5523100c95d772d628ca",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 1.5 Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/5523100c95d772d628ca",
+  "content_hash": "ca8d7a379cf1d701b6b1cc2a40994fd4f96c15f3d3a76278bfc213d24f53e9ed",
+  "file_hash": "e9cabd1672ad0d32c2aa9c4e42d04dd55b519ea1945fbc2237bcbcb24b16add0",
+  "file_path": "files/e9cabd1672ad0d32c2aa9c4e42d04dd55b519ea1945fbc2237bcbcb24b16add0.pdf",
+  "pages": 154,
+  "extraction_quality": {
+    "pages": 154,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e9cabd1672ad0d32c2aa9c4e42d04dd55b519ea1945fbc2237bcbcb24b16add0",
+      "content_hash": "ca8d7a379cf1d701b6b1cc2a40994fd4f96c15f3d3a76278bfc213d24f53e9ed",
+      "path": "files/e9cabd1672ad0d32c2aa9c4e42d04dd55b519ea1945fbc2237bcbcb24b16add0.pdf",
+      "archived_at": "2026-11-16T15:20:45+00:00"
+    }
+  ],
+  "word_count": 66087,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:45+00:00",
+  "last_checked_at": "2026-11-16T15:20:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:45+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:45+00:00"
+}

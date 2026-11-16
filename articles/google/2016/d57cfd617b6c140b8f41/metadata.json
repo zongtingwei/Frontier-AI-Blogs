@@ -1,0 +1,47 @@
+{
+  "id": "d57cfd617b6c140b8f41",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcoming-synergyse-to-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:23+00:00",
+  "title": "Welcoming Synergyse to Google",
+  "published_at": "2016-05-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcoming-synergyse-to-google",
+  "description": "We’re happy to announce Synergyse will be joining Google",
+  "author": {
+    "@type": "Person",
+    "name": "Peter Scocimara"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d5dd1737d73035c34202f93050a6a2723012967c0ab871de7b9bc806ce161975",
+  "word_count": 342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcoming-synergyse-to-google",
+  "last_checked_at": "2026-11-16T11:21:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Organizations that use Synergyse see on average 35 percent higher adoption across G Suite, meaning those organizations are more likely to be productive, collaborative"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:33+00:00",
+  "content_updated_at": "2026-11-16T11:21:33+00:00",
+  "path": "articles/google/2016/d57cfd617b6c140b8f41",
+  "classification_input_hash": "111f5dbec523faec454bbd37e2f8b8dae1de7eb8c44bf28a671ab009a813d81d"
+}

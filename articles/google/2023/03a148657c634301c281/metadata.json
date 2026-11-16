@@ -1,0 +1,47 @@
+{
+  "id": "03a148657c634301c281",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/11/mproved-search-query-suggestions-in-chat-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Improved search query suggestions in Google Chat web",
+  "published_at": "2023-11-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4698913554114905282",
+  "aliases": [],
+  "feed_published_at": "2023-11-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/11/mproved-search-query-suggestions-in-chat-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-11-17",
+  "content_hash": "bfc36f53bfd89b1bd22bfdb6a5d1b66f59c9a5c3540e8bdc94c2a1365079c165",
+  "word_count": 189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/11/mproved-search-query-suggestions-in-chat-web.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "helps you find the right message, person, file, or space in Chat on the web"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/03a148657c634301c281",
+  "classification_input_hash": "adc1754c17a58c5e219822fca2bba4c14812d8af497552b7eb0d185cbc715c77"
+}

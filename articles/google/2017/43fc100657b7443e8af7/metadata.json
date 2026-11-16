@@ -1,0 +1,43 @@
+{
+  "id": "43fc100657b7443e8af7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bolstering-security-across-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-03-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:15+00:00",
+  "title": "Bolstering security across Google Cloud",
+  "published_at": "2017-03-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-03-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bolstering-security-across-google-cloud",
+  "description": "Today at Google Cloud Next '17 we launched Identity-Aware Proxy, Data Loss Prevention API, general availability of Key Management System and Security Key enforcement and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Urs Hölzle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "90b8c82e21317435069aed34eeb7d91b15f53adcae04e6e268559f4c683f1bfb",
+  "word_count": 638,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bolstering-security-across-google-cloud",
+  "last_checked_at": "2026-11-16T11:21:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:26+00:00",
+  "content_updated_at": "2026-11-16T11:21:26+00:00",
+  "path": "articles/google/2017/43fc100657b7443e8af7",
+  "classification_input_hash": "da3a1fc8264da935150662bef96f8eb3239a8807c1417df5818ad03a54c67eef"
+}

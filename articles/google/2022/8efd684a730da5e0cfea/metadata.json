@@ -1,0 +1,47 @@
+{
+  "id": "8efd684a730da5e0cfea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/helping-farmers-with-cloud-technology-up-close-and-global",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-06-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:01+00:00",
+  "title": "Helping farmers with cloud technology, up close and global",
+  "published_at": "2022-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-06-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/helping-farmers-with-cloud-technology-up-close-and-global",
+  "description": "Adam and Tyler co-founded Agrology to help farmers adapt to changing climates. Using Google Cloud with TensorFlow, they’re able to run machine learning models on sensor data to provide predictive insights for growers.",
+  "author": {
+    "@type": "Person",
+    "name": "Chris Talbott"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fc95e4f9b3a3c634ea31b814a2e3ed5fb8bcec255dbdfa685a8515010a737212",
+  "word_count": 788,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/helping-farmers-with-cloud-technology-up-close-and-global",
+  "last_checked_at": "2026-11-16T11:20:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "developed a predictive agriculture system that uses machine learning models, IoT sensors and Artificial Intelligence to deliver farmers timely predictions and insights"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:12+00:00",
+  "content_updated_at": "2026-11-16T11:20:12+00:00",
+  "path": "articles/google/2022/8efd684a730da5e0cfea",
+  "classification_input_hash": "796667d141b15e5561db21cfc89f1e128a0d927a72ae7eafbc33fafb9b382a51"
+}

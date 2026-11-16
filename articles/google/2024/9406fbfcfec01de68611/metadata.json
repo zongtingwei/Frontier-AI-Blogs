@@ -1,0 +1,47 @@
+{
+  "id": "9406fbfcfec01de68611",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/update-look-and-feel-embedded-google-calendars.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "New design and accessibility improvements for embedded Google Calendars",
+  "published_at": "2024-09-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5597692369871095604",
+  "aliases": [],
+  "feed_published_at": "2024-09-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/update-look-and-feel-embedded-google-calendars.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-09-17",
+  "content_hash": "cdecc4a93a448fa39e8c52b6bddeb58444d582a7cd9d3b9b9eb9dcaec8c3c7a7",
+  "word_count": 238,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/update-look-and-feel-embedded-google-calendars.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users currently have the ability to add an interactive version of their Google Calendar to their website, and add buttons for their website visitors to save their calendar events."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/9406fbfcfec01de68611",
+  "classification_input_hash": "bf03c7da114dd00a7f3ac41f490f8f88978962a89f36ec544131b5219334efd7"
+}

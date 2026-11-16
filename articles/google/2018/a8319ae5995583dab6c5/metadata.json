@@ -1,0 +1,51 @@
+{
+  "id": "a8319ae5995583dab6c5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/data-solutions-for-change-empowering-nonprofits-through-large-scale-analytics",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:39+00:00",
+  "title": "Data Solutions for Change: empowering nonprofits through large-scale analytics",
+  "published_at": "2018-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/data-solutions-for-change-empowering-nonprofits-through-large-scale-analytics",
+  "description": "Google Cloud, ML, Big Data, World Hunger, Climate Change, #giveback",
+  "author": {
+    "@type": "Person",
+    "name": "Carol Carpenter"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2c8ce9ee9052ca70328ee5f5c6d8d18fa981d3fe33c0751d8c1ce6935d1d2d74",
+  "word_count": 686,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/data-solutions-for-change-empowering-nonprofits-through-large-scale-analytics",
+  "last_checked_at": "2026-11-16T11:20:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Data Solutions for Change: empowering nonprofits through large-scale analytics",
+    "productivity": "Data Solutions for Change: empowering nonprofits through large-scale analytics",
+    "life-sciences": "Data Solutions for Change: empowering nonprofits through large-scale analytics"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:51+00:00",
+  "content_updated_at": "2026-11-16T11:20:51+00:00",
+  "path": "articles/google/2018/a8319ae5995583dab6c5",
+  "classification_input_hash": "2a891faa739427276735168678143a427d2d9ec6055822696611aa85d31b82c4"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "9cff13ec89fd8c7703c5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/nonprofits/more-options-nonprofits-google-workspace",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-04-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:34+00:00",
+  "title": "More options for nonprofits with Google Workspace",
+  "published_at": "2021-04-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-04-12",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/nonprofits/more-options-nonprofits-google-workspace",
+  "description": "Introducing Google Workspace for Nonprofits. Nonprofits in 60+ countries now have more choices and flexibility in productivity tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Isha Mishra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9c057631af8a1c52bc875774cf29ec2f98750cdbbe9d9cc5590d7b8af5078272",
+  "word_count": 515,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/nonprofits/more-options-nonprofits-google-workspace",
+  "last_checked_at": "2026-11-16T11:35:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Workspace for Nonprofits is available at no cost and includes the productivity apps you know and love — Gmail, Calendar, Drive, Docs, Sheets, Slides, Meet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:45+00:00",
+  "content_updated_at": "2026-11-16T11:35:45+00:00",
+  "path": "articles/google/2021/9cff13ec89fd8c7703c5",
+  "classification_input_hash": "3698b622fa1df7bd6478990c76ae57ec2a48a9cead5d6d315131fa10d4a3e7b7"
+}

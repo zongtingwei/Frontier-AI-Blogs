@@ -1,0 +1,47 @@
+{
+  "id": "87a560f4b177a2009758",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-09-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "title": "How are developers using AI? Inside our 2025 DORA report",
+  "published_at": "2025-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-09-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025",
+  "description": "Google Cloud’s 2025 DORA report released new findings about how AI is changing software development.",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan J. Salva"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "838248d1322b409226f925f8d039dabab44e43518feba8e5f014be8a5309b533",
+  "word_count": 748,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/dora-report-2025",
+  "last_checked_at": "2026-11-16T11:09:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This year's research shows that AI adoption is now linked to higher software delivery throughput, meaning teams are releasing more software and applications, which is a positive reversal of last year's findings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:39+00:00",
+  "content_updated_at": "2026-11-16T11:09:39+00:00",
+  "path": "articles/google/2025/87a560f4b177a2009758",
+  "classification_input_hash": "ecf9b7694f095578384b105399bec06a55b8838c705ae95573eca5e33ccbeb88"
+}

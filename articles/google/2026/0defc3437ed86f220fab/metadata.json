@@ -1,0 +1,51 @@
+{
+  "id": "0defc3437ed86f220fab",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf"
+  ],
+  "published_at": "2026-11-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/0defc3437ed86f220fab",
+  "content_hash": "ed3d1f17e42f29ba3972704fe90d9da060d79f133d06a78fb6fa246a5bddf0ab",
+  "file_hash": "f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e",
+  "file_path": "files/f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e",
+      "content_hash": "ed3d1f17e42f29ba3972704fe90d9da060d79f133d06a78fb6fa246a5bddf0ab",
+      "path": "files/f6828b1ca8c073d807ae0b178fe6c628ceaa8456b45ad719d33144ed099db46e.pdf",
+      "archived_at": "2026-11-16T15:36:55+00:00"
+    }
+  ],
+  "word_count": 10746,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:55+00:00",
+  "last_checked_at": "2026-11-16T15:36:55+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
+  ],
+  "content_updated_at": "2026-11-16T15:36:55+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:55+00:00"
+}

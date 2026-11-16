@@ -1,0 +1,47 @@
+{
+  "id": "7d78fe0a49b9132a321e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/11/insert-images-more-easily-in-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Insert images more easily in Google Docs, Slides, and Drawings",
+  "published_at": "2017-11-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5954767771958779630",
+  "aliases": [],
+  "feed_published_at": "2017-11-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/11/insert-images-more-easily-in-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-11-06",
+  "content_hash": "01e576e51a3392625cd5881e2dda45fda990dba3d662fe1068d00163605362dd",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/11/insert-images-more-easily-in-docs.html",
+  "last_checked_at": "2026-11-16T11:12:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "improvements to the image insertion process in Google Docs, Slides, and Drawings"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:51+00:00",
+  "content_updated_at": "2026-11-16T11:12:51+00:00",
+  "path": "articles/google/2017/7d78fe0a49b9132a321e",
+  "classification_input_hash": "ad40b9317b3e6cfe16726b70fa8730cead7ea751a1b0d7cadfc12e1b85161e60"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5205c72111fd9023d981",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/streamline-identity-lifecycle-management-in-Google-Workspace-with-new-inbound-SCIM-support.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Streamline identity lifecycle management in Google Workspace with new inbound SCIM support",
+  "published_at": "2026-07-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4671259452184916267",
+  "aliases": [],
+  "feed_published_at": "2026-07-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:03:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/streamline-identity-lifecycle-management-in-Google-Workspace-with-new-inbound-SCIM-support.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-09",
+  "content_hash": "ff331ddccdadf089658c2ee1604bb96028b959e75220c94ddddc930c58059fbf",
+  "word_count": 388,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/streamline-identity-lifecycle-management-in-Google-Workspace-with-new-inbound-SCIM-support.html",
+  "last_checked_at": "2026-11-16T11:03:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "IT teams no longer need to manually create user accounts or update details for Workspace, saving significant time and costs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:03+00:00",
+  "content_updated_at": "2026-11-16T11:03:03+00:00",
+  "path": "articles/google/2026/5205c72111fd9023d981",
+  "classification_input_hash": "3a28bd2cc76a1f93881a23061f9f6cf42f3577283f16b7b3b7b53df3460f575b"
+}

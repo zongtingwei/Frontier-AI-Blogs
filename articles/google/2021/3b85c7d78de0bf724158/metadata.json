@@ -1,0 +1,47 @@
+{
+  "id": "3b85c7d78de0bf724158",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/introducing-google-workspace-for-education.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Introducing Google Workspace for Education",
+  "published_at": "2021-02-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1044713752586343989",
+  "aliases": [],
+  "feed_published_at": "2021-02-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/introducing-google-workspace-for-education.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-17",
+  "content_hash": "3e94706586ad714aed65a71f9a6ddbd6ae7b782c2b05cf9e700ce4b648158f5a",
+  "word_count": 787,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/introducing-google-workspace-for-education.html",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "everything you need to teach, learn, connect, and share will remain all in one place, accessible from anywhere on any device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/3b85c7d78de0bf724158",
+  "classification_input_hash": "6a343109829dc693c189b4bdf8deb5ac020a6b17645e8d0623b902859751a374"
+}

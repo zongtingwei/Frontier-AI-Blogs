@@ -1,0 +1,49 @@
+{
+  "id": "c529657e1ff3542fc890",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-bard-expansion-teens",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:06+00:00",
+  "title": "How we’ve created a helpful and responsible Bard experience for teens",
+  "published_at": "2023-11-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-expansion-teens",
+  "description": "We’re responsibly expanding access to Bard to teens to help them find inspiration, learn new things and solve everyday problems.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d479307f4ef79ca20b34fe0d14b5c71d9f68dd5aa0da424bd5a64518726a0b12",
+  "word_count": 640,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-expansion-teens",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we’ve trained Bard to recognize areas that are inappropriate to younger users and implemented safety features and guardrails to help prevent unsafe content",
+    "productivity": "Anyone, including teens, can simply type or upload a picture of a math equation, and Bard won’t just give the answer — it’ll share step-by-step explanations of how to solve it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2023/c529657e1ff3542fc890",
+  "classification_input_hash": "1bcc055cd7cc9a7f4d7bc74973ff0599c679b9d81123153459f372843b606e16"
+}

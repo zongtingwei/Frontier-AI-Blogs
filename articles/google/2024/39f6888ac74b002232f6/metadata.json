@@ -1,0 +1,49 @@
+{
+  "id": "39f6888ac74b002232f6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/how-we-built-alphafold-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:44+00:00",
+  "title": "How we built AlphaFold 3 to predict the structure and interaction of all of life’s molecules",
+  "published_at": "2024-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/how-we-built-alphafold-3",
+  "description": "Here’s how this model came to be.",
+  "author": {
+    "@type": "Person",
+    "name": "Chaim Gartenberg"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "73dc5c005bd7f97a46794160637dca2c26527341c15d9cab687b86b2edc32a20",
+  "word_count": 920,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/how-we-built-alphafold-3",
+  "last_checked_at": "2026-11-16T11:08:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "AlphaFold 3 uses a generative model that’s based on diffusion",
+    "life-sciences": "predicting the structure and interactions of all of life's molecules, including DNA, RNA and ligands (small molecules that bind to proteins)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:52+00:00",
+  "content_updated_at": "2026-11-16T11:08:52+00:00",
+  "path": "articles/google/2024/39f6888ac74b002232f6",
+  "classification_input_hash": "48b06f1605353df62ab741955dc8a50651aaaa83790cdaf3a627478b9633b59e"
+}

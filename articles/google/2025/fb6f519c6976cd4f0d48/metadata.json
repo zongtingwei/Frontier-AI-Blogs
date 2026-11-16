@@ -1,0 +1,43 @@
+{
+  "id": "fb6f519c6976cd4f0d48",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-leader-certification",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:32+00:00",
+  "title": "Become a certified Generative AI Leader with a first-of-its-kind credential from Google Cloud.",
+  "published_at": "2025-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-leader-certification",
+  "description": "Today, Google Cloud announced a first-of-its-kind Generative AI Leader certification program. It’s specifically designed for non-technical professionals like managers, s…",
+  "author": {
+    "@type": "Person",
+    "name": "Erin Rifkin"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4467ccd609831b763ab191cfe66c5f8a93fe3e9bdb2c181754bbdc2a94a36252",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-leader-certification",
+  "last_checked_at": "2026-11-16T11:19:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:41+00:00",
+  "content_updated_at": "2026-11-16T11:19:41+00:00",
+  "path": "articles/google/2025/fb6f519c6976cd4f0d48",
+  "classification_input_hash": "122608eac7688294d9b926707b04d73bfaba99b5d5f393d9d5c22a320322a58e"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "9a99f9c3b6cd03d64281",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/updates-on-google-healths-clinical-tools",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:32+00:00",
+  "title": "Our Care Studio pilot is expanding to more clinicians",
+  "published_at": "2021-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/updates-on-google-healths-clinical-tools",
+  "description": "Care Studio provides clinicians a comprehensive view of a patient’s records. Now our pilot with Ascension is expanding to more clinicians.",
+  "author": {
+    "@type": "Person",
+    "name": "Paul Muret"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "77dfd9b3a50cb1a5d558009bc57f61afe34bf4842e0ef9b834181c1b81ddb151",
+  "word_count": 708,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/updates-on-google-healths-clinical-tools",
+  "last_checked_at": "2026-11-16T11:11:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Care Studio streamlines key clinician workflows so that teams can quickly get the information they need to care for patients.",
+    "life-sciences": "For example, Care Studio can automatically organize the medications in a patient’s history with information on dosing and when they were prescribed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:39+00:00",
+  "content_updated_at": "2026-11-16T11:11:39+00:00",
+  "path": "articles/google/2021/9a99f9c3b6cd03d64281",
+  "classification_input_hash": "6939d68660a54dd6f9f4a28c8fddc9107a7c6d03ef900b7cea49b7f6f77303ff"
+}

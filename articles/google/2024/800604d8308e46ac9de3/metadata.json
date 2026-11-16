@@ -1,0 +1,47 @@
+{
+  "id": "800604d8308e46ac9de3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/victorias-secret-google-cloud-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:59+00:00",
+  "title": "Five ways Victoria’s Secret & Co. is using AI to make shopping more personalized and inclusive",
+  "published_at": "2024-01-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/victorias-secret-google-cloud-ai",
+  "description": "A new partnership between Victoria’s Secret & Company and Google Cloud uses AI and generative AI to make online shopping more personalized and inclusive.",
+  "author": {
+    "@type": "Person",
+    "name": "Chris Rupp"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bc74649baf77c60e176c0f66e25550d9d2abffc097b5141c272bdc52c5d4093f",
+  "word_count": 860,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/victorias-secret-google-cloud-ai",
+  "last_checked_at": "2026-11-16T11:19:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "automate the production of job descriptions and the transcription of interview note-taking"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:10+00:00",
+  "content_updated_at": "2026-11-16T11:19:10+00:00",
+  "path": "articles/google/2024/800604d8308e46ac9de3",
+  "classification_input_hash": "96155ffd0a566c926d81005869b2cd52e6d0a2dc4460f02fcce9d4567033cdb0"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "75947a345e60e28a2e10",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/refine-emails-faster-with-help-me-write-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Refine emails faster with updates to Help me write in Gmail ",
+  "published_at": "2024-08-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2919046437834395158",
+  "aliases": [],
+  "feed_published_at": "2024-08-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/refine-emails-faster-with-help-me-write-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-20",
+  "content_hash": "ed3c8c81844cae27e23b471dfeaca304baf5f5e3658ab56fe495d02a79513363",
+  "word_count": 364,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/refine-emails-faster-with-help-me-write-gmail.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini can turn the content into a completely formal draft, ready for you to review in one click"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/75947a345e60e28a2e10",
+  "classification_input_hash": "34f8fca91bb70c2e15d278cd9ca2ac571e953c80e0310a5842b96224882f9696"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a1f22579e40da03f985f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/google-vault-now-supports-retention-rules-and-litigation-holds-for-Gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Vault now supports retention rules and litigation holds for Gemini app",
+  "published_at": "2026-06-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-425278547922327324",
+  "aliases": [],
+  "feed_published_at": "2026-06-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:58+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/google-vault-now-supports-retention-rules-and-litigation-holds-for-Gemini-app.html",
+  "language": "en",
+  "page_published_at": "2026-06-11",
+  "content_hash": "7ae544ca1dcff14821f54aa23c4d91a4f51d409a9818363e7d6a9dfd68110d43",
+  "word_count": 457,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/google-vault-now-supports-retention-rules-and-litigation-holds-for-Gemini-app.html",
+  "last_checked_at": "2026-11-16T11:04:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Vault retention rules and holds will always take precedence over Admin console settings, user deletion settings, or user activity settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:58+00:00",
+  "content_updated_at": "2026-11-16T11:04:58+00:00",
+  "path": "articles/google/2026/a1f22579e40da03f985f",
+  "classification_input_hash": "01c419fe005ec09bd4fb709ff7aa794863e55b78073fa893e482f1c2dbc37c32"
+}

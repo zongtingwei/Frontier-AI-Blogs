@@ -1,0 +1,49 @@
+{
+  "id": "9ae22d301f55c012a22d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/duplex-helpful-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:42+00:00",
+  "title": "Duplex is getting smarter and making life a little easier",
+  "published_at": "2020-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/duplex-helpful-updates",
+  "description": "An update into how our AI technology Duplex has been helping people save time every day.",
+  "author": {
+    "@type": "Person",
+    "name": "Yaniv Leviathan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "230a2dc6cfb8160f071c8e66cee060c0ce888d42d0881fb68eb40d8d1314359f",
+  "word_count": 650,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/duplex-helpful-updates",
+  "last_checked_at": "2026-11-16T11:07:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "For Duplex, these and many other advancements translate into significant improvements in quality. In fact, 99 percent of calls made by Duplex today are entirely automated.",
+    "productivity": "Duplex conversational technology is now calling businesses to automatically update business listings on Search and Maps with modified store hours and details like takeout or no-contact delivery."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:49+00:00",
+  "content_updated_at": "2026-11-16T11:07:49+00:00",
+  "path": "articles/google/2020/9ae22d301f55c012a22d",
+  "classification_input_hash": "044f5d2a47b4dd16febc2cb80421fa476334cfb6f8aa5f9b4cd2e8e6eba30ce9"
+}

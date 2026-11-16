@@ -8,7 +8,8 @@
   "title": "Qwen-Image-2.0: Professional infographics, exquisite photorealism",
   "published_at": "2026-02-10",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-02-10",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/c41f396cf5407f29396f",
-  "classification_input_hash": "0c916e84401ec5809ce5cc0428c1037bb802e23aade6b0b92b73b8b09f0e4897"
+  "classification_input_hash": "0c916e84401ec5809ce5cc0428c1037bb802e23aade6b0b92b73b8b09f0e4897",
+  "aliases": [],
+  "source_identity": "qwen:qwen-image-2.0",
+  "source_language": "en-US"
 }

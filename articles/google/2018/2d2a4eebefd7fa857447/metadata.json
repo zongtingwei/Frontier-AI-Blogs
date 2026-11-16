@@ -1,0 +1,80 @@
+{
+  "id": "2d2a4eebefd7fa857447",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/learning-to-navigate-in-cities-without-a-map",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:28+00:00",
+  "title": "Learning to navigate in cities without a map",
+  "published_at": "2018-03-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/learning-to-navigate-in-cities-without-a-map",
+  "description": "How did you learn to navigate the neighborhood of your childhood, to go to a friend’s house, to your school or to the grocery store? Probably without a map and simply by remembering the visual appear…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Piotr Mirowski"
+    },
+    {
+      "@type": "Person",
+      "name": "Raia Hadsell"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Zisserman"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1804.00168",
+    "https://arxiv.org/pdf/1606.04671.pdf",
+    "https://arxiv.org/pdf/1611.03673.pdf",
+    "https://arxiv.org/pdf/1611.05397.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1804.00168",
+      "label": "Learning to Navigate in Cities Without a Map"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1611.03673.pdf",
+      "label": "learning to navigate in complex 3D mazes"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1611.05397.pdf",
+      "label": "reinforcement learning with unsupervised auxiliary tasks"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1606.04671.pdf",
+      "label": "progressive neural networks"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "48cb73e7a5aeb38127f149400095e6a8d13e81dab0af7450064ab71703ffe154",
+  "word_count": 952,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/learning-to-navigate-in-cities-without-a-map",
+  "last_checked_at": "2026-11-16T11:04:35+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:35+00:00",
+  "content_updated_at": "2026-11-16T11:04:35+00:00",
+  "path": "articles/google/2018/2d2a4eebefd7fa857447",
+  "classification_input_hash": "a14d65df15ddcca0f0bf0694bbcf82f9b1a68fb70eb6a3f1c6d7517879f4348f"
+}

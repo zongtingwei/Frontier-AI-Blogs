@@ -1,0 +1,47 @@
+{
+  "id": "ab4fdffbef586c4769ec",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/additional-programming-languages-code-blocks-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Docs code blocks now available in additional programming languages",
+  "published_at": "2025-04-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3405098871005420785",
+  "aliases": [],
+  "feed_published_at": "2025-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:48+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/additional-programming-languages-code-blocks-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-14",
+  "content_hash": "ed948179fee27ee111408b778cb6bd208093b7b1c6538c2f9dfeda7bd66549d8",
+  "word_count": 229,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/additional-programming-languages-code-blocks-google-docs.html",
+  "last_checked_at": "2026-11-16T11:09:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re adding support for additional code languages to give even more users the ability to easily visualize code, making more code readable and collaboration much easier."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:48+00:00",
+  "content_updated_at": "2026-11-16T11:09:48+00:00",
+  "path": "articles/google/2025/ab4fdffbef586c4769ec",
+  "classification_input_hash": "b4a529020feaafc07a9ed22c332697b42c700ddb5ccd231593ac221932c4736d"
+}

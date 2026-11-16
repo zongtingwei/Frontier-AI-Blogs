@@ -1,0 +1,47 @@
+{
+  "id": "250e9b640b75cecd7f6c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/02/email-members-of-team-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Email members of a Team Drive",
+  "published_at": "2018-02-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-259886407114999579",
+  "aliases": [],
+  "feed_published_at": "2018-02-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/02/email-members-of-team-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-02-12",
+  "content_hash": "f3874f225c772f71deef6aa20d22e47d58f5f91f990a5811747114b671a7018c",
+  "word_count": 302,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/02/email-members-of-team-drive.html",
+  "last_checked_at": "2026-11-16T11:12:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To improve collaboration in Team Drives, we’re adding the ability to email all the members of a Team Drive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:47+00:00",
+  "content_updated_at": "2026-11-16T11:12:47+00:00",
+  "path": "articles/google/2018/250e9b640b75cecd7f6c",
+  "classification_input_hash": "279c48607ecb9a9bf85da6df22e8aa642ab3e76d7ea320eed0b3c71a707fa0f2"
+}

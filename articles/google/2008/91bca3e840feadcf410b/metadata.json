@@ -1,0 +1,47 @@
+{
+  "id": "91bca3e840feadcf410b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/12/administrative-management-of-non.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Administrative management of non-employee contacts now available",
+  "published_at": "2008-12-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2028861287276512588",
+  "aliases": [],
+  "feed_published_at": "2008-12-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/12/administrative-management-of-non.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-12-19",
+  "content_hash": "559ab5878a3b2520a372f3cbf66d1d038027a9f4f3eacda6cd1caee8a454d186",
+  "word_count": 97,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/12/administrative-management-of-non.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "administrators can now add contacts that aren't employees of their own company to the contact list"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2008/91bca3e840feadcf410b",
+  "classification_input_hash": "47d19864313b3e51d65a1cb7b7d142301b1e4cd952a119e167ee1cebdeb3dd76"
+}

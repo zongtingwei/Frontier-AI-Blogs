@@ -1,0 +1,47 @@
+{
+  "id": "43fcc090923184ece85f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:08+00:00",
+  "title": "Gemini image generation got it wrong. We'll do better.",
+  "published_at": "2024-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue",
+  "description": "An explanation of how the issues with Gemini’s image generation of people happened, and what we’re doing to fix it.",
+  "author": {
+    "@type": "Person",
+    "name": "Prabhakar Raghavan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f5258f013f23f7034149c1bc01e3f9ff05c3b0b2c5bdd197e3aa1b493b0f139b",
+  "word_count": 621,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-image-generation-issue",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the model became way more cautious than we intended and refused to answer certain prompts entirely — wrongly interpreting some very anodyne prompts as sensitive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/43fcc090923184ece85f",
+  "classification_input_hash": "7508c6fced42e856391c869e5c2b888da702aefc3788ec20cf8f3657919bcdbb"
+}

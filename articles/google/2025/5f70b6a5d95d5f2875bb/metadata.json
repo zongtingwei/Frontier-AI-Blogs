@@ -1,0 +1,43 @@
+{
+  "id": "5f70b6a5d95d5f2875bb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/nvidia-google-cloud-developer-community",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:31+00:00",
+  "title": "Google Cloud and NVIDIA are starting a new developer community.",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/nvidia-google-cloud-developer-community",
+  "description": "Community members will gain access to exclusive learning content jointly curated by Google Cloud and NVIDIA.",
+  "author": {
+    "@type": "Person",
+    "name": "Cameron Percy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "02e9ce0486ee2cd765299a2623732b38c190a01cd59ffc7fb0179f9bd53d799c",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/nvidia-google-cloud-developer-community",
+  "last_checked_at": "2026-11-16T11:19:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:40+00:00",
+  "content_updated_at": "2026-11-16T11:19:40+00:00",
+  "path": "articles/google/2025/5f70b6a5d95d5f2875bb",
+  "classification_input_hash": "2c07b519a2f3d2983a813b76c101e57623b643a3f21a83444282bd45aded7aec"
+}

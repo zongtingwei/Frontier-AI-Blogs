@@ -1,0 +1,47 @@
+{
+  "id": "ed17168b99e0d7194adc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/better-notifications-gmail-android-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Introducing new Gmail notification features on Android and iOS devices",
+  "published_at": "2025-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9015025154235700497",
+  "aliases": [],
+  "feed_published_at": "2025-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/better-notifications-gmail-android-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-23",
+  "content_hash": "a3b4b8349086c628b3c3293f16afdad20103614820fe5853967ad5ada8730e50",
+  "word_count": 116,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/better-notifications-gmail-android-ios.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now use the \"Mark as Read\" feature directly on your Android device to clear a notification."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/ed17168b99e0d7194adc",
+  "classification_input_hash": "1b36a75ffe377962272f89891291678adb0b8f32ce8242244b8906a4892bf166"
+}

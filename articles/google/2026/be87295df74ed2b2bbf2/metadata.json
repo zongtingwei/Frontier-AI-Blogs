@@ -1,0 +1,51 @@
+{
+  "id": "be87295df74ed2b2bbf2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GDM AI Control Roadmap",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/securing-the-future-of-ai-agents/gdm-ai-control-roadmap.pdf"
+  ],
+  "published_at": "2026-06-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/be87295df74ed2b2bbf2",
+  "content_hash": "2477955ef57bf8d2e54e2f1ed3d37e821456959b864c6e456cf1cf568b5354c2",
+  "file_hash": "34de351c3fb7f0a404d1db6615587d38231588c2ddb9f91f906d9c6536a0d746",
+  "file_path": "files/34de351c3fb7f0a404d1db6615587d38231588c2ddb9f91f906d9c6536a0d746.pdf",
+  "pages": 36,
+  "extraction_quality": {
+    "pages": 36,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "34de351c3fb7f0a404d1db6615587d38231588c2ddb9f91f906d9c6536a0d746",
+      "content_hash": "2477955ef57bf8d2e54e2f1ed3d37e821456959b864c6e456cf1cf568b5354c2",
+      "path": "files/34de351c3fb7f0a404d1db6615587d38231588c2ddb9f91f906d9c6536a0d746.pdf",
+      "archived_at": "2026-11-16T15:31:52+00:00"
+    }
+  ],
+  "word_count": 18639,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:52+00:00",
+  "last_checked_at": "2026-11-16T15:31:52+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/securing-the-future-of-ai-agents"
+  ],
+  "content_updated_at": "2026-11-16T15:31:52+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:52+00:00"
+}

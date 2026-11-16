@@ -1,0 +1,52 @@
+{
+  "id": "fedb16d35a2d179f6c60",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:02:16+00:00",
+  "url": "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
+  "discovered_via": [
+    "https://www.tencent.com/post-sitemap2.xml"
+  ],
+  "sitemap_lastmod": "2026-07-09T08:51:58+00:00",
+  "aliases": [
+    "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
+    "https://www.tencent.com/zh-cn/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration"
+  ],
+  "last_attempt_at": "2026-11-16T11:17:51+00:00",
+  "title": "Tencent Hunyuan Officially Releases Hy3, Advancing Agent Capabilities and Deeper Product Integration",
+  "published_at": "2026-07-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-20",
+  "canonical_url": "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
+  "description": "Tencent today officially launched Hy3. The model demonstrates significantly enhanced performance relative to models of the same size.",
+  "author": {
+    "name": "Guang Yang",
+    "@id": "https://www.tencent.com/#/schema/person/0d4097707cea317b14d788a5115eed3f"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "44a190be3e765a0541bce2957eaed614012f41fe37fdf802ffecf706f2f2738b",
+  "word_count": 762,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
+  "last_checked_at": "2026-11-16T11:18:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Hy3 is a hybrid fast-and-slow-thinking model built on a Mixture-of-Experts (MoE) architecture, with 295 billion total parameters and 21 billion active parameters",
+    "productivity": "Hy3 has made particularly notable progress in productivity tasks such as software development, office productivity, financial modeling, front-end design and game production"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:03+00:00",
+  "content_updated_at": "2026-11-16T11:18:00+00:00",
+  "path": "articles/tencent/2026/fedb16d35a2d179f6c60",
+  "classification_input_hash": "27333a5316447ecb39676bf9f00325906b38fb26fc9c6c3b2d5ab7827abbc17c"
+}

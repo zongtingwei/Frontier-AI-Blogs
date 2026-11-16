@@ -1,0 +1,43 @@
+{
+  "id": "2d8fb422244911fb43d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-not-to-get-tricked-your-favorite",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-05-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:03+00:00",
+  "title": "How not to get tricked: Your favorite online safety tips",
+  "published_at": "2013-10-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-05-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-not-to-get-tricked-your-favorite",
+  "description": "In celebration of October's National Cyber Security Awareness Month, we’ve posted a daily tip on how to #staysafe online.",
+  "author": {
+    "@type": "Person",
+    "name": "Diana Smetters"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e3c9e99e7da6a9ec76d5a650f0185186f37b52c89e2b1e74bc676dd2c7f1f2cf",
+  "word_count": 258,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-not-to-get-tricked-your-favorite",
+  "last_checked_at": "2026-11-16T11:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:10+00:00",
+  "content_updated_at": "2026-11-16T11:13:10+00:00",
+  "path": "articles/google/2013/2d8fb422244911fb43d0",
+  "classification_input_hash": "cada3c5e22d5c62f84e8030c4bb825bcd9f3d743fc049dd14713399f72b5e97b"
+}

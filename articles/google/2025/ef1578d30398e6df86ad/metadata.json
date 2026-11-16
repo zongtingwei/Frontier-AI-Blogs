@@ -1,0 +1,47 @@
+{
+  "id": "ef1578d30398e6df86ad",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/search/gemini-capabilities-translation-upgrades",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:53+00:00",
+  "title": "Bringing state-of-the-art Gemini translation capabilities to Google Translate",
+  "published_at": "2025-12-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/gemini-capabilities-translation-upgrades",
+  "description": "We’re bringing Gemini’s state-of-the-art translation model to Google Translate for text, and more new features.",
+  "author": {
+    "@type": "Person",
+    "name": "Rose Yao"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e489ec599381876d8cf6e630183c3ca2bc2a0d3d7180f4fad9b70f1ce535b07b",
+  "word_count": 969,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/search/gemini-capabilities-translation-upgrades",
+  "last_checked_at": "2026-11-16T11:35:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini parses the context to give you a helpful translation that captures what the idiom really means."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:04+00:00",
+  "content_updated_at": "2026-11-16T11:35:04+00:00",
+  "path": "articles/google/2025/ef1578d30398e6df86ad",
+  "classification_input_hash": "6ee132176fa476ce3b3cffe87cc4f59cb338e53fad7d04ba7fc72fb2b3f0ae5e"
+}

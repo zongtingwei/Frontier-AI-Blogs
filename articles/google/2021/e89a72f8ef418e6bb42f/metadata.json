@@ -1,0 +1,79 @@
+{
+  "id": "e89a72f8ef418e6bb42f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/update-our-progress-responsible-ai-innovation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:52+00:00",
+  "title": "An update on our progress in responsible AI innovation",
+  "published_at": "2021-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/update-our-progress-responsible-ai-innovation",
+  "description": "Over the past year, responsibly developed AI has transformed health screenings, supported fact-checking to battle misinformation and save lives, predicted Covid-19 cases to support public health, and protected wildlife after bushfires. Developing AI in a way that gets it right for everyone requires openness, transparency, and a clear focus on understanding the societal implications. That is why we were among the first companies to develop and publish AI Principles and why, each year, we share updates on our progress.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://ai.google/static/documents/ai-principles-2020-progress-update.pdf",
+    "https://arxiv.org/abs/2104.10350",
+    "https://arxiv.org/abs/2105.02317",
+    "https://file.go.gov.sg/ai-guide-to-jobredesign.pdf",
+    "https://niti.gov.in/sites/default/files/2020-07/Responsible-AI.pdf",
+    "https://storage.googleapis.com/openimages/open_images_extended_miap/Open%20Images%20Extended%20-%20MIAP%20-%20Data%20Card.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/ai-principles-2020-progress-update.pdf",
+      "label": "End-of-Year report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.10350",
+      "label": "reduce the carbon footprint of training an ML system"
+    },
+    {
+      "url": "https://storage.googleapis.com/openimages/open_images_extended_miap/Open%20Images%20Extended%20-%20MIAP%20-%20Data%20Card.pdf",
+      "label": "data card"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.02317",
+      "label": "MIAP"
+    },
+    {
+      "url": "https://niti.gov.in/sites/default/files/2020-07/Responsible-AI.pdf",
+      "label": "Responsible Use of AI"
+    },
+    {
+      "url": "https://file.go.gov.sg/ai-guide-to-jobredesign.pdf",
+      "label": "Guide to Job Redesign in the Age of AI"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "57b7fd42db4874cbe80184ed7e8c9b55eac90f9c711aa5e2410fd6cc5a68051f",
+  "word_count": 1627,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/update-our-progress-responsible-ai-innovation",
+  "last_checked_at": "2026-11-16T11:06:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Teams can also request other Responsible Innovation services, such as informal consultations or product fairness testing with the Product Fairness (ProFair) team."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:59+00:00",
+  "content_updated_at": "2026-11-16T11:06:59+00:00",
+  "path": "articles/google/2021/e89a72f8ef418e6bb42f",
+  "classification_input_hash": "3920806a081fcb8e86bda2304bbc74a5c98869748935cc1a324d7df456308ca8"
+}

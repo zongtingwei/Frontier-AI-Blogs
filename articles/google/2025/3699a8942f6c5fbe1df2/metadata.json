@@ -1,0 +1,47 @@
+{
+  "id": "3699a8942f6c5fbe1df2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/beta-convert-client-side-encrypted-documents-after-vault-or-takeout-export.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Available in beta: Convert your client-side encrypted documents after a Vault or Takeout export",
+  "published_at": "2025-03-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3871721284140988427",
+  "aliases": [],
+  "feed_published_at": "2025-03-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/beta-convert-client-side-encrypted-documents-after-vault-or-takeout-export.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-17",
+  "content_hash": "417b71d6bb35ee1d7d4a2e62fb6440ed9cbde5254fa7d6b35638738077d6e512",
+  "word_count": 142,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/beta-convert-client-side-encrypted-documents-after-vault-or-takeout-export.html",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can now convert their exported client-side encrypted documents to Word files."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/3699a8942f6c5fbe1df2",
+  "classification_input_hash": "c89dd3136d1fba8b2c1937728108cdcf33bd77d0b1f55a75b9bd03d12624b132"
+}

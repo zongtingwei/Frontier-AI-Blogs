@@ -1,0 +1,43 @@
+{
+  "id": "a1bbf4c218b8c4d8b96c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/women-techmakers-expands-online-safety-education",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-04-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:05+00:00",
+  "title": "Women Techmakers expands online safety education",
+  "published_at": "2022-04-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-04-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/women-techmakers-expands-online-safety-education",
+  "description": "Women Techmakers launches a free online learning module to educate women around the world about online safety.",
+  "author": {
+    "@type": "Person",
+    "name": "Rana Abdelhamid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2c1aa09985ef696460044c71aba17d13d2f49e08892c00e582c11dfdf2f9a094",
+  "word_count": 513,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/women-techmakers-expands-online-safety-education",
+  "last_checked_at": "2026-11-16T11:11:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:12+00:00",
+  "content_updated_at": "2026-11-16T11:11:12+00:00",
+  "path": "articles/google/2022/a1bbf4c218b8c4d8b96c",
+  "classification_input_hash": "6c199aedf72e8110682a3013d73e345bd83faa5b08b679b951eb48b9e26f5c53"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a9da9b3b5bd747c72be1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/us-ski-snowboard-tool-winter-olympics-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:38+00:00",
+  "title": "How Google Cloud is helping Team USA elevate their tricks with AI",
+  "published_at": "2026-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/us-ski-snowboard-tool-winter-olympics-2026",
+  "description": "Google Cloud built an industry-first AI tool to help U.S. Ski and Snowboard athletes.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e524f7b71bdc49ea77f06c9a92b7eba94590461ebd669100fd74733df3d1ee75",
+  "word_count": 615,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/us-ski-snowboard-tool-winter-olympics-2026",
+  "last_checked_at": "2026-11-16T11:18:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Using Google DeepMind’s research into spatial intelligence, the platform maps an athlete’s motion directly from 2D video images"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:50+00:00",
+  "content_updated_at": "2026-11-16T11:18:50+00:00",
+  "path": "articles/google/2026/a9da9b3b5bd747c72be1",
+  "classification_input_hash": "2ceb36a9fd64e89bdefdf91071bf962aaac16106c5ca4eedb5f454b1aaf4869e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "13f918c61549e4156a99",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/google-calendar-api-event-type-fromgmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "The Calendar API now distinguishes events created from Gmail ",
+  "published_at": "2024-05-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2838857203760256179",
+  "aliases": [],
+  "feed_published_at": "2024-05-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/google-calendar-api-event-type-fromgmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-30",
+  "content_hash": "b2222ef7d42b5cca97408d5c347b6384683d378f9b9971e44c3953cbbee99410",
+  "word_count": 248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/google-calendar-api-event-type-fromgmail.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Review your code if it filters by eventType for Events.list or Events.watch."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/13f918c61549e4156a99",
+  "classification_input_hash": "a00fdff65b963b96b7d84e132223fa1916432a551df43dddf3b8eb193c9ec794"
+}

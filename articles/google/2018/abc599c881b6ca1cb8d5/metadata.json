@@ -1,0 +1,43 @@
+{
+  "id": "abc599c881b6ca1cb8d5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-resources-families",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-02-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:47+00:00",
+  "title": "Resources for families to make choices about online safety",
+  "published_at": "2018-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-02-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-resources-families",
+  "description": "For this year’s Safer Internet Day, we're sharing some resources to help families explore the internet more safely.",
+  "author": {
+    "@type": "Person",
+    "name": "Pavni Diwanji"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0d24def0ebea860b70501619678ca6ab20b29a33f72ffbe6ad16b1b6157cee8b",
+  "word_count": 563,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-resources-families",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2018/abc599c881b6ca1cb8d5",
+  "classification_input_hash": "62c3c20c1de95137a2372177a41fade0363c238296b7def3c4749fe988aff57f"
+}

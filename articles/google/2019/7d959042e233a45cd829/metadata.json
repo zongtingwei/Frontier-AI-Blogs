@@ -1,0 +1,47 @@
+{
+  "id": "7d959042e233a45cd829",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/teachable-machine",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:01+00:00",
+  "title": "Teachable Machine 2.0 makes AI easier for everyone",
+  "published_at": "2019-11-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/teachable-machine",
+  "description": "Teachable Machine 2.0 lets you train your own ML model with the click of a button, and export it to your own websites, apps and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Kyle Phillips"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0c9e70a0f865df65be579023c2f991964e58c53a87ee5c786cd8936937d83268",
+  "word_count": 645,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/teachable-machine",
+  "last_checked_at": "2026-11-16T11:08:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can export it to use in websites, apps, and more. You can also save your project to Google Drive so you can pick up where you left off."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:09+00:00",
+  "content_updated_at": "2026-11-16T11:08:09+00:00",
+  "path": "articles/google/2019/7d959042e233a45cd829",
+  "classification_input_hash": "882de580790bfcded2ddd29565dc8b55c934ca0e5ac872c2acc39ec8395b0d6e"
+}

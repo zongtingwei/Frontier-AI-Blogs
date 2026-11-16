@@ -1,0 +1,66 @@
+{
+  "id": "c28a78f44544d261da4c",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "Seed Research | Latest Breakthrough in Video Generation: Learning to Understand the World Through Vision Alone! Now Open Source",
+  "published_at": "2025-02-10",
+  "source_language": "en",
+  "source_identity": "seed:1763522830668",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-research-视频生成模型最新成果-可仅靠视觉认知世界-现已开源"
+  ],
+  "feed_published_at": "2025-02-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source",
+  "description": "Seed Research | Latest Breakthrough in Video Generation: Learning to Understand the World Through Vision Alone! Now Open Source",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2501.09781",
+    "https://github.com/bytedance/VideoWorld"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2501.09781",
+      "label": "https://arxiv.org/abs/2501.09781"
+    },
+    {
+      "url": "https://github.com/bytedance/VideoWorld",
+      "label": "https://github.com/bytedance/VideoWorld"
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.09781",
+      "label": "the paper"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-02-10",
+  "content_hash": "933fe35dfa22d4acc08a3bf7eb352cdf9449d1025467d111c70e8d0d82ce70fc",
+  "word_count": 1797,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-research-latest-breakthrough-in-video-generation-learning-to-understand-the-world-through-vision-alone-now-open-source",
+  "last_checked_at": "2026-11-16T11:19:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "As a general-purpose experimental video generation model, VideoWorld eliminates the need for language models and effectively handles complex tasks requiring reasoning and planning."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:45+00:00",
+  "content_updated_at": "2026-11-16T11:19:45+00:00",
+  "path": "articles/bytedance/2025/c28a78f44544d261da4c",
+  "classification_input_hash": "244dc89609b77a5f55bca5b5011d1674fa0aadccdfd3d6b9f750012c8b41b2d9"
+}

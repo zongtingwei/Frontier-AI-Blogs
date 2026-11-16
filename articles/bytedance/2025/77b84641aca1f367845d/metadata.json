@@ -1,0 +1,60 @@
+{
+  "id": "77b84641aca1f367845d",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/seed-research-形式化数学推理新-sota-bfs-prover-模型最新开源",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "Seed Research | 形式化数学推理新 SOTA！BFS-Prover 模型最新开源",
+  "published_at": "2025-02-25",
+  "source_language": "zh",
+  "source_identity": "seed:1763522622733",
+  "aliases": [],
+  "feed_published_at": "2025-02-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/seed-research-%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%95%B0%E5%AD%A6%E6%8E%A8%E7%90%86%E6%96%B0-sota-bfs-prover-%E6%A8%A1%E5%9E%8B%E6%9C%80%E6%96%B0%E5%BC%80%E6%BA%90",
+  "description": "Seed Research | 形式化数学推理新 SOTA！BFS-Prover 模型最新开源",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2502.03438",
+    "https://huggingface.co/bytedance-research/BFS-Prover"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2502.03438",
+      "label": "https://arxiv.org/abs/2502.03438"
+    },
+    {
+      "url": "https://huggingface.co/bytedance-research/BFS-Prover",
+      "label": "https://huggingface.co/bytedance-research/BFS-Prover"
+    }
+  ],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "2fe87194462040e99e99cb801283eb6391afb8bcea9742b13c8017173f01eca8",
+  "word_count": 1727,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/seed-research-%E5%BD%A2%E5%BC%8F%E5%8C%96%E6%95%B0%E5%AD%A6%E6%8E%A8%E7%90%86%E6%96%B0-sota-bfs-prover-%E6%A8%A1%E5%9E%8B%E6%9C%80%E6%96%B0%E5%BC%80%E6%BA%90",
+  "last_checked_at": "2026-11-16T11:19:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "一个基于大语言模型 (LLM) 和最优先树搜索 (BFS) 的高效自动形式化定理证明系统"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:43+00:00",
+  "content_updated_at": "2026-11-16T11:19:43+00:00",
+  "path": "articles/bytedance/2025/77b84641aca1f367845d",
+  "classification_input_hash": "6611568296a1b521485a4bb0216828210f59fdcabd7e3db1fb005cde0de36fb3"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c1d06df97c64174d8578",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/05/release-notes-05-05-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - May 5, 2023",
+  "published_at": "2023-05-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1156703739873359884",
+  "aliases": [],
+  "feed_published_at": "2023-05-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/05/release-notes-05-05-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-05-05",
+  "content_hash": "e43b370a69e068c02be8bd9227bab990ffc21d4dc64fe0df2a904dffd07dacca",
+  "word_count": 303,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/05/release-notes-05-05-2023.html",
+  "last_checked_at": "2026-11-16T11:10:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Chat statuses now include even more information, such as: how much longer someone is in a meeting or focus time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:35+00:00",
+  "content_updated_at": "2026-11-16T11:10:35+00:00",
+  "path": "articles/google/2023/c1d06df97c64174d8578",
+  "classification_input_hash": "b30a7a4b3b8ebf59d082615ec28fab97526bc7fd6c26533e24dd87f7143ca2b8"
+}

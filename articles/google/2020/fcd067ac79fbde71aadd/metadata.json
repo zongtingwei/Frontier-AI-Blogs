@@ -1,0 +1,47 @@
+{
+  "id": "fcd067ac79fbde71aadd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/08/profile-photo-update-admin-controls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Profile photo updates: Unified user photos and new admin controls ",
+  "published_at": "2020-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1668368051458411091",
+  "aliases": [],
+  "feed_published_at": "2020-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/08/profile-photo-update-admin-controls.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-08-25",
+  "content_hash": "c104fcf844d2be9ba6fc238114afc77e18cd9a73de3787deb017c650359543eb",
+  "word_count": 360,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/08/profile-photo-update-admin-controls.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can use our Help Center to learn how to add a user’s profile photo through the Admin console, or use our Developer documentation to learn how to update a user's photo via the API."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/fcd067ac79fbde71aadd",
+  "classification_input_hash": "9b255c817f74180c21e532a980db9cfe818e8deefedbb7f5baad631fd9551937"
+}

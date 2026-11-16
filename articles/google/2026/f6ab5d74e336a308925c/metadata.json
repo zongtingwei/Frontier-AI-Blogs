@@ -1,0 +1,47 @@
+{
+  "id": "f6ab5d74e336a308925c",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:48+00:00",
+  "title": "隆重介紹 Gemini Spark：你全天候的個人 AI 代理",
+  "published_at": "2026-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-29",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai",
+  "description": "想要有人幫忙處理日常繁雜的數位庶務嗎？認識 Gemini Spark：你 24 小時不打烊的個人 AI 代理！無需設定即可原生整合 Gmail、文件與試算表，在背景默默幫你搞定各種耗時瑣事，讓你找回寶貴時間。",
+  "author": {
+    "@type": "Person",
+    "name": "Google Gemini 團隊"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "ad457b720d77233f4acd01d5c91ae84c3050a422372a1920b573cec808f9373d",
+  "word_count": 478,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/devices-services/gemini-spark-ai",
+  "last_checked_at": "2026-11-16T11:17:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "它架設在 Google 安全的雲端基礎架構之上，表示它不需要任何複雜的設定，就能直接和你常用的 Gmail、Google 文件與試算表等 Google Workspace 上的工具原生整合。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:58+00:00",
+  "content_updated_at": "2026-11-16T11:17:58+00:00",
+  "path": "articles/google/2026/f6ab5d74e336a308925c",
+  "classification_input_hash": "797b9738bd5e1d7a78df1f65decb2585d9eeb361fe1b0cc4a449d24e55aba2a6"
+}

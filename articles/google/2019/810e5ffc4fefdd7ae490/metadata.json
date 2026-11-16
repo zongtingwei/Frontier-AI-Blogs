@@ -1,0 +1,47 @@
+{
+  "id": "810e5ffc4fefdd7ae490",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/privacy-everyone-io",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-05-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:15+00:00",
+  "title": "Privacy that works for everyone",
+  "published_at": "2019-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-05-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/privacy-everyone-io",
+  "description": "Additional privacy and security tools across our products and platforms.",
+  "author": {
+    "@type": "Person",
+    "name": "Eric Miraglia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "350b06af1022f9d30b2085f012be302f729b78f27b36d11def427c5eb59c54f7",
+  "word_count": 1065,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/privacy-everyone-io",
+  "last_checked_at": "2026-11-16T11:12:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Now, with federated learning, Gboard can also learn new words after thousands of people start using them, without Google ever seeing what you’re typing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:22+00:00",
+  "content_updated_at": "2026-11-16T11:12:22+00:00",
+  "path": "articles/google/2019/810e5ffc4fefdd7ae490",
+  "classification_input_hash": "beaa21b7fa08673524f480beffcd9f4ed180a17cf8afe921210dcc1f19e64b79"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ec6ea8cdf2d3c529f6e0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/adwords-meet-admob",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:07+00:00",
+  "title": "AdWords, meet AdMob",
+  "published_at": "2012-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/adwords-meet-admob",
+  "description": "Bringing together AdWords with AdMob is an important step in building integrated solutions that help get the most out of digital marketing.",
+  "author": {
+    "@type": "Person",
+    "name": "Jonathan Alferness"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5d24e4199d959f3c61e7abf143fb5721f216e111ebafa8aa7e5d1794c861564d",
+  "word_count": 221,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/adwords-meet-admob",
+  "last_checked_at": "2026-11-16T11:13:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This enables advertisers to run effective campaigns across the more than 300,000 mobile applications running ads by AdMob—all from within the AdWords interface."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:14+00:00",
+  "content_updated_at": "2026-11-16T11:13:14+00:00",
+  "path": "articles/google/2012/ec6ea8cdf2d3c529f6e0",
+  "classification_input_hash": "512cf85c1c6a860ed495e6f16064fee3ed8e79fea119a945cd4a35942e7af556"
+}

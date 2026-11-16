@@ -1,0 +1,47 @@
+{
+  "id": "d0bfacda326f0a3f9d89",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/mention-a-user-directly-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Mention a user directly within a Google Doc",
+  "published_at": "2020-10-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5093009800637175327",
+  "aliases": [],
+  "feed_published_at": "2020-10-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/mention-a-user-directly-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-07",
+  "content_hash": "4cebfda99407bbdd9eac4207b02d3a3f17d65b7bb76eebcf01c2162c2f1216e2",
+  "word_count": 301,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/mention-a-user-directly-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:11:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now mention another user in Google Docs within the document itself"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:44+00:00",
+  "content_updated_at": "2026-11-16T11:11:44+00:00",
+  "path": "articles/google/2020/d0bfacda326f0a3f9d89",
+  "classification_input_hash": "c7ce0a982af85614d6bb04e30841f4de86771a0de57c09de53e9734cd605c085"
+}

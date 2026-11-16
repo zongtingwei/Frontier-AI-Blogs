@@ -1,0 +1,49 @@
+{
+  "id": "25570b3673a7df0d37a5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/google-vids-now-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Announcing general availability of Google Vids: Our new AI-powered video creation app for work to help tell stories across your organization ",
+  "published_at": "2024-11-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7407933611114709854",
+  "aliases": [],
+  "feed_published_at": "2024-11-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/google-vids-now-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-07",
+  "content_hash": "37aa9d37b2cff082a617ade0760f887c35ef8b59c2f55f2b51dae0e2dbad7071",
+  "word_count": 866,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/google-vids-now-generally-available.html",
+  "last_checked_at": "2026-11-16T11:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "After choosing a style, Gemini pieces together your video draft with suggested scenes, including recommended stock media, text, scripts per scene, and even a background music track.",
+    "productivity": "Project management teams are building vids to share meeting recaps, business updates and report share outs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:02+00:00",
+  "content_updated_at": "2026-11-16T11:10:02+00:00",
+  "path": "articles/google/2024/25570b3673a7df0d37a5",
+  "classification_input_hash": "1b6f97b0e8b5329c5593650b35717d2a01a3f2e933d7057d622893ecd23d1305"
+}

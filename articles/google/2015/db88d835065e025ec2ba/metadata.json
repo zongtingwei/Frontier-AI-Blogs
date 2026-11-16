@@ -1,0 +1,47 @@
+{
+  "id": "db88d835065e025ec2ba",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/07/new-privilege-in-admin-console-will.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New privilege in Admin console will make transferring data ownership easier",
+  "published_at": "2015-07-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6684702391680474156",
+  "aliases": [],
+  "feed_published_at": "2015-07-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/07/new-privilege-in-admin-console-will.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-07-16",
+  "content_hash": "605d941c8fc31bd1a0ba6d05da79570a4fb756bbf33c1c9f472952da11fc02f2",
+  "word_count": 270,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/07/new-privilege-in-admin-console-will.html",
+  "last_checked_at": "2026-11-16T11:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allow admins to programmatically transfer ownership of various Google data—in bulk—from one employee to another"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:24+00:00",
+  "content_updated_at": "2026-11-16T11:13:24+00:00",
+  "path": "articles/google/2015/db88d835065e025ec2ba",
+  "classification_input_hash": "64b7b4607067e57afe334fa5c0997e8a1a20b6b2025a8c43a2f1c9247c251a2b"
+}

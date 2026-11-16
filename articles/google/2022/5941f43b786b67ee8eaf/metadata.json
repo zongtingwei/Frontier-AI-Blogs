@@ -1,0 +1,47 @@
+{
+  "id": "5941f43b786b67ee8eaf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/02/define-and-manage-chat-spaces-space.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Define and manage Chat Spaces, space descriptions, and guidelines with a new “manager” role",
+  "published_at": "2022-02-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-928625893119054356",
+  "aliases": [],
+  "feed_published_at": "2022-02-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/02/define-and-manage-chat-spaces-space.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-02-28",
+  "content_hash": "f4594ac84833c7091512be3c108f705acdc2275d4a766e258f39c160ee83321f",
+  "word_count": 452,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/02/define-and-manage-chat-spaces-space.html",
+  "last_checked_at": "2026-11-16T11:11:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We're introducing several improvements for Spaces in Google Chat to help you better organize people, topics, and projects."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:11+00:00",
+  "content_updated_at": "2026-11-16T11:11:11+00:00",
+  "path": "articles/google/2022/5941f43b786b67ee8eaf",
+  "classification_input_hash": "3ae9aa2872d78aaa1c2268dfb466b9efd79f45e2d075b62ebb6341684a49a33c"
+}

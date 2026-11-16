@@ -1,0 +1,49 @@
+{
+  "id": "aa2be0af3d10c67421fd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/developing-notebooklm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:34+00:00",
+  "title": "The inside story of building NotebookLM",
+  "published_at": "2025-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/developing-notebooklm",
+  "description": "Hear how Googlers developed and tested NotebookLM, your virtual research assistant — straight from the source.",
+  "author": {
+    "@type": "Person",
+    "name": "Chaim Gartenberg"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6ce32fb257f5ace4e399a1408fdc91b3d77033c7027e166d13d5db61b44f50d6",
+  "word_count": 871,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/developing-notebooklm",
+  "last_checked_at": "2026-11-16T11:06:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "These conversations sparked the first new features the team would add, like the ability to save responses as notes, using Gemini to auto-suggest questions based on the sources and in-line citations.",
+    "productivity": "Tens of thousands of monthly active users inside Google are using notebooks to help make sense of meeting transcriptions, manage their own notes and ideas and even parse through lengthy interviews when drafting stories."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:38+00:00",
+  "content_updated_at": "2026-11-16T11:06:38+00:00",
+  "path": "articles/google/2025/aa2be0af3d10c67421fd",
+  "classification_input_hash": "e56e2d98d655ec112bd36c46aead06adc953eeca951dedaccc2bb83b6678b58a"
+}

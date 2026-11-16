@@ -1,0 +1,47 @@
+{
+  "id": "3362310e79f137939b92",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/09/encryption-status-security-patch-basic-mobile-management.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "See encryption status and security patch level for devices with basic mobile management",
+  "published_at": "2019-09-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8878211366454207119",
+  "aliases": [],
+  "feed_published_at": "2019-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:09+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/09/encryption-status-security-patch-basic-mobile-management.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-09-03",
+  "content_hash": "146a87850ae4b694c9e315811665d5e37ac301c74e7c86b93d60ddb01a30c4dd",
+  "word_count": 431,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/09/encryption-status-security-patch-basic-mobile-management.html",
+  "last_checked_at": "2026-11-16T11:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins will now be able to see the encryption state and the security patch level for Android devices"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:09+00:00",
+  "content_updated_at": "2026-11-16T11:12:09+00:00",
+  "path": "articles/google/2019/3362310e79f137939b92",
+  "classification_input_hash": "506b28a0ede2bcf65a9f84d7dd938ee43e2fa40a4609e918a474baadc33aad13"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "7090ecb2a12d0f93381b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/sync-only-subfolders-and-safe-shared-files-drive-for-mac-pc.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Google Drive for Mac/PC just got better! Now sync only the subfolders you need. ",
+  "published_at": "2016-04-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2275495360445536237",
+  "aliases": [],
+  "feed_published_at": "2016-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/sync-only-subfolders-and-safe-shared-files-drive-for-mac-pc.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-14",
+  "content_hash": "ea792c58096222b5cb7281948ee31e58a24d81ce87b14a4bc50e834b8d9c67eb",
+  "word_count": 411,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/sync-only-subfolders-and-safe-shared-files-drive-for-mac-pc.html",
+  "last_checked_at": "2026-11-16T11:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now choose which subfolders from My Drive to sync to your desktop."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:10+00:00",
+  "content_updated_at": "2026-11-16T11:13:10+00:00",
+  "path": "articles/google/2016/7090ecb2a12d0f93381b",
+  "classification_input_hash": "13c107726d5288ecc8fa978eb406b2f8721ac872b03a7365fceda82a493d34c1"
+}

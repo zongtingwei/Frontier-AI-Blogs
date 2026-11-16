@@ -1,0 +1,69 @@
+{
+  "id": "8adc4a3bae08f83543cd",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen1.5-32b",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen1.5-32b",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen1.5-32b"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:39+00:00",
+  "title": "Qwen1.5-32B: Fitting the Capstone of the Qwen1.5 Language Model Series",
+  "published_at": "2024-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-04-02",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen1.5-32b",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nIntroduction The open-source community has long sought a model that strikes an ideal balance between performance, efficiency, and memory footprint. Despite the emergence of cutting-edge models like Qwen1.5-72B and DBRX, the models have faced persistent challenges such as large memory consumption, slow inference speed, and substantial finetuning costs.\nA growing consensus within the field now points to a model with approximately 30 billion parameters as the optimal “sweet spot” for achieving both strong performance and manageable resource requirements.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen1.5",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/spaces/Qwen/Qwen1.5-72B-Chat"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen1.5",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen1.5-72B-Chat",
+      "label": "DEMO"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1bd12ac09e652be63d643660200ddffa590b38ea2913e2767cde0839897ab4b0",
+  "word_count": 774,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen1.5-32b",
+  "last_checked_at": "2026-11-16T11:13:47+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-6903\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The open-source community has long sought a model that strikes an ideal balance between performance, efficiency, and memory footprint. Despite",
+    "productivity": "The open-source community has long sought a model that strikes an ideal balance between performance, efficiency, and memory footprint. Despite"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:47+00:00",
+  "content_updated_at": "2026-11-16T11:13:47+00:00",
+  "path": "articles/qwen/2024/8adc4a3bae08f83543cd",
+  "classification_input_hash": "7111c66c2cd7b75a8f385158cc3f3eb42a4c0ec1d694886f3bd0e8ac106b2814"
+}

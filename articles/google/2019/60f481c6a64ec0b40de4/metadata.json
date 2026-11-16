@@ -1,0 +1,43 @@
+{
+  "id": "60f481c6a64ec0b40de4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/app-bringing-more-people-online-securely",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:46+00:00",
+  "title": ".App: bringing more people online securely",
+  "published_at": "2019-05-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/app-bringing-more-people-online-securely",
+  "description": "U.S. website creation is on the rise, and .app, Google Registry's TLD (which just turned one!) is a secure choice for apps and developers.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Fried"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d95cf5fab1176ccf492022f5682132c442b285140ce8d0d55de36c91b49fa52c",
+  "word_count": 408,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/app-bringing-more-people-online-securely",
+  "last_checked_at": "2026-11-16T11:10:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:53+00:00",
+  "content_updated_at": "2026-11-16T11:10:53+00:00",
+  "path": "articles/google/2019/60f481c6a64ec0b40de4",
+  "classification_input_hash": "c740f2305dd21482c6c7d401d8491f7ca4db7deba0ce37a3b51387ce68238e5f"
+}

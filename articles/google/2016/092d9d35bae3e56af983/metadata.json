@@ -1,0 +1,47 @@
+{
+  "id": "092d9d35bae3e56af983",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/saying-goodbye-to-oauth-10-2lo.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Saying goodbye to OAuth 1.0 (2LO)",
+  "published_at": "2016-04-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2680211268999610912",
+  "aliases": [],
+  "feed_published_at": "2016-04-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/saying-goodbye-to-oauth-10-2lo.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-20",
+  "content_hash": "dad69011ed10fdee9a98bfb9e30ff5afa5743e6a583f187af10c462e716056b3",
+  "word_count": 287,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/saying-goodbye-to-oauth-10-2lo.html",
+  "last_checked_at": "2026-11-16T11:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we will be shutting down OAuth 1.0 (2LO) on October 20, 2016"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:10+00:00",
+  "content_updated_at": "2026-11-16T11:13:10+00:00",
+  "path": "articles/google/2016/092d9d35bae3e56af983",
+  "classification_input_hash": "969ad86a4dec8a14741b5ee9dad99e670f03cacbcf02b4415fc83d0ed74f15f0"
+}

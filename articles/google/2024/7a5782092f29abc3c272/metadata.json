@@ -1,0 +1,47 @@
+{
+  "id": "7a5782092f29abc3c272",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/06/google-meet-add-ons-available-on-android-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Meet add-ons are now available on Android devices",
+  "published_at": "2024-06-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3384547339974548093",
+  "aliases": [],
+  "feed_published_at": "2024-06-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/06/google-meet-add-ons-available-on-android-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-06-11",
+  "content_hash": "004a318b68542c0fda15a65f9e76e0ad61ec90a18cfdede523e3b33570250bd8",
+  "word_count": 366,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/06/google-meet-add-ons-available-on-android-devices.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Meet add-ons on Android devices can be found in the “Activities” panel, where you typically see features like polls and Q&A."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/7a5782092f29abc3c272",
+  "classification_input_hash": "92c43621f82e53d7b894c7dd8a43ef70f765fbf08d374658b37b3acab747c8d3"
+}

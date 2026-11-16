@@ -1,0 +1,49 @@
+{
+  "id": "792ea191d547f3ad5506",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-himss-engaging-healthcare-and-health-it-community",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:30+00:00",
+  "title": "Google Cloud at HIMSS: engaging with the healthcare and health IT community",
+  "published_at": "2017-02-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-himss-engaging-healthcare-and-health-it-community",
+  "description": "Next week at the HIMSS Health IT Conference, we're demonstrating the latest innovations in smart data, digital health, APIs, machine learning and real-time communications from Google Cloud, Research, Search, DeepMind and Verily.",
+  "author": {
+    "@type": "Person",
+    "name": "Gregory J. Moore MD, PhD"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d0e8dfe93d1d122d906e909391dc7e53bc890df119fbfdf5af273e75d0918005",
+  "word_count": 625,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-himss-engaging-healthcare-and-health-it-community",
+  "last_checked_at": "2026-11-16T11:20:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "The FHIR open standard defines a modern, web API-based approach to communicating healthcare data, making it easier to securely communicate across the healthcare ecosystem including hospitals, labs, applications and research studies.",
+    "life-sciences": "identify genetic patterns across a wide range of diseases and reveal new treatment options based on a patient’s unique DNA."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:40+00:00",
+  "content_updated_at": "2026-11-16T11:20:40+00:00",
+  "path": "articles/google/2017/792ea191d547f3ad5506",
+  "classification_input_hash": "0eb67209ee96c061861d5c20b372726f0d72b86ef09607761a0012d34a2602ff"
+}

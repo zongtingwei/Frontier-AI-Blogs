@@ -1,0 +1,51 @@
+# The latest AI news we announced in April
+
+Source: https://blog.google/innovation-and-ai/products/google-ai-updates-april-2025
+
+# The latest AI news we announced in April
+
+For more than 20 years, we’ve invested in machine learning and AI research, tools and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis response and education. To keep you posted on our progress, we're doing a regular roundup of Google's most recent AI news across products, research and more.
+
+Here’s a look back at just some of our AI announcements from April.
+
+![an illustrated text card reading "The big picture"](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_subheads-03.width-1200.format-webp.webp) 
+
+April was one of our busiest months for applying AI in ways that would have once seemed totally over the rainbow. From helping people turn [simple text prompts into short cinematic videos](https://blog.google/products/gemini/video-generation/) to unveiling a more immersive [trip down the yellow brick road](https://blog.google/products/google-cloud/sphere-wizard-of-oz/), our approach to AI makes it easier to [create](https://blog.google/products/google-cloud/cloud-next-gen-ai-vertex-ai-updates/) and [build](https://cloud.google.com/blog/topics/manufacturing/five-manufacturing-trends-being-reshaped-by-ai?e=48754805) in new ways.
+
+We’re also applying AI so you can ask anything on your mind, and get richer, more helpful results. That’s why in April we [brought multimodal search to AI Mode](https://blog.google/products/search/ai-mode-multimodal-search/) — helping people search what they see, ask a question about it and get a comprehensive response with links to dive deeper. This experience brings together powerful visual search capabilities in Lens with a custom version of Gemini.
+
+![an illustrated text card reading "Applying AI in the cloud to accelerate productivity for customers"](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2_1_hUQWVik.width-1200.format-webp.webp) 
+
+**We hosted Google Cloud Next 25.** Google Cloud’s signature annual event brought together tens of thousands of people — developers, organizations, businesses and [the public sector](https://cloud.google.com/blog/topics/public-sector/a-new-era-of-innovation-public-sector-highlights-from-next-25?e=48754805) — to experience the latest from Google Cloud. The event featured the release of [Ironwood](https://blog.google/products/google-cloud/ironwood-tpu-age-of-inference/), our most powerful, capable and energy efficient TPU yet. And we unveiled [Agent2Agent (A2A)](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/), a new open protocol that gives AI agents a common language to collaborate, no matter which framework or vendor they’re built on. Dive into [everything we announced at Google Cloud Next 25](https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-2025-wrap-up?e=48754805).
+
+![an illustrated text card reading "Applying AI to make Gemini even more helpful"](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/3_9BaEj3N.width-1200.format-webp.webp) 
+
+[**We made the best of Google AI free for college students in the U.S. through spring finals 2026.**](https://blog.google/products/gemini/google-one-ai-premium-students-free/) College students in the U.S. are now eligible to get tools like Gemini Advanced, NotebookLM Plus and 2 TB of storage free of charge for this and next school year. This means that students now have more tools to study, understand complex concepts and research new ideas.
+
+[**We made Gemini 2.5 Pro available to more developers.**](https://blog.google/products/gemini/gemini-preview-model-billing-update/) We’ve seen a lot of enthusiasm and early adoption of 2.5 Pro from developers using it for help and productivity gains with coding. So we made it available in public preview and gave developers access to increased rate limits. We also rolled out an early version of [Gemini 2.5 Flash](https://blog.google/products/gemini/gemini-2-5-flash-preview/#:~:text=We're%20excited%20to%20roll,still%20prioritizing%20speed%20and%20cost) in preview for developers in the Gemini API via Google AI Studio and Vertex AI.
+
+[**We made Deep Research available on Gemini 2.5 Pro Experimental.**](https://blog.google/products/gemini/deep-research-gemini-2-5-pro-experimental/) Gemini Deep Research is our personal AI research assistant built for you. In testing Deep Research powered by Gemini 2.5 Pro, we found that raters preferred the reports it generated over its leading competitors by more than a 2-to-1 margin. So we made it available to Gemini Advanced subscribers.
+
+**We shared five ways to use Gemini Live with camera and screen sharing.** Gemini Live lets you have conversations with Gemini in over 45 different languages. It’s a great way to talk to Gemini about anything you see on your phone’s screen or through its camera. To help you get started, we shared ideas for how Gemini Live can help you with organizing your space, brainstorming a project or even getting personalized shopping advice. We also started to roll out these camera and screen sharing abilities to all Android users with the Gemini app, free of charge.
+
+**We expanded image editing in the Gemini app.** Now you can easily edit your AI creations and images you upload directly in the Gemini app. Earlier this year, we were the first to put the power of native AI image editing directly in people’s hands with AI Studio. Building on the positive feedback from people using this feature, we’re expanding these capabilities to the Gemini app.
+
+![an illustrated text card reading "Applying AI to power the future of energy in the U.S."](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/4_tKk25KS.width-1200.format-webp.webp) 
+
+**We shared our recommendations and new funding to power a new era of American innovation.** AI presents the United States with a generational opportunity for creating jobs, powering growth and accelerating scientific advances. Realizing these opportunities means deep investments in the capacity of the nation’s energy infrastructure and supporting the workforce to make it happen. We shared [our policy recommendations](https://static.googleusercontent.com/media/publicpolicy.google/en//resources/powering_new_era_of_american_innovation.pdf) on how to get there, and announced new funding from Google.org to help industry players train 100,000 electrical workers and 30,000 new apprentices in the United States.
+
+[**We announced new investments in AI-powered solutions for the U.S. electric grid.**](https://blog.google/inside-google/infrastructure/electric-grid-ai/) In our biggest step yet to use AI for building a stronger electricity system, we announced our collaboration with PJM Interconnection, the largest grid operator in North America, and Tapestry, an Alphabet incubated moonshot, to use AI to intelligently manage and optimize interconnecting power generation.
+
+![an illustrated text card reading "Applying AI to support scientific discovery"](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/5_uZE6YdW.width-1200.format-webp.webp) 
+
+[**We shared how one Googler used Gemini to understand his son's diagnosis, and help others.**](https://blog.google/technology/ai/thomas-story-alexander-disease/) In 2023, Googler Thomas Wagner’s son Max was diagnosed with Alexander disease — a rare, and fatal, neurodegenerative disease for which there is no known treatment or cure. This month, Thomas shared how the diagnosis pushed him to use technology to find answers, understand what was happening to his son and activate the research community.
+
+[**We shared how Google AI is helping decode dolphin communication.**](https://blog.google/technology/ai/dolphingemma/) In collaboration with researchers at Georgia Tech and the Wild Dolphin Project (WDP), we announced DolphinGemma, an AI model that has been trained using WDP’s extensive acoustic database. The new open model will help researchers understand the structure of dolphin vocalizations and generate novel dolphin-like sound sequences, pushing the boundaries of AI and our potential connection with the marine world.
+
+![an illustrated text card reading "Applying AI for a more secure digital world"](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/6_ggjtOzR.width-1200.format-webp.webp) 
+
+**We announced a new experimental cybersecurity model.** Sec-Gemini v1 is our new experimental AI model focused on improving cybersecurity. Cybersecurity defenders face the daunting task of securing against all cyber threats, while attackers need to successfully find and exploit only a single vulnerability. AI-powered cybersecurity has the potential to help shift the balance back to the defenders and cybersecurity professionals by acting as a force multiplier.
+
+![an illustrated text card reading "Applying AI to create tangible benefits for billions of people"](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/7_1.width-1200.format-webp.webp) 
+
+[**“60 Minutes” offered a look at Google DeepMind and our AI technologies.**](https://www.youtube.com/watch?v=1XF-NG_35NE) Host Scott Pelley sat down with [Google DeepMind CEO Demis Hassabis](https://time.com/collections/100-most-influential-people-2025/7273740/demis-hassabis/) in London this month for a wide-ranging conversation about the current state of AI and his vision for the future. They discussed the incredibly fast pace of AI development and the path to [artificial general intelligence (AGI)](https://deepmind.google/discover/blog/taking-a-responsible-path-to-agi/). We’re optimistic about AGI’s potential — and we’re working with others to ensure that this new technology is developed safely and responsibly. Scott also explored the future of AGI through the lens of Google DeepMind products with a particular focus on agentic experiences and robotics. Along with Demis, GDMers Tom Hume and Jack Parker-Holder are featured in [Overtime](https://youtu.be/qUbx5RC8ro4?feature=shared), an online-only “60 Minutes” segment showcasing our recent breakthroughs including Astra, Genie and SIMA.

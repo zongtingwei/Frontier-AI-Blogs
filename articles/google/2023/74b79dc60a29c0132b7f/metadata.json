@@ -1,0 +1,61 @@
+{
+  "id": "74b79dc60a29c0132b7f",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/exploring-institutions-for-global-ai-governance",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:23+00:00",
+  "title": "Exploring institutions for global AI governance",
+  "published_at": "2023-07-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/exploring-institutions-for-global-ai-governance",
+  "description": "New white paper investigates models and functions of international institutions that could help manage opportunities and mitigate risks of advanced AI. Growing awareness of the global impact of advan…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lewis Ho"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2307.04699",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2307.04699",
+      "label": "Our latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.04699",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0e548fbe38da0d3b2cc3d8c367778c286d968aeaabc596150e363ae92567a1bf",
+  "word_count": 970,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/exploring-institutions-for-global-ai-governance",
+  "last_checked_at": "2026-11-16T11:03:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:31+00:00",
+  "content_updated_at": "2026-11-16T11:03:31+00:00",
+  "path": "articles/google/2023/74b79dc60a29c0132b7f",
+  "classification_input_hash": "aa4877a466b4cc20bdfae0d09d20cb5b3ed988dc48b4d9f40e9c122fe54f7fa3"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e442e572757c17786ca4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/release-notes-08-04-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - August 4, 2023",
+  "published_at": "2023-08-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2833979104613809319",
+  "aliases": [],
+  "feed_published_at": "2023-08-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/release-notes-08-04-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-04",
+  "content_hash": "04da8f746b43074f75585dc0411f553809e6f9ac35081256991925e9b7b0f22f",
+  "word_count": 984,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/release-notes-08-04-2023.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To improve shareability of documents, especially longer ones, we’re adding the ability to copy links to headings in Google Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/e442e572757c17786ca4",
+  "classification_input_hash": "2218c33c2ce5adf67d5a064605f531874986e732e4a28bf080e1a08f20f568c9"
+}

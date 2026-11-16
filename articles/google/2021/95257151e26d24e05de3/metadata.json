@@ -1,0 +1,47 @@
+{
+  "id": "95257151e26d24e05de3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/04/control-your-data-usage-and-improve.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Control your data usage and improve device performance with new data saver setting for Google Meet on mobile",
+  "published_at": "2021-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8047303013178878764",
+  "aliases": [],
+  "feed_published_at": "2021-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/04/control-your-data-usage-and-improve.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-04-22",
+  "content_hash": "2785676b70e27e658b19c48ffbf9eec01036a3ed59e98db8aaa647ba1121b4b8",
+  "word_count": 256,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/04/control-your-data-usage-and-improve.html",
+  "last_checked_at": "2026-11-16T11:11:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Free up your device's CPU and memory for other tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:28+00:00",
+  "content_updated_at": "2026-11-16T11:11:28+00:00",
+  "path": "articles/google/2021/95257151e26d24e05de3",
+  "classification_input_hash": "7036a787fe907ddad605b0dbc422c3f0a2d8cab1690d96263717a30ee3cd3d3c"
+}

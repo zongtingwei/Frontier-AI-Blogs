@@ -1,0 +1,47 @@
+{
+  "id": "819479f8120478d075b1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/how-ai-is-generating-change-in-newsrooms-worldwide",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:58+00:00",
+  "title": "How AI is generating change in newsrooms worldwide",
+  "published_at": "2023-09-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/how-ai-is-generating-change-in-newsrooms-worldwide",
+  "description": "Our recent research report, Generating Change, shares what newsrooms are doing with AI today.",
+  "author": {
+    "@type": "Person",
+    "name": "Charlie Beckett"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "85509c3b2327f38b36d67170e7be1e214e9e002de146f4b5b1b5de6567f57aeb",
+  "word_count": 579,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/how-ai-is-generating-change-in-newsrooms-worldwide",
+  "last_checked_at": "2026-11-16T11:08:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Some respondents noted AI can help free up capacity for more creative work by helping with time-intensive tasks such as interview transcription and fact-checking."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:05+00:00",
+  "content_updated_at": "2026-11-16T11:08:05+00:00",
+  "path": "articles/google/2023/819479f8120478d075b1",
+  "classification_input_hash": "37116296700184f3f25198267f83ab60ac364cee336587d6a32945bd274d8d17"
+}

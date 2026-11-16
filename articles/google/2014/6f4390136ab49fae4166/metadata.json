@@ -1,0 +1,43 @@
+{
+  "id": "6f4390136ab49fae4166",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/art-copy-code-ea-sports-madden-giferator",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-03-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:19+00:00",
+  "title": "Art, Copy & Code: EA Sports “Madden GIFERATOR”",
+  "published_at": "2014-09-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-03-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/art-copy-code-ea-sports-madden-giferator",
+  "description": "This year, there’s a way for mobile-clutching NFL fans to take their smack talk to the next level.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Glaser"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7c10d6d81544a8adb4dc95c2c22068127deb419d5a7d997b38cd86d6eaffb4bb",
+  "word_count": 433,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/art-copy-code-ea-sports-madden-giferator",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2014/6f4390136ab49fae4166",
+  "classification_input_hash": "2cd35024c1cea2bda3bebb7767cb3b4699c5b3c0d3ac84a0f1b36681a8a28fe6"
+}

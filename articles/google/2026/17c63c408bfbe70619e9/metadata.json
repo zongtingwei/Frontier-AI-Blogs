@@ -1,0 +1,47 @@
+{
+  "id": "17c63c408bfbe70619e9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:32+00:00",
+  "title": "Gemini 3.1 Flash-Lite: Built for intelligence at scale",
+  "published_at": "2026-03-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite",
+  "description": "Gemini 3.1 Flash-Lite is our fastest and most cost-efficient Gemini 3 series model yet.",
+  "author": {
+    "@type": "Person",
+    "name": "Equipe do Google Gemini"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d2689b173236a32d97035a2f02ee71a6040607941c9b0a6b94c481314f04150f",
+  "word_count": 862,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite",
+  "last_checked_at": "2026-11-16T11:18:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "3.1 Flash-Lite achieves an impressive Elo score of 1432 on the [Arena.ai Leaderboard]"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:43+00:00",
+  "content_updated_at": "2026-11-16T11:18:43+00:00",
+  "path": "articles/google/2026/17c63c408bfbe70619e9",
+  "classification_input_hash": "d70d3e6054798654b8258fc6bcc223bf9fa24f48879335c72fc9efa2697e7c9c"
+}

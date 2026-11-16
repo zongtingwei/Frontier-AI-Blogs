@@ -1,0 +1,47 @@
+{
+  "id": "8eccbe601c41246509c4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/prevent-unwanted-invitations-from-being.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Prevent unwanted invitations from being added to your calendar",
+  "published_at": "2021-12-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6815385528627788278",
+  "aliases": [],
+  "feed_published_at": "2021-12-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/prevent-unwanted-invitations-from-being.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-13",
+  "content_hash": "485702980bcbf00622b1698a26a620e2f6ee2577e2a7898dd97205d7e819b591",
+  "word_count": 374,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/prevent-unwanted-invitations-from-being.html",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These additional controls can help you manage your calendar with less manual work by ensuring unwanted events don't appear"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2021/8eccbe601c41246509c4",
+  "classification_input_hash": "d33c052c0795fe3c2c940406d6df7c3f8a60e17a8225b2c251434ba36971c3a8"
+}

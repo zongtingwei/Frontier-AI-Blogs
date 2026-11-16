@@ -1,0 +1,47 @@
+{
+  "id": "4e46e2496cf67841e50f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Anyone can make stunning HD videos with Gemini Omni in Google Vids",
+  "published_at": "2026-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-23",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids",
+  "description": "Generate 1080p HD videos for free using Gemini Omni 1.1 in Google Vids. Use advanced creative controls to build your story at vids.new.",
+  "author": {
+    "@type": "Person",
+    "name": "Justin Luk"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e019b62fb8a86edc9d028976529e1a6bfc511e75e9c43fe18a733328d525efc0",
+  "word_count": 692,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/gemini-omni-in-google-vids",
+  "last_checked_at": "2026-11-16T11:34:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For enterprise marketing teams: Produce eye-catching videos for landing pages, social announcements, and digital event signage"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:37+00:00",
+  "content_updated_at": "2026-11-16T11:34:37+00:00",
+  "path": "articles/google/2026/4e46e2496cf67841e50f",
+  "classification_input_hash": "bed690ed87d6e0c772253ec59fda09932a7efaf880b7d9b98a6f883d7dc0db90"
+}

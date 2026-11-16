@@ -1,0 +1,49 @@
+{
+  "id": "cf1e92461b30ad0feda7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/new-gemini-app-features-march-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:50+00:00",
+  "title": "New Gemini app features, available to try at no cost",
+  "published_at": "2025-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-25",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/new-gemini-app-features-march-2025",
+  "description": "We’re making big upgrades to the performance and availability of our most popular Gemini features.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Citron"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0e66bfd545f7332f45ec6a7a98aae016ee7ecbdac353728bafa11a419534608d",
+  "word_count": 853,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/new-gemini-app-features-march-2025",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This model, which is trained to break down prompts into a series of steps to strengthen its reasoning capabilities and deliver better responses, now has better efficiency and speed.",
+    "productivity": "It saves you hours of time as your personal AI research assistant, searching and synthesizing information from across the web in just minutes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2025/cf1e92461b30ad0feda7",
+  "classification_input_hash": "8c76eeed49c60bfe501161be62b2d90c5d09ea6afaf7a42612240608cd49de94"
+}

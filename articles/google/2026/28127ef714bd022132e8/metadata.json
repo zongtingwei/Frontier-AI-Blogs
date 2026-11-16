@@ -1,0 +1,47 @@
+{
+  "id": "28127ef714bd022132e8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/special-education-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Gemini helps me give a voice to students who cannot write.",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/special-education-gemini",
+  "description": "Special education teachers use Google Gemini to generate visual guides and voice prompts, empowering non-writing students. Read the full story.",
+  "author": {
+    "@type": "Person",
+    "name": "Eni Wulandari"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "896046bff5ba57224ce7d058b7d39226a01c249d61d7898c21d6fdf036bc3cf0",
+  "word_count": 197,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/special-education-gemini",
+  "last_checked_at": "2026-11-16T11:34:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Gemini on our classroom Chromebooks, I generate simple visual guides"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:36+00:00",
+  "content_updated_at": "2026-11-16T11:34:36+00:00",
+  "path": "articles/google/2026/28127ef714bd022132e8",
+  "classification_input_hash": "61754e3386c6b5d10d2bb1e6dccbb233ad5cd06f9e69d2eb05124e4c784667bd"
+}

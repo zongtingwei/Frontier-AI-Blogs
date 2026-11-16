@@ -1,0 +1,50 @@
+{
+  "id": "bef48bfd681ffb8aac8c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/10-million-cybersecurity-program-in-europe",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-11-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "title": "A $10 million program to train students in cybersecurity across Europe",
+  "published_at": "2023-11-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-11-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/10-million-cybersecurity-program-in-europe",
+  "description": "Google launches new $10 million program to advance cybersecurity skills development and training and helping local community organizations.",
+  "author": {
+    "@type": "Person",
+    "name": "Phil Venables"
+  },
+  "resources": [
+    "https://storage.googleapis.com/grow-with-goog-publish-prod-media/documents/Europes_SMEs_in_the_Digital_Decade_2030_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/grow-with-goog-publish-prod-media/documents/Europes_SMEs_in_the_Digital_Decade_2030_report.pdf",
+      "label": "own research"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a71a6df578d13a80c3bcfe280c7fa454207c56e2ed006a3f58a0bab31d6b096c",
+  "word_count": 607,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/10-million-cybersecurity-program-in-europe",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/bef48bfd681ffb8aac8c",
+  "classification_input_hash": "f254f5db944d33d739663e2f2eebf998e821123a983784e79c290d5b4520d988"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f57baf3141cb0adfcc14",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/04/more-ways-to-work-with-bigquery-connected-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "More ways to work with and analyze BigQuery data using Connected Sheets",
+  "published_at": "2021-04-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4605081168235373426",
+  "aliases": [],
+  "feed_published_at": "2021-04-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/04/more-ways-to-work-with-bigquery-connected-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-04-19",
+  "content_hash": "18c55459fdf9e42e5836cfc5c07e3de43aca2ffcd6ec1677c35a84a384970f75",
+  "word_count": 574,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/04/more-ways-to-work-with-bigquery-connected-sheets.html",
+  "last_checked_at": "2026-11-16T11:11:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These insights help you understand the shape of your data"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:28+00:00",
+  "content_updated_at": "2026-11-16T11:11:28+00:00",
+  "path": "articles/google/2021/f57baf3141cb0adfcc14",
+  "classification_input_hash": "68702e85100ce5dc0b93f563a9e6f71e6a7bdf519a9f01c73ffc45502d723845"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "56465a9fc616d272a256",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-big-scientific-breakthroughs-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:27+00:00",
+  "title": "9 ways AI is advancing science",
+  "published_at": "2024-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-big-scientific-breakthroughs-2024",
+  "description": "A recap of the some of the biggest scientific breakthroughs over the past two years.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "413227512d23720e16ef8b93f26253071a76bf0c7dfac7d0eac26134181d3b89",
+  "word_count": 1188,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-big-scientific-breakthroughs-2024",
+  "last_checked_at": "2026-11-16T11:08:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "and together they solved 83% of all historical International Mathematical Olympiad (IMO) geometry problems from the past 25 years.",
+    "life-sciences": "Previously, determining the 3D structure of a single protein typically took a year or more — AlphaFold can predict these shapes with remarkable accuracy in minutes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:34+00:00",
+  "content_updated_at": "2026-11-16T11:08:34+00:00",
+  "path": "articles/google/2024/56465a9fc616d272a256",
+  "classification_input_hash": "8b44c01517d17199ae0ef15fb00ce1180ed3c94bcfce3c7d941cfde2763accfe"
+}

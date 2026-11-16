@@ -1,0 +1,56 @@
+{
+  "id": "cc2a6d7fa2038e83a03c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/gemini-collection",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:05+00:00",
+  "title": "Learn more about Gemini, our most capable AI model",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/gemini-collection",
+  "description": "Explore our collection to find out more about Gemini, the most capable and general model we’ve ever built.",
+  "author": null,
+  "resources": [
+    "https://deepmind.google/AlphaCode2_Tech_Report.pdf",
+    "https://deepmind.google/gemini/gemini_1_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://deepmind.google/AlphaCode2_Tech_Report.pdf",
+      "label": "advanced coding"
+    },
+    {
+      "url": "https://deepmind.google/gemini/gemini_1_report.pdf",
+      "label": "Gemini"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "de6c10a6b595933ae2b9c26fe757a280f0875d5e7fb2d2e4ce1527e0ee629753",
+  "word_count": 366,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/gemini-collection",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini can generalize and seamlessly understand, operate across and combine different types of information, including text, images, audio, video and code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/undated/cc2a6d7fa2038e83a03c",
+  "classification_input_hash": "9732ea525d657fe6b95b63072cd428e4e7e7c72d3f6c97066282c9417f18b594"
+}

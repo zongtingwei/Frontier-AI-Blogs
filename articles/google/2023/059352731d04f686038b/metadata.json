@@ -1,0 +1,43 @@
+{
+  "id": "059352731d04f686038b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/gsec-dublin-three-myths-about-fighting-harmful-and-illegal-content-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-02-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:40+00:00",
+  "title": "GSEC Dublin: Three myths about fighting harmful and illegal content online",
+  "published_at": "2023-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-02-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/gsec-dublin-three-myths-about-fighting-harmful-and-illegal-content-online",
+  "description": "In our second year of engagements on Content Responsibility at the Google Safety Engineering Center in Dublin, we look back on three popular misconceptions about the spread of illegal and harmful content online.",
+  "author": {
+    "@type": "Person",
+    "name": "Amanda Storey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "90d14fe9e0aa9ce7e540ecfeb84c5273a1e5f1dc7fba182782d399f5a530844d",
+  "word_count": 735,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/gsec-dublin-three-myths-about-fighting-harmful-and-illegal-content-online",
+  "last_checked_at": "2026-11-16T11:10:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:47+00:00",
+  "content_updated_at": "2026-11-16T11:10:47+00:00",
+  "path": "articles/google/2023/059352731d04f686038b",
+  "classification_input_hash": "69005e0b9489487b2313f3b073c391c313ab06a362f8d23b3212adcab3ea0526"
+}

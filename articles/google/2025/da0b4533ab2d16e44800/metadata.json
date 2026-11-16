@@ -1,0 +1,49 @@
+{
+  "id": "da0b4533ab2d16e44800",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sphere-wizard-of-oz",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:50+00:00",
+  "title": "The AI magic behind Sphere’s upcoming 'The Wizard of Oz' experience",
+  "published_at": "2025-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sphere-wizard-of-oz",
+  "description": "Learn how Google DeepMind and Google Cloud are helping to bring a cinema classic to larger-than-life in Las Vegas.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt A.V. Chaban"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "01c4994ea3828abd3f1f47e82797c0d3756d8439084793be4434ef7be0305d9e",
+  "word_count": 1264,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sphere-wizard-of-oz",
+  "last_checked_at": "2026-11-16T11:19:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Using versions of Veo, Imagen and Gemini specially tuned for the task, the Google teams and their partners developed an AI-based “super resolution” tool",
+    "productivity": "we’re working with Sphere Studios, Magnopus and visual effects artists around the world, alongside our AI models, to effectively bring the original characters and environments to life on a whole new canvas"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:01+00:00",
+  "content_updated_at": "2026-11-16T11:19:01+00:00",
+  "path": "articles/google/2025/da0b4533ab2d16e44800",
+  "classification_input_hash": "4560825e5bd3904d67f45ec53b2ccfb9bebc951bd71f9ba24e393fe786edf9b0"
+}

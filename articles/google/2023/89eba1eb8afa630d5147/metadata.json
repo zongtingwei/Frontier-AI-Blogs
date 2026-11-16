@@ -1,0 +1,47 @@
+{
+  "id": "89eba1eb8afa630d5147",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/increased-row-limits-in-connected-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Increased row limits in Connected Sheets for BigQuery",
+  "published_at": "2023-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5651772247199741796",
+  "aliases": [],
+  "feed_published_at": "2023-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/increased-row-limits-in-connected-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-08",
+  "content_hash": "58275ad8e15d3d3c1a6cd496e20a727b2392006a615270795d19b4fae7ae660f",
+  "word_count": 363,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/increased-row-limits-in-connected-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now analyze even more rows of results in Sheets from the petabytes of data in BigQuery"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/89eba1eb8afa630d5147",
+  "classification_input_hash": "75cbe026e5963ab6459e1b1cd4cc0c5470b05fba933ec786d950ba050424917d"
+}

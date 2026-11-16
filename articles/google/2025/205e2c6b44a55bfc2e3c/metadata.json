@@ -1,0 +1,60 @@
+{
+  "id": "205e2c6b44a55bfc2e3c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-21",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
+  ],
+  "last_attempt_at": "2026-11-16T11:09:51+00:00",
+  "title": "New ways to collaborate and get creative with Gemini",
+  "published_at": "2025-03-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-21",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
+  "description": "Check out the Gemini app’s latest features, like Canvas and Audio Overview.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Citron"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0b04c8748fd583c90f74488a6c5fd6297502a88f5697c84af7d2d62b86fd5870",
+  "word_count": 732,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
+  "last_checked_at": "2026-11-16T11:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Within Canvas, you can generate and preview your HTML/React code and other web app prototypes to see a visual representation of your design.",
+    "productivity": "Simply select \"Canvas\" in your prompt bar and you can write and edit documents or code, with changes appearing in real-time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:58+00:00",
+  "content_updated_at": "2026-11-16T11:09:58+00:00",
+  "path": "articles/google/2025/205e2c6b44a55bfc2e3c",
+  "classification_input_hash": "9b01c020e99e0ef0a3635a15b8e1dab7356301b3a33265f13a41ce619bb0dca0",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features",
+      "language": "zh-tw",
+      "content_hash": "b46fc26c0c9266b54e3d4b8bb40e4170b4973173cdbb233fb275892d5ef8c5dd",
+      "file": "original.zh-375ce55ec384a2124a5b.md"
+    }
+  ]
+}

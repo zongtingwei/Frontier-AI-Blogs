@@ -1,0 +1,47 @@
+{
+  "id": "8d4185c9d535feaef605",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/set-screen-saver-policy-for-google-meet-hardware.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Use your Google Meet hardware-connected displays as digital signage",
+  "published_at": "2021-12-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4852408292734197299",
+  "aliases": [],
+  "feed_published_at": "2021-12-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/set-screen-saver-policy-for-google-meet-hardware.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-15",
+  "content_hash": "a6e82240a650ba9ce2dbb26dbb6aa359e1be64b0ee4b37314a6b0971ea34b18f",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/set-screen-saver-policy-for-google-meet-hardware.html",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update allows you to customize the content your Google Meet hardware devices display while not in use."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2021/8d4185c9d535feaef605",
+  "classification_input_hash": "35505846c85341a6da3bbc64e2c21e562c467ecbcf8ade8df45525ddc409559c"
+}

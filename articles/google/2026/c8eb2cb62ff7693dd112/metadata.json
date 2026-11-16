@@ -1,0 +1,47 @@
+{
+  "id": "c8eb2cb62ff7693dd112",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:44+00:00",
+  "title": "New ways to create faster with Gemini in Docs, Sheets, Slides and Drive",
+  "published_at": "2026-03-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026",
+  "description": "These new Gemini features are coming to Google Docs, Sheets, Slides and Drive to help you get more done.",
+  "author": {
+    "@type": "Person",
+    "name": "Yulie Kwon Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "455a1e81b9659a0b8970d6bf7b6791e11ec71d49dbf1048c84774c8838ad6ed8",
+  "word_count": 1474,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026",
+  "last_checked_at": "2026-11-16T11:34:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini in Docs, Sheets, Slides and Drive more personal, capable and collaborative to help you get things done, faster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:56+00:00",
+  "content_updated_at": "2026-11-16T11:34:56+00:00",
+  "path": "articles/google/2026/c8eb2cb62ff7693dd112",
+  "classification_input_hash": "b20d62d37bade2b4b53b0d3de632e7d371b9b15337e2c986269b704cd4e89ab3"
+}

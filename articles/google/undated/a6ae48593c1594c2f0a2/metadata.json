@@ -1,0 +1,51 @@
+{
+  "id": "a6ae48593c1594c2f0a2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AI Safety Gridworlds",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1711.09883",
+  "canonical_url": "https://arxiv.org/pdf/1711.09883",
+  "final_url": "https://arxiv.org/pdf/1711.09883",
+  "aliases": [
+    "https://arxiv.org/pdf/1711.09883"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/a6ae48593c1594c2f0a2",
+  "content_hash": "bf8be954b9b18d0c30f80119760c2edcb37f9c41184526addafa2d3fb4bbd25c",
+  "file_hash": "fd2e714ff33586fc668b105846cbfd364dd1ce3f36708c924facc2ec9f4d8dd6",
+  "file_path": "files/fd2e714ff33586fc668b105846cbfd364dd1ce3f36708c924facc2ec9f4d8dd6.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fd2e714ff33586fc668b105846cbfd364dd1ce3f36708c924facc2ec9f4d8dd6",
+      "content_hash": "bf8be954b9b18d0c30f80119760c2edcb37f9c41184526addafa2d3fb4bbd25c",
+      "path": "files/fd2e714ff33586fc668b105846cbfd364dd1ce3f36708c924facc2ec9f4d8dd6.pdf",
+      "archived_at": "2026-11-16T15:27:11+00:00"
+    }
+  ],
+  "word_count": 11581,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:11+00:00",
+  "last_checked_at": "2026-11-16T15:27:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/specifying-ai-safety-problems-in-simple-environments"
+  ],
+  "content_updated_at": "2026-11-16T15:27:11+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:11+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dd700690de26f5b0e9f7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/07/meet-in-gmail-now-rolling-out-on-android.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Meet in Gmail now rolling out on Android",
+  "published_at": "2020-07-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6808192682960669493",
+  "aliases": [],
+  "feed_published_at": "2020-07-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:48+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/07/meet-in-gmail-now-rolling-out-on-android.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-07-20",
+  "content_hash": "9f981bba395f11da7f1bee5df599ca65fa8c347105b7749c2785f70b7c8568f9",
+  "word_count": 273,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/07/meet-in-gmail-now-rolling-out-on-android.html",
+  "last_checked_at": "2026-11-16T11:11:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can join secure video meetings directly from a dedicated Meet tab in the Gmail Android app"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:48+00:00",
+  "content_updated_at": "2026-11-16T11:11:48+00:00",
+  "path": "articles/google/2020/dd700690de26f5b0e9f7",
+  "classification_input_hash": "214c0a53b99940ba820b554a8a18eb116438bd0993b2dd76917dd415d662b50a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "61b0fad05ea616ead90e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/10/context-aware-access-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Dynamic, context-aware access control for G Suite now generally available",
+  "published_at": "2019-10-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7225940523991672039",
+  "aliases": [],
+  "feed_published_at": "2019-10-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:06+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/10/context-aware-access-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-10-29",
+  "content_hash": "11e899ac07cc47b8b3bef43674571776694c7fe5340e74f02c546e1dba5804dd",
+  "word_count": 337,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/10/context-aware-access-available.html",
+  "last_checked_at": "2026-11-16T11:12:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "set up different access levels based on a user’s identity and the context of the request"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:06+00:00",
+  "content_updated_at": "2026-11-16T11:12:06+00:00",
+  "path": "articles/google/2019/61b0fad05ea616ead90e",
+  "classification_input_hash": "19701026b1575b20ab9c2b7ced3c1d0159ea460d681b09af87c8a173f3cbfce2"
+}

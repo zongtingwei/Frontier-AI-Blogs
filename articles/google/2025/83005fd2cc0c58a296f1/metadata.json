@@ -1,0 +1,47 @@
+{
+  "id": "83005fd2cc0c58a296f1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/refine-google-chat-messages-with-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Refine Google Chat messages with Gemini to communicate with confidence and clarity",
+  "published_at": "2025-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5162860868908743163",
+  "aliases": [],
+  "feed_published_at": "2025-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/refine-google-chat-messages-with-gemini.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-23",
+  "content_hash": "b30e54bf998a964f1cb1719802267e5e58b69afb1ca077ea98a616a0721f756c",
+  "word_count": 276,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/refine-google-chat-messages-with-gemini.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can either select ‘Refine’ from the formatting toolbar, or highlight the text you want to refine and select ‘Refine’ from the floating toolbar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/83005fd2cc0c58a296f1",
+  "classification_input_hash": "8695ab3c761238a15651ce364cf6021861b629b590e5266a9780d84d5e1ab8f1"
+}

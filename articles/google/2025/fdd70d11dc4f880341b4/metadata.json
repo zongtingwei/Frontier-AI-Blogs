@@ -1,0 +1,51 @@
+{
+  "id": "fdd70d11dc4f880341b4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Towards Robust Mathematical Reasoning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2511.01846",
+  "canonical_url": "https://arxiv.org/pdf/2511.01846",
+  "final_url": "https://arxiv.org/pdf/2511.01846",
+  "aliases": [
+    "https://arxiv.org/pdf/2511.01846"
+  ],
+  "published_at": "2025-11-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/fdd70d11dc4f880341b4",
+  "content_hash": "574eb7842ba6e77d4db1948a588bb679273b5f819ebf8c3130afda5893b18cf1",
+  "file_hash": "2fec8ddd80a48ed8bc840cf6114ecf8f45500d92d56ebee0a3150a8be023eb67",
+  "file_path": "files/2fec8ddd80a48ed8bc840cf6114ecf8f45500d92d56ebee0a3150a8be023eb67.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2fec8ddd80a48ed8bc840cf6114ecf8f45500d92d56ebee0a3150a8be023eb67",
+      "content_hash": "574eb7842ba6e77d4db1948a588bb679273b5f819ebf8c3130afda5893b18cf1",
+      "path": "files/2fec8ddd80a48ed8bc840cf6114ecf8f45500d92d56ebee0a3150a8be023eb67.pdf",
+      "archived_at": "2026-11-16T15:31:14+00:00"
+    }
+  ],
+  "word_count": 13966,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:14+00:00",
+  "last_checked_at": "2026-11-16T15:31:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad"
+  ],
+  "content_updated_at": "2026-11-16T15:31:14+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:14+00:00"
+}

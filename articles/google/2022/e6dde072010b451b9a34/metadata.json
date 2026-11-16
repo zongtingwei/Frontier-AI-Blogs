@@ -1,0 +1,47 @@
+{
+  "id": "e6dde072010b451b9a34",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/03/more-assistive-writing-suggestions-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "More assistive writing suggestions in Google Docs",
+  "published_at": "2022-03-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2560545076115719404",
+  "aliases": [],
+  "feed_published_at": "2022-03-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:06+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/03/more-assistive-writing-suggestions-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-03-31",
+  "content_hash": "3a1c945bb43743f70b545e4f3fa19c39473e6b771aea273a7de693ff314a9f1a",
+  "word_count": 478,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/03/more-assistive-writing-suggestions-in.html",
+  "last_checked_at": "2026-11-16T11:11:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These new features offer a variety of stylistic and writing suggestions as you compose documents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:06+00:00",
+  "content_updated_at": "2026-11-16T11:11:06+00:00",
+  "path": "articles/google/2022/e6dde072010b451b9a34",
+  "classification_input_hash": "837556d842170e0209b87f6eff60b7bde6f232cde44b2eee916e0dd088de02ff"
+}

@@ -8,7 +8,8 @@
   "title": "Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation!",
   "published_at": "2026-01-22",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-01-22",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2026/50bd4ddf12f9e1570ecf",
-  "classification_input_hash": "c8cfb6796e5856edc0d410b275c9bf2816e9333cf97854658cc8d715773aeab9"
+  "classification_input_hash": "c8cfb6796e5856edc0d410b275c9bf2816e9333cf97854658cc8d715773aeab9",
+  "aliases": [],
+  "source_identity": "qwen:qwen3tts-0115",
+  "source_language": "en-US"
 }

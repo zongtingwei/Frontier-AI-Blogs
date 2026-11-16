@@ -1,0 +1,43 @@
+{
+  "id": "e072418b61291715fa73",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-whisk-ai-credits-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:24+00:00",
+  "title": "Get more out of Flow in Google AI Ultra.",
+  "published_at": "2025-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-whisk-ai-credits-update",
+  "description": "Google AI Ultra subscribers now get double the credits to create videos in Flow and Whisk.",
+  "author": {
+    "@type": "Person",
+    "name": "Niv Govindaraju"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b067c69400e2641a8c77c2d4490f2865a4411994060052405775fc9ade2f6cca",
+  "word_count": 214,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-whisk-ai-credits-update",
+  "last_checked_at": "2026-11-16T11:19:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:34+00:00",
+  "content_updated_at": "2026-11-16T11:19:34+00:00",
+  "path": "articles/google/2025/e072418b61291715fa73",
+  "classification_input_hash": "6f7929d70e488dac7d1b4f6043821c73ec8089934d04eccedb000ba0a0cb7345"
+}

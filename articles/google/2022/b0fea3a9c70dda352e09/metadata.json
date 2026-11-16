@@ -1,0 +1,47 @@
+{
+  "id": "b0fea3a9c70dda352e09",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/google-meet-auto-frame.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Improve your visibility in Google Meet video calls",
+  "published_at": "2022-10-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7754365744288588213",
+  "aliases": [],
+  "feed_published_at": "2022-10-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/google-meet-auto-frame.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-14",
+  "content_hash": "64dd8e0ace83e586b972cd9c2db20e418f96516451ff7547b6aebff7f8f40b02",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/google-meet-auto-frame.html",
+  "last_checked_at": "2026-11-16T11:10:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Meet can now automatically frame your video before joining a meeting to help ensure equal visibility for all participants."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:51+00:00",
+  "content_updated_at": "2026-11-16T11:10:51+00:00",
+  "path": "articles/google/2022/b0fea3a9c70dda352e09",
+  "classification_input_hash": "785507c4eede6b9acde62aaf386f5118386823786bba8da144b0c4d12d346b59"
+}

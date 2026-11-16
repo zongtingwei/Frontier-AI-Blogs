@@ -1,0 +1,47 @@
+{
+  "id": "40fe52fef073b058a317",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/table-reference-improvements-in-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Table reference improvements in Google Sheets",
+  "published_at": "2024-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6958710364371193607",
+  "aliases": [],
+  "feed_published_at": "2024-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/table-reference-improvements-in-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-19",
+  "content_hash": "a51cc83c28c808496084b9172cc48cc1afc80906aba15970069ffa45c86698b3",
+  "word_count": 283,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/table-reference-improvements-in-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Formula corrections for table references, which show a formula correction with a proper table reference when a formula is written incorrectly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:00+00:00",
+  "content_updated_at": "2026-11-16T11:10:00+00:00",
+  "path": "articles/google/2024/40fe52fef073b058a317",
+  "classification_input_hash": "c044c2bb7ce89568f140b04d7f8fab66f7b388e96c745b0ea4050265eb7224f7"
+}

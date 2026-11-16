@@ -1,0 +1,47 @@
+{
+  "id": "8e7295dc9afb903424fe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/view-speaker-notes-co-presenting-google-slides-in-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "View speaker notes while co-presenting Google Slides in Google Meet",
+  "published_at": "2023-08-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5410029739258381182",
+  "aliases": [],
+  "feed_published_at": "2023-08-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/view-speaker-notes-co-presenting-google-slides-in-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-23",
+  "content_hash": "23b3e7d6ffffcc9e24c20e981cff2abfa535cbeb3f0080e1e55ac46c6782f551",
+  "word_count": 327,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/view-speaker-notes-co-presenting-google-slides-in-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Primary and co-presenters can now read from the same speaker notes while engaging with their audience during a presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/8e7295dc9afb903424fe",
+  "classification_input_hash": "d27ef335c5644cd2153acaee7aa85bdf395cc0185f36fd66c492ea4d2ae42744"
+}

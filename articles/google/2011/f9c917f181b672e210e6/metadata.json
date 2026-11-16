@@ -1,0 +1,47 @@
+{
+  "id": "f9c917f181b672e210e6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/10/scheduled-release-track-features-update_18.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Scheduled Release track features update 10/18/11",
+  "published_at": "2011-10-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3351780115048210601",
+  "aliases": [],
+  "feed_published_at": "2011-10-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/10/scheduled-release-track-features-update_18.html",
+  "language": "en",
+  "page_published_at": "2011-10-18",
+  "content_hash": "9388037ef7d682919c2ebf74ba42096ce5f47e8fec6aed2b204203fb000938bc",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/10/scheduled-release-track-features-update_18.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users will see a promotional message giving them the ability to opt in to Calendar’s new look."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/f9c917f181b672e210e6",
+  "classification_input_hash": "7853508613f79bdf36b13c57abec2569ebdf33878e92acb96d5b97bde49d10ea"
+}

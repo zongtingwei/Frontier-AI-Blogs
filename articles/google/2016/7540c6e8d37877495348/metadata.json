@@ -1,0 +1,43 @@
+{
+  "id": "7540c6e8d37877495348",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-accenture-building-enterprise",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-10-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:31+00:00",
+  "title": "Google and Accenture: building for the enterprise",
+  "published_at": "2016-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-10-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-accenture-building-enterprise",
+  "description": "Accenture and Google announces a new alliance to develop solutions that bring together cloud, mobility and collaboration for enterprises.",
+  "author": {
+    "@type": "Person",
+    "name": "Caliah Manson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0bdb5c0600cebf965c59a77b1265b04d82d4cd6613040d9f17cd41cb5c16d651",
+  "word_count": 188,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-accenture-building-enterprise",
+  "last_checked_at": "2026-11-16T11:21:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:41+00:00",
+  "content_updated_at": "2026-11-16T11:21:41+00:00",
+  "path": "articles/google/2016/7540c6e8d37877495348",
+  "classification_input_hash": "47b78d4d8609dd4ce49f06c2411c8c0d51e7b420e7bff76ab394afd54d056f8a"
+}

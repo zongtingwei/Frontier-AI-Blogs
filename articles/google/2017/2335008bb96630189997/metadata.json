@@ -1,0 +1,47 @@
+{
+  "id": "2335008bb96630189997",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/06/backup-and-sync-from-google-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Backup and Sync from Google available soon",
+  "published_at": "2017-06-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5425554354396690893",
+  "aliases": [],
+  "feed_published_at": "2017-06-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/06/backup-and-sync-from-google-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-06-14",
+  "content_hash": "39597890289646947dffa7e28bb4498f8ca979086073bb42b40a3ee385c3aace",
+  "word_count": 397,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/06/backup-and-sync-from-google-available.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a tool intended to help everyday users back up files and photos from their computers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/2335008bb96630189997",
+  "classification_input_hash": "b1167c3eeba07c4e2710899fd8d2c7560675dd43d2474fd5831d4d1d2f0dc850"
+}

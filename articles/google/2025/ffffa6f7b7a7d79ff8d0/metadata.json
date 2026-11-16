@@ -1,0 +1,79 @@
+{
+  "id": "ffffa6f7b7a7d79ff8d0",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepening-our-partnership-with-the-uk-ai-security-institute",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:18+00:00",
+  "title": "Deepening our partnership with the UK AI Security Institute",
+  "published_at": "2025-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/deepening-our-partnership-with-the-uk-ai-security-institute",
+  "description": "Google DeepMind and the UK AI Security Institute (AISI) strengthen collaboration through a new research partnership, focusing on critical safety research areas like monitoring AI reasoning and evalua…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "William Isaac"
+    },
+    {
+      "@type": "Person",
+      "name": "Owen Larter"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2502.02528",
+    "https://arxiv.org/abs/2507.05246",
+    "https://github.com/google-deepmind",
+    "https://tomekkorbak.com/cot-monitorability-is-a-fragile-opportunity/cot_monitoring.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://tomekkorbak.com/cot-monitorability-is-a-fragile-opportunity/cot_monitoring.pdf",
+      "label": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.05246",
+      "label": "previous Google DeepMind research"
+    },
+    {
+      "url": "https://tomekkorbak.com/cot-monitorability-is-a-fragile-opportunity/cot_monitoring.pdf",
+      "label": "recent collaboration"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.02528",
+      "label": "existing Google DeepMind work"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "442d7f2fa086eadfeb61efc61a92376012384fc6848b839d0cc03da79988ad5a",
+  "word_count": 774,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepening-our-partnership-with-the-uk-ai-security-institute",
+  "last_checked_at": "2026-11-16T11:06:20+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We will work on techniques to monitor an AI system’s “thinking”, also commonly referred to as its chain-of-thought (CoT)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:20+00:00",
+  "content_updated_at": "2026-11-16T11:06:20+00:00",
+  "path": "articles/google/2025/ffffa6f7b7a7d79ff8d0",
+  "classification_input_hash": "7dd2ae0efe21b70e9d261cfcedb1278ec43f4678240355a8ceaef36d729be932"
+}

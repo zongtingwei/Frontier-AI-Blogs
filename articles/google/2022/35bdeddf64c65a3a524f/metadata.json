@@ -1,0 +1,70 @@
+{
+  "id": "35bdeddf64c65a3a524f",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/open-sourcing-mujoco",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:27+00:00",
+  "title": "Open-sourcing MuJoCo",
+  "published_at": "2022-05-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/open-sourcing-mujoco",
+  "description": "In October 2021, we announced that we acquired the MuJoCo physics simulator, and made it freely available for everyone to support research everywhere. We also committed to developing and maintaining …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yuval Tassa"
+    },
+    {
+      "@type": "Person",
+      "name": "Saran Tunyasuvunakool"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/mujoco",
+    "https://github.com/deepmind/mujoco/blob/main/CONTRIBUTING.md",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/mujoco",
+      "label": "on GitHub"
+    },
+    {
+      "url": "https://github.com/deepmind/mujoco",
+      "label": "MuJoCo repository on GitHub"
+    },
+    {
+      "url": "https://github.com/deepmind/mujoco/blob/main/CONTRIBUTING.md",
+      "label": "How to contribute"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5d0d8697b314c60c6a82b9ac90fb7cc5169051b57317d03b8b5329d5c60b0adc",
+  "word_count": 438,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/open-sourcing-mujoco",
+  "last_checked_at": "2026-11-16T11:04:34+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:34+00:00",
+  "content_updated_at": "2026-11-16T11:04:34+00:00",
+  "path": "articles/google/2022/35bdeddf64c65a3a524f",
+  "classification_input_hash": "eb9a273fa24fea0c241449e8f012437bc172ce753e849128cc2faec423dc8d93"
+}

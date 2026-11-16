@@ -1,0 +1,47 @@
+{
+  "id": "446a3243f8fc0a720ebd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/03/non-unique-email-addresses-now-allowed.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Non-unique email addresses now allowed in Gmail contacts",
+  "published_at": "2009-03-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7163211050971220258",
+  "aliases": [],
+  "feed_published_at": "2009-03-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/03/non-unique-email-addresses-now-allowed.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-03-23",
+  "content_hash": "4c7e7a22ce6f9ec0ba6d1efef0123e2a172d0c87430a5dd6934153030795c32f",
+  "word_count": 88,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/03/non-unique-email-addresses-now-allowed.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "associate an email address with more than one contact in Gmail's contact manager"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/446a3243f8fc0a720ebd",
+  "classification_input_hash": "736e80508d80158010bc92e5ffe916f40e4119aad24e3f56076c813dbfb8d8e9"
+}

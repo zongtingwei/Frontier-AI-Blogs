@@ -1,0 +1,47 @@
+{
+  "id": "635258daf2deacb4369e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/google-for-education-transformation-reports-june-2022-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Google for Education transformation reports window open, available worldwide",
+  "published_at": "2022-06-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4270438215367708858",
+  "aliases": [],
+  "feed_published_at": "2022-06-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/google-for-education-transformation-reports-june-2022-update.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-01",
+  "content_hash": "14fc428690da5d946bed678c880653ada5841993f6dc85afe069b99fd5cb61d6",
+  "word_count": 522,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/google-for-education-transformation-reports-june-2022-update.html",
+  "last_checked_at": "2026-11-16T11:11:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The transformation report is a free tool designed to help quantify your organization’s Google for Education implementation across our products and programs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:01+00:00",
+  "content_updated_at": "2026-11-16T11:11:01+00:00",
+  "path": "articles/google/2022/635258daf2deacb4369e",
+  "classification_input_hash": "9d23fcfefa9dcd45b9bc5d4c6178a3fbf31d9952b9aabe230ae5ad7a87b2fe2f"
+}

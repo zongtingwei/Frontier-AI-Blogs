@@ -1,0 +1,47 @@
+{
+  "id": "d82e8159ffe09bce0b68",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/06/improvements-to-themes-in-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Improvements to themes in Google Sites",
+  "published_at": "2010-06-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-499509700616049915",
+  "aliases": [],
+  "feed_published_at": "2010-06-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/06/improvements-to-themes-in-google-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-06-17",
+  "content_hash": "9ba403ccc301dbd4bdc372dca45e04736c5012cdeaee92591d89a2a57f9a1650",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/06/improvements-to-themes-in-google-sites.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You now have the ability to apply a theme from the template gallery to existing sites."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/d82e8159ffe09bce0b68",
+  "classification_input_hash": "6deea178d9611325f009d27f7c750184ace856213b3548125591379fd665dfe7"
+}

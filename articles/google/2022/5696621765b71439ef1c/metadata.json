@@ -1,0 +1,47 @@
+{
+  "id": "5696621765b71439ef1c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/health-literacy-2022",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:59+00:00",
+  "title": "7 ways to help make better sense of your health information",
+  "published_at": "2022-10-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/health-literacy-2022",
+  "description": "As a part of Health Literacy Month in the U.S., Google is sharing 7 ways to find useful information to make more informed health decisions.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Jacqueline Shreibati"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "03ba5764566d47bb73618591cb9f8effc5613f9e267203bcaf32e01a94ad15e1",
+  "word_count": 769,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/health-literacy-2022",
+  "last_checked_at": "2026-11-16T11:06:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "This feature elevates stories from those who are sharing their lived experiences relevant to common health conditions like anxiety, depression and cancer."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:07+00:00",
+  "content_updated_at": "2026-11-16T11:06:07+00:00",
+  "path": "articles/google/2022/5696621765b71439ef1c",
+  "classification_input_hash": "f97920c35274025220733ffa7d67fc0b501d53e714eccc84ae015800c968b2e1"
+}

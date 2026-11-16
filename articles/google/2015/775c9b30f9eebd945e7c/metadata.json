@@ -1,0 +1,43 @@
+{
+  "id": "775c9b30f9eebd945e7c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/protecting-people-across-web-with",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-09-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "title": "Protecting people across the web with Google Safe Browsing",
+  "published_at": "2015-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-09-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/protecting-people-across-web-with",
+  "description": "Online security is on everybody's minds these days, so we want to give you updates about various ways Google keeps you safe online. Today, on the web’s birthday, we’re highlighting recent improvements to Safe Browsing, technology that protects more than 1.1 billion people all over the world. -Ed.As the web continues to evolve, it’s important that user protections develop in lockstep so that people stay safe online. Our Safe Browsing technology may not be quite as old as the web—which celebrates its 26th birthday today—but ever since Safe Browsing launched nearly eight years ago, it’s continually adapted to protect web users, everywhere.",
+  "author": {
+    "@type": "Person",
+    "name": "Panayiotis Mavrommatis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3d9d74bba799d383703b3963b929186b3560db9b79ff44ef915f32643a136aff",
+  "word_count": 557,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/protecting-people-across-web-with",
+  "last_checked_at": "2026-11-16T11:13:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:05+00:00",
+  "content_updated_at": "2026-11-16T11:13:05+00:00",
+  "path": "articles/google/2015/775c9b30f9eebd945e7c",
+  "classification_input_hash": "ab96624892d9b77c13c12041dfebd3756e70fd9a87987cdab33480d97188fff6"
+}

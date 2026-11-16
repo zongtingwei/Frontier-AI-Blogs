@@ -1,0 +1,43 @@
+{
+  "id": "f038b4b29d06ae8090a1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/csquared-gets-new-investors-expand-internet-access-africa",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-05-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:55+00:00",
+  "title": "CSquared gets new investors to expand internet access in Africa",
+  "published_at": "2017-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-05-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/csquared-gets-new-investors-expand-internet-access-africa",
+  "description": "CSquared, which aims to expanding access to the internet in Africa, is becoming a four-way partnership that combines the expertise and experience of four companies.",
+  "author": {
+    "@type": "Person",
+    "name": "Marian Croak"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fc4d16d267edfff3995bf40918cf338f2af26a411a96e978a790367d6cd28791",
+  "word_count": 550,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/csquared-gets-new-investors-expand-internet-access-africa",
+  "last_checked_at": "2026-11-16T11:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:03+00:00",
+  "content_updated_at": "2026-11-16T11:13:03+00:00",
+  "path": "articles/google/2017/f038b4b29d06ae8090a1",
+  "classification_input_hash": "b8974826e750a3208d93cb9e1a35c0293e9d003dee52a4ca282df9fddcaebb43"
+}

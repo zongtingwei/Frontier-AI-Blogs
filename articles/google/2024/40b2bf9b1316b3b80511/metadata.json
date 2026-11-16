@@ -1,0 +1,47 @@
+{
+  "id": "40b2bf9b1316b3b80511",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/whisk",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:28+00:00",
+  "title": "Whisk: Visualize and remix ideas using images and AI",
+  "published_at": "2024-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/whisk",
+  "description": "Whisk is a new Google Labs experiment that lets you prompt using images for a fast and fun creative process.",
+  "author": {
+    "@type": "Person",
+    "name": "Thomas Iljic"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eba75f36a9f9c6e25352978a9be1226664bd94800d3a787297692e645b3bd48a",
+  "word_count": 811,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/whisk",
+  "last_checked_at": "2026-11-16T11:18:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the Gemini model automatically writes a detailed caption of your images. It then feeds those descriptions into Google's latest image generation model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:38+00:00",
+  "content_updated_at": "2026-11-16T11:18:38+00:00",
+  "path": "articles/google/2024/40b2bf9b1316b3b80511",
+  "classification_input_hash": "8aad379fbfc4141315b2610d61b329f1f1c3247187dfd4586ab37db2ff52e80a"
+}

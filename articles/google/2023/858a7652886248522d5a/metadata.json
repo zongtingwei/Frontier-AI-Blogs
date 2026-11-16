@@ -1,0 +1,47 @@
+{
+  "id": "858a7652886248522d5a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/12/custom-notifications-for-google-chat-data-loss-prevention-rules-web-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Custom notifications for Google Chat data loss prevention rules are now generally available",
+  "published_at": "2023-12-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7376067658359161865",
+  "aliases": [],
+  "feed_published_at": "2023-12-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/12/custom-notifications-for-google-chat-data-loss-prevention-rules-web-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-12-07",
+  "content_hash": "fc92dc86535711c0688afa6bb681044ea3d8e047f74b5355246a469e6ee02057",
+  "word_count": 303,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/12/custom-notifications-for-google-chat-data-loss-prevention-rules-web-mobile.html",
+  "last_checked_at": "2026-11-16T11:10:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Custom notifications give admins the opportunity to provide their users with more context about why they were blocked from sending a specific message"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:24+00:00",
+  "content_updated_at": "2026-11-16T11:10:24+00:00",
+  "path": "articles/google/2023/858a7652886248522d5a",
+  "classification_input_hash": "a4bf685614f546b94e0ba775cbe9f5391e84fed1a6196498c22033f07a2b7463"
+}

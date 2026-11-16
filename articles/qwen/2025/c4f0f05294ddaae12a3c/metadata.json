@@ -1,0 +1,62 @@
+{
+  "id": "c4f0f05294ddaae12a3c",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-vl-32b",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-vl-32b",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-vl-32b"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Qwen2.5-VL-32B: Smarter and Lighter",
+  "published_at": "2025-03-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-24",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-vl-32b",
+  "description": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD\nIntroduction At the end of January this year, we launched the Qwen2.5-VL series of models, which received widespread attention and positive feedback from the community. Building on the Qwen2.5-VL series, we continued to optimize the model using reinforcement learning and open-sourced the new VL model with the beloved 32B parameter scale under the Apache 2.0 license — Qwen2.5-VL-32B-Instruct. Compared to the previously released Qwen2.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2.5-VL",
+    "https://huggingface.co/collections/Qwen/qwen25-vl-6795ffac22b334a837c0f9a5"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-VL",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen25-vl-6795ffac22b334a837c0f9a5",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "9263dbb459525e2ed91b03f9137fbf1a604d05e98704c3eab30140c4b3d61d00",
+  "word_count": 623,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-vl-32b",
+  "last_checked_at": "2026-11-16T11:13:45+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-dd65\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Enhanced accuracy and detailed analysis in tasks such as image parsing, content recognition, and visual logic deduction."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:45+00:00",
+  "content_updated_at": "2026-11-16T11:13:45+00:00",
+  "path": "articles/qwen/2025/c4f0f05294ddaae12a3c",
+  "classification_input_hash": "946ea759e228eef197f8155f75f530d04ca1fb3800996655a6b57a44257f8932"
+}

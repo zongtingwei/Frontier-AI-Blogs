@@ -1,0 +1,47 @@
+{
+  "id": "b3e849def9ee0ca061b3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/09/present-like-pro-new-in-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Present like a pro: new updates in Slides designed to make you look good",
+  "published_at": "2017-09-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-35299734162976324",
+  "aliases": [],
+  "feed_published_at": "2017-09-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/09/present-like-pro-new-in-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-09-27",
+  "content_hash": "f84e7867e62c13a0b5c333dafdad1fdbd48334bbf2b511546104ddaae182dadf",
+  "word_count": 1038,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/09/present-like-pro-new-in-slides.html",
+  "last_checked_at": "2026-11-16T11:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help you and your team win that pitch, nail that client presentation and get buy-in for new ideas"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:52+00:00",
+  "content_updated_at": "2026-11-16T11:12:52+00:00",
+  "path": "articles/google/2017/b3e849def9ee0ca061b3",
+  "classification_input_hash": "3933a4d764b0f141a50b61d0b20051a7b19491927dffcc9cf61ad7371a7c0dd2"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dd0721b312e7f533d99a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/expert-intelligence-leading-sources",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:25+00:00",
+  "title": "Expert Intelligence: a new way for you to engage with trusted content",
+  "published_at": "2026-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/expert-intelligence-leading-sources",
+  "description": "Expert Intelligence lets you add ebooks like those you’ve purchased from Google Play Books directly to a Gemini Notebook.",
+  "author": {
+    "@type": "Person",
+    "name": "Steven Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2d700f0ca63ff627192e2c70101f8e42693fa83909b7720f27b6908e841a59c2",
+  "word_count": 644,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/expert-intelligence-leading-sources",
+  "last_checked_at": "2026-11-16T11:02:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can also use Gemini Notebook to help you understand books in new ways, for example, by generating Infographics, Audio Overviews, Quizzes, or more from the book."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:32+00:00",
+  "content_updated_at": "2026-11-16T11:02:32+00:00",
+  "path": "articles/google/2026/dd0721b312e7f533d99a",
+  "classification_input_hash": "03a23a8868d70df77b7d31ab45a29d85654cef3fc2ce392c35d975c535e3729f"
+}

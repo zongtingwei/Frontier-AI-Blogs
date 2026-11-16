@@ -1,0 +1,49 @@
+{
+  "id": "c97428216d7a0f1362b8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:13+00:00",
+  "title": "The Gemini app is now on Mac",
+  "published_at": "2026-04-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os",
+  "description": "Google is bringing the Gemini app to macOS as a native desktop experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Friedman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a7bbca555b5c0193a4e68cfd6e046fbf944fedd2e8cfc604f309f51969c211ad",
+  "word_count": 342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-mac-os",
+  "last_checked_at": "2026-11-16T11:05:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With our new native desktop experience, you can share anything on your screen with Gemini to get help with exactly what you’re looking at, including local files.",
+    "productivity": "Whether you’re drafting a market report and need to verify a date or building a budget in a spreadsheet and need the right formula, you can get an answer and get right back to work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:20+00:00",
+  "content_updated_at": "2026-11-16T11:05:20+00:00",
+  "path": "articles/google/2026/c97428216d7a0f1362b8",
+  "classification_input_hash": "f54d5432cfd7d1bc4d5f17937ebd71b465a450d22140c5cdf71e33f324f2d078"
+}

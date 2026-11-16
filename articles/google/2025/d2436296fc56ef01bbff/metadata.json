@@ -1,0 +1,43 @@
+{
+  "id": "d2436296fc56ef01bbff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/reflection-point-ai-sculpture",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-06-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:29+00:00",
+  "title": "Artists used Google’s generative AI products to inspire an interactive sculpture.",
+  "published_at": "2025-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-06-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/reflection-point-ai-sculpture",
+  "description": "Since May 2024, Google Labs has partnered with Brooklyn-based design duo Wade and Leta to explore generative AI in spatial design. This collaboration has resulted in \"Re…",
+  "author": {
+    "@type": "Person",
+    "name": "Jamie Barrar"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e8b34ad06f3fa89cb9dc0190055c2b4b8f9be9ef557346a675ad9b0fac664c21",
+  "word_count": 154,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/reflection-point-ai-sculpture",
+  "last_checked_at": "2026-11-16T11:19:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:38+00:00",
+  "content_updated_at": "2026-11-16T11:19:38+00:00",
+  "path": "articles/google/2025/d2436296fc56ef01bbff",
+  "classification_input_hash": "22f6895922274337136097244876ecc0b45f74eacdf52c1479dc3c693eb716bd"
+}

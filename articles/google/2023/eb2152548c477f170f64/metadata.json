@@ -1,0 +1,49 @@
+{
+  "id": "eb2152548c477f170f64",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/consumer-health-updates-thecheckup",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-03-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "title": "New ways we’re helping people live healthier lives",
+  "published_at": "2023-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-03-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/consumer-health-updates-thecheckup",
+  "description": "Google Health helping make people healthier, unveils new features across Search, YouTube and Fitbit as part of its annual Check Up event.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cc372fcbbcb848888234ada69378780523706646414b0940b2fe8834abff0b4b",
+  "word_count": 791,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/consumer-health-updates-thecheckup",
+  "last_checked_at": "2026-11-16T11:10:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "to provide best practices for video production and content strategy that will help augment the quality and delivery of impactful learning experiences for health professionals.",
+    "life-sciences": "This will increase the number of crisis helplines that appear at the top of search results in additional languages and countries for searches related to suicide, domestic violence and other personal crisis topics."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:44+00:00",
+  "content_updated_at": "2026-11-16T11:10:44+00:00",
+  "path": "articles/google/2023/eb2152548c477f170f64",
+  "classification_input_hash": "47303798d7c6ddc3401458d0e6d79af8a3765b99f8571e38ae6d7497257e05d4"
+}

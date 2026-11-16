@@ -6,6 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:25+00:00",
   "url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/audio",
     "https://seed.bytedance.com/en/research"
   ],
@@ -40,5 +42,10 @@
   "content_updated_at": "2026-11-16T07:13:39+00:00",
   "path": "articles/bytedance/2026/224e4317fdc621e9f6a5",
   "classification_input_hash": "ab487e1c9eff2e489fdee6b9680b316ea98b2e2c8450036a2d9dd4db802b17f8",
-  "feed_published_at": "2026-08-05"
+  "feed_published_at": "2026-08-05",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seedrealtime-音视频全双工大模型发布-走向全模态自然交互"
+  ],
+  "source_identity": "seed:1785893583524",
+  "source_language": "en"
 }

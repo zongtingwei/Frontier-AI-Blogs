@@ -1,0 +1,49 @@
+{
+  "id": "d8a754730d5a69af7b98",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/01/increased-control-over-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Increased control over Google Drive file sharing",
+  "published_at": "2016-01-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3178067118799521294",
+  "aliases": [],
+  "feed_published_at": "2016-01-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/01/increased-control-over-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-01-25",
+  "content_hash": "2ca1539776cc3aec1b82b4950b0b24d07cb78db0c17c80d286ed0d153f4e7ff6",
+  "word_count": 605,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/01/increased-control-over-google-drive.html",
+  "last_checked_at": "2026-11-16T11:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When you share Google Drive files using Google Apps, we try our best to ensure that your recipients can actually",
+    "productivity": "When you share Google Drive files using Google Apps, we try our best to ensure that your recipients can actually"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:21+00:00",
+  "content_updated_at": "2026-11-16T11:13:21+00:00",
+  "path": "articles/google/2016/d8a754730d5a69af7b98",
+  "classification_input_hash": "3198dce6f5e5b8b16e41e6971c51601a3433a1909ea30e1c086a3d99a97034f8"
+}

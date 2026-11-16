@@ -1,0 +1,92 @@
+{
+  "id": "4d3b447ced2f6b8590d8",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/dm-control-software-and-tasks-for-continuous-control",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:29+00:00",
+  "title": "dm_control: Software and Tasks for Continuous Control",
+  "published_at": "2020-06-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/dm-control-software-and-tasks-for-continuous-control",
+  "description": "The dm_control software package is a collection of Python libraries and task suites for reinforcement learning agents in an articulated-body simulation. A MuJoCo wrapper provides convenient bindings …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yuval Tassa"
+    },
+    {
+      "@type": "Person",
+      "name": "Saran Tunyasuvunakool"
+    },
+    {
+      "@type": "Person",
+      "name": "Alistair Muldal"
+    },
+    {
+      "@type": "Person",
+      "name": "Yotam Doron"
+    },
+    {
+      "@type": "Person",
+      "name": "Siqi Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Steven Bohez"
+    },
+    {
+      "@type": "Person",
+      "name": "Josh Merel"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Erez"
+    },
+    {
+      "@type": "Person",
+      "name": "Timothy Lillicrap"
+    },
+    {
+      "@type": "Person",
+      "name": "Nicolas Heess"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "311c55321c82a647fa7da0f01d6522cc04e02d424e5ae02d78ab0c6e8aa91119",
+  "word_count": 462,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/dm-control-software-and-tasks-for-continuous-control",
+  "last_checked_at": "2026-11-16T11:03:36+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "For example, using just 4 function calls, we can instantiate a humanoid walker, a WallsCorridor arena and combine them in a RunThroughCorridor task."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:36+00:00",
+  "content_updated_at": "2026-11-16T11:03:36+00:00",
+  "path": "articles/google/2020/4d3b447ced2f6b8590d8",
+  "classification_input_hash": "0780d1060053cf54a7c7142b821b2e86248cf1d9316e0a6ee6a725163df67800"
+}

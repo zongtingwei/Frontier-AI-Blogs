@@ -1,0 +1,47 @@
+{
+  "id": "75bf028a6c77b4b413ae",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/easily-chat-with-meeting-participants.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Easily chat with meeting participants from a Google Calendar event ",
+  "published_at": "2021-09-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2726792635208118405",
+  "aliases": [],
+  "feed_published_at": "2021-09-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/easily-chat-with-meeting-participants.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-22",
+  "content_hash": "302d822985437e47a1e4b4374115a81dfeef48595aefff3df5a08fe8d41e209b",
+  "word_count": 346,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/easily-chat-with-meeting-participants.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re adding an option that makes it easy to chat with meeting attendees directly from Google Calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/75bf028a6c77b4b413ae",
+  "classification_input_hash": "22dba7a81991e490ea9a530d1fbb24dbbc1033366e28e2738426d9ae8bd66a6f"
+}

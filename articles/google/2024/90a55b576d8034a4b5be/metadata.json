@@ -1,0 +1,47 @@
+{
+  "id": "90a55b576d8034a4b5be",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/google-meet-host-controls-for-add-ons.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "New host controls for add-ons in Google Meet",
+  "published_at": "2024-08-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2360009228937230504",
+  "aliases": [],
+  "feed_published_at": "2024-08-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/google-meet-host-controls-for-add-ons.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-23",
+  "content_hash": "b71cd06988fcba223597733aed4a668a450dc7002a22491813cb643071c03cc8",
+  "word_count": 274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/google-meet-host-controls-for-add-ons.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When the setting is turned **OFF**, only the hosts can start an add-ons and ask meeting participants to join the add-on activity."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/90a55b576d8034a4b5be",
+  "classification_input_hash": "1cf67a1a07665533b60ddbbaf9c48204140d16a7700c5951ea491d9c5cfdda36"
+}

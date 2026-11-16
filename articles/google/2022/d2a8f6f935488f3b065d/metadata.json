@@ -1,0 +1,47 @@
+{
+  "id": "d2a8f6f935488f3b065d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/07/edit-notifications-for-document-content-changes.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Stay on top of changes to document content with edit notifications",
+  "published_at": "2022-07-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1763022930454797193",
+  "aliases": [],
+  "feed_published_at": "2022-07-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/07/edit-notifications-for-document-content-changes.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-07-19",
+  "content_hash": "349777e5bf5c1fe76b3bcc2517114e10b7b660d78ab2e886a6a4d6c84c64a5d6",
+  "word_count": 322,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/07/edit-notifications-for-document-content-changes.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By giving you the option to specify which comments and changes to be notified about, you can more easily stay on top of what needs your attention most and keep track of collaboration."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/d2a8f6f935488f3b065d",
+  "classification_input_hash": "9eff81d0fc35f030c97f6244820b61d24cc01e127cb91bd68cdf3677a4babbb8"
+}

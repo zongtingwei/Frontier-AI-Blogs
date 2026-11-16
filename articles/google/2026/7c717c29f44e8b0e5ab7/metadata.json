@@ -1,0 +1,47 @@
+{
+  "id": "7c717c29f44e8b0e5ab7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Seamlessly import your team and data from Microsoft to Google Workspace during setup",
+  "published_at": "2026-09-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5415842348726392285",
+  "aliases": [],
+  "feed_published_at": "2026-09-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-11",
+  "content_hash": "1956d35f39726247b84e028df81e694de76202074cb140481386a187d97b9b67",
+  "word_count": 359,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/seamlessly-import-your-team-and-data-from-Microsoft-to-Google-Workspace-during-setup.html",
+  "last_checked_at": "2026-11-16T11:02:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new feature allows these businesses and educational institutions to copy their existing Microsoft users, along with their emails, OneDrive files, calendar events, contacts and tasks, into Google Workspace."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:44+00:00",
+  "content_updated_at": "2026-11-16T11:02:44+00:00",
+  "path": "articles/google/2026/7c717c29f44e8b0e5ab7",
+  "classification_input_hash": "ae7ae2698c8d13f4356b7c6f2e5e14a955e2aa8c93d8250fa817731672e8cb14"
+}

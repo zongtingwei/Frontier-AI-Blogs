@@ -1,0 +1,49 @@
+{
+  "id": "3c37532039cf5c1d42bd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4-builders",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:54+00:00",
+  "title": "See what 3 builders are making with Gemma 4",
+  "published_at": "2026-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4-builders",
+  "description": "Here’s how three creators are building with Gemma 4, our latest and most advanced family of generative AI open models.",
+  "author": {
+    "@type": "Person",
+    "name": "Amy Eisinger"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cc404aafba4fe16560bae078ac77ada82495a8529967514ec16d24e82382e07c",
+  "word_count": 600,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4-builders",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To overcome mobile hardware constraints, HubX deployed the 4-bit quantized version of the model released by Google.",
+    "productivity": "This version handles tasks like grammar explanations and progress monitoring across multiple languages."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2026/3c37532039cf5c1d42bd",
+  "classification_input_hash": "4e2a9d23c23ccd04466f3fbc0647fbdb4a723d9b5650cb3c44aa84e9eeba50a6"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5ed47882711baf4deed4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/honoring-js-bach-our-first-ai-powered-doodle",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:21+00:00",
+  "title": "Honoring J.S. Bach with our first AI-powered Doodle",
+  "published_at": "2019-03-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/honoring-js-bach-our-first-ai-powered-doodle",
+  "description": "Today's Doodle, the first we've created using AI, honors German composer Johann Sebastian Bach. Give it a try to create your own tune.",
+  "author": {
+    "@type": "Person",
+    "name": "Lauren Hannah-Murphy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a00252ea5f0743b1104ab82333d78fe6d5b53f699af62e8de88863894186a256",
+  "word_count": 524,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/honoring-js-bach-our-first-ai-powered-doodle",
+  "last_checked_at": "2026-11-16T11:08:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To do this, we trained Coconet on 306 of Bach’s chorale harmonizations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:28+00:00",
+  "content_updated_at": "2026-11-16T11:08:28+00:00",
+  "path": "articles/google/2019/5ed47882711baf4deed4",
+  "classification_input_hash": "d7741898f093921d52776506513ef948516bd9ba7ef1c4192fe1e76542d8032a"
+}

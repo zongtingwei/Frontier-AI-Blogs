@@ -1,0 +1,47 @@
+{
+  "id": "b8fb888db0b7a3ac34ee",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/locate-source-file-for-embedded-drive-audio-and-video-files-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Easily locate the source file for embedded Drive video and audio files in Google Slides ",
+  "published_at": "2021-02-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-366575013481216531",
+  "aliases": [],
+  "feed_published_at": "2021-02-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/locate-source-file-for-embedded-drive-audio-and-video-files-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-25",
+  "content_hash": "811687a7738bdb6c3871eb3b53588afb392b742ee5f60629e890888a4113a0a5",
+  "word_count": 272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/locate-source-file-for-embedded-drive-audio-and-video-files-slides.html",
+  "last_checked_at": "2026-11-16T11:11:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It’s now easier to find the original source file for Google Drive-stored video or audio files embedded in a Google Slides presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:31+00:00",
+  "content_updated_at": "2026-11-16T11:11:31+00:00",
+  "path": "articles/google/2021/b8fb888db0b7a3ac34ee",
+  "classification_input_hash": "f07a368cefca458c38090b51cbffd051fd1f4bc3ef995a77c5ef168819822da7"
+}

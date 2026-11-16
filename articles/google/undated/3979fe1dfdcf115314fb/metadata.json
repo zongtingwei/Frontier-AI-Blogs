@@ -1,0 +1,51 @@
+{
+  "id": "3979fe1dfdcf115314fb",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Imagen 4 Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Imagen-4-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 20 May 2025",
+  "date_source": null,
+  "path": "articles/google/undated/3979fe1dfdcf115314fb",
+  "content_hash": "95a92c2fda23a7fb2f5ed0fdd867625ea71cec356e26e6d20fdc05edfc45e9d9",
+  "file_hash": "23632fbcba0a1bb785eff161571238310410485255b435f9849326cc7b29360e",
+  "file_path": "files/23632fbcba0a1bb785eff161571238310410485255b435f9849326cc7b29360e.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "23632fbcba0a1bb785eff161571238310410485255b435f9849326cc7b29360e",
+      "content_hash": "95a92c2fda23a7fb2f5ed0fdd867625ea71cec356e26e6d20fdc05edfc45e9d9",
+      "path": "files/23632fbcba0a1bb785eff161571238310410485255b435f9849326cc7b29360e.pdf",
+      "archived_at": "2026-11-16T15:20:44+00:00"
+    }
+  ],
+  "word_count": 1142,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:44+00:00",
+  "last_checked_at": "2026-11-16T15:20:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:44+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:44+00:00"
+}

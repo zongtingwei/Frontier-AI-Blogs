@@ -1,0 +1,47 @@
+{
+  "id": "a1ccfc5d54385dea5b81",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/01/token-placeholders-managed-ios-applications-mobile-device-management.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Use tokens as placeholders for user specific information when configuring managed iOS applications",
+  "published_at": "2025-01-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7411633875507174223",
+  "aliases": [],
+  "feed_published_at": "2025-01-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/01/token-placeholders-managed-ios-applications-mobile-device-management.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-16",
+  "content_hash": "9986de1d2583706035daf36c7297513fb450bdd5ee46261c5611df992058f4a2",
+  "word_count": 198,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/01/token-placeholders-managed-ios-applications-mobile-device-management.html",
+  "last_checked_at": "2026-11-16T11:09:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Previously, configuration data was static, but this update gives admins the flexibility to configure devices dynamically according to various users and devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:56+00:00",
+  "content_updated_at": "2026-11-16T11:09:56+00:00",
+  "path": "articles/google/2025/a1ccfc5d54385dea5b81",
+  "classification_input_hash": "d5bd1a88fd9818b464fba8a9818528bdc0bff5e5153d590e99c567ed23bfdbca"
+}

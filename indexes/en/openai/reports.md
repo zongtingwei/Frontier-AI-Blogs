@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**211 reports** · PDFs, original text and bilingual summaries
+**212 reports** · PDFs, original text and bilingual summaries
 
 [Official system cards](https://deploymentsafety.openai.com/)
 
@@ -128,7 +128,7 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 16 reports</summary>
+<summary><strong>2026</strong> · 17 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -148,6 +148,7 @@
 | 2026-04-30 | [HealthBench Professional: Evaluating Medical Language Models on Real Clinician Conversations](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf?raw=1) |
 | 2026-04-23 | [GeneBench: A Benchmark for Multi-Stage Genomics Inference Agents](../../../articles/openai/2026/76f06c4ec53655180f9d/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/openai/2026/76f06c4ec53655180f9d/files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf?raw=1) |
 | 2026-03-16 | [AI Agents' Vulnerability to Indirect Prompt Injection: A Large-Scale Public Competition](../../../articles/openai/2026/0294688d48baf8e6ff81/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/0294688d48baf8e6ff81/files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf?raw=1) |
+| 2026-03-05 | [Reasoning Models Struggle to Control their Chains of Thought](../../../articles/openai/2026/950c18796bb736c13418/README.en.md) | Other | [PDF](../../../articles/openai/2026/950c18796bb736c13418/files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf?raw=1) |
 
 </details>
 

@@ -1,0 +1,50 @@
+{
+  "id": "adecd04e1dbd79eca4d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/anthology-insights-more-inclusive-internet",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:09+00:00",
+  "title": "An anthology of insights, for a more inclusive internet",
+  "published_at": "2022-03-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/anthology-insights-more-inclusive-internet",
+  "description": "We’re releasing a print and digital volume that brings together our insights from seven years of building a more inclusive internet",
+  "author": {
+    "@type": "Person",
+    "name": "Peeyush Ranjan"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/toward_gender_equity_online.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/toward_gender_equity_online.pdf",
+      "label": "research has found"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a17ccd88451bb01223dcbad1c2e6525794a206c05ab6a7a6b0d35ab7f70fd559",
+  "word_count": 812,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/anthology-insights-more-inclusive-internet",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2022/adecd04e1dbd79eca4d0",
+  "classification_input_hash": "e6bfae73c2a75085c87a15bfa68fc0cbaab54cb8dc1d4e612bee386175449901"
+}

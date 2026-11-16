@@ -1,0 +1,43 @@
+{
+  "id": "4bbda0ce74fa502d3f00",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:19+00:00",
+  "title": "Advancing research and partnering with universities in Singapore",
+  "published_at": "2026-11-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery",
+  "description": "Google is investing in new research grants and capacity-building initiatives to advance AI for science and support the next generation of scientific leaders in Singapore.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4f0fd7c99c33ee42bf681b523635919d13096b633e482048430bde0cb1247088",
+  "word_count": 548,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/partnering-singapore-advance-scientific-discovery",
+  "last_checked_at": "2026-11-16T11:02:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:26+00:00",
+  "content_updated_at": "2026-11-16T11:02:26+00:00",
+  "path": "articles/google/2026/4bbda0ce74fa502d3f00",
+  "classification_input_hash": "477c5ebc61f140f81057672e4eac044228da7b0364c2f5878eb2b8915678cd33"
+}

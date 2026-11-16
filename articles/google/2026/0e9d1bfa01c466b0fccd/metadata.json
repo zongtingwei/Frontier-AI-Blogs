@@ -1,0 +1,47 @@
+{
+  "id": "0e9d1bfa01c466b0fccd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/gemini-launches-new-personalisation-features-in-the-uk",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:36+00:00",
+  "title": "Gemini launches new personalisation features in the UK",
+  "published_at": "2026-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-29",
+  "canonical_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/gemini-launches-new-personalisation-features-in-the-uk",
+  "description": "Our vision for Gemini is to build an assistant that truly understands you—one that evolves with your needs rather than providing one-size-fits-all responses. Today, we’re introducing new features designed to make Gemini feel tailored to you, not just a generic tool that works the same for everyone.Use your past chats to get more personalized responsesToday, we’re bringing our “Memories” setting to the UK, allowing Gemini to learn from your past conversations over time. When this setting is on, Gemini remembers key details and preferences you've shared, leading to more natural and relevant conversations, as if you're collaborating with a partner who's already up to speed.Here's how this personal context can bring a conversation to life:You've previously discussed the evolution of characters’ powers in your favorite comic book. Now, if you ask Gemini to “brainstorm a birthday party theme that's unique to me,” it might suggest a celebration based on your favorite character, complete with themed food and a custom photo booth with props.You've previously asked Gemini for summaries of some of the latest non-fiction recommended from BookTok. When you ask Gemini to recommend a book you’d like, Gemini may suggest books with similar themes to those you’ve discussed before and even provide popular quotes for your social posts.You've previously used Gemini to brainstorm ideas for a YouTube channel focused on Japanese culture. When you ask for “new content ideas based on my interests,” Gemini may suggest a video theme like \"My First Time Trying...\" where you film yourself trying a new Japanese food, a traditional craft (like origami or a tea ceremony) or even a new game from Japan.We’re rolling out this feature starting today, with availability for all users in the coming weeks. This setting is on by default to help Gemini give you more relevant responses, but you remain in control and can turn this setting on or off at any time. To adjust your settings, simply head to your Settings in the Gemini app and select “Personal context,” then ”Memory”. As before, you can manage and delete your conversations in Gemini Apps Activity.Bring your AI memories and chat history to GeminiWe believe that the most helpful AI assistant is one that’s personal to you, and understands your preferences and past conversations. But if you’re curious to try a different option, starting over with an assistant that doesn’t know you can feel daunting.That’s why we’re introducing new, easy-to-use switching tools for all consumer accounts — allowing you to easily bring your memories, context and chat history from other AI apps directly into Gemini[3bb352].Teach Gemini what mattersStarting today, our new memory import feature can easily bring an understanding of your key preferences, relationships, and personal context directly into Gemini. Once you import these memories, Gemini will understand the same key facts you’ve shared with other apps, like your interests, your sibling’s name, or where you grew up. Instead of starting over from scratch, you can quickly get Gemini up to speed on what matters most to you.To bring your memory from other AI apps to Gemini, just head to your Settings and select the new import option. You’ll get a suggested prompt to copy and paste into your current AI app. Once your other app generates a summary of your preferences, simply copy that response and paste it back into Gemini. Gemini will instantly analyze the information and securely save those details to your Gemini context, ready to be used in your next chat.",
+  "author": {
+    "@type": "Person",
+    "name": "Maryam Sanglaji"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8ae11a8cab9b7673f2263c09021f38dbb04a742d92711dcd2ff70fd64ca3913d",
+  "word_count": 838,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/gemini-launches-new-personalisation-features-in-the-uk",
+  "last_checked_at": "2026-11-16T11:34:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini remembers key details and preferences you've shared, leading to more natural and relevant conversations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:46+00:00",
+  "content_updated_at": "2026-11-16T11:34:46+00:00",
+  "path": "articles/google/2026/0e9d1bfa01c466b0fccd",
+  "classification_input_hash": "353280d6f728e100eb447c4ff88cb00863722366d298111098eaccf9b6c404df"
+}

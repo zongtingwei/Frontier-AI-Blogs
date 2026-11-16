@@ -8,7 +8,8 @@
   "title": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation",
   "published_at": "2026-09-20",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-09-20",
   "date_source": "official_feed",
@@ -42,5 +43,8 @@
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-11-16T07:13:33+00:00",
   "path": "articles/qwen/2026/58292849ad5172bdb3e1",
-  "classification_input_hash": "b70b5496e18c3fdee375f136eb8f8592ac5898bf0accf4db06f63ea97b33b01c"
+  "classification_input_hash": "b70b5496e18c3fdee375f136eb8f8592ac5898bf0accf4db06f63ea97b33b01c",
+  "aliases": [],
+  "source_identity": "qwen:qwen-image-2.1",
+  "source_language": "en-US"
 }

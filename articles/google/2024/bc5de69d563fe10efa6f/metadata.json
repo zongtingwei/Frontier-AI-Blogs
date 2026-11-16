@@ -1,0 +1,84 @@
+{
+  "id": "bc5de69d563fe10efa6f",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/advances-in-robot-dexterity",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:59+00:00",
+  "title": "Our latest advances in robot dexterity",
+  "published_at": "2024-09-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/advances-in-robot-dexterity",
+  "description": "Two new AI systems, ALOHA Unleashed and DemoStart, help robots learn to perform complex tasks that require dexterous movement",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Robotics team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+    "https://arxiv.org/abs/2409.06613",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+      "label": "ALOHA Unleashed"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.06613",
+      "label": "DemoStart"
+    },
+    {
+      "url": "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+      "label": "our new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.06613",
+      "label": "new paper"
+    },
+    {
+      "url": "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+      "label": "Read our ALOHA Unleashed paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.06613",
+      "label": "Read our DemoStart paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "959d716b99fc05ecc567d7623dd7fbd72839a947011f932693863e5b64569c27",
+  "word_count": 993,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/advances-in-robot-dexterity",
+  "last_checked_at": "2026-11-16T11:04:06+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:06+00:00",
+  "content_updated_at": "2026-11-16T11:04:06+00:00",
+  "path": "articles/google/2024/bc5de69d563fe10efa6f",
+  "classification_input_hash": "c8b0b0d4c63f204c0936671721bf07aec9113f7b58e9ffc0014f8e0629ab6386"
+}

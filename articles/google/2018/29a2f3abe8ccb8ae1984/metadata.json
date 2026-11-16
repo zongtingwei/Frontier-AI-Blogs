@@ -1,0 +1,47 @@
+{
+  "id": "29a2f3abe8ccb8ae1984",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/11/timeline-to-move-users-to-new-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Timeline to move users to new Google Contacts and shut down old Contacts",
+  "published_at": "2018-11-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8404145618864795812",
+  "aliases": [],
+  "feed_published_at": "2018-11-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/11/timeline-to-move-users-to-new-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-11-01",
+  "content_hash": "cb3c869a2e82da7cbbbf9d6cc851f550e8f8a7d31c650d254e60531803f3751d",
+  "word_count": 507,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/11/timeline-to-move-users-to-new-google.html",
+  "last_checked_at": "2026-11-16T11:12:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "new Contacts will replace the older version, and it will be the only Google Contacts version after February 12, 2019."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:29+00:00",
+  "content_updated_at": "2026-11-16T11:12:29+00:00",
+  "path": "articles/google/2018/29a2f3abe8ccb8ae1984",
+  "classification_input_hash": "60aaeb0f7215e758a38efc81e0973f2f035a4abe1470bdc38f27d7d12f2e9d65"
+}

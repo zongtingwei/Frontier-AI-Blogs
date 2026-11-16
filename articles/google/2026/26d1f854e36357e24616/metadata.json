@@ -1,0 +1,68 @@
+{
+  "id": "26d1f854e36357e24616",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:34+00:00",
+  "title": "Making global public health more proactive with Google Earth AI",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai",
+  "description": "Google is helping health leaders overcome reporting lags, forecast disease outbreaks, and deliver care to vulnerable communities.",
+  "author": {
+    "@type": "Person",
+    "name": "Shravya Shetty"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2608.26088",
+    "https://arxiv.org/abs/2610.05699",
+    "https://arxiv.org/pdf/2411.07207"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2610.05699",
+      "label": "new research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.26088",
+      "label": "co-authored"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.07207",
+      "label": "PDFM"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e14e1a3457f4bd4fe4a3a9030c50140397953861f7eb6a2697a3b4e35cd44160",
+  "word_count": 823,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai",
+  "last_checked_at": "2026-11-16T11:02:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "PDFM combines aggregated search trends and mobility and environmental patterns into a dynamic, high-resolution picture of a community.",
+    "productivity": "In minutes, the team pinpointed 48 exposed settlements and located more than 45,500 at-risk people — a process that normally would have taken weeks.",
+    "life-sciences": "In the DRC cholera evaluations with WHO AFRO, combining epidemiological records with PDFM improved the predictability of identifying outbreak-prone health zones up to eight weeks in advance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:41+00:00",
+  "content_updated_at": "2026-11-16T11:02:41+00:00",
+  "path": "articles/google/2026/26d1f854e36357e24616",
+  "classification_input_hash": "9348b3166dc4240f93e46d89c1528a238bf3ec68fdf84401da032c7c6ed2c7fb"
+}

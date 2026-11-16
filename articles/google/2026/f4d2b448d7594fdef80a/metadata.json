@@ -1,0 +1,47 @@
+{
+  "id": "f4d2b448d7594fdef80a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-home-buying-renting-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:13+00:00",
+  "title": "6 ways Gemini can help you find your next home",
+  "published_at": "2026-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-16",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-home-buying-renting-tips",
+  "description": "Moving soon? See how Gemini can help you analyze neighborhoods, summarize inspection reports, visualize renovations and streamline your home search.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Darling"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fb9e84e7632e2d2ea722cefc594833e783aaff7f54601f94c2089b71c26cd569",
+  "word_count": 543,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-home-buying-renting-tips",
+  "last_checked_at": "2026-11-16T11:05:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini can even generate custom Google Sheets templates to help you track closing costs and appraisal fees."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:20+00:00",
+  "content_updated_at": "2026-11-16T11:05:20+00:00",
+  "path": "articles/google/2026/f4d2b448d7594fdef80a",
+  "classification_input_hash": "bc038c10331acac41fd23108ec53e6140d63927803bf2d08838ed8cf6c07f5d3"
+}

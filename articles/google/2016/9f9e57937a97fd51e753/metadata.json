@@ -1,0 +1,47 @@
+{
+  "id": "9f9e57937a97fd51e753",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/10/admins-can-take-action-on-password-protected-office-files.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Administrators can now take action on password-protected office files in Gmail",
+  "published_at": "2016-10-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-124465312310891444",
+  "aliases": [],
+  "feed_published_at": "2016-10-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/10/admins-can-take-action-on-password-protected-office-files.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-10-20",
+  "content_hash": "09d7942cf90917034125ae45f30c698d66d4d0137a3ac90831078bb46f9eeac1",
+  "word_count": 243,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/10/admins-can-take-action-on-password-protected-office-files.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a new attachment compliance filter for Gmail is being released that will allow you to specify rules for how to handle password protected office files"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/9f9e57937a97fd51e753",
+  "classification_input_hash": "4bd0b396d8956bdfcf8789a0b5f72c503b4a8db0881a6c7b2f6359d3c6c4cf79"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "9bdae62de25662f4bfac",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-january-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:33+00:00",
+  "title": "Find out what’s new in the Gemini app in January's Gemini Drop.",
+  "published_at": "2026-01-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-january-2026",
+  "description": "Gemini Drops is our regular monthly update on how to get the most out of the Gemini app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e48727b0fc5c8145c61657ae57a903a2e28b9019880e7bb07d4cd87fc7244846",
+  "word_count": 207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-january-2026",
+  "last_checked_at": "2026-11-16T11:06:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Practice with full-length tests, get feedback on your performance, and get tips to help you focus your studying."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:37+00:00",
+  "content_updated_at": "2026-11-16T11:06:37+00:00",
+  "path": "articles/google/2026/9bdae62de25662f4bfac",
+  "classification_input_hash": "1f89f1b01ad4b46266f26025628486bae20dafa51366dc0c72c72d7d734ab1ba"
+}

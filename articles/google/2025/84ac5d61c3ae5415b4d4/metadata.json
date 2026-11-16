@@ -1,0 +1,49 @@
+{
+  "id": "84ac5d61c3ae5415b4d4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/11/gemini-data-classification-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Leverage the power of Gemini models to apply data classification labels in Google Drive - beta applications now open",
+  "published_at": "2025-11-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-641740429365983655",
+  "aliases": [],
+  "feed_published_at": "2025-11-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/11/gemini-data-classification-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-11",
+  "content_hash": "6b11221765508e3c29fd55fcd08a2b34cc76739f62cacdb9f348c9cc38c34433",
+  "word_count": 438,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/11/gemini-data-classification-google-drive.html",
+  "last_checked_at": "2026-11-16T11:09:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini models interpret prompts, evaluate files, and apply appropriate data classification labels based on the provided instructions.",
+    "productivity": "They select the label, provide instructions via a prompt, and scope the audience whose files are being evaluated."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:25+00:00",
+  "content_updated_at": "2026-11-16T11:09:25+00:00",
+  "path": "articles/google/2025/84ac5d61c3ae5415b4d4",
+  "classification_input_hash": "b66a9d34f3a8ca27f8fe4cc6522f8cc6d58c0867fc6a6712e34adf0d79b2ded0"
+}

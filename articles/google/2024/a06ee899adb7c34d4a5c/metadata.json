@@ -1,0 +1,47 @@
+{
+  "id": "a06ee899adb7c34d4a5c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/combine-data-loss-prevention-rules-with-context-aware-access-conditions-for-more-file-protections.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Prevent downloading, printing, or copying files by combining Data Loss Prevention rules with Context-Aware Access conditions",
+  "published_at": "2024-07-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3367456508986410019",
+  "aliases": [],
+  "feed_published_at": "2024-07-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/combine-data-loss-prevention-rules-with-context-aware-access-conditions-for-more-file-protections.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-31",
+  "content_hash": "00c46189b7be77cf4c3947185efd8f4c24e6b86df5d17ac06c85fcceb0d2e1ee",
+  "word_count": 257,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/combine-data-loss-prevention-rules-with-context-aware-access-conditions-for-more-file-protections.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows admins to disable actions that can lead to accidental or deliberate data exfiltration, such as downloading, copying, and printing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/a06ee899adb7c34d4a5c",
+  "classification_input_hash": "ed09c5d87acb63c000a0be631b4eb38c8f5520f0ef4f9269cbffe16d0ec1fb1d"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "d6b7c076e07ea548e05e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/files-by-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-11-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:28+00:00",
+  "title": "Files by Google: the file management app for every Android user",
+  "published_at": "2018-11-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-11-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/files-by-google",
+  "description": "Files Go is now Files by Google—the same file and storage management functions you love, with a brand new look.",
+  "author": {
+    "@type": "Person",
+    "name": "Koji Pereira"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0c69b88cf9f3e074388759e51b60727df3d544425af0e18799fbab23b24c3609",
+  "word_count": 282,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/files-by-google",
+  "last_checked_at": "2026-11-16T11:12:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:35+00:00",
+  "content_updated_at": "2026-11-16T11:12:35+00:00",
+  "path": "articles/google/2018/d6b7c076e07ea548e05e",
+  "classification_input_hash": "a806d4a0072fd39441fcade4bc0a11a10b79ab2295a4459086b62ccd4b2e04a7"
+}

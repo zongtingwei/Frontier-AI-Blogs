@@ -1,0 +1,73 @@
+{
+  "id": "6413f84cb113a3fc1404",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/tackling-multiple-tasks-with-a-single-visual-language-model",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:19+00:00",
+  "title": "Tackling multiple tasks with a single visual language model",
+  "published_at": "2022-04-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/tackling-multiple-tasks-with-a-single-visual-language-model",
+  "description": "We introduce Flamingo, a single visual language model (VLM) that sets a new state of the art in few-shot learning on a wide range of open-ended multimodal tasks.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jean-Baptiste Alayrac"
+    },
+    {
+      "@type": "Person",
+      "name": "Jeff Donahue"
+    },
+    {
+      "@type": "Person",
+      "name": "Pauline Luc"
+    },
+    {
+      "@type": "Person",
+      "name": "Antoine Miech"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/tackling-multiple-tasks-with-a-single-visual-language-model/flamingo.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "20c7d798c244b96a992b7174d9292bc6e62ed5cb1f664a7816ad7857c7d0b80f",
+  "word_count": 886,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/tackling-multiple-tasks-with-a-single-visual-language-model",
+  "last_checked_at": "2026-11-16T11:04:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we introduce Flamingo, a single visual language model (VLM) that sets a new state of the art in few-shot learning on a wide range of open-ended multimodal tasks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:26+00:00",
+  "content_updated_at": "2026-11-16T11:04:26+00:00",
+  "path": "articles/google/2022/6413f84cb113a3fc1404",
+  "classification_input_hash": "a83822a1a6d9ee3a476b98ad791ee41d58f3254a4c385e8a67a38fcd5004d449"
+}

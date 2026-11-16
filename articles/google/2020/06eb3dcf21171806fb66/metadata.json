@@ -1,0 +1,47 @@
+{
+  "id": "06eb3dcf21171806fb66",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/03/lsa-account-recovery-settings-changes.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Important changes to less secure apps and account recovery management in the Admin console",
+  "published_at": "2020-03-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4677332067738960806",
+  "aliases": [],
+  "feed_published_at": "2020-03-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/03/lsa-account-recovery-settings-changes.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-03-11",
+  "content_hash": "86cbefb4e8f7ababd0c5df97ac4114613a9d83bb694f73a72d0186e9987be870",
+  "word_count": 421,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/03/lsa-account-recovery-settings-changes.html",
+  "last_checked_at": "2026-11-16T11:11:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The interface updates will make security settings more findable and scannable, reducing the number of clicks it takes to manage these settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:58+00:00",
+  "content_updated_at": "2026-11-16T11:11:58+00:00",
+  "path": "articles/google/2020/06eb3dcf21171806fb66",
+  "classification_input_hash": "52c14c896b87f119d6e7c3d0ee80722f69ce3b3e61a9687cbfcedb2ae4157bf4"
+}

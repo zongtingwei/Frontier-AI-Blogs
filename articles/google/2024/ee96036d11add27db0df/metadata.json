@@ -1,0 +1,64 @@
+{
+  "id": "ee96036d11add27db0df",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/new-generative-ai-tools-open-the-doors-of-music-creation",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:50+00:00",
+  "title": "New generative AI tools open the doors of music creation",
+  "published_at": "2024-10-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/new-generative-ai-tools-open-the-doors-of-music-creation",
+  "description": "Our latest AI music technologies are now available in MusicFX DJ, Music AI Sandbox and YouTube Shorts",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "GenMedia Music team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "95160ff0603be392e0a100e5db404a1d212a095caeeb1004d1ae329db3110130",
+  "word_count": 1648,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/new-generative-ai-tools-open-the-doors-of-music-creation",
+  "last_checked_at": "2026-11-16T11:03:57+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "First, we adapted an offline generative music model to perform real-time streaming.",
+    "productivity": "Soon, trusted testers will be able to sketch a song and use a multi-track view to help organize and refine compositions with precise controls."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:57+00:00",
+  "content_updated_at": "2026-11-16T11:03:57+00:00",
+  "path": "articles/google/2024/ee96036d11add27db0df",
+  "classification_input_hash": "4d130af3d272a813b6838aaee56f79ae515c2db49c265189f5c9111bd03d66a1"
+}

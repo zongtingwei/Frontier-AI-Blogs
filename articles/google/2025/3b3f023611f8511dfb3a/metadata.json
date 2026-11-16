@@ -1,0 +1,47 @@
+{
+  "id": "3b3f023611f8511dfb3a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/search/live-audio-gemini-model-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:01+00:00",
+  "title": "You can now have more fluid and expressive conversations when you go Live with Search.",
+  "published_at": "2025-12-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/live-audio-gemini-model-update",
+  "description": "When you go Live with Search, you can have a back-and-forth voice conversation in AI Mode to get real-time help and quickly find relevant sites across the web. And now, …",
+  "author": {
+    "@type": "Person",
+    "name": "Liza Ma"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d95e63a402b2ecf0fda0eaa4fb1aac13033f78fe92db59bd780b564a67cbc320",
+  "word_count": 207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/search/live-audio-gemini-model-update",
+  "last_checked_at": "2026-11-16T11:35:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "thanks to our latest Gemini model for native audio, the responses on Search Live will be more fluid and expressive than ever before"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:11+00:00",
+  "content_updated_at": "2026-11-16T11:35:11+00:00",
+  "path": "articles/google/2025/3b3f023611f8511dfb3a",
+  "classification_input_hash": "effe60b28c5c408322de047a1028e621bf123391a3c06c1cd455a9e03f88c6fd"
+}

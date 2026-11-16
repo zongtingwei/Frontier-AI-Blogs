@@ -1,0 +1,50 @@
+{
+  "id": "5702300db97485b20b6f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/02/trusted-types-in-google-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Adding Trusted Types to Google Workspace",
+  "published_at": "2023-02-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4113968376029058325",
+  "aliases": [],
+  "feed_published_at": "2023-02-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/02/trusted-types-in-google-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/google/safevalues"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/safevalues",
+      "label": "using a library"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2023-02-23",
+  "content_hash": "5fc4f0d35f25c6e059ddf4cc131b2fe7e395839f911529c3ba3a0086ce98f5a6",
+  "word_count": 431,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/02/trusted-types-in-google-workspace.html",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/5702300db97485b20b6f",
+  "classification_input_hash": "b19d7b6431573d53fc550486fe1837719df029fbe077177a928625fd7c64fb6f"
+}

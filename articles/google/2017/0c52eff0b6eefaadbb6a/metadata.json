@@ -1,0 +1,50 @@
+{
+  "id": "0c52eff0b6eefaadbb6a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/addressing-uk-ncscs-cloud-security-principles",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:01+00:00",
+  "title": "Addressing the UK NCSC’s Cloud Security Principles",
+  "published_at": "2017-09-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/addressing-uk-ncscs-cloud-security-principles",
+  "description": "As your organization adopts more cloud services, it's essential to get a clear picture of how sensitive data will be protected. Many authorities, from government regulators, to industry standards bodies and consortia, have provided guidance on how to evaluate cloud security. Notably, the UK National Cyber Security Centre offers a framework built around 14 Cloud Security Principles, and we recently updated our response detailing how we address these principles for both Google Cloud Platform (GCP) and G Suite. Google Cloud customers in the UK public sector can use the response to assess the suitability of these Google Cloud products to host their data with sensitivity levels up to “OFFICIAL,” including “OFFICIAL SENSITIVE.”The UK National Cyber Security Centre was set up to improve the underlying security of the UK internet and to protect critical services from cyber attacks. Its 14 Cloud Security Principles are expansive and thorough, and include such important considerations as data in-transit protection, supply chain security, identity and authentication and secure use of the service.The 14 NCSC Cloud Security Principles allow service providers like Google Cloud to highlight the security benefits of our products and services in an easily consumable format. Our response provides details about how GCP and G Suite satisfy the recommendations built into each of the principles, and describes the specific best practices, services and certifications that help us address the goals of each recommendation.The NCSC also provides detailed ChromeOS deployment guidance to help organizations follow its 12 End User Device Security Principles. With an end-to-end solution encompassing GCP, applications and connected devices, Google Cloud provides the appropriate tools and functionality to allow you to adhere to the NCSC’s stringent security guidelines in letter and spirit.Our response comes on the heels of GCP opening a new region in London, which allows GCP customers in the UK to improve the latency of their applications.We look forward to working with all manner of UK customers, regulated and otherwise, as we build out a more secure, intelligent, collaborative and open cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Fitton"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/blogs/uk-cloud-security-principles-and-google-cloud-oct-2017.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/blogs/uk-cloud-security-principles-and-google-cloud-oct-2017.pdf",
+      "label": "our response"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "81b4936aca62c4c01d584a81b1dd62996bd1cec76c9f2c07cf04ffbcb7c6214f",
+  "word_count": 499,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/addressing-uk-ncscs-cloud-security-principles",
+  "last_checked_at": "2026-11-16T11:21:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:12+00:00",
+  "content_updated_at": "2026-11-16T11:21:12+00:00",
+  "path": "articles/google/2017/0c52eff0b6eefaadbb6a",
+  "classification_input_hash": "8f33fcac950380b0f3844e1d08067a8ceb5ddb0ebd3e38df97f690ac5f9490ed"
+}

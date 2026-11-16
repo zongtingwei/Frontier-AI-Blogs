@@ -1,0 +1,47 @@
+{
+  "id": "ac5150832690be9c3023",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-tools-gcp-help-developers-be-more-efficient",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:56+00:00",
+  "title": "Building tools with GCP to help developers be more  efficient",
+  "published_at": "2017-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-12-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-tools-gcp-help-developers-be-more-efficient",
+  "description": "Editor’s note: Today’s post comes from Tomoaki Kobayakawa and Yoshiyuki Mineo of Rocro Inc., a subsidiary of Sony Network Communications. They take us through how they used Google Cloud Platform to create three SaaS products to help developers both inside and outside of Sony.SaaS services are becoming more critical for developers working large-scale software developments. At Sony we know this all too well. So back in spring 2015, we set off to create three CI SaaS products that could dramatically reduce the amount of time it took to review source code, generate and manage API documents, and perform load testing. After enthusiastic results internally, we decided this year to establish a new company, Rocro Inc, and release those three products—Inspecode, Docstand and Loadroid—to the public.",
+  "author": {
+    "@type": "Person",
+    "name": "Yoshiyuki Mineo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d741d001016e4aa14e0fd2e81d33c1ff95d7627cf3d847ec5f9d3164824dd82f",
+  "word_count": 621,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-tools-gcp-help-developers-be-more-efficient",
+  "last_checked_at": "2026-11-16T11:21:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "dramatically reduce the amount of time it took to review source code, generate and manage API documents, and perform load testing"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:07+00:00",
+  "content_updated_at": "2026-11-16T11:21:07+00:00",
+  "path": "articles/google/2017/ac5150832690be9c3023",
+  "classification_input_hash": "ee217597ee0325af92c7c35b04a16a40c941fb777bd8c558d317150daf9c5462"
+}

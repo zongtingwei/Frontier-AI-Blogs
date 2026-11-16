@@ -1,0 +1,47 @@
+{
+  "id": "8c8a4a0d70d3c121620c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/12/additional-google-integration-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Additional Google+ integration with Gmail",
+  "published_at": "2011-12-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2951001382398591022",
+  "aliases": [],
+  "feed_published_at": "2011-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/12/additional-google-integration-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-12-09",
+  "content_hash": "d3572bff4ee9d331386767946d3eb22a67e9c9e901be4fcdfaa08a4b511033da",
+  "word_count": 270,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/12/additional-google-integration-with.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Filtering mail by circles: Your circles will be displayed as labels in the navigation pane."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/8c8a4a0d70d3c121620c",
+  "classification_input_hash": "f1ec249a16e9100ddccc5772cf8faf62766b46b77f8080f8a7cdfd850ead0e4b"
+}

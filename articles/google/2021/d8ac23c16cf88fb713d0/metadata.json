@@ -1,0 +1,47 @@
+{
+  "id": "d8ac23c16cf88fb713d0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/approved-for-you-section-google-workspace-marketplace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Find admin approved applications in the  “Approved for you” section in the Google Workspace Marketplace",
+  "published_at": "2021-06-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4915856217466640562",
+  "aliases": [],
+  "feed_published_at": "2021-06-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/approved-for-you-section-google-workspace-marketplace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-08",
+  "content_hash": "2d4990cd8b3176cbb84b1880c1025f7ced41bd07324d7ecee6d1982a16c9f8a3",
+  "word_count": 217,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/approved-for-you-section-google-workspace-marketplace.html",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can quickly find and install pre-approved apps for Gmail, Drive, Editors, Calendar, and more"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/d8ac23c16cf88fb713d0",
+  "classification_input_hash": "71e0a69e786c808cc25e3e2b6e450da32e9bfac8b052df7f94ae105c296b28a9"
+}

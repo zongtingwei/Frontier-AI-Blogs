@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Get actionable insights with Gemini in Google Forms",
   "published_at": "2026-11-05",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:50+00:00",
   "content_updated_at": "2026-11-16T08:38:50+00:00",
   "path": "articles/google/2026/9e323c37109d16218f2c",
-  "classification_input_hash": "2d52bab6dcdca6f125fffc9b3ac30eb87184ec8f132d581fddf3bdcbf1257f74"
+  "classification_input_hash": "2d52bab6dcdca6f125fffc9b3ac30eb87184ec8f132d581fddf3bdcbf1257f74",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4134091257092678721",
+  "source_language": "en"
 }

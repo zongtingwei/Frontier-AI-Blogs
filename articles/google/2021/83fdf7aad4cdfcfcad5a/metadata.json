@@ -1,0 +1,50 @@
+{
+  "id": "83fdf7aad4cdfcfcad5a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/voice-users-playbook",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:52+00:00",
+  "title": "How to help people navigate the internet, voice-first",
+  "published_at": "2021-06-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/voice-users-playbook",
+  "description": "A new Google playbook shows how people are using their voice to navigate the internet—and how technology companies can better support them",
+  "author": {
+    "@type": "Person",
+    "name": "Asif Baki"
+  },
+  "resources": [
+    "http://nextbillionusers.google/tools/voice-playbook.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://nextbillionusers.google/tools/voice-playbook.pdf",
+      "label": "Voice Playbook"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0deb520c44c20a705dba8ecd205211594e6fbe1904e1a46bab873f8329202358",
+  "word_count": 774,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/voice-users-playbook",
+  "last_checked_at": "2026-11-16T11:05:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:59+00:00",
+  "content_updated_at": "2026-11-16T11:05:59+00:00",
+  "path": "articles/google/2021/83fdf7aad4cdfcfcad5a",
+  "classification_input_hash": "ca8861ad92d4ad51705809a849d4b4a7457ab7b3687d8cb428898f55631b3511"
+}

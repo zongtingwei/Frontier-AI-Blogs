@@ -1,0 +1,43 @@
+{
+  "id": "45e7040ae2808a9f16e5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/passkeys-default-google-accounts",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:02+00:00",
+  "title": "Passwordless by default: Make the switch to passkeys",
+  "published_at": "2023-10-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/passkeys-default-google-accounts",
+  "description": "Google is making it even easier to get started with passkeys by offering the ability to set them up for all users — by default.",
+  "author": {
+    "@type": "Person",
+    "name": "Sriram Karra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4a1bd1d8c193e1c8776828e05eddff4b6c39e3bd4419e85f7bc82ba86efa67ba",
+  "word_count": 585,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/passkeys-default-google-accounts",
+  "last_checked_at": "2026-11-16T11:06:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:09+00:00",
+  "content_updated_at": "2026-11-16T11:06:09+00:00",
+  "path": "articles/google/2023/45e7040ae2808a9f16e5",
+  "classification_input_hash": "e1a596417a6f878b67dfef8740c1aeb5de81787a000972952bf76152c0aef32b"
+}

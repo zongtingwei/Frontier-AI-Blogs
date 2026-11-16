@@ -1,0 +1,47 @@
+{
+  "id": "c252a4ee6f0b1a5505a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/03/organizational-unit-level-app-access-controls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Select App Access Controls can now be applied at the organizational unit",
+  "published_at": "2024-03-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4207166575540287125",
+  "aliases": [],
+  "feed_published_at": "2024-03-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/03/organizational-unit-level-app-access-controls.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-03-13",
+  "content_hash": "1a5a4fa0aabedcdd01f4321917a4f960f09d94ae4b0f021c1ad76c4bfa2e3e28",
+  "word_count": 273,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/03/organizational-unit-level-app-access-controls.html",
+  "last_checked_at": "2026-11-16T11:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "App access controls give customers and partners the ability to control access to third-party apps and how those apps access Google Workspace data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:21+00:00",
+  "content_updated_at": "2026-11-16T11:10:21+00:00",
+  "path": "articles/google/2024/c252a4ee6f0b1a5505a6",
+  "classification_input_hash": "350c279fa67f167ec5cec4d0e0410411f7a537a10e40d16781567c688c7eaaf7"
+}

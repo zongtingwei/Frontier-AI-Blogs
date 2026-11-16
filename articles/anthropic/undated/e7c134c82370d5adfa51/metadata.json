@@ -5,12 +5,13 @@
   "kind": "model_report",
   "report_kind": "technical_report",
   "format": "pdf",
-  "title": "Formalizing Fermat's Last Theorem in Lean: A timeline and selected excerpts from Claude's reasoning",
+  "title": "Formalizing Fermat's Last Theorem in Lean",
   "description": null,
   "url": "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
-  "final_url": "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
+  "final_url": "https://assets.claude.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
   "aliases": [
+    "https://assets.claude.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf",
     "https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf"
   ],
   "published_at": null,
@@ -38,22 +39,20 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:46+00:00",
-  "last_checked_at": "2026-11-13T15:06:36+00:00",
+  "last_checked_at": "2026-11-16T15:19:53+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/formalizing-fermats-last-theorem"
   ],
   "content_updated_at": "2026-11-13T14:59:46+00:00",
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:59:46+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "A team of Claude agents working in parallel wrote the statements, checked one another’s\nstatements, and proved them.",
-    "productivity": "The morning after the final\ncard closed, the team recompiled all 29,511 cards from source outside the platform, and the next\nday built the whole tree as a single Lean project."
+    "llm": "A team of Claude agents working in parallel wrote the statements, checked one another's statements, and proved them."
   },
-  "classification_input_hash": "6f34bddb4644a7c50bbeac0ceb84d967a9120203fcc69df3ac0247481da4db0c"
+  "classification_input_hash": "80e7b0154e207bec786eb08d14ab792843eb982c741a7d57db41485f8847141b"
 }

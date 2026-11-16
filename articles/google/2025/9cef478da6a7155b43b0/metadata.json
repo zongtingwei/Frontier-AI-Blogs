@@ -1,0 +1,65 @@
+{
+  "id": "9cef478da6a7155b43b0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-audio-model-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:14+00:00",
+  "title": "Improved Gemini audio models for powerful voice interactions",
+  "published_at": "2025-12-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-audio-model-updates",
+  "description": "An upgraded Gemini 2.5 Native Audio model across Google products and live speech translation in the Google Translate app.",
+  "author": {
+    "@type": "Person",
+    "name": "Bibo Xu"
+  },
+  "resources": [
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_TTS.ipynb",
+    "https://github.com/zai-org/ComplexFuncBench?tab=readme-ov-file#citatio"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/zai-org/ComplexFuncBench?tab=readme-ov-file#citatio",
+      "label": "ComplexFuncBench Audio"
+    },
+    {
+      "url": "https://github.com/zai-org/ComplexFuncBench?tab=readme-ov-file#citatio",
+      "label": "ComplexFuncBench"
+    },
+    {
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Get_started_TTS.ipynb",
+      "label": "Gemini API Cookbook"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "851a9df6cf7642f4f86fdd8d8cff85fed968c1e43cd05f31e6bd483292d796de",
+  "word_count": 939,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-audio-model-updates",
+  "last_checked_at": "2026-11-16T11:09:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With a 90% adherence rate to developer instructions (up from 84%), it delivers more reliable outputs.",
+    "productivity": "This powerful combination has enabled us to generate over 14,000 loans for our broker partners."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:21+00:00",
+  "content_updated_at": "2026-11-16T11:09:21+00:00",
+  "path": "articles/google/2025/9cef478da6a7155b43b0",
+  "classification_input_hash": "352ae9bcbe4e964a69714633f24032518e694c805effe206452c3d108a8dac6d"
+}

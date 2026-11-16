@@ -1,0 +1,49 @@
+{
+  "id": "8d17fb788aad79b37af7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:52+00:00",
+  "title": "Nano Banana 2: Combining Pro capabilities with lightning-fast speed",
+  "published_at": "2026-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2",
+  "description": "Our latest image generation model offers advanced world knowledge, production-ready specs, subject consistency and more, all at Flash speed.",
+  "author": {
+    "@type": "Person",
+    "name": "Naina Raisinghani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "473675f3d5f075eb3d7c5224d08308d0a5b64fb6c67e5da8fd22e7d544aef2b7",
+  "word_count": 1134,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2",
+  "last_checked_at": "2026-11-16T11:05:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The model pulls from Gemini’s real-world knowledge base, and is powered by real-time information and images from web search to more accurately render specific subjects.",
+    "productivity": "Maintain character resemblance of up to five characters and the fidelity of up to 14 objects in a single workflow, allowing you to storyboard and build narratives without altering the appearance of your inputs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:59+00:00",
+  "content_updated_at": "2026-11-16T11:05:59+00:00",
+  "path": "articles/google/2026/8d17fb788aad79b37af7",
+  "classification_input_hash": "1971453a4fe1cc6693cd13442a576f4b6b816763706a1a3b16f9fdd3f1f2ba80"
+}

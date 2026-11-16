@@ -1,0 +1,47 @@
+{
+  "id": "52bd95ffaac62409485a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/08/get-on-same-page-new-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Get on the same page: new Google Docs features help power team collaboration",
+  "published_at": "2017-08-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-50440540438743788",
+  "aliases": [],
+  "feed_published_at": "2017-08-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/08/get-on-same-page-new-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-08-16",
+  "content_hash": "0b1f8e0c8d59a29b5f13d4335908dbb4ac0421670067d1c6d1f1ea8f3d25422d",
+  "word_count": 1152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/08/get-on-same-page-new-google-docs.html",
+  "last_checked_at": "2026-11-16T11:12:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These new updates in Docs let you more easily track your team’s changes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:53+00:00",
+  "content_updated_at": "2026-11-16T11:12:53+00:00",
+  "path": "articles/google/2017/52bd95ffaac62409485a",
+  "classification_input_hash": "8bffdb758e8db8f61329af28cd4d92296082f7e39c54c8de2a6be21d1bdcd59d"
+}

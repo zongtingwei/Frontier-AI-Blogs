@@ -1,0 +1,43 @@
+{
+  "id": "7e87b71016d666b8a959",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/todayiam-sharing-stories-amazing-women-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:00+00:00",
+  "title": "#TodayIAm sharing stories of amazing women at Google Cloud",
+  "published_at": "2017-04-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/todayiam-sharing-stories-amazing-women-google-cloud",
+  "description": "Last month we asked women across our team to share what they’re working on, and I was inspired by the range of cool projects, from building submarine cable systems to helping developers create immersive games with real location data from Google Maps. While scrolling through Twitter in the evenings, the #TodayIAm pics always made me smile. They reminded me of how many different ways women are contributing to building great customer experiences with Google Cloud technology.We asked five of these awesome women to share a bit more about advice they had received along the way, and advice they want to give. Here's what they had to say.Today, Lisa Bickford is...",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4995d231efb0b663886a9c955def16cc2c916d2c3c6262a09ebe972825980f8a",
+  "word_count": 1132,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/todayiam-sharing-stories-amazing-women-google-cloud",
+  "last_checked_at": "2026-11-16T11:19:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:11+00:00",
+  "content_updated_at": "2026-11-16T11:19:11+00:00",
+  "path": "articles/google/2017/7e87b71016d666b8a959",
+  "classification_input_hash": "e95a60f1d2a83f7e67bd2dd0bb72c27139cc213b592e16a94bb272a5c04c8dc8"
+}

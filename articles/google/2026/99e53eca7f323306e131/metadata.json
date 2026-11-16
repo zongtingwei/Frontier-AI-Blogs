@@ -1,0 +1,58 @@
+{
+  "id": "99e53eca7f323306e131",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Introducing data import for Microsoft OneDrive: An easier, faster, and higher-fidelity migration to Google Workspace",
+  "published_at": "2026-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3170921142903420995",
+  "aliases": [],
+  "feed_published_at": "2026-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/google/migration-planner"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/migration-planner",
+      "label": "migration planning utility"
+    },
+    {
+      "url": "https://github.com/google/migration-planner",
+      "label": "migration planner tool"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2026-08-25",
+  "content_hash": "4ee67574182f51669d8e458ddf70b70cf9f21bb1221e6d8ce02a9b9baab8a678",
+  "word_count": 374,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-OneDrive-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html",
+  "last_checked_at": "2026-11-16T11:02:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update allows IT teams to execute large migrations efficiently, as you can import multiple concurrent batches at a time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:50+00:00",
+  "content_updated_at": "2026-11-16T11:02:50+00:00",
+  "path": "articles/google/2026/99e53eca7f323306e131",
+  "classification_input_hash": "9925d2d209afb8e2f654a2c7c34f0d7cdbd4a0d1473da73d8b7eb305e8b14798"
+}

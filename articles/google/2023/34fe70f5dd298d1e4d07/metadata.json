@@ -1,0 +1,47 @@
+{
+  "id": "34fe70f5dd298d1e4d07",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2023_01_8-googleworkspace-tips-for-a-productive-year",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:50+00:00",
+  "title": "8 個 Google Workspace 使用秘訣，助你在新的一年提升工作效率",
+  "published_at": "2023-01-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2023_01_8-googleworkspace-tips-for-a-productive-year",
+  "description": "Google Workspace 提供多項功能，如日曆、Gmail、Google Meet 等，透過善用這些工具，並搭配本文提供的8個秘訣，能有效提升工作效率，讓你在新的一年更得心應手。",
+  "author": {
+    "@type": "Person",
+    "name": "謝有威"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "d6f70a27fe9eba10eb6c7bec05235fa89f8ef250fc4062197a6958a4edaaa012",
+  "word_count": 453,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2023_01_8-googleworkspace-tips-for-a-productive-year",
+  "last_checked_at": "2026-11-16T11:20:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "透過 Google 日曆的「顏色標籤」功能，可以更瞭解自己的時間運用情況"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:01+00:00",
+  "content_updated_at": "2026-11-16T11:20:01+00:00",
+  "path": "articles/google/2023/34fe70f5dd298d1e4d07",
+  "classification_input_hash": "e68fc92d1ac40f3b3c7b427088903e80bc3fb5c5b941ecbff02700d6ae83953f"
+}

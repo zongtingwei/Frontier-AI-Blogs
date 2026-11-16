@@ -1,0 +1,47 @@
+{
+  "id": "b3ce3e60575b8f11184c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/03/set-up-dropdown-chips-more-easily-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Set up dropdown chips more easily in Google Sheets",
+  "published_at": "2024-03-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6766909482277869055",
+  "aliases": [],
+  "feed_published_at": "2024-03-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/03/set-up-dropdown-chips-more-easily-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-03-05",
+  "content_hash": "002279b007af8d94b7f8f8886c35a9c81dbd834760964042d5562caf82002853",
+  "word_count": 199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/03/set-up-dropdown-chips-more-easily-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can insert preset dropdown chips that are configured for common use cases like priority or review statuses."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:21+00:00",
+  "content_updated_at": "2026-11-16T11:10:21+00:00",
+  "path": "articles/google/2024/b3ce3e60575b8f11184c",
+  "classification_input_hash": "1ff4db1c7d894c585ee77d461671e900043c2f271bfee6afd9d6819c1522373b"
+}

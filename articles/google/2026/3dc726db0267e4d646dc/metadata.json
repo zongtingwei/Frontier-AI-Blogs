@@ -1,0 +1,44 @@
+{
+  "id": "3dc726db0267e4d646dc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:31+00:00",
+  "title": "We’re introducing SynthID Bio, bringing our watermarking technology to synthetic biology.",
+  "published_at": "2026-09-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio",
+  "description": "Google DeepMind introduces SynthID Bio to watermark AI-designed proteins while maintaining biological function. Read the full research report here.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "707143d37b7346de0d057f86d48f9e2c4efdf8ac698c6c1382d49b44899cac74",
+  "word_count": 402,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio",
+  "last_checked_at": "2026-11-16T11:17:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "watermarks AI-designed proteins while preserving their biological function"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:42+00:00",
+  "content_updated_at": "2026-11-16T11:17:42+00:00",
+  "path": "articles/google/2026/3dc726db0267e4d646dc",
+  "classification_input_hash": "dd7cba8d22bcab7df85e89c441ff331fc2eb411524e5d92b49007c7048b71788"
+}

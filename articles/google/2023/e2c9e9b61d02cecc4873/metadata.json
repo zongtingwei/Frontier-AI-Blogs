@@ -1,0 +1,47 @@
+{
+  "id": "e2c9e9b61d02cecc4873",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/winding-down-google-sync-and-less-secure-apps-support.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Beginning September 30, 2024: third-party apps that use only a password to access Google Accounts and Google Sync will no longer be supported",
+  "published_at": "2023-09-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6603290418507123221",
+  "aliases": [],
+  "feed_published_at": "2023-09-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/winding-down-google-sync-and-less-secure-apps-support.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-29",
+  "content_hash": "e17a5084d19c15278a4974aaf2078a99e2d21dfd679c5f36e688407b116d86b8",
+  "word_count": 1009,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/winding-down-google-sync-and-less-secure-apps-support.html",
+  "last_checked_at": "2026-11-16T11:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "update your app to use OAuth 2.0 as a connection method"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:30+00:00",
+  "content_updated_at": "2026-11-16T11:10:30+00:00",
+  "path": "articles/google/2023/e2c9e9b61d02cecc4873",
+  "classification_input_hash": "5aaa09e5a53b0e5576084b6c8a75f6af602ffb11184122368b427f41574e0c7d"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b71e477c89346351bfbb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/08/download-embedded-emails-in-message-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Download embedded emails in a message in Gmail",
+  "published_at": "2015-08-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3039600614247478350",
+  "aliases": [],
+  "feed_published_at": "2015-08-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/08/download-embedded-emails-in-message-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-08-31",
+  "content_hash": "6dfa99631a9c691b015b45f58b0e9b2004a1b309fc98b025141f0f111d9698e6",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/08/download-embedded-emails-in-message-in.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "these messages can now be viewed both as an inline expansion and as a full downloadable attachment"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/b71e477c89346351bfbb",
+  "classification_input_hash": "1e3740bf21ca4dd5fe2e16aa396b3cf213823a97b91b41808c6eb4cc66595ebc"
+}

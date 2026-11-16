@@ -1,0 +1,93 @@
+{
+  "id": "f5d2df7eb42db375e059",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/towards-understanding-glasses-with-graph-neural-networks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:38+00:00",
+  "title": "Towards understanding glasses with graph neural networks",
+  "published_at": "2020-04-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/towards-understanding-glasses-with-graph-neural-networks",
+  "description": "Under a microscope, a pane of window glass doesn’t look like a collection of orderly molecules, as a crystal would, but rather a jumble with no discernable structure. Glass is made by starting with a…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Victor Bapst"
+    },
+    {
+      "@type": "Person",
+      "name": "Thomas Keck"
+    },
+    {
+      "@type": "Person",
+      "name": "Agnieszka Grabska-Barwinska"
+    },
+    {
+      "@type": "Person",
+      "name": "Craig Donner"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1709.04875",
+    "https://arxiv.org/abs/1803.06969",
+    "https://arxiv.org/abs/1806.01261",
+    "https://arxiv.org/pdf/1303.3542.pdf",
+    "https://github.com/deepmind/deepmind-research/tree/master/glassy_dynamics",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1303.3542.pdf",
+      "label": "ubiquitous phenomenon"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.06969",
+      "label": "under-parameterized neural networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.01261",
+      "label": "Graph Neural Networks"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/glassy_dynamics",
+      "label": "open-sourcing our models and trained networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.04875",
+      "label": "traffic"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/glassy_dynamics",
+      "label": "open-sourced model on Github"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "425434cb0b35085501600be5116d0db4791d9aad5833a546397558cd5b5b6903",
+  "word_count": 2522,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/towards-understanding-glasses-with-graph-neural-networks",
+  "last_checked_at": "2026-11-16T11:04:45+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:45+00:00",
+  "content_updated_at": "2026-11-16T11:04:45+00:00",
+  "path": "articles/google/2020/f5d2df7eb42db375e059",
+  "classification_input_hash": "f43a820876b6909e22ebfa038075ca06fe2527957d6cc35b25ef12eacc450e70"
+}

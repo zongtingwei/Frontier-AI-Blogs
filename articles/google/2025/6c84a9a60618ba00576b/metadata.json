@@ -1,0 +1,56 @@
+{
+  "id": "6c84a9a60618ba00576b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/engineering-more-resilient-crops-for-a-warming-climate",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:25+00:00",
+  "title": "Engineering more resilient crops for a warming climate",
+  "published_at": "2025-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/engineering-more-resilient-crops-for-a-warming-climate",
+  "description": "Scientists are using AlphaFold to strengthen a vital photosynthesis enzyme (GLYK), paving the way for more resilient, heat-tolerant crops that can adapt to a warming climate and help secure food prod…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ce018fb6ac7788f7c43c0eecaf8c63002f02eef722fdd7a44cfd0a8fb17286e1",
+  "word_count": 466,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/engineering-more-resilient-crops-for-a-warming-climate",
+  "last_checked_at": "2026-11-16T11:03:32+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "By taking AlphaFold’s predicted shapes and plugging them into sophisticated molecular simulations, the researchers could watch as these enzymes flexed and twisted as the temperature rose.",
+    "life-sciences": "the researchers in Walker’s lab made a series of hybrid enzymes that replaced the unstable loops in the plant GLYK with more rigid ones borrowed from the algae’s GLYK."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:32+00:00",
+  "content_updated_at": "2026-11-16T11:03:32+00:00",
+  "path": "articles/google/2025/6c84a9a60618ba00576b",
+  "classification_input_hash": "63e6bd5db2441fa88dc6e44f164c03aeb870e5bca2e857da48edb536b029c108"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "075917a3f28ea123d013",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/easily-convert-text-to-columns-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Easily convert text to columns in Google Sheets",
+  "published_at": "2016-03-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7114050040053247184",
+  "aliases": [],
+  "feed_published_at": "2016-03-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/easily-convert-text-to-columns-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-01",
+  "content_hash": "db540da2fe1fb327d4406850336359466c126a86f9389eadd875f6051014567b",
+  "word_count": 230,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/easily-convert-text-to-columns-in.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "split delimited data (e.g. data separated by commas) from one column across multiple columns"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/075917a3f28ea123d013",
+  "classification_input_hash": "63f37853038fc0d2e0b13e586a6b1f2e385a38b8a5a23e46ed7a3cce7bfa21aa"
+}

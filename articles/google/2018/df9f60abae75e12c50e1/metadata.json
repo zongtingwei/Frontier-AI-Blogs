@@ -1,0 +1,47 @@
+{
+  "id": "df9f60abae75e12c50e1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/01/view-your-slack-activity-from-within.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "View your Slack activity from within Google Drive",
+  "published_at": "2018-01-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5495142715884782474",
+  "aliases": [],
+  "feed_published_at": "2018-01-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:48+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/01/view-your-slack-activity-from-within.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-01-31",
+  "content_hash": "46592f7a496e58c312ab51798158296f678c70ff70d3f52b2c34b153f8ae81d7",
+  "word_count": 301,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/01/view-your-slack-activity-from-within.html",
+  "last_checked_at": "2026-11-16T11:12:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "see, in Drive, when a file is shared or discussed from within Slack"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:48+00:00",
+  "content_updated_at": "2026-11-16T11:12:48+00:00",
+  "path": "articles/google/2018/df9f60abae75e12c50e1",
+  "classification_input_hash": "f0eee1d8d1afa96ebcdba161bc03976c2b281b3794e1f928498ac0ee6770406f"
+}

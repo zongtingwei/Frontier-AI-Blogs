@@ -1,0 +1,101 @@
+{
+  "id": "4df5a669d981f7daca6d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:22+00:00",
+  "title": "How AI is helping advance the science of bioacoustics to save endangered species",
+  "published_at": "2025-08-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species",
+  "description": "Our new Perch model helps conservationists analyze audio faster to protect endangered species, from Hawaiian honeycreepers to coral reefs.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Perch team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "http://arxiv.org/abs/2508.04665",
+    "https://arxiv.org/abs/2505.03071",
+    "https://github.com/birdnet-team/BirdNET-Analyzer",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-research/perch-hoplite",
+    "https://openaccess.thecvf.com/content/ICCV2023/papers/Stretcu_Agile_Modeling_From_Concept_to_Classifier_in_Minutes_ICCV_2023_paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/2508.04665",
+      "label": "Perch"
+    },
+    {
+      "url": "https://github.com/birdnet-team/BirdNET-Analyzer",
+      "label": "BirdNet Analyzer"
+    },
+    {
+      "url": "https://github.com/google-research/perch-hoplite",
+      "label": "tools"
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Stretcu_Agile_Modeling_From_Concept_to_Classifier_in_Minutes_ICCV_2023_paper.pdf",
+      "label": "agile modeling"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.03071",
+      "label": "\"The Search for Squawk: Agile Modeling in Bioacoustics\""
+    },
+    {
+      "url": "http://arxiv.org/abs/2508.04665",
+      "label": "Read our paper on arxiv"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.03071",
+      "label": "Read our paper on agile modeling for bioacoustics"
+    },
+    {
+      "url": "https://github.com/google-research/perch-hoplite",
+      "label": "Explore our GitHub repository"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "43d4829f19cc4d70708b2ab08cca15e7931cc4b5a99df7f6ccf5069d479feb93",
+  "word_count": 810,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species",
+  "last_checked_at": "2026-11-16T11:04:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Given one example of a sound, vector search with Perch surfaces the most similar sounds in a dataset. A local expert can then mark the search results as relevant or irrelevant to train a classifier.",
+    "life-sciences": "Perch helped the LOHE Lab find honeycreeper sounds nearly 50x faster than their usual methods, enabling them to monitor more species of honeycreeper over greater areas."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:30+00:00",
+  "content_updated_at": "2026-11-16T11:04:30+00:00",
+  "path": "articles/google/2025/4df5a669d981f7daca6d",
+  "classification_input_hash": "6a6fdc8a046cfaadb83264235575548d2f9605e9c4cddbd6d5588c702e389526"
+}

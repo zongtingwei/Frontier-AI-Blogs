@@ -1,0 +1,47 @@
+{
+  "id": "f52a2c2208372254c931",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/10/monitor-user-logins-storage-consumption.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Monitor user logins, storage consumption and apps usage with the Admin SDK",
+  "published_at": "2013-10-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3558185293358127268",
+  "aliases": [],
+  "feed_published_at": "2013-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/10/monitor-user-logins-storage-consumption.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-10-01",
+  "content_hash": "07c56d0a525e8a2cacab1f201505fb03d1cb78d6b41532906952a84b6d247f6a",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/10/monitor-user-logins-storage-consumption.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "View user-level quota usage. This is available both as total usage and split by Gmail, Drive and Google+ photos for every user in the domain."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/f52a2c2208372254c931",
+  "classification_input_hash": "baf6b01b5abc44ba9d1330135731a699d1b3dfceb1087e2aa4d30c1148224b5c"
+}

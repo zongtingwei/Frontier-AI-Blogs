@@ -1,0 +1,47 @@
+{
+  "id": "3133e9f7878c5622eff0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/more-ways-to-collaborate-with-visitor-sharing-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "More ways to collaborate using visitor sharing in Google Drive",
+  "published_at": "2022-08-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5695675748199032375",
+  "aliases": [],
+  "feed_published_at": "2022-08-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/more-ways-to-collaborate-with-visitor-sharing-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-24",
+  "content_hash": "9afd048334c3d2ce1c34bbefd970386a0b7ef21517e3667a33aba9d83d75bde8",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/more-ways-to-collaborate-with-visitor-sharing-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:10:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can use visitor sharing to allow non-Google users to upload content or create files within shared drives"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:56+00:00",
+  "content_updated_at": "2026-11-16T11:10:56+00:00",
+  "path": "articles/google/2022/3133e9f7878c5622eff0",
+  "classification_input_hash": "3dce8778a3ccf54dc8920a3d0c4dc4ff670f05fe6274d6023ecb30044e0973ee"
+}

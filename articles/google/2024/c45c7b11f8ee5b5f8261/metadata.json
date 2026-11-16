@@ -1,0 +1,59 @@
+{
+  "id": "c45c7b11f8ee5b5f8261",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:17+00:00",
+  "title": "Gemini breaks new ground with a faster model, longer context, AI agents and more",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024",
+  "description": "We’re sharing updates across our Gemini family of models and a glimpse of Project Astra, our vision for the future of AI assistants.",
+  "author": {
+    "@type": "Person",
+    "name": "Demis Hassabis"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2310.09199",
+    "https://github.com/pair-code/llm-comparator"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2310.09199",
+      "label": "PaLI-3"
+    },
+    {
+      "url": "https://github.com/pair-code/llm-comparator",
+      "label": "LLM Comparator"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4ded0b8cc7aedd5c993409e15f1aebab07d4bd30b5602a9d1852ad5bc64b4cd0",
+  "word_count": 1175,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024",
+  "last_checked_at": "2026-11-16T11:07:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Building on Gemini, we’ve developed prototype agents that can process information faster by continuously encoding video frames, combining the video and speech input into a timeline of events, and caching this information for efficient recall."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:24+00:00",
+  "content_updated_at": "2026-11-16T11:07:24+00:00",
+  "path": "articles/google/2024/c45c7b11f8ee5b5f8261",
+  "classification_input_hash": "18b3ef37ed9e64f39c6cf6651bdf9767cf363ea180e68d852bfd303b5b9aaa5c"
+}

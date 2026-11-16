@@ -1,0 +1,47 @@
+{
+  "id": "c3bd3f63d0b9bf075c31",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/demand-where-live-music-meets-data",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-10-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:43+00:00",
+  "title": "DEMAND: where live music meets data",
+  "published_at": "2020-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-10-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/demand-where-live-music-meets-data",
+  "description": "DEMAND is a new data analytics platform for the live music industry.",
+  "author": {
+    "@type": "Person",
+    "name": "Parag Vaish"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "44c88e99a563d8a9203bac71676f0aa91661aec42cb72e644719eb102a3ffba3",
+  "word_count": 587,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/demand-where-live-music-meets-data",
+  "last_checked_at": "2026-11-16T11:11:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "DEMAND’s analytics can enhance the planning, pricing, marketing and sponsorship of live events."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:50+00:00",
+  "content_updated_at": "2026-11-16T11:11:50+00:00",
+  "path": "articles/google/2020/c3bd3f63d0b9bf075c31",
+  "classification_input_hash": "aee02944fc378b8b5c4069f736fb2d96c958894dab05710eeb78327fe509204b"
+}

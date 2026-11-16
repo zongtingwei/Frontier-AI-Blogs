@@ -1,0 +1,43 @@
+{
+  "id": "e6b60bf4072d7f79a4d5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/news/associated-press-gemini-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:23+00:00",
+  "title": "Working with The Associated Press to provide fresh results for the Gemini app",
+  "published_at": "2025-01-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-15",
+  "canonical_url": "https://blog.google/products-and-platforms/products/news/associated-press-gemini-app",
+  "description": "The AP will now deliver a feed of real-time information to help enhance the accuracy of results displayed in the Gemini app.",
+  "author": {
+    "@type": "Person",
+    "name": "Jaffer Zaidi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6511d3be6d821fdfd3cd775df4df62488f6a9061b0ad28d4f68b127aa63bf952",
+  "word_count": 365,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/news/associated-press-gemini-app",
+  "last_checked_at": "2026-11-16T11:35:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:35+00:00",
+  "content_updated_at": "2026-11-16T11:35:35+00:00",
+  "path": "articles/google/2025/e6b60bf4072d7f79a4d5",
+  "classification_input_hash": "0c41f4920468cee04c86ef03df6eda82f5d770f3a2545228b06f4f2accfb9fc5"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f7ef777aabe7b5781052",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-may19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:11+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in May",
+  "published_at": "2019-06-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-may19",
+  "description": "Here's what you missed on Google Cloud in May 2019",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9a950616a7a3f4a33e5b57536c674c2932b4e6ba93829dad96fc865d1f3c99fa",
+  "word_count": 661,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-may19",
+  "last_checked_at": "2026-11-16T11:20:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "API design is a hot topic among developers, since they have to make sure that different applications can all talk to each other to make a website or app run more smoothly for users."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:21+00:00",
+  "content_updated_at": "2026-11-16T11:20:21+00:00",
+  "path": "articles/google/2019/f7ef777aabe7b5781052",
+  "classification_input_hash": "9f2a3532d01577e7e62676150ac4edba5a74cf0bd071394c2e51e4097ee54789"
+}

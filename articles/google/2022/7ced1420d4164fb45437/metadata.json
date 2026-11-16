@@ -1,0 +1,47 @@
+{
+  "id": "7ced1420d4164fb45437",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/05/improved-search-for-meet-items-in-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Easily search for Google Meet content in Google Drive",
+  "published_at": "2022-05-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6395034667870584571",
+  "aliases": [],
+  "feed_published_at": "2022-05-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/05/improved-search-for-meet-items-in-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-05-10",
+  "content_hash": "62eeda09e67ebf6d09001f9b4d98f766078201e6a7be0882e33cac55ea7a5924",
+  "word_count": 189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/05/improved-search-for-meet-items-in-drive.html",
+  "last_checked_at": "2026-11-16T11:11:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can search for Meet transcripts by the words they contain instead of their file format"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:04+00:00",
+  "content_updated_at": "2026-11-16T11:11:04+00:00",
+  "path": "articles/google/2022/7ced1420d4164fb45437",
+  "classification_input_hash": "6c440b2a7019b568328c4e056d7659a486a8ea00b6a285f5086a40379a7a47d1"
+}

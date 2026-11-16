@@ -1,0 +1,49 @@
+{
+  "id": "769ef85390a77704f297",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-studio-io-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:04+00:00",
+  "title": "Bring any idea to life: Google AI Studio at I/O 2026",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-studio-io-2026",
+  "description": "We're introducing native Android vibe coding support, Google Workspace integrations, an AI Studio mobile app and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Ammaar Reshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "935d2a0416fc8c27c5edb3687ca699609651bbb0faad8bd72235fe2dfcac6014",
+  "word_count": 690,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-studio-io-2026",
+  "last_checked_at": "2026-11-16T11:05:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Describe your idea and AI Studio can generate production-quality Kotlin code using the latest Jetpack Compose pattern.",
+    "productivity": "Your conversation history, project files and secrets all come with you, so you can pick up exactly where you left off, bring in your wider team and start scaling your development workflow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:11+00:00",
+  "content_updated_at": "2026-11-16T11:05:11+00:00",
+  "path": "articles/google/2026/769ef85390a77704f297",
+  "classification_input_hash": "09245f246185d6ad25f519e0b0d45a49a0ce48d992f39198eabeea0afdec1933"
+}

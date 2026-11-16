@@ -1,0 +1,47 @@
+{
+  "id": "7f495dfad6807fdf5cf5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/using-ai-identify-aggressiveness-prostate-cancer",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:01+00:00",
+  "title": "Using AI to identify the aggressiveness of prostate cancer",
+  "published_at": "2020-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/using-ai-identify-aggressiveness-prostate-cancer",
+  "description": "Deep learning can accurately Gleason grade prostate cancer.",
+  "author": {
+    "@type": "Person",
+    "name": "Kunal Nagpal"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8d69b51e23af5e4184a53c8d09faae4dbd7782f27f6b35248f5f4483f4679c85",
+  "word_count": 757,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/using-ai-identify-aggressiveness-prostate-cancer",
+  "last_checked_at": "2026-11-16T11:08:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The AI system we developed first “grades” each region of biopsy, and then summarizes the region-level classifications into an overall biopsy-level score."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:08+00:00",
+  "content_updated_at": "2026-11-16T11:08:08+00:00",
+  "path": "articles/google/2020/7f495dfad6807fdf5cf5",
+  "classification_input_hash": "abf2df2a67acc96df085b7d3afa926364465c07b870100f68d2281534e33548b"
+}

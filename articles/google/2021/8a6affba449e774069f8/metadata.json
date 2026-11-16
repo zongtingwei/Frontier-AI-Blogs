@@ -1,0 +1,49 @@
+{
+  "id": "8a6affba449e774069f8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/visual-update-to-gmail-search-box.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Visual update to the Gmail search box",
+  "published_at": "2021-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4081225210039026970",
+  "aliases": [],
+  "feed_published_at": "2021-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/visual-update-to-gmail-search-box.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-25",
+  "content_hash": "f6a6e5583eee0ae85e511b36a2d0093b8cad3a1dd1da6b61e59763f396af0953",
+  "word_count": 242,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/visual-update-to-gmail-search-box.html",
+  "last_checked_at": "2026-11-16T11:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’re making two updates to the search box in Gmail:",
+    "productivity": "We’re making two updates to the search box in Gmail:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:23+00:00",
+  "content_updated_at": "2026-11-16T11:11:23+00:00",
+  "path": "articles/google/2021/8a6affba449e774069f8",
+  "classification_input_hash": "0479c4858d667dce81eb0000c2b55cf8856db8040ae1d3be4db9febfb5008305"
+}

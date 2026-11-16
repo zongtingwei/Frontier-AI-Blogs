@@ -1,0 +1,67 @@
+{
+  "id": "0d836a73fdbb88a53f87",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-llm",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-llm",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-llm"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:50+00:00",
+  "title": "Qwen2.5-LLM: Extending the boundary of LLMs",
+  "published_at": "2024-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-19",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-llm",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nIntroduction In this blog, we delve into the details of our latest Qwen2.5 series language models. We have developed a range of decoder-only dense models, with seven of them open-sourced, spanning from 0.5B to 72B parameters. Our research indicates a significant interest among users in models within the 10-30B range for production use, as well as 3B models for mobile applications. To meet these demands, we are open-sourcing Qwen2.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2.5",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/spaces/Qwen/Qwen2.5-72B-Instruct"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-72B-Instruct",
+      "label": "DEMO"
+    }
+  ],
+  "language": "en",
+  "content_hash": "5737be5e3216798db03a06238d8674ee2d40fb19f094ae0aeb6947cd98e9b800",
+  "word_count": 4279,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-llm",
+  "last_checked_at": "2026-11-16T11:13:57+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-1769c\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The size of the pre-training dataset is expanded from 7 trillion tokens to a maximum of 18 trillion tokens."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:57+00:00",
+  "content_updated_at": "2026-11-16T11:13:57+00:00",
+  "path": "articles/qwen/2024/0d836a73fdbb88a53f87",
+  "classification_input_hash": "89f1b3091508b578edeaef9e6937c5be881f043e99ed98f8785061ddcff0d964"
+}

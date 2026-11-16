@@ -1,0 +1,43 @@
+{
+  "id": "2ee8220563573c543ee0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/age-assurance-measures-safer-online-kids-teens-us",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:38+00:00",
+  "title": "Ensuring a safer online experience for U.S. kids and teens",
+  "published_at": "2025-07-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/age-assurance-measures-safer-online-kids-teens-us",
+  "description": "An overview of our approach to age assurance and our commitment to online safety for young users and families.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "840e77ce95667822563d669d4aa3afd6cb42b8b7f400b6d1e791dfc0c38a94d3",
+  "word_count": 540,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/age-assurance-measures-safer-online-kids-teens-us",
+  "last_checked_at": "2026-11-16T11:09:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:45+00:00",
+  "content_updated_at": "2026-11-16T11:09:45+00:00",
+  "path": "articles/google/2025/2ee8220563573c543ee0",
+  "classification_input_hash": "0d774fc88943145e95a91aa55a544116c78cf83fbe850106daf246a3d6c38872"
+}

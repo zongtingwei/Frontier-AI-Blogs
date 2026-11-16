@@ -1,0 +1,47 @@
+{
+  "id": "21906530efb3854cfb4a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/100-announcements-google-cloud-next-17",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:07+00:00",
+  "title": "100 announcements (!) from Google Cloud Next '17",
+  "published_at": "2017-03-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/100-announcements-google-cloud-next-17",
+  "description": "What a week we’ve had at Google Cloud Next ‘17! Take a look our 100 announcements, including new partnerships and customers, major product releases and updates and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "94e97957aeeb926977a27a06427f4a8f48710cfb9ebc49f34d245218424532d0",
+  "word_count": 5976,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/100-announcements-google-cloud-next-17",
+  "last_checked_at": "2026-11-16T11:19:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This interactive data science workflow tool makes it easy to do iterative model and data analysis in a Jupyter notebook-based environment using standard SQL, Python and shell commands."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:19+00:00",
+  "content_updated_at": "2026-11-16T11:19:19+00:00",
+  "path": "articles/google/2017/21906530efb3854cfb4a",
+  "classification_input_hash": "b6d0e1988dbbdbe68fb2aa0927a44ebdab0479af81fc1ae6524b2fbfb19ba98d"
+}

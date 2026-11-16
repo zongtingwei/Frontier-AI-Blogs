@@ -1,0 +1,56 @@
+{
+  "id": "f87bf8bc173c6b364d12",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/100-plus-announcements-from-google-cloud-next-18",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:27+00:00",
+  "title": "What a week! 105 announcements from Google Cloud Next '18",
+  "published_at": "2018-07-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/100-plus-announcements-from-google-cloud-next-18",
+  "description": "Here is a list of the 100+ announcements from Google Cloud Next '18",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/misc/next-google-cloud-customer-voices-digital-book.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/misc/next-google-cloud-customer-voices-digital-book.pdf",
+      "label": "customer stories"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7fe58ad215bd7c5d5c98488802f6b3c07a68ed562a7035bc63f52f4407904524",
+  "word_count": 4480,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/100-plus-announcements-from-google-cloud-next-18",
+  "last_checked_at": "2026-11-16T11:20:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Powerful ML models that can be extended to suit specific needs, without requiring any specialized knowledge in machine learning or coding.",
+    "productivity": "Smart Compose intelligently autocompletes emails for you by filling in greetings, common phrases and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:37+00:00",
+  "content_updated_at": "2026-11-16T11:20:37+00:00",
+  "path": "articles/google/2018/f87bf8bc173c6b364d12",
+  "classification_input_hash": "89db4ed1872b9dad6b02f8691eb3a72ef2b50885a3bc73eb5ef764724a77e960"
+}

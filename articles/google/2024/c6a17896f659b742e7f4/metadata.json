@@ -1,0 +1,49 @@
+{
+  "id": "c6a17896f659b742e7f4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/how-ai-is-helping-advance-womens-health-around-the-world",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:15+00:00",
+  "title": "How AI is helping advance women’s health around the world",
+  "published_at": "2024-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/how-ai-is-helping-advance-womens-health-around-the-world",
+  "description": "For International Women’s day, we’re highlighting AI solutions that can improve early diagnosis, quality and access to care for women’s health worldwide.",
+  "author": {
+    "@type": "Person",
+    "name": "Ronit Levavi Morad"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "61caf06e40a904bae44d415b4f23eadd953a69e3f714f5a66e48f1148fd603fa",
+  "word_count": 663,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/how-ai-is-helping-advance-womens-health-around-the-world",
+  "last_checked_at": "2026-11-16T11:07:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "decision makers in Benin City are using the dashboard to identify areas of poor geographic access to EmOC and will conduct visual inspections to determine the reasons for poor geospatial access",
+    "life-sciences": "In 2023, we launched a first-of-its-kind prospective study to analyze de-identified ultrasound, mammogram, and other biomarkers from study participants"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:22+00:00",
+  "content_updated_at": "2026-11-16T11:07:22+00:00",
+  "path": "articles/google/2024/c6a17896f659b742e7f4",
+  "classification_input_hash": "e06c5223e30f2944c243d4cb18d7206ab36adbbbcc96be3e29c214f2c3433d29"
+}

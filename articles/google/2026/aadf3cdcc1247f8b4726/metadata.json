@@ -1,0 +1,47 @@
+{
+  "id": "aadf3cdcc1247f8b4726",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Introducing Expert Intelligence in Gemini Notebook",
+  "published_at": "2026-09-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3809971761874696096",
+  "aliases": [],
+  "feed_published_at": "2026-09-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-17",
+  "content_hash": "76ed1aad5f4b6c219e6f06d697434afbc4f8bac741370a0505f96ec804780258",
+  "word_count": 482,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/introducing-expert-intelligence-in-Gemini-Notebook.html",
+  "last_checked_at": "2026-11-16T11:02:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users will be able to add compatible ebooks they’ve purchased from Google Play Books directly to a Gemini Notebook, making it simple for them to ask questions about a book and receive responses grounded directly in its text."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:40+00:00",
+  "content_updated_at": "2026-11-16T11:02:40+00:00",
+  "path": "articles/google/2026/aadf3cdcc1247f8b4726",
+  "classification_input_hash": "6125e184cad824bc5f5239d244370cf908a5c65f0f3c392a6f76028cf2331ea6"
+}

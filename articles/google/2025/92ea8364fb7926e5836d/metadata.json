@@ -1,0 +1,47 @@
+{
+  "id": "92ea8364fb7926e5836d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/app-access-control-request-access-approval.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Approval workflow for enterprise users to request access to unconfigured apps",
+  "published_at": "2025-08-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6108305968508705317",
+  "aliases": [],
+  "feed_published_at": "2025-08-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/app-access-control-request-access-approval.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-14",
+  "content_hash": "47d5c1ed8cac20021a70712068ba43bf7d08d2776ad2c8e4903f7c78d763e769",
+  "word_count": 409,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/app-access-control-request-access-approval.html",
+  "last_checked_at": "2026-11-16T11:09:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "After the user submits a request, admins will be able to review the end user requests in app access control and make a decision."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:36+00:00",
+  "content_updated_at": "2026-11-16T11:09:36+00:00",
+  "path": "articles/google/2025/92ea8364fb7926e5836d",
+  "classification_input_hash": "e94b2ae357640e98085c67e08f22c36fc1e1fac1650fb042f82cbc00c97e7b0d"
+}

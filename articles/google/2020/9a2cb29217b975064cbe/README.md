@@ -1,0 +1,17 @@
+# Google Vault 正式支持 Google Voice
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2020.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2020-12-08
+
+博客介绍，Google Vault 增加对 Google Voice 的支持，可保留、保全、搜索和导出短信、通话记录、语音邮件及语音邮件转录。该能力扩展了组织对 Google Voice 数据的治理，可用于处理相关监管或法律义务。
+
+### 用途
+
+拥有 Google Voice standard 或 premier 许可证的管理员可在新旧 Vault 界面中配置保留规则、法律保全并检索或导出 Voice 数据。
+
+### 证据与限制
+
+仅适用于相应 Google Voice 许可证客户；博客说明的是2020年逐步推出，未承诺具体法律合规结果。
+
+[原文](https://workspaceupdates.googleblog.com/2020/12/google-vault-for-google-voice-available.html)

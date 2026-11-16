@@ -1,0 +1,47 @@
+{
+  "id": "bda3a5dfbfc2f256d17d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents .html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "New community features for Google Chat and an update on Currents ",
+  "published_at": "2023-04-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5157300376140296114",
+  "aliases": [],
+  "feed_published_at": "2023-04-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents .html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-12",
+  "content_hash": "171a10773851b757a103dbc2490113a0530773040bc06f05c46a489b3d1d90f3",
+  "word_count": 890,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/new-community-features-for-google-chat-and-an-update-currents .html",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Many organizations have built custom workflow apps using low-code and no-code tools"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/bda3a5dfbfc2f256d17d",
+  "classification_input_hash": "a3e6099d81b767acb8d6b0b53625818d38e436d3c2400e1acdec51fc5e621aa4"
+}

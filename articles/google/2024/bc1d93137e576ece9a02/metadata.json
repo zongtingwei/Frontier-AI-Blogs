@@ -1,0 +1,49 @@
+{
+  "id": "bc1d93137e576ece9a02",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-extensions-language-expansion",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-10-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:05+00:00",
+  "title": "New in Gemini: Gemini Live and connected Google apps in more languages",
+  "published_at": "2024-10-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-10-03",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-extensions-language-expansion",
+  "description": "We are expanding Gemini Live and extensions to over 40 languages so you can chat with Gemini in your preferred language.",
+  "author": {
+    "@type": "Person",
+    "name": "Jules Walter"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e10f21f8f11eb3591757701325a5f176a2cd56d424f7e79fdfc596e7ef21a1dd",
+  "word_count": 663,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-extensions-language-expansion",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Live can keep up with your conversations so you can interrupt, change direction or dive deeper on a particular subject.",
+    "productivity": "Have Gemini dig out that lasagna recipe sent to you in your Gmail, and ask it to add the ingredients to your shopping list in Keep."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/bc1d93137e576ece9a02",
+  "classification_input_hash": "425fb940da2b0fccd4f03a84f85213ff6929f94dc6efe758d64d2f9ef5e20c8b"
+}

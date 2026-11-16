@@ -1,0 +1,47 @@
+{
+  "id": "74f48658d7098c6e1cd4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/new-gemini-capabilities-in-google-docs-help-you-go-from-blank-page-to-brilliance.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "New Gemini capabilities in Google Docs help you go from blank page to brilliance",
+  "published_at": "2026-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5344431439112213549",
+  "aliases": [],
+  "feed_published_at": "2026-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:12+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/new-gemini-capabilities-in-google-docs-help-you-go-from-blank-page-to-brilliance.html",
+  "language": "en",
+  "page_published_at": "2026-04-22",
+  "content_hash": "db496a9a82af0831b645c5e0e4875fa8b4efebcea4ae155d31b20fde1baffc71",
+  "word_count": 595,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/new-gemini-capabilities-in-google-docs-help-you-go-from-blank-page-to-brilliance.html",
+  "last_checked_at": "2026-11-16T11:05:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "experience enables you to generate relevant, fully formatted first drafts that synthesize information from your files, emails, chat, and the web."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:12+00:00",
+  "content_updated_at": "2026-11-16T11:05:12+00:00",
+  "path": "articles/google/2026/74f48658d7098c6e1cd4",
+  "classification_input_hash": "c97e41acb44e0b116549a903faf3b0575113d52dd07c2e04c716da0fb9786a39"
+}

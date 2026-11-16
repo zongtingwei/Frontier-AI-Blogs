@@ -1,0 +1,49 @@
+{
+  "id": "756d1409cd428e529303",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/gemini-workspace-extensions-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Workspace extensions for Gmail, Google Drive and Google Docs are now available in open beta for Gemini (gemini.google.com)",
+  "published_at": "2024-07-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-709072251685555127",
+  "aliases": [],
+  "feed_published_at": "2024-07-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/gemini-workspace-extensions-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-16",
+  "content_hash": "3d0cc3e74921dfa71519363d6bdc8aac8c7022bf10fcce45894f54ef69c1e277",
+  "word_count": 463,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/gemini-workspace-extensions-beta.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini will be able to cross reference these apps as data sources to better inform its responses",
+    "productivity": "connecting Google Workspace allows users to summarize, get quick answers, and find information from apps and services like Gmail, Docs, and Drive directly in Gemini"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/756d1409cd428e529303",
+  "classification_input_hash": "6fdd005e1cc6563981520727a95a5707ecfe1d84bec0d928c31962985926e9c7"
+}

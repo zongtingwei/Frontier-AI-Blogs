@@ -1,0 +1,47 @@
+{
+  "id": "c09f210724005891fb70",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/10/restore-deleted-drive-and-gmail-data.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Restore deleted Drive and Gmail data",
+  "published_at": "2014-10-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3009346851409098679",
+  "aliases": [],
+  "feed_published_at": "2014-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/10/restore-deleted-drive-and-gmail-data.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-10-01",
+  "content_hash": "43a3ba9633f63861ba0d66a82d9a34758a853eec226584193cfa35955b2594f5",
+  "word_count": 130,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/10/restore-deleted-drive-and-gmail-data.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This launch also adds the ability to perform Drive or Gmail data restores for up to 10 people simultaneously."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/c09f210724005891fb70",
+  "classification_input_hash": "6e98c9d7ecaf6a35416bcd298fb4c39b7c0a12378999338b93c595e30adb0123"
+}

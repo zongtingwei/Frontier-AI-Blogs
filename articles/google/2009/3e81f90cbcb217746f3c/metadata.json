@@ -1,0 +1,47 @@
+{
+  "id": "3e81f90cbcb217746f3c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/09/google-finance-for-google-apps-script.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Google Finance for Google Apps Script",
+  "published_at": "2009-09-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2723036510188713902",
+  "aliases": [],
+  "feed_published_at": "2009-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/09/google-finance-for-google-apps-script.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-09-03",
+  "content_hash": "5432981fd5b0751c0564838d747a1e7aff55f59248541cc937140ef4520bbc11",
+  "word_count": 88,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/09/google-finance-for-google-apps-script.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new Finance Service in Google Apps Script supports two new function calls"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/3e81f90cbcb217746f3c",
+  "classification_input_hash": "c9c4c03fc64f24d9cdea797396582794b34baf77497e365f5de8ac1a65e7118b"
+}

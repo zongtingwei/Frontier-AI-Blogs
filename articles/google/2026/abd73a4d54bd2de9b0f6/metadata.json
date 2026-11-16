@@ -1,0 +1,49 @@
+{
+  "id": "abd73a4d54bd2de9b0f6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/create-more-natural-expressive-ai-voiceovers-in-Google-Vids-with-upgraded-Gemini-3.8-Flash-Lite-TTS.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Create more natural, expressive AI voiceovers in Google Vids with upgraded Gemini 3.8 Flash Lite TTS",
+  "published_at": "2026-09-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2073583423380547495",
+  "aliases": [],
+  "feed_published_at": "2026-09-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/create-more-natural-expressive-ai-voiceovers-in-Google-Vids-with-upgraded-Gemini-3.8-Flash-Lite-TTS.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-29",
+  "content_hash": "88898c81570e797f3dabd7e97cb3ac993211dbb04f5c5634858e11801b0e0690",
+  "word_count": 192,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/create-more-natural-expressive-ai-voiceovers-in-Google-Vids-with-upgraded-Gemini-3.8-Flash-Lite-TTS.html",
+  "last_checked_at": "2026-11-16T11:02:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Improved sentence flow, lifelike pacing, and context-aware emphasis that reduces robotic cadences.",
+    "productivity": "Rapid audio synthesis allows you to iterate on scripts and preview voiceovers in real time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:36+00:00",
+  "content_updated_at": "2026-11-16T11:02:36+00:00",
+  "path": "articles/google/2026/abd73a4d54bd2de9b0f6",
+  "classification_input_hash": "dff2d483a200e89fd6ceedb3ac43bf24f54bc45113f77224b16ae0a2ae955d83"
+}

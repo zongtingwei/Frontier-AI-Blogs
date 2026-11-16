@@ -1,0 +1,47 @@
+{
+  "id": "bc701bdb0665d379af16",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/higher-education-gemini-notebooklm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:34+00:00",
+  "title": "How universities are preparing students for an AI-powered future",
+  "published_at": "2026-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-17",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/higher-education-gemini-notebooklm",
+  "description": "Here’s how U.S. universities are using Google’s AI tools in innovative ways.",
+  "author": {
+    "@type": "Person",
+    "name": "Marta McAlister"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b0cd582f8afe4e1dcf5c8dc4697947832d8f21c999506dd2c2a5e0ade63e01df",
+  "word_count": 851,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/higher-education-gemini-notebooklm",
+  "last_checked_at": "2026-11-16T11:34:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Through dedicated 100-hour projects, students are helping businesses think through how AI can streamline operations, build internal capacity, and identify practical use cases."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:46+00:00",
+  "content_updated_at": "2026-11-16T11:34:46+00:00",
+  "path": "articles/google/2026/bc701bdb0665d379af16",
+  "classification_input_hash": "370095d01a6538f64df42a023f5006a29ce4d810078cc61efe5708a9b0b16ca5"
+}

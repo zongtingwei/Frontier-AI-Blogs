@@ -1,0 +1,59 @@
+{
+  "id": "bce85981f651780bbe36",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:22+00:00",
+  "title": "We’re expanding our Gemini 2.5 family of models",
+  "published_at": "2025-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands",
+  "description": "Gemini 2.5 Flash and Pro are now generally available, and we’re introducing 2.5 Flash-Lite, our most cost-efficient and fastest 2.5 model yet.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf#page=3"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf#page=3",
+      "label": "Pareto Frontier"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf",
+      "label": "Gemini technical report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a59dcc25c0a843be12bcca59328a1378d612691efc289e9ef7ec33a6c69b18b4",
+  "word_count": 345,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-model-family-expands",
+  "last_checked_at": "2026-11-16T11:07:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "2.5 Flash-Lite has all-around higher quality than 2.0 Flash-Lite on coding, math, science, reasoning and multimodal benchmarks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:29+00:00",
+  "content_updated_at": "2026-11-16T11:07:29+00:00",
+  "path": "articles/google/2025/bce85981f651780bbe36",
+  "classification_input_hash": "19b106f7b00975cecc6fbaa1e393d0321ca33e57d7d3d839fd58e39c175159c6"
+}

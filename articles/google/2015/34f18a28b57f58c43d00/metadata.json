@@ -1,0 +1,43 @@
+{
+  "id": "34f18a28b57f58c43d00",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/design/google-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:31+00:00",
+  "title": "Google’s look, evolved",
+  "published_at": "2015-09-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/design/google-update",
+  "description": "Today we’re introducing a new logo and identity family that shows you when the Google magic is working for you.",
+  "author": {
+    "@type": "Person",
+    "name": "Tamar Yehoshua"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a01e529f9a3da6d4d1a85f8a2871dc937ca1fe8eb155023d279e4206388b09fb",
+  "word_count": 331,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/design/google-update",
+  "last_checked_at": "2026-11-16T11:11:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:38+00:00",
+  "content_updated_at": "2026-11-16T11:11:38+00:00",
+  "path": "articles/google/2015/34f18a28b57f58c43d00",
+  "classification_input_hash": "f2baf091b327eb81b44febfd04635e863768aef2519bab411d87d08d05cc74c9"
+}

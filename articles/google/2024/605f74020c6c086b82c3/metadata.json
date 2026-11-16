@@ -1,0 +1,49 @@
+{
+  "id": "605f74020c6c086b82c3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-ai-and-health/3-predictions-for-ai-in-healthcare-in-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-01-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:58+00:00",
+  "title": "3 predictions for AI in healthcare in 2024",
+  "published_at": "2024-01-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-01-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-and-health/3-predictions-for-ai-in-healthcare-in-2024",
+  "description": "In 2024 we expect healthcare organizations to use genAI to optimize administrative work, prepare for broad transformation, and explore more possibilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Aashima Gupta"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5f4bf59af8e1e6730adccab84bfafbaed71dd3f56a4626d721f064f4509bf874",
+  "word_count": 1218,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-and-health/3-predictions-for-ai-in-healthcare-in-2024",
+  "last_checked_at": "2026-11-16T11:20:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "gen AI can enable easier document creation by digesting reports and long files for faster consumption, helping ease the administrative workload",
+    "life-sciences": "a family of foundation models fine-tuned for healthcare industry use cases, and [Vertex AI Search for healthcare]"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:09+00:00",
+  "content_updated_at": "2026-11-16T11:20:09+00:00",
+  "path": "articles/google/2024/605f74020c6c086b82c3",
+  "classification_input_hash": "61ff899e668a54185f76e763423d777189120c00668efd83722f323e775e659d"
+}

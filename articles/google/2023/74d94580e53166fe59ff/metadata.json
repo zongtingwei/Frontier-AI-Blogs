@@ -1,0 +1,49 @@
+{
+  "id": "74d94580e53166fe59ff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/code-with-bard",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:05+00:00",
+  "title": "Bard now helps you code",
+  "published_at": "2023-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/code-with-bard",
+  "description": "Bard can now help with programming and software development tasks, across more than 20 programming languages.",
+  "author": {
+    "@type": "Person",
+    "name": "Paige Bailey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c6aa2012983cd2293624cc2f689b691f5dd1444a20d7d1d5218e61dfc0863af6",
+  "word_count": 543,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/code-with-bard",
+  "last_checked_at": "2026-11-16T11:08:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Bard can also help you debug code, even code that Bard wrote.",
+    "productivity": "Starting now, Bard can help with programming and software development tasks, including code generation, debugging and code explanation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:13+00:00",
+  "content_updated_at": "2026-11-16T11:08:13+00:00",
+  "path": "articles/google/2023/74d94580e53166fe59ff",
+  "classification_input_hash": "1b3c2a6f0a2e514f65f0fde039f942d8c0b16cc1ffa82efd67eb91c9f3abc102"
+}

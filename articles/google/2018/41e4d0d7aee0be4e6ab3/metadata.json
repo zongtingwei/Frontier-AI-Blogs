@@ -1,0 +1,43 @@
+{
+  "id": "41e4d0d7aee0be4e6ab3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-18-registration-now-open",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-04-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:51+00:00",
+  "title": "Google Cloud Next '18—Registration now open!",
+  "published_at": "2018-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-04-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-18-registration-now-open",
+  "description": "Registration for Google Cloud Next ’18 is now open—we hope you’ll join us July 24-26, 2018 at Moscone Center in San Francisco.",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a80c1593a0de18e92417795207cb8488767b3a2cc7ad2ebf516a18c391665eb",
+  "word_count": 260,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-18-registration-now-open",
+  "last_checked_at": "2026-11-16T11:21:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:01+00:00",
+  "content_updated_at": "2026-11-16T11:21:01+00:00",
+  "path": "articles/google/2018/41e4d0d7aee0be4e6ab3",
+  "classification_input_hash": "85ee4cd887a6809e6f2b6c2832184246ebe63d6d58d52d723c49aeac381d8aec"
+}

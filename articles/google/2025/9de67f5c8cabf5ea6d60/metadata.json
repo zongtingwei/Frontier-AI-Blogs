@@ -1,0 +1,47 @@
+{
+  "id": "9de67f5c8cabf5ea6d60",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-latest-preview",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:40+00:00",
+  "title": "Try the latest Gemini 2.5 Pro before general availability.",
+  "published_at": "2025-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-latest-preview",
+  "description": "We’re introducing an upgraded preview of Gemini 2.5 Pro, our most intelligent model yet.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b52ae48361df8f92cf4e5a5c3903c987da40c95aeb21d862e25257b24a5062e4",
+  "word_count": 207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-latest-preview",
+  "last_checked_at": "2026-11-16T11:07:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The latest 2.5 Pro reflects a 24-point Elo score jump on LMArena, maintaining its lead on the leaderboard at 1470, and a 35-point Elo jump to lead on WebDevArena at 1443."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:47+00:00",
+  "content_updated_at": "2026-11-16T11:07:47+00:00",
+  "path": "articles/google/2025/9de67f5c8cabf5ea6d60",
+  "classification_input_hash": "9fc288998d56ab05e3b2f28ed6a610ae41f770c55ff8e90846c2c649992e2a62"
+}

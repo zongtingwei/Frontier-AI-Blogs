@@ -1,0 +1,47 @@
+{
+  "id": "559a7f7b04db946f99cd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/11/having-trouble-scheduling-that-event.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Having trouble scheduling that event? Suggested times now available in Google Calendar",
+  "published_at": "2011-11-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7890916261570665442",
+  "aliases": [],
+  "feed_published_at": "2011-11-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/11/having-trouble-scheduling-that-event.html",
+  "language": "en",
+  "page_published_at": "2011-11-03",
+  "content_hash": "fb361f591cdd527e9ac8a81a3b99ea9237ca73a581f26567f5af015d146acbf1",
+  "word_count": 311,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/11/having-trouble-scheduling-that-event.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a popup will display times when guests are available"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/559a7f7b04db946f99cd",
+  "classification_input_hash": "444035cff27cfaee4a7a8fe943cf5f24c2d16206192778cdb1ef723587053c7e"
+}

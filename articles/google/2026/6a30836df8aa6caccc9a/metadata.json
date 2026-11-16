@@ -1,0 +1,47 @@
+{
+  "id": "6a30836df8aa6caccc9a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/built-in-interoperability-between-Google-Meet-and-Microsoft-Teams-on-Android-AOSP-devices-now-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Built-in interoperability between Google Meet and Microsoft Teams on Android (AOSP) devices, now generally available",
+  "published_at": "2026-10-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-103264933424565246",
+  "aliases": [],
+  "feed_published_at": "2026-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/built-in-interoperability-between-Google-Meet-and-Microsoft-Teams-on-Android-AOSP-devices-now-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-01",
+  "content_hash": "72072fd56edc17bd094cb88797cb17143c89e2aaaca85a2663bd9d264ee2b9db",
+  "word_count": 188,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/built-in-interoperability-between-Google-Meet-and-Microsoft-Teams-on-Android-AOSP-devices-now-generally-available.html",
+  "last_checked_at": "2026-11-16T11:02:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Join Microsoft Teams meetings from Android (AOSP)-based Google Meet hardware devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:35+00:00",
+  "content_updated_at": "2026-11-16T11:02:35+00:00",
+  "path": "articles/google/2026/6a30836df8aa6caccc9a",
+  "classification_input_hash": "d54d247b841f366ddfa4b6982cac1e61bccad5395fce22f5186286aa826e9d97"
+}

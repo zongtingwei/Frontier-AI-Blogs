@@ -1,0 +1,44 @@
+{
+  "id": "1b84c2402c7d2b2cd5ef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-ai-collection-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "title": "Gemini 2.0: Our latest, most capable AI model yet",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-ai-collection-2024",
+  "description": "See how Gemini 2.0 and our research prototypes work — and how they’ll help make our Google products more helpful.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "193b645d36006d07cb527224709b1ed2ef86f922e039b3193408e3caf463ea22",
+  "word_count": 215,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-ai-collection-2024",
+  "last_checked_at": "2026-11-16T11:10:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 2.0 has new capabilities, like multimodal output with native image generation and audio output, and native use of tools including Google Search and Maps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:04+00:00",
+  "content_updated_at": "2026-11-16T11:10:04+00:00",
+  "path": "articles/google/undated/1b84c2402c7d2b2cd5ef",
+  "classification_input_hash": "298eade6771f7dc39eeb2a6124d1a8ec3119c313135c43e5b2cb81c40c956bbe"
+}

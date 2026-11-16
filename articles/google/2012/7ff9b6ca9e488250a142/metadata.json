@@ -1,0 +1,47 @@
+{
+  "id": "7ff9b6ca9e488250a142",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/08/bringing-google-to-work-preview-of.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Bringing Google+ to work: Preview of enterprise features",
+  "published_at": "2012-08-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6626674122055472643",
+  "aliases": [],
+  "feed_published_at": "2012-08-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/08/bringing-google-to-work-preview-of.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-08-29",
+  "content_hash": "1a854a07a741b6df84ea07d3fd1e92c420b8185e48ed52fe726354ff05f17e63",
+  "word_count": 198,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/08/bringing-google-to-work-preview-of.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can set all new posts to be restricted within the domain by default."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/7ff9b6ca9e488250a142",
+  "classification_input_hash": "8d66b3ec3eeab7d964d39bb4271ff31958c6a045812f8c3d64d60d6a19350eca"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "6465e0c566e45f98f2ac",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:22+00:00",
+  "title": "8 examples of Gemini 4 Argon in action",
+  "published_at": "2026-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action",
+  "description": "See how Google Gemini 4 Argon renders 3D libraries and parses 80,000 NASA files in seconds. Explore these eight powerful AI use cases today.",
+  "author": {
+    "@type": "Person",
+    "name": "Kimberly Fusaro"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8baaf906ef25233d29f711aa3a3fc050f7059c190b89274ba3813a77f4e08ee0",
+  "word_count": 547,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action",
+  "last_checked_at": "2026-11-16T11:02:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We used Argon in Antigravity to orchestrate subagents, Blender MCP, and Nano Banana",
+    "productivity": "Googlers have used Argon to prototype complex 3D visualizations, high-fidelity games, and interactive animations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:29+00:00",
+  "content_updated_at": "2026-11-16T11:02:29+00:00",
+  "path": "articles/google/2026/6465e0c566e45f98f2ac",
+  "classification_input_hash": "aec9adf06bcceb57d341344305fea34193dcc7a728a4376501bc8b0b74095b05"
+}

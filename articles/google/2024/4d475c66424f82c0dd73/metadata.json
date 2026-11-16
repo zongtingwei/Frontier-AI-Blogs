@@ -1,0 +1,47 @@
+{
+  "id": "4d475c66424f82c0dd73",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/cover-images-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Customize your Google Docs with polished cover images",
+  "published_at": "2024-09-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7618018676679347642",
+  "aliases": [],
+  "feed_published_at": "2024-09-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/cover-images-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-09-24",
+  "content_hash": "bf8f6a17981f44a82119b7f9657670edf0e05daa5540e0f5f0ee62337c1c18c3",
+  "word_count": 273,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/cover-images-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can add cover images from our curated gallery or upload your own image."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:10+00:00",
+  "content_updated_at": "2026-11-16T11:10:10+00:00",
+  "path": "articles/google/2024/4d475c66424f82c0dd73",
+  "classification_input_hash": "5cc773dff4b08b6b377dd718505f834b7be66137669e78efd4c125f24dc6b73a"
+}

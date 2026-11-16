@@ -1,0 +1,43 @@
+{
+  "id": "80819f5c78a2aa71065d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/how-ai-is-helping-african-communities-and-businesses",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:00+00:00",
+  "title": "How  AI is helping African communities and businesses",
+  "published_at": "2022-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/how-ai-is-helping-african-communities-and-businesses",
+  "description": "Yossi Matias, VP of Engineering and Research, who oversees research in Africa, talks with Jeff Dean, SVP of Google Research, who championed the opening of the AI Research Center, about the potential of AI in Africa.",
+  "author": {
+    "@type": "Person",
+    "name": "Jeff Dean"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "43ceaa480e80344fafecc8cd12dc80e2fd44b3ce7300c61e52ada72efd9caa3d",
+  "word_count": 836,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/how-ai-is-helping-african-communities-and-businesses",
+  "last_checked_at": "2026-11-16T11:08:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:07+00:00",
+  "content_updated_at": "2026-11-16T11:08:07+00:00",
+  "path": "articles/google/2022/80819f5c78a2aa71065d",
+  "classification_input_hash": "a76207c9316b92cf4ff451c9ac166d89bfe3441c1b1dd9cefd4f5654dfec97b4"
+}

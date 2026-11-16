@@ -1,0 +1,47 @@
+{
+  "id": "cafb07d9b45c38720698",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/05/quick-actions-button-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Quick actions button in Gmail",
+  "published_at": "2013-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4571100479943317298",
+  "aliases": [],
+  "feed_published_at": "2013-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/05/quick-actions-button-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-05-16",
+  "content_hash": "0c107cbefb95cc79cf932f245044677cb82076ae4743b35e8d14c3f03198995e",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/05/quick-actions-button-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "take action on a message right from the inbox"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/cafb07d9b45c38720698",
+  "classification_input_hash": "ed5dece5207348ead50b2effc2dc09b5bb583da7b0b8df23eec519398ccf9f63"
+}

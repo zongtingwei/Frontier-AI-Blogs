@@ -1,0 +1,47 @@
+{
+  "id": "c546c688a506765b3cd7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/replace-your-background-in-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Replace your background in Google Meet",
+  "published_at": "2020-10-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5938062162887123563",
+  "aliases": [],
+  "feed_published_at": "2020-10-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/replace-your-background-in-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-30",
+  "content_hash": "041a5fa0001d90a693db733da5695cb9ba71d1809145ee917a71249fe78c5f0b",
+  "word_count": 348,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/replace-your-background-in-google-meet.html",
+  "last_checked_at": "2026-11-16T11:11:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Together, these features reduce audio and visual distractions, and help ensure more productive meetings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:42+00:00",
+  "content_updated_at": "2026-11-16T11:11:42+00:00",
+  "path": "articles/google/2020/c546c688a506765b3cd7",
+  "classification_input_hash": "267f10a3e41732f830eeeb6ed71ebc18462e8939d8d87f3fa5c2f290ea828617"
+}

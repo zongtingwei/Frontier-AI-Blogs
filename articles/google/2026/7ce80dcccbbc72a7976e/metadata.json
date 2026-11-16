@@ -1,0 +1,47 @@
+{
+  "id": "7ce80dcccbbc72a7976e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/audio-lessons-classroom-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Generate podcast-style audio lessons in Google Classroom using Gemini",
+  "published_at": "2026-01-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1133829489786162378",
+  "aliases": [],
+  "feed_published_at": "2026-01-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/audio-lessons-classroom-gemini.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-06",
+  "content_hash": "65c65a0fee5013706478fbec03745d2e53653a21db7cba592bb6c8af76055d35",
+  "word_count": 308,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/audio-lessons-classroom-gemini.html",
+  "last_checked_at": "2026-11-16T11:09:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Educators will be able to customize the target grade, topic, and learning objectives to ensure the content is a customized companion to other aspects of the topic they are teaching."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:10+00:00",
+  "content_updated_at": "2026-11-16T11:09:10+00:00",
+  "path": "articles/google/2026/7ce80dcccbbc72a7976e",
+  "classification_input_hash": "aee7d681212e114a26c17e086fd74806b9ab4cff519fdeaf63e054892c6875b1"
+}

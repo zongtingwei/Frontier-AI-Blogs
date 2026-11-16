@@ -1,0 +1,212 @@
+{
+  "id": "4dbdf30419cc7fa0e338",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/enabling-high-accuracy-protein-structure-prediction-at-the-proteome-scale",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:28+00:00",
+  "title": "Enabling high-accuracy protein structure prediction at the proteome scale",
+  "published_at": "2021-07-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/enabling-high-accuracy-protein-structure-prediction-at-the-proteome-scale",
+  "description": "Many novel machine learning innovations contribute to AlphaFold’s current level of accuracy. We give a high-level overview of the system below; for a technical description of the network architecture…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Kathryn Tunyasuvunakool"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonas Adler"
+    },
+    {
+      "@type": "Person",
+      "name": "Zachary Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Tim Green"
+    },
+    {
+      "@type": "Person",
+      "name": "Michal Zielinski"
+    },
+    {
+      "@type": "Person",
+      "name": "Augustin Žídek"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Bridgland"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Cowie"
+    },
+    {
+      "@type": "Person",
+      "name": "Clemens Meyer"
+    },
+    {
+      "@type": "Person",
+      "name": "Agata Laydon"
+    },
+    {
+      "@type": "Person",
+      "name": "Sameer Velanka"
+    },
+    {
+      "@type": "Person",
+      "name": "Gerard Kleywegt",
+      "alternateName": "Gerard J Kleywegt"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Bateman"
+    },
+    {
+      "@type": "Person",
+      "name": "Richard Evans"
+    },
+    {
+      "@type": "Person",
+      "name": "Alexander Pritzel"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Figurnov"
+    },
+    {
+      "@type": "Person",
+      "name": "Olaf Ronneberger"
+    },
+    {
+      "@type": "Person",
+      "name": "Russ Bates"
+    },
+    {
+      "@type": "Person",
+      "name": "Simon A. A. Kohl"
+    },
+    {
+      "@type": "Person",
+      "name": "Anna Potapenko"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew J Ballard"
+    },
+    {
+      "@type": "Person",
+      "name": "Bernardino Romera-Paredes"
+    },
+    {
+      "@type": "Person",
+      "name": "Stanislav Nikolov"
+    },
+    {
+      "@type": "Person",
+      "name": "Rishub Jain"
+    },
+    {
+      "@type": "Person",
+      "name": "Ellen Clancy"
+    },
+    {
+      "@type": "Person",
+      "name": "David Reiman"
+    },
+    {
+      "@type": "Person",
+      "name": "Stig Petersen"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Senior"
+    },
+    {
+      "@type": "Person",
+      "name": "Koray Kavukcuoglu"
+    },
+    {
+      "@type": "Person",
+      "name": "Ewan Birney"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "John Jumper"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://doi.org/10.1002/prot.20264",
+    "https://doi.org/10.1093/bioinformatics/btt473",
+    "https://doi.org/10.1093/nar/gkg571",
+    "https://github.com/deepmind/alphafold",
+    "https://github.com/google-deepmind",
+    "https://github.com/google/jax"
+  ],
+  "resource_links": [
+    {
+      "url": "https://doi.org/10.1093/bioinformatics/btt473",
+      "label": "predicted lDDT-Cα"
+    },
+    {
+      "url": "https://doi.org/10.1002/prot.20264",
+      "label": "TM-score"
+    },
+    {
+      "url": "https://doi.org/10.1093/nar/gkg571",
+      "label": "GDT"
+    },
+    {
+      "url": "https://github.com/deepmind/alphafold",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://github.com/google/jax",
+      "label": "JAX framework"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "9ef48cb3a4ae0bdc6ce20ff83d22f25ccbf7cb0368dcc3ed5d21581b6bc32f06",
+  "word_count": 1466,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/enabling-high-accuracy-protein-structure-prediction-at-the-proteome-scale",
+  "last_checked_at": "2026-11-16T11:03:35+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Each prediction can be viewed alongside the confidence metrics described above. A bulk download is also provided for each species",
+    "life-sciences": "Stage 2 uses this representation to directly produce atomic coordinates by treating each residue as a separate object, predicting the rotation and translation necessary to place each residue, and ultimately assembling a structured chain."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:35+00:00",
+  "content_updated_at": "2026-11-16T11:03:35+00:00",
+  "path": "articles/google/2021/4dbdf30419cc7fa0e338",
+  "classification_input_hash": "3c98eca5f544761ee30d12e76d92ccd31f55049b5344d5f0c41f34e8450adadb"
+}

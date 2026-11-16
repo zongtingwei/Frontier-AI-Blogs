@@ -1,0 +1,43 @@
+{
+  "id": "b95eee572fabedc105d3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ml-systems-junior-faculty-awards",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:27+00:00",
+  "title": "A new award from Google for ML and systems pioneers in academia",
+  "published_at": "2025-07-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ml-systems-junior-faculty-awards",
+  "description": "We’re announcing a new program, the Google ML and Systems Junior Faculty Awards.",
+  "author": {
+    "@type": "Person",
+    "name": "Amin Vahdat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "39632aef340b3009589881ae272cba73a5ec422f72f45dab9c2c1bbf63867d4a",
+  "word_count": 505,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ml-systems-junior-faculty-awards",
+  "last_checked_at": "2026-11-16T11:19:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:38+00:00",
+  "content_updated_at": "2026-11-16T11:19:38+00:00",
+  "path": "articles/google/2025/b95eee572fabedc105d3",
+  "classification_input_hash": "0cf9d27601de09c2f4dfa13ff272f1c1f280d476227c162840907bf18272d160"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "0950273a6086febe3c7b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-machine-learning-to-accelerate-ecological-research",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:51+00:00",
+  "title": "Using machine learning to accelerate ecological research",
+  "published_at": "2019-08-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/using-machine-learning-to-accelerate-ecological-research",
+  "description": "The Serengeti is one of the last remaining sites in the world that hosts an intact community of large mammals. These animals roam over vast swaths of land, some migrating thousands of miles across mu…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Stig Petersen"
+    },
+    {
+      "@type": "Person",
+      "name": "Meredith Palmer"
+    },
+    {
+      "@type": "Person",
+      "name": "Ulrich Paquet"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a40ce87e99dbbf651b42b8be8ffbae0e43f3c0693b401f363de9d87140af0d14",
+  "word_count": 1252,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-machine-learning-to-accelerate-ecological-research",
+  "last_checked_at": "2026-11-16T11:04:58+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Importantly, this method shortens the data processing pipeline by up to 9 months, which has immense potential to help researchers in the field.",
+    "life-sciences": "The cameras are triggered by passing wildlife, capturing animal images frequently, across vast spatial scales, allowing researchers to study animal behaviour, distribution, and demography with great spatial and temporal resolution."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:58+00:00",
+  "content_updated_at": "2026-11-16T11:04:58+00:00",
+  "path": "articles/google/2019/0950273a6086febe3c7b",
+  "classification_input_hash": "8c5e04b1061d05807ae28091043a5cb10bc9aa017332d2a70513a5c2a013f4ab"
+}

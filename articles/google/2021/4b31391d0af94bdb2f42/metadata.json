@@ -1,0 +1,47 @@
+{
+  "id": "4b31391d0af94bdb2f42",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/08/better-understand-how-youre-spending.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Better understand how you’re spending your time in Google Calendar",
+  "published_at": "2021-08-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6783207987363130649",
+  "aliases": [],
+  "feed_published_at": "2021-08-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/08/better-understand-how-youre-spending.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-08-30",
+  "content_hash": "4bbf866afa0753cea48f406771cf8c664abd3983ba4b27e68cbcef6d9d3ba14c",
+  "word_count": 446,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/08/better-understand-how-youre-spending.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Time Insights can show you this data, and help you plan your time better."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/4b31391d0af94bdb2f42",
+  "classification_input_hash": "8343b4ae77bce4304a4658b68c123599546dcbe3e6ff999ac1b6c703657a5211"
+}

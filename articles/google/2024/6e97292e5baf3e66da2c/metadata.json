@@ -1,0 +1,91 @@
+{
+  "id": "6e97292e5baf3e66da2c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:09+00:00",
+  "title": "Our next-generation model: Gemini 1.5",
+  "published_at": "2024-02-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024",
+  "description": "Gemini 1.5 delivers dramatically enhanced performance, with a breakthrough in long-context understanding across modalities.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1701.06538",
+    "https://arxiv.org/abs/2006.16668",
+    "https://arxiv.org/abs/2101.03961",
+    "https://arxiv.org/abs/2309.16575",
+    "https://arxiv.org/abs/2403.05530",
+    "https://github.com/gkamradt/LLMTest_NeedleInAHaystack"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1701.06538",
+      "label": "Mixture-of-Experts"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06538",
+      "label": "MoE"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06538",
+      "label": "Sparsely-Gated MoE"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.16668",
+      "label": "GShard-Transformer"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.03961",
+      "label": "Switch-Transformer,"
+    },
+    {
+      "url": "https://github.com/gkamradt/LLMTest_NeedleInAHaystack",
+      "label": "Needle In A Haystack"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.16575",
+      "label": "Machine Translation from One Book"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.05530",
+      "label": "novel research on safety risks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.05530",
+      "label": "conducting extensive evaluations"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a1e14d17795a6e1883e73643b3a68e0a430aa5b1593db85646d6ee5df4531cf7",
+  "word_count": 1527,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-gemini-next-generation-model-february-2024",
+  "last_checked_at": "2026-11-16T11:08:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Depending on the type of input given, MoE models learn to selectively activate only the most relevant expert pathways in its neural network."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:16+00:00",
+  "content_updated_at": "2026-11-16T11:08:16+00:00",
+  "path": "articles/google/2024/6e97292e5baf3e66da2c",
+  "classification_input_hash": "d0a6cb702305fbe16351c29b90fe8c5dedb816dbe112ce87cae3795ee3bc915d"
+}

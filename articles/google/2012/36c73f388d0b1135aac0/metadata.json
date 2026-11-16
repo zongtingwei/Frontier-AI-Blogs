@@ -1,0 +1,47 @@
+{
+  "id": "36c73f388d0b1135aac0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/04/new-google-apps-calendar-interop-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New: Google Apps Calendar Interop for Microsoft® Exchange",
+  "published_at": "2012-04-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5455493198278719663",
+  "aliases": [],
+  "feed_published_at": "2012-04-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/04/new-google-apps-calendar-interop-for.html",
+  "language": "en",
+  "page_published_at": "2012-04-12",
+  "content_hash": "22815c09e3c1940c814cd9b608dd72ef50d0196a0196a5f6754483d244262905",
+  "word_count": 102,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/04/new-google-apps-calendar-interop-for.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This enables users in one calendar system to view the availability of users in the other system before scheduling a meeting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/36c73f388d0b1135aac0",
+  "classification_input_hash": "c86c02d07e12a2f77b8dce4d7e5bbfe7af9cc51d8a1e7e55a0e010863772bd78"
+}

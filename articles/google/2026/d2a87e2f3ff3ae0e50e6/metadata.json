@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T07:13:05+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "Connect Google Wallet to Gemini for personal finance insights",
   "published_at": "2026-11-13",
   "feed_published_at": "2026-11-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:27+00:00",
+  "last_attempt_at": "2026-11-16T11:13:52+00:00",
   "modified_at": "2026-11-13",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app",
   "description": "Get personalized finance insights by connecting Google Wallet to Gemini. Track spending, manage budgets, and find subscriptions. See how it works.",
@@ -29,7 +30,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app",
-  "last_checked_at": "2026-11-16T07:13:29+00:00",
+  "last_checked_at": "2026-11-16T11:13:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +44,7 @@
   "first_archived_at": "2026-11-16T07:13:29+00:00",
   "content_updated_at": "2026-11-16T07:13:29+00:00",
   "path": "articles/google/2026/d2a87e2f3ff3ae0e50e6",
-  "classification_input_hash": "8770aec421e41022c59b7bdb8192bf8e7f17f0ab5e5e820ef664e0239212dbe0"
+  "classification_input_hash": "8770aec421e41022c59b7bdb8192bf8e7f17f0ab5e5e820ef664e0239212dbe0",
+  "aliases": [],
+  "sitemap_lastmod": "2026-11-13"
 }

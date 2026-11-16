@@ -1,0 +1,43 @@
+{
+  "id": "026402f58a433835d9ca",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/investing-in-eastern-europes-ai-future",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:08+00:00",
+  "title": "Investing in Eastern Europe’s AI future",
+  "published_at": "2022-04-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/investing-in-eastern-europes-ai-future",
+  "description": "It was an honor and a privilege to attend a special event in the Bulgarian capital, Sofia, today to launch INSAIT, the Institute for Computer Science, Artificial Intelligence and Technology. INSAIT is a new AI and computer science research institute that will provide truly world-class facilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Slav Petrov"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a956504e130d969157a2e329e01a07671486bcf3b32b902d900822776d6c3e3",
+  "word_count": 345,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/investing-in-eastern-europes-ai-future",
+  "last_checked_at": "2026-11-16T11:09:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:15+00:00",
+  "content_updated_at": "2026-11-16T11:09:15+00:00",
+  "path": "articles/google/2022/026402f58a433835d9ca",
+  "classification_input_hash": "602334f123b884dca216d0985cda8c3c375cf6ffb5c55fcdf6f5531b09f73307"
+}

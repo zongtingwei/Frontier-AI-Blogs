@@ -1,0 +1,17 @@
+# A general reinforcement learning algorithm that masters chess, shogi and Go through self-play
+
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+
+Report date:  Date not specified
+
+AlphaZero is a generalized self-play reinforcement learning algorithm, a universal version of AlphaGo Zero: a deep neural network takes board positions as input and outputs move probabilities and expected outcome, combined with a general Monte Carlo tree search, using no domain knowledge beyond the game rules, no opening books or endgame tables. Changes from AlphaGo Zero include estimating expected results (to handle draws in chess and shogi), dropping the board-symmetry assumption, and maintaining a single continuously updated network. All three games used the same architecture (19 residual blocks, 256 convolutional filters) and hyperparameters except exploration noise and learning rate schedules; training ran 700,000 steps each (chess ~9 hours, shogi ~12 hours, Go ~13 days) using 5,000 first-generation TPUs for self-play and 16 second-generation TPUs for training. AlphaZero beat 2016 TCEC champion Stockfish 8 155-6 in 1000 chess games, beat 2017 CSA champion Elmo with 91.2% overall win rate (98.2% playing Black) in shogi, and beat AlphaGo Zero with a 61% win rate in Go. It searched only ~60,000 positions per second (Stockfish ~60 million, Elmo ~25 million); with thinking time compressed to 1/10 of its opponent's it still beat Stockfish, but with 1/100 the time it scored only 46% against Elmo, not winning overall.
+
+## Practical use
+
+Useful for understanding the specific algorithmic differences between AlphaZero and AlphaGo Zero (expected-result estimation, removal of symmetry assumptions, single continuously updated network), training configurations, and match evaluation conditions. The supplementary materials provide pseudocode, input/action representation details, and roughly 310 complete game records, suitable as a reference for reproducing or teaching combined self-play RL and MCTS.
+
+## Evidence and limitations
+
+Results cover only chess, shogi, and Go, fully information games with known rules and two players, and cannot be directly generalized to other domains. Opponent programs ran on their designed hardware (44 CPU cores) while AlphaZero used TPUs, so hardware is not directly comparable; match and Elo results were reported by the authors, with Stockfish/Elmo versions and time controls per the original settings, and training time reflects the hardware of that era, not current reproduction costs.
+
+[Source](https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf)

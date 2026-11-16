@@ -1,0 +1,47 @@
+{
+  "id": "4f0c78487ca3c04256f0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/carrier-link-for-google-voice.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Carrier Link for Google Voice",
+  "published_at": "2026-06-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8730443030347700581",
+  "aliases": [],
+  "feed_published_at": "2026-06-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:57+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/carrier-link-for-google-voice.html",
+  "language": "en",
+  "page_published_at": "2026-06-15",
+  "content_hash": "13d43507c3066fb17361f7f413a7b539c6c39f03f749a21a451446ca1c1ccae4",
+  "word_count": 324,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/carrier-link-for-google-voice.html",
+  "last_checked_at": "2026-11-16T11:04:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This simplifies the process of setting up a cloud phone system, allowing customers to make and receive calls with payment handled by their local carrier and minimal configuration."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:57+00:00",
+  "content_updated_at": "2026-11-16T11:04:57+00:00",
+  "path": "articles/google/2026/4f0c78487ca3c04256f0",
+  "classification_input_hash": "1e2bb0424450fd4e4968d7b0d134b68a005bb62c2a26108e3e7e6b06a2ad6725"
+}

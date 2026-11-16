@@ -1,0 +1,261 @@
+{
+  "id": "0d962cb696d54b20f8f9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/fast-reinforcement-learning-through-the-composition-of-behaviours",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:43+00:00",
+  "title": "Fast reinforcement learning through the composition of behaviours",
+  "published_at": "2020-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/fast-reinforcement-learning-through-the-composition-of-behaviours",
+  "description": "Imagine if you had to learn how to chop, peel and stir all over again every time you wanted to learn a new recipe. In many machine learning systems, agents often have to learn entirely from scratch w…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "André Barreto"
+    },
+    {
+      "@type": "Person",
+      "name": "Shaobo Hou"
+    },
+    {
+      "@type": "Person",
+      "name": "Diana Borsa"
+    },
+    {
+      "@type": "Person",
+      "name": "David Silver"
+    },
+    {
+      "@type": "Person",
+      "name": "Doina Precup"
+    }
+  ],
+  "resources": [
+    "http://gershmanlab.webfactional.com/pubs/Tsividis17.pdf",
+    "http://homes.sice.indiana.edu/natarasr/Papers/var-reward.pdf",
+    "http://proceedings.mlr.press/v37/schaul15.pdf",
+    "http://proceedings.mlr.press/v80/barreto18a/barreto18a.pdf",
+    "http://proceedings.mlr.press/v97/hunt19a/hunt19a.pdf",
+    "http://www.gatsby.ucl.ac.uk/~dayan/papers/d93b.pdf",
+    "https://ai.stanford.edu/~ang/papers/icml04-apprentice.pdf",
+    "https://arxiv.org/abs/1606.02396",
+    "https://arxiv.org/abs/1606.05312",
+    "https://arxiv.org/abs/1610.05182",
+    "https://arxiv.org/abs/1611.02779",
+    "https://arxiv.org/abs/1611.05763",
+    "https://arxiv.org/abs/1703.01161",
+    "https://arxiv.org/abs/1803.06773",
+    "https://arxiv.org/abs/1804.03758",
+    "https://arxiv.org/abs/1901.11437",
+    "https://arxiv.org/abs/1911.08265",
+    "https://arxiv.org/abs/2009.07888",
+    "https://arxiv.org/pdf/1812.07626",
+    "https://arxiv.org/pdf/1901.10964",
+    "https://github.com/google-deepmind",
+    "https://homes.cs.washington.edu/~jovan/papers/dasilva-2009-lbc.pdf",
+    "https://openaccess.thecvf.com/content_ICCV_2017/papers/Zhu_Visual_Semantic_Planning_ICCV_2017_paper.pdf",
+    "https://papers.nips.cc/paper/8700-successor-uncertainties-exploration-and-uncertainty-in-temporal-difference-learning.pdf",
+    "https://papers.nips.cc/paper/9104-better-transfer-learning-with-inferred-successor-maps.pdf",
+    "https://papers.nips.cc/paper/9522-a-neurally-plausible-model-learns-successor-representations-in-partially-observable-environments.pdf",
+    "https://people.eecs.berkeley.edu/~russell/papers/ml03-qdecomp.pdf",
+    "https://www.biorxiv.org/content/10.1101/815332v1",
+    "https://www.biorxiv.org/content/10.1101/815332v1.full.pdf",
+    "https://www.biorxiv.org/content/10.1101/856849v3",
+    "https://www.cs.swarthmore.edu/~meeden/DevelopmentalRobotics/horde1.pdf",
+    "https://www.ijcai.org/Proceedings/03/Papers/233.pdf",
+    "https://www.ijcai.org/Proceedings/2019/0458.pdf",
+    "https://www.jmlr.org/papers/volume10/taylor09a/taylor09a.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1911.08265",
+      "label": "chess"
+    },
+    {
+      "url": "http://gershmanlab.webfactional.com/pubs/Tsividis17.pdf",
+      "label": "study"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/9522-a-neurally-plausible-model-learns-successor-representations-in-partially-observable-environments.pdf",
+      "label": "here"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v80/barreto18a/barreto18a.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.02396",
+      "label": "here"
+    },
+    {
+      "url": "https://www.cs.swarthmore.edu/~meeden/DevelopmentalRobotics/horde1.pdf",
+      "label": "general value functions"
+    },
+    {
+      "url": "https://ai.stanford.edu/~ang/papers/icml04-apprentice.pdf",
+      "label": "other contexts"
+    },
+    {
+      "url": "http://proceedings.mlr.press/v37/schaul15.pdf",
+      "label": "recent approaches"
+    },
+    {
+      "url": "http://homes.sice.indiana.edu/natarasr/Papers/var-reward.pdf",
+      "label": "Mehta et al."
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.05312",
+      "label": "proposed"
+    },
+    {
+      "url": "https://www.jmlr.org/papers/volume10/taylor09a/taylor09a.pdf",
+      "label": "transfer learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.07888",
+      "label": "resurgence"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/815332v1",
+      "label": "study"
+    },
+    {
+      "url": "http://www.gatsby.ucl.ac.uk/~dayan/papers/d93b.pdf",
+      "label": "Improving Generalisation for Temporal Difference Learning: The Successor Representation."
+    },
+    {
+      "url": "https://ai.stanford.edu/~ang/papers/icml04-apprentice.pdf",
+      "label": "Apprenticeship Learning Via Inverse Reinforcement Learning."
+    },
+    {
+      "url": "https://www.cs.swarthmore.edu/~meeden/DevelopmentalRobotics/horde1.pdf",
+      "label": "Horde: A Scalable Real-time Architecture for Learning Knowledge from Unsupervised Sensorimotor Interaction."
+    },
+    {
+      "url": "http://proceedings.mlr.press/v37/schaul15.pdf",
+      "label": "Universal Value Function Approximators."
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.02396",
+      "label": "Deep Successor Reinforcement Learning."
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content_ICCV_2017/papers/Zhu_Visual_Semantic_Planning_ICCV_2017_paper.pdf",
+      "label": "Visual Semantic Planning Using Deep Successor Representations."
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.03758",
+      "label": "Universal Successor Representations for Transfer Reinforcement Learning."
+    },
+    {
+      "url": "https://www.ijcai.org/Proceedings/2019/0458.pdf",
+      "label": "Successor Options: An Option Discovery Framework for Reinforcement Learning."
+    },
+    {
+      "url": "https://papers.nips.cc/paper/8700-successor-uncertainties-exploration-and-uncertainty-in-temporal-difference-learning.pdf",
+      "label": "Successor Uncertainties: Exploration and Uncertainty in Temporal Difference Learning."
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.11437",
+      "label": "Successor Features Combine Elements of Model-Free and Model-based Reinforcement Learning."
+    },
+    {
+      "url": "https://www.ijcai.org/Proceedings/03/Papers/233.pdf",
+      "label": "Multiple-Goal Reinforcement Learning with Modular Sarsa(O)."
+    },
+    {
+      "url": "https://people.eecs.berkeley.edu/~russell/papers/ml03-qdecomp.pdf",
+      "label": "Q-decomposition for Reinforcement Learning Agents."
+    },
+    {
+      "url": "https://homes.cs.washington.edu/~jovan/papers/dasilva-2009-lbc.pdf",
+      "label": "Linear Bellman combination for control of character animation."
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01161",
+      "label": "Feudal Networks for Hierarchical Reinforcement Learning."
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.06773",
+      "label": "Composable Deep Reinforcement Learning for Robotic Manipulation."
+    },
+    {
+      "url": "https://www.jmlr.org/papers/volume10/taylor09a/taylor09a.pdf",
+      "label": "Transfer Learning for Reinforcement Learning Domains: A Survey."
+    },
+    {
+      "url": "http://homes.sice.indiana.edu/natarasr/Papers/var-reward.pdf",
+      "label": "Transfer in Variable-Reward Hierarchical Reinforcement Learning."
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.05182",
+      "label": "Learning and Transfer of Modulated Locomotor Controllers."
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.05763",
+      "label": "Learning to Reinforcement Learn."
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.02779",
+      "label": "RL2: Fast Reinforcement Learning via Slow Reinforcement Learning."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1901.10964",
+      "label": "Transfer in Deep Reinforcement Learning Using Successor Features and Generalised Policy Improvement."
+    },
+    {
+      "url": "http://proceedings.mlr.press/v97/hunt19a/hunt19a.pdf",
+      "label": "Composing Entropic Policies Using Divergence Correction."
+    },
+    {
+      "url": "https://arxiv.org/pdf/1812.07626",
+      "label": "Universal Successor Features Approximators."
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.07888",
+      "label": "Transfer Learning in Deep Reinforcement Learning: A Survey."
+    },
+    {
+      "url": "https://papers.nips.cc/paper/9104-better-transfer-learning-with-inferred-successor-maps.pdf",
+      "label": "Better Transfer Learning with Inferred Successor Maps."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/815332v1.full.pdf",
+      "label": "Multi-Task Reinforcement Learning in Humans."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/856849v3",
+      "label": "Linear Reinforcement Learning: Flexible Reuse of Computation in Planning, Grid Fields, and Cognitive Control."
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "758e557446daaf9a003d106e3a5085946c04842f287bd63ae315d9ef43e04e19",
+  "word_count": 5157,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/fast-reinforcement-learning-through-the-composition-of-behaviours",
+  "last_checked_at": "2026-11-16T11:03:50+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:50+00:00",
+  "content_updated_at": "2026-11-16T11:03:50+00:00",
+  "path": "articles/google/2020/0d962cb696d54b20f8f9",
+  "classification_input_hash": "78989a70384baabbae278bc37a31d486de10b562a69f324e5604aa7fe5dbc30e"
+}

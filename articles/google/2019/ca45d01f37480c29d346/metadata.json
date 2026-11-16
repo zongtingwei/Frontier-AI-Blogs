@@ -1,0 +1,55 @@
+{
+  "id": "ca45d01f37480c29d346",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/advanced-machine-learning-helps-play-store-users-discover-personalised-apps",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:04+00:00",
+  "title": "Advanced machine learning helps Play Store users discover personalised apps",
+  "published_at": "2019-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/advanced-machine-learning-helps-play-store-users-discover-personalised-apps",
+  "description": "Over the past few years we've applied DeepMind's technology to Google products and infrastructure, with notable successes like reducing the amount of energy needed for cooling data centers, and exten…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1706.03762",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "a Transformer model"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "535271e54979ff1a50d6344c0fcf3d20cd22a77d608d2ca68032702963c145b7",
+  "word_count": 1494,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/advanced-machine-learning-helps-play-store-users-discover-personalised-apps",
+  "last_checked_at": "2026-11-16T11:03:07+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:07+00:00",
+  "content_updated_at": "2026-11-16T11:03:07+00:00",
+  "path": "articles/google/2019/ca45d01f37480c29d346",
+  "classification_input_hash": "d965317887869f5dc8ba7ec5a9c26262970d09487037798b5922faacb81a6dc7"
+}

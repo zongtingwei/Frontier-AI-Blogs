@@ -1,0 +1,60 @@
+{
+  "id": "cf31cb491fa3c7b568b7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eu-data-protection-authorities-confirm-compliance-google-cloud-commitments-international-data-flows",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-02-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:19+00:00",
+  "title": "EU data protection authorities confirm compliance of Google Cloud commitments for international data flows",
+  "published_at": "2017-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-02-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eu-data-protection-authorities-confirm-compliance-google-cloud-commitments-international-data-flows",
+  "description": "Today we're pleased to announce that the European Union’s Data Protection Authorities have confirmed that Google Cloud services’ contractual commitments fully meet the requirements to legally frame transfers of data from the EU to the rest of the world, in accordance with EU Data Protection Directive 95/46/EC.",
+  "author": {
+    "@type": "Person",
+    "name": "Marc Crandall"
+  },
+  "resources": [
+    "http://ec.europa.eu/justice/data-protection/article-29/documentation/opinion-recommendation/files/2014/wp226_en.pdf",
+    "https://cloud.google.com/files/2016-12-30_Common_Opinion_for_G-Suite.pdf",
+    "https://cloud.google.com/files/2016-12-30_Common_Opinion_for_Google_Cloud_Platform.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://ec.europa.eu/justice/data-protection/article-29/documentation/opinion-recommendation/files/2014/wp226_en.pdf",
+      "label": "Working Paper (WP) 226"
+    },
+    {
+      "url": "https://cloud.google.com/files/2016-12-30_Common_Opinion_for_G-Suite.pdf",
+      "label": "G Suite"
+    },
+    {
+      "url": "https://cloud.google.com/files/2016-12-30_Common_Opinion_for_Google_Cloud_Platform.pdf",
+      "label": "Google Cloud Platform"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a8f0e94eed1bdc288cf8b03f50de4906086f4e39516c2176f22075a480e4d7e3",
+  "word_count": 640,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eu-data-protection-authorities-confirm-compliance-google-cloud-commitments-international-data-flows",
+  "last_checked_at": "2026-11-16T11:21:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:30+00:00",
+  "content_updated_at": "2026-11-16T11:21:30+00:00",
+  "path": "articles/google/2017/cf31cb491fa3c7b568b7",
+  "classification_input_hash": "5154ff5260c49f9b4c50d6037495091a5e38d943c2f16784c136de2ab7db1e41"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "9a9d97417eab9e9d7741",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/07/new-device-management-api-available-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "New device management API available in beta",
+  "published_at": "2020-07-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-190959844318062321",
+  "aliases": [],
+  "feed_published_at": "2020-07-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/07/new-device-management-api-available-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-07-23",
+  "content_hash": "9c4a178c9743c35a082f82995ec6f9d85466851c37dfdc48bfc0a122ec6852b3",
+  "word_count": 230,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/07/new-device-management-api-available-in.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new API includes all the capabilities of the Admin SDK Directory API it will replace"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/9a9d97417eab9e9d7741",
+  "classification_input_hash": "1717b025daa1b5a8e3689a555ae478cc38a97e5a5591ebba30bec95815efc382"
+}

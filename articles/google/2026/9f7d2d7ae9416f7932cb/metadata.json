@@ -1,0 +1,47 @@
+{
+  "id": "9f7d2d7ae9416f7932cb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/producerai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:36+00:00",
+  "title": "ProducerAI: Your music creation partner, now in Google Labs",
+  "published_at": "2026-02-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/producerai",
+  "description": "ProducerAI is joining Google Labs to help creatives grow, learn and make the music they imagine.",
+  "author": {
+    "@type": "Person",
+    "name": "Elias Roman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "df34716b2d32b9e20645a45ec8aa552f5485bae3c484bba811495208f4c03213",
+  "word_count": 626,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/producerai",
+  "last_checked_at": "2026-11-16T11:18:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The model understands musicality – from rhythm to arrangement – and includes granular controls over parameters like tempo and time-aligned lyrics."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:46+00:00",
+  "content_updated_at": "2026-11-16T11:18:46+00:00",
+  "path": "articles/google/2026/9f7d2d7ae9416f7932cb",
+  "classification_input_hash": "3ba92e676c6c09d6fe874e935d374b6b87fa165fe10d05dc78e3c84dbcdf04ab"
+}

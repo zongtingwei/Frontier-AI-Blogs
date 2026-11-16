@@ -1,0 +1,49 @@
+{
+  "id": "5a078507f164d60db731",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/adding-folder-support-to-gemini-in-side-panel-of-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Adding folder support to Gemini in the side panel of Google Drive",
+  "published_at": "2024-12-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3195976561802588904",
+  "aliases": [],
+  "feed_published_at": "2024-12-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/adding-folder-support-to-gemini-in-side-panel-of-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-11",
+  "content_hash": "1cf47bae750b37f60a75dbbe46825f82a0161db06ad49537ba9b4a1b1d33ee5e",
+  "word_count": 366,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/adding-folder-support-to-gemini-in-side-panel-of-google-drive.html",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "after indicating a specific folder via an @-mention, you can ask Gemini to find files in the folder or write a summary of the folder’s content.",
+    "productivity": "Navigate to a folder, and click on the “Summarize this folder” button"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2024/5a078507f164d60db731",
+  "classification_input_hash": "64289e774e43318f018908ef4bc9a08028ccff679363a29d24be55248631a4a0"
+}

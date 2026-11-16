@@ -9,7 +9,7 @@
   "description": null,
   "url": "https://www.anthropic.com/claude-fable-5-mythos-5-system-card",
   "canonical_url": "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
-  "final_url": "https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&%20Claude%20Mythos%205%20System%20Card.pdf",
+  "final_url": "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
   "aliases": [
     "https://assets.claude.com/57a52ea7d8f0e54e8a542e908266086df425cdf5.pdf",
     "https://www-cdn.anthropic.com/57a52ea7d8f0e54e8a542e908266086df425cdf5/Claude%20Fable%205%20&%20Claude%20Mythos%205%20System%20Card.pdf",
@@ -46,7 +46,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:54:58+00:00",
-  "last_checked_at": "2026-11-13T15:06:15+00:00",
+  "last_checked_at": "2026-11-16T15:18:36+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/improving-alignment-security-efforts",

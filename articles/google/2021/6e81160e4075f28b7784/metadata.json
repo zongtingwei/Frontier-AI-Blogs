@@ -1,0 +1,47 @@
+{
+  "id": "6e81160e4075f28b7784",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/finding-any-cartier-watch-under-3-seconds",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:01+00:00",
+  "title": "Finding any Cartier watch in under 3 seconds",
+  "published_at": "2021-05-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/finding-any-cartier-watch-under-3-seconds",
+  "description": "Cartier turned to Google Cloud to build an app that searches their vast catalog of timepieces — in no time at all.",
+  "author": {
+    "@type": "Person",
+    "name": "Alex Erfurt"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4f5dabf12dd9a13ac04fd93775e94a2ebb9f999654cdc44d2c11fd1b6ee7ceeb",
+  "word_count": 751,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/finding-any-cartier-watch-under-3-seconds",
+  "last_checked_at": "2026-11-16T11:19:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The app would use an image to find detailed information about any watch the Maison had ever designed"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:11+00:00",
+  "content_updated_at": "2026-11-16T11:19:11+00:00",
+  "path": "articles/google/2021/6e81160e4075f28b7784",
+  "classification_input_hash": "be17c2973cfaf873551891b38463df4f27df165decaa80e9a0c417d1d6bd66ba"
+}

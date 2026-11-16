@@ -1,0 +1,48 @@
+{
+  "id": "7aff43f6462563ef8693",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/seed-stem-计划-分子逆合成挑战赛启动",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true"
+  ],
+  "title": "Seed STEM 计划｜分子逆合成挑战赛启动",
+  "published_at": "2026-11-16",
+  "source_language": "zh",
+  "source_identity": "seed:1794791950696",
+  "aliases": [],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/seed-stem-%E8%AE%A1%E5%88%92-%E5%88%86%E5%AD%90%E9%80%86%E5%90%88%E6%88%90%E6%8C%91%E6%88%98%E8%B5%9B%E5%90%AF%E5%8A%A8",
+  "description": "Seed STEM 计划｜分子逆合成挑战赛启动",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "70b6cd942594eb40133b60f8b6c89c3c6cd5a45c1a3e8435566a34c4f2d056be",
+  "word_count": 404,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/seed-stem-%E8%AE%A1%E5%88%92-%E5%88%86%E5%AD%90%E9%80%86%E5%90%88%E6%88%90%E6%8C%91%E6%88%98%E8%B5%9B%E5%90%AF%E5%8A%A8",
+  "last_checked_at": "2026-11-16T11:17:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "AI 辅助蛋白质结构预测与设计，帮助研究疾病成因、寻找更有效的治疗方案"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:30+00:00",
+  "content_updated_at": "2026-11-16T11:17:30+00:00",
+  "path": "articles/bytedance/2026/7aff43f6462563ef8693",
+  "classification_input_hash": "c4a44284cba3d9e072016551aacbe61479326cb0524f2c854a0a2b3b5e5ae3ba"
+}

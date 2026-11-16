@@ -1,0 +1,43 @@
+{
+  "id": "d8381e10cff91a853b11",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/imagine-if",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:20+00:00",
+  "title": "Gen AI is bringing New Yorkers' imagination to life",
+  "published_at": "2025-11-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/imagine-if",
+  "description": "‘Imagine If…’ lets New Yorkers submit artistic visions of New York City and see them brought to life my local artists.",
+  "author": {
+    "@type": "Person",
+    "name": "Matthieu Kim Lorrain"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ae5e7155276cf28e923fbbceef92f38c7d45824dc4a5757f265a1a4fc2e702ab",
+  "word_count": 835,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/imagine-if",
+  "last_checked_at": "2026-11-16T11:18:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:31+00:00",
+  "content_updated_at": "2026-11-16T11:18:31+00:00",
+  "path": "articles/google/2025/d8381e10cff91a853b11",
+  "classification_input_hash": "a4efc8922c782b3f650f1ab270712b138cd42154bf627c297a28b0fd9a7e60bb"
+}

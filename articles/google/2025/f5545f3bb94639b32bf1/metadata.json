@@ -1,0 +1,49 @@
+{
+  "id": "f5545f3bb94639b32bf1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ai-business-trends-report-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:48+00:00",
+  "title": "5 ways AI agents will transform the way we work in 2026",
+  "published_at": "2025-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ai-business-trends-report-2026",
+  "description": "Our Google Cloud 2026 AI Agent Trends Report forecasts 2026 will be the year AI agents fundamentally reshape business.",
+  "author": {
+    "@type": "Person",
+    "name": "Anil Jain"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "736a335171dc0c428a0f0c71a4f16e62525db0f0b8cdc17124dd95ed5f64f616",
+  "word_count": 677,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ai-business-trends-report-2026",
+  "last_checked_at": "2026-11-16T11:18:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "AI agents can now understand a goal, semi-autonomously develop a multi-step plan, and take actions on your behalf",
+    "productivity": "More than 57,000 team members at Telus are regularly using AI and saving 40 minutes per AI interaction"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:59+00:00",
+  "content_updated_at": "2026-11-16T11:18:59+00:00",
+  "path": "articles/google/2025/f5545f3bb94639b32bf1",
+  "classification_input_hash": "ee4a9114f4cde341b6c8d52d806adee5df6eb9418a0881be85ffbd4e23121e3e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2a016d3ecd8704dbf48c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/09/priority-in-google-drive-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "New intelligent file suggestions and organization with Priority in Drive Beta",
+  "published_at": "2018-09-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8292498870760876333",
+  "aliases": [],
+  "feed_published_at": "2018-09-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/09/priority-in-google-drive-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-09-19",
+  "content_hash": "2c2f4eaca0b47e6b26381ccc293b6752340977cf4f10c885c0ca14ca6cc1945d",
+  "word_count": 330,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/09/priority-in-google-drive-beta.html",
+  "last_checked_at": "2026-11-16T11:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "machine learning to suggest files you might need to work on and has “workspaces” to help you organize files"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:33+00:00",
+  "content_updated_at": "2026-11-16T11:12:33+00:00",
+  "path": "articles/google/2018/2a016d3ecd8704dbf48c",
+  "classification_input_hash": "5132bdba26d7fff9ec1ca90497389b3cd4a2d5bed32c59fe1bb74adbbe13fb88"
+}

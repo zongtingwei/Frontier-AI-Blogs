@@ -1,0 +1,47 @@
+{
+  "id": "7f2184568d834e1d773e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/google-for-mexico",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-07-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:11+00:00",
+  "title": "Google for Mexico: Improving Mexicans’ lives through technology",
+  "published_at": "2019-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-07-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/google-for-mexico",
+  "description": "At our first Google for Mexico we presented our main products, programs and initiatives focused on empowering Mexicans with technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Maria Teresa Arnal"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f608d797ff7efc1ccbcfa92583ddac84f5d2df055d28970a4b450aa2321c33e6",
+  "word_count": 1128,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/google-for-mexico",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "They recently looked at traffic patterns during peak hours and determined when commercial trucks should enter the city and where they should park."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/7f2184568d834e1d773e",
+  "classification_input_hash": "16f8c4c723f9fa11d1888dc926fc77af65b747c945c2eb2a91438108f1b80bdd"
+}

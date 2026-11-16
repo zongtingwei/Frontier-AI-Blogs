@@ -1,0 +1,48 @@
+{
+  "id": "bfd1eaf8468328e789ab",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/字节跳动与清华-air-成立联合研究中心-推动大模型产学研合作",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=84&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=80&order_desc=true"
+  ],
+  "title": "字节跳动与清华 AIR 成立联合研究中心，推动大模型产学研合作",
+  "published_at": "2024-10-11",
+  "source_language": "zh",
+  "source_identity": "seed:1763530704765",
+  "aliases": [],
+  "feed_published_at": "2024-10-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E4%B8%8E%E6%B8%85%E5%8D%8E-air-%E6%88%90%E7%AB%8B%E8%81%94%E5%90%88%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83-%E6%8E%A8%E5%8A%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BA%A7%E5%AD%A6%E7%A0%94%E5%90%88%E4%BD%9C",
+  "description": "字节跳动与清华 AIR 成立联合研究中心，推动大模型产学研合作",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "202edad1d365bcfa2c8eb59e2d5b22d78cf0fead945da15816d851bbf95f34cd",
+  "word_count": 733,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E4%B8%8E%E6%B8%85%E5%8D%8E-air-%E6%88%90%E7%AB%8B%E8%81%94%E5%90%88%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83-%E6%8E%A8%E5%8A%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%BA%A7%E5%AD%A6%E7%A0%94%E5%90%88%E4%BD%9C",
+  "last_checked_at": "2026-11-16T11:20:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SIA Lab 聚焦预训练大语言模型技术，致力于发展更为通用与可扩展的智能系统"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:00+00:00",
+  "content_updated_at": "2026-11-16T11:20:00+00:00",
+  "path": "articles/bytedance/2024/bfd1eaf8468328e789ab",
+  "classification_input_hash": "f74a59a98430883a63fcc9e94e98ae4b472b95f854a5bfd70f19b12896a8798d"
+}

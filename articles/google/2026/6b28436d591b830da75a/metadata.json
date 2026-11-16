@@ -1,0 +1,49 @@
+{
+  "id": "6b28436d591b830da75a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-agentic-capabilities",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:02+00:00",
+  "title": "Pomelli adds new ways to build brand content and design websites.",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-agentic-capabilities",
+  "description": "Pomelli is introducing AI agents that can help you design your brand book and launch a website.",
+  "author": {
+    "@type": "Person",
+    "name": "Daniel Adonai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d6dbb9d0ad0366bc7a1a11fd6ed56873d52f4a0dd5d947dd600e97d15b96fc21",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-agentic-capabilities",
+  "last_checked_at": "2026-11-16T11:18:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today, we’re making it even easier to create content for your business with new agentic capabilities.",
+    "productivity": "The Pomelli Agent helps you build your Business DNA or brand identity."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:13+00:00",
+  "content_updated_at": "2026-11-16T11:18:13+00:00",
+  "path": "articles/google/2026/6b28436d591b830da75a",
+  "classification_input_hash": "92d6df5a0c8426a5f4a01f677a176e63f6022549a1852fb00d501243ccfb5477"
+}

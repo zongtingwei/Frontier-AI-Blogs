@@ -1,0 +1,47 @@
+{
+  "id": "332bec2b752a921dc077",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:39+00:00",
+  "title": "Co-creating the future of fashion with Google",
+  "published_at": "2026-09-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week",
+  "description": "Google worked side-by-side with designers Jane Wade and Sergio Hudson to custom-design Google Flow tools to prep for NYFW.",
+  "author": {
+    "@type": "Person",
+    "name": "Yeawon Choi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "51f21a0f4bf47bbdb17376f80452e522e8e078a812389cf22e8c205d237e3a7e",
+  "word_count": 440,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-flow-fashion-week",
+  "last_checked_at": "2026-11-16T11:02:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The tool allowed her to curate hair, makeup, accessories, shoes, and garments on digital models, then play with the styling virtually."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:46+00:00",
+  "content_updated_at": "2026-11-16T11:02:46+00:00",
+  "path": "articles/google/2026/332bec2b752a921dc077",
+  "classification_input_hash": "13990e71c3241953f01fe65c34f88f952ee18c7fd47722e4a2ca620b65366150"
+}

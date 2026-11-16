@@ -1,0 +1,47 @@
+{
+  "id": "713788a80b3b1b9834e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:06+00:00",
+  "title": "Tips for getting the best image generation and editing in the Gemini app",
+  "published_at": "2025-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips",
+  "description": "Here are some tips for writing more effective prompts for image generation and editing in Gemini.",
+  "author": {
+    "@type": "Person",
+    "name": "Naina Raisinghani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5c81d4f8825e9a532e88239b15aa437f68164530a294567671215edd892c4e1d",
+  "word_count": 1324,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips",
+  "last_checked_at": "2026-11-16T11:08:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "By establishing a clearly defined character with specific details in the first prompt, you can use follow-up prompts to place that *same character* in entirely new contexts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:14+00:00",
+  "content_updated_at": "2026-11-16T11:08:14+00:00",
+  "path": "articles/google/2025/713788a80b3b1b9834e6",
+  "classification_input_hash": "764cf0c551ed7d78ccbf51c2755a81f5cdfbf8658d9f9ae3e744f8d0bf8a8434"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "04eb3ae2af02d250572a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-maker-toolkit-iot-ai-and-google-cloud-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:10+00:00",
+  "title": "The new maker toolkit: IoT, AI and Google Cloud Platform",
+  "published_at": "2017-11-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-maker-toolkit-iot-ai-and-google-cloud-platform",
+  "description": "Voice interaction is everywhere these days—via phones, TVs, laptops and smart home devices that use technology like the Google Assistant. And with the availability of maker-friendly offerings like Google AIY’s Voice Kit, the maker community has been getting in on the action and adding voice to their Internet of Things (IoT) projects.As avid makers ourselves, we wrote an open-source, maker-friendly tutorial to show developers how to piggyback on a Google Assistant-enabled device (Google Home, Pixel, Voice Kit, etc.) and add voice to their own projects. We also created an example application to help you connect your project with GCP-hosted web and mobile applications, or tap into sophisticated AI frameworks that can provide more natural conversational flow.Let’s take a look at what this tutorial, and our example application, can help you do.Particle Photon: the brains of the operationThe Photon microcontroller from Particle is an easy-to-use IoT prototyping board that comes with onboard Wi-Fi and USB support, and is compatible with the popular Arduino ecosystem. It’s also a great choice for internet-enabled projects: every Photon gets its own webhook in Particle Cloud, and Particle provides a host of additional integration options with its web-based IDE, JavaScript SDK and command-line interface. Most importantly for the maker community, Particle Photons are super affordable, starting at just $19.",
+  "author": {
+    "@type": "Person",
+    "name": "Vikram Tank"
+  },
+  "resources": [
+    "https://github.com/google/voice-iot-maker-demo/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/voice-iot-maker-demo/",
+      "label": "an example application"
+    },
+    {
+      "url": "https://github.com/google/voice-iot-maker-demo/",
+      "label": "on Github"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6c87594b593dcb88c35f66edc03af3ca38a5374e77b0a1ea590903bcdfedbde5",
+  "word_count": 1077,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-maker-toolkit-iot-ai-and-google-cloud-platform",
+  "last_checked_at": "2026-11-16T11:19:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The new maker toolkit: IoT, AI and Google Cloud Platform",
+    "productivity": "The new maker toolkit: IoT, AI and Google Cloud Platform"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:22+00:00",
+  "content_updated_at": "2026-11-16T11:19:22+00:00",
+  "path": "articles/google/2017/04eb3ae2af02d250572a",
+  "classification_input_hash": "9dda581cb22b7104d7603bdd5ff0fa1863fe797ef1221fe33de555cdc85e7e51"
+}

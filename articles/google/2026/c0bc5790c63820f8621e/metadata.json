@@ -1,0 +1,47 @@
+{
+  "id": "c0bc5790c63820f8621e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:30+00:00",
+  "title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
+  "published_at": "2026-04-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts",
+  "description": "Gemini 3.1 Flash TTS is now available across Google products.",
+  "author": {
+    "@type": "Person",
+    "name": "Vilobh Meshram"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "27e637c5e2b4a3753715275188c947717ab555e555604669e0447eda0100e718",
+  "word_count": 1027,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts",
+  "last_checked_at": "2026-11-16T11:17:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the latest text-to-speech model that delivers improved controllability, expressivity and quality"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:41+00:00",
+  "content_updated_at": "2026-11-16T11:17:41+00:00",
+  "path": "articles/google/2026/c0bc5790c63820f8621e",
+  "classification_input_hash": "666e4ab469ee17bbc5d8c89ea7acb57b5ad15483b7728f4d40d5ccd80549a166"
+}

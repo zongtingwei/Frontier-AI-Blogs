@@ -1,0 +1,44 @@
+{
+  "id": "48d8f786bd0fe98900ef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/zapbench-zebrafish-brains",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:35+00:00",
+  "title": "Our new research into zebrafish brains could help us predict brain activity.",
+  "published_at": "2025-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/zapbench-zebrafish-brains",
+  "description": "AI could one day help neuroscientists predict activity in the human brain, just like language models can predict the next word in a sentence.After more than a decade of …",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1138f4061be1dac5b4327394d4ceea89a37d3b8dc6d3e63640870e420306106a",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/zapbench-zebrafish-brains",
+  "last_checked_at": "2026-11-16T11:08:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "We developed ZAPBench from our 4D recording of the larval zebrafish brain, which captured the activity of 70,000 neurons"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:42+00:00",
+  "content_updated_at": "2026-11-16T11:08:42+00:00",
+  "path": "articles/google/2025/48d8f786bd0fe98900ef",
+  "classification_input_hash": "a95f0a7aac8edb88b3f57d45e9ee791d86363a76928baff447d57b274364248b"
+}

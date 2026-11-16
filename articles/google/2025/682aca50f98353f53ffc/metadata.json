@@ -6,10 +6,11 @@
   "first_seen_at": "2026-11-16T07:13:03+00:00",
   "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
   "discovered_via": [
-    "https://deepmind.google/blog/"
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
   ],
   "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms",
-  "last_attempt_at": "2026-11-16T07:13:25+00:00",
+  "last_attempt_at": "2026-11-16T11:13:58+00:00",
   "published_at": "2025-05-14",
   "date_source": "structured_metadata",
   "modified_at": "2026-07-07",
@@ -56,9 +57,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
-  "last_checked_at": "2026-11-16T07:13:28+00:00",
+  "last_checked_at": "2026-11-16T11:14:01+00:00",
   "last_error": null,
-  "etag": "\"0ol1RA\"",
+  "etag": "\"hzE7fA\"",
   "http_last_modified": null,
   "tags": [
     "llm",
@@ -72,5 +73,7 @@
   "first_archived_at": "2026-11-16T07:13:28+00:00",
   "content_updated_at": "2026-11-16T07:13:28+00:00",
   "path": "articles/google/2025/682aca50f98353f53ffc",
-  "classification_input_hash": "772857b185280d8dbea2e2cdd1f74f666c2e23debaa73c59b96d2cb603496ca1"
+  "classification_input_hash": "772857b185280d8dbea2e2cdd1f74f666c2e23debaa73c59b96d2cb603496ca1",
+  "aliases": [],
+  "sitemap_lastmod": "2026-07-07"
 }

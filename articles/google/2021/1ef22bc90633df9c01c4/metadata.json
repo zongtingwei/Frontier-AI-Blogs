@@ -1,0 +1,85 @@
+{
+  "id": "1ef22bc90633df9c01c4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/is-curiosity-all-you-need-on-the-utility-of-emergent-behaviours-from-curious-exploration",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:31+00:00",
+  "title": "Is Curiosity All You Need? On the Utility of Emergent Behaviours from Curious Exploration",
+  "published_at": "2021-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/is-curiosity-all-you-need-on-the-utility-of-emergent-behaviours-from-curious-exploration",
+  "description": "We argue that merely using curiosity for fast environment exploration or as a bonus reward for a specific task does not harness the full potential of this technique and misses useful skills. Instead,…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Oliver Groth"
+    },
+    {
+      "@type": "Person",
+      "name": "Markus Wulfmeier"
+    },
+    {
+      "@type": "Person",
+      "name": "Giulia Vezzani"
+    },
+    {
+      "@type": "Person",
+      "name": "Vibhavari Dasagi"
+    },
+    {
+      "@type": "Person",
+      "name": "Tim Hertweck"
+    },
+    {
+      "@type": "Person",
+      "name": "Roland Hafner"
+    },
+    {
+      "@type": "Person",
+      "name": "Nicolas Heess"
+    },
+    {
+      "@type": "Person",
+      "name": "Martin Riedmiller"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2109.08603",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2109.08603",
+      "label": "In this paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "837da410bbe3445f3305654e1c244235519cde297ff83b49f06fc64a6ac24faa",
+  "word_count": 1107,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/is-curiosity-all-you-need-on-the-utility-of-emergent-behaviours-from-curious-exploration",
+  "last_checked_at": "2026-11-16T11:04:39+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:39+00:00",
+  "content_updated_at": "2026-11-16T11:04:39+00:00",
+  "path": "articles/google/2021/1ef22bc90633df9c01c4",
+  "classification_input_hash": "30dccee942ff1a088f0e3af7aea8246b7c1ad7fbc7ac3bc4a0363bbd18a431fc"
+}

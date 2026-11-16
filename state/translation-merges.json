@@ -1,0 +1,242 @@
+{
+  "2a0e2633ec3b27d6e9b4": {
+    "target_id": "e18d5234286dc29dbb22",
+    "source_hashes": [
+      "52c5fe852ca96a686706bf08b97ebe49557aae3f9a4dc7358d750eef6f4f2584",
+      "bca0fc21747036e418e2a875887d77ef168999e976e0f3c0c87364967a40658a"
+    ],
+    "checked_at": "2026-11-16T15:41:20+00:00",
+    "reason": "The Traditional Chinese version is a localized translation of the same March 2023 announcement: it covers the identical claims — PaLM API & MakerSuite private preview, generative AI in Google Cloud (Vertex AI support, Generative AI App Builder, AI partner ecosystem), new Workspace generative AI writing features for trusted testers (Gmail/Docs drafts with tone adjustments, welcome-email example, 3 billion users figure), and the responsible-AI/AI Principles closing. Same hyperlinks, examples, and scope, only translated with minor reordering of intro sentences.",
+    "review_reason": "Both are versions of the same March 2023 announcement about generative AI for Google Workspace and developers. The Traditional Chinese article contains all the same central claims and examples: Smart Compose/auto-generated summaries with 3 billion Workspace users, Gmail/Docs draft generation with the manager's welcome-email example, PaLM API and MakerSuite private preview, Vertex AI generative AI support (text/images then audio/video), Generative AI App Builder for businesses/governments, new AI partnerships/programs, trusted tester availability, and the 'Scaling AI responsibly'/AI Principles section. Hyperlinks match throughout (e.g., developers.googleblog.com PaLM API/MakerSuite post, cloud.google.com generative AI for businesses, AI Principles page). Only minor differences: section order swapped (Workspace section placed later in English) and the English caption mentions 'job description' vs. Chinese 'draft,' plus slightly different slug/date formats — localized phrasing, not a separate launch or update.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "2411c18746ed45302781": {
+    "target_id": "5e571f6c41f386d2d804",
+    "source_hashes": [
+      "901daeb2ce575d4e7049c0c2aa9d9221c07f3a26787fef5f167606e395b3d786",
+      "5b0597ccc644858e40374a23d05399dfc17faf1645054b478bf6654cabbf7f7a"
+    ],
+    "checked_at": "2026-11-16T15:41:20+00:00",
+    "reason": "The zh-tw post is a localized version of the same I/O 2023 Bard announcement: identical structure (expansion to 180+ countries/territories, visual responses with Google Lens dog-caption example, coding upgrades incl. citations/dark theme/Replit export, Gmail & Docs export with pickleball example, Adobe Firefly unicorn-birthday-image example, partner list Kayak/OpenTable/ZipRecruiter/Instacart/Wolfram/Khan Academy) and same PaLM 2 framing and closing message. Only trivial differences: localized links (taiwan.googleblog.com), one missing sentence about Japanese/Korean and 40-language plans, and 'teaching fractions' rendered as 分子/分母 (numerator/denominator) — localized phrasing, not a different launch or update.",
+    "review_reason": "Both are Google I/O 2023 Bard update announcements with identical structure and content: <2 months since launch (7-year-old fractions anecdote), PaLM 2 migration, coding popularity, removing waitlist to 180+ countries, visual responses (New Orleans example), Google Lens dog photo caption example, coding upgrades (source citations, dark theme, Replit export), Gmail/Docs export (pickleball example), integrations with Docs/Drive/Gmail/Maps, Adobe Firefly unicorn birthday party example, and partners Kayak/OpenTable/ZipRecruiter/Instacart/Wolfram/Khan Academy. All examples, claims, and scope match. Only minor differences: the zh-TW version omits the paragraph noting Bard's Japanese/Korean availability and 40-language roadmap plus the AI Principles note — a localization trim of a minor subsection, not a distinct launch or materially different content.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "8b06a6f7c9a66b2c5f9d": {
+    "target_id": "8ed031574096e258a40e",
+    "source_hashes": [
+      "4e95f5afb94f3bf3928b5612bb5bd645f323c3b004800fe8f51a6d9fd9b1bc2b",
+      "3a0524c4c5b9c863bf14ca3307410fd1f8094f2f6047b068de861f77513d02e2"
+    ],
+    "checked_at": "2026-11-16T15:41:21+00:00",
+    "reason": "The zh-tw post is a full translation of the English 'Start building with Gemini 3' developer post: same launch (Gemini 3 Pro), same claims and figures (Terminal-Bench 2.0 54.2%, WebDev Arena 1487 Elo, $2/$12 per million tokens for ≤200k prompts, 1M-token context), same sections (Agentic coding, Google Antigravity, Gemini API bash tools, Vibe coding, Google AI Studio Build mode/annotations, multimodal understanding with visual/spatial/video reasoning, thinking level/media resolution/thought signatures closing bullets) and same demo apps and product links. Only localized phrasing differs; one demo link points to an internal preprod URL and an Android Studio link differs slightly, but these are minor localization/asset discrepancies, not a separate launch, update, or regional variant.",
+    "review_reason": "The zh-TW post is a faithful translation of the English 'Start building with Gemini 3' announcement. Both share identical structure and content: same headline claim (Gemini 3 as most intelligent model), identical pricing ($2/million input, $12/million output for ≤200k prompts), same Terminal-Bench 2.0 score (54.2%), same WebDev Arena 1487 Elo, same Google Antigravity launch description, same client-side bash tool and grounding/URL-context structured outputs feature, same MMMU-Pro/Video-MMMU multimodal claims with 1M-token context window, and identical closing sections (thinking level, media resolution, thought signatures, Build mode, 'I'm feeling lucky'). Differences are trivially localized: one link points to a preprod/staging retro game URL and another to a corp-internal aistudio-preprod link (mistakes in the translation), the Android Studio link URL differs (developer.android.com/gemini-in-android vs d.android.com/studio), and the zh-TW version omits the benchmarks comparison GIF. No separate launch, update, or regionally distinct claims exist — these are language versions of the same blog post.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "97c91747601c01c835e4": {
+    "target_id": "65a90f4fef75412cc51f",
+    "source_hashes": [
+      "1c872e9347742a8aa48b2ed774f964d8e5760a4792e3bb8c9333ded948e68831",
+      "8c31322db9f62366289306f95df76b544eadce92196ee24820906783ea325d42"
+    ],
+    "checked_at": "2026-11-16T15:41:21+00:00",
+    "reason": "The Traditional Chinese version is a direct localization of the English original: same headline (Bard's biggest upgrade with Gemini), same two-phase rollout (Gemini Pro today in English, Bard Advanced with Gemini Ultra early next year), same benchmark claims (6 of 8 benchmarks beating GPT-3.5 including MMLU and GSM8K), same third-party blind evaluation claim, same Mark Rober paper airplane example, same 170 countries/territories availability and text-only prompts initially, same Europe/languages expansion note, same safety checks/trusted tester program for Bard Advanced, same 'Google it' button safety reference, and same closing vision of Bard as the best AI collaborator. Only phrasing and link targets differ (localized Taiwan blog links).",
+    "review_reason": "The zh-tw article is a direct localized version of the English announcement 'Bard gets its biggest upgrade yet with Gemini'. Both cover the same launch: Gemini (Ultra/Pro/Nano) announced, Bard rolling out in two phases with tuned Gemini Pro in English today and Bard Advanced with Gemini Ultra early next year; identical benchmark claims (6 of 8 benchmarks beating GPT-3.5 including MMLU and GSM8K), the third-party blind-eval 'most preferred free chatbot' claim, the Mark Rober paper airplane collaboration, availability in 170+ countries/territories with Europe and more languages coming, safety/AI Principles framing with the 'Google it' button, and the same closing call to action and outbound links. The only differences are language, localized phrasing, and region-specific links — no distinct claims, examples, or scope.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "c015aa0799c72fc8b8f4": {
+    "target_id": "0fc456613b06c2609c50",
+    "source_hashes": [
+      "0affd78ec2179eacbed3e46f586e36af4d985692f0de6b569497bf406e97e41b",
+      "822ac0eb5540176546412bc4f17229ad958a6338949d466135fcd53597c70c66"
+    ],
+    "checked_at": "2026-11-16T15:41:21+00:00",
+    "reason": "Both are the February 2024 Bard update announcement with the same central claims: Gemini Pro expanding to 40+ languages and 230+ countries/territories (including Traditional Chinese), the LMSYS 'stunning leap' quote and third-party blind evaluation praise, the double-check 'G' feature expanding to 40+ languages, and free English-language image generation powered by Imagen 2 (including the identical 'dog riding a surfboard' example). Both close with the same safety/privacy commitments and bard.google.com call to action, and the zh-tw version even links the same LMSYS tweet. The zh-tw version is a shortened localization—it omits the SynthID watermarking paragraph, AI Principles mention, and the seven example image prompts—but this is content trimming in a localized version, not a materially different announcement; the claims, facts, examples and scope match.",
+    "review_reason": "Both posts are the same Bard update announcement (February 2024): Gemini Pro expanding to 40+ languages and 230+ countries (including Traditional Chinese), the double-check 'G' feature expanding to 40+ languages, and English-only image generation powered by Imagen 2, with the identical 'dog riding a surfboard' example and identical safety/filters language (limiting violent/offensive content, filtering images of named people) and the same closing call to visit bard.google.com. The zh-TW version even links to the same LMSYS tweet and uses the same 'stunning leap' claim. The English version additionally contains SynthID watermarking details and an image gallery that the zh-TW localization omits — a localization trimming of media/one paragraph rather than a distinct launch, update, or materially different content.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "375ce55ec384a2124a5b": {
+    "target_id": "205e2c6b44a55bfc2e3c",
+    "source_hashes": [
+      "0b04c8748fd583c90f74488a6c5fd6297502a88f5697c84af7d2d62b86fd5870",
+      "b46fc26c0c9266b54e3d4b8bb40e4170b4973173cdbb233fb275892d5ef8c5dd"
+    ],
+    "checked_at": "2026-11-16T15:41:21+00:00",
+    "reason": "The zh-TW article is a faithful translation of the English original: same slug (gemini-collaboration-features), same header image, and identical structure and claims — Canvas as a new interactive space in Gemini for real-time document/code editing, export to Google Docs, HTML/React preview with the email subscription form example, global rollout to Gemini and Gemini Advanced subscribers, and Audio Overview converting documents/slides/Deep Research reports into podcast-style two-AI-host discussions, rolling out in English first with more languages coming. No differing examples, launches, or scope; only localized phrasing differs (e.g., the zh-TW version omits the mobile '+' icon detail and app store links, minor localization).",
+    "review_reason": "The zh-TW post is a faithful translation of the English original: identical header image, same structure (Canvas launch, coding in Canvas with the email subscription form example, Audio Overview coming to Gemini with two AI hosts), same claims (global rollout to Gemini/Gemini Advanced, English-only Audio Overview initially, export to Google Docs, same gemini.google/overview/canvas/ link). Differences are only localized phrasing and slightly condensed platform detail (Android/iOS app links omitted, mobile '+' tap instructions dropped), which don't change the substance.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "59bf7821ea82839b5ba6": {
+    "target_id": "9768a7fccf63fbf8a76b",
+    "source_hashes": [
+      "0a2671435c318fd868c0e56bdd140b43a0e986de7f7331ed5cb65e831b885504",
+      "59d8184d4ada858219e494484ce5428bcfcbecd5e8b577f4a67e092dc851c344"
+    ],
+    "checked_at": "2026-11-16T15:41:22+00:00",
+    "reason": "Both posts cover the same Gemini Live camera and screen sharing announcement: March rollout, expanded availability to all Gemini app users on Pixel 9 and Samsung Galaxy S25, support for 45+ languages, and the identical five use cases (organizing space, brainstorming creative projects, troubleshooting, personal shopping advice, and skill feedback) with matching examples like the messy drawer, tree textures/market colors, squeaky chair/record player, wardrobe styling, and blog post/social media feedback. The zh-TW version is a faithful localized translation, differing only in language, image asset, and minor phrasing.",
+    "review_reason": "Both are the same Gemini Live tips blog with identical structure and content: the same five use cases (organize your space, brainstorm creative projects, troubleshoot, personal shopping advice, develop skills/get feedback) with matching examples (messy drawer/closet/shelf, tree textures and bustling market colors, squeaky chair and glitching record player, online shopping with wardrobe camera, blog post/social media/photo portfolio feedback), and the same claim of 45+ language support linking to the same support article. The only material difference is rollout timing: the zh-TW version says the screen/camera feature 'is now available' to all Android Gemini Advanced subscribers, while the English version says it 'soon will be.' This reflects the zh-TW version being published at a slightly later point in the same rollout, not a separate launch or different announcement; scope, claims, and examples are otherwise identical.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "4a7176bfde2ca5ee47b0": {
+    "target_id": "4fe23f57d9dd100db92a",
+    "source_hashes": [
+      "fa344a7d7f4402582f30f1e19e34e2e3b6c6cd0d11662cef42841bf1b6aa5fdc",
+      "0dd2101ecb7264a538e9f7512b7b98425c68120d7b370d7c8baadf362a6ed1e6"
+    ],
+    "checked_at": "2026-11-16T15:41:22+00:00",
+    "reason": "The zh-TW article is a localized version of the same Google I/O 2025 Gemini app update blog: identical title meaning ('Gemini gets more personal, proactive and powerful'), same hero image, same bulleted announcement list (Gemini Live free with camera/screen sharing, Imagen 4, Veo 3 with native audio, Deep Research/Canvas updates, Gemini in Chrome, student free year in the same five countries, Google AI Ultra, 2.5 Flash default), and the same section-by-section claims and examples (5x longer Live conversations, calendar/maps/pizza example, uploading PDF sales figures and journal articles to Deep Research, vibe coding, thermodynamics quiz example, Agent Mode, vision statement). Minor localization differences: NT$650 pricing replaces $19.99, some sections merged/abridged (Imagen 4 details condensed, Ultra pricing and footnote details trimmed), localized link slugs — these are standard localized phrasing, not separate announcements.",
+    "review_reason": "Both are the same Google I/O 2025 Gemini app update announcement: identical hero image, same slug (gemini-app-updates-io-2025), and matching central claims and examples — Gemini Live camera/screen sharing free on Android/iOS with the '5x longer conversations' stat and Calendar/Maps/Tasks/Keep integrations; Veo 3 with native audio for Ultra subscribers in the U.S.; Deep Research with private PDFs/images using the same market-researcher and academic/journal-article examples; Canvas with 45 languages, quizzes, Audio Overviews and vibe coding; Gemini in Chrome rollout starting tomorrow for U.S. Pro/Ultra subscribers on Windows/macOS in English; interactive quizzes (thermodynamics example) globally; free school year for college students in U.S., Brazil, Indonesia, Japan, UK; and Google AI Pro/Ultra plans with Agent Mode and 2.5 Pro Deep Think. The zh-tw version is a localized variant with standard adaptations (NT$650 pricing instead of $19.99) and some trims — it omits the dedicated Imagen 4 paragraph and the Ultra $249.99/US-only/50%-off details, and has a slightly different hero image alt text — but no distinct launches, updates, or different examples are present; the differences are localization omissions within the same single announcement, not a separate post.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "b11a28311436a9b2608b": {
+    "target_id": "eb38c9d37fb5f4b72ccc",
+    "source_hashes": [
+      "77c229a23aa56f33bd5b56011c96641890c0bbf4a4369ef09388626a104b35c8",
+      "5980f421c642c4dc8d317a32bd6e339628094255be781043e00d43da8b7fa960"
+    ],
+    "checked_at": "2026-11-16T15:41:22+00:00",
+    "reason": "The zh-TW version is a localized edition of the same Gemini 3 launch post: identical structure (Sundar Pichai note, Deep Think benchmarks HLE 41.0%/GPQA 93.8%/ARC-AGI-2 45.1%, Pro scores 1501 Elo, 37.5% HLE, 91.9% GPQA, 23.4% MathArena, MMMU-Pro 81%, WebDev Arena 1487 Elo, SWE-bench 76.2%, Vending-Bench 2, Antigravity, safety section, rollout list), same images and examples (tokamak plasma visualization, family recipes, pickleball, voxel art, flight tracker). Differences are localized/regional adaptations: a Taiwan-specific Google AI Pro student promo paragraph (free year through Dec 9), retargeted blog links, and 'booking local services' rendered as '規劃旅遊行程' (trip planning) — regional tweaks within the same post, not a separate launch or materially different content.",
+    "review_reason": "Both documents are the same Gemini 3 launch announcement: identical structure (Pichai intro, Hassabis/Kavukcuoglu section), identical benchmarks and scores (1501 Elo LMArena, HLE 37.5%, GPQA 91.9%, MathArena 23.4%, MMMU-Pro 81%, Video-MMMU 87.6%, SimpleQA 72.1%, Deep Think 41.0%/93.8%/45.1% ARC-AGI, WebDev Arena 1487, Terminal-Bench 54.2%, SWE-bench 76.2%, Vending-Bench 2), same examples (tokamak visualization, family recipes, pickleball, RNA polymerase, voxel art, flight tracker), same Google Antigravity and safety evaluation content, and the same same-day rollout across Search AI Mode, Gemini app, AI Studio/Vertex AI. The zh-tw version is a faithful Traditional Chinese localization with only minor localized additions (a Taiwan-specific student Google AI Pro offer through Dec 9) and an example swapped in the 'build' section (one shader/sci-fi world demo omitted); these are localized phrasing/regional promo tweaks, not a distinct launch or update, so they remain one blog.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "b4b31ec92b3858e854dd": {
+    "target_id": "8f3b4d3ac40612818178",
+    "source_hashes": [
+      "460cf103847257cf861d969694c83af479acfbd0652203f01087ef425161f9c5",
+      "773c17cffbc5b4ae779806f5b9842dd8ec553eb2c4384a6bb3803b3d1d296088"
+    ],
+    "checked_at": "2026-11-16T15:41:22+00:00",
+    "reason": "The zh-TW version is a direct localized translation of the same Gemini 3 Flash launch announcement: identical structure (intro, benchmarks, Pareto frontier, developer section, consumer rollout, try-it-today), same claims (GPQA Diamond 90.4%, HLE 33.7%, MMMU Pro 81.2%, SWE-bench 78%, 30% fewer tokens than 2.5 Pro, 3x faster, same pricing $0.50/$3 per 1M tokens), same examples (ball-launching puzzle game, spinner A/B test, golf swing video, sketch guessing, audio quiz, voice-built apps), same customer quotes (JetBrains, Bridgewater, Figma, Cursor, Warp, Harvey, Astrocade, Presentations.ai, Replit-labeled image, Latitude), and the same rollout channels (Gemini API/AI Studio, Antigravity, Gemini CLI, Android Studio, Vertex AI, Gemini Enterprise, Gemini app, AI Mode). The only deltas are trivial: one YouTube link for the image-overlay demo differs, and 'Replit' is mislabeled 'Resemble.ai' in the localized quote caption—minor localization variances, not material content changes.",
+    "review_reason": "Both are the Gemini 3 Flash launch announcement with identical structure, central claims, benchmarks (GPQA Diamond 90.4%, Humanity's Last Exam 33.7%, MMMU Pro 81.2%, SWE-bench 78%), pricing ($0.50/$3 per 1M tokens), 30% fewer tokens vs 2.5 Pro, 3x speed claim, the same customer testimonials (JetBrains, Bridgewater, Figma, Cursor, Warp, Harvey, Astrocade, Presentations.ai, Latitude), the same demo videos and examples, and the same availability rollout. The zh-tw version is a faithful localization; differences are minor: one image-analysis demo YouTube ID differs (poqpTC5U3Bs vs f0TL0GG_lo8), one testimonial image alt label differs (Resemble.ai vs Replit), and the zh-tw 'Try' paragraph omits the Vertex AI/Gemini Enterprise inline links though it covers availability elsewhere. No distinct launch, update, or regional content is lost by treating them as one blog.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "42f03d08eea6c0f99eb6": {
+    "target_id": "5684eda357c47f310a07",
+    "source_hashes": [
+      "3292eedbc7cfea301ac34a01072b56b8092b6890b0edb27657e662c07715e58d",
+      "b3ddc0777ebeb7660750060328e9ebb1d2c2d44d331c12ecc63f6d555435061b"
+    ],
+    "checked_at": "2026-11-16T15:41:22+00:00",
+    "reason": "The zh-TW post is a faithful Traditional Chinese localization of the English original: same announcement of Gemini 3 coming to Google Search AI Mode on launch day, identical structure (availability to U.S. AI Pro/Ultra subscribers via 'Thinking' dropdown, upcoming rollout to all U.S. users, upgraded query fan-out, automatic model selection in coming weeks), and the same generative UI examples (three-body problem interactive simulation, custom mortgage loan calculator), plus the same linked references (Gemini 3 announcement, AI Mode PDF, generative UI research blog). No launches, updates, or examples differ.",
+    "review_reason": "The Traditional Chinese post is a faithful translation of the English original: same announcement (Gemini 3 in Search/AI Mode, day-one integration), same details (Gemini 3 Pro via 'Thinking' dropdown for U.S. AI Pro/Ultra subscribers, upcoming wider U.S. rollout, query fan-out upgrade with the same PDF link, upcoming automatic model selection routing to the frontier model, generative UI section with identical three-body problem simulation and interactive mortgage calculator examples, same research blog link, same hero image). Only minor localization phrasing differs; no distinct claims or examples are lost.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "94fa6bd30f9d9db732a1": {
+    "target_id": "f4ceaac705403a3b06a5",
+    "source_hashes": [
+      "f7796dbd2f120fa0a74bcdc1d7124adeb3007e8b0006c90313d90b52f6f9328b",
+      "dc355934d90d2179140cc326898fc5afc675c820c76600a6aa50b7e3efdff33a"
+    ],
+    "checked_at": "2026-11-16T15:41:22+00:00",
+    "reason": "The zh-TW version is a faithful localization of the English original with matching structure, claims, and examples: same announcement of Gemini 3.5 / 3.5 Flash with 3.5 Pro coming next month; identical benchmark figures (Terminal-Bench 2.1 76.2%, GDPval-AA 1656 Elo, MCP Atlas 83.6%, CharXiv 84.2%, 4x output speed); same availability channels (Gemini app, AI Mode in Search, Antigravity, AI Studio/Android Studio Gemini API, Gemini Enterprise); same Antigravity examples (AlphaZero two-agent game in six hours, legacy codebase to Next.js, city landscapes subagents, builder/player self-improvement loop, AI Studio examples incl. 60-second checkout UX and school fundraiser branding); same partner list (Shopify, Macquarie Bank, Salesforce, Ramp, Xero, Databricks); same Gemini Spark personal agent rollout (trusted testers today, US AI Ultra Beta next week); same Search information agents/generative UI and Gyroid example; same Frontier Safety Framework / CBRN / interpretability-tools paragraph (same arXiv link 2601.11516v4). Only phrasing and localized links differ, e.g., the zh-TW title uses a localized tagline instead of 'frontier intelligence with action', and the asset-renaming Antigravity caption is omitted — minor localization-level variance, not a different post.",
+    "review_reason": "The zh-tw post is a faithful translation of the English Gemini 3.5 launch post. Both share the identical structure and content: 3.5 Flash launch with same availability channels (Gemini app, AI Mode in Search, Antigravity, AI Studio/Android Studio Gemini API, Gemini Enterprise Agent Platform/Enterprise); identical benchmark figures (Terminal-Bench 2.1 76.2%, GDPval-AA 1656 Elo, MCP Atlas 83.6%, CharXiv Reasoning 84.2%, 4x faster output); same Artificial Analysis quadrant claim; same Antigravity demos including the AlphaZero paper-to-playable-game in six hours, legacy code to Next.js, subagent city landscapes, and AI Studio examples (interactive research paper animations, hardware from text, school fundraiser branding, 60-second checkout UX); same partner quotes (Shopify, Macquarie Bank 100+ page documents, Salesforce Agentforce, Ramp OCR, Xero 1099 tax forms, Databricks); same Gemini Spark personal agent with 24/7 operation, trusted tester rollout and US AI Ultra Beta next week; same statement that 3.5 Pro is internal now and launching next month; same search features (information agents, generative UI, Gyroid visual); same safety section referencing the Frontier Safety Framework, cyber/CBRN safeguards, and the identical interpretability arXiv link (2601.11516v4); and the same closing availability paragraph. Same blog header image and Spark images. Only minor localized phrasing differs (e.g., one Antigravity asset-renaming demo caption omitted in zh-tw, minor wording variants), which does not constitute a materially different post.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "d006019324e7f00018c8": {
+    "target_id": "1a605cba51b47bf271bd",
+    "source_hashes": [
+      "27c09c6338a75a2662b3daf6c6d8bd017088b774853adcd539bc53ef8ebde0a9",
+      "9877f9c58dbb40fe6fe169d1bc51469d7a1b612b57dc721d7bd6f17d175c94ac"
+    ],
+    "checked_at": "2026-11-16T15:41:23+00:00",
+    "reason": "The zh-TW version is a direct translation of the English 'Introducing Gemini Omni' post: same structure (Nano Banana intro, Omni Flash launch, conversational video editing, physics/world knowledge, multi-input references, Avatars/SynthID sections), identical example prompts (bubbles sculpture, mirror ripple, recursive checkerboard room, violinist sequence, alphabet items, claymation protein folding, harp ferns, whale motion transfer, skateboard effects), same availability details (Gemini app, Google Flow, YouTube Shorts/Create, AI Plus/Pro/Ultra, APIs in coming weeks). Only differences are localized phrasing, a slightly different support link for Avatars, and localized blog links — no new or divergent claims.",
+    "review_reason": "The zh-TW article is a faithful translation of the English 'Introducing Gemini Omni' post: same structure (conversation-based video editing, world knowledge/physics, multi-input references, Avatars, SynthID, rollout via Gemini app/Flow/YouTube Shorts, API coming weeks), same model (Gemini Omni Flash), identical prompt examples (bubble sculpture, mirror ripple, checkerboard sphere, apartments lights, violinist sequence, marble track, alphabet video, claymation protein folding, sci-fi sync, walk cycle, harp ferns, retro-futuristic, drawing-to-footage, pose transfer, skateboard effects, whale motion), same claims about audio voice-only references initially, and same launch details (AI Plus/Pro/Ultra subscribers, YouTube Shorts/Create free this week). Only minor differences: zh-TW drops one violinist prompt ('Transport the violinist...'), omits the 'globally'/'no cost' qualifier, and links to a localized Avatars support article — localized phrasing, not distinct content.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "956bd884bdf8eec7e404": {
+    "target_id": "8a18dee8ca8f941c5640",
+    "source_hashes": [
+      "8bcd5964fb0f92c34e0855c2c461c058db45beb141cfc5cd260f444c77e3992d",
+      "ab0c0319310162e953790e0c9aea473364973e16ab6a007959d6ce8d76d224ae"
+    ],
+    "checked_at": "2026-11-16T15:41:23+00:00",
+    "reason": "The zh-TW post is a full translation of the English announcement: same title meaning ('Gemini 4 Argon: our next era of frontier intelligence'), same Fairwind Program rollout, identical pricing ($2/$10 per million tokens, 95% cached discount), identical examples (quantum optimization 40% improvement, 300 TiB memory savings, C/C++ to Rust migrations including libgav1 32K-line SIMD replacement with 2.7x speedup), same 1M output token limit from 64K, same benchmarks (DeepSWE v1.1 77.9%, Vals Index, Vals Finance Agent v2, Harvey's, AutomationBench 51.3%, LVBench 91.7%, CWE-bench v1 68%, Gray Swan IPI), same Wiz Scan for Good example, same four safeguard areas, and same rollout plan to paid API customers and Google AI Ultra subscribers. Differences are only localized phrasing and image alt-text translations.",
+    "review_reason": "Both are language versions of the same Gemini 4 Argon launch announcement. Every substantive element matches: Fairwind Program rollout to trusted cyber defenders; phased release with US government voluntary pre-release process; pricing ($2/$10 per million tokens, cached input 95% off); internal examples (quantum algorithm optimization beating published baseline by 40%, 300 TiB memory freed with estimated 500 TiB–1 PiB savings, C/C++→Rust migrations covering re2, libgav1, Fuchsia Zircon 800K+ lines); libgav1 32K-line SIMD replacement yielding a 2.7x faster memory-safe decoder; output token limit expansion from 64K to 1M; benchmark results DeepSWE v1.1 77.9%, Vals Index #1, Vals Finance Agent v2, Harvey's Legal Agent Benchmark, AutomationBench 51.3%, LVBench 91.7%; Wiz Scan for Good hospital healthcare software vulnerability; CWE-bench v1 68% tie for first building on 3.8 Flash Cyber v0; internal 20-language vulnerability benchmark and Wiz black-box pentest comparison; four safeguard areas (misuse/CBRN with Frontier Safety Framework and internal activations monitoring, Gray Swan IPI prompt injection, misalignment chain-of-thought monitoring with reasoning transparency essay link, sandbox hardening per agent control roadmap); identical footnotes, images, and outbound links; and rollout first to paid API customers and Google AI Ultra subscribers. Differences are only translation/localization (e.g., '研究透明度' phrasing, minor sentence restructuring like splitting the misalignment paragraph), with no distinct claims, examples, or scope on either side.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "49ee8942f42d688aecf5": {
+    "target_id": "ed1be8ea5f53c7373a9c",
+    "source_hashes": [
+      "7cbdad547489985819cb0e9574d93a9c36ee429d465c14042ad34a06bd8948e0",
+      "e3a20c746dca4af4f066d0cfe893388796a11db470b4287de932a9100d5a85c8"
+    ],
+    "checked_at": "2026-11-16T15:41:23+00:00",
+    "reason": "Both are the same Gemini 4 Argon launch announcement: identical release scope (global availability for developers, enterprises, AI Ultra/Pro subscribers), same pricing ($2/M input, $10/M output, cached input 95% off), same benchmark claims (#1 Vals Index, 87% ERQA), and the same concrete examples — Chrome's ~6M-line refactor, ADK Python optimization (40%/21% gains), xTB 2.3x/1.8x speedup, Gemma 4 E2B 2.85x vLLM speedup, Isomorphic Labs, Wiz/Scan for Good, AlphaQubit kernel, Grad's conjecture counterexamples with Matt Landreman, serine esterase enzyme design (5 designs, 4MU-acetate), cornhole video-to-sim-to-real with Apptronik Apollo, 10,000 scientists Antigravity offer with the same application form link, and identical safety figures (<1% bio subtasks, 2% shortcut attempts, 0.7% Gray Swan IPI). The zh-TW version is a slightly abridged localization (it omits the Gamow Labs rare-disease example and links a safety report instead of the model card), but it is the same launch, same date-scope, same claims and examples — not a separate update or regional announcement.",
+    "review_reason": "Both documents announce the same Gemini 4 Argon launch: identical availability channels, introductory pricing ($2/$10 per million tokens, cached input 95% off), Vals Index #1 claim, and matching examples — Chrome ~6M-line refactor, ADK Python optimization (40%/21% numbers, same commit link), xTB 2.3x/1.8x, Gemma 4 E2B 2.85x vLLM speedup (~37,900→108,000 tokens/s), identical 3D demos (pagoda, desk racer, wizard chess, vanilla-Python ray tracer), Chaco Canyon, Isomorphic Labs, AlphaQubit kernel, Grad's conjecture counterexample (same arXiv link) with Matt Landreman, serine esterase/4MU-acetate enzyme design with 5 novel designs, 10,000-scientist Antigravity offer (same application form link), ERQA 87%, cornhole-to-Apptronik Apollo seven shots, safety metrics (<1% bio unlock, 2% shortcuts, 0.7% Gray Swan IPI across 15 attempts), and Fairwind/Wiz Scan for Good. The zh-TW version is a translation of the same announcement, though it trims two items present in the English original (the Wiz 'securing government data' bullet and the entire Gamow Labs rare-disease/RareBench/LabBench section) and swaps the Model Card link for a safety-report link — these are localization omissions within one launch, not a separate post, but a merged record should note the English original is the more complete version.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "bce8d28bb410aa5e6db3": {
+    "target_id": "bd25a462035df271c121",
+    "source_hashes": [
+      "edfa56df546a6c018fe40c06c25fc7dac5dee3744b9521d95ee46cddcf9e6b37",
+      "16086a6956ec5e181c2f43c0fe0172f579a808a9457bea4187b7a15680d9d96b"
+    ],
+    "checked_at": "2026-11-16T15:41:23+00:00",
+    "reason": "Traditional Chinese version is a full translation of the December 2024 Gemini 2.0 launch post: identical structure and claims — Pichai's note (26-year mission, Gemini 1.0/1.5 history, 7 products with 2B users, NotebookLM, Deep Research in Gemini Advanced, AI Overviews reaching 1B people with advanced math/multimodal/coding queries rolling out early next year), Hassabis/Kavukcuoglu section on 2.0 Flash (outperforms 1.5 Pro at 2x speed, native image/audio output, tool use, GA in January, Multimodal Live API), Project Astra (multilingual dialogue, 10-minute in-session memory, prototype glasses testing), Project Mariner (83.5% WebVoyager, active-tab-only, purchase confirmation), Jules GitHub agent, Supercell gaming agents (Clash of Clans/Hay Day), Genie 2 reference, robotics, and the same responsibility/safety examples (RSC, AI-assisted red teaming, prompt-injection defense). Minor differences are localized link targets and chart alt-text, not content changes.",
+    "review_reason": "The zh-TW article is a full translation of the English 'Introducing Gemini 2.0' December 2024 announcement. Both share identical structure and content: Pichai's note (26-year mission, Gemini 1.0/1.5 context, 7 products with 2B users, NotebookLM, Deep Research in Gemini Advanced, AI Overviews reaching 1 billion people, Trillium TPU GA), the Hassabis/Kavukcuoglu section (2.0 Flash outperforming 1.5 Pro at 2x speed, multimodal output, GA in January, Multimodal Live API), and identical prototype sections (Project Astra improvements, Project Mariner's 83.5% WebVoyager result, Jules, Supercell gaming agents incl. Clash of Clans/Hay Day, robotics, and the same five responsible-development bullets). Only minor differences exist: localized links (e.g., zh-TW Deep Research link vs. products link, different Vertex AI URL), one translated chart image with Chinese alt text, and the zh-TW version omits small phrases like '-Sundar' and the Agent57 history link and 'working as a single agent setup' — localization, not material content change.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "cdad3852050af25593ba": {
+    "target_id": "9a920072dc0ea9650b55",
+    "source_hashes": [
+      "a367add5cdc30c39867265497a95e6392b78b21fb29a8f994da7783c5be496b8",
+      "09443bf32286075815367fb99865346afd455608ffed6310e60efd041e2bb8c0"
+    ],
+    "checked_at": "2026-11-16T15:41:23+00:00",
+    "reason": "The zh-tw version is a full localized translation of the same Gemini universal AI assistant post: identical structure (Transformer/AlphaGo foundations, Gemini 2.5 Pro world model, Genie 2, Veo, Gemini Robotics), the same three sections (Project Astra into Gemini Live, multitasking Project Mariner with up to ten concurrent agents, availability to Google AI Ultra subscribers in the U.S., Gemini API plans), the same linked sources and closing vision. Minor localization differences only: 'Search' localized as 'Search Live (暫譯)' and an added Project Mariner demo gif, but the central claims, examples and scope match exactly.",
+    "review_reason": "Both are language versions of the same Google DeepMind 'universal AI assistant' vision post. Content matches paragraph-for-paragraph: decade of AI foundations (Transformer, AlphaGo/AlphaZero), breakthroughs in quantum computing, math (IMO silver), life sciences (AlphaProteo), AlphaEvolve; Gemini 2.5 Pro as a 'world model'; Genie 2, Veo's intuitive physics, Gemini Robotics; Project Astra live capabilities into Gemini Live, Search Live/AI mode, Live API, glasses; ethics of advanced AI assistants project; Project Mariner with up to ten simultaneous tasks available to Google AI Ultra subscribers in the U.S., computer-use capabilities into Gemini API. The only divergences are trivial localized phrasing (zh-TW lists Astra capabilities as 'voice processing, video understanding, memory' where English says 'video understanding, screen sharing and memory') and localized internal links — no materially distinct claims, examples, or scope on either side, so no separate information is lost by treating them as one blog.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "fce6d868d00ff7321346": {
+    "target_id": "e5194b0daa9d601fbfa6",
+    "source_hashes": [
+      "1fc2003cd9171236df9fb2963fe48b4c54c063b772f3b2aa7b4d86e851d45562",
+      "e9a6dfafabaa01d7974cefc977d66674ff0252d05b6a0b4a8012be65c212bbad"
+    ],
+    "checked_at": "2026-11-16T15:41:23+00:00",
+    "reason": "The zh-TW article is a localized version of the English post: identical structure and claims — vision of Gemini on Android XR, Project Moohan headset context, real-world glasses demos (messaging, appointments, directions, photos, live translation as 'subtitles for the real world'), partnerships with Gentle Monster, Warby Parker, Kering Eyewear, Samsung reference platform, developer availability later this year, and trusted tester privacy feedback. Same header image and links. Only minor localization differences exist (e.g., the zh-TW version omits the one-line 'Today on the Google I/O stage' sentence and condenses a few phrases), which don't change scope or substance.",
+    "review_reason": "Both are language versions of the same Android XR smart glasses announcement: identical core narrative (Gemini/Android XR vision, reference to last week's Gemini-across-devices post, Project Moohan headset with infinite screen, smart glasses sneak peek with the same use cases — messaging, appointments, turn-by-turn directions, photos, live translation 'subtitles for the real world'), identical partner announcements (Gentle Monster, Warby Parker, Samsung software/reference hardware platform for developers later this year), identical privacy-trusted-testers and newsletter closing, and the same header image. The Traditional Chinese version is a faithful translation with only minor omissions (the Google I/O stage mention, image-caption scene descriptions, and the forward-looking Kering Eyewear partner line), which do not change the central claims, examples, or scope.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "d3d0b46a7c5912e5bf80": {
+    "target_id": "45d1296c52d2c46bcf0b",
+    "source_hashes": [
+      "b466b4ad2492bd294c1400304e92500f9a84f852ce22d69cc07d7be4fcea8c83",
+      "8094497748ec0e6e5ec3a302f5fe4384c1f0003c3ebacbd515ee9faf4d30d302"
+    ],
+    "checked_at": "2026-11-16T15:41:24+00:00",
+    "reason": "The zh-TW post is a full localization of the English Workspace I/O announcement: identical structure (4 bullet intro; sections on voice features in Gmail Live/Docs Live/Keep, Google Pics with Nano Banana, AI Inbox updates, Gemini Spark), same examples (flight gate number, kid's school, sweater color, dog-to-cat, flyers/birthday cards/social ads), same availability details (Trusted Testers, summer rollout to AI Pro/Ultra, AI Inbox expanding to Plus/Pro in U.S., Enterprise Plus preview), same images and links. Minor differences only: localized phrasing and slightly different wording of Gemini Spark preview timing ('available soon' vs 'in the coming weeks'), which doesn't change substance.",
+    "review_reason": "Both documents cover the same Google Workspace AI announcement with identical structure and content: voice capabilities (Gmail Live, Docs Live, Keep), Google Pics built on Nano Banana with object segmentation/text editing/Workspace integration/collaboration, AI Inbox updates (personalized draft replies, instant file access, task management) rolling out to AI Plus/Pro subscribers in the U.S., and Gemini Spark announced at Google I/O. Availability timelines (this summer for Pro/Ultra, Trusted Testers now for Pics), examples (flight gate number, dog to cat, sweater color), and links all match. Differences are only localized phrasing, date/format conventions, and one swapped outbound link for the Workspace business highlights blog (cloud.google.com vs blog.google zh-tw version) — the same announcement content. This is a language version, not a separate launch or update.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  },
+  "be96735d706ad0eb9aa7": {
+    "target_id": "217f70d0af1d165264f5",
+    "source_hashes": [
+      "7ad3f9c5b6a705e2f8432d389fdb2e227b69a03cdc2368eab889e6518b0d4953",
+      "b934f6ccd0eae43516ed8116b7f62e3cdfeb568200786784de62fd24c11fc1cf"
+    ],
+    "checked_at": "2026-11-16T15:41:24+00:00",
+    "reason": "The zh-TW version is a localization of the same MWC 2025 Android post: same slug/topic (MWC Barcelona showcase of Android AI), same key claims (Gemini Live for complex topics in multiple languages, Circle to Search menu translation, partner devices, new live video and screen sharing in Gemini Live rolling out to Gemini Advanced subscribers on Android later this month via Google One AI Premium), and the same YouTube links and identical image assets for the header, live video GIF, and screen-share GIF. Differences are minor localization: Traditional Chinese mentioned for multilingual interaction, localized whitepaper PDF link, omitted demo captions and the onsite Android Avenue pins paragraph—localized phrasing rather than a separate launch or materially different content.",
+    "review_reason": "Both are versions of the same MWC 2025 Android/Gemini announcement (same slug android-gemini-mobile-world-congress-2025). The zh-TW version matches the English original on all central claims: AI on Android demos at MWC in Barcelona, Gemini Live for complex topics in multiple languages, Circle to Search menu translation, partner devices, and new Gemini Live live-video and screen-sharing features rolling out to Gemini Advanced subscribers via Google One AI Premium later this month — with identical image URLs for all three assets. The zh-TW version adds that Traditional Chinese is supported and omits the on-site-only details (Android Avenue location between Halls 2-3, collectible Android pins), which are travel/local logistics rather than distinct product claims; this is standard localization trimming, not a separate launch or materially different content.",
+    "model": "glm-5.3-flash",
+    "review_model": "glm-5.3-flash"
+  }
+}

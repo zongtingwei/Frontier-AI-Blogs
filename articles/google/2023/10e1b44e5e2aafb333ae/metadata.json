@@ -1,0 +1,47 @@
+{
+  "id": "10e1b44e5e2aafb333ae",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2023_08_duet-ai-for-google-workspace",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:52+00:00",
+  "title": "Duet AI for Google Workspace 現已全面推出",
+  "published_at": "2023-08-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2023_08_duet-ai-for-google-workspace",
+  "description": "Google Workspace 全面推出 Duet AI，讓使用者能透過 AI 協助完成撰寫文件、簡報、電子郵件、參與會議等工作，大幅提升工作效率。",
+  "author": {
+    "@type": "Person",
+    "name": "Aparna Pappu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "70af2cbbbd076c09496ad2c401509facc51c4675afd7380d3b888a8ab8589581",
+  "word_count": 1195,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2023_08_duet-ai-for-google-workspace",
+  "last_checked_at": "2026-11-16T11:20:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Duet AI 可以透過新的「自動筆記 （take notes for me）」功能即時記錄重點、代辦事項和視訊片段，並在會議結束後發送摘要給參與者。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:03+00:00",
+  "content_updated_at": "2026-11-16T11:20:03+00:00",
+  "path": "articles/google/2023/10e1b44e5e2aafb333ae",
+  "classification_input_hash": "11dbc74e25d000e6cac6dc217da4d790937eff95c0ac52948631ad10d4750fff"
+}

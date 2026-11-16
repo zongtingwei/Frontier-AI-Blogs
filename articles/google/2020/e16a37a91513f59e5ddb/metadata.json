@@ -1,0 +1,43 @@
+{
+  "id": "e16a37a91513f59e5ddb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-research-student-innovation-contest",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:34+00:00",
+  "title": "Google’s AI hardware, in new hands",
+  "published_at": "2020-08-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-research-student-innovation-contest",
+  "description": "Google Research helped sponsor UIST’s Student Innovation Contest; check out the winners.",
+  "author": {
+    "@type": "Person",
+    "name": "Alex Olwal"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "387f461e6471dc24b8ee3da005aa94595f9ea8a9d050a4943d22ce915985a01b",
+  "word_count": 817,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-research-student-innovation-contest",
+  "last_checked_at": "2026-11-16T11:05:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:41+00:00",
+  "content_updated_at": "2026-11-16T11:05:41+00:00",
+  "path": "articles/google/2020/e16a37a91513f59e5ddb",
+  "classification_input_hash": "965cbea062cf3503380b870ac19de6a6cfb9c09fd6049ef9a230b0803c5cfb11"
+}

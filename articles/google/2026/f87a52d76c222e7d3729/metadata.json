@@ -1,0 +1,47 @@
+{
+  "id": "f87a52d76c222e7d3729",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-photoshoot",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:37+00:00",
+  "title": "Create studio-quality marketing assets with Photoshoot in Pomelli",
+  "published_at": "2026-02-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-photoshoot",
+  "description": "Introducing Pomelli Photoshoot, turn product photos into professional studio shots instantly using Nano Banana.",
+  "author": {
+    "@type": "Person",
+    "name": "Daniel Adonai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "51cb3a5bbde50f0f62e92a5eebd996e7bbb70192fb8656bc78d594e5f8f6976f",
+  "word_count": 427,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-photoshoot",
+  "last_checked_at": "2026-11-16T11:18:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "turn product images into a professional-grade studio shot"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:48+00:00",
+  "content_updated_at": "2026-11-16T11:18:48+00:00",
+  "path": "articles/google/2026/f87a52d76c222e7d3729",
+  "classification_input_hash": "cc44e78bf654c50782ca9e0f2e8dd2679786caa90b176ca5d12fc42ef7781720"
+}

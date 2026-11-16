@@ -1,0 +1,47 @@
+{
+  "id": "8c9a21cc233f750344ab",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/chrome-browser-cloud-management-admin-console-home-page-card.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "View more insights and take quick action via the Chrome Browser Cloud Management home card in the Admin console",
+  "published_at": "2023-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3440710781734079290",
+  "aliases": [],
+  "feed_published_at": "2023-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/chrome-browser-cloud-management-admin-console-home-page-card.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-16",
+  "content_hash": "dba5388f43d8264bf51e3334fdf615e2278f08fd981b3e91f27bfa1c0d3a9e09",
+  "word_count": 207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/chrome-browser-cloud-management-admin-console-home-page-card.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can see quick stats, such as the number of enrolled browsers, and directly perform actions such as enrolling new browsers or managing Chrome extensions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/8c9a21cc233f750344ab",
+  "classification_input_hash": "e061d4999b74619d31b3d424cf37d7be90c8120aa34c717ef5b8036829f6b359"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "26cea793da9f23aec7ed",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/gemini-in-google-classroom-is-now-available-in-all-Classroom-supported-languages.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Gemini in Google Classroom is now available in all Classroom-supported languages",
+  "published_at": "2026-04-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6997859027773304512",
+  "aliases": [],
+  "feed_published_at": "2026-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/gemini-in-google-classroom-is-now-available-in-all-Classroom-supported-languages.html",
+  "language": "en",
+  "page_published_at": "2026-04-14",
+  "content_hash": "d833c89bd8f6e54ebfc40f9020d090c848aa414bd23c56589f4f1671d2a49419",
+  "word_count": 646,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/gemini-in-google-classroom-is-now-available-in-all-Classroom-supported-languages.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In the Gemini tab in Classroom, educators can get help creating and adapting resources, based on learning objectives, starting with the following features:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/26cea793da9f23aec7ed",
+  "classification_input_hash": "362ec76e0af762a5cccd22ffa01b2f47cdfdbbd56804d15bfe40b68e374b7e13"
+}

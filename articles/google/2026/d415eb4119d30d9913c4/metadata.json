@@ -1,0 +1,47 @@
+{
+  "id": "d415eb4119d30d9913c4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products/marketingplatform/360/gemini-models-advantage-google-marketing-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:41+00:00",
+  "title": "Google NewFront 2026: introducing the Gemini advantage",
+  "published_at": "2026-03-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-23",
+  "canonical_url": "https://blog.google/products/marketingplatform/360/gemini-models-advantage-google-marketing-platform",
+  "description": "An overview of how Gemini models bring unmatched value to Google Marketing Platform.",
+  "author": {
+    "@type": "Person",
+    "name": "Bill Reardon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "770b04f64d5f214637d38cc59e92a89f37d0e7f673b13c3020869707ff7468f7",
+  "word_count": 706,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products/marketingplatform/360/gemini-models-advantage-google-marketing-platform",
+  "last_checked_at": "2026-11-16T11:34:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ads Advisor to help you move at the speed of your customers, providing support across every campaign stage"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:50+00:00",
+  "content_updated_at": "2026-11-16T11:34:50+00:00",
+  "path": "articles/google/2026/d415eb4119d30d9913c4",
+  "classification_input_hash": "55b97fbe753a8015666c7fe8ac3c1f543f5f0eee5ef118c635646218d59e2a85"
+}

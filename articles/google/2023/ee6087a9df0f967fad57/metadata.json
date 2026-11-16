@@ -1,0 +1,47 @@
+{
+  "id": "ee6087a9df0f967fad57",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/meet-our-2023-health-equity-research-initiative-awardees",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-01-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:41+00:00",
+  "title": "Meet our Health Equity Research Initiative awardees",
+  "published_at": "2023-01-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-01-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/meet-our-2023-health-equity-research-initiative-awardees",
+  "description": "Researchers will receive Cloud credits, funding, Fitbit devices and Fitabase to support research to addresses critical health disparities",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Ivor Horn"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "48aa9cb2dfd55303075304ae6b3f1dedb4857c5b3e71e6774232b65fc659530a",
+  "word_count": 640,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/meet-our-2023-health-equity-research-initiative-awardees",
+  "last_checked_at": "2026-11-16T11:10:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Remote monitoring to improve equity in the care of Black patients with hypertensive heart failure"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:48+00:00",
+  "content_updated_at": "2026-11-16T11:10:48+00:00",
+  "path": "articles/google/2023/ee6087a9df0f967fad57",
+  "classification_input_hash": "3622ac78369a279bedb92bd51b1b5d35656c7289feb2a6ba71f49912e26afc3f"
+}

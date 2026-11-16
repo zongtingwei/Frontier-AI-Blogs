@@ -1,0 +1,45 @@
+# New Gemini tools for students and educators
+
+Source: https://blog.google/products-and-platforms/products/education/gemini-iste-2025
+
+# New Gemini tools for students and educators
+
+![Abstract illustration showing a central sparkling Gemini logo connected to various icons representing digital tools and collaboration](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ISTE2025_Gemini_KWblog-header_Jun.width-200.format-webp.webp) 
+
+At this year’s International Society for Technology in Education (ISTE) conference, we announced new AI solutions designed to help every learner and educator. Here’s a closer look at what’s new.
+
+## Introducing Gemini for Education
+
+[Gemini for Education](http://edu.google.com/ai/gemini-for-education) is a version of the [Gemini app](http://gemini.google.com/) built for the unique needs of the educational community. Built with Gemini 2.5 Pro, [the world's leading model for learning](https://blog.google/products-and-platforms/products/education/google-gemini-learnlm-update/), Gemini for Education provides default access to our premium AI models, soon with significantly higher limits than what consumers get at no cost, plus enterprise-grade data protection and an admin-managed experience as a [core Workspace service](https://workspaceupdates.googleblog.com/2025/04/notebookLM-and-gemini-app-core-services-for-education-customers.html) — all included in your Workspace for Education plan free of charge. This means educational institutions of all shapes and sizes can use cutting-edge AI with peace of mind that their data is protected by industry-leading security.
+
+![The image displays the title "Gemini for Education" in large, prominent text, accompanied by the descriptive subtitle, "A version of the Gemini app built to meet the needs of the educational community." Surrounding the text are various icons, including a graduation cap, a pencil, a beaker, a globe, and a shield, symbolizing different aspects of education and learning. Below, an "Ask Gemini" search bar is visible, further emphasizing the app's interactive nature.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_for_Education_announcemen.width-1200.format-webp.webp) 
+
+## Expanding access to AI-powered tools for educators
+
+Today, we’re making Gemini in Classroom available to all Google Workspace for Education editions free of charge and [launching more than 30 new capabilities](https://blog.google/outreach-initiatives/education/classroom-ai-features) to help teachers plan and differentiate faster, like generating vocabulary lists with definitions and example sentences.
+
+Additionally, since we launched [Gems](https://services.google.com/fh/files/misc/gems_one_pager_education.pdf) in the Gemini app, educators have been creating their own AI experts, like an “Interactive Simulations” Gem grounded on course assignments and readings to engage students. They’ve been requesting the ability to share their custom AI experts with others, and we’ll be launching this capability in the coming months.
+
+NotebookLM has become one of our fastest-growing apps in education, as educators and students 18+ turn to features like [Audio Overviews](https://support.google.com/notebooklm/answer/16212820?hl=en) to better understand their content and learn in new ways. In the coming weeks we’re rolling out Video Overviews, which let you turn your sources into [engaging educational videos](https://www.youtube.com/watch?v=-bjg2kqtrLc&embeds_referring_euri=https%3A%2F%2Fblog.google%2F&embeds_referring_origin=https%3A%2F%2Fblog.google) with the click of a button.
+
+We’re also expanding capabilities for educators with a paid [Google Workspace with Gemini](https://edu.google.com/workspace-for-education/add-ons/gemini-education/) add-on. Whether it’s for professional development or announcing a new STEM program, educators can now create 8-second videos with sound effects using [Veo 3 in Google Vids](https://www.youtube.com/watch?v=hNWfAznpp1o&feature=youtu.be). And rolling out now, [Gemini in Forms](https://support.google.com/docs/answer/16346789) can help create assessments and surveys faster than ever before. It can even generate a form based on a Doc, Slide deck or PDF from Drive and use Gemini to summarize form responses.
+
+![The image shows a video editing interface with a large preview of a university president speaking at a desk. Below is a video timeline with an audio waveform, indicating editing progress. On the right, a sidebar displays options to "Generate a video" along with a text prompt that describes the president announcing a new STEM program.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Veo_3_in_Vids_PNG_1.width-1200.format-webp.webp) 
+
+## Helping students learn confidently
+
+Students 18+ can now generate personalized quizzes for any subject using Gemini Canvas, so they can prepare for exams and test their understanding. This will be expanding to students under 18 in the coming weeks. Gemini will also soon provide visuals, like interactive diagrams, in its responses to help learners understand complex concepts more easily.
+
+We’re also announcing teacher-led AI experiences for students, reflecting our continued efforts to provide more [safe, responsible AI tools](https://blog.google/outreach-initiatives/education/workspace-gemini-classroom-iste-2024/) that also give students agency to learn in the ways that work best for them. In the coming months educators will be able to assign Gems and notebooks from NotebookLM grounded in their class materials directly to students in Google Classroom. We’re updating Gemini LTI so educators can also do this in PowerSchool Schoology Learning and Canvas by Instructure.
+
+## Approaching AI in education responsibly
+
+Earlier this year we [announced](https://blog.google/outreach-initiatives/education/ai-literacy-day-2025/) we would be bringing Gemini to younger users with supervision tools and controls for parents and educators. We’ve consulted with child safety and development experts to help shape our content policies, partnered with learning science experts, tested with youth advisory panels and added [extra data protection](https://workspaceupdates.googleblog.com/2025/04/notebookLM-and-gemini-app-core-services-for-education-customers.html) for all education users, meaning Google will not use data from chats to improve AI models. The Gemini app is now available to students of all ages and as a [core Workspace service](https://workspaceupdates.googleblog.com/2025/04/notebookLM-and-gemini-app-core-services-for-education-customers.html), and in the coming months we’re making [NotebookLM](http://notebooklm.google.com/) available to students of all ages while using their Google Workspace for Education accounts to help them study and better understand their class materials.
+
+Gemini has stricter content policies that help prevent potentially inappropriate or harmful responses for users under 18, as will NotebookLM when it becomes available to users under 18. Gemini includes a [youth onboarding experience](https://www.youtube.com/watch?v=vazwd0HOohE) with AI literacy resources — endorsed by ConnectSafely and Family Online Safety Institute — and the first time a user asks a fact-based question, Gemini [double-checks](https://support.google.com/gemini/answer/14143489?hl=en&co=GENIE.Platform%3DAndroid) using Google Search to find content on the web that’s likely similar to or likely different to its responses**.** Educators can further teach AI literacy with this [guide](https://services.google.com/fh/files/misc/be_internet_awesome_ai_literacy_guide.pdf) and [lesson plan](https://services.google.com/fh/files/misc/google_teaching_responsible_ai.pdf), and learn more themselves with no-cost courses designed for both [K-12](https://skillshop.exceedlms.com/student/path/1178011-get-started-with-google-ai-in-k12-education) and [higher education](https://skillshop.exceedlms.com/student/path/1470990-get-started-with-google-ai-in-higher-education).
+
+To ensure schools are always in control, admins can manage who has access to the [Gemini app](https://support.google.com/a/answer/14571493?hl=en&co=DASHER._Family%3DEducation&oco=0#gemini-setting) and [NotebookLM](https://support.google.com/a/answer/15239506?hl=en_fm&ref_topic=15995054) in the Admin console, search Gemini app conversations in their domain using Vault, and view usage reporting. And with Gemini in Google Workspace for Education recently being awarded the [Common Sense Media Privacy Seal](https://privacy.commonsense.org/evaluation/Gemini-in-Google-Workspace-for-Education), admins can be confident their users’ data is protected when using Gemini.
+
+![Gemini logo alongside the Common Sense Privacy Verified seal.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/026-ISTE-EDU-Gemini__Common_Sens.width-1200.format-webp.webp) 
+
+Learn more about everything we’re announcing in our [launch guide](http://goo.gle/gfe-launch-guide-iste25), and [sign up for updates](https://edu.google.com/intl/ALL_us/communications/) from Google for Education as these features roll out.

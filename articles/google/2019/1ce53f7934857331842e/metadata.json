@@ -1,0 +1,47 @@
+{
+  "id": "1ce53f7934857331842e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/10/goal-seek-addon-sheets9.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Goal Seek add-on now available for Google Sheets",
+  "published_at": "2019-10-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2172004252146622654",
+  "aliases": [],
+  "feed_published_at": "2019-10-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:06+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/10/goal-seek-addon-sheets9.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-10-09",
+  "content_hash": "a487b1e08c5fff7d44895d6f07676a07630ee81a859021cea9ba843c53bfdcaf",
+  "word_count": 290,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/10/goal-seek-addon-sheets9.html",
+  "last_checked_at": "2026-11-16T11:12:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can use the Goal Seek add-on to calculate the required value of a cell to achieve a desired value in another cell"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:06+00:00",
+  "content_updated_at": "2026-11-16T11:12:06+00:00",
+  "path": "articles/google/2019/1ce53f7934857331842e",
+  "classification_input_hash": "2813aebcdfdb790359880a825c501d45497f62243248b5f4add4d4f006958de5"
+}

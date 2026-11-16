@@ -1,0 +1,59 @@
+{
+  "id": "033f58fa5b3184f2ac14",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/policy-api-general-availability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "The Policy API is now generally available with support for auditing more security features",
+  "published_at": "2025-02-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7854753102798683522",
+  "aliases": [],
+  "feed_published_at": "2025-02-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/policy-api-general-availability.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/GAM-team/GAM",
+    "https://github.com/cisagov/ScubaGoggles"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/cisagov/ScubaGoggles",
+      "label": "Scuba Goggles’"
+    },
+    {
+      "url": "https://github.com/GAM-team/GAM",
+      "label": "GAM"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-02-20",
+  "content_hash": "35a536576f5d34b09cc9f24ffb550a9e754c912887da483130a00eef2bdea8e1",
+  "word_count": 339,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/policy-api-general-availability.html",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "ScuBA has published a new release to leverage the GWS Policy API with ScubaGoggles, an automated assessment tool that compares tenant configurations with CISA’s Google Workspace Secure Configuration Baselines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/033f58fa5b3184f2ac14",
+  "classification_input_hash": "b36dc77cd946a1bd08a12da904ddaa517f9b75867ce23da79d9483f0b2baf128"
+}

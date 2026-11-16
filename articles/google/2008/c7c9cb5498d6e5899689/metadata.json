@@ -1,0 +1,47 @@
+{
+  "id": "c7c9cb5498d6e5899689",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/08/flexible-event-reminders-and-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Flexible event reminders and calendar exporting added to Google Calendar",
+  "published_at": "2008-08-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1161846931072966234",
+  "aliases": [],
+  "feed_published_at": "2008-08-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/08/flexible-event-reminders-and-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-08-28",
+  "content_hash": "0e0bd0fad484a5303bb581add592dda2b7ef99cf4035687d970bdbd1b5d66f44",
+  "word_count": 107,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/08/flexible-event-reminders-and-calendar.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now set custom event reminders, including multiple reminders for a single event."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/c7c9cb5498d6e5899689",
+  "classification_input_hash": "be00f3ace514f94a2fc161e98a9989b3fe218251138d28400fd903024c35fbc8"
+}

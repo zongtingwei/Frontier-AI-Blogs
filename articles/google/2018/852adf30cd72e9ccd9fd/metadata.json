@@ -1,0 +1,43 @@
+{
+  "id": "852adf30cd72e9ccd9fd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/files-go-three-new-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-01-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:49+00:00",
+  "title": "Three new ways to manage files and free up space with Files Go",
+  "published_at": "2018-01-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-01-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/files-go-three-new-features",
+  "description": "Three new features in Files Go that make it even easier to manage and free up space on your phone",
+  "author": {
+    "@type": "Person",
+    "name": "Devesh Sarwate"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bb3009c41b2a872fdc15fbf6f47bbb1ba475127d325505e83dd24a9eb0c635b4",
+  "word_count": 233,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/files-go-three-new-features",
+  "last_checked_at": "2026-11-16T11:12:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:56+00:00",
+  "content_updated_at": "2026-11-16T11:12:56+00:00",
+  "path": "articles/google/2018/852adf30cd72e9ccd9fd",
+  "classification_input_hash": "373de09540995c3d4981616583cbfb6072ddcd14cb771ccaff2dc3f8c6cf46e4"
+}

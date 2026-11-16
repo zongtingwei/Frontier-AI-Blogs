@@ -1,0 +1,43 @@
+{
+  "id": "a207e3d1845eeec95975",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/fairness-matters-promoting-pride-and-respect-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:38+00:00",
+  "title": "Fairness matters: Promoting pride and respect with AI",
+  "published_at": "2018-07-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/fairness-matters-promoting-pride-and-respect-ai",
+  "description": "We’re creating an open dataset that helps teach machine learning models how the LGBTIQ+ community speak about ourselves.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Hutchinson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0ab496624f4ea624ebc5500ba0386d89836b893507c045558088da070bfc2cec",
+  "word_count": 393,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/fairness-matters-promoting-pride-and-respect-ai",
+  "last_checked_at": "2026-11-16T11:07:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:45+00:00",
+  "content_updated_at": "2026-11-16T11:07:45+00:00",
+  "path": "articles/google/2018/a207e3d1845eeec95975",
+  "classification_input_hash": "602f0ed8f8b9736567aba6942ef0b4559c80c319054d13bd4a545b24ac742980"
+}

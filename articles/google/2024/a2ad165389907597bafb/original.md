@@ -1,0 +1,31 @@
+# How we’re partnering with the industry, governments and civil society to advance AI
+
+Source: https://blog.google/innovation-and-ai/products/google-ai-partnerships-government-industry-civil-society
+
+# How we’re partnering with the industry, governments and civil society to advance AI
+
+![A series of lines in primary colors against a white backdrop.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Evergreen_1_1.width-200.format-webp.webp) 
+
+AI is a transformational technology. Even in the wake of two decades of unprecedented innovation, AI stands apart as something special and an inflection point for people everywhere. We’re increasingly seeing how it can help to accelerate [pharmaceutical drug development,](https://blog.google/technology/health/cloud-next-generative-ai-health/) [improve energy consumption](https://blog.google/outreach-initiatives/sustainability/report-ai-sustainability-google-cop28/), [revolutionize cybersecurity](https://blog.google/technology/safety-security/google-ai-security-expansion/) and [improve accessibility](https://blog.google/products/pixel/superbowl-ad-2024-watch-javier-in-frame/).
+
+As we continue to expand use cases and [make technical advancements](https://blog.google/technology/ai/google-gemini-update-sundar-pichai-2024/), we know it’s more important than ever to make sure our work isn’t happening in a silo: industry, governments, researchers and civil society must be bold and responsible together. In doing so, we can expand and share knowledge, identify ways to mitigate emerging risks and prevent abuse, and further the development of tools to increase content transparency for people everywhere.
+
+That’s been our approach since the beginning, and today we wanted to share some of the partnerships, commitments and codes that we are participating in to understand AI’s potential and shape it responsibly.
+
+## Industry coalitions, partnerships and frameworks
+
+- **Frontier Model Forum:** Google, along with Anthropic, Microsoft and OpenAI [launched](https://blog.google/outreach-initiatives/public-policy/google-microsoft-openai-anthropic-frontier-model-forum/) the [Frontier Model Forum](https://www.frontiermodelforum.org/) to further the safe and responsible development of frontier AI models. The Forum partners together with philanthropic partners also pledged over $10 million for a new [AI Safety Fund](https://blog.google/outreach-initiatives/public-policy/google-microsoft-anthropic-open-ai-frontier-model-forum-executive-director/) to advance research into the ongoing development of the tools for society to effectively test and evaluate the most capable AI models.
+- **Partnership on AI (PAI):** We helped to develop [PAI](https://partnershiponai.org/), as part of a community of experts dedicated to fostering responsible practices in the development, creation, and sharing of AI, including media created with generative AI.
+- **MLCommons:** We are part of [MLCommons](https://mlcommons.org/), a collective that aims to accelerate machine learning innovation and increase its positive impact on society.
+- **Secure AI Framework (**[SAIF](https://blog.google/technology/safety-security/introducing-googles-secure-ai-framework/)**):** We introduced a framework for secure AI systems to mitigate risks specific to AI systems such as stealing model weights, poisoning of the training data, and injecting malicious inputs through prompt injection, among others. Our goal is to work with industry partners to apply the framework over time.
+- **Coalition for Content Provenance and Authenticity (C2PA):** We recently joined the [C2PA](http://c2pa.org/) as a steering committee member. The coalition is a cross-industry effort to provide more transparency and context for people on digital content. Google will help to develop its technical standard and further adoption of Content Credentials, tamper-resistant metadata, which shows how content was made and edited over time.
+
+## Our work with governments and civil society
+
+- **Voluntary White House AI commitments:** Alongside other companies at the [White House](https://www.whitehouse.gov/briefing-room/statements-releases/2023/07/21/fact-sheet-biden-harris-administration-secures-voluntary-commitments-from-leading-artificial-intelligence-companies-to-manage-the-risks-posed-by-ai/), we [jointly committed](https://blog.google/outreach-initiatives/public-policy/our-commitment-to-advancing-bold-and-responsible-ai-together/) to advancing responsible practices in the development and use of artificial intelligence to ensure AI helps everyone. And we’ve made [significant progress](https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf) toward living up to our commitments.
+- **G7 Code of Conduct:** We [support](https://www.linkedin.com/posts/kent-walker-5963bb198_g7-leaders-statement-on-the-hiroshima-ai-activity-7124840856641048576-7Eoq/?trk=public_profile_like_view) the G7’s voluntary Code of Conduct, which aims to promote safe, trustworthy and secure AI worldwide.
+- **US AI Safety Institute Consortium:** We’re participating in NIST’s [AI Safety Institute Consortium](https://www.nist.gov/news-events/news/2024/02/biden-harris-administration-announces-first-ever-consortium-dedicated-ai), where we’ll share our expertise as we all work to globally advance safe and trustworthy AI.
+- **UK AI Safety Institute:** The [UK AI Safety Institute](https://www.gov.uk/government/publications/ai-safety-institute-overview/introducing-the-ai-safety-institute) has access to some of our most capable models for research and safety purposes to build expertise and capability for the long term. We are actively working together to build more robust evaluations for AI models, as well as seek consensus on best practices as the sector advances.
+- **National AI Research Resource (**[**NAIRR**](https://new.nsf.gov/news/democratizing-future-ai-rd-nsf-launch-national-ai)**) pilot:** We’re contributing our cutting-edge tools, compute and data resources to the National Science Foundation’s NAIRR pilot, which aims to democratize AI research across the U.S.
+
+As we expand these efforts, we’ll update this list to reflect the latest work we’re doing to collaborate with the industry, governments and civil society, among others.

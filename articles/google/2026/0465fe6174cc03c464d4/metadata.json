@@ -1,0 +1,44 @@
+{
+  "id": "0465fe6174cc03c464d4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/notebooklm/notebooklm-google-io-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "title": "Dive deeper into I/O 2026 with NotebookLM.",
+  "published_at": "2026-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/notebooklm/notebooklm-google-io-2026",
+  "description": "Find out what you might have missed and go deeper on all the big announcements from Google I/O 2026 using NotebookLM.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6c6f024b0b97a1aa616e3c437807083450dee0d2fdead0a9d4a7fb47f6f81b97",
+  "word_count": 202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/notebooklm/notebooklm-google-io-2026",
+  "last_checked_at": "2026-11-16T11:05:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Listen to an Audio Overview to catch up in less than two minutes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:08+00:00",
+  "content_updated_at": "2026-11-16T11:05:08+00:00",
+  "path": "articles/google/2026/0465fe6174cc03c464d4",
+  "classification_input_hash": "7a1ee07c0c3722a81a9ba339250c0c158f3a223872d643b73776837f720e8f5c"
+}

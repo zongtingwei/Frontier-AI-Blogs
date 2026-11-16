@@ -1,0 +1,47 @@
+{
+  "id": "5ef10b7b9ba5b27ad74c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/02/automate-your-workflow-with-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Automate your workflow with Apps Scripts integration in Google Sites",
+  "published_at": "2011-02-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3565592363870391577",
+  "aliases": [],
+  "feed_published_at": "2011-02-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/02/automate-your-workflow-with-apps.html",
+  "language": "en",
+  "page_published_at": "2011-02-15",
+  "content_hash": "3e2c6f9ee9639497c747fad49cd3ce05b7051ea04becc0d40cf81afb777de939",
+  "word_count": 147,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/02/automate-your-workflow-with-apps.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "provide an easy way to automate tasks across Google products and third party services"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/5ef10b7b9ba5b27ad74c",
+  "classification_input_hash": "ca010301ff67bb8295ab049da1a01a87eda5f8ee19f4915f80463139fb8fcaae"
+}

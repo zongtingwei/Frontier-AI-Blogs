@@ -1,0 +1,153 @@
+{
+  "id": "63e2e203781e3a7e8f95",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/creating-interactive-agents-with-imitation-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:26+00:00",
+  "title": "Creating Interactive Agents with Imitation Learning",
+  "published_at": "2021-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/creating-interactive-agents-with-imitation-learning",
+  "description": "We show that imitation learning of human-human interactions in a simulated world, in conjunction with self-supervised learning, is sufficient to produce a multimodal interactive agent, which we call …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Josh Abramson"
+    },
+    {
+      "@type": "Person",
+      "name": "Arun Ahuja"
+    },
+    {
+      "@type": "Person",
+      "name": "Arthur Brussee"
+    },
+    {
+      "@type": "Person",
+      "name": "Federico Carnevale"
+    },
+    {
+      "@type": "Person",
+      "name": "Mary Cassin"
+    },
+    {
+      "@type": "Person",
+      "name": "Felix Fischer"
+    },
+    {
+      "@type": "Person",
+      "name": "Petko Georgiev"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Goldin"
+    },
+    {
+      "@type": "Person",
+      "name": "Tim Harley"
+    },
+    {
+      "@type": "Person",
+      "name": "Felix Hill"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter C Humphreys"
+    },
+    {
+      "@type": "Person",
+      "name": "Alden Hung"
+    },
+    {
+      "@type": "Person",
+      "name": "Jessica Landon"
+    },
+    {
+      "@type": "Person",
+      "name": "Timothy Lillicrap"
+    },
+    {
+      "@type": "Person",
+      "name": "Hamza Merzić"
+    },
+    {
+      "@type": "Person",
+      "name": "Alistair Muldal"
+    },
+    {
+      "@type": "Person",
+      "name": "Adam Santoro"
+    },
+    {
+      "@type": "Person",
+      "name": "Guy Scully"
+    },
+    {
+      "@type": "Person",
+      "name": "Tamara von Glehn"
+    },
+    {
+      "@type": "Person",
+      "name": "Gregory Wayne"
+    },
+    {
+      "@type": "Person",
+      "name": "Nathaniel Wong"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Mary Cassin"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2112.03763",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2112.03763",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1a29e877cdc6bdf0a9e6fe24e74865477347c53e747823c6f252c5a1120e5e37",
+  "word_count": 930,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/creating-interactive-agents-with-imitation-learning",
+  "last_checked_at": "2026-11-16T11:03:34+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the Multimodal Interactive Agent (MIA), which blends visual perception, language comprehension and production, navigation, and manipulation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:34+00:00",
+  "content_updated_at": "2026-11-16T11:03:34+00:00",
+  "path": "articles/google/2021/63e2e203781e3a7e8f95",
+  "classification_input_hash": "ca9bbbef3d932cb1233b9aaf1e25cd690b08c6e9105e61aeae1055a2ed74afcc"
+}

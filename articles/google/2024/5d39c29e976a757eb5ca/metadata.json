@@ -1,0 +1,54 @@
+{
+  "id": "5d39c29e976a757eb5ca",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-mental-health-awareness-month-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-05-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "title": "Our ongoing efforts to support mental health",
+  "published_at": "2024-05-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-05-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-mental-health-awareness-month-2024",
+  "description": "May is Mental Health Awareness Month in the U.S. Here’s a  look at how Google continues to support people in times of need.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Megan Jones Bell"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/hytw_yt_content_recommendations_teens.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/hytw_yt_content_recommendations_teens.pdf",
+      "label": "safeguards limiting repeated recommendations"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "5a6eb70b0a2331cd320cc69fa30e3796575ae7dc12e1488d14d5bdf8f4c0dee0",
+  "word_count": 963,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-mental-health-awareness-month-2024",
+  "last_checked_at": "2026-11-16T11:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "it’s easier to find clinically validated self-assessments for depression and anxiety in more countries."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:21+00:00",
+  "content_updated_at": "2026-11-16T11:10:21+00:00",
+  "path": "articles/google/2024/5d39c29e976a757eb5ca",
+  "classification_input_hash": "0d207415d509de06fd4ce0cc2cb4924ccddbe62a11d5356d770801d937d6b9d3"
+}

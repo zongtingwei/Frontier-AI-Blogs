@@ -1,0 +1,47 @@
+{
+  "id": "e7977b900f9b2658ba98",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/06/improved-experience-for-user-and-domain-management-in-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New streamlined experience for managing users and domains in the Admin console",
+  "published_at": "2021-06-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-960971464469009345",
+  "aliases": [],
+  "feed_published_at": "2021-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/06/improved-experience-for-user-and-domain-management-in-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-06-23",
+  "content_hash": "ace161ee4a960e8603cb6e947b1a14e35c50c78353b72a577738e365d0459914",
+  "word_count": 578,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/06/improved-experience-for-user-and-domain-management-in-admin-console.html",
+  "last_checked_at": "2026-11-16T11:11:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ve made it easier and more discoverable for admins to allow their users to update their profile photo."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:23+00:00",
+  "content_updated_at": "2026-11-16T11:11:23+00:00",
+  "path": "articles/google/2021/e7977b900f9b2658ba98",
+  "classification_input_hash": "c269079de49b2b241c99b901048fdb3e99e934fa9d4d53426138440161e07729"
+}

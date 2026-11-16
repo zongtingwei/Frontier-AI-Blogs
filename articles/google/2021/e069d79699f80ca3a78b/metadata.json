@@ -1,0 +1,47 @@
+{
+  "id": "e069d79699f80ca3a78b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/chat-calendar-jamboard-in-essentials.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Adding Google Chat, Google Calendar, and Jamboard to Google Workspace Essentials",
+  "published_at": "2021-03-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-487146314400366101",
+  "aliases": [],
+  "feed_published_at": "2021-03-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/chat-calendar-jamboard-in-essentials.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-01",
+  "content_hash": "cec73a3256aee5cd35a9a4435c5d004946a8f18c4083f21e35ab4ad49417dfcc",
+  "word_count": 253,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/chat-calendar-jamboard-in-essentials.html",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Chat to stay connected with your team and other stakeholders in your organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/e069d79699f80ca3a78b",
+  "classification_input_hash": "3be381a6f60b999c576eb36ccb0da7a8d8b01a3f57a9c82bfba0f0b561bb41a7"
+}

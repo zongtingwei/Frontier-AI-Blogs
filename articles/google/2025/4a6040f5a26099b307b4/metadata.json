@@ -1,0 +1,46 @@
+{
+  "id": "4a6040f5a26099b307b4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-canvas-stats-io-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:13+00:00",
+  "title": "We used Gemini to make a web app with stats from the I/O keynote.",
+  "published_at": "2025-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-28",
+  "canonical_url": "https://blog.google/feed/gemini-canvas-stats-io-2025",
+  "description": "We used Canvas in Gemini to create an interactive web app based on the I/O keynote.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b7c2ac0a3095fd666cd5e3d7279d8a371395e4da6781c5eca92fe7ce2d3b8e2b",
+  "word_count": 234,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/feed/gemini-canvas-stats-io-2025",
+  "last_checked_at": "2026-11-16T11:35:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We used Gemini to make a web app with stats from the I/O keynote.",
+    "productivity": "We used Gemini to make a web app with stats from the I/O keynote."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:23+00:00",
+  "content_updated_at": "2026-11-16T11:35:23+00:00",
+  "path": "articles/google/2025/4a6040f5a26099b307b4",
+  "classification_input_hash": "86bf98e0624eb821b4c8c6504d505d916a015700ad1a2d423f07fc72414e23c5"
+}

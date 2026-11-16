@@ -63,57 +63,75 @@
     "last_usable_discovery_at": "2026-11-16T08:38:24+00:00"
   },
   "google-deepmind": {
-    "last_attempt_at": "2026-11-16T08:38:26+00:00",
-    "last_success_at": "2026-11-16T08:38:26+00:00",
-    "discovered_this_run": 16,
+    "last_attempt_at": "2026-11-16T11:15:12+00:00",
+    "last_success_at": "2026-11-16T11:15:12+00:00",
+    "discovered_this_run": 359,
     "errors": [],
     "discovery_health": "healthy",
-    "last_healthy_discovered_count": 16,
-    "last_usable_discovery_at": "2026-11-16T08:38:26+00:00"
+    "last_healthy_discovered_count": 359,
+    "last_usable_discovery_at": "2026-11-16T11:15:12+00:00"
   },
   "google-gemini": {
-    "last_attempt_at": "2026-11-16T08:38:28+00:00",
-    "last_success_at": "2026-11-16T08:38:28+00:00",
-    "discovered_this_run": 17,
+    "last_attempt_at": "2026-11-16T11:34:28+00:00",
+    "last_success_at": "2026-11-16T11:34:28+00:00",
+    "discovered_this_run": 1909,
     "errors": [],
     "discovery_health": "healthy",
-    "last_healthy_discovered_count": 17,
-    "last_usable_discovery_at": "2026-11-16T08:38:28+00:00"
+    "last_healthy_discovered_count": 1909,
+    "last_usable_discovery_at": "2026-11-16T11:34:28+00:00"
   },
   "google-workspace": {
-    "last_attempt_at": "2026-11-16T08:38:31+00:00",
-    "last_success_at": "2026-11-16T08:38:31+00:00",
-    "discovered_this_run": 25,
+    "last_attempt_at": "2026-11-16T11:16:19+00:00",
+    "last_success_at": "2026-11-16T11:16:19+00:00",
+    "discovered_this_run": 4449,
     "errors": [],
     "discovery_health": "healthy",
-    "last_healthy_discovered_count": 25,
-    "last_usable_discovery_at": "2026-11-16T08:38:31+00:00"
+    "last_healthy_discovered_count": 4449,
+    "last_usable_discovery_at": "2026-11-16T11:16:19+00:00"
   },
   "qwen": {
-    "last_attempt_at": "2026-11-16T08:38:36+00:00",
-    "last_success_at": "2026-11-16T08:38:36+00:00",
-    "discovered_this_run": 41,
+    "last_attempt_at": "2026-11-16T11:16:32+00:00",
+    "last_success_at": "2026-11-16T11:16:32+00:00",
+    "discovered_this_run": 85,
     "errors": [],
     "discovery_health": "healthy",
-    "last_healthy_discovered_count": 41,
-    "last_usable_discovery_at": "2026-11-16T08:38:36+00:00"
+    "last_healthy_discovered_count": 85,
+    "last_usable_discovery_at": "2026-11-16T11:16:32+00:00"
   },
   "hunyuan": {
-    "last_attempt_at": "2026-11-16T08:38:40+00:00",
-    "last_success_at": "2026-11-16T08:38:40+00:00",
-    "discovered_this_run": 12,
+    "last_attempt_at": "2026-11-16T11:16:55+00:00",
+    "last_success_at": "2026-11-16T11:16:55+00:00",
+    "discovered_this_run": 14,
     "errors": [],
     "discovery_health": "healthy",
-    "last_healthy_discovered_count": 12,
-    "last_usable_discovery_at": "2026-11-16T08:38:40+00:00"
+    "last_healthy_discovered_count": 14,
+    "last_usable_discovery_at": "2026-11-16T11:16:55+00:00"
   },
   "bytedance-seed": {
-    "last_attempt_at": "2026-11-16T08:38:49+00:00",
-    "last_success_at": "2026-11-16T08:38:49+00:00",
-    "discovered_this_run": 38,
+    "last_attempt_at": "2026-11-16T11:30:20+00:00",
+    "last_success_at": "2026-11-16T11:30:20+00:00",
+    "discovered_this_run": 69,
     "errors": [],
     "discovery_health": "healthy",
-    "last_healthy_discovered_count": 38,
-    "last_usable_discovery_at": "2026-11-16T08:38:49+00:00"
+    "last_healthy_discovered_count": 69,
+    "last_usable_discovery_at": "2026-11-16T11:30:20+00:00"
+  },
+  "tencent-news": {
+    "last_healthy_discovered_count": 5,
+    "last_attempt_at": "2026-11-16T11:17:23+00:00",
+    "discovered_this_run": 5,
+    "errors": [],
+    "discovery_health": "healthy",
+    "last_success_at": "2026-11-16T11:17:23+00:00",
+    "last_usable_discovery_at": "2026-11-16T11:17:23+00:00"
+  },
+  "google-chinese": {
+    "last_healthy_discovered_count": 71,
+    "last_attempt_at": "2026-11-16T11:17:24+00:00",
+    "discovered_this_run": 71,
+    "errors": [],
+    "discovery_health": "healthy",
+    "last_success_at": "2026-11-16T11:17:24+00:00",
+    "last_usable_discovery_at": "2026-11-16T11:17:24+00:00"
   }
 }

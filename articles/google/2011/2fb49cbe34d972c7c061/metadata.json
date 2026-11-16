@@ -1,0 +1,47 @@
+{
+  "id": "2fb49cbe34d972c7c061",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/03/user-managed-storage-now-available-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "User Managed Storage now available for Google Apps domains on the new account infrastructure",
+  "published_at": "2011-03-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5583227877908126559",
+  "aliases": [],
+  "feed_published_at": "2011-03-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/03/user-managed-storage-now-available-for.html",
+  "language": "en",
+  "page_published_at": "2011-03-01",
+  "content_hash": "33c8227eaa5fa1378fbbcdd4b467eea677775be656d49f47cfe921c7e48c9ff9",
+  "word_count": 387,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/03/user-managed-storage-now-available-for.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allowing the purchase of extra storage for Google Docs, Picasa Web Albums, and photos from Blogger"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/2fb49cbe34d972c7c061",
+  "classification_input_hash": "eb28f5e962601b15148cd27ea5785b1a0abdf6597af1ae0f633b8da50cdd024e"
+}

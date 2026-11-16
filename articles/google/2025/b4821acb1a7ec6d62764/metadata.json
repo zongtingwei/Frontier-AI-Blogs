@@ -1,0 +1,166 @@
+{
+  "id": "b4821acb1a7ec6d62764",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-cli-extensions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "title": "Now open for building: Introducing Gemini CLI extensions",
+  "published_at": "2025-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-cli-extensions",
+  "description": "Make Gemini CLI uniquely yours by connecting it to your everyday workflows and the tools you use most.",
+  "author": {
+    "@type": "Person",
+    "name": "Taylor Mullen"
+  },
+  "resources": [
+    "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "https://github.com/GoogleCloudPlatform/cloud-run-mcp",
+    "https://github.com/GoogleCloudPlatform/gke-mcp",
+    "https://github.com/Shopify/dev-mcp-gemini-cli",
+    "https://github.com/dynatrace-oss/dynatrace-mcp",
+    "https://github.com/elastic/gemini-cli-elasticsearch",
+    "https://github.com/figma/figma-gemini-cli-extension",
+    "https://github.com/gemini-cli-extensions/code-review",
+    "https://github.com/gemini-cli-extensions/firebase",
+    "https://github.com/gemini-cli-extensions/flutter",
+    "https://github.com/gemini-cli-extensions/gcloud",
+    "https://github.com/gemini-cli-extensions/genkit",
+    "https://github.com/gemini-cli-extensions/looker",
+    "https://github.com/gemini-cli-extensions/mcp-toolbox",
+    "https://github.com/gemini-cli-extensions/nanobanana",
+    "https://github.com/gemini-cli-extensions/observability",
+    "https://github.com/gemini-cli-extensions/security",
+    "https://github.com/google-gemini/gemini-cli/blob/93694c6a65dab0ac431b77bf6caadfea4c0e3c78/docs/cli/configuration.md#context-files-hierarchical-instructional-context",
+    "https://github.com/googlemaps/platform-ai",
+    "https://github.com/harness/mcp-server",
+    "https://github.com/postmanlabs/postman-mcp-server/blob/main/gemini-extension.json",
+    "https://github.com/snyk/agentic-integration-wrappers",
+    "https://github.com/stripe/agent-toolkit/blob/main/gemini-extension.json"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/dynatrace-oss/dynatrace-mcp",
+      "label": "Dynatrace"
+    },
+    {
+      "url": "https://github.com/elastic/gemini-cli-elasticsearch",
+      "label": "Elastic"
+    },
+    {
+      "url": "https://github.com/figma/figma-gemini-cli-extension",
+      "label": "Figma"
+    },
+    {
+      "url": "https://github.com/harness/mcp-server",
+      "label": "Harness"
+    },
+    {
+      "url": "https://github.com/postmanlabs/postman-mcp-server/blob/main/gemini-extension.json",
+      "label": "Postman"
+    },
+    {
+      "url": "https://github.com/Shopify/dev-mcp-gemini-cli",
+      "label": "Shopify"
+    },
+    {
+      "url": "https://github.com/snyk/agentic-integration-wrappers",
+      "label": "Snyk"
+    },
+    {
+      "url": "https://github.com/stripe/agent-toolkit/blob/main/gemini-extension.json",
+      "label": "Stripe"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-cli/blob/93694c6a65dab0ac431b77bf6caadfea4c0e3c78/docs/cli/configuration.md#context-files-hierarchical-instructional-context",
+      "label": "GEMINI.md"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/cloud-run-mcp",
+      "label": "Cloud Run extension"
+    },
+    {
+      "url": "https://github.com/GoogleCloudPlatform/gke-mcp",
+      "label": "GKE extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/gcloud",
+      "label": "gcloud extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/observability",
+      "label": "Google Cloud Observability extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/code-review",
+      "label": "Code Review extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/security",
+      "label": "Security extension"
+    },
+    {
+      "url": "https://github.com/googlemaps/platform-ai",
+      "label": "Google Maps Platform extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/flutter",
+      "label": "Flutter extension"
+    },
+    {
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "label": "Chrome DevTools extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/firebase",
+      "label": "Firebase extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/genkit",
+      "label": "Genkit extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/nanobanana",
+      "label": "Nano Banana extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/looker",
+      "label": "Looker extension"
+    },
+    {
+      "url": "https://github.com/gemini-cli-extensions/mcp-toolbox",
+      "label": "MCP Toolbox for Databases extension"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1854c4705f7c300e92aa227296f18b2db60aca13cf9897bdd2a82b4e841a9642",
+  "word_count": 1177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-cli-extensions",
+  "last_checked_at": "2026-11-16T11:09:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "If you want to look under the hood, Gemini CLI extensions package instructions, MCP servers and custom commands into a familiar and user-friendly format.",
+    "productivity": "Get real-time insights into application performance, availability and root-cause analysis directly from your CLI to accelerate debugging."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:36+00:00",
+  "content_updated_at": "2026-11-16T11:09:36+00:00",
+  "path": "articles/google/2025/b4821acb1a7ec6d62764",
+  "classification_input_hash": "a4ebbe180ae63a20f55be17ddbca92baf765a3813a19d747f467c3b689a004e3"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "e7c8f0139def992ffc25",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Improving language models by retrieving from trillions of tokens",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2112.04426",
+  "canonical_url": "https://arxiv.org/pdf/2112.04426",
+  "final_url": "https://arxiv.org/pdf/2112.04426",
+  "aliases": [
+    "https://arxiv.org/pdf/2112.04426"
+  ],
+  "published_at": "2022-02-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/e7c8f0139def992ffc25",
+  "content_hash": "46c70984d17c92eaac705dcfd41a4bde9035e6fbbb8a781b5195655727c8f57c",
+  "file_hash": "1b3e89b589b73d51ca76cb7d98f22fa5438f8b13e05363613bc6b3199f9777f4",
+  "file_path": "files/1b3e89b589b73d51ca76cb7d98f22fa5438f8b13e05363613bc6b3199f9777f4.pdf",
+  "pages": 43,
+  "extraction_quality": {
+    "pages": 43,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1b3e89b589b73d51ca76cb7d98f22fa5438f8b13e05363613bc6b3199f9777f4",
+      "content_hash": "46c70984d17c92eaac705dcfd41a4bde9035e6fbbb8a781b5195655727c8f57c",
+      "path": "files/1b3e89b589b73d51ca76cb7d98f22fa5438f8b13e05363613bc6b3199f9777f4.pdf",
+      "archived_at": "2026-11-16T15:25:04+00:00"
+    }
+  ],
+  "word_count": 24676,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:04+00:00",
+  "last_checked_at": "2026-11-16T15:25:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/language-modelling-at-scale-gopher-ethical-considerations-and-retrieval"
+  ],
+  "content_updated_at": "2026-11-16T15:25:04+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:04+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "1f4f8db7c22612c2e6a5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-iphone-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-11-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:01+00:00",
+  "title": "The Gemini app is now available on iPhone",
+  "published_at": "2024-11-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-11-14",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-iphone-app",
+  "description": "The standalone Gemini app is now available for iPhone users in the iOS App Store.",
+  "author": {
+    "@type": "Person",
+    "name": "Brian Marquardt"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a45eadaa7c9f95078f0ddfff500421450cac8fa40d094f4fc9d5460853710cd9",
+  "word_count": 539,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-iphone-app",
+  "last_checked_at": "2026-11-16T11:10:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Imagen 3, our highest-quality image generation model yet, quickly transforms your text descriptions into stunning AI images.",
+    "productivity": "Gemini can also provide custom, step-by-step guidance that adapts to your learning style, and you can even test your knowledge with quizzes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:08+00:00",
+  "content_updated_at": "2026-11-16T11:10:08+00:00",
+  "path": "articles/google/2024/1f4f8db7c22612c2e6a5",
+  "classification_input_hash": "3fa246438a248efe3af262ff7a8f9424fab6ccf607d2855b57074f79924395ea"
+}

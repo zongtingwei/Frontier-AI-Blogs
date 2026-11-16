@@ -1,0 +1,47 @@
+{
+  "id": "8f8ed6202e7c940fe6ba",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/02/updates-to-google-docs-app-for-android.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Updates to Google Docs app for Android: Offline access and improved tablet experience",
+  "published_at": "2012-02-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7293043834187125341",
+  "aliases": [],
+  "feed_published_at": "2012-02-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/02/updates-to-google-docs-app-for-android.html",
+  "language": "en",
+  "page_published_at": "2012-02-01",
+  "content_hash": "303273aad05f87d35e37cf5cdf8f63f5c78468c990053bd947ce3b35aea0fe9f",
+  "word_count": 185,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/02/updates-to-google-docs-app-for-android.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now select any file in the Google Docs app to “make it available offline.”"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/8f8ed6202e7c940fe6ba",
+  "classification_input_hash": "a939d36b7c287621926a376978368f7ef81e0473dd89fe9feba2abc70985ce42"
+}

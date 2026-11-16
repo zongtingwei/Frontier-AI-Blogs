@@ -1,0 +1,47 @@
+{
+  "id": "98519526952c2b6b1f50",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/09/search-in-new-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Search in the new Google Sites",
+  "published_at": "2017-09-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-896650362380882269",
+  "aliases": [],
+  "feed_published_at": "2017-09-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/09/search-in-new-google-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-09-21",
+  "content_hash": "c3bc284362338b6964449b0fabb5f6dde8205f83c38ad380239cd170b85a8313",
+  "word_count": 218,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/09/search-in-new-google-sites.html",
+  "last_checked_at": "2026-11-16T11:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "users can simply click the magnifying glass in the top right corner of their screen and search across an entire site"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:52+00:00",
+  "content_updated_at": "2026-11-16T11:12:52+00:00",
+  "path": "articles/google/2017/98519526952c2b6b1f50",
+  "classification_input_hash": "189cf212a55205a08b965e82638487e1b1d594d932bd0c046742878eeb026a99"
+}

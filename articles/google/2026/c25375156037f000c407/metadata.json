@@ -1,0 +1,47 @@
+{
+  "id": "c25375156037f000c407",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/benjamin-franklin-notebooklm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:40+00:00",
+  "title": "Explore Benjamin Franklin’s scientific discoveries on NotebookLM",
+  "published_at": "2026-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-31",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/benjamin-franklin-notebooklm",
+  "description": "Benjamin Franklin’s scientific legacy and diplomatic career as seen through original Royal Society documents.",
+  "author": {
+    "@type": "Person",
+    "name": "Sir Mark Walport"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0846e75545b3a418214f060787246477b734949fc5184f93d5e0376bfdd4e4f2",
+  "word_count": 576,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/benjamin-franklin-notebooklm",
+  "last_checked_at": "2026-11-16T11:34:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "NotebookLM can process these documents, along with contemporary high-quality secondary sources, to create various artifacts such as Study Guides and Video Explainers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:50+00:00",
+  "content_updated_at": "2026-11-16T11:34:50+00:00",
+  "path": "articles/google/2026/c25375156037f000c407",
+  "classification_input_hash": "d8e546664dedd6ca0624574ede90b3a73c6a530c04617313b7a2c4a19e22b483"
+}

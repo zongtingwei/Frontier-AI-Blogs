@@ -1,0 +1,47 @@
+{
+  "id": "1b8d76c355232b5f8da4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/04/google-meet-now-gives-you-more-space.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Google Meet now gives you more space for content and control over layouts for a more flexible experience.",
+  "published_at": "2021-04-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4110372572791980367",
+  "aliases": [],
+  "feed_published_at": "2021-04-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/04/google-meet-now-gives-you-more-space.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-04-21",
+  "content_hash": "0438753dbfeddc476dd08847753955dd0bb652070c98a5f9c0ff492d43b10b96",
+  "word_count": 533,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/04/google-meet-now-gives-you-more-space.html",
+  "last_checked_at": "2026-11-16T11:11:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "See what you are presenting while in Google Meet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:28+00:00",
+  "content_updated_at": "2026-11-16T11:11:28+00:00",
+  "path": "articles/google/2021/1b8d76c355232b5f8da4",
+  "classification_input_hash": "95a0592fc64523c768c66d527afe3b8445ab576f172185219884bcdab43cba6a"
+}

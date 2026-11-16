@@ -1,0 +1,51 @@
+{
+  "id": "494ba069c9de876f5c88",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AI tutoring can safely and effectively support students: An exploratory RCT in UK classrooms",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_nov25.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_nov25.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_nov25.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_nov25.pdf"
+  ],
+  "published_at": "2025-11-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/494ba069c9de876f5c88",
+  "content_hash": "e019ee7017cc6447333727585df9354aa9e5b7d2827b63e4984e4fdfbf436799",
+  "file_hash": "64bcc6a60e4977642a353b3cf17975321242e7dbe43ba59aa236594b2b4c475c",
+  "file_path": "files/64bcc6a60e4977642a353b3cf17975321242e7dbe43ba59aa236594b2b4c475c.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "64bcc6a60e4977642a353b3cf17975321242e7dbe43ba59aa236594b2b4c475c",
+      "content_hash": "e019ee7017cc6447333727585df9354aa9e5b7d2827b63e4984e4fdfbf436799",
+      "path": "files/64bcc6a60e4977642a353b3cf17975321242e7dbe43ba59aa236594b2b4c475c.pdf",
+      "archived_at": "2026-11-16T15:31:49+00:00"
+    }
+  ],
+  "word_count": 15767,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:49+00:00",
+  "last_checked_at": "2026-11-16T15:31:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/strengthening-our-partnership-with-the-uk-government-to-support-prosperity-and-security-in-the-ai-era"
+  ],
+  "content_updated_at": "2026-11-16T15:31:49+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:49+00:00"
+}

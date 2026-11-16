@@ -8,7 +8,8 @@
   "title": "Qwen3.5-LiveTranslate: From Sound to Sight, From Word to Right",
   "published_at": "2026-05-19",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-05-19",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:03+00:00",
   "content_updated_at": "2026-11-16T08:39:03+00:00",
   "path": "articles/qwen/2026/f21a8cb9b9ce5abde972",
-  "classification_input_hash": "753ebc98eca9707d45e45e892001c2ed2a057ec1e3279ece6af29d67b8105015"
+  "classification_input_hash": "753ebc98eca9707d45e45e892001c2ed2a057ec1e3279ece6af29d67b8105015",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.5-livetranslate",
+  "source_language": "en-US"
 }

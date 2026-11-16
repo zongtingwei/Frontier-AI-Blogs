@@ -1,0 +1,59 @@
+{
+  "id": "862745818953cdfab762",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/our-responsible-approach-to-building-guardrails-for-generative-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:27+00:00",
+  "title": "Our responsible approach to building guardrails for generative AI",
+  "published_at": "2023-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/our-responsible-approach-to-building-guardrails-for-generative-ai",
+  "description": "We’re sharing some of the ways we’re building guardrails for generative AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [
+    "https://ai.google/static/documents/ai-principles-2022-progress-update.pdf",
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/ai-principles-2022-progress-update.pdf",
+      "label": "progress on the commitments"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf",
+      "label": "voluntarily made"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3bd0e46c1f2639f597e533b1f66a2415d7aa84dd89d4d261076775e68ec364d9",
+  "word_count": 1081,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/our-responsible-approach-to-building-guardrails-for-generative-ai",
+  "last_checked_at": "2026-11-16T11:02:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our extensive system of classifiers is then used to detect, prevent and remove content that violates these policies."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:34+00:00",
+  "content_updated_at": "2026-11-16T11:02:34+00:00",
+  "path": "articles/google/2023/862745818953cdfab762",
+  "classification_input_hash": "ee20c03f93e82c53cf67253251210d5384dad08e92fc369f24b771f67f058312"
+}

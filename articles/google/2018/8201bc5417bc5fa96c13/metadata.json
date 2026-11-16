@@ -1,0 +1,43 @@
+{
+  "id": "8201bc5417bc5fa96c13",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-google-cloud-g-suite-and-chrome-customers-need-know-about-industry-wide-cpu-vulnerability",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-01-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:56+00:00",
+  "title": "What Google Cloud, G Suite and Chrome customers need to know about the industry-wide CPU vulnerability",
+  "published_at": "2018-01-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-01-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-google-cloud-g-suite-and-chrome-customers-need-know-about-industry-wide-cpu-vulnerability",
+  "description": "Last year, Google’s Project Zero security team discovered a vulnerability affecting modern microprocessors. Since then, Google engineering teams have been working to protect our customers from the vulnerability across the entire suite of Google products, including Google Cloud Platform (GCP), G Suite applications, and the Google Chrome and Chrome OS products. We also collaborated with hardware and software manufacturers across the industry to help protect their users and the broader web.All G Suite applications have already been updated to prevent all known attack vectors. G Suite customers and users do not need to take any action to be protected from the vulnerability.GCP has already been updated to prevent all known vulnerabilities. Google Cloud is architected in a manner that enables us to update the environment while providing operational continuity for our customers. We used our VM Live Migration technology to perform the updates with no user impact, no forced maintenance windows and no required restarts.Customers who use their own operating systems with GCP services may need to apply additional updates to their images; please refer to the GCP section of the Google Security blog post concerning this vulnerability for additional details. As more updates become available, they will be tracked on the the Compute Engine Security Bulletins page.Finally, customers using Chrome browser—including for G Suite or GCP—can take advantage of Site Isolation as an additional hardening feature across desktop platforms, including Chrome OS. Customers can turn on Site Isolation for a specific set of websites, or all websites.The Google Security blog includes more detailed information about this vulnerability and mitigations across all Google products.  ",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Treynor Sloss"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "96a8392ebe6ce13477be2b46e0e1318548113aaa9bb79724e0c65ff4bb2c1188",
+  "word_count": 358,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-google-cloud-g-suite-and-chrome-customers-need-know-about-industry-wide-cpu-vulnerability",
+  "last_checked_at": "2026-11-16T11:21:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:06+00:00",
+  "content_updated_at": "2026-11-16T11:21:06+00:00",
+  "path": "articles/google/2018/8201bc5417bc5fa96c13",
+  "classification_input_hash": "298fb1b27b9e7d43be348d6f9c6c035fb4b71c61647bbb9b6ee025c3e59a0c75"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "432ecdfd1dfa40bfc596",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/09/video-call-links-in-calendar-events-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Video call links in Calendar events for Google Apps for Government",
+  "published_at": "2014-09-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2863286644061530682",
+  "aliases": [],
+  "feed_published_at": "2014-09-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/09/video-call-links-in-calendar-events-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-09-26",
+  "content_hash": "a63a021952758391042cabd479549153c34e18fdca5129235b02e4a1a77fabc8",
+  "word_count": 100,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/09/video-call-links-in-calendar-events-for.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Calendar will automatically add video call links to new Calendar events"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/432ecdfd1dfa40bfc596",
+  "classification_input_hash": "51b85f0b55b8abfe50b7448449231143e77ed96b85dea65cd3777064c51b9b92"
+}

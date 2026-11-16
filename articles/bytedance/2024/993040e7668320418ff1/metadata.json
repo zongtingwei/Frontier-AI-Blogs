@@ -1,0 +1,51 @@
+{
+  "id": "993040e7668320418ff1",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "3DitScene: Editing Any Scene via Language-guided Disentangled Gaussian Splatting",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2405.18424",
+  "canonical_url": "https://arxiv.org/pdf/2405.18424",
+  "final_url": "https://arxiv.org/pdf/2405.18424",
+  "aliases": [
+    "https://arxiv.org/pdf/2405.18424"
+  ],
+  "published_at": "2024-05-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2024/993040e7668320418ff1",
+  "content_hash": "534d5a5b78e9b4a1cc5461198217deb39bc618708e6156055e7e5e6ee2a7e63f",
+  "file_hash": "7dd2a1616ebb15fff0aed12666fa2fdb5ba02e32cb5f44ecd2580d1145e728e8",
+  "file_path": "files/7dd2a1616ebb15fff0aed12666fa2fdb5ba02e32cb5f44ecd2580d1145e728e8.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7dd2a1616ebb15fff0aed12666fa2fdb5ba02e32cb5f44ecd2580d1145e728e8",
+      "content_hash": "534d5a5b78e9b4a1cc5461198217deb39bc618708e6156055e7e5e6ee2a7e63f",
+      "path": "files/7dd2a1616ebb15fff0aed12666fa2fdb5ba02e32cb5f44ecd2580d1145e728e8.pdf",
+      "archived_at": "2026-11-16T15:38:20+00:00"
+    }
+  ],
+  "word_count": 5977,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:38:20+00:00",
+  "last_checked_at": "2026-11-16T15:38:20+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025"
+  ],
+  "content_updated_at": "2026-11-16T15:38:20+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:38:20+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "d5a08ecfeac47e296abd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/how-to-use-gemini-continued-conversation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:38+00:00",
+  "title": "Make chats more natural and efficient with Continued Conversation, now in Gemini for Home",
+  "published_at": "2026-04-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-21",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/how-to-use-gemini-continued-conversation",
+  "description": "Since early access launched, millions of you have opted in to help shape Gemini for Home through your daily use and feedback. Today, we’re delivering on one of your top …",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Alexander"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "af339511641cc43c4cf5ecffddd8a864c8f2432a9ae91e21265fddd0c7bb9d88",
+  "word_count": 299,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/how-to-use-gemini-continued-conversation",
+  "last_checked_at": "2026-11-16T11:34:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:49+00:00",
+  "content_updated_at": "2026-11-16T11:34:49+00:00",
+  "path": "articles/google/2026/d5a08ecfeac47e296abd",
+  "classification_input_hash": "2f85e1563af3cba6d17a7a416859a38a52ef74437fc50a39cc85a86f7826958e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ec4d60898da793e46768",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/new-building-block-summary-gemini-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Introducing a new building block that summarizes content with Gemini in Google Docs",
+  "published_at": "2025-03-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2176576998380392102",
+  "aliases": [],
+  "feed_published_at": "2025-03-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/new-building-block-summary-gemini-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-17",
+  "content_hash": "e5801ec11723b14e0700314e924a257051b324df50e79f12cf64d5d150f45dbf",
+  "word_count": 277,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/new-building-block-summary-gemini-google-docs.html",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini will provide a summary that you can instantly insert or edit alongside other document collaborators."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/ec4d60898da793e46768",
+  "classification_input_hash": "4bb3ea849effb023fe80c412421cb3e914dc3a8dc7ee91aeacc9e35289343a81"
+}

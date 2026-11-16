@@ -1,0 +1,47 @@
+{
+  "id": "5d18762171021a584b52",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/book-a-conference-room-directly-from-google-meet-hardware-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Book a conference room directly from a Google Meet hardware device",
+  "published_at": "2023-10-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7146537877399789582",
+  "aliases": [],
+  "feed_published_at": "2023-10-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/book-a-conference-room-directly-from-google-meet-hardware-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-10",
+  "content_hash": "2ff30a2cfd8f515e4e6616b2643936c3ce017faff3b14c27ccda0ee734275dc9",
+  "word_count": 288,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/book-a-conference-room-directly-from-google-meet-hardware-devices.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now book an available conference room directly from a Meet hardware device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/5d18762171021a584b52",
+  "classification_input_hash": "d0194c74c15b73790ae18aa5efce10abf6655b349945e47a61778ec707e43ae9"
+}

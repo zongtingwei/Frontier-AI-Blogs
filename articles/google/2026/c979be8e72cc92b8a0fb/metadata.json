@@ -1,0 +1,48 @@
+{
+  "id": "c979be8e72cc92b8a0fb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Google Cloud launches Gemini for healthcare.",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
+  "description": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d89926e0f4e303c87903fe5ec3206c07f7cb5120484f15cf6debe8c03b5a85de",
+  "word_count": 204,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare",
+  "last_checked_at": "2026-11-16T11:17:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini for healthcare reasons across this context to orchestrate and execute complex, multi-step workflows",
+    "productivity": "Clinicians lose nearly 28 hours each week to paperwork and administrative tasks, fueling burnout",
+    "life-sciences": "integrating specialized skills and data connectors with existing third-party systems, the platform brings together critical information from electronic health records"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:29+00:00",
+  "content_updated_at": "2026-11-16T11:17:29+00:00",
+  "path": "articles/google/2026/c979be8e72cc92b8a0fb",
+  "classification_input_hash": "a01a021c49a82ab21c5882afd1e41001272466d640d04c601711134723c25922"
+}

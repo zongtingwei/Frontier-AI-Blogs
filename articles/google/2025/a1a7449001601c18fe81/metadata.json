@@ -1,0 +1,47 @@
+{
+  "id": "a1a7449001601c18fe81",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/configure-access-to-google-workspace-apps-in-gemini-ahead-of-general-availability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Pre-configure the Google Workspace apps admin setting for the Gemini app ahead of general availability",
+  "published_at": "2025-04-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5805215188198048443",
+  "aliases": [],
+  "feed_published_at": "2025-04-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/configure-access-to-google-workspace-apps-in-gemini-ahead-of-general-availability.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-02",
+  "content_hash": "7cd42de9e6549a3586753b1e5460260b56aca2325cc6d3247cb06add57d6f38c",
+  "word_count": 670,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/configure-access-to-google-workspace-apps-in-gemini-ahead-of-general-availability.html",
+  "last_checked_at": "2026-11-16T11:09:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Review and update the Workspace apps setting before the general availability expected to begin at the end of April."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:50+00:00",
+  "content_updated_at": "2026-11-16T11:09:50+00:00",
+  "path": "articles/google/2025/a1a7449001601c18fe81",
+  "classification_input_hash": "cc4fb8b14c8853a4c9f7b0fa4c0a0303740b146b554a3cbd62e6d2204711f637"
+}

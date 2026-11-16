@@ -1,0 +1,47 @@
+{
+  "id": "fa6880c5916656e4a1bd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/edit-client-side-encrypted-excel-files-with-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Edit your client-side encrypted Excel files with Google Sheets",
+  "published_at": "2023-08-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1534143926554648336",
+  "aliases": [],
+  "feed_published_at": "2023-08-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/edit-client-side-encrypted-excel-files-with-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-31",
+  "content_hash": "23997e53c8a0739b3eb35683e0678fdbb56d1b905524029e5ba415505e50ab2a",
+  "word_count": 395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/edit-client-side-encrypted-excel-files-with-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now view and edit client-side encrypted Excel files with Google Sheets"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/fa6880c5916656e4a1bd",
+  "classification_input_hash": "7ac0136c718c17444e47af6844f490f97728cd2ba90881d522bebbb92813d885"
+}

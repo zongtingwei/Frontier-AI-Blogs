@@ -1,0 +1,44 @@
+{
+  "id": "64e0b8030a0fab042092",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-1-6",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:15+00:00",
+  "title": "Gemini Robotics ER-1.6 enhances reasoning to help robots navigate real-world tasks.",
+  "published_at": "2026-04-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-1-6",
+  "description": "An overview of Gemini Robotics-ER 1.6, an upgrade to our reasoning-first model that helps robots to understand their environment.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f11ce0faaf368c99e379db383f09670e759b6be85f34fe124ae799f880ce1b82",
+  "word_count": 212,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-1-6",
+  "last_checked_at": "2026-11-16T11:18:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This model specializes in capabilities critical for robotics, including visual and spatial understanding, task planning and success detection."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:26+00:00",
+  "content_updated_at": "2026-11-16T11:18:26+00:00",
+  "path": "articles/google/2026/64e0b8030a0fab042092",
+  "classification_input_hash": "0f3fea406a332fbcefe2da6b503e4aa553b57265a138f2821c1b3c863f2728f5"
+}

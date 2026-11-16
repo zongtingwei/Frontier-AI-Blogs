@@ -1,0 +1,47 @@
+{
+  "id": "26a771c35f8e7b1d1388",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-generative-ai-best-buy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-04-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:57+00:00",
+  "title": "How Best Buy is using generative AI to create better customer experiences",
+  "published_at": "2024-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-04-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-generative-ai-best-buy",
+  "description": "Best Buy’s CIO highlights how the retailer is using generative AI to create new customer experiences.",
+  "author": {
+    "@type": "Person",
+    "name": "Brian Tilzer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "69e03200910577e040566276e377ae491dfc0842f261a9957ec411eb64809304",
+  "word_count": 627,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-generative-ai-best-buy",
+  "last_checked_at": "2026-11-16T11:20:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This assistant will allow our customer care agents to better and more quickly help customers troubleshoot product issues, change order delivery and schedules"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:07+00:00",
+  "content_updated_at": "2026-11-16T11:20:07+00:00",
+  "path": "articles/google/2024/26a771c35f8e7b1d1388",
+  "classification_input_hash": "cc4e4b3988183a3411335139ba94f93b8026b7b5f234b3fbe4571d31f2ca57c3"
+}

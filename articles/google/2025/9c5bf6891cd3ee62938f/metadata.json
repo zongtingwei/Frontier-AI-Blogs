@@ -1,0 +1,54 @@
+{
+  "id": "9c5bf6891cd3ee62938f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:41+00:00",
+  "title": "Opening up ‘Zero-Knowledge Proof’ technology to promote privacy in age assurance",
+  "published_at": "2025-07-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance",
+  "description": "Today, we open sourced our Zero-Knowledge Proof (ZKP) libraries, fulfilling a promise and building on our partnership with Sparkasse to support EU age assurance.",
+  "author": {
+    "@type": "Person",
+    "name": "Alan Stapelberg"
+  },
+  "resources": [
+    "https://github.com/google/longfellow-zk"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/longfellow-zk",
+      "label": "Zero-Knowledge Proof (ZKP) libraries"
+    },
+    {
+      "url": "https://github.com/google/longfellow-zk",
+      "label": "https://github.com/google/longfellow-zk"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a202d50ef0b7a2bf7a62592166e6bd51658d13b7c648197621e046e179aa2bb9",
+  "word_count": 287,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance",
+  "last_checked_at": "2026-11-16T11:09:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:48+00:00",
+  "content_updated_at": "2026-11-16T11:09:48+00:00",
+  "path": "articles/google/2025/9c5bf6891cd3ee62938f",
+  "classification_input_hash": "73670db9630d284659bc5f898d15fc55cf3571c14e0a5b0a67f85b3438fedfae"
+}

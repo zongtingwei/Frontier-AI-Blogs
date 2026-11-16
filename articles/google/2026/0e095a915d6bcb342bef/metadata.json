@@ -1,0 +1,62 @@
+{
+  "id": "0e095a915d6bcb342bef",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:42+00:00",
+  "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research",
+  "description": "Introducing Co-Scientist, a multi-agent AI partner built with Gemini to help researchers generate and evolve hypotheses to accelerate scientific breakthroughs.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Co-Scientist team"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/documents/ai-responsibility-update-published-february-2025.pdf",
+    "https://www.biorxiv.org/content/10.64898/2026.05.03.722499v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.05.03.722499v1",
+      "label": "plant immunity"
+    },
+    {
+      "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/documents/ai-responsibility-update-published-february-2025.pdf",
+      "label": "responsible AI"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "93c398ca930705ab3a86c3c75e07ac94efc0f4630d5ca5d918d43167653e5ec7",
+  "word_count": 305,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research",
+  "last_checked_at": "2026-11-16T11:03:49+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:49+00:00",
+  "content_updated_at": "2026-11-16T11:03:49+00:00",
+  "path": "articles/google/2026/0e095a915d6bcb342bef",
+  "classification_input_hash": "784da06b5aa19421d0cc55be5fbe57fdfd85fde108d5ff544fdefbe01ed8600d"
+}

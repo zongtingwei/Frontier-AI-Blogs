@@ -1,0 +1,47 @@
+{
+  "id": "8eaf78558388a5fdb3b6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/email-aliases-now-included-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Email aliases now included in Gmail search results",
+  "published_at": "2021-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6638529901045607650",
+  "aliases": [],
+  "feed_published_at": "2021-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/email-aliases-now-included-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-11",
+  "content_hash": "f8c756d728d433ffd3126d0dda25ddec6a3101085d17a04eeac264e72457013b",
+  "word_count": 270,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/email-aliases-now-included-in.html",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "searching will be easier and results more comprehensive, as users won’t need to remember all of someone’s aliases and run multiple searches"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/8eaf78558388a5fdb3b6",
+  "classification_input_hash": "1635789e8e150130db74d63c3cf632cbb3cbcef00b332f6a18cdf8ebabcde7a1"
+}

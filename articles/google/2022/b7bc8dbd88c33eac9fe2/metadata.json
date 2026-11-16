@@ -1,0 +1,47 @@
+{
+  "id": "b7bc8dbd88c33eac9fe2",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2022_05_google-io-2022-workspace",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:47+00:00",
+  "title": "推出全新 AI 技術，協助使用者在混合辦公模式中展現優異績效",
+  "published_at": "2022-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2022_05_google-io-2022-workspace",
+  "description": "Google 推出多項 Google Workspace 新功能，運用 AI 技術提升混合辦公效率，包括會議自動記錄、影像增強、安全防護等，並與 SAP 合作，整合 Google Workspace 與 SAP S/4HANA Cloud，提供更完善的企業協作解決方案。",
+  "author": {
+    "@type": "Person",
+    "name": "Johanna Voolich Wright"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "2eb70e5aae07552d84877364ea40e07cf7e8e4e72367d13b79263ba7b4a7f5e5",
+  "word_count": 1116,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2022_05_google-io-2022-workspace",
+  "last_checked_at": "2026-11-16T11:19:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "這些功能採用領先業界的 AI 技術，協助使用者在混合辦公趨勢中展現優異績效並提高工作效率"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:57+00:00",
+  "content_updated_at": "2026-11-16T11:19:57+00:00",
+  "path": "articles/google/2022/b7bc8dbd88c33eac9fe2",
+  "classification_input_hash": "21c19179ce84dea497f9924c9755b505e77dea32a17e6a872d8bf1d601fa9853"
+}

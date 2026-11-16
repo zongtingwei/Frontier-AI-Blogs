@@ -1,0 +1,43 @@
+{
+  "id": "35c02b72f4d224176c9f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/meet-few-our-machine-learning-makers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:46+00:00",
+  "title": "Meet a few of our machine learning makers",
+  "published_at": "2017-11-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/meet-few-our-machine-learning-makers",
+  "description": "We went behind the scenes with the Google Brain team, a research group part of Google AI that works on deep learning research, a sub-field of machine learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly Welch"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a75715dceb8b39b54ecb90028e875c9a701f0080fa76a001475b1dd2793f6517",
+  "word_count": 276,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/meet-few-our-machine-learning-makers",
+  "last_checked_at": "2026-11-16T11:08:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:53+00:00",
+  "content_updated_at": "2026-11-16T11:08:53+00:00",
+  "path": "articles/google/2017/35c02b72f4d224176c9f",
+  "classification_input_hash": "4d59d5baa60df31f731c8b3d80979d4d06f554792cc3fc90bdf3d8956526834b"
+}

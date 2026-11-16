@@ -1,0 +1,49 @@
+{
+  "id": "3fd99ef1cfb177f3b3f9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-july-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:41+00:00",
+  "title": "The latest AI news we announced in July",
+  "published_at": "2025-08-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-july-2025",
+  "description": "Here are Google’s latest AI updates from July 2025",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "05231db7002d55793cd0891cd85b01b57e349670c907cff0b9a8a3b25ddf41cf",
+  "word_count": 1171,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-july-2025",
+  "last_checked_at": "2026-11-16T11:08:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Aeneas can search for texts that share similarities in wording, syntax, standardized formulas or provenance across thousands of Latin inscriptions, process multimodal text and images and restore gaps in text.",
+    "productivity": "So if you’re studying for a big exam, you can create Mind Maps, Study Guides or Video Overviews, each focusing on a different chapter of your course notes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:48+00:00",
+  "content_updated_at": "2026-11-16T11:08:48+00:00",
+  "path": "articles/google/2025/3fd99ef1cfb177f3b3f9",
+  "classification_input_hash": "bc383b5153368082c0680eca0ead8ec83278b738349be3a3fdb66975ae593374"
+}

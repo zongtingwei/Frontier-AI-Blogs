@@ -1,0 +1,47 @@
+{
+  "id": "c0a93a63ff702c7b662b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-video-games",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "title": "Living games are here: How gen AI is leveling up the games industry",
+  "published_at": "2025-03-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-video-games",
+  "description": "Generative AI is powering the next big shift: the era of “living games” — games that adapt, grow and even help create themselves.",
+  "author": {
+    "@type": "Person",
+    "name": "Jack Buser"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "45537c8b12b49628df44ca10cb7f452898c01082379f29fff86593b709176074",
+  "word_count": 936,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/generative-ai-video-games",
+  "last_checked_at": "2026-11-16T11:19:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "using Vertex AI and Gemini to generate hundreds of thousands of ideas for game development"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:46+00:00",
+  "content_updated_at": "2026-11-16T11:19:46+00:00",
+  "path": "articles/google/2025/c0a93a63ff702c7b662b",
+  "classification_input_hash": "a91044e32d66ae3601a10117a29bfa7adf04d546c927d073164f286abd87427e"
+}

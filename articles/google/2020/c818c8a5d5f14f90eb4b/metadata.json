@@ -1,0 +1,47 @@
+{
+  "id": "c818c8a5d5f14f90eb4b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/line-spacing-google-docs-font.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Google Docs line spacing will now adjust based on font",
+  "published_at": "2020-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3316908988915176625",
+  "aliases": [],
+  "feed_published_at": "2020-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/line-spacing-google-docs-font.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-08",
+  "content_hash": "685089c5a3519a685cfd9a01b614612b4730164d06c5e65a35c17cfe10b1e93e",
+  "word_count": 186,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/line-spacing-google-docs-font.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "increase consistency in document length between Google Docs and other word processing programs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/c818c8a5d5f14f90eb4b",
+  "classification_input_hash": "0539b979f4c9f3bd4290854852b6d754b6a169ab60f169fec4b3807e0af3b952"
+}

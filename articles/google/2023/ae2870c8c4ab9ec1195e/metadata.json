@@ -1,0 +1,47 @@
+{
+  "id": "ae2870c8c4ab9ec1195e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/full-hd-in-google-meet-video-calls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Full HD in Google Meet video calls",
+  "published_at": "2023-04-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8524377669481629018",
+  "aliases": [],
+  "feed_published_at": "2023-04-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/full-hd-in-google-meet-video-calls.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-25",
+  "content_hash": "56ec20b6d19f85cdd094c89f9ff19675bd9afc35b8cdbfbb0536aa91ef4c3859",
+  "word_count": 275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/full-hd-in-google-meet-video-calls.html",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can set your Google Meet video resolution to 1080p"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/ae2870c8c4ab9ec1195e",
+  "classification_input_hash": "e9daa6adbf76d0bb1e07a06e7475abbbab54641c467c1725f462d69b2cb06e16"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "0789c0c0fa499e1565cd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/agents-that-imagine-and-plan",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:44+00:00",
+  "title": "Agents that imagine and plan",
+  "published_at": "2017-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/agents-that-imagine-and-plan",
+  "description": "Imagining the consequences of your actions before you take them is a powerful tool of human cognition. When placing a glass on the edge of a table, for example, we will likely pause to consider how s…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Razvan Pascanu"
+    },
+    {
+      "@type": "Person",
+      "name": "Theophane Weber"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter Battaglia"
+    },
+    {
+      "@type": "Person",
+      "name": "David Reichert"
+    },
+    {
+      "@type": "Person",
+      "name": "Sébastien Racanière"
+    },
+    {
+      "@type": "Person",
+      "name": "Yazhe Li"
+    }
+  ],
+  "resources": [
+    "http://www.gatsby.ucl.ac.uk/~demis/SceneConstruction(TICS07).pdf",
+    "https://arxiv.org/abs/1707.06170",
+    "https://arxiv.org/abs/1707.06203",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "http://www.gatsby.ucl.ac.uk/~demis/SceneConstruction(TICS07).pdf",
+      "label": "imagination"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06170",
+      "label": "two"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06203",
+      "label": "new"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06170",
+      "label": "Learning model-based planning from scratch"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06203",
+      "label": "Imagination-Augmented Agents for Deep Reinforcement Learning"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8be600379b2428d3b3e4324c43ac015a69fdffe50fadd34c34ce9f60c09a573b",
+  "word_count": 1007,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/agents-that-imagine-and-plan",
+  "last_checked_at": "2026-11-16T11:03:51+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:51+00:00",
+  "content_updated_at": "2026-11-16T11:03:51+00:00",
+  "path": "articles/google/2017/0789c0c0fa499e1565cd",
+  "classification_input_hash": "7a833f598d87d32782cadf171fd50634902d968d26207afa0e87bb09e5d6b3c8"
+}

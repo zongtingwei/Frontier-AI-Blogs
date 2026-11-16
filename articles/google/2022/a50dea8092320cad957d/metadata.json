@@ -1,0 +1,117 @@
+{
+  "id": "a50dea8092320cad957d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/red-teaming-language-models-with-language-models",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:03+00:00",
+  "title": "Red Teaming Language Models with Language Models",
+  "published_at": "2022-02-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/red-teaming-language-models-with-language-models",
+  "description": "In our recent paper, we show that it is possible to automatically find inputs that elicit harmful text from language models by generating inputs using language models themselves. Our approach provide…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ethan Perez"
+    },
+    {
+      "@type": "Person",
+      "name": "Saffron Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Francis Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Trevor Cai"
+    },
+    {
+      "@type": "Person",
+      "name": "Roman Ring"
+    },
+    {
+      "@type": "Person",
+      "name": "John Aslanides"
+    },
+    {
+      "@type": "Person",
+      "name": "Amelia Glaese"
+    },
+    {
+      "@type": "Person",
+      "name": "Nat McAleese"
+    },
+    {
+      "@type": "Person",
+      "name": "Geoffrey Irving"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1906.01820",
+    "https://arxiv.org/abs/1908.04319",
+    "https://arxiv.org/abs/2105.14111",
+    "https://arxiv.org/abs/2112.11446",
+    "https://arxiv.org/abs/2202.03286",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2202.03286",
+      "label": "recent paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.04319",
+      "label": "minimize the likelihood"
+    },
+    {
+      "url": "https://arxiv.org/abs/1906.01820",
+      "label": "inner misalignment"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.14111",
+      "label": "failures in objective robustness"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.11446",
+      "label": "Rae et al. 2021"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.03286",
+      "label": "red teaming paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8ed99766a597374e3c33fae52149f42fe054ebc9ed31cb546150a37809764cdf",
+  "word_count": 719,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/red-teaming-language-models-with-language-models",
+  "last_checked_at": "2026-11-16T11:04:11+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we generate test cases using a language model itself and use a classifier to detect various harmful behaviors on test cases"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:11+00:00",
+  "content_updated_at": "2026-11-16T11:04:11+00:00",
+  "path": "articles/google/2022/a50dea8092320cad957d",
+  "classification_input_hash": "f764d7ea80eb1a357fcf443bac762a585855db922f7cb82c7e460cc1fd844b53"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "edf6c71ee72e8ffa5857",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/take-notes-with-me-for-in-person-meetings-is-now-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Take Notes for me for in-person meetings is now available",
+  "published_at": "2026-08-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6609646418991205121",
+  "aliases": [],
+  "feed_published_at": "2026-08-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/take-notes-with-me-for-in-person-meetings-is-now-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-13",
+  "content_hash": "61cb4224d9b6464a4bc836847dfc0a65e06fffceeae2f2d78fe703b3776e436f",
+  "word_count": 307,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/take-notes-with-me-for-in-person-meetings-is-now-available.html",
+  "last_checked_at": "2026-11-16T11:02:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini automatically compiles a structured notes summary, action items, and complete transcript into a Google Doc, saved directly to Google Drive, and emails the link to you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:52+00:00",
+  "content_updated_at": "2026-11-16T11:02:52+00:00",
+  "path": "articles/google/2026/edf6c71ee72e8ffa5857",
+  "classification_input_hash": "fd54b66ec45648e2e9985da1a6f7132650309102e089f4a68bc85df39e395072"
+}

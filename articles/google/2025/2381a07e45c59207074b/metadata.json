@@ -1,0 +1,47 @@
+{
+  "id": "2381a07e45c59207074b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/release-notes-02-21-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - February 21, 2025",
+  "published_at": "2025-02-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4828447397943863263",
+  "aliases": [],
+  "feed_published_at": "2025-02-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/release-notes-02-21-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-21",
+  "content_hash": "d1446c524ca99e99afb507081c74cb4420535289f070f1d5fd9370b4aa3acac0",
+  "word_count": 1025,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/release-notes-02-21-2025.html",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, your users can add precise highlights and markings to images, making visual communication clearer and more effective:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/2381a07e45c59207074b",
+  "classification_input_hash": "c3c7adf35a3593bf669c796cd831b06e73685a4f004793e8fcb633672e957ecf"
+}

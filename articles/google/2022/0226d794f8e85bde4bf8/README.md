@@ -1,0 +1,17 @@
+# AlphaFold 将预测蛋白质结构库扩展至逾2亿
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2022.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2022-07-28
+
+博客当时宣布，DeepMind 与 EMBL-EBI 将 AlphaFold DB 从近100万扩展到逾2亿个预测结构，覆盖植物、细菌、动物等近乎所有已编目蛋白质，并支持批量下载。官方报告称发布一年内已有190个国家逾50万名研究者访问数据库、查看超过200万个结构；核孔复合体研究展示了实验方法与预测结合，而非单独依赖计算结果。
+
+### 用途
+
+扩充后的结构资源当时可用于检索研究对象、辅助结构搜索与功能线索挖掘，并为实验设计、罕见病研究和潜在药物靶点探索提供计算参考。
+
+### 证据与限制
+
+数据库内容是计算预测，不等同于实验测定、湿实验验证或临床疗效；访问量和应用影响主要为官方报告，药物研发加速也不代表新药已证实有效或更快惠及患者。
+
+[原文](https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe)

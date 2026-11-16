@@ -1,0 +1,47 @@
+{
+  "id": "b0e361a6c82adf6b7889",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/03/enabling-hangouts-meet-premium-features.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Extending Hangouts Meet premium features to all G Suite customers through July 1, 2020",
+  "published_at": "2020-03-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7343571135278141820",
+  "aliases": [],
+  "feed_published_at": "2020-03-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/03/enabling-hangouts-meet-premium-features.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-03-03",
+  "content_hash": "4a567a60b3233730869ca5dabbbb0a5b705a7483d02ff108fe0a3e1998052193",
+  "word_count": 367,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/03/enabling-hangouts-meet-premium-features.html",
+  "last_checked_at": "2026-11-16T11:11:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "As more employees, educators, and students work remotely in response to the spread of COVID-19, we want to do our part to help them stay connected and productive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:59+00:00",
+  "content_updated_at": "2026-11-16T11:11:59+00:00",
+  "path": "articles/google/2020/b0e361a6c82adf6b7889",
+  "classification_input_hash": "c6d036ceb3d1e7bd6531c831de4dadade9f3105e51cea0a52146b044ffa1bde1"
+}

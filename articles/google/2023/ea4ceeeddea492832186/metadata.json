@@ -1,0 +1,47 @@
+{
+  "id": "ea4ceeeddea492832186",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/05/grading-periods-google-classroom.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Plan, organize, and analyze assignments and grades with grading periods in Google Classroom",
+  "published_at": "2023-06-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3444271921438362817",
+  "aliases": [],
+  "feed_published_at": "2023-06-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/05/grading-periods-google-classroom.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-02",
+  "content_hash": "2d15878a4ee9972a4736c9eb1ab9a97a19c8f0398808fe38fdb42c731b8c06e3",
+  "word_count": 255,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/05/grading-periods-google-classroom.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "teachers can now filter by grading period while sorting by student"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/ea4ceeeddea492832186",
+  "classification_input_hash": "6569f2489b1bd1dab35a79253f0042a0b733ab773c3ab6fe3f3092fcb71dc2a5"
+}

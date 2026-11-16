@@ -1,0 +1,47 @@
+{
+  "id": "7cfdc78d053078700c65",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/01/google-calendar-based-room-release-enabled-by-default.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Increasing efficiency through better meeting room management with room release",
+  "published_at": "2023-01-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1531698915281890805",
+  "aliases": [],
+  "feed_published_at": "2023-01-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/01/google-calendar-based-room-release-enabled-by-default.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-01-11",
+  "content_hash": "d6a852cc804a50734bcc7be113d2754f37ae61863f82c9f2c5d101890f0b326f",
+  "word_count": 711,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/01/google-calendar-based-room-release-enabled-by-default.html",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature makes meeting room management, especially in a hybrid work environment, more efficient"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2023/7cfdc78d053078700c65",
+  "classification_input_hash": "881c9c382a35881107707f9ba8f96808bda46ee9fb9b71b97f6e4d1c104391bf"
+}

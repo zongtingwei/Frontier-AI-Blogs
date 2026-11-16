@@ -1,0 +1,51 @@
+{
+  "id": "43467856dbd3a568a5e2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1712.01815",
+  "canonical_url": "https://arxiv.org/pdf/1712.01815",
+  "final_url": "https://arxiv.org/pdf/1712.01815",
+  "aliases": [
+    "https://arxiv.org/pdf/1712.01815"
+  ],
+  "published_at": "2017-12-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/43467856dbd3a568a5e2",
+  "content_hash": "2067821dc42bd22b3f2273b71c5160103f76723202ade05a099c73eb23c13b95",
+  "file_hash": "26c43408551c22f4fdc98e47f9b4592ab2161fac1ba5df27c897f46d8b6cec7f",
+  "file_path": "files/26c43408551c22f4fdc98e47f9b4592ab2161fac1ba5df27c897f46d8b6cec7f.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "26c43408551c22f4fdc98e47f9b4592ab2161fac1ba5df27c897f46d8b6cec7f",
+      "content_hash": "2067821dc42bd22b3f2273b71c5160103f76723202ade05a099c73eb23c13b95",
+      "path": "files/26c43408551c22f4fdc98e47f9b4592ab2161fac1ba5df27c897f46d8b6cec7f.pdf",
+      "archived_at": "2026-11-16T15:28:53+00:00"
+    }
+  ],
+  "word_count": 8688,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:53+00:00",
+  "last_checked_at": "2026-11-16T15:28:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go"
+  ],
+  "content_updated_at": "2026-11-16T15:28:53+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:53+00:00"
+}

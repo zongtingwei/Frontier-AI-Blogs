@@ -1,0 +1,73 @@
+{
+  "id": "08728e05b33b66d12a6c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/capture-the-flag-the-emergence-of-complex-cooperative-agents",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:43+00:00",
+  "title": "Capture the Flag: the emergence of complex cooperative agents",
+  "published_at": "2019-05-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/capture-the-flag-the-emergence-of-complex-cooperative-agents",
+  "description": "Mastering the strategy, tactical understanding, and team play involved in multiplayer video games represents a critical challenge for AI research. In our latest paper, now published in the journal Sc…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Max Jaderberg"
+    },
+    {
+      "@type": "Person",
+      "name": "Wojciech Marian Czarnecki"
+    },
+    {
+      "@type": "Person",
+      "name": "Iain Dunning"
+    },
+    {
+      "@type": "Person",
+      "name": "Thore Graepel"
+    },
+    {
+      "@type": "Person",
+      "name": "Luke Marris"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://science.sciencemag.org/content/sci/364/6443/859.full.pdf?ijkey=rZC5DWj2KbwNk&keytype=ref&siteid=sci"
+  ],
+  "resource_links": [
+    {
+      "url": "https://science.sciencemag.org/content/sci/364/6443/859.full.pdf?ijkey=rZC5DWj2KbwNk&keytype=ref&siteid=sci",
+      "label": "PDF"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f8ea03afe1e0a660c5a30b1b977d99eb95160086bf83d3f7e849f92558caa26e",
+  "word_count": 2035,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/capture-the-flag-the-emergence-of-complex-cooperative-agents",
+  "last_checked_at": "2026-11-16T11:03:50+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:50+00:00",
+  "content_updated_at": "2026-11-16T11:03:50+00:00",
+  "path": "articles/google/2019/08728e05b33b66d12a6c",
+  "classification_input_hash": "90d47d6da5a02368a4e2172245a27f94ed0028f8f7aed7ec245923238e536684"
+}

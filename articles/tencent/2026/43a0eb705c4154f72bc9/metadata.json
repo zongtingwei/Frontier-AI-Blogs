@@ -1,0 +1,49 @@
+{
+  "id": "43a0eb705c4154f72bc9",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:02:02+00:00",
+  "url": "https://hunyuan.tencent.com/hy-image35-preview",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "title": "Hy Image3.5 preview 发布：为专业创作提供高性价比模型",
+  "published_at": "2026-09-22",
+  "source_language": "zh",
+  "source_identity": "hunyuan:100119",
+  "aliases": [],
+  "feed_published_at": "2026-09-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:38+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hy-image35-preview",
+  "language": "zh",
+  "page_published_at": "2026-09-22",
+  "content_hash": "35d9fabcd016c3a37c91c9173482155ff0afea961ac865010e2cd3e870f75120",
+  "word_count": 633,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hy-image35-preview",
+  "last_checked_at": "2026-11-16T11:02:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "简化的架构结合高效蒸馏算法和文本与图像分支的解耦部署、注意力算子适配等系统优化，我们进一步提升推理资源利用率",
+    "productivity": "WorkRally 在漫剧工作室的使用中，重点验证了剧本道具、人物和场景资产的批量生成。团队反馈，模型能够满足较多指令遵循与人物一致性需求，减少反复尝试的成本。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:38+00:00",
+  "content_updated_at": "2026-11-16T11:02:38+00:00",
+  "path": "articles/tencent/2026/43a0eb705c4154f72bc9",
+  "classification_input_hash": "1ffd1ebe209e3d6d42f34ff0cf7a912ccc1df20a222028523356561e721831e3"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "67423b54755f6d10d46d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-26-recap",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:09+00:00",
+  "title": "7 highlights from Google Cloud Next ‘26",
+  "published_at": "2026-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-26-recap",
+  "description": "Catch up on our biggest updates from this year’s Cloud Next, including Gemini Enterprise Agent Platform and our newest TPUs.",
+  "author": {
+    "@type": "Person",
+    "name": "Chris Talbott"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b3f7dee6794ae31f5c3b1c73bcdaaa50ea9b7a776c7071a80329fd60c325319b",
+  "word_count": 1490,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-26-recap",
+  "last_checked_at": "2026-11-16T11:18:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "direct access to Gemini 3.1 Pro, our most capable model yet for handling complex workflows",
+    "productivity": "You can use Ask Gemini in Chat to synthesize info from across your Google Workspace and take immediate action"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:20+00:00",
+  "content_updated_at": "2026-11-16T11:18:20+00:00",
+  "path": "articles/google/2026/67423b54755f6d10d46d",
+  "classification_input_hash": "5d50b1981129a39359b0c48cbe57466c56b89da04b6c3a7ca0f0d649a2971940"
+}

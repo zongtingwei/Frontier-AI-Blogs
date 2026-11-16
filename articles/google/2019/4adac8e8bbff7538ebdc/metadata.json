@@ -1,0 +1,65 @@
+{
+  "id": "4adac8e8bbff7538ebdc",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/machine-learning-can-boost-the-value-of-wind-energy",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:24+00:00",
+  "title": "Machine learning can boost the value of wind energy",
+  "published_at": "2019-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/machine-learning-can-boost-the-value-of-wind-energy",
+  "description": "Carbon-free technologies like renewable energy help combat climate change, but many of them have not reached their full potential. Consider wind power: over the past decade, wind farms have become an…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Carl Elkin"
+    },
+    {
+      "@type": "Person",
+      "name": "Sims Witherspoon"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/gweb-sustainability.appspot.com/pdf/24x7-carbon-free-energy-data-centers.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-sustainability.appspot.com/pdf/24x7-carbon-free-energy-data-centers.pdf",
+      "label": "source carbon-free energy"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6c29bfcd6abf6650be0abe373aa83aa9dd7d15dbd5978fbe1f6f49e7f3d9cdde",
+  "word_count": 520,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/machine-learning-can-boost-the-value-of-wind-energy",
+  "last_checked_at": "2026-11-16T11:04:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Based on these predictions, our model recommends how to make optimal hourly delivery commitments to the power grid a full day in advance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:31+00:00",
+  "content_updated_at": "2026-11-16T11:04:31+00:00",
+  "path": "articles/google/2019/4adac8e8bbff7538ebdc",
+  "classification_input_hash": "f1a9b448ae6e493f1819f97bd81150d42168471baa10074e5e920917f1601c1b"
+}

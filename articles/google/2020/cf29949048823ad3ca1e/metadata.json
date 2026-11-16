@@ -1,0 +1,43 @@
+{
+  "id": "cf29949048823ad3ca1e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/flood-forecasts-india-bangladesh",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:07+00:00",
+  "title": "A big step for flood forecasts in India and Bangladesh",
+  "published_at": "2020-09-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/flood-forecasts-india-bangladesh",
+  "description": "Google now provides flood forecasting services to more than 200 million people in India and Bangladesh.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "07138b2107a19c116ba919c8fa71d141f86a9c20efc115aeb69053c839cbe9bf",
+  "word_count": 764,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/flood-forecasts-india-bangladesh",
+  "last_checked_at": "2026-11-16T11:07:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:14+00:00",
+  "content_updated_at": "2026-11-16T11:07:14+00:00",
+  "path": "articles/google/2020/cf29949048823ad3ca1e",
+  "classification_input_hash": "c4e609913f10a437158cc70f2d79466ddd0a33204a5301a25e5ac90b45b971ba"
+}

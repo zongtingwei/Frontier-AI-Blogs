@@ -1,0 +1,74 @@
+{
+  "id": "f07cf757b13269e4df3d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/decade-deep-learning-and-whats-next",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:32+00:00",
+  "title": "A decade in deep learning, and what's next",
+  "published_at": "2021-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/decade-deep-learning-and-whats-next",
+  "description": "Jeff Dean and Marian Croak of Google Research take a look at progress in AI and how Google has applied them in helpful ways, and look ahead to a responsible and inclusive path forward.",
+  "author": {
+    "@type": "Person",
+    "name": "Marian Croak"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1409.3215",
+    "https://arxiv.org/abs/2006.16668",
+    "https://papers.nips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+    "https://static.googleusercontent.com/media/research.google.com/en//archive/unsupervised_icml2012.pdf",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AI_Principles_Progress_Update_2021.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/research.google.com/en//archive/unsupervised_icml2012.pdf",
+      "label": "first publications"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.3215",
+      "label": "sequence-to-sequence learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.16668",
+      "label": "GShard"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AI_Principles_Progress_Update_2021.pdf",
+      "label": "2021 AI Principles Progress Update"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c15846c965bcc99075063c9c345c8f866746f2788ec1fefbd9d8b4835a320d4b",
+  "word_count": 1849,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/decade-deep-learning-and-whats-next",
+  "last_checked_at": "2026-11-16T11:05:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We developed neural language models further for"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:39+00:00",
+  "content_updated_at": "2026-11-16T11:05:39+00:00",
+  "path": "articles/google/2021/f07cf757b13269e4df3d",
+  "classification_input_hash": "fe86c9ef9a0a808b75144564d01d614eb9741ae4149d8d501b86fdfe3ddbcd82"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "91ef17859d51b933df2c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/how-to-build-a-secure-foundation-for-american-leadership-in-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:49+00:00",
+  "title": "How to build a secure foundation for American leadership in AI",
+  "published_at": "2023-10-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/how-to-build-a-secure-foundation-for-american-leadership-in-ai",
+  "description": "Google shares the report: Building a Secure Foundation for American Leadership in AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Karen Dahut"
+  },
+  "resources": [
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf",
+    "https://www.whitehouse.gov/wp-content/uploads/2023/07/Ensuring-Safe-Secure-and-Trustworthy-AI.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2023/07/Ensuring-Safe-Secure-and-Trustworthy-AI.pdf",
+      "label": "we’ve signed on to the White House’s voluntary AI commitments"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf",
+      "label": "we’re making good progress"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/whcommitments.pdf",
+      "label": "remains deeply committed"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1d1700aa0685c4ceb051ec57c785a98bf5a424f61e45a35f2fd4fd622b5001b4",
+  "word_count": 498,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/how-to-build-a-secure-foundation-for-american-leadership-in-ai",
+  "last_checked_at": "2026-11-16T11:07:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:56+00:00",
+  "content_updated_at": "2026-11-16T11:07:56+00:00",
+  "path": "articles/google/2023/91ef17859d51b933df2c",
+  "classification_input_hash": "f0b02484c81cace0d380957f16a7cfd3560bc290379288460435e3aca2e2f363"
+}

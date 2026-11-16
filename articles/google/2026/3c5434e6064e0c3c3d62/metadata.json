@@ -1,0 +1,43 @@
+{
+  "id": "3c5434e6064e0c3c3d62",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:39+00:00",
+  "title": "Google deepens its commitment to Finland with a €13 billion investment in AI infrastructure",
+  "published_at": "2026-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland",
+  "description": "Google invests €13B in Finland to boost digital infrastructure, clean energy, create jobs, and support local environmental initiatives.",
+  "author": {
+    "@type": "Person",
+    "name": "Bikash Koley"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "43258a7c135e2ec1e98cdc682f0900937ceff42a6fcda42095a605233966ca19",
+  "word_count": 519,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-ai-commitment-to-finland",
+  "last_checked_at": "2026-11-16T11:17:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:49+00:00",
+  "content_updated_at": "2026-11-16T11:17:49+00:00",
+  "path": "articles/google/2026/3c5434e6064e0c3c3d62",
+  "classification_input_hash": "b70d74a6b54d24ec8a779f156eabe1654af5dc594885f407560f240c89b973b3"
+}

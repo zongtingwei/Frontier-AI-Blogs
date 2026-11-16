@@ -1,0 +1,47 @@
+{
+  "id": "066ebec7bba598f12a66",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/gemini-gems-learning-tools-Interoperability-lti.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Gems in Gemini Learning Tools Interoperability (LTI™) is now rolling out",
+  "published_at": "2025-09-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7023550362228782679",
+  "aliases": [],
+  "feed_published_at": "2025-09-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/gemini-gems-learning-tools-Interoperability-lti.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-25",
+  "content_hash": "5d53d6ac6133692d63d8ad2d6031440b590440f01a786102394229cca9503dd3",
+  "word_count": 252,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/gemini-gems-learning-tools-Interoperability-lti.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Learning Management Systems admins need to [enable Gemini LTI™ in their LMS](https://support.google.com/edu/assignments/answer/9069147?hl=en&ref_topic=14998011&sjid=10439097566636240459-NA) as well."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/066ebec7bba598f12a66",
+  "classification_input_hash": "8079bf5dfd0571c6b037fa7e5222694714b9dd19d9557a822e4ba9865430d333"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "7c2f586c3d42672aa177",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/enhancing-google-vault-file-retention-capabilities-using-google-drive-labels.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Enhancing Google Vault file retention capabilities using Google Drive Labels",
+  "published_at": "2023-06-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6844901150904719445",
+  "aliases": [],
+  "feed_published_at": "2023-06-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/enhancing-google-vault-file-retention-capabilities-using-google-drive-labels.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-20",
+  "content_hash": "f9270e8259f9cc9ab3c86a0f2dd746691a897c773e2286f016197cb908655861",
+  "word_count": 233,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/enhancing-google-vault-file-retention-capabilities-using-google-drive-labels.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Vault users can set fine-grained file-level retention policies with configurable label conditions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/7c2f586c3d42672aa177",
+  "classification_input_hash": "4bd6221c4a07d45051d1aa1fd5c80bd3cc9ff0e69d6d42b422bfb482bfd7943d"
+}

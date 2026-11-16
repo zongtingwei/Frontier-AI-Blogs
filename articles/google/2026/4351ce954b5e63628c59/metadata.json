@@ -1,0 +1,47 @@
+{
+  "id": "4351ce954b5e63628c59",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/meitner-energy-center",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:56+00:00",
+  "title": "We’re announcing a new data center and energy investments in Gray and Roberts Counties, Texas.",
+  "published_at": "2026-06-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/meitner-energy-center",
+  "description": "Google and Intersect are announcing construction of the Meitner Energy Center, a new data center and new energy generation in Texas.",
+  "author": null,
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Intersect_Texas_Announcement_-_June_2026.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Intersect_Texas_Announcement_-_June_2026.pdf",
+      "label": "press release"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0c5e27170bd7a2ea93033448393f71ed168b17ec1221bdccec3c256643d63a18",
+  "word_count": 163,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/meitner-energy-center",
+  "last_checked_at": "2026-11-16T11:18:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:06+00:00",
+  "content_updated_at": "2026-11-16T11:18:06+00:00",
+  "path": "articles/google/2026/4351ce954b5e63628c59",
+  "classification_input_hash": "f1f1659db118da0179da6e27dcea98e1a166f6cb55ce297bce109d29ec913739"
+}

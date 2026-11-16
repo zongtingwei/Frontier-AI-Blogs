@@ -1,0 +1,47 @@
+{
+  "id": "ffc0a38d9987d98f9d04",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/dynamic-emails-google-drive-access-requests-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Grant access to Drive files directly from Gmail",
+  "published_at": "2020-10-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3143600187409699550",
+  "aliases": [],
+  "feed_published_at": "2020-10-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/dynamic-emails-google-drive-access-requests-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-20",
+  "content_hash": "7a96ceb2ed3b24b48d9e466ff4051c55b1100c73a7b38c9c04d94551c87b295f",
+  "word_count": 328,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/dynamic-emails-google-drive-access-requests-gmail.html",
+  "last_checked_at": "2026-11-16T11:11:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail users will be able to manage that request directly from that email, without leaving the message."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:43+00:00",
+  "content_updated_at": "2026-11-16T11:11:43+00:00",
+  "path": "articles/google/2020/ffc0a38d9987d98f9d04",
+  "classification_input_hash": "6e9cdff52855f3eb8e767eb95f1a28dfc8cb6af9098ca14e6571ab1d367aea8a"
+}

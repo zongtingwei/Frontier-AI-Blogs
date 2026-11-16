@@ -1,0 +1,101 @@
+{
+  "id": "8109bd4a85412c33224b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:15+00:00",
+  "title": "How undesired goals can arise with correct rewards",
+  "published_at": "2022-10-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-11",
+  "canonical_url": "https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards",
+  "description": "As we build increasingly advanced artificial intelligence (AI) systems, we want to make sure they don’t pursue undesired goals. Such behaviour in an AI agent is often the result of specification gami…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Rohin Shah",
+      "jobTitle": "Director, AGI Safety & Alignment at Google DeepMind",
+      "image": "https://lh3.googleusercontent.com/JjcQOJ5CpsYKyv2Xfl3nxGQA6ccfEOqH4yUJ_kqSiS-G5Dsjn0HIDDn1KrAU2a5wffexq661XvRZDQymW0nsO9cbijEpr6fzbobUR53hiHfSmqB1ru4=s0"
+    },
+    {
+      "@type": "Person",
+      "name": "Victoria Krakovna"
+    },
+    {
+      "@type": "Person",
+      "name": "Vikrant Varma"
+    },
+    {
+      "@type": "Person",
+      "name": "Zachary Kenton",
+      "alternateName": "Zac Kenton"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1805.00899",
+    "https://arxiv.org/abs/1810.08575",
+    "https://arxiv.org/abs/2105.14111",
+    "https://arxiv.org/abs/2112.11446",
+    "https://arxiv.org/abs/2210.01790",
+    "https://github.com/google-deepmind",
+    "https://www.transformer-circuits.pub/2021/framework/index.html"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2210.01790",
+      "label": "latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2105.14111",
+      "label": "goal misgeneralisation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.11446",
+      "label": "Gopher"
+    },
+    {
+      "url": "https://www.transformer-circuits.pub/2021/framework/index.html",
+      "label": "interpretability"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.00899",
+      "label": "recursive"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.08575",
+      "label": "evaluation"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c94408c6e98c7ba6150be16d1083e438e3e0acd0a425ea38c7f5d2391992c949",
+  "word_count": 724,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards",
+  "last_checked_at": "2026-11-16T11:06:17+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The model always queries the user at least once before giving an answer, even when it is not necessary."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:17+00:00",
+  "content_updated_at": "2026-11-16T11:06:17+00:00",
+  "path": "articles/google/2022/8109bd4a85412c33224b",
+  "classification_input_hash": "defb1952e83f75ee1d46877ccca45ee3868506711ea815e3bc49a7fd2aae41ac"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "210af9b872cbc5a13687",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/google-passkeys-update-april-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:06+00:00",
+  "title": "Passkeys, Cross-Account Protection and new ways we’re protecting your accounts",
+  "published_at": "2024-05-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-passkeys-update-april-2024",
+  "description": "For World Password Day, we’re sharing updates to passkeys across our products and sharing more ways we’re keeping people safe online.",
+  "author": {
+    "@type": "Person",
+    "name": "Heather Adkins"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a47804e16663501d3ae4b878ccde6794dbf20d1ebfb8570e7ced40859e2eecfa",
+  "word_count": 725,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-passkeys-update-april-2024",
+  "last_checked_at": "2026-11-16T11:06:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:13+00:00",
+  "content_updated_at": "2026-11-16T11:06:13+00:00",
+  "path": "articles/google/2024/210af9b872cbc5a13687",
+  "classification_input_hash": "404a818b2bfbf58fbf24894142b7520c64f6ae92cb352226296a3e026fb8da5a"
+}

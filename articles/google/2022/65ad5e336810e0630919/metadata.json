@@ -1,0 +1,43 @@
+{
+  "id": "65ad5e336810e0630919",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/familylink-newlook",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-10-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:51+00:00",
+  "title": "A new look for Family Link, plus new features to stay safer",
+  "published_at": "2022-10-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-10-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/familylink-newlook",
+  "description": "Updates to Family Link include a redesign and new features for a safer online experience for your family.",
+  "author": {
+    "@type": "Person",
+    "name": "Wendi Rieb"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3fd90da757a7c1ea109e96c3df8e6adc0ed2aed8d06b99a55b56654c108659de",
+  "word_count": 768,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/familylink-newlook",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/65ad5e336810e0630919",
+  "classification_input_hash": "97629e7c9f8b0154ac0b0a17b71a76ffb654b7b1b87b3138a21aba154c706fa3"
+}

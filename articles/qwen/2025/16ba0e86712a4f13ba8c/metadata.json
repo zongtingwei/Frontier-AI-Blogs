@@ -1,0 +1,62 @@
+{
+  "id": "16ba0e86712a4f13ba8c",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen-image-edit",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen-image-edit",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen-image-edit"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:50+00:00",
+  "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
+  "published_at": "2025-08-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-19",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen-image-edit",
+  "description": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD\nWe are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text editing. Furthermore, Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control), achieving capabilities in both semantic and appearance editing.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-Image",
+    "https://huggingface.co/Qwen/Qwen-Image-Edit"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen-Image-Edit",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "c7b5e57b49d28a18625de002f9fa7022d00431d18809d567b6e1a0a0f52150a8",
+  "word_count": 843,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen-image-edit",
+  "last_checked_at": "2026-11-16T11:13:56+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-723a\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:56+00:00",
+  "content_updated_at": "2026-11-16T11:13:56+00:00",
+  "path": "articles/qwen/2025/16ba0e86712a4f13ba8c",
+  "classification_input_hash": "630220a984a458a9a2e097b767a2cda21433efb7b5c335a755e7e2d866f92033"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "92b415d47d9ba6486c39",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/deutsche-bank-google-cloud-partner",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:39+00:00",
+  "title": "How betting on the cloud set the stage for gen AI at Deutsche Bank",
+  "published_at": "2025-02-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/deutsche-bank-google-cloud-partner",
+  "description": "Learn more about how Deutsche Bank partnered with Google Cloud to migrate its operations to the cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Bernd Leukert"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ffa1743ad183880047b10c7d03688e2fdf02414eff5c0b324c21c085937363a4",
+  "word_count": 686,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/deutsche-bank-google-cloud-partner",
+  "last_checked_at": "2026-11-16T11:19:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "access to the Vertex AI platform and powerful large language models like Gemini",
+    "productivity": "automate the processing of thousands of documents daily, achieving 97% accuracy and reducing handling time by 40%"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:47+00:00",
+  "content_updated_at": "2026-11-16T11:19:47+00:00",
+  "path": "articles/google/2025/92b415d47d9ba6486c39",
+  "classification_input_hash": "1c7569d5886f8bf7fb54b8466c5394e03ad289dc97e3b7869d22e1eeaa610099"
+}

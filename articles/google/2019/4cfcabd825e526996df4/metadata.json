@@ -1,0 +1,141 @@
+{
+  "id": "4cfcabd825e526996df4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/identifying-and-eliminating-bugs-in-learned-predictive-models",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:23+00:00",
+  "title": "Identifying and eliminating bugs in learned predictive models",
+  "published_at": "2019-03-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/identifying-and-eliminating-bugs-in-learned-predictive-models",
+  "description": "Bugs and software have gone hand in hand since the beginning of computer programming. Over time, software developers have established a set of best practices for testing and debugging before deployme…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Krishnamurthy (Dj) Dvijotham"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonathan Uesato"
+    },
+    {
+      "@type": "Person",
+      "name": "Sven Gowal"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1702.01135",
+    "https://arxiv.org/abs/1705.01320",
+    "https://arxiv.org/abs/1801.09344",
+    "https://arxiv.org/abs/1802.00420",
+    "https://arxiv.org/abs/1802.05666",
+    "https://arxiv.org/abs/1803.06567",
+    "https://arxiv.org/abs/1804.09699",
+    "https://arxiv.org/abs/1805.10265",
+    "https://arxiv.org/abs/1805.12514",
+    "https://arxiv.org/abs/1810.12715",
+    "https://arxiv.org/abs/1811.02625",
+    "https://arxiv.org/abs/1812.01647",
+    "https://arxiv.org/pdf/1702.01135.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1802.00420",
+      "label": "Athalye et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.05666",
+      "label": "Uesato et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.00420",
+      "label": "Carlini and Wagner, 2017"
+    },
+    {
+      "url": "https://arxiv.org/abs/1812.01647",
+      "label": "Uesato et al., 2018b"
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.09344",
+      "label": "Raghunathan et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.12514",
+      "label": "Wong et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.02625",
+      "label": "Wang et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.10265",
+      "label": "Dvijotham et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.12715",
+      "label": "Gowal et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.01320",
+      "label": "Ehlers 2017"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1702.01135.pdf",
+      "label": "Katz et al. 2017"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.12715",
+      "label": "Gowal et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.10265",
+      "label": "tighter overapproximations"
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.01135",
+      "label": "Katz et al. 2017"
+    },
+    {
+      "url": "https://arxiv.org/abs/1804.09699",
+      "label": "Weng et al., 2018"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.06567",
+      "label": "Dvijotham et al., 2018"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "662996ac94c28bb48599b7b69f92396384a3b9819497ebf36c4cb123760a814d",
+  "word_count": 2398,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/identifying-and-eliminating-bugs-in-learned-predictive-models",
+  "last_checked_at": "2026-11-16T11:04:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:30+00:00",
+  "content_updated_at": "2026-11-16T11:04:30+00:00",
+  "path": "articles/google/2019/4cfcabd825e526996df4",
+  "classification_input_hash": "81767dfd9cb9fd32d31cfb27ca4ac38302460f5c275a66e3c1e149785253597e"
+}

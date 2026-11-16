@@ -1,0 +1,56 @@
+{
+  "id": "026e33fd640de9e604a7",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/finding-the-molecular-switches-behind-new-infectious-diseases",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:46+00:00",
+  "title": "Finding the molecular switches behind new infectious diseases",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/finding-the-molecular-switches-behind-new-infectious-diseases",
+  "description": "Immunologist Clare Bryant uses Co-Scientist to identify the proteins causing disease when pathogens jump species, cutting years of experimental work down to just months.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e4ab1ffd259cfae91ecbb25380671d0d79c25ac5e127902c54fb2e2867109794",
+  "word_count": 322,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/finding-the-molecular-switches-behind-new-infectious-diseases",
+  "last_checked_at": "2026-11-16T11:03:53+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "With each back-and-forth, the hypotheses sharpened, moving from candidate proteins down to the specific amino acids her lab could focus its experiments on.",
+    "life-sciences": "Bryant's team is now building cell lines containing the amino acid mutations to test the refined hypotheses."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:53+00:00",
+  "content_updated_at": "2026-11-16T11:03:53+00:00",
+  "path": "articles/google/2026/026e33fd640de9e604a7",
+  "classification_input_hash": "c728f98aff39adde845d1e26bace66a5a5ffc442bfe27bc9e3301e7551e474cb"
+}

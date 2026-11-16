@@ -1,0 +1,51 @@
+{
+  "id": "4e99df8b1acdb0469172",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Towards Expert-Level Medical Question Answering with Large Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2305.09617",
+  "canonical_url": "https://arxiv.org/pdf/2305.09617",
+  "final_url": "https://arxiv.org/pdf/2305.09617",
+  "aliases": [
+    "https://arxiv.org/pdf/2305.09617"
+  ],
+  "published_at": "2023-05-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/4e99df8b1acdb0469172",
+  "content_hash": "64849881a838a3a329c7aeca8c687f0682f7da01a100374564b3ccd0a884e620",
+  "file_hash": "ce09699bf43beaf8b4ff85299396e79bcb76f0fa6c1c120a1d2706013e73f326",
+  "file_path": "files/ce09699bf43beaf8b4ff85299396e79bcb76f0fa6c1c120a1d2706013e73f326.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ce09699bf43beaf8b4ff85299396e79bcb76f0fa6c1c120a1d2706013e73f326",
+      "content_hash": "64849881a838a3a329c7aeca8c687f0682f7da01a100374564b3ccd0a884e620",
+      "path": "files/ce09699bf43beaf8b4ff85299396e79bcb76f0fa6c1c120a1d2706013e73f326.pdf",
+      "archived_at": "2026-11-16T15:35:24+00:00"
+    }
+  ],
+  "word_count": 15822,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:24+00:00",
+  "last_checked_at": "2026-11-16T15:35:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/hlth-2023-bringing-ai-to-health-responsibly"
+  ],
+  "content_updated_at": "2026-11-16T15:35:24+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:24+00:00"
+}

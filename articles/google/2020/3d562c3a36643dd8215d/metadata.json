@@ -1,0 +1,160 @@
+{
+  "id": "3d562c3a36643dd8215d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-jax-to-accelerate-our-research",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:49+00:00",
+  "title": "Using JAX to accelerate our research",
+  "published_at": "2020-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/using-jax-to-accelerate-our-research",
+  "description": "DeepMind engineers accelerate our research by building tools, scaling up algorithms, and creating challenging virtual and physical worlds for training and testing artificial intelligence (AI) systems…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "David Budden"
+    },
+    {
+      "@type": "Person",
+      "name": "Matteo Hessel"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1806.01261",
+    "https://arxiv.org/abs/2010.09063",
+    "https://github.com/deepchem/jaxchem",
+    "https://github.com/deepmind",
+    "https://github.com/deepmind/chex",
+    "https://github.com/deepmind/dm-haiku",
+    "https://github.com/deepmind/jax/blob/main/deepmind2020jax.txt",
+    "https://github.com/deepmind/jraph",
+    "https://github.com/deepmind/jraph/tree/master/jraph/examples",
+    "https://github.com/deepmind/optax",
+    "https://github.com/deepmind/rlax",
+    "https://github.com/deepmind/rlax/tree/master/examples",
+    "https://github.com/deepmind/sonnet",
+    "https://github.com/dzorlu/minerl",
+    "https://github.com/google-deepmind",
+    "https://github.com/google/flax",
+    "https://github.com/google/jax#jax-autograd-and-xla-",
+    "https://github.com/google/jax#neural-network-libraries",
+    "https://github.com/microsoft/coax",
+    "https://github.com/poets-ai/elegy",
+    "https://github.com/pyro-ppl/numpyro/blob/master/numpyro/contrib/module.py"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/jax#jax-autograd-and-xla-",
+      "label": "JAX"
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.09063",
+      "label": "evaluating per-example gradients"
+    },
+    {
+      "url": "https://github.com/deepmind",
+      "label": "open source"
+    },
+    {
+      "url": "https://github.com/microsoft/coax",
+      "label": "Coax"
+    },
+    {
+      "url": "https://github.com/deepchem/jaxchem",
+      "label": "DeepChem"
+    },
+    {
+      "url": "https://github.com/pyro-ppl/numpyro/blob/master/numpyro/contrib/module.py",
+      "label": "NumPyro"
+    },
+    {
+      "url": "https://github.com/deepmind/sonnet",
+      "label": "Sonnet"
+    },
+    {
+      "url": "https://github.com/deepmind/dm-haiku",
+      "label": "Find out more on GitHub"
+    },
+    {
+      "url": "https://github.com/poets-ai/elegy",
+      "label": "Elegy"
+    },
+    {
+      "url": "https://github.com/google/flax",
+      "label": "Flax"
+    },
+    {
+      "url": "https://github.com/google/jax#neural-network-libraries",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/deepmind/optax",
+      "label": "Find out more on GitHub"
+    },
+    {
+      "url": "https://github.com/deepmind/rlax/tree/master/examples",
+      "label": "example agents"
+    },
+    {
+      "url": "https://github.com/deepmind/rlax",
+      "label": "Find out more on GitHub"
+    },
+    {
+      "url": "https://github.com/microsoft/coax",
+      "label": "Coax"
+    },
+    {
+      "url": "https://github.com/dzorlu/minerl",
+      "label": "MineRL"
+    },
+    {
+      "url": "https://github.com/deepmind/chex",
+      "label": "Find out more on GitHub"
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.01261",
+      "label": "Graph neural networks"
+    },
+    {
+      "url": "https://github.com/deepmind/jraph/tree/master/jraph/examples",
+      "label": "examples"
+    },
+    {
+      "url": "https://github.com/deepmind/jraph",
+      "label": "Find out more on GitHub"
+    },
+    {
+      "url": "https://github.com/deepmind/jax/blob/main/deepmind2020jax.txt",
+      "label": "this citation"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3f1ddfa1e088d20d47cfdb1b236a420febbcacd005c06c94381a70e8c56e4256",
+  "word_count": 1327,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-jax-to-accelerate-our-research",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2020/3d562c3a36643dd8215d",
+  "classification_input_hash": "35dea0b60180065383917628dd7040be1355853aa2056ce94b9fc233c974b394"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c08f761d9923f9efc3cd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/granular-oauth-consent-google-chat-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Granular OAuth consent in Google Chat apps",
+  "published_at": "2026-01-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2811549918971652027",
+  "aliases": [],
+  "feed_published_at": "2026-01-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/granular-oauth-consent-google-chat-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-21",
+  "content_hash": "0514dde08d6a0dfafc705d65b5d12b6de1f4c2754bb6b926e4d6c43ab868639a",
+  "word_count": 308,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/granular-oauth-consent-google-chat-apps.html",
+  "last_checked_at": "2026-11-16T11:06:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this new feature, users can now choose the specific data that the app can access."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:36+00:00",
+  "content_updated_at": "2026-11-16T11:06:36+00:00",
+  "path": "articles/google/2026/c08f761d9923f9efc3cd",
+  "classification_input_hash": "513cc6c2c46b25d18ad3151a5f621c7d7c6dd054d8c985e98e947b57d0e97f7d"
+}

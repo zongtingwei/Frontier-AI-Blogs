@@ -1,0 +1,47 @@
+{
+  "id": "103ace8af101adfc2007",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/09/increased-upload-limit-for-google-video.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Increased upload limit for Google Video",
+  "published_at": "2009-09-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4162484570346126387",
+  "aliases": [],
+  "feed_published_at": "2009-09-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/09/increased-upload-limit-for-google-video.html",
+  "language": "en",
+  "page_published_at": "2009-09-30",
+  "content_hash": "e533416eb9c2e2ef85b9472d0742c259b73d3377b2988a475dd9b7a695133b21",
+  "word_count": 99,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/09/increased-upload-limit-for-google-video.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The individual video upload limit has been increased from 1GB to 16GB if you have Google Gears installed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/103ace8af101adfc2007",
+  "classification_input_hash": "a3b1979d371030284a8a3f676bf9a9b4c5f7c16711740737c59bcd0f89d62171"
+}

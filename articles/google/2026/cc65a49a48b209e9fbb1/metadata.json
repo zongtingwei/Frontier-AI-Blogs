@@ -1,0 +1,47 @@
+{
+  "id": "cc65a49a48b209e9fbb1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:23+00:00",
+  "title": "We’re sharing 3 tips to study smarter with Gemini Notebook.",
+  "published_at": "2026-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook",
+  "description": "Master your exams with Google Gemini Notebook’s new 60-second video overviews and interactive quiz formats. Try these study tools at notebook.google.",
+  "author": {
+    "@type": "Person",
+    "name": "Lisa Oguike"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "098c96a05e46d8aec1b9a8c9091bedf691b6ca310d68f59becce6f7f5c8ac6ea",
+  "word_count": 181,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook",
+  "last_checked_at": "2026-11-16T11:02:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "After testing yourself or reviewing your flashcards, you can ask your notebook for feedback to pinpoint where you should focus next."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:30+00:00",
+  "content_updated_at": "2026-11-16T11:02:30+00:00",
+  "path": "articles/google/2026/cc65a49a48b209e9fbb1",
+  "classification_input_hash": "a1b6e5f5e0afe6dbbb78977f9d420fcf3080a361b967ead489135adff003ab51"
+}

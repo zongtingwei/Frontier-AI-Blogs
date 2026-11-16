@@ -1,0 +1,47 @@
+{
+  "id": "4fecb8694eca94d314e2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/10/more-information-in-google-contacts.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "View more information about your colleagues and stakeholders in Google Contacts",
+  "published_at": "2021-10-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7722526206621430406",
+  "aliases": [],
+  "feed_published_at": "2021-10-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/10/more-information-in-google-contacts.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-10-18",
+  "content_hash": "48fc3815559665fdfed8cbdfbc81fc4cfed985df09a0cabfff32f998c0f95d37",
+  "word_count": 346,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/10/more-information-in-google-contacts.html",
+  "last_checked_at": "2026-11-16T11:11:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Contacts will include additional information about people in your organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:19+00:00",
+  "content_updated_at": "2026-11-16T11:11:19+00:00",
+  "path": "articles/google/2021/4fecb8694eca94d314e2",
+  "classification_input_hash": "671f6ec8f5b92890bdd023eadffe787f2630663b654b70f0fda0b6ca25215371"
+}

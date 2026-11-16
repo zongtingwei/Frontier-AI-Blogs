@@ -1,0 +1,47 @@
+{
+  "id": "6c75205d06bf1154dae5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/07/richer-profile-information-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Richer profile information with extended user attributes in Admin console",
+  "published_at": "2014-07-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1658412374728505959",
+  "aliases": [],
+  "feed_published_at": "2014-07-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/07/richer-profile-information-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-07-11",
+  "content_hash": "66eca39ba7aa0b0ffce2b176ec284356f60f9bbfc41c2ace30153d90bb75d9e2",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/07/richer-profile-information-with.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins will also be able to add employee details like Employee ID, Employee Type, Title, Manager, Department and Cost Center."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/6c75205d06bf1154dae5",
+  "classification_input_hash": "94693434a42159933a0cc971b94609034a94a3e24c75f2155f498994984fe757"
+}

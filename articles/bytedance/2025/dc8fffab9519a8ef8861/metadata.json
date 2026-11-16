@@ -8,6 +8,7 @@
   "title": "GR-RL: A Breakthrough in Dexterous Manipulation, Achieving the First Real-Robot Shoe Lacing with Reinforcement Learning",
   "published_at": "2025-12-02",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/frontier-research"
   ],
   "feed_published_at": "2025-12-02",
@@ -36,5 +37,8 @@
   "first_archived_at": "2026-11-16T08:39:13+00:00",
   "content_updated_at": "2026-11-16T08:39:13+00:00",
   "path": "articles/bytedance/2025/dc8fffab9519a8ef8861",
-  "classification_input_hash": "591382951d18434ffd929a7bd544fc73c8de9b0969f16a3124a323916e22bcac"
+  "classification_input_hash": "591382951d18434ffd929a7bd544fc73c8de9b0969f16a3124a323916e22bcac",
+  "aliases": [],
+  "source_identity": "seed:1764650289938",
+  "source_language": "en"
 }

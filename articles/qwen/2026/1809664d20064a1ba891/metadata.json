@@ -8,7 +8,8 @@
   "title": "Qwen3.7-Plus: Multimodal Agent Intelligence",
   "published_at": "2026-06-01",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-06-01",
   "date_source": "official_feed",
@@ -44,5 +45,8 @@
   "first_archived_at": "2026-11-16T08:39:02+00:00",
   "content_updated_at": "2026-11-16T08:39:02+00:00",
   "path": "articles/qwen/2026/1809664d20064a1ba891",
-  "classification_input_hash": "f6991425eacbaf6756d4c53507453066ccde097887ad2b4d83004ae83759870b"
+  "classification_input_hash": "f6991425eacbaf6756d4c53507453066ccde097887ad2b4d83004ae83759870b",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.7-plus",
+  "source_language": "en-US"
 }

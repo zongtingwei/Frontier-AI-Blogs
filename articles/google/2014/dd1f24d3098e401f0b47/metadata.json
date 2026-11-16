@@ -1,0 +1,47 @@
+{
+  "id": "dd1f24d3098e401f0b47",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/02/search-emails-by-size-more-easily.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Search emails by size more easily",
+  "published_at": "2014-02-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2765732931316945632",
+  "aliases": [],
+  "feed_published_at": "2014-02-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/02/search-emails-by-size-more-easily.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-02-25",
+  "content_hash": "6686c4fefd00198ea2ce15970f03db8431522afb70281036b7e849567eef608f",
+  "word_count": 78,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/02/search-emails-by-size-more-easily.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Gmail advanced search box now has an option to search emails by size"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/dd1f24d3098e401f0b47",
+  "classification_input_hash": "8ea120b10e87766c6435976189d02a1d2830a012008ff4189cdfe419398bf277"
+}

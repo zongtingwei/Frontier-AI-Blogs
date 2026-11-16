@@ -1,0 +1,47 @@
+{
+  "id": "e3820f3b83902a44fb0b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/08/domain-labels-mobile-updates-and-new.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Domain labels, Mobile updates and a new API for using Google+ at work",
+  "published_at": "2013-08-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-639268022498954710",
+  "aliases": [],
+  "feed_published_at": "2013-08-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/08/domain-labels-mobile-updates-and-new.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-08-14",
+  "content_hash": "645b175ea7c7afcd410bcf6772ab630ca72d96301f30d898bbeac42009695bb3",
+  "word_count": 120,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/08/domain-labels-mobile-updates-and-new.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "integrate Google+ into their existing tools and processes to streamline tasks such as creating posts, commenting and managing circles"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/e3820f3b83902a44fb0b",
+  "classification_input_hash": "29ba4e0f9ca1bfa5c8faa4aece7efd2b8df04458f36e7c1c6a75f04951dc9f57"
+}

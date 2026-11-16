@@ -1,0 +1,43 @@
+{
+  "id": "650c82642eb0c83108d7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-wan-development",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:01+00:00",
+  "title": "How we built Cloud WAN to support businesses amid the rise of AI",
+  "published_at": "2025-04-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-wan-development",
+  "description": "Go behind the scenes on the development of Google Cloud WAN, now available to external customers for the first time.",
+  "author": {
+    "@type": "Person",
+    "name": "Joel Meares"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "95e79987f2795129f848af2af4496e73b27f2f119f6a8dfbae058a035eebfc3c",
+  "word_count": 1088,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-wan-development",
+  "last_checked_at": "2026-11-16T11:19:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:11+00:00",
+  "content_updated_at": "2026-11-16T11:19:11+00:00",
+  "path": "articles/google/2025/650c82642eb0c83108d7",
+  "classification_input_hash": "c422509c2a96ae45909b5411aa89b49091c09c9c1b2c347d99192d37c658df28"
+}

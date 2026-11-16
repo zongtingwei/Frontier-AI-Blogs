@@ -1,0 +1,43 @@
+{
+  "id": "414224f235608e987b30",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-data-centers-grow-advance-communities",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:27+00:00",
+  "title": "4 ways Google data centers transform communities for the better",
+  "published_at": "2025-06-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-data-centers-grow-advance-communities",
+  "description": "Google data centers play a critical role in growth and advancement at the local level.",
+  "author": {
+    "@type": "Person",
+    "name": "Utaukwa Allen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "80a0e838317b17fd5f80dadbf274fb03cb442c073be5951475c4135813b8aec6",
+  "word_count": 1202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-data-centers-grow-advance-communities",
+  "last_checked_at": "2026-11-16T11:18:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:38+00:00",
+  "content_updated_at": "2026-11-16T11:18:38+00:00",
+  "path": "articles/google/2025/414224f235608e987b30",
+  "classification_input_hash": "c21d88b24ec753821e99038a88956078e81618aaad1e6cf10fcf9df3fd91444f"
+}

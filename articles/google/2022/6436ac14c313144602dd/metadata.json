@@ -1,0 +1,50 @@
+{
+  "id": "6436ac14c313144602dd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/from-lego-competitions-to-deepminds-robotics-lab",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:21+00:00",
+  "title": "From LEGO competitions to DeepMind's robotics lab",
+  "published_at": "2022-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/from-lego-competitions-to-deepminds-robotics-lab",
+  "description": "If you want to be at DeepMind, go for it. Apply, interview, and just try. You might not get it the first time but that doesn’t mean you can’t try again. I never thought DeepMind would accept me, and …",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1fb61aa4a2cc3fb8db88e08d096ae1679446bdf3e1abf5278d6ef7c95ae63cee",
+  "word_count": 1065,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/from-lego-competitions-to-deepminds-robotics-lab",
+  "last_checked_at": "2026-11-16T11:06:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:26+00:00",
+  "content_updated_at": "2026-11-16T11:06:26+00:00",
+  "path": "articles/google/2022/6436ac14c313144602dd",
+  "classification_input_hash": "bb97bb97070b62aa902bf9ca2ccff8aa43c88c7b69f8a70f5d3bd2a4822178f5"
+}

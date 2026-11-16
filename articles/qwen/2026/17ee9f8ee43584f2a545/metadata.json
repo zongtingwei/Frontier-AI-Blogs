@@ -8,7 +8,8 @@
   "title": "Qwen3.5: Towards Native Multimodal Agents",
   "published_at": "2026-02-16",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-02-16",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/17ee9f8ee43584f2a545",
-  "classification_input_hash": "996662e02df24ac10f857c829e3d51981e53c25ada8989e8b915752b4694d8ba"
+  "classification_input_hash": "996662e02df24ac10f857c829e3d51981e53c25ada8989e8b915752b4694d8ba",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.5",
+  "source_language": "en-US"
 }

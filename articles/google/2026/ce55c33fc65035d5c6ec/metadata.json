@@ -1,0 +1,49 @@
+{
+  "id": "ce55c33fc65035d5c6ec",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-agent",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:35+00:00",
+  "title": "Build dynamic agentic workflows in Opal",
+  "published_at": "2026-02-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-agent",
+  "description": "We’re launching a new agent step in Opal, available for all users today.",
+  "author": {
+    "@type": "Person",
+    "name": "Dimitri Glazkov"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1c509a6e2be4300ab9cea9961374f0d56ea485fa9976ae98f213ae1506a74aa1",
+  "word_count": 858,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-agent",
+  "last_checked_at": "2026-11-16T11:18:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This agent step proactively determines the best path based on your goal, triggering the right tools and models",
+    "productivity": "the agent step tailors your briefing based on whether you’re meeting with an existing or new client"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:46+00:00",
+  "content_updated_at": "2026-11-16T11:18:46+00:00",
+  "path": "articles/google/2026/ce55c33fc65035d5c6ec",
+  "classification_input_hash": "92cf41ff0f60562b36ffc46b97e473623776880d9b0f8ae0c0f9a2bf2e97ed4d"
+}

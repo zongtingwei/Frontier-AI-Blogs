@@ -1,0 +1,83 @@
+{
+  "id": "3dc638892aef87dea3f3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:33+00:00",
+  "title": "An empirical analysis of compute-optimal large language model training",
+  "published_at": "2022-04-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training",
+  "description": "We ask the question: “What is the optimal model size and number of training tokens for a given compute budget?” To answer this question, we train models of various sizes and with various numbers of t…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jordan Hoffmann"
+    },
+    {
+      "@type": "Person",
+      "name": "Sebastian Borgeaud"
+    },
+    {
+      "@type": "Person",
+      "name": "Arthur Mensch"
+    },
+    {
+      "@type": "Person",
+      "name": "Laurent Sifre"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2112.11446",
+    "https://arxiv.org/abs/2201.11990",
+    "https://arxiv.org/abs/2203.15556",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2112.11446",
+      "label": "Gopher"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.11990",
+      "label": "Megatron-Turing NLG"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.15556",
+      "label": "test our data scaling hypothesis"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "dee5cf0923edbecd055921ee09747525640e526c8d917e90dd5a48aff9259528",
+  "word_count": 594,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/an-empirical-analysis-of-compute-optimal-large-language-model-training",
+  "last_checked_at": "2026-11-16T11:03:40+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we empirically investigate the optimal tradeoff between increasing model size and the amount of training data with increasing computational resources"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:40+00:00",
+  "content_updated_at": "2026-11-16T11:03:40+00:00",
+  "path": "articles/google/2022/3dc638892aef87dea3f3",
+  "classification_input_hash": "57c4fd6d19eddaf6caa55aa4647a4976564a22da8e3cc1de157b7faae83d2fbc"
+}

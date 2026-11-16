@@ -1,0 +1,47 @@
+{
+  "id": "c0a8013d4ffc049ffeb7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/appsheet-license-management-updates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "AppSheet Updates: New Licenses page in the AppSheet Admin Console and group based license controls for Enterprise Plus licenses ",
+  "published_at": "2025-07-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1944807935887266588",
+  "aliases": [],
+  "feed_published_at": "2025-07-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/appsheet-license-management-updates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-02",
+  "content_hash": "72c36ae15ff1510edf9fbb17595560c90b1061061e0583b2fe657b4540139fc3",
+  "word_count": 433,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/appsheet-license-management-updates.html",
+  "last_checked_at": "2026-11-16T11:09:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This updated license reporting will show you every user of your licenses in the calendar month and the reason why licenses were consumed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:41+00:00",
+  "content_updated_at": "2026-11-16T11:09:41+00:00",
+  "path": "articles/google/2025/c0a8013d4ffc049ffeb7",
+  "classification_input_hash": "4fbe79f5f48a94e2a3b467ddb705e3f20cafc6521b3e7696b3902bb86f868968"
+}

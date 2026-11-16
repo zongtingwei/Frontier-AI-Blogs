@@ -1,0 +1,47 @@
+{
+  "id": "3ccae050c7e57d1855ef",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/Gemini-Learning-Tools-Interoperability.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Introducing Gemini Learning Tools Interoperability (LTI™)",
+  "published_at": "2024-12-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2231996337193425833",
+  "aliases": [],
+  "feed_published_at": "2024-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/Gemini-Learning-Tools-Interoperability.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-09",
+  "content_hash": "dd960290fa7edceaf870c648b5eca596d6d6a527fc0474be2c4dbcae3315a237",
+  "word_count": 400,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/Gemini-Learning-Tools-Interoperability.html",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "**Learning coach:** get a step-by-step learning plan built around specific learning goals."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2024/3ccae050c7e57d1855ef",
+  "classification_input_hash": "6098ced3ebfe905886ccf9b56050360320f29a1a264d7bf8fe8059334a1430c9"
+}

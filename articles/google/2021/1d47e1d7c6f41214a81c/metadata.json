@@ -1,0 +1,75 @@
+{
+  "id": "1d47e1d7c6f41214a81c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/game-theory-as-an-engine-for-large-scale-data-analysis",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:37+00:00",
+  "title": "Game theory as an engine for large-scale data analysis",
+  "published_at": "2021-05-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/game-theory-as-an-engine-for-large-scale-data-analysis",
+  "description": "Modern AI systems approach tasks like recognising objects in images and predicting the 3D structure of proteins as a diligent student would prepare for an exam. By training on many example problems, …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Brian McWilliams"
+    },
+    {
+      "@type": "Person",
+      "name": "Ian Gemp"
+    },
+    {
+      "@type": "Person",
+      "name": "Claire Vernade"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/0909.4061",
+    "https://arxiv.org/abs/2102.04152",
+    "https://github.com/google-deepmind",
+    "https://papers.nips.cc/paper/2014/file/5ca3e9b122f61f8f06494c97b1afccf3-Paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/0909.4061",
+      "label": "randomised algorithms"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/2014/file/5ca3e9b122f61f8f06494c97b1afccf3-Paper.pdf",
+      "label": "generative adversarial networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.04152",
+      "label": "EigenGame Unloaded: When playing games is better than optimising"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "567c82d3a71298ed17f326b26dd4f5d8c22972858613911cb979173d242b88be",
+  "word_count": 1388,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/game-theory-as-an-engine-for-large-scale-data-analysis",
+  "last_checked_at": "2026-11-16T11:03:45+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:45+00:00",
+  "content_updated_at": "2026-11-16T11:03:45+00:00",
+  "path": "articles/google/2021/1d47e1d7c6f41214a81c",
+  "classification_input_hash": "1d40205c90c3e7d2d4e7c7c5ff780f5fc0acf26dc6292ac263c0ae1b551c326f"
+}

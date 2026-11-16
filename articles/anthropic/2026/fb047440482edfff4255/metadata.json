@@ -1,0 +1,51 @@
+{
+  "id": "fb047440482edfff4255",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Automated processing of raw NMR and LC-MS data with Claude Opus 5 on Claude Science",
+  "description": null,
+  "url": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+  "canonical_url": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+  "final_url": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+  "aliases": [
+    "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf"
+  ],
+  "published_at": "2026-08-18",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/fb047440482edfff4255",
+  "content_hash": "0fbf4efdfdcc87a87c675a7e011b1cd80b7fc27cdde36e467ead929bded99d7a",
+  "file_hash": "1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e",
+  "file_path": "files/1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e",
+      "content_hash": "0fbf4efdfdcc87a87c675a7e011b1cd80b7fc27cdde36e467ead929bded99d7a",
+      "path": "files/1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e.pdf",
+      "archived_at": "2026-11-16T15:19:26+00:00"
+    }
+  ],
+  "word_count": 1683,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-14T03:27:48+00:00",
+  "first_archived_at": "2026-11-16T15:19:26+00:00",
+  "last_checked_at": "2026-11-16T15:19:26+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+  ],
+  "content_updated_at": "2026-11-16T15:19:26+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:19:26+00:00"
+}

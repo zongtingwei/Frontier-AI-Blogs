@@ -1,0 +1,47 @@
+{
+  "id": "55c919aa6b8c39bc28a6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/english-teacher-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Gemini helps me bring hands-on learning into the classroom.",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/english-teacher-gemini",
+  "description": "A teacher uses Google Gemini to design interactive role-playing simulations and nutrition lessons. See how AI boosts classroom engagement.",
+  "author": {
+    "@type": "Person",
+    "name": "Cheryl Graff"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "664d883c4d4caf8cd559c8c3e38a427b2df01dedabcdf3063121d4911c3d09fe",
+  "word_count": 149,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/education/english-teacher-gemini",
+  "last_checked_at": "2026-11-16T11:34:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini serves as my planning partner, helping me build classroom experiences"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:35+00:00",
+  "content_updated_at": "2026-11-16T11:34:35+00:00",
+  "path": "articles/google/2026/55c919aa6b8c39bc28a6",
+  "classification_input_hash": "db7979eebb1d27a5dff66a6b9d7513a063a6dd2ab8730e4708431cda1f7233d3"
+}

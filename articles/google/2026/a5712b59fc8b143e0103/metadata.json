@@ -1,0 +1,51 @@
+{
+  "id": "a5712b59fc8b143e0103",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "TORAX: A Fast and Differentiable Tokamak Transport Simulator in JAX",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2406.06718",
+  "canonical_url": "https://arxiv.org/pdf/2406.06718",
+  "final_url": "https://arxiv.org/pdf/2406.06718",
+  "aliases": [
+    "https://arxiv.org/pdf/2406.06718"
+  ],
+  "published_at": "2026-07-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/a5712b59fc8b143e0103",
+  "content_hash": "231bfde849bafb4cff5aadd8c1bed951b206ef91cbd8e64f6c10880bbfa0702a",
+  "file_hash": "ac201b2828df128b5a139398dc176801e2133b70e6d62bd2fca1169100667d88",
+  "file_path": "files/ac201b2828df128b5a139398dc176801e2133b70e6d62bd2fca1169100667d88.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ac201b2828df128b5a139398dc176801e2133b70e6d62bd2fca1169100667d88",
+      "content_hash": "231bfde849bafb4cff5aadd8c1bed951b206ef91cbd8e64f6c10880bbfa0702a",
+      "path": "files/ac201b2828df128b5a139398dc176801e2133b70e6d62bd2fca1169100667d88.pdf",
+      "archived_at": "2026-11-16T15:25:24+00:00"
+    }
+  ],
+  "word_count": 11853,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:24+00:00",
+  "last_checked_at": "2026-11-16T15:25:24+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/accelerating-fusion-science-through-learned-plasma-control"
+  ],
+  "content_updated_at": "2026-11-16T15:25:24+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:24+00:00"
+}

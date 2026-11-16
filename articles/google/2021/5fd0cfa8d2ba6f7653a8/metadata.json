@@ -1,0 +1,54 @@
+{
+  "id": "5fd0cfa8d2ba6f7653a8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/mentorship-inspires-deyrel-diaz-and-future-researchers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-07-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:23+00:00",
+  "title": "Mentorship inspires Deyrel Diaz and future researchers",
+  "published_at": "2021-07-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-07-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/mentorship-inspires-deyrel-diaz-and-future-researchers",
+  "description": "Find out how Google’s CS Research Mentorship Program helped Clemson University PhD student Deyrel Diaz build a network for success.",
+  "author": {
+    "@type": "Person",
+    "name": "Cori Grainger"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/csrmp_2021a_grads.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/csrmp_2021a_grads.pdf",
+      "label": "class of 281 students"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/csrmp_2021a_grads.pdf",
+      "label": "students"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d2ccdeab4f8b6bf60f615245158fdb8f39ab3daabbcca3b6b92034397f8995f9",
+  "word_count": 641,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/mentorship-inspires-deyrel-diaz-and-future-researchers",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/5fd0cfa8d2ba6f7653a8",
+  "classification_input_hash": "7bb1e4d13550c2f2fc186108b41ae096c98e524bc4534384984cad2cccb51a6c"
+}

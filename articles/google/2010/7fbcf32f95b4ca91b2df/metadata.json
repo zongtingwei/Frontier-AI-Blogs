@@ -1,0 +1,47 @@
+{
+  "id": "7fbcf32f95b4ca91b2df",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/06/optical-character-recognition-now-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Optical Character Recognition now in Google Docs",
+  "published_at": "2010-06-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5056716533342549303",
+  "aliases": [],
+  "feed_published_at": "2010-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/06/optical-character-recognition-now-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-06-23",
+  "content_hash": "c4e444de70124ce4d8e0a75f804b94a8844b47aadecb6cabf4ac3ed2707fe35e",
+  "word_count": 104,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/06/optical-character-recognition-now-in.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "upload your scanned images (JPEG, GIF, PNG) or PDFs, and Google Docs will extract text and formatting from the scans"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/7fbcf32f95b4ca91b2df",
+  "classification_input_hash": "b21e0cffbefbb409473a59bba697c2ca8e01fed3137c60727f44ffba4b1d379a"
+}

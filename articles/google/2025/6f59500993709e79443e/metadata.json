@@ -1,0 +1,47 @@
+{
+  "id": "6f59500993709e79443e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/video-generation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:56+00:00",
+  "title": "Generate videos in Gemini and Whisk with Veo 2",
+  "published_at": "2025-04-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/video-generation",
+  "description": "You can now generate videos in Gemini, powered by Veo 2.",
+  "author": {
+    "@type": "Person",
+    "name": "Angela Sun"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "09ccda145d2c2a38651aea0c4182724577e3516f5824c860072c75bbb4df5116",
+  "word_count": 737,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/video-generation",
+  "last_checked_at": "2026-11-16T11:06:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This feature creates an eight-second video clip at 720p resolution, delivered as an MP4 file in a 16:9 landscape format."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:03+00:00",
+  "content_updated_at": "2026-11-16T11:06:03+00:00",
+  "path": "articles/google/2025/6f59500993709e79443e",
+  "classification_input_hash": "888cb000c909da5b621b07f6cb911d0a6067a99614fbbe7028d373ff99f9f9c0"
+}

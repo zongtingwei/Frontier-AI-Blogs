@@ -1,0 +1,47 @@
+{
+  "id": "4e2ef71044485744ca2a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/theanywhereschool-workspace",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:46+00:00",
+  "title": "New Workspace for Education tools to enhance learning",
+  "published_at": "2022-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/theanywhereschool-workspace",
+  "description": "Google Workspace for Education features like Picture and Picture and Auto-Transcribe in Google Meet give more control to educators.",
+  "author": {
+    "@type": "Person",
+    "name": "Maryam Sanglaji"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7e9556bb712101254f83a3e1766f262bd737b705b8bd46378fba0ebfbefeeabb",
+  "word_count": 929,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/theanywhereschool-workspace",
+  "last_checked_at": "2026-11-16T11:34:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Auto-transcribe Meet calls directly into a Google Doc"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:58+00:00",
+  "content_updated_at": "2026-11-16T11:34:58+00:00",
+  "path": "articles/google/2022/4e2ef71044485744ca2a",
+  "classification_input_hash": "b288ab0471f2dce9330fef4924852bd41af3bdbc2edd2475393deabd51ebb9f4"
+}

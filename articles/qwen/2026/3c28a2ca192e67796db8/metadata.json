@@ -8,7 +8,8 @@
   "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: For the Next Generation of Multimodal Retrieval",
   "published_at": "2026-01-08",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-01-08",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2026/3c28a2ca192e67796db8",
-  "classification_input_hash": "927e949aeac468d29c4f638dff14c896f255009a4577716c962eba81deecc29c"
+  "classification_input_hash": "927e949aeac468d29c4f638dff14c896f255009a4577716c962eba81deecc29c",
+  "aliases": [],
+  "source_identity": "qwen:qwen3-vl-embedding",
+  "source_language": "en-US"
 }

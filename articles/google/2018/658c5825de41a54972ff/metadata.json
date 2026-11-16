@@ -1,0 +1,47 @@
+{
+  "id": "658c5825de41a54972ff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-collaboration-fitbit-drive-positive-health-outcomes",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-04-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:49+00:00",
+  "title": "New collaboration with Fitbit to drive positive health outcomes",
+  "published_at": "2018-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-04-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-collaboration-fitbit-drive-positive-health-outcomes",
+  "description": "Today we’re announcing a new collaboration with Fitbit that will drive positive health outcomes at scale. Fitbit has chosen Google Cloud as their preferred cloud provider and will be using our Cloud Healthcare API to provide an interoperability solution that enables their users to collaborate on care with their own healthcare providers. They will also be exploring how Google Cloud’s machine learning APIs can help them uncover deeper insights to benefit their users.",
+  "author": {
+    "@type": "Person",
+    "name": "Gregory J. Moore MD, PhD"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "714b6b197973b8b34f78004cb7edc6471ac2a76bd60fc49cdce41a7c6722c68e",
+  "word_count": 369,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-collaboration-fitbit-drive-positive-health-outcomes",
+  "last_checked_at": "2026-11-16T11:21:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "using our Cloud Healthcare API to provide an interoperability solution that enables their users to collaborate on care with their own healthcare providers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:00+00:00",
+  "content_updated_at": "2026-11-16T11:21:00+00:00",
+  "path": "articles/google/2018/658c5825de41a54972ff",
+  "classification_input_hash": "342127e583c3d7e477abc5a7f86d8ec4e31cb4b13aeb08b422a1a6ac3ec928bd"
+}

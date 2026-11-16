@@ -1,0 +1,107 @@
+{
+  "id": "e23d26b89975b35b5ddd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-unity-to-help-solve-intelligence",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:11+00:00",
+  "title": "Using Unity to Help Solve Intelligence",
+  "published_at": "2020-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-18",
+  "canonical_url": "https://deepmind.google/blog/using-unity-to-help-solve-intelligence",
+  "description": "We present our use of Unity, a widely recognised and comprehensive game engine, to create more diverse, complex, virtual simulations. We describe the concepts and components developed to simplify the…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Simon Carter"
+    },
+    {
+      "@type": "Person",
+      "name": "Manuel Sanchez"
+    },
+    {
+      "@type": "Person",
+      "name": "Ricardo Barreira"
+    },
+    {
+      "@type": "Person",
+      "name": "Seb Noury"
+    },
+    {
+      "@type": "Person",
+      "name": "Keith Anderson"
+    },
+    {
+      "@type": "Person",
+      "name": "Jay Lemmon"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonathan Coe"
+    },
+    {
+      "@type": "Person",
+      "name": "Piotr Trochim"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Handley"
+    },
+    {
+      "@type": "Person",
+      "name": "Adrian Bolton"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/dm_env_rpc",
+    "https://github.com/deepmind/dm_memorytasks",
+    "https://github.com/deepmind/lab",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/lab",
+      "label": "DeepMind Lab"
+    },
+    {
+      "url": "https://github.com/deepmind/dm_env_rpc",
+      "label": "dm_env_rpc"
+    },
+    {
+      "url": "https://github.com/deepmind/dm_memorytasks",
+      "label": "dm_memorytasks."
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "25ea461e19eea6f896a54c85be9e0caffe6f9175091275d5657b4048dbf79cde",
+  "word_count": 751,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-unity-to-help-solve-intelligence",
+  "last_checked_at": "2026-11-16T11:06:12+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Containerisation allows our research to be independently verified. It’s a more reliable and convenient way to reproduce experiments than open sourcing, which can be confused by compiler or operating system differences."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:12+00:00",
+  "content_updated_at": "2026-11-16T11:06:12+00:00",
+  "path": "articles/google/2020/e23d26b89975b35b5ddd",
+  "classification_input_hash": "4385e041a55a9fc792debb2db6afd9d9dc2b692c6bf62293becd902f6e78aace"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "8e6395a193dd24491c36",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/meet-phd-students-changing-face-computing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:50+00:00",
+  "title": "Meet the Ph.D. students changing the face of computing",
+  "published_at": "2021-10-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/meet-phd-students-changing-face-computing",
+  "description": "Learn more about our 2021 competitive dissertation award winners.",
+  "author": {
+    "@type": "Person",
+    "name": "Chloe Tims"
+  },
+  "resources": [
+    "https://cra.org/wp-content/uploads/2021/05/2020-CRA-Taulbee-Survey.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cra.org/wp-content/uploads/2021/05/2020-CRA-Taulbee-Survey.pdf",
+      "label": "less than 10%"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "2044d27fd6e06070b1b9e28cfe8d444921783e952f0c4abbf97500291e400e1a",
+  "word_count": 1368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/meet-phd-students-changing-face-computing",
+  "last_checked_at": "2026-11-16T11:05:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:58+00:00",
+  "content_updated_at": "2026-11-16T11:05:58+00:00",
+  "path": "articles/google/2021/8e6395a193dd24491c36",
+  "classification_input_hash": "152d2d88409603a2c41fb085da553a34bbc5267c3a0050488c1ae91fad6345e6"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "c26c8d5a4e90c67829e9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:50+00:00",
+  "title": "Putting sign language AI into users’ hands",
+  "published_at": "2026-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-21",
+  "canonical_url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
+  "description": "Discover our new sign-language-to-text (SL2T) translation model, bringing ASL dictation to Gboard and Live Transcribe on Pixel 11.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Google DeepMind Sign Language Team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/putting-sign-language-ai-into-users-hands/aislac-joint-impact-report-for-sl2t-1-0.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/putting-sign-language-ai-into-users-hands/aislac-joint-impact-report-for-sl2t-1-0.pdf",
+      "label": "joint impact report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c8ffdbc4683779475588ae8b726495dffa81dc1136d182db00cf9180547a6140",
+  "word_count": 1583,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
+  "last_checked_at": "2026-11-16T11:02:51+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SL2T translates this coordinate sequence directly into text, bypassing intermediate annotations known as “glosses” that are widely used in prior work on sign language translation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:51+00:00",
+  "content_updated_at": "2026-11-16T11:02:51+00:00",
+  "path": "articles/google/2026/c26c8d5a4e90c67829e9",
+  "classification_input_hash": "deaf8f0ecd64d100497775fc01491c313aa504cca065d289766a39fb407d2d1f"
+}

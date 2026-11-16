@@ -1,0 +1,53 @@
+{
+  "id": "92dc5133d1dff29ab264",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "We're All in this Together: A Year in Review of Zero-Days Exploited In-the-Wild in 2023",
+  "description": null,
+  "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf",
+  "canonical_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf",
+  "final_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/92dc5133d1dff29ab264",
+  "content_hash": "70b1fc496c2b2578490266d804cfaebd3676187f4eb8efea3bbf981574a7a3af",
+  "file_hash": "6e772571984fa9f4e6aa629eb974ba416cab475c2efef5f62df94d255b8c34df",
+  "file_path": "files/6e772571984fa9f4e6aa629eb974ba416cab475c2efef5f62df94d255b8c34df.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": [
+      19
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "6e772571984fa9f4e6aa629eb974ba416cab475c2efef5f62df94d255b8c34df",
+      "content_hash": "70b1fc496c2b2578490266d804cfaebd3676187f4eb8efea3bbf981574a7a3af",
+      "path": "files/6e772571984fa9f4e6aa629eb974ba416cab475c2efef5f62df94d255b8c34df.pdf",
+      "archived_at": "2026-11-16T15:34:53+00:00"
+    }
+  ],
+  "word_count": 5125,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:34:53+00:00",
+  "last_checked_at": "2026-11-16T15:34:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/a-review-of-zero-day-in-the-wild-exploits-in-2023"
+  ],
+  "content_updated_at": "2026-11-16T15:34:53+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:34:53+00:00"
+}

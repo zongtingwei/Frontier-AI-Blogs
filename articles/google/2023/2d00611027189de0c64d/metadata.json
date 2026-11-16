@@ -1,0 +1,47 @@
+{
+  "id": "2d00611027189de0c64d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/01/release-notes-01-27-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - January 27, 2023",
+  "published_at": "2023-01-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5275484186264430152",
+  "aliases": [],
+  "feed_published_at": "2023-01-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/01/release-notes-01-27-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-01-27",
+  "content_hash": "54c7140e3dbad4d75689f8d301a377a8f23cbd5d377bc77f544a53b61c531fc1",
+  "word_count": 456,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/01/release-notes-01-27-2023.html",
+  "last_checked_at": "2026-11-16T11:10:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now share access to the content you’re presenting in a meeting with attendees, including everyone on the Calendar guest list, directly from Meet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:41+00:00",
+  "content_updated_at": "2026-11-16T11:10:41+00:00",
+  "path": "articles/google/2023/2d00611027189de0c64d",
+  "classification_input_hash": "4ec3c572b03a6b05cfdcc783099e38bc765613f0c3559828c03a13837fe843dd"
+}

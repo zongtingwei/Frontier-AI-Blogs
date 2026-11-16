@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/create-a-custom-avatar-google-vids.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Upload an image to create a custom avatar in Google Vids",
   "published_at": "2026-11-02",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:52+00:00",
   "content_updated_at": "2026-11-16T08:38:52+00:00",
   "path": "articles/google/2026/ef72bc6ebce38b904069",
-  "classification_input_hash": "ff1302dc7ee609aa1bb5fda3440a1a20dfe01a6fbdc137fa7d3bc1847c76951f"
+  "classification_input_hash": "ff1302dc7ee609aa1bb5fda3440a1a20dfe01a6fbdc137fa7d3bc1847c76951f",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1708486762310916403",
+  "source_language": "en"
 }

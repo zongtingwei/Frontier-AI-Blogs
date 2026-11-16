@@ -1,0 +1,54 @@
+{
+  "id": "817d1e3dd5942739ae02",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/google-deepmind-at-iclr-2024",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:59+00:00",
+  "title": "Google DeepMind at ICLR 2024",
+  "published_at": "2024-05-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-23",
+  "canonical_url": "https://deepmind.google/blog/google-deepmind-at-iclr-2024",
+  "description": "Developing next-gen AI agents, exploring new modalities, and pioneering foundational learning",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "80d550a5ca5b3141f7e929848e7a33a540d14256d4dd94dd324c8b6a3d3f32ab",
+  "word_count": 962,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/google-deepmind-at-iclr-2024",
+  "last_checked_at": "2026-11-16T11:03:01+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an LLM-driven agent that learns from self-experience to navigate and manage complex tasks on real-world websites."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:01+00:00",
+  "content_updated_at": "2026-11-16T11:03:01+00:00",
+  "path": "articles/google/2024/817d1e3dd5942739ae02",
+  "classification_input_hash": "48b3c543e91c28a9a9d0272bf7c3fac67f1cf1c3ed0a9d3600a38ee949b1e0dd"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "573407e3d6ec522ee10c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/10/expanding-smart-replies-everywhere-in-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Expanding Smart replies everywhere you receive messages in Google Chat",
+  "published_at": "2023-10-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7370692011851934351",
+  "aliases": [],
+  "feed_published_at": "2023-10-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/10/expanding-smart-replies-everywhere-in-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-10-12",
+  "content_hash": "ab43e8759a1d557f1fa66fe15ddbb4533fc8aacb51151ad46543109bb20a6984",
+  "word_count": 275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/10/expanding-smart-replies-everywhere-in-google-chat.html",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "smart replies help you respond to teammates quickly and move projects forward more efficiently"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2023/573407e3d6ec522ee10c",
+  "classification_input_hash": "ef2d532d0dc25cf377a22e0bc4ba9b5985f81a1214f4afebf653eb9a5e23efdf"
+}

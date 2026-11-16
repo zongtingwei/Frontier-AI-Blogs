@@ -1,0 +1,47 @@
+{
+  "id": "5d0815f24a4b5388da43",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mosquitos-get-the-swat-with-new-forecasting-technology",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-05-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:02+00:00",
+  "title": "Mosquitos get the swat with new forecasting technology",
+  "published_at": "2022-05-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-05-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mosquitos-get-the-swat-with-new-forecasting-technology",
+  "description": "Mosquitoes get the swat with a new forecast built by OFF! Insect Repellents and Google that predicts mosquito outbreaks across the U.S.",
+  "author": {
+    "@type": "Person",
+    "name": "Giusy Buonfantino"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1a18558a486124cb9d43227791182da636a2e3b88229c191ea897f1c903cf111",
+  "word_count": 1066,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/mosquitos-get-the-swat-with-new-forecasting-technology",
+  "last_checked_at": "2026-11-16T11:20:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The model’s accuracy was validated against precise mosquito population data collected over six years from more than 33 million mosquitoes across 141 different species at more than 5,000 unique trapping locations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:13+00:00",
+  "content_updated_at": "2026-11-16T11:20:13+00:00",
+  "path": "articles/google/2022/5d0815f24a4b5388da43",
+  "classification_input_hash": "3d04228e22f85509c36760d0117fccfb9d6b1806b95681991655ed38ef10b3be"
+}

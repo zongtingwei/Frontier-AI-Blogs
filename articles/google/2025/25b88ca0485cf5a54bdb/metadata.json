@@ -1,0 +1,59 @@
+{
+  "id": "25b88ca0485cf5a54bdb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/customer-stories-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:18+00:00",
+  "title": "8 universities and schools transforming education with the help of Google AI",
+  "published_at": "2025-03-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-20",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/customer-stories-gemini",
+  "description": "Universities and schools are redefining the boundaries of what’s possible in education with Google AI tools like the Gemini app and NotebookLM.",
+  "author": {
+    "@type": "Person",
+    "name": "Shantanu Sinha"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/events/ucriversidecasestudy.pdf",
+    "https://services.google.com/fh/files/misc/ottawa-catholic-gemini.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/events/ucriversidecasestudy.pdf",
+      "label": "UC Riverside"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/ottawa-catholic-gemini.pdf",
+      "label": "differentiated experiences"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "23765a6329f10d90aaad2b61386cbfd5c59ead0d4df846e42ca15c9f5484c5e7",
+  "word_count": 1035,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/customer-stories-gemini",
+  "last_checked_at": "2026-11-16T11:35:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the provost's office is using NotebookLM to summarize documents and conduct analysis that helps craft university policies"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:30+00:00",
+  "content_updated_at": "2026-11-16T11:35:30+00:00",
+  "path": "articles/google/2025/25b88ca0485cf5a54bdb",
+  "classification_input_hash": "7e2349c999cc07f5e8985e9c3228643d259ade76b6b2f4b1d313a8db24d6ea13"
+}

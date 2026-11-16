@@ -1,0 +1,51 @@
+{
+  "id": "edd489e813d04df6ce79",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Skillful joint probabilistic weather forecasting from marginals",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf"
+  ],
+  "published_at": "2025-06-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/edd489e813d04df6ce79",
+  "content_hash": "d6e9b8db2e5ecb8fe56cf55594c4f0f0812846846ca7638588c249f6868f784c",
+  "file_hash": "18cbc55ef3457377353b13fdc565950e58d04ffebc8a1eb0b3f359d7cc64fac7",
+  "file_path": "files/18cbc55ef3457377353b13fdc565950e58d04ffebc8a1eb0b3f359d7cc64fac7.pdf",
+  "pages": 53,
+  "extraction_quality": {
+    "pages": 53,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "18cbc55ef3457377353b13fdc565950e58d04ffebc8a1eb0b3f359d7cc64fac7",
+      "content_hash": "d6e9b8db2e5ecb8fe56cf55594c4f0f0812846846ca7638588c249f6868f784c",
+      "path": "files/18cbc55ef3457377353b13fdc565950e58d04ffebc8a1eb0b3f359d7cc64fac7.pdf",
+      "archived_at": "2026-11-16T15:23:57+00:00"
+    }
+  ],
+  "word_count": 16542,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:57+00:00",
+  "last_checked_at": "2026-11-16T15:23:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/how-were-supporting-better-tropical-cyclone-prediction-with-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:23:57+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:57+00:00"
+}

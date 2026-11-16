@@ -1,0 +1,47 @@
+{
+  "id": "fb030d8e2b30ec0f95a2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/in-line-threading-transition-update-september-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Updates regarding the transition from spaces organized by topic to in-line threading in Google Chat",
+  "published_at": "2023-09-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2919983832950932547",
+  "aliases": [],
+  "feed_published_at": "2023-09-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/in-line-threading-transition-update-september-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-28",
+  "content_hash": "fc737d3ae48602950575c1dee62d6b84d550a18e701fcbcd4615d747efec8faf",
+  "word_count": 1016,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/in-line-threading-transition-update-september-2023.html",
+  "last_checked_at": "2026-11-16T11:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In-line threading allows users to reply to any message and create a discussion separate from the main conversation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:30+00:00",
+  "content_updated_at": "2026-11-16T11:10:30+00:00",
+  "path": "articles/google/2023/fb030d8e2b30ec0f95a2",
+  "classification_input_hash": "616f0d1fd13521086388d9fd9e0c4e4cc8ae4aaf06e18d6b18e2509eec988cc7"
+}

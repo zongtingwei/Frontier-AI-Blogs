@@ -1,0 +1,69 @@
+{
+  "id": "f8fec47bf39e70574499",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/gemini-code-assist-for-individual",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "title": "Gemini Code Assist 現已免費提供程式碼編寫協助",
+  "published_at": "2025-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-26",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-code-assist-for-individual",
+  "description": "Google Cloud 宣布推出 AI 程式碼編寫輔助工具 Gemini Code Assist 的免費版本 ─  Gemini Code Assist for individuals，讓每個人都能免費體驗 Gemini 提供的 AI 程式碼編寫協助功能。",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan J. Salva"
+  },
+  "resources": [
+    "http://github.com/apps/gemini-code-assist",
+    "https://github.com/apps/gemini-code-assist"
+  ],
+  "resource_links": [
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "Gemini Code Assist for GitHub"
+    },
+    {
+      "url": "https://github.com/apps/gemini-code-assist",
+      "label": "Gemini Code Assist for GitHub"
+    },
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "GitHub 應用程式"
+    },
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "GitHub"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "eaf5b876e59a494ba4651853feffefc352d83ec30432eed3ac7b75835a880e98",
+  "word_count": 1440,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-code-assist-for-individual",
+  "last_checked_at": "2026-11-16T11:19:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "我們分析和驗證大量實際的程式編碼使用案例，為開發者需求微調 Gemini 2.0 模型",
+    "productivity": "協助開發者節省執行程式碼審查所需的時間，該版本可為公開和私有儲存庫（repositories）提供免費的 AI 驅動程式碼審查"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:47+00:00",
+  "content_updated_at": "2026-11-16T11:19:47+00:00",
+  "path": "articles/google/2025/f8fec47bf39e70574499",
+  "classification_input_hash": "d17f804c027ead24b66f2a706fc46fa2ddde504ba8382918c7bbe5d3cc45d1fc"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "b25d031f26d3f15801c4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Perch 2.0: The Bittern Lesson for Bioacoustics",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2508.04665",
+  "canonical_url": "https://arxiv.org/pdf/2508.04665",
+  "final_url": "https://arxiv.org/pdf/2508.04665",
+  "aliases": [
+    "https://arxiv.org/pdf/2508.04665"
+  ],
+  "published_at": "2026-01-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/b25d031f26d3f15801c4",
+  "content_hash": "94287f951d985ddac8fcbeee003f01348798f1a11751e3fd67bdc9beb3098f0f",
+  "file_hash": "8eccd47d0301abb38a4713a8aa7d29dfd2ee63ba3a4d88a9e60d9c40b700149e",
+  "file_path": "files/8eccd47d0301abb38a4713a8aa7d29dfd2ee63ba3a4d88a9e60d9c40b700149e.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8eccd47d0301abb38a4713a8aa7d29dfd2ee63ba3a4d88a9e60d9c40b700149e",
+      "content_hash": "94287f951d985ddac8fcbeee003f01348798f1a11751e3fd67bdc9beb3098f0f",
+      "path": "files/8eccd47d0301abb38a4713a8aa7d29dfd2ee63ba3a4d88a9e60d9c40b700149e.pdf",
+      "archived_at": "2026-11-16T15:31:22+00:00"
+    }
+  ],
+  "word_count": 9827,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:22+00:00",
+  "last_checked_at": "2026-11-16T15:31:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species"
+  ],
+  "content_updated_at": "2026-11-16T15:31:22+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:22+00:00"
+}

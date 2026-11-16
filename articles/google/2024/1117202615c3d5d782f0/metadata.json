@@ -1,0 +1,47 @@
+{
+  "id": "1117202615c3d5d782f0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/gemini-per-app-usage-reporting-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Gemini for Workspace usage reports now include Gemini usage per app interactions",
+  "published_at": "2024-12-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9065688002699323922",
+  "aliases": [],
+  "feed_published_at": "2024-12-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/gemini-per-app-usage-reporting-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-12",
+  "content_hash": "1955ea21437487689d928cfb1e9992b234e04100fa0668f98f11592e8639b897",
+  "word_count": 178,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/gemini-per-app-usage-reporting-admin-console.html",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This report will now provide admins additional information about Gemini usage **per app** by users"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2024/1117202615c3d5d782f0",
+  "classification_input_hash": "72c1bf60e0b35935e3825ebc35c143a588d3ad08aebd127e17f5aa927286dfe5"
+}

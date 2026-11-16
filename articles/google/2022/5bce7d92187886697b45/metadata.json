@@ -1,0 +1,77 @@
+{
+  "id": "5bce7d92187886697b45",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/mastering-stratego-the-classic-game-of-imperfect-information",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:20+00:00",
+  "title": "Mastering Stratego, the classic game of imperfect information",
+  "published_at": "2022-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/mastering-stratego-the-classic-game-of-imperfect-information",
+  "description": "Game-playing artificial intelligence (AI) systems have advanced to a new frontier. Stratego, the classic board game that’s more complex than chess and Go, and craftier than poker, has now been master…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Julien Perolat"
+    },
+    {
+      "@type": "Person",
+      "name": "Bart De Vylder"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniel Hennes"
+    },
+    {
+      "@type": "Person",
+      "name": "Eugene Tarassov"
+    },
+    {
+      "@type": "Person",
+      "name": "Florian Strub"
+    },
+    {
+      "@type": "Person",
+      "name": "Karl Tuyls"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/open_spiel/tree/master/open_spiel/python/algorithms/rnad",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/open_spiel/tree/master/open_spiel/python/algorithms/rnad",
+      "label": "our code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "23d61d4385363efbfac75762e0c48d0674bba60ba665b9f38b5507b65f97711c",
+  "word_count": 1674,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/mastering-stratego-the-classic-game-of-imperfect-information",
+  "last_checked_at": "2026-11-16T11:04:27+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:27+00:00",
+  "content_updated_at": "2026-11-16T11:04:27+00:00",
+  "path": "articles/google/2022/5bce7d92187886697b45",
+  "classification_input_hash": "57a8d5e09dfa6e5a6d17a7d99e2ca7fe7c165edf4060576e1c7ca44ed3128502"
+}

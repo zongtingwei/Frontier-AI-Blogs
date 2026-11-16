@@ -1,0 +1,43 @@
+{
+  "id": "5182cbcde1f32a1c49f7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/your-android-phone-is-a-security-key",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-04-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:18+00:00",
+  "title": "The ultimate account security is now in your pocket",
+  "published_at": "2019-04-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-04-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/your-android-phone-is-a-security-key",
+  "description": "Now, your phone running Android 7+ can be your security key, protecting you against phishing. Use it to protect your personal and work Google Accounts.",
+  "author": {
+    "@type": "Person",
+    "name": "Arnar Birgisson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a674817ccf5d7b517dee0ce5c2e67f5b280030812022ae9078f53d213664b42f",
+  "word_count": 448,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/your-android-phone-is-a-security-key",
+  "last_checked_at": "2026-11-16T11:12:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:25+00:00",
+  "content_updated_at": "2026-11-16T11:12:25+00:00",
+  "path": "articles/google/2019/5182cbcde1f32a1c49f7",
+  "classification_input_hash": "502e189934706354711f76ffd9a1235757bab9e404cbf956cb40edfdf0f14856"
+}

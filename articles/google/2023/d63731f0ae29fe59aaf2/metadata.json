@@ -1,0 +1,43 @@
+{
+  "id": "d63731f0ae29fe59aaf2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/quantum-computing-partnership-chicago-tokyo-universities",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:16+00:00",
+  "title": "A quantum computing partnership with the University of Chicago and the University of Tokyo",
+  "published_at": "2023-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/quantum-computing-partnership-chicago-tokyo-universities",
+  "description": "The University of Tokyo, the University of Chicago and Google have established a strategic partnership on quantum information science and engineering.",
+  "author": {
+    "@type": "Person",
+    "name": "Charina Chou"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9b7ad663d520d979cd5c17b8c73027b36f1f7cdbb3b3ce4f034f5c57cb0c58e2",
+  "word_count": 699,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/quantum-computing-partnership-chicago-tokyo-universities",
+  "last_checked_at": "2026-11-16T11:05:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:23+00:00",
+  "content_updated_at": "2026-11-16T11:05:23+00:00",
+  "path": "articles/google/2023/d63731f0ae29fe59aaf2",
+  "classification_input_hash": "fd8b70efef9c8ee7c221266255d1302cf8873fb9e83fbf2966985b1241a4bfd5"
+}

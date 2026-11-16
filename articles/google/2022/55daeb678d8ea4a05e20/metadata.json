@@ -1,0 +1,47 @@
+{
+  "id": "55daeb678d8ea4a05e20",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/12/format-display-code-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Easily format and display code in Google Docs",
+  "published_at": "2022-12-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8672963653732142156",
+  "aliases": [],
+  "feed_published_at": "2022-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/12/format-display-code-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-12-14",
+  "content_hash": "e2d59eb5c0e0fcc6249725d72ff9ec6ccdca95ce7d338255e584e074e3e1293b",
+  "word_count": 267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/12/format-display-code-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature gives you the ability to visualize code with industry standards, making code readable and collaboration much easier."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:43+00:00",
+  "content_updated_at": "2026-11-16T11:10:43+00:00",
+  "path": "articles/google/2022/55daeb678d8ea4a05e20",
+  "classification_input_hash": "d701c9e986c1e2bf88270664a036e660d077d4c8f5786de0cec6dc4c7c0a9578"
+}

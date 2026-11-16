@@ -1,0 +1,43 @@
+{
+  "id": "81a7660f037af0ba0f77",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/how-data-center-security-works",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:21+00:00",
+  "title": "One percent of Googlers get to visit a data center, but I did",
+  "published_at": "2020-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-07-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/how-data-center-security-works",
+  "description": "Learn about the six layers of security Google uses at its data centers.",
+  "author": {
+    "@type": "Person",
+    "name": "Stephanie Wong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "680935e8bed661a875bc6cb0f2fedfcc0406c91c112e6b87b6403d1f6def6484",
+  "word_count": 1004,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/how-data-center-security-works",
+  "last_checked_at": "2026-11-16T11:20:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:35+00:00",
+  "content_updated_at": "2026-11-16T11:20:35+00:00",
+  "path": "articles/google/2020/81a7660f037af0ba0f77",
+  "classification_input_hash": "97939df794626a9e0ccc98c3d7bd9fa28a2cd02e2dfc7763927d830e72a44b26"
+}

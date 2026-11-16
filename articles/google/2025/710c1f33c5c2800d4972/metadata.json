@@ -1,0 +1,44 @@
+{
+  "id": "710c1f33c5c2800d4972",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-slides-visuals-ai-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:16+00:00",
+  "title": "Google Slides now uses Imagen 3 and adds other new visual tools.",
+  "published_at": "2025-03-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-01",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-slides-visuals-ai-updates",
+  "description": "Today we announced new features for Google Slides, making it easier to create visually stunning presentations. Here’s what’s new:Workspace recently announced that they’r…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "26ea71f05480b9cf4bc4c3790a85c847629e4a9717e60111489486927e56e041",
+  "word_count": 258,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-slides-visuals-ai-updates",
+  "last_checked_at": "2026-11-16T11:35:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You’ll find the design features you need in the new sidebar on the right side of your canvas."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:27+00:00",
+  "content_updated_at": "2026-11-16T11:35:27+00:00",
+  "path": "articles/google/2025/710c1f33c5c2800d4972",
+  "classification_input_hash": "3e61fc98fef7a634ca5eaa52e00f68f6601fb69a0e7cc19f1be4d99e2a5acf68"
+}

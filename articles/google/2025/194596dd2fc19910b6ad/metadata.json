@@ -1,0 +1,56 @@
+{
+  "id": "194596dd2fc19910b6ad",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-developer-updates-io-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:45+00:00",
+  "title": "Building with AI: highlights for developers at Google I/O",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-developer-updates-io-2025",
+  "description": "Learn about the new tools we’re unveiling at I/O to help developers push the boundaries of what’s possible when building AI applications.",
+  "author": {
+    "@type": "Person",
+    "name": "Mat Velloso"
+  },
+  "resources": [
+    "https://github.com/apps/gemini-code-assist"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/apps/gemini-code-assist",
+      "label": "Gemini Code Assist for GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1209818a695e462cc99d7993de8d314f46640e7f46c68c733c6bd55620b7fdcd",
+  "word_count": 1207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-developer-updates-io-2025",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our latest fast and efficient open multimodal model engineered to run smoothly on your phones, laptops and tablets. It handles audio, text, image and video.",
+    "productivity": "Jules works directly with GitHub, clones your repository to a Cloud VM and when you’re ready, creates a PR that you can merge back into your project."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/194596dd2fc19910b6ad",
+  "classification_input_hash": "eaddf841f6cd44c9eb08f5db9af2e6fd8a1b59e9108520373a44db93f4b360b5"
+}

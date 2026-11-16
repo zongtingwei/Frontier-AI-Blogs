@@ -1,0 +1,56 @@
+{
+  "id": "77426417868a497bf425",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/gemini-for-education-now-has-significantly-higher-limits-to-25-pro-free-of-charge",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:12+00:00",
+  "title": "Gemini for Education now has significantly higher limits to 2.5 Pro, free of charge.",
+  "published_at": "2025-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-28",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/gemini-for-education-now-has-significantly-higher-limits-to-25-pro-free-of-charge",
+  "description": "Gemini for Education now provides students of all ages and educators with significantly higher limits to Gemini 2.5 Pro, free of charge. Thanks to LearnLM, 2.5 Pro is th…",
+  "author": {
+    "@type": "Person",
+    "name": "Vivek Chachcha"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_may25.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_may25.pdf",
+      "label": "report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "90f16a423c534bed9af3296fcb7389ace04f558955750e775d95ca1fe7ac891b",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/gemini-for-education-now-has-significantly-higher-limits-to-25-pro-free-of-charge",
+  "last_checked_at": "2026-11-16T11:35:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 2.5 Pro outperformed competitors on every category of learning science principles. 2.5 Pro also tops the LMArena leaderboard",
+    "productivity": "Draft lesson plans aligned to learning objectives and education standards"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:23+00:00",
+  "content_updated_at": "2026-11-16T11:35:23+00:00",
+  "path": "articles/google/2025/77426417868a497bf425",
+  "classification_input_hash": "bc0a7a6026ae4f0c9354c7db40a1d96845444143ded414730f071d838ac3692b"
+}

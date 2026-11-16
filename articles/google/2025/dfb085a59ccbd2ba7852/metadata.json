@@ -1,0 +1,69 @@
+{
+  "id": "dfb085a59ccbd2ba7852",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/mapping-modeling-and-understanding-nature-with-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:19+00:00",
+  "title": "Mapping, modeling, and understanding nature with AI",
+  "published_at": "2025-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/mapping-modeling-and-understanding-nature-with-ai",
+  "description": "Discover how AI models are helping scientists better understand our biosphere, from predicting deforestation to mapping species and listening to wildlife.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Ecosystem Modeling team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://ar5iv.labs.arxiv.org/html/2503.11900",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2503.11900",
+      "label": "new AI-powered approach"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "756332ac393293d81115c29f6de3f4dc16ac63da2b962bd91fcd3e6e657665ca",
+  "word_count": 1096,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/mapping-modeling-and-understanding-nature-with-ai",
+  "last_checked_at": "2026-11-16T11:06:22+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "This approach allows us to infer a likely underlying geographical distribution for many species at once, and for scientists to refine those inferred distributions with additional local data and expertise.",
+    "life-sciences": "we’ve used our model to map Australian mammals like the Greater Glider: a nocturnal, fluffy-tailed marsupial that lives in old-growth eucalyptus forests."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:22+00:00",
+  "content_updated_at": "2026-11-16T11:06:22+00:00",
+  "path": "articles/google/2025/dfb085a59ccbd2ba7852",
+  "classification_input_hash": "1e99f10984d32e2afe51c90e20578008f2acf4c7743061ae81351dd887081d01"
+}

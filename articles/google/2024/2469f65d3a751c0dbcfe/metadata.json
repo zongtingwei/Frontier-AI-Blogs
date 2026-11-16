@@ -1,0 +1,61 @@
+{
+  "id": "2469f65d3a751c0dbcfe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ai-model-cough-disease-detection",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:52+00:00",
+  "title": "This AI model is helping researchers detect disease based on coughs",
+  "published_at": "2024-08-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/ai-model-cough-disease-detection",
+  "description": "Here's how our bioacoustic foundation model, Health Acoustic Representations (HeAR), may help improve health outcomes for people across India.",
+  "author": {
+    "@type": "Person",
+    "name": "Shravya Shetty"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2403.02522",
+    "https://github.com/Google-Health/google-health/blob/master/health_acoustic_representations/README.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2403.02522",
+      "label": "introduced Health Acoustic Representations"
+    },
+    {
+      "url": "https://github.com/Google-Health/google-health/blob/master/health_acoustic_representations/README.md",
+      "label": "HeAR API"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "294e1e3478c68afd9c90fbbc8fa6199c7fc8224560b6e7a47ac214840a39ac86",
+  "word_count": 638,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/ai-model-cough-disease-detection",
+  "last_checked_at": "2026-11-16T11:08:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "HeAR, a bioacoustic foundation model designed to help researchers build models that can listen to human sounds and flag early signs of disease.",
+    "life-sciences": "To start, Swaasa® is using HeAR to help research and enhance their early detection of TB based on cough sounds."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:59+00:00",
+  "content_updated_at": "2026-11-16T11:08:59+00:00",
+  "path": "articles/google/2024/2469f65d3a751c0dbcfe",
+  "classification_input_hash": "f824d534e3d28954f588d8b49ec8fb525cb46a1913915cab5cef4d1ca8835a24"
+}

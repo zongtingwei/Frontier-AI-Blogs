@@ -1,0 +1,43 @@
+{
+  "id": "fda450c7bcb475451341",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/think-insights-marketer-data",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:03+00:00",
+  "title": "Think Insights: Marketer data, information and inspiration just got a new address",
+  "published_at": "2013-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/think-insights-marketer-data",
+  "description": "Today marks the debut of Google’s hub for marketing insights and inspiration for advertisers and agencies.",
+  "author": {
+    "@type": "Person",
+    "name": "Lisa Gevelber"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d3e647f70fa810b3947160c95eb9e3f0f0ba51f8795dda5e829bf69d90a2b752",
+  "word_count": 325,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/think-insights-marketer-data",
+  "last_checked_at": "2026-11-16T11:13:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:11+00:00",
+  "content_updated_at": "2026-11-16T11:13:11+00:00",
+  "path": "articles/google/2013/fda450c7bcb475451341",
+  "classification_input_hash": "fa2c81e8e928a33851605487b31e4288383dea1c01d63bd82a944d47c744aed4"
+}

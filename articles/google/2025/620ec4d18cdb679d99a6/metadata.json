@@ -1,0 +1,49 @@
+{
+  "id": "620ec4d18cdb679d99a6",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini-enterprise",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:20+00:00",
+  "title": "Google Cloud 推出 Gemini Enterprise：全新企業 AI 應用「新入口」",
+  "published_at": "2025-10-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-16",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini-enterprise",
+  "description": "Google Cloud 推出業界領先的代理式 AI 平台 Gemini Enterprise，結合 Gemini 模型、無程式碼工作平台與企業級安全治理，打造企業使用 AI 的單一入口，支援從生產管理到客戶互動的各類應用，賦能每一位員工。",
+  "author": {
+    "@type": "Person",
+    "name": "陳愷新"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "cad399399fde6b37e82fe7fce86006463c0feb42ef0a7e9cb95219a9e0a6bc86",
+  "word_count": 1606,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini-enterprise",
+  "last_checked_at": "2026-11-16T11:19:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "該平台採用 Google 最先進的 Gemini 模型，作為系統的大腦，為每一項任務提供世界級的人工智慧支援",
+    "productivity": "透過無程式碼工作平台，任何員工，從行銷到財務人員都能輕鬆分析資訊並協調 AI 代理，實現企業流程自動化"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:29+00:00",
+  "content_updated_at": "2026-11-16T11:19:29+00:00",
+  "path": "articles/google/2025/620ec4d18cdb679d99a6",
+  "classification_input_hash": "661b9996158a26e0d68f17b37514eea8ea063a6765404f9c1cd7b6c8319e117f"
+}

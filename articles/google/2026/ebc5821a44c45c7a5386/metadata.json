@@ -1,0 +1,81 @@
+{
+  "id": "ebc5821a44c45c7a5386",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:53+00:00",
+  "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+  "published_at": "2026-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-11",
+  "canonical_url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
+  "description": "WeatherNext enables accurate cyclone forecasts that can give an extra day of warning. Now we are open sourcing the model.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "WeatherNext team"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/pdf/2506.10772",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/weathernext",
+    "https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/weathernext",
+      "label": "open sourcing"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2506.10772",
+      "label": "Functional Generative Networks (FGNs)"
+    },
+    {
+      "url": "https://github.com/google-deepmind/weathernext",
+      "label": "open sourcing"
+    },
+    {
+      "url": "https://github.com/google-deepmind/weathernext",
+      "label": "Download the code"
+    },
+    {
+      "url": "https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf",
+      "label": "Read the NHC’s 2025 Verification Report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "574583f339c9ad0023bdcbe3ac9b37d5bd487e1fdac0698e972b086ed2f90f7a",
+  "word_count": 1299,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
+  "last_checked_at": "2026-11-16T11:02:55+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our model uses [Functional Generative Networks (FGNs)](https://arxiv.org/pdf/2506.10772) to efficiently produce ensembles of different predictions, which captures the inherent uncertainty of the weather.",
+    "productivity": "We can now generate a single 15-day forecast in less than a minute on a TPU, empowering forecasters to quickly evaluate the probability distribution of potentially devastating tail-risks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:55+00:00",
+  "content_updated_at": "2026-11-16T11:02:55+00:00",
+  "path": "articles/google/2026/ebc5821a44c45c7a5386",
+  "classification_input_hash": "f2ba0126e19c42e851d3812fcd10628e9737dbeade689517af4624ccb921f0c3"
+}

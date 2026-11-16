@@ -1,0 +1,47 @@
+{
+  "id": "d573ee33c1e388c90cb4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/06/release-notes-06-07-2024.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Workspace Updates Weekly Recap -  June 7, 2024",
+  "published_at": "2024-06-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3337660692805583381",
+  "aliases": [],
+  "feed_published_at": "2024-06-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/06/release-notes-06-07-2024.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-06-07",
+  "content_hash": "abfd8d5a8eb75cb00534265aa297b3842f7e107889e76858632f1bcc47b8eee1",
+  "word_count": 491,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/06/release-notes-06-07-2024.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When you’re presenting in Google Meet, you can now scroll and zoom in or out on your content directly from Meet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/d573ee33c1e388c90cb4",
+  "classification_input_hash": "aeef7e127abeed8b136e44b2e1ff0bc022506a03ce331bf67e34f52f6e4d866e"
+}

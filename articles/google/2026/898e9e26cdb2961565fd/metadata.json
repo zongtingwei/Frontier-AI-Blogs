@@ -1,0 +1,47 @@
+{
+  "id": "898e9e26cdb2961565fd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/ask-gemini-in-drive-now-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Ask Gemini in Drive now generally available",
+  "published_at": "2026-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4192509400946476566",
+  "aliases": [],
+  "feed_published_at": "2026-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:12+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/ask-gemini-in-drive-now-generally-available.html",
+  "language": "en",
+  "page_published_at": "2026-04-22",
+  "content_hash": "efca5a4a3c944770a2949c30196c5f37a53616427f2e9a44e67c9213e98cb104",
+  "word_count": 536,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/ask-gemini-in-drive-now-generally-available.html",
+  "last_checked_at": "2026-11-16T11:05:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Engage in focused discussions about specific sets of files and folders. By grounding your questions in the relevant content, you get more precise, actionable answers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:12+00:00",
+  "content_updated_at": "2026-11-16T11:05:12+00:00",
+  "path": "articles/google/2026/898e9e26cdb2961565fd",
+  "classification_input_hash": "4210a1bb7a098767ff23bbd05b72d27a6b2460d58b87784cebfbc5f0ad6dd6c0"
+}

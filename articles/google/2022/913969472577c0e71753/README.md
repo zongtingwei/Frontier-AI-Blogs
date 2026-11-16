@@ -1,0 +1,17 @@
+# Google Meet 新增空会议退出提醒和集中式主持人控件
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2022.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2022-04-07
+
+Google Meet 新增两项改进：当用户独自在会议中持续十分钟时，会收到是否离开的提示；两分钟内未回应将自动退出。桌面版还把主持人和联合主持人的功能集中到“Host controls”菜单，减少在多个菜单间切换；退出提醒当时支持桌面端和 iOS，Android 后续推出。
+
+### 用途
+
+退出提醒可减少空会议中无意共享音视频的情况，集中式控件便于主持人统一管理会议设置。
+
+### 证据与限制
+
+退出提醒默认开启但用户可关闭；博客所述发布计划为 Rapid Release 自 2022 年 4 月 11 日起、Scheduled Release 自 4 月 18 日起，Android 支持当时尚未推出。
+
+[原文](https://workspaceupdates.googleblog.com/2022/04/additional-improvements-for-google-meet.html)

@@ -1,0 +1,54 @@
+{
+  "id": "4ec85c134f0a5e4f2b15",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:02+00:00",
+  "title": "Ironwood: The first Google TPU for the age of inference",
+  "published_at": "2025-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference",
+  "description": "We’re introducing Ironwood, our seventh-generation Tensor Processing Unit (TPU) designed to power the age of generative AI inference.",
+  "author": {
+    "@type": "Person",
+    "name": "Amin Vahdat"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2203.12533"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2203.12533",
+      "label": "developed"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "40e44a14e1791baeac9654b3744205d5a49109899a01750f9e2a5f67945fd5c3",
+  "word_count": 1284,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference",
+  "last_checked_at": "2026-11-16T11:19:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "designed to gracefully manage the complex computation and communication demands of \"thinking models,\" which encompass Large Language Models (LLMs)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:14+00:00",
+  "content_updated_at": "2026-11-16T11:19:14+00:00",
+  "path": "articles/google/2025/4ec85c134f0a5e4f2b15",
+  "classification_input_hash": "ace246e19dc04c5e7426f61fc2e6783bd6acaf34c280cfbb388027bf045d10ce"
+}

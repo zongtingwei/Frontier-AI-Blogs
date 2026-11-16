@@ -1,0 +1,51 @@
+{
+  "id": "3ed1c0514e99f1858bea",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "SARA-RT: Scaling up Robotics Transformers with Self-Adaptive Robust Attention",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2312.01990",
+  "canonical_url": "https://arxiv.org/pdf/2312.01990",
+  "final_url": "https://arxiv.org/pdf/2312.01990",
+  "aliases": [
+    "https://arxiv.org/pdf/2312.01990"
+  ],
+  "published_at": "2023-12-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/3ed1c0514e99f1858bea",
+  "content_hash": "36e1a7f990bf392d3da2f2945670f71dc76daa72700a5eea200d0e4671421c7d",
+  "file_hash": "b9aec586c915b42251651f928a202f1d8b21febc36b5ad4cdd2e45746a422bdd",
+  "file_path": "files/b9aec586c915b42251651f928a202f1d8b21febc36b5ad4cdd2e45746a422bdd.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b9aec586c915b42251651f928a202f1d8b21febc36b5ad4cdd2e45746a422bdd",
+      "content_hash": "36e1a7f990bf392d3da2f2945670f71dc76daa72700a5eea200d0e4671421c7d",
+      "path": "files/b9aec586c915b42251651f928a202f1d8b21febc36b5ad4cdd2e45746a422bdd.pdf",
+      "archived_at": "2026-11-16T15:23:05+00:00"
+    }
+  ],
+  "word_count": 7159,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:05+00:00",
+  "last_checked_at": "2026-11-16T15:23:05+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics"
+  ],
+  "content_updated_at": "2026-11-16T15:23:05+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:05+00:00"
+}

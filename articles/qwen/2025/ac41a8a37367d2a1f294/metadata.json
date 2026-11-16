@@ -1,0 +1,51 @@
+{
+  "id": "ac41a8a37367d2a1f294",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Soft Adaptive Policy Optimization",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2511.20347",
+  "canonical_url": "https://arxiv.org/pdf/2511.20347",
+  "final_url": "https://arxiv.org/pdf/2511.20347",
+  "aliases": [
+    "https://arxiv.org/pdf/2511.20347"
+  ],
+  "published_at": "2025-12-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2025/ac41a8a37367d2a1f294",
+  "content_hash": "5a5600e470bcefe6b44a635c5898e336d7a5d9a77d3ee5679fcfd677297d1073",
+  "file_hash": "a413610718e93f3519de9ce3cf31511ec07a283784d8fb68b3d61b9891efdd0f",
+  "file_path": "files/a413610718e93f3519de9ce3cf31511ec07a283784d8fb68b3d61b9891efdd0f.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a413610718e93f3519de9ce3cf31511ec07a283784d8fb68b3d61b9891efdd0f",
+      "content_hash": "5a5600e470bcefe6b44a635c5898e336d7a5d9a77d3ee5679fcfd677297d1073",
+      "path": "files/a413610718e93f3519de9ce3cf31511ec07a283784d8fb68b3d61b9891efdd0f.pdf",
+      "archived_at": "2026-11-16T15:21:59+00:00"
+    }
+  ],
+  "word_count": 5075,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:59+00:00",
+  "last_checked_at": "2026-11-16T15:21:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=sapo"
+  ],
+  "content_updated_at": "2026-11-16T15:21:59+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:59+00:00"
+}

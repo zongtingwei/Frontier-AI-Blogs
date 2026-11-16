@@ -1,0 +1,47 @@
+{
+  "id": "d29be36cbdd27738d0c1",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_gemini-for-google-workspace",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:46+00:00",
+  "title": "企業級 Gemini 隆重登場，適用於使用 Google Workspace 的各種規模團隊",
+  "published_at": "2024-02-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_gemini-for-google-workspace",
+  "description": "Google 將 Duet AI for Workspace 更名為 Gemini for Workspace，並推出全新獨立對話體驗。Gemini 提供企業級資料保護，能協助使用者完成各種任務，如分析數據、撰寫文案等。",
+  "author": {
+    "@type": "Person",
+    "name": "Aparna Pappu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "8caa682b79b209308239797359ce20cdc757ce66dfc956d3e1a23d75a732d281",
+  "word_count": 833,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_gemini-for-google-workspace",
+  "last_checked_at": "2026-11-16T11:19:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "行銷經理可利用 Gemini 分析產業趨勢、產品開發和競爭者訊息，以協助他們確定電子郵件行銷活動的主題"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:55+00:00",
+  "content_updated_at": "2026-11-16T11:19:55+00:00",
+  "path": "articles/google/2024/d29be36cbdd27738d0c1",
+  "classification_input_hash": "457c37db0fbf54ce4906b7db5d93e5e0d1b71e9ac26502522948562e21034faa"
+}

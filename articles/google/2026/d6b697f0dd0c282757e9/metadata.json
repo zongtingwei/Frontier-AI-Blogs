@@ -1,0 +1,59 @@
+{
+  "id": "d6b697f0dd0c282757e9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/evolving-expectations-of-whats-possible",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:25+00:00",
+  "title": "Evolving expectations of what’s possible",
+  "published_at": "2026-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/evolving-expectations-of-whats-possible",
+  "description": "Kent Walker shares Google’s perspective on the future of privacy at IAPP Global Summit 2026.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/pets_whitepaper.pdf",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Responsible_Data_Practices.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Responsible_Data_Practices.pdf",
+      "label": "whole solution"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/pets_whitepaper.pdf",
+      "label": "governments can help"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "f61c8a59dca20c4ee32cd45ed052ddf397fcc8437ce8b6d9ea22fac1a2252e31",
+  "word_count": 1240,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/evolving-expectations-of-whats-possible",
+  "last_checked_at": "2026-11-16T11:05:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "By providing controls over agents’ access. We also have to make it easy for people to toggle connections on or off."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:32+00:00",
+  "content_updated_at": "2026-11-16T11:05:32+00:00",
+  "path": "articles/google/2026/d6b697f0dd0c282757e9",
+  "classification_input_hash": "c97723bfe40f1b8d9c57bc58268a314dd3d5cbac3405c8c71c79f3a38cc120e3"
+}

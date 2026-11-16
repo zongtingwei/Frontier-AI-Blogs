@@ -1,0 +1,47 @@
+{
+  "id": "72227a43607f7fbd43d8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Update to the Google Apps Connector for Blackberry Enterprise Services released",
+  "published_at": "2010-01-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3622019109346761095",
+  "aliases": [],
+  "feed_published_at": "2010-01-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-01-12",
+  "content_hash": "68e60178803e28dd6e57ebc93741bf2e779199ac85fb675ca441747185c9d599",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/01/update-to-google-apps-connector-for.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "affect delivery to Blackberry devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/72227a43607f7fbd43d8",
+  "classification_input_hash": "b7a159397db2da10c4fcb5e9f14dadef9d31a39c93156886e6bb1550e81acbe0"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "477b8f49169b7c3360d7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/new-cybersecurity-center-in-malaga",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-11-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "title": "New cybersecurity center in Málaga will help build a safer Europe",
+  "published_at": "2023-11-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-11-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-cybersecurity-center-in-malaga",
+  "description": "Google launches a new cybersecurity hub in Málaga, Spain.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e7cfe9b38e89d9670efb1b828d82da98f0efbdc2c27e5753d7dea0be15074980",
+  "word_count": 514,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-cybersecurity-center-in-malaga",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Our report demonstrates how AI can work with traditional techniques to increase the speed and accuracy of malware detection"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/477b8f49169b7c3360d7",
+  "classification_input_hash": "5426bb014fbfc013dae1dd52eabb888062fdfcf8979c06adaac1208a9e597a75"
+}

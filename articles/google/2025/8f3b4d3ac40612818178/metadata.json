@@ -1,0 +1,60 @@
+{
+  "id": "8f3b4d3ac40612818178",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-3-flash"
+  ],
+  "last_attempt_at": "2026-11-16T11:05:50+00:00",
+  "title": "Gemini 3 Flash: frontier intelligence built for speed",
+  "published_at": "2025-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash",
+  "description": "Gemini 3 Flash offers frontier intelligence built for speed at a fraction of the cost.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "460cf103847257cf861d969694c83af479acfbd0652203f01087ef425161f9c5",
+  "word_count": 1310,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash",
+  "last_checked_at": "2026-11-16T11:05:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "On SWE-bench Verified, a benchmark for evaluating coding agent capabilities, Gemini 3 Flash achieves a score of 78%, outperforming not only the 2.5 series, but also Gemini 3 Pro.",
+    "productivity": "Gemini 3 Flash is made for iterative development, offering Gemini 3’s Pro-grade coding performance with low latency — it’s able to reason and solve tasks quickly in high-frequency workflows."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:57+00:00",
+  "content_updated_at": "2026-11-16T11:05:57+00:00",
+  "path": "articles/google/2025/8f3b4d3ac40612818178",
+  "classification_input_hash": "0503f483b0a968259e003301f7bf0d2bec12cc19eb3f943133e84a9a3c3bd049",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-3-flash",
+      "language": "zh-tw",
+      "content_hash": "773c17cffbc5b4ae779806f5b9842dd8ec553eb2c4384a6bb3803b3d1d296088",
+      "file": "original.zh-b4b31ec92b3858e854dd.md"
+    }
+  ]
+}

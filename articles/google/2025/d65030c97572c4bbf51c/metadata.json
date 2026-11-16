@@ -1,0 +1,55 @@
+{
+  "id": "d65030c97572c4bbf51c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/2025-europe-teen-online-wellbeing-survey",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:39+00:00",
+  "title": "3 ways teens are managing tech this summer",
+  "published_at": "2025-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/2025-europe-teen-online-wellbeing-survey",
+  "description": "Learn more about our findings from surveying 7,000 teens across Europe on their digital habits.",
+  "author": {
+    "@type": "Person",
+    "name": "Amanda Storey"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/GO_BR_2521_FutureReport_A4_RGB_R5.pdf",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Meet_LEO_Overview.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/GO_BR_2521_FutureReport_A4_RGB_R5.pdf",
+      "label": "“Future Report: a project consulting 7,000 young people aged 13-18 across Europe.”"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Meet_LEO_Overview.pdf",
+      "label": "Google’s Meet LEO training program"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "43f0a449c5744e2b8024142acf5f34a277518d3c5e0c6c7194bbba1f66ab7d68",
+  "word_count": 582,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/2025-europe-teen-online-wellbeing-survey",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/d65030c97572c4bbf51c",
+  "classification_input_hash": "22cdcaa78b5ac48be2aff1d2bd1bb2bddfcc5830673497e6e75867e063364ea3"
+}

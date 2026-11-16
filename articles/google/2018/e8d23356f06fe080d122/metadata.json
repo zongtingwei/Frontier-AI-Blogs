@@ -1,0 +1,43 @@
+{
+  "id": "e8d23356f06fe080d122",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/how-make-ai-good-for-people",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:39+00:00",
+  "title": "How to make AI that’s good for people",
+  "published_at": "2018-04-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/how-make-ai-good-for-people",
+  "description": "If we want AI to play a positive role in tomorrow’s world, it must be guided by human concerns.",
+  "author": {
+    "@type": "Person",
+    "name": "Fei-Fei Li"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "949766921d490b5154a9560ad758a31e4f78671947c20ad9aec061e3e3eb1040",
+  "word_count": 1019,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/how-make-ai-good-for-people",
+  "last_checked_at": "2026-11-16T11:12:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:46+00:00",
+  "content_updated_at": "2026-11-16T11:12:46+00:00",
+  "path": "articles/google/2018/e8d23356f06fe080d122",
+  "classification_input_hash": "8bf025bd14fa7b26ddf0b034707a24d87accb5b43304326832d5f50a64b7a827"
+}

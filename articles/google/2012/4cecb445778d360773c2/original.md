@@ -1,0 +1,5 @@
+# New Google Apps Control Panel Dashboard UI
+
+Source: https://workspaceupdates.googleblog.com/2012/04/new-google-apps-control-panel-dashboard.html
+
+Beginning Monday, April 30th, a new Control Panel Dashboard user interface will start to roll out over the next 2-3 weeks.  <br><br>The new design simplifies the Dashboard layout and brings commonly used actions and setup tasks to the main page. <br><br>Google Apps for Education and Government customers will receive this update around late-May to early-June 2012. <br><br><b>Release track:</b><br>Rapid & Scheduled <br><br><b>Editions included:</b><br>Google Apps and Google Apps for Business <br><br><b>Languages included:</b><br>US English only (Next Generation release only) <br><br><a href="http://whatsnew.googleapps.com"><b>whatsnew.googleapps.com</b></a><br><a href="http://feedburner.google.com/fb/a/mailverify?uri=GoogleAppsUpdates&amp;loc=en_US"><b>Get these product update alerts by email</b></a><br><a href="http://fusion.google.com/add?source=atgs&feedurl=http%3A//feeds.feedburner.com/GoogleAppsUpdates"><b>Subscribe to the RSS feed of these updates</b></a>

@@ -1,0 +1,43 @@
+{
+  "id": "bf6baebb0edba1fd3139",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-invests-indigo-undersea-cable-improve-cloud-infrastructure-southeast-asia",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-04-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:14+00:00",
+  "title": "Google invests in INDIGO undersea cable to improve cloud infrastructure in Southeast Asia",
+  "published_at": "2017-04-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-04-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-invests-indigo-undersea-cable-improve-cloud-infrastructure-southeast-asia",
+  "description": "Google is building a new international subsea cable system in Southeast Asia, called INDIGO, which will serve Google traffic between Australia and Asia, connecting Perth, Sydney and Singapore, with a branch to Jakarta.",
+  "author": {
+    "@type": "Person",
+    "name": "Brian Quigley"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f3f1b3339e09b15be9907ef2fef043652f08a6e8fc990d4c18bb2c9fc5bf07a9",
+  "word_count": 406,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-invests-indigo-undersea-cable-improve-cloud-infrastructure-southeast-asia",
+  "last_checked_at": "2026-11-16T11:21:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:24+00:00",
+  "content_updated_at": "2026-11-16T11:21:24+00:00",
+  "path": "articles/google/2017/bf6baebb0edba1fd3139",
+  "classification_input_hash": "8136ab0eb330c51a71c89e5639dab8f4cede5d036225dfab41de22de76ff7857"
+}

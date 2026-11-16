@@ -1,0 +1,47 @@
+{
+  "id": "5ed48d94baf2eb29cec8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:17+00:00",
+  "title": "Designing for privacy on intelligent eyewear",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections",
+  "description": "Google intelligent eyewear protects privacy with features like face redaction, indicator lights, and encrypted data. See how we secure your experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Shahram Izadi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3c2f182ffddba9dae581a31939b2abd417dc9c1967f1865c4185abd25991966b",
+  "word_count": 1086,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections",
+  "last_checked_at": "2026-11-16T11:02:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "your glasses are also designed to automatically redact bystanders’ faces before Gemini processes the visuals."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:22+00:00",
+  "content_updated_at": "2026-11-16T11:02:22+00:00",
+  "path": "articles/google/2026/5ed48d94baf2eb29cec8",
+  "classification_input_hash": "2e7396a54bfe1ec06904e9e18ea6ad7fe66853619f9202226c6ce1d4c5ab63c2"
+}

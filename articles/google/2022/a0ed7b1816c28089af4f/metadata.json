@@ -1,0 +1,43 @@
+{
+  "id": "a0ed7b1816c28089af4f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/meet-the-hackers-keeping-you-safe-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-10-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:52+00:00",
+  "title": "Meet the hackers keeping you safe online",
+  "published_at": "2022-10-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-10-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/meet-the-hackers-keeping-you-safe-online",
+  "description": "The work of Google’s security teams mostly happens behind closed doors — whether that be intercepting government backed cyber attacks, or taking on the job of hacking Google to strengthen our defenses. But today, we’re taking you behind the scenes with HACKING GOOGLE, a new six-part docuseries featuring the elite security teams that keep you safe everyday.",
+  "author": {
+    "@type": "Person",
+    "name": "Heather Adkins"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "97d11c52dc3efc8ab109812b767de80ed574a2eb53061f10c3071e5c3b9aea40",
+  "word_count": 516,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/meet-the-hackers-keeping-you-safe-online",
+  "last_checked_at": "2026-11-16T11:10:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:59+00:00",
+  "content_updated_at": "2026-11-16T11:10:59+00:00",
+  "path": "articles/google/2022/a0ed7b1816c28089af4f",
+  "classification_input_hash": "6d5e94dc432936504169aea58e829b1727a5c049d8fa9818b04a5ba04ad0a681"
+}

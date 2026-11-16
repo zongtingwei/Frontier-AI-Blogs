@@ -1,0 +1,47 @@
+{
+  "id": "a5ef7b40d1890a8dffe2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/save-pdfs-to-your-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Save PDFs to your Google Drive ",
+  "published_at": "2026-02-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5432824239758007646",
+  "aliases": [],
+  "feed_published_at": "2026-02-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:30+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/save-pdfs-to-your-google-drive.html",
+  "language": "en",
+  "page_published_at": "2026-02-23",
+  "content_hash": "2b7e55683bbe8700153f595e6a317494b2ba1789593d4ffd984bf0933ead2db3",
+  "word_count": 150,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/save-pdfs-to-your-google-drive.html",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "On Chrome on your computer, you can now save PDFs directly to Drive without leaving the page, and easily get back to them later in the “Saved from Chrome” folder."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2026/a5ef7b40d1890a8dffe2",
+  "classification_input_hash": "c3c7257ebbdba06cfb716497635b6ff1fd4508cb9049b9194cf2be1a586a8ada"
+}

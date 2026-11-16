@@ -1,0 +1,83 @@
+{
+  "id": "3f20aa548a493402d612",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/prefrontal-cortex-as-a-meta-reinforcement-learning-system",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:26+00:00",
+  "title": "Prefrontal cortex as a meta-reinforcement learning system",
+  "published_at": "2018-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/prefrontal-cortex-as-a-meta-reinforcement-learning-system",
+  "description": "Recently, AI systems have mastered a range of video-games such as Atari classics Breakout and Pong. But as impressive as this performance is, AI still relies on the equivalent of thousands of hours o…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jane Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zeb Kurth-Nelson"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1611.02779",
+    "https://arxiv.org/abs/1611.05763",
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/early/2018/04/06/295964"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1611.05763",
+      "label": "our paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.02779",
+      "label": "work"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/early/2018/04/06/295964",
+      "label": "PDF here"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/early/2018/04/06/295964",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1f9af820e7e6e5a8aba0168193e07a4295aa72aa289d47e469901c1fa926b4f3",
+  "word_count": 1099,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/prefrontal-cortex-as-a-meta-reinforcement-learning-system",
+  "last_checked_at": "2026-11-16T11:04:33+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we use the meta-reinforcement learning framework developed in AI research to investigate the role of dopamine in the brain in helping us to learn."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:33+00:00",
+  "content_updated_at": "2026-11-16T11:04:33+00:00",
+  "path": "articles/google/2018/3f20aa548a493402d612",
+  "classification_input_hash": "e143fa3196e4fb2d778da940ab979e395d328ea6cce6d68578df64d06db30518"
+}

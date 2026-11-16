@@ -1,0 +1,51 @@
+{
+  "id": "aaac32a4b9dd1695c623",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "SeedEdit 3.0: Fast and High-Quality Generative Image Editing",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2506.05083",
+  "canonical_url": "https://arxiv.org/pdf/2506.05083",
+  "final_url": "https://arxiv.org/pdf/2506.05083",
+  "aliases": [
+    "https://arxiv.org/pdf/2506.05083"
+  ],
+  "published_at": "2025-06-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/aaac32a4b9dd1695c623",
+  "content_hash": "75329e9853481034d3db8fae2262c8aefe32f921591732bb5580b85729830a41",
+  "file_hash": "1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c",
+  "file_path": "files/1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c",
+      "content_hash": "75329e9853481034d3db8fae2262c8aefe32f921591732bb5580b85729830a41",
+      "path": "files/1574e67ed4272b7ed2f23ef55e12edebc14c0e1830ecaaa807dc8ae4d7373d9c.pdf",
+      "archived_at": "2026-11-16T15:22:06+00:00"
+    }
+  ],
+  "word_count": 6230,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:22:06+00:00",
+  "last_checked_at": "2026-11-16T15:22:06+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate"
+  ],
+  "content_updated_at": "2026-11-16T15:22:06+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:22:06+00:00"
+}

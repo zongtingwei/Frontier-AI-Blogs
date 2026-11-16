@@ -1,0 +1,47 @@
+{
+  "id": "2e166864dd31c8fdddf8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/05/sites-footer-improvements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Two improvements to new Sites footers",
+  "published_at": "2019-05-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6561621649332992852",
+  "aliases": [],
+  "feed_published_at": "2019-05-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/05/sites-footer-improvements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-05-14",
+  "content_hash": "d59135b89ac5c500bd3a11cc51a3301fefee202485035446a01d8df050074693",
+  "word_count": 692,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/05/sites-footer-improvements.html",
+  "last_checked_at": "2026-11-16T11:12:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this new feature, you can have all sites in your domain display the last updated date by default"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:15+00:00",
+  "content_updated_at": "2026-11-16T11:12:15+00:00",
+  "path": "articles/google/2019/2e166864dd31c8fdddf8",
+  "classification_input_hash": "736e43c12b98fc8f3902ba92b621679c9ba85e15508679ec6fcb2bc0acef7866"
+}

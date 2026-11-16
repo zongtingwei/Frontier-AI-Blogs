@@ -1,0 +1,43 @@
+{
+  "id": "cd9518f111ea5ff15e0f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-apac",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:39+00:00",
+  "title": "Backing 16 green AI projects in Asia-Pacific",
+  "published_at": "2026-09-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-apac",
+  "description": "We’re supporting 16 organizations across Asia-Pacific using frontier AI to tackle challenges in climate, agriculture, and biodiversity.",
+  "author": {
+    "@type": "Person",
+    "name": "Spencer Low"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c06fb6d3b08d59428ff3f7571488d4a0f41b2aa5b7cea1db9247b1e6fa45fcae",
+  "word_count": 614,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-apac",
+  "last_checked_at": "2026-11-16T11:17:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:49+00:00",
+  "content_updated_at": "2026-11-16T11:17:49+00:00",
+  "path": "articles/google/2026/cd9518f111ea5ff15e0f",
+  "classification_input_hash": "928e1c54024fe8726b00918ed1a83514c336bb502b764c0ab40078ca8bddca2a"
+}

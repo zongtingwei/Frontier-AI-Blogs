@@ -1,0 +1,44 @@
+{
+  "id": "347ee01caead5eab3828",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/digitize-notes-gemini-study-guide",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:06+00:00",
+  "title": "Digitize your paper notes with Gemini.",
+  "published_at": "2026-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/digitize-notes-gemini-study-guide",
+  "description": "Gemini can turn hundreds of pages of notes into study guides or flashcards — or organize a semester’s worth of learning.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5679181a0c9487caf6808dbb7b1a676862bac3c4ed3ff35953f334c4a2dc21dc",
+  "word_count": 139,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/digitize-notes-gemini-study-guide",
+  "last_checked_at": "2026-11-16T11:05:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini can distill your hard work into study guides or flashcards — or organize a semester’s worth of learning so you can revisit it when school’s back in session."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:13+00:00",
+  "content_updated_at": "2026-11-16T11:05:13+00:00",
+  "path": "articles/google/2026/347ee01caead5eab3828",
+  "classification_input_hash": "a3adda7d4256d20e5119b14d88495b1831a69751e48c19008f3b2d569d72cb69"
+}

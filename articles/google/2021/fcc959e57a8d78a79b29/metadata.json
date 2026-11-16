@@ -1,0 +1,49 @@
+{
+  "id": "fcc959e57a8d78a79b29",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/artificial-intelligence-breast-cancer-screening",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:31+00:00",
+  "title": "Using artificial intelligence in breast cancer screening",
+  "published_at": "2021-02-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/artificial-intelligence-breast-cancer-screening",
+  "description": "We’re working with Northwestern Medicine to explore if AI could reduce diagnosis time for breast cancer & improve the patient experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Sunny Jansen, Ph.D"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6bb7c48c3f59e402c6089387cb902f425b074efdb5afba9f0ef8628be5c14ae6",
+  "word_count": 427,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/artificial-intelligence-breast-cancer-screening",
+  "last_checked_at": "2026-11-16T11:11:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "the artificial intelligence will flag and prioritize patients that need additional imaging, facilitating the flow of care.",
+    "life-sciences": "This study will evaluate whether this prioritization could reduce the amount of time that women spend waiting for a diagnostic assessment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:38+00:00",
+  "content_updated_at": "2026-11-16T11:11:38+00:00",
+  "path": "articles/google/2021/fcc959e57a8d78a79b29",
+  "classification_input_hash": "3db560dd133461b155b5aeacfd9ec3f7681ff7581ca0f3c372130e3022d891d7"
+}

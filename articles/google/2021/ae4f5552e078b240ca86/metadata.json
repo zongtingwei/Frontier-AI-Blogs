@@ -1,0 +1,47 @@
+{
+  "id": "ae4f5552e078b240ca86",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/google-drive-for-desktop-sync-solutions-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Updates on how to sync Google Drive content to your computer",
+  "published_at": "2021-02-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1663961801900238701",
+  "aliases": [],
+  "feed_published_at": "2021-02-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/google-drive-for-desktop-sync-solutions-update.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-04",
+  "content_hash": "6ab6ee49fb59222540800e69281596bc1ed1fa4e4be9e78ce0c1c78e88556e77",
+  "word_count": 786,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/google-drive-for-desktop-sync-solutions-update.html",
+  "last_checked_at": "2026-11-16T11:11:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Make it easier for admins and IT teams to manage deployments"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:36+00:00",
+  "content_updated_at": "2026-11-16T11:11:36+00:00",
+  "path": "articles/google/2021/ae4f5552e078b240ca86",
+  "classification_input_hash": "1d56b1f05bd98221149b31fbadfb1070579078d60741836a59bcec5c0f0aab4a"
+}

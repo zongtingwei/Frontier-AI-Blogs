@@ -1,0 +1,47 @@
+{
+  "id": "d42e1c2208655150a7c3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/more-languages-suggested-next-steps-take-notes-google-meet-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Language expansion for “suggested next steps” when using “Take Notes for Me” ",
+  "published_at": "2025-08-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2069772227258442549",
+  "aliases": [],
+  "feed_published_at": "2025-08-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/more-languages-suggested-next-steps-take-notes-google-meet-gemini.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-07",
+  "content_hash": "9d88c17fa2ae39f707d64fb28108efb2d2643abdcce9d133b59dcc934bccf61a",
+  "word_count": 197,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/more-languages-suggested-next-steps-take-notes-google-meet-gemini.html",
+  "last_checked_at": "2026-11-16T11:09:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Powered by AI, these next steps and follow-ups will automatically be identified and organized within the meeting notes document."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:37+00:00",
+  "content_updated_at": "2026-11-16T11:09:37+00:00",
+  "path": "articles/google/2025/d42e1c2208655150a7c3",
+  "classification_input_hash": "c489ec444eb2178a4b827a508b0b51f5d3cc661683f68a5169d96d54393a0890"
+}

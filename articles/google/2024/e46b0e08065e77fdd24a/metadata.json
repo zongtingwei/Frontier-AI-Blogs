@@ -1,0 +1,59 @@
+{
+  "id": "e46b0e08065e77fdd24a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:40+00:00",
+  "title": "Watermarking AI-generated text and video with SynthID",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid",
+  "description": "Announcing our novel watermarking method for AI-generated text and video, and how we’re bringing SynthID to key Google products",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/2306.04634",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2306.04634",
+      "label": "can make it harder to use AI-generated content for malicious purposes"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7f01929c6586b37f91ba98ab7f0af4ffba06b831a6addfa0e0cc865acb523431",
+  "word_count": 1174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid",
+  "last_checked_at": "2026-11-16T11:04:47+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SynthID is designed to embed imperceptible watermarks directly into the text generation process."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:47+00:00",
+  "content_updated_at": "2026-11-16T11:04:47+00:00",
+  "path": "articles/google/2024/e46b0e08065e77fdd24a",
+  "classification_input_hash": "98d32b6ca1e85947281a50c35166e2b90ce34ef4da26c806f0a97c31c559a882"
+}

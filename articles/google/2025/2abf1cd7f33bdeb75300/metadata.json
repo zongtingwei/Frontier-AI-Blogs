@@ -1,0 +1,47 @@
+{
+  "id": "2abf1cd7f33bdeb75300",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/updates-for-configuring-your-preferred-language-take-notes-for-me-recorded-captions-meeting-transcripts-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Updates for configuring your preferred language for “Take notes for me”, recorded captions, and meeting transcripts",
+  "published_at": "2025-04-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8363473127216863404",
+  "aliases": [],
+  "feed_published_at": "2025-04-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:48+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/updates-for-configuring-your-preferred-language-take-notes-for-me-recorded-captions-meeting-transcripts-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-17",
+  "content_hash": "e5685df13f95d319d7a69e66212b13f62f68dea8854916959a6733e91f524023",
+  "word_count": 466,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/updates-for-configuring-your-preferred-language-take-notes-for-me-recorded-captions-meeting-transcripts-google-meet.html",
+  "last_checked_at": "2026-11-16T11:09:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We recently announced additional language support for “Take notes for me”, recorded captions, and meeting transcripts. You can now set your preferred language for these features:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:48+00:00",
+  "content_updated_at": "2026-11-16T11:09:48+00:00",
+  "path": "articles/google/2025/2abf1cd7f33bdeb75300",
+  "classification_input_hash": "a9fb7c1e02e4155755afd4fb7b223347fc415eb85fd219a72cd0de092efe9340"
+}

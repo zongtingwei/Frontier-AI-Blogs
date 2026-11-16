@@ -1,0 +1,47 @@
+{
+  "id": "39b09d64a01f9104aa7a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-career-tools",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:57+00:00",
+  "title": "3 Google AI tools that helped me get my new job",
+  "published_at": "2026-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-career-tools",
+  "description": "From analysis paralysis to a new role, see how one Googler used 3 AI tools to navigate a career lattice.",
+  "author": {
+    "@type": "Person",
+    "name": "Abby Crowe"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "138c40a7ff10764527d2e2f188c9d43361f3da7c2f366f332c9a39a723311d4a",
+  "word_count": 616,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-career-tools",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When interview time arrived, I created [a custom Gem](https://gemini.google/overview/gems/) designed to simulate potential questions and give critical feedback based on my responses."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/39b09d64a01f9104aa7a",
+  "classification_input_hash": "4995dcc0275b66e6d1ac7baa6f6c289435c8eb801ab861a90de24682583bc7de"
+}

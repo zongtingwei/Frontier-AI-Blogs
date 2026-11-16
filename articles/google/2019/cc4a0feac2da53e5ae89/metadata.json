@@ -1,0 +1,52 @@
+{
+  "id": "cc4a0feac2da53e5ae89",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:25+00:00",
+  "title": "From unlikely start-up to major scientific organisation: Entering our tenth year at DeepMind",
+  "published_at": "2019-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind",
+  "description": "Since we started DeepMind nearly 10 years ago, our mission has been to unlock answers to the world’s biggest questions by understanding and recreating intelligence itself.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f504d5dec0c5dc1c6b18b1819f30bb5b24376462530b08cae94a74e2166d122c",
+  "word_count": 909,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/from-unlikely-start-up-to-major-scientific-organisation-entering-our-tenth-year-at-deepmind",
+  "last_checked_at": "2026-11-16T11:06:32+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:32+00:00",
+  "content_updated_at": "2026-11-16T11:06:32+00:00",
+  "path": "articles/google/2019/cc4a0feac2da53e5ae89",
+  "classification_input_hash": "85c46c306e409d850687023b55210fd9a545d57b662b8c2dca505ca3db1c3731"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "7d34e21c030e971ecc89",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/register-for-code-jam-2019",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-03-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "title": "One week until Code Jam kicks off—here's why you should register",
+  "published_at": "2019-03-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-03-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/register-for-code-jam-2019",
+  "description": "Code Jam, Google's longest-running programming competition, has returned. We invite coders around the world to participate by registering today.",
+  "author": {
+    "@type": "Person",
+    "name": "Chelsea Lieb"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "592a7ac1a11d643c3f0e7f0529ee4d8b575bacd68f432d496f4a80530c2e2383",
+  "word_count": 521,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/register-for-code-jam-2019",
+  "last_checked_at": "2026-11-16T11:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:26+00:00",
+  "content_updated_at": "2026-11-16T11:12:26+00:00",
+  "path": "articles/google/2019/7d34e21c030e971ecc89",
+  "classification_input_hash": "44d1a1bc9f6b2889df96d7bee8ecda9b7d22c71de98c1992bd9c10acea338ba3"
+}

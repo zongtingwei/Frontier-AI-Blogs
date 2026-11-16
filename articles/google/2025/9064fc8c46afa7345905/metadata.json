@@ -1,0 +1,49 @@
+{
+  "id": "9064fc8c46afa7345905",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/android/android-auto-gemini-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:04+00:00",
+  "title": "Gemini is here for Android Auto: 5 things to try",
+  "published_at": "2025-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-20",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/android/android-auto-gemini-tips",
+  "description": "Gemini is beginning to roll out in Android Auto. Here’s what to try.",
+  "author": {
+    "@type": "Person",
+    "name": "Guemmy Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "31763e505fa2e9e7a1cfd08048ffc87f32e00298a76742ece2437b2e02e50a31",
+  "word_count": 1167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/android/android-auto-gemini-tips",
+  "last_checked_at": "2026-11-16T11:35:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "with Gemini you can just speak naturally, have a back and forth conversation and get more complex tasks done.",
+    "productivity": "Catch up on your inbox: Ask for a summary of your unread emails to stay on top of things."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:14+00:00",
+  "content_updated_at": "2026-11-16T11:35:14+00:00",
+  "path": "articles/google/2025/9064fc8c46afa7345905",
+  "classification_input_hash": "2d0c6ae5c17c9ed7b6caf167ff063cb9ea351e8fba2f7f6d78a8d97c9ac301c0"
+}

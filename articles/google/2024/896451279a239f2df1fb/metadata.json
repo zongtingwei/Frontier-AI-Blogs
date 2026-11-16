@@ -1,0 +1,47 @@
+{
+  "id": "896451279a239f2df1fb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/google-meet-adaptive-audio.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Introducing adaptive audio in Google Meet: creating ad-hoc meeting spaces with multiple laptops ",
+  "published_at": "2024-05-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9177728679836377993",
+  "aliases": [],
+  "feed_published_at": "2024-05-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/google-meet-adaptive-audio.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-22",
+  "content_hash": "db6f3808d9324b989673702d9859cc81489d14ada52dd9138bba69d0b0701b9a",
+  "word_count": 347,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/google-meet-adaptive-audio.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows teams to create ad-hoc meeting spaces anywhere with just their laptops where everyone can be heard clearly"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/896451279a239f2df1fb",
+  "classification_input_hash": "de31a04939978c09216f3dad509599eef7ff19ac7c0cf205f4a5dfddc21656f7"
+}

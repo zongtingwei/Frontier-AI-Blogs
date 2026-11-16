@@ -1,0 +1,47 @@
+{
+  "id": "bc6f72be571e68861be9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/03/introducing-new-enterprise-ready-tools-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Introducing new, enterprise-ready tools for Google Drive",
+  "published_at": "2017-03-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1295649922812762915",
+  "aliases": [],
+  "feed_published_at": "2017-03-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/03/introducing-new-enterprise-ready-tools-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-03-09",
+  "content_hash": "22be26d0a25936159e489b50ba6e6e4d77bfb54c2208c41036e9a736bb369cea",
+  "word_count": 1513,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/03/introducing-new-enterprise-ready-tools-google-drive.html",
+  "last_checked_at": "2026-11-16T11:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Team Drives deliver the security, structure and ease-of-use enterprises need by making it easy to"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:57+00:00",
+  "content_updated_at": "2026-11-16T11:12:57+00:00",
+  "path": "articles/google/2017/bc6f72be571e68861be9",
+  "classification_input_hash": "2c1262887e212e3a4a67c0f7b3365e6c358fca2dc4f9d4ab5585c19550dba3c4"
+}

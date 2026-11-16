@@ -1,0 +1,47 @@
+{
+  "id": "404d3f96575a799a4dcf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/01/new-admin-control-to-suppress-prompts.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "New admin control to suppress prompts when inviting external guests in Google Calendar",
+  "published_at": "2016-01-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5851961875516736284",
+  "aliases": [],
+  "feed_published_at": "2016-01-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/01/new-admin-control-to-suppress-prompts.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-01-19",
+  "content_hash": "e42bd7134c5a07e14821c781eab67a90f885e3ca53d57c2559459c7484ea177a",
+  "word_count": 234,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/01/new-admin-control-to-suppress-prompts.html",
+  "last_checked_at": "2026-11-16T11:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "domain administrators will be able to enable or disable these prompts from the Admin console"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:21+00:00",
+  "content_updated_at": "2026-11-16T11:13:21+00:00",
+  "path": "articles/google/2016/404d3f96575a799a4dcf",
+  "classification_input_hash": "c3465e9bf457bf52da0faa78d4f1d1a1c4b4ff33b5d9f50c9d0ae08e8c5d8381"
+}

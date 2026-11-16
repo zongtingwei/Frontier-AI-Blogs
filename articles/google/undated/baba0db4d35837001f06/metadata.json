@@ -1,0 +1,52 @@
+{
+  "id": "baba0db4d35837001f06",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Data Cards: Purposeful and Transparent Documentation for Responsible AI",
+  "description": null,
+  "url": "https://datacentricai.org/neurips21/papers/112_CameraReady_Data_Cards.pdf",
+  "canonical_url": "https://www.datacentricai.org/neurips21/papers/112_CameraReady_Data_Cards.pdf",
+  "final_url": "https://www.datacentricai.org/neurips21/papers/112_CameraReady_Data_Cards.pdf",
+  "aliases": [
+    "https://datacentricai.org/neurips21/papers/112_CameraReady_Data_Cards.pdf",
+    "https://www.datacentricai.org/neurips21/papers/112_CameraReady_Data_Cards.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/baba0db4d35837001f06",
+  "content_hash": "fd8148376a20f17fb9c4dd086b73eadb9fa789b910bf202680e4a43a19fad783",
+  "file_hash": "a3659a8ef0831f50ef3dbde8ea6872d6b42f43b0ed0406fdeea39e885d21b4ef",
+  "file_path": "files/a3659a8ef0831f50ef3dbde8ea6872d6b42f43b0ed0406fdeea39e885d21b4ef.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a3659a8ef0831f50ef3dbde8ea6872d6b42f43b0ed0406fdeea39e885d21b4ef",
+      "content_hash": "fd8148376a20f17fb9c4dd086b73eadb9fa789b910bf202680e4a43a19fad783",
+      "path": "files/a3659a8ef0831f50ef3dbde8ea6872d6b42f43b0ed0406fdeea39e885d21b4ef.pdf",
+      "archived_at": "2026-11-16T15:32:59+00:00"
+    }
+  ],
+  "word_count": 6735,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:59+00:00",
+  "last_checked_at": "2026-11-16T15:32:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/lift-as-you-lead-meet-2-women-defining-responsible-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:32:59+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:59+00:00"
+}

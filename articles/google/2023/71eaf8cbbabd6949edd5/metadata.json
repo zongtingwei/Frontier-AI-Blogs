@@ -1,0 +1,43 @@
+{
+  "id": "71eaf8cbbabd6949edd5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-achieve-privacy-through-innovation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-02-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:41+00:00",
+  "title": "How we achieve privacy through innovation",
+  "published_at": "2023-02-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-02-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-achieve-privacy-through-innovation",
+  "description": "In honor of Data Privacy Day, we describe how our new Protected Computing approach technically ensures the privacy and safety of your data.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "102bf657e1626cc43f37537a3a1af6b48777c5c87f670b5831d8fd753875b8cb",
+  "word_count": 714,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-achieve-privacy-through-innovation",
+  "last_checked_at": "2026-11-16T11:10:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:48+00:00",
+  "content_updated_at": "2026-11-16T11:10:48+00:00",
+  "path": "articles/google/2023/71eaf8cbbabd6949edd5",
+  "classification_input_hash": "419e4d6574e81b8ac2534643f8163f4272baf3a8b812bce447d4ab0385a712ac"
+}

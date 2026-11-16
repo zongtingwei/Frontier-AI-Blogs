@@ -1,0 +1,47 @@
+{
+  "id": "fbf30a860a8a82f284ab",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/11/cloud-search-query-api-suggest-filters.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Facet Enhancements for Cloud Search",
+  "published_at": "2022-12-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9091125017406972049",
+  "aliases": [],
+  "feed_published_at": "2022-12-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/11/cloud-search-query-api-suggest-filters.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-12-13",
+  "content_hash": "8ea21b4e876054da7ccac67d8b099c098f0f4ff02f5f9d168fa00dd8e3628d55",
+  "word_count": 189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/11/cloud-search-query-api-suggest-filters.html",
+  "last_checked_at": "2026-11-16T11:10:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Expanding filter options creates a more user friendly search experience, making it easier and faster to narrow search results to the most relevant documents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:43+00:00",
+  "content_updated_at": "2026-11-16T11:10:43+00:00",
+  "path": "articles/google/2022/fbf30a860a8a82f284ab",
+  "classification_input_hash": "be4358b117f21e3909539a404d1f6e785077f04d3c3c8ce1cc082fd5490be404"
+}

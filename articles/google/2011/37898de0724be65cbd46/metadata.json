@@ -1,0 +1,47 @@
+{
+  "id": "37898de0724be65cbd46",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/06/now-easier-to-rename-user.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Now easier to rename a user",
+  "published_at": "2011-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7180343674711063130",
+  "aliases": [],
+  "feed_published_at": "2011-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/06/now-easier-to-rename-user.html",
+  "language": "en",
+  "page_published_at": "2011-06-16",
+  "content_hash": "7536202e6440b12db004597b8e424f11cb77d3d4bab64caf21e7e2cde00c2553",
+  "word_count": 114,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/06/now-easier-to-rename-user.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ve made it easier to rename users in the Administrator Control Panel"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/37898de0724be65cbd46",
+  "classification_input_hash": "f990cd9e26ee9a6e49eb3aa2c9557bc64559e67d4badafda177d6ad708be9ffe"
+}

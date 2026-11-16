@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T08:38:28+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "Create your best tracks yet with Lyria 3.5 in Gemini.",
   "published_at": "2026-09-04",
   "feed_published_at": "2026-09-04",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:57+00:00",
+  "last_attempt_at": "2026-11-16T11:13:58+00:00",
   "modified_at": "2026-09-15",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini",
   "description": "Lyria 3.5, our best-sounding music generation model, is now available in the Gemini app and the Gemini API. Lyria 3.5 brings more expressive vocals and richer musical ar…",
@@ -26,7 +27,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/better-tracks-lyria-gemini",
-  "last_checked_at": "2026-11-16T08:39:00+00:00",
+  "last_checked_at": "2026-11-16T11:14:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +41,7 @@
   "first_archived_at": "2026-11-16T08:39:00+00:00",
   "content_updated_at": "2026-11-16T08:39:00+00:00",
   "path": "articles/google/2026/9ec50e5febe2af86d959",
-  "classification_input_hash": "8f8a6297796a1f7854da1cfdc0671b479f634df73e7c31ae97fed604c18bc117"
+  "classification_input_hash": "8f8a6297796a1f7854da1cfdc0671b479f634df73e7c31ae97fed604c18bc117",
+  "aliases": [],
+  "sitemap_lastmod": "2026-09-15"
 }

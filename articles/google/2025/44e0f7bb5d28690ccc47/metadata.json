@@ -1,0 +1,47 @@
+{
+  "id": "44e0f7bb5d28690ccc47",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/google-workspace-enables-future-of-ai-powered-work-for-every-business",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:42+00:00",
+  "title": "Google Workspace 為各種企業開創 AI 輔助工作的未來",
+  "published_at": "2025-01-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-16",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/google-workspace-enables-future-of-ai-powered-work-for-every-business",
+  "description": "Google Workspace Business 和 Enterprise 方案，現已內建 Google AI 功能，讓企業客戶無需額外支付外掛程式費用，即可享有 Gemini Advanced 和 NotebookLM Plus 等多項最新生成式 AI 服務，為企業提供未來創新所需的工具。",
+  "author": {
+    "@type": "Person",
+    "name": "Jerry Dischler"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "12b77b7e79a9695b6e59a6c1676114bca4f6ed3a8335aa3542dbdd0d8b000224",
+  "word_count": 905,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/google-workspace-enables-future-of-ai-powered-work-for-every-business",
+  "last_checked_at": "2026-11-16T11:19:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini 可協助你摘要、草擬內容，並在電子郵件、聊天訊息和檔案中尋找資訊，以簡化溝通流程"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:49+00:00",
+  "content_updated_at": "2026-11-16T11:19:49+00:00",
+  "path": "articles/google/2025/44e0f7bb5d28690ccc47",
+  "classification_input_hash": "9c1318d527cb838e720c8153ec01ee8fb24efe540cac2a501831ecd53ea8cab3"
+}

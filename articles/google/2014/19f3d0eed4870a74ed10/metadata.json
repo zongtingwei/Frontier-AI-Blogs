@@ -1,0 +1,47 @@
+{
+  "id": "19f3d0eed4870a74ed10",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/11/new-security-tools-to-help-improve.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "New security tools to help improve online security",
+  "published_at": "2014-11-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5672549279130307684",
+  "aliases": [],
+  "feed_published_at": "2014-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/11/new-security-tools-to-help-improve.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-11-24",
+  "content_hash": "c419947163ecd7bd04de8b5a78b8c63840a5bd756179d31102dc0813997ab9ee",
+  "word_count": 295,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/11/new-security-tools-to-help-improve.html",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The security wizard guides users through steps they can take to turn on or adjust security features"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2014/19f3d0eed4870a74ed10",
+  "classification_input_hash": "cd60df5724ed8a86dee19b175465e66a13f6c2afb6786bcbaf51f24772dbaaab"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "8c997f8b183458ce9e44",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontier-models",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:27+00:00",
+  "title": "We’re powering European scientific discovery with advanced AI compute and frontier models.",
+  "published_at": "2026-10-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontier-models",
+  "description": "Google DeepMind and Google Cloud are providing up to 200 top European scientific researchers with direct access to our frontier models, together with $3 million in compu…",
+  "author": {
+    "@type": "Person",
+    "name": "Maureen Costello"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "be951f9329ae6452dc1ff52177214858bd518bc2d01d712516231304c5ff2e18",
+  "word_count": 212,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/were-powering-european-scientific-discovery-with-advanced-ai-compute-and-frontier-models",
+  "last_checked_at": "2026-11-16T11:17:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:37+00:00",
+  "content_updated_at": "2026-11-16T11:17:37+00:00",
+  "path": "articles/google/2026/8c997f8b183458ce9e44",
+  "classification_input_hash": "fb9cdcf41fdee1e9553cf9dbefaaf639001df37843dc0b8fec863bbc2dd650d7"
+}

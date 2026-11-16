@@ -1,0 +1,47 @@
+{
+  "id": "1704ea4acae85e5c25c5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/09/updated-gmail-app-now-available-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Updated Gmail app now available in the Android Market",
+  "published_at": "2010-09-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4236779399828580921",
+  "aliases": [],
+  "feed_published_at": "2010-09-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/09/updated-gmail-app-now-available-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-09-21",
+  "content_hash": "578132bbd4ee82acfdbfe6493caffb6c9415fbca75e1db95a0c2f8adf269559b",
+  "word_count": 199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/09/updated-gmail-app-now-available-in.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Important message actions will now stick to the top of the screen, one click away, no matter how long the email is."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/1704ea4acae85e5c25c5",
+  "classification_input_hash": "64b001d33fd3d317a2e33413bf978798b13fe16f9cba34622677aeb3b4a8b016"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "c460ccf1c86b37979075",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/teaming-partners-make-internet-safer-kids",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:22+00:00",
+  "title": "Teaming up with partners to make the internet safer for kids",
+  "published_at": "2019-02-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-02-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/teaming-partners-make-internet-safer-kids",
+  "description": "We’re working with our partners to make the web a better place for kids, starting with an experience we built for them in San Antonio, Texas.",
+  "author": {
+    "@type": "Person",
+    "name": "Aarthi Scott"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/blogs/parent_teacher_survey_us.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/blogs/parent_teacher_survey_us.pdf",
+      "label": "results"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "55c1cfa015d6f743c9e42eb0107592368566ccb37b09cc9f336e5fe56a2a1ef2",
+  "word_count": 709,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/teaming-partners-make-internet-safer-kids",
+  "last_checked_at": "2026-11-16T11:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:30+00:00",
+  "content_updated_at": "2026-11-16T11:12:30+00:00",
+  "path": "articles/google/2019/c460ccf1c86b37979075",
+  "classification_input_hash": "2e96171084371c83dc6cb3866568cd32174a53d36a7f196933fd9ed49a827bf8"
+}

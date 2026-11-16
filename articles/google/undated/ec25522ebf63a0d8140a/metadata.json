@@ -1,0 +1,51 @@
+{
+  "id": "ec25522ebf63a0d8140a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Open Images Extended - MIAP Data Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/openimages/open_images_extended_miap/Open%20Images%20Extended%20-%20MIAP%20-%20Data%20Card.pdf",
+  "canonical_url": "https://storage.googleapis.com/openimages/open_images_extended_miap/Open%20Images%20Extended%20-%20MIAP%20-%20Data%20Card.pdf",
+  "final_url": "https://storage.googleapis.com/openimages/open_images_extended_miap/Open%20Images%20Extended%20-%20MIAP%20-%20Data%20Card.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/openimages/open_images_extended_miap/Open%20Images%20Extended%20-%20MIAP%20-%20Data%20Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/ec25522ebf63a0d8140a",
+  "content_hash": "f878a9df9db9eae5f89d5637146e0e6454352b179db3b31c98d7edb8afa8bade",
+  "file_hash": "e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0",
+  "file_path": "files/e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0",
+      "content_hash": "f878a9df9db9eae5f89d5637146e0e6454352b179db3b31c98d7edb8afa8bade",
+      "path": "files/e06afa7a3dd652e293046a664c8c79a30e23b49fe7c989a13adf8ae3c48d5ad0.pdf",
+      "archived_at": "2026-11-16T15:32:42+00:00"
+    }
+  ],
+  "word_count": 1870,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:42+00:00",
+  "last_checked_at": "2026-11-16T15:32:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/update-our-progress-responsible-ai-innovation"
+  ],
+  "content_updated_at": "2026-11-16T15:32:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:42+00:00"
+}

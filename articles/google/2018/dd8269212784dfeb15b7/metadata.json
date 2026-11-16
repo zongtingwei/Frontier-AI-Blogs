@@ -1,0 +1,91 @@
+{
+  "id": "dd8269212784dfeb15b7",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/neural-scene-representation-and-rendering",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:52+00:00",
+  "title": "Neural scene representation and rendering",
+  "published_at": "2018-06-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/neural-scene-representation-and-rendering",
+  "description": "There is more than meets the eye when it comes to how we understand a visual scene: our brains draw on prior knowledge to reason and to make inferences that go far beyond the patterns of light that h…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Ali Eslami"
+    },
+    {
+      "@type": "Person",
+      "name": "Danilo Jimenez Rezende"
+    }
+  ],
+  "resources": [
+    "http://science.sciencemag.org/content/sci/360/6394/1204.full.pdf?ijkey=kpkRRXA1ckHD6&keytype=ref&siteid=sci",
+    "https://github.com/deepmind/gqn-datasets",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/neural-scene-representation-and-rendering/Neural%20Scene%20Representation%20and%20Rendering%20-%20Related%20Work.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/neural-scene-representation-and-rendering/Neural%20Scene%20Representation%20and%20Rendering%20-%20Related%20Work.pdf",
+      "label": "Open Access version"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/neural-scene-representation-and-rendering/Neural%20Scene%20Representation%20and%20Rendering%20-%20Related%20Work.pdf",
+      "label": "here"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/neural-scene-representation-and-rendering/Neural%20Scene%20Representation%20and%20Rendering%20-%20Related%20Work.pdf",
+      "label": "Open Access version"
+    },
+    {
+      "url": "http://science.sciencemag.org/content/sci/360/6394/1204.full.pdf?ijkey=kpkRRXA1ckHD6&keytype=ref&siteid=sci",
+      "label": "Science paper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/neural-scene-representation-and-rendering/Neural%20Scene%20Representation%20and%20Rendering%20-%20Related%20Work.pdf",
+      "label": "Open Access version"
+    },
+    {
+      "url": "https://github.com/deepmind/gqn-datasets",
+      "label": "here"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/neural-scene-representation-and-rendering/Neural%20Scene%20Representation%20and%20Rendering%20-%20Related%20Work.pdf",
+      "label": "list of related work"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ec1ba01d15cfff249217bec4ccca891bd878b769642a66ef3c0cb8a75f937055",
+  "word_count": 1341,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/neural-scene-representation-and-rendering",
+  "last_checked_at": "2026-11-16T11:04:00+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we introduce the Generative Query Network (GQN), a framework within which machines learn to perceive their surroundings by training only on data obtained by themselves as they move around scenes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:00+00:00",
+  "content_updated_at": "2026-11-16T11:04:00+00:00",
+  "path": "articles/google/2018/dd8269212784dfeb15b7",
+  "classification_input_hash": "8f36146f6d3e3f4bb5f298764f1ae95ae6a33044e6cce1e0d1c02a360a9120b4"
+}

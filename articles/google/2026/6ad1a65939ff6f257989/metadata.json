@@ -1,0 +1,58 @@
+{
+  "id": "6ad1a65939ff6f257989",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-Teams-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Introducing data import for Microsoft Teams: An easier, faster, and higher-fidelity migration to Google Workspace",
+  "published_at": "2026-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-348772621041273770",
+  "aliases": [],
+  "feed_published_at": "2026-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-Teams-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/google/migration-planner"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/migration-planner",
+      "label": "migration planning utility"
+    },
+    {
+      "url": "https://github.com/google/migration-planner",
+      "label": "migration planner tool"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2026-08-25",
+  "content_hash": "8883a33f856e0b4ebecdacf949cb9694f39ebde0424f1311df58a38b5a42d331",
+  "word_count": 399,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/introducing-data-import-for-microsoft-Teams-An-easier-faster-and-higher-fidelity-migration-to-Google-Workspace.html",
+  "last_checked_at": "2026-11-16T11:02:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The migration planning utility is available to provide migration timeline estimates and organize user data into speed-optimized batches."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:50+00:00",
+  "content_updated_at": "2026-11-16T11:02:50+00:00",
+  "path": "articles/google/2026/6ad1a65939ff6f257989",
+  "classification_input_hash": "1ab30758b8d131c6bccae45cc1d6b9370f18f6514ebfd1e3ddb9076e18c0c17a"
+}

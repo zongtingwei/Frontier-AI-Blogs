@@ -1,0 +1,47 @@
+{
+  "id": "ce30ad36726c2d9a3af6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/employees-can-view-and-access-their.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Employees can view and access their apps from the new User Hub",
+  "published_at": "2016-03-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3302847156610984991",
+  "aliases": [],
+  "feed_published_at": "2016-03-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/employees-can-view-and-access-their.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-02",
+  "content_hash": "8e53ae9ca651c4191742679bd7e4ea0ba4c0a8fef7a8676ef45661bdaa7ce01f",
+  "word_count": 210,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/employees-can-view-and-access-their.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "an employee can quickly and easily see a list of the Google and third-party apps they have access to"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/ce30ad36726c2d9a3af6",
+  "classification_input_hash": "be5e26964acc643b37adf01557cd91c880c17a83e7a9a7a5ca167e127e4da085"
+}

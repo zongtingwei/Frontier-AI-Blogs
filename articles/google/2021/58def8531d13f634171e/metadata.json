@@ -1,0 +1,47 @@
+{
+  "id": "58def8531d13f634171e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/create-repeating-ooo-entries-and-segment-working-hours-in-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "More options for sharing your availability in Google Calendar",
+  "published_at": "2021-02-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6135498035738112409",
+  "aliases": [],
+  "feed_published_at": "2021-02-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/create-repeating-ooo-entries-and-segment-working-hours-in-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-22",
+  "content_hash": "ed1205576bf3938dec24e8d06e73e5f43c8df5023db6f04efdc8583c49507280",
+  "word_count": 472,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/create-repeating-ooo-entries-and-segment-working-hours-in-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re adding two new options in Calendar, which will help you better communicate your work availability to your colleagues."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/58def8531d13f634171e",
+  "classification_input_hash": "0e6ba3198c7f19158d33fa5dcf5e96541be90dfd2206309c6a4a201fa26bfc4f"
+}

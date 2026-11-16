@@ -1,0 +1,47 @@
+{
+  "id": "8ecaa0abecebdfcc838f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/08/admins-can-edit-user-recovery-security-details.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Admins can now see and edit user recovery information",
+  "published_at": "2019-08-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8040633413948345406",
+  "aliases": [],
+  "feed_published_at": "2019-08-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:09+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/08/admins-can-edit-user-recovery-security-details.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-08-15",
+  "content_hash": "f1ef65580062639e561297efe0cf9bbb2873506dc4a14077a2d8a63f2fdd400f",
+  "word_count": 406,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/08/admins-can-edit-user-recovery-security-details.html",
+  "last_checked_at": "2026-11-16T11:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "G Suite admins can now view and edit their users’ recovery information, such as backup email addresses and linked phone numbers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:09+00:00",
+  "content_updated_at": "2026-11-16T11:12:09+00:00",
+  "path": "articles/google/2019/8ecaa0abecebdfcc838f",
+  "classification_input_hash": "d3897c369d0b892c90c4f34b470d1a45d93f8ded7d2ba41031896e81fccc3d49"
+}

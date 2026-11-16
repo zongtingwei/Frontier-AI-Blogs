@@ -1,0 +1,49 @@
+{
+  "id": "dceb582eea1b9dd22d4e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ancestra-behind-the-scenes",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:48+00:00",
+  "title": "Behind “ANCESTRA”: combining Veo with live-action filmmaking",
+  "published_at": "2025-06-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ancestra-behind-the-scenes",
+  "description": "We partnered with Darren Aronofsky, Eliza McNitt and a team of more than 200 to make ANCESTRA.",
+  "author": {
+    "@type": "Person",
+    "name": "Kory Mathewson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cd6d450baea4c9716791e580c0842b5fbf7f2b222b2f39b7ff95c3f6bfde03c9",
+  "word_count": 1287,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ancestra-behind-the-scenes",
+  "last_checked_at": "2026-11-16T11:19:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We used Gemini to develop our prompts, and used Veo and our image generation model, Imagen, to create a series of potential shots",
+    "productivity": "Generative AI can complement existing creative and production workflows, empowering filmmakers to overcome practical limitations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:00+00:00",
+  "content_updated_at": "2026-11-16T11:19:00+00:00",
+  "path": "articles/google/2025/dceb582eea1b9dd22d4e",
+  "classification_input_hash": "0a02c15bb15510a830a89064257c52e5ba39737adafaa2c9215706b49f20f214"
+}

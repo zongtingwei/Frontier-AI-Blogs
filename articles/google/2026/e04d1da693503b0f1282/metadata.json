@@ -1,0 +1,49 @@
+{
+  "id": "e04d1da693503b0f1282",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:33+00:00",
+  "title": "Introducing Playground: Create and play custom games",
+  "published_at": "2026-10-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform",
+  "description": "Build custom games with simple text prompts on Google Playground. No coding required—start creating your own playable experiences today.",
+  "author": {
+    "@type": "Person",
+    "name": "Maryam Karimzadehgan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c53595aa64168accf86d2f89da0e7f55eba5d0eb23f4658e997a5acc146e0be4",
+  "word_count": 507,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform",
+  "last_checked_at": "2026-11-16T11:02:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Want to tweak the physics, rewrite the rules, customize the characters, or overhaul the environment? Just ask.",
+    "productivity": "Start from a blank canvas, remix starter prompts, or use guided support to shape your concept — and then test it right away."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:40+00:00",
+  "content_updated_at": "2026-11-16T11:02:40+00:00",
+  "path": "articles/google/2026/e04d1da693503b0f1282",
+  "classification_input_hash": "66f85b8ee33ccbe657001bb28c618cf2f049602454e37759b95d365f930969ad"
+}

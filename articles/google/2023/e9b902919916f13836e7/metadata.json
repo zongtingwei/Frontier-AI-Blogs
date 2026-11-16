@@ -1,0 +1,47 @@
+{
+  "id": "e9b902919916f13836e7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/better-location-context-events-rsvps-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Better location context for events and RSVPs in Gmail ",
+  "published_at": "2023-04-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7134407443177754674",
+  "aliases": [],
+  "feed_published_at": "2023-04-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/better-location-context-events-rsvps-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-19",
+  "content_hash": "bde0435a1186d9703daedb8add5d076e09e50b4bcc7398c86bd0989396728e2a",
+  "word_count": 240,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/better-location-context-events-rsvps-gmail.html",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature aims to improve the way you and your colleagues utilize your planned working location for meetings and events"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/e9b902919916f13836e7",
+  "classification_input_hash": "bee4d107617b472ccd9523a90fc514f738860dd2efc8d683399da8811378453f"
+}

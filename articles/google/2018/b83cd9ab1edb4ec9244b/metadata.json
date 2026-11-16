@@ -1,0 +1,47 @@
+{
+  "id": "b83cd9ab1edb4ec9244b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/09/inbox-by-gmail-shutdown.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Inbox by Gmail shutting down at the end of March 2019",
+  "published_at": "2018-09-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1397140942847714457",
+  "aliases": [],
+  "feed_published_at": "2018-09-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/09/inbox-by-gmail-shutdown.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-09-12",
+  "content_hash": "6a7e4ca56032c8b2896fe809839131977496f69ba05ab0333bdb7f803473c68a",
+  "word_count": 219,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/09/inbox-by-gmail-shutdown.html",
+  "last_checked_at": "2026-11-16T11:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "popular Inbox experiences and added them into Gmail to help more than a billion people get more done with their emails everyday"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:33+00:00",
+  "content_updated_at": "2026-11-16T11:12:33+00:00",
+  "path": "articles/google/2018/b83cd9ab1edb4ec9244b",
+  "classification_input_hash": "4feb47616bf14370d52ed8653a6e9213b4ebe4029b82d6f32ee7c69693e7eeb4"
+}

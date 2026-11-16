@@ -1,0 +1,47 @@
+{
+  "id": "87af786a23675c779ba8",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2024_05_gemini-for-workspace-at-io",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:48+00:00",
+  "title": "運用 Google Workspace 專用 Gemini 保持生產力的三種新方式",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2024_05_gemini-for-workspace-at-io",
+  "description": "Google Workspace 專用 Gemini 更新，讓你在 Gmail、文件等應用程式中能更輕鬆地使用 AI 輔助功能。新功能包括摘要郵件、智慧回覆、多語言支援等，幫助你提升工作效率。",
+  "author": {
+    "@type": "Person",
+    "name": "Aparna Pappu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "f45bc119a88c79871a7b98669dafc117d6564def2c53ff4215744421201df580",
+  "word_count": 971,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2024_05_gemini-for-workspace-at-io",
+  "last_checked_at": "2026-11-16T11:19:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini 能分析電子郵件討論串，並在 Gmail 應用程式中直接提供摘要。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:59+00:00",
+  "content_updated_at": "2026-11-16T11:19:59+00:00",
+  "path": "articles/google/2024/87af786a23675c779ba8",
+  "classification_input_hash": "86c3d3ca78a3db367c6351eec4d5855852e612d2f49f984e302be7e0a637b69a"
+}

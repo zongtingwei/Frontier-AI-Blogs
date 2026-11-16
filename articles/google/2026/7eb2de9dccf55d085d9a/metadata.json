@@ -1,0 +1,47 @@
+{
+  "id": "7eb2de9dccf55d085d9a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-threat-intelligence-group-report",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:05+00:00",
+  "title": "Read our new report on AI-powered threats and our latest defenses.",
+  "published_at": "2026-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-threat-intelligence-group-report",
+  "description": "Learn more about how outside attackers are misusing AI, and what Google is doing to stop it.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Threat Intelligence Group"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "25593e5907a3f59f5e7b196bcc010c643db9ba38257556f8ec71c843d6dc1fb8",
+  "word_count": 226,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-threat-intelligence-group-report",
+  "last_checked_at": "2026-11-16T11:18:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "For Gemini, we mitigate model abuse by through classifiers, in-model protections and by disabling malicious accounts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:16+00:00",
+  "content_updated_at": "2026-11-16T11:18:16+00:00",
+  "path": "articles/google/2026/7eb2de9dccf55d085d9a",
+  "classification_input_hash": "b5d03ca18c8ae2e6f1e1e9d2630dc91d1585ee9824f92bd8def069c1884eeba1"
+}

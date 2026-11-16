@@ -1,0 +1,47 @@
+{
+  "id": "665a4ba829b1cfdde2eb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/gmail-contextual-gadgets-now-launched.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Gmail contextual gadgets now launched in the Google Apps Marketplace",
+  "published_at": "2010-05-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9151793428170085822",
+  "aliases": [],
+  "feed_published_at": "2010-05-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/gmail-contextual-gadgets-now-launched.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-05-21",
+  "content_hash": "da2e12233f97c7e8667a3a7c35cad600062aecc0c8125cffd98edc3bf894ad28",
+  "word_count": 168,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/gmail-contextual-gadgets-now-launched.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the Google Docs preview gadget is shown when an email contains a Google Doc URL, allowing users to both preview and edit the document directly"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/665a4ba829b1cfdde2eb",
+  "classification_input_hash": "36135d91cd15402f8a4606ac5a1a6dd48e1fd922a09721a39b48418b6ad6259c"
+}

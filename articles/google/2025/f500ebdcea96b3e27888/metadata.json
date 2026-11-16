@@ -1,0 +1,49 @@
+{
+  "id": "f500ebdcea96b3e27888",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-25-recap",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:36+00:00",
+  "title": "6 highlights from Google Cloud Next 25",
+  "published_at": "2025-04-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-25-recap",
+  "description": "Here’s what we announced at Google Cloud Next 25.",
+  "author": {
+    "@type": "Person",
+    "name": "Chris Talbott"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f25073aa77744a32003c330a8c4a752c0f1bf3376decfe60c26d535899b04421",
+  "word_count": 765,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-25-recap",
+  "last_checked_at": "2026-11-16T11:19:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This first-of-its-kind open standard enables AI agents built by different vendors or on different frameworks to securely communicate, exchange information and coordinate actions across various enterprise platforms.",
+    "productivity": "coding agents boost developer productivity internally at Google"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:45+00:00",
+  "content_updated_at": "2026-11-16T11:19:45+00:00",
+  "path": "articles/google/2025/f500ebdcea96b3e27888",
+  "classification_input_hash": "8eb2a6a1ad4df2429abd5bdcdc6bf1ac77086566e037f89cf1661ebd6424be0f"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "afa78690333942d319ad",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-race-to-cure-a-billion-people-from-a-deadly-parasitic-disease",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:42+00:00",
+  "title": "The race to cure a billion people from a deadly parasitic disease",
+  "published_at": "2022-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/the-race-to-cure-a-billion-people-from-a-deadly-parasitic-disease",
+  "description": "Globally, about a billion people are at risk of leishmaniasis and each year there are 50-90,000 new cases of visceral leishmaniasis, the majority in children. While medical treatments vary by region,…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/deepmind/alphafold",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/alphafold",
+      "label": "also available"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3c2da99122f9e60a87863928115774293d56e6352d370cb7806e84662e7a9ebb",
+  "word_count": 1678,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-race-to-cure-a-billion-people-from-a-deadly-parasitic-disease",
+  "last_checked_at": "2026-11-16T11:04:49+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Barrett’s group took that structure, and the structure of DNDi’s molecule, and were able to figure out how they fit together",
+    "life-sciences": "Barrett figured out that the enzyme that would have turned the first molecule into phospholipids was the one that was being affected by the drug."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:49+00:00",
+  "content_updated_at": "2026-11-16T11:04:49+00:00",
+  "path": "articles/google/2022/afa78690333942d319ad",
+  "classification_input_hash": "1096693199deeda0ba867937c9a63344f76bfe9ef61f30944498985b8c9768de"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "82bc1c2a4d99afcb444f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/new-insights-for-defending-the-software-supply-chain",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-12-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:43+00:00",
+  "title": "New insights for defending the software supply chain",
+  "published_at": "2022-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-12-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-insights-for-defending-the-software-supply-chain",
+  "description": "Two years after SolarWinds, our new research report on software supply chain security shares actionable insights for organizations.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/blogs/perspectives_on_security_volume_one_digital.pdf",
+    "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/blogs/perspectives_on_security_volume_one_digital.pdf",
+      "label": "new research report"
+    },
+    {
+      "url": "https://www.cisa.gov/sites/default/files/publications/CSRB-Report-on-Log4-July-11-2022_508.pdf",
+      "label": "Cyber Safety Review Board (CSRB)"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/perspectives_on_security_volume_one_digital.pdf",
+      "label": "here"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c786e8e96bae867f335cd4550ed606776b90cda77945c5de6113c19584ed9038",
+  "word_count": 963,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/new-insights-for-defending-the-software-supply-chain",
+  "last_checked_at": "2026-11-16T11:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "SLSA is an open source framework for software supply chain security that includes standardized vocabulary and a checklist of controls and practices to prevent tampering, improve integrity, and secure packages and infrastructure."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:50+00:00",
+  "content_updated_at": "2026-11-16T11:10:50+00:00",
+  "path": "articles/google/2022/82bc1c2a4d99afcb444f",
+  "classification_input_hash": "7966bcff90f00cbcea9f77ff58e7d36945eea19112cf5987a8a24173f0bbf62c"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a1234a4fdc217d73de87",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/05/move-google-drive-files-and-folders.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Move Google Drive files and folders into Team Drives",
+  "published_at": "2017-05-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2464696368331481501",
+  "aliases": [],
+  "feed_published_at": "2017-05-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/05/move-google-drive-files-and-folders.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-05-01",
+  "content_hash": "c0982e81b46d86533c6a9aaa72d1f3ead378b4a49d927bd43794fb05980a7284",
+  "word_count": 410,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/05/move-google-drive-files-and-folders.html",
+  "last_checked_at": "2026-11-16T11:12:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "As a G Suite admin, there are three ways you can do this"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:56+00:00",
+  "content_updated_at": "2026-11-16T11:12:56+00:00",
+  "path": "articles/google/2017/a1234a4fdc217d73de87",
+  "classification_input_hash": "2b4e1720cf50842fad2c61ba940997cab1bb15e72738cf55fe31728b49826947"
+}

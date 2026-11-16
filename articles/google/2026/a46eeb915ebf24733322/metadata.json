@@ -1,0 +1,47 @@
+{
+  "id": "a46eeb915ebf24733322",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/virginia-community-investments",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:55+00:00",
+  "title": "Our new community investments in Virginia support local jobs and expand energy affordability.",
+  "published_at": "2026-06-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/virginia-community-investments",
+  "description": "We’re helping build the state’s next-generation workforce and investing in energy programs.",
+  "author": null,
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Virginia_Announcement_June_2026.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Virginia_Announcement_June_2026.pdf",
+      "label": "Read our full announcement."
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "25dff1257354c2ef4e435761c23c8e421ce583c8fc7ca6364642b9dd510fc1bd",
+  "word_count": 220,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/virginia-community-investments",
+  "last_checked_at": "2026-11-16T11:18:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:05+00:00",
+  "content_updated_at": "2026-11-16T11:18:05+00:00",
+  "path": "articles/google/2026/a46eeb915ebf24733322",
+  "classification_input_hash": "7b37a2e20800369f1979603da85075c5b8795d9b27a7816f2ccb63aff881fdea"
+}

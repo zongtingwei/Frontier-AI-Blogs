@@ -1,0 +1,62 @@
+{
+  "id": "13a6d9819972b9b7d709",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:01+00:00",
+  "title": "Empowering India’s next generation of innovators with ATL Saathi",
+  "published_at": "2026-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-14",
+  "canonical_url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi",
+  "description": "Atal Innovation Mission launches ATL Saathi, a Gemini powered AI assistant empowering India's educators to nurture the next generation of innovators.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Seshu Ajjarapu",
+      "jobTitle": "Senior Director, Applied AI, Google DeepMind"
+    },
+    {
+      "@type": "Person",
+      "name": "Arka Dhar",
+      "jobTitle": "Director, Product Management, Google DeepMind"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "02489135827a5386f2fa80dc80fab361300d6c66120023ec2f9671b215090f2f",
+  "word_count": 874,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi",
+  "last_checked_at": "2026-11-16T11:03:03+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The application provides summarized modules, AI-generated infographics, video overviews, and interactive quizzes for 12 core modules from the ATL prescribed curriculum."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:03+00:00",
+  "content_updated_at": "2026-11-16T11:03:03+00:00",
+  "path": "articles/google/2026/13a6d9819972b9b7d709",
+  "classification_input_hash": "bdf3a5195c627d61794d31a9891f7cba33b60c80960e661261cde1c93a0f9477"
+}

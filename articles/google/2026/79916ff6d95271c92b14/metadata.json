@@ -1,0 +1,49 @@
+{
+  "id": "79916ff6d95271c92b14",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:32+00:00",
+  "title": "The latest AI news we announced in January",
+  "published_at": "2026-02-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026",
+  "description": "Google AI announcements from January",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a733e9ac25bb2a46ec5945b164ebb1db31851557f1ccd83e42b1dbc5d9aa72e0",
+  "word_count": 1301,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2026",
+  "last_checked_at": "2026-11-16T11:06:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Instead of just “looking,” the model now “explores” — delivering a consistent quality boost across most vision benchmarks.",
+    "productivity": "Students get immediate feedback on their performance and can ask Gemini to explain the answers, and create a customized study plan."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:36+00:00",
+  "content_updated_at": "2026-11-16T11:06:36+00:00",
+  "path": "articles/google/2026/79916ff6d95271c92b14",
+  "classification_input_hash": "6b84b7916ba80c1a1a019291c04510e8f1630902a4e846d5cf1228b37e53a1d8"
+}

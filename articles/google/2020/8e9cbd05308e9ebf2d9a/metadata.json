@@ -1,0 +1,47 @@
+{
+  "id": "8e9cbd05308e9ebf2d9a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/04/video-conference-anywhere-with-low.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Video conference anywhere with low-light mode for Google Meet on mobile",
+  "published_at": "2020-04-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2450823963338074384",
+  "aliases": [],
+  "feed_published_at": "2020-04-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/04/video-conference-anywhere-with-low.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-04-27",
+  "content_hash": "ceec9c004d51eebc4bf98c6f405e5e240c24388f30de8a80faf1b612b9c19b0c",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/04/video-conference-anywhere-with-low.html",
+  "last_checked_at": "2026-11-16T11:11:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can take a video call from anywhere, even with suboptimal lighting, on your Android or iOS device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:56+00:00",
+  "content_updated_at": "2026-11-16T11:11:56+00:00",
+  "path": "articles/google/2020/8e9cbd05308e9ebf2d9a",
+  "classification_input_hash": "d040a0067754bf55581d1e53c159bfd7fe4524dcdcd2529291910c56aa656bef"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "1390074b64b4d408898f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/tune-in-to-io-live-at-930-am-pdt-on",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:09+00:00",
+  "title": "Tune in to I/O Live at 9:30 a.m. PDT on June 27",
+  "published_at": "2012-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/tune-in-to-io-live-at-930-am-pdt-on",
+  "description": "Our annual developer conference begins in two days, and we’re bringing you more than 130 technical sessions and 20 code labs.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Winton"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "10c495e4c2c02ca4965848de346638b7a83abe80d7cbfc8d7f78bcfc16808406",
+  "word_count": 267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/tune-in-to-io-live-at-930-am-pdt-on",
+  "last_checked_at": "2026-11-16T11:13:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:16+00:00",
+  "content_updated_at": "2026-11-16T11:13:16+00:00",
+  "path": "articles/google/2012/1390074b64b4d408898f",
+  "classification_input_hash": "e5cc441879598642eec31b8e89c5fab16b6eef8b1df5e98bb663029f8d0e3087"
+}

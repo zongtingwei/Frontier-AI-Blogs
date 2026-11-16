@@ -1,0 +1,65 @@
+{
+  "id": "70b41b002c29ddb7c149",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/a-shared-agenda-for-responsible-ai-progress",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:55+00:00",
+  "title": "A shared agenda for responsible AI progress",
+  "published_at": "2023-03-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/a-shared-agenda-for-responsible-ai-progress",
+  "description": "AI can be hugely beneficial to society if citizens, educators, academics, civil society and governments unite to shape it responsibly.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://ai.google/static/documents/ai-principles-2022-progress-update.pdf",
+    "https://ai.google/static/documents/google-about-bard.pdf",
+    "https://ai.google/static/documents/recommendations-for-regulating-ai.pdf",
+    "https://arxiv.org/pdf/2112.04359.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/ai-principles-2022-progress-update.pdf",
+      "label": "reassessing"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2112.04359.pdf",
+      "label": "early paper"
+    },
+    {
+      "url": "https://ai.google/static/documents/google-about-bard.pdf",
+      "label": "setting expectations"
+    },
+    {
+      "url": "https://ai.google/static/documents/recommendations-for-regulating-ai.pdf",
+      "label": "core principles"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "9917446eda010c9de3e4aafd4906021e2ebbb07633f7a9ae79f537415783d435",
+  "word_count": 1858,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/a-shared-agenda-for-responsible-ai-progress",
+  "last_checked_at": "2026-11-16T11:06:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:02+00:00",
+  "content_updated_at": "2026-11-16T11:06:02+00:00",
+  "path": "articles/google/2023/70b41b002c29ddb7c149",
+  "classification_input_hash": "dddc37e6c969cb0e89e69ce359e7c448cb9ecbb8d7ef4777f090b4d011f47e6d"
+}

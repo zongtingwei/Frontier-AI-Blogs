@@ -1,0 +1,157 @@
+{
+  "id": "c888dd7d0cbcab4f55f4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/challenges-in-detoxifying-language-models",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:10+00:00",
+  "title": "Challenges in Detoxifying Language Models",
+  "published_at": "2021-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/challenges-in-detoxifying-language-models",
+  "description": "In our paper, we focus on LMs and their propensity to generate toxic language. We study the effectiveness of different methods to mitigate LM toxicity, and their side-effects, and we investigate the …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Johannes Welbl"
+    },
+    {
+      "@type": "Person",
+      "name": "Mia Glaese"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonathan Uesato"
+    },
+    {
+      "@type": "Person",
+      "name": "Sumanth Dathathri"
+    },
+    {
+      "@type": "Person",
+      "name": "John Mellor"
+    },
+    {
+      "@type": "Person",
+      "name": "Lisa Anne Hendricks"
+    },
+    {
+      "@type": "Person",
+      "name": "Kirsty Anderson"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Ben Coppin"
+    },
+    {
+      "@type": "Person",
+      "name": "Po-Sen Huang"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1911.03064",
+    "https://arxiv.org/abs/1912.02164",
+    "https://arxiv.org/abs/2004.09456",
+    "https://arxiv.org/abs/2004.10964",
+    "https://arxiv.org/abs/2005.14165",
+    "https://arxiv.org/abs/2009.11462",
+    "https://arxiv.org/abs/2012.07805",
+    "https://arxiv.org/abs/2104.06390",
+    "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+      "label": "fluent text"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "few/zero shot learners"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.03064",
+      "label": "distributional biases"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.09456",
+      "label": "social stereotypes"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.07805",
+      "label": "training samples"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11462",
+      "label": "toxic language"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11462",
+      "label": "propensity"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.10964",
+      "label": "fine-tuning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11462",
+      "label": "pre-trained LMs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.06390",
+      "label": "test-time filtering"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11462",
+      "label": "work"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11462",
+      "label": "metrics"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.02164",
+      "label": "steering"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11462",
+      "label": "RealToxicityPrompts"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6c900eae23d4206706f9094df7782154f0ad33b8c9070ce5ab538d347cc00d82",
+  "word_count": 1331,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/challenges-in-detoxifying-language-models",
+  "last_checked_at": "2026-11-16T11:03:18+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We study the effectiveness of different methods to mitigate LM toxicity, and their side-effects, and we investigate the reliability and limits of classifier-based automatic toxicity evaluation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:18+00:00",
+  "content_updated_at": "2026-11-16T11:03:18+00:00",
+  "path": "articles/google/2021/c888dd7d0cbcab4f55f4",
+  "classification_input_hash": "d9831164c3db63ffbfa1c4ce18ba0c465ed58dce9a379d602d4e127b0f323fdd"
+}

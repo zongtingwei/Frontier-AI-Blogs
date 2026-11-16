@@ -1,0 +1,47 @@
+{
+  "id": "012495b5480ba63d405a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/01/windows-10-gsuite-admin-single-sign-on-sso.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Manage Windows 10 devices through the G Suite Admin console",
+  "published_at": "2020-01-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7149209253230533763",
+  "aliases": [],
+  "feed_published_at": "2020-01-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/01/windows-10-gsuite-admin-single-sign-on-sso.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-01-16",
+  "content_hash": "426a04c6182268ad4d7e5bd49339a65f5ae72ebb880ee2da9efdcb4dd8d06a23",
+  "word_count": 425,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/01/windows-10-gsuite-admin-single-sign-on-sso.html",
+  "last_checked_at": "2026-11-16T11:12:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can deploy policies and device configuration updates from the cloud"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:01+00:00",
+  "content_updated_at": "2026-11-16T11:12:01+00:00",
+  "path": "articles/google/2020/012495b5480ba63d405a",
+  "classification_input_hash": "4acd812d7b674d2abf7d9fdac4ff90a9687eaf3de7b8be0fbefba3a6fbee87e5"
+}

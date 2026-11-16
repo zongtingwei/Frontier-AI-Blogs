@@ -1,0 +1,47 @@
+{
+  "id": "066e468ab2dd79889fbb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/11/controls-restricting-conversation-creation-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Controls for restricting conversation creation in Google Chat available to more organizations",
+  "published_at": "2025-11-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4534210137112933786",
+  "aliases": [],
+  "feed_published_at": "2025-11-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/11/controls-restricting-conversation-creation-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-04",
+  "content_hash": "0044e3c2413b11e811be5d0fab0c638a56735e272bd15b4c38e86425e936ebdf",
+  "word_count": 292,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/11/controls-restricting-conversation-creation-google-chat.html",
+  "last_checked_at": "2026-11-16T11:09:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature gives administrators the ability to limit who can create new conversations in Google Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:26+00:00",
+  "content_updated_at": "2026-11-16T11:09:26+00:00",
+  "path": "articles/google/2025/066e468ab2dd79889fbb",
+  "classification_input_hash": "52f1b7051a261436dbc9d2bd4e275c566906bc71b67e60e035688b1d2bf41edb"
+}

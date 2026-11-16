@@ -1,0 +1,43 @@
+{
+  "id": "1406ef26111b7b434b01",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/grow-your-indie-game-help-google-play",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-06-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:25+00:00",
+  "title": "Grow your indie game with help from Google Play",
+  "published_at": "2021-06-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-06-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/grow-your-indie-game-help-google-play",
+  "description": "Grow your indie game with the help from Google Play. Apply by July 1st for the Indie Games Accelerator and the Indie Games Festival.",
+  "author": {
+    "@type": "Person",
+    "name": "Patricia Correa"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fd2ff796fc6eb0e74f507c9780205204c38a07416e925f56c7b22e412ae83f5f",
+  "word_count": 225,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/grow-your-indie-game-help-google-play",
+  "last_checked_at": "2026-11-16T11:11:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:32+00:00",
+  "content_updated_at": "2026-11-16T11:11:32+00:00",
+  "path": "articles/google/2021/1406ef26111b7b434b01",
+  "classification_input_hash": "7327e2494e8a2eb444f87b72aeeb9788d017481600d1918c1b35e3d27c68d9d8"
+}

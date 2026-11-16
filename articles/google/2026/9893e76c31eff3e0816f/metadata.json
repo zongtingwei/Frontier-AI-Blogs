@@ -1,0 +1,47 @@
+{
+  "id": "9893e76c31eff3e0816f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Introducing guest accounts: Collaborate securely and communicate with non-Workspace users in Google Chat",
+  "published_at": "2026-03-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2379421352579443034",
+  "aliases": [],
+  "feed_published_at": "2026-03-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-03-30",
+  "content_hash": "30dd97a5f7b71cba83d7915df93a97ade3031f77bbdc8276a6b284f4a6fb8438",
+  "word_count": 895,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/introducing-guest-accounts.html",
+  "last_checked_at": "2026-11-16T11:05:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This means that end users can invite guests via Chat and collaborate with them using Chat, Drive, Docs, Slides, Sheets, and Meet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:25+00:00",
+  "content_updated_at": "2026-11-16T11:05:25+00:00",
+  "path": "articles/google/2026/9893e76c31eff3e0816f",
+  "classification_input_hash": "e0d33288216bd6f21098b775c50aa3ec47922ada2d6592364cce953d50d023c9"
+}

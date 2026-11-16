@@ -1,0 +1,47 @@
+{
+  "id": "7159b8157dd6d5a7e778",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/09/opening-up-google-apps-marketplace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Opening up Google Apps Marketplace beyond Apps administrators",
+  "published_at": "2014-09-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1406525196861427108",
+  "aliases": [],
+  "feed_published_at": "2014-09-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/09/opening-up-google-apps-marketplace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-09-17",
+  "content_hash": "f52b5709554e1022ef7a52c77a2576c18c918ccc2c90de749706d02ef7a75c8c",
+  "word_count": 219,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/09/opening-up-google-apps-marketplace.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "people from their organization to directly find and use 3rd party applications that integrate with Google Apps"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/7159b8157dd6d5a7e778",
+  "classification_input_hash": "6d24fecd53b2c0a642445b148c3b46dcdc93a51238e668228fe4171c9b72a1aa"
+}

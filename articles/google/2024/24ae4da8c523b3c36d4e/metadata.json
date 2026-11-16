@@ -1,0 +1,47 @@
+{
+  "id": "24ae4da8c523b3c36d4e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/google-meet-add-ons-sdk-is-now-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Meet Add-ons SDK is now generally available",
+  "published_at": "2024-09-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5514807143487710205",
+  "aliases": [],
+  "feed_published_at": "2024-09-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/google-meet-add-ons-sdk-is-now-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-09-11",
+  "content_hash": "4436beb8151becd9fbb11956ebc63725654caa6b4db6080e52dc7fb82112d526",
+  "word_count": 419,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/google-meet-add-ons-sdk-is-now-available.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These experiences allow for users to launch, install, and engage with the app’s content during their meetings, all without ever leaving Google Meet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/24ae4da8c523b3c36d4e",
+  "classification_input_hash": "ae68e5a632a4961df490ab45b17423431db004f1e887b8a7be3715a444846324"
+}

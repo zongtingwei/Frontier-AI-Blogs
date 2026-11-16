@@ -1,0 +1,47 @@
+{
+  "id": "34462e3db130956f4ffa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/05/reminder-absolute-metrics-removed-from.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Reminder: Absolute metrics removed from Admin console Reports API on 5/29",
+  "published_at": "2018-05-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8231975586192078278",
+  "aliases": [],
+  "feed_published_at": "2018-05-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/reminder-absolute-metrics-removed-from.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-05-24",
+  "content_hash": "4010061d0cd81472d8caf2c97c0050010a7f7e93fa076094a8c6b334d9c5dab8",
+  "word_count": 120,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/05/reminder-absolute-metrics-removed-from.html",
+  "last_checked_at": "2026-11-16T11:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re removing some Drive metrics from the Admin console Reports API"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:43+00:00",
+  "content_updated_at": "2026-11-16T11:12:43+00:00",
+  "path": "articles/google/2018/34462e3db130956f4ffa",
+  "classification_input_hash": "e85decbb04ee9fc38ce34190f6cf1e168f2ca244085d87e26b157aa93c100f53"
+}

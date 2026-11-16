@@ -1,0 +1,74 @@
+{
+  "id": "9e4afd9211a12f1465b1",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/gemini-achieves-gold-medal-level-at-the-international-collegiate-programming-contest-world-finals",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:05+00:00",
+  "title": "Gemini achieves gold-medal level at the International Collegiate Programming Contest World Finals",
+  "published_at": "2025-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/gemini-achieves-gold-medal-level-at-the-international-collegiate-programming-contest-world-finals",
+  "description": "Gemini 2.5 Deep Think achieves breakthrough performance at the world’s most prestigious computer programming competition, demonstrating a profound leap in abstract problem solving.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Hanzhao (Maggie) Lin"
+    },
+    {
+      "@type": "Person",
+      "name": "Heng-Tze Cheng"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/gemini_icpc2025",
+    "https://worldfinals.icpc.global/problems/2025/finals/problems/C-brideofpipestream.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/gemini_icpc2025",
+      "label": "here"
+    },
+    {
+      "url": "https://worldfinals.icpc.global/problems/2025/finals/problems/C-brideofpipestream.pdf",
+      "label": "Problem C"
+    },
+    {
+      "url": "https://github.com/google-deepmind/gemini_icpc2025",
+      "label": "See our 2025 ICPC solutions"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "bb9f706fea417908984c787de7ed8329ab35a105e84ad0941bccb9bf2106465c",
+  "word_count": 1675,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gemini-achieves-gold-medal-level-at-the-international-collegiate-programming-contest-world-finals",
+  "last_checked_at": "2026-11-16T11:04:12+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our milestone performance brings together a series of advances across pretraining, post-training, novel reinforcement learning techniques, multi-step reasoning and parallel thinking."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:12+00:00",
+  "content_updated_at": "2026-11-16T11:04:12+00:00",
+  "path": "articles/google/2025/9e4afd9211a12f1465b1",
+  "classification_input_hash": "fa2113215d1fb4944184ee0b0a6f3dc4d9004a62d84de92a295ca909f9af2e8c"
+}

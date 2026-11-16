@@ -1,0 +1,47 @@
+{
+  "id": "315cb9ca5ace3ec1e2eb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/06/google-docs-adds-support-for-10-new.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Google Docs adds support for 10 new languages",
+  "published_at": "2007-06-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6095653466121087428",
+  "aliases": [],
+  "feed_published_at": "2007-06-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/06/google-docs-adds-support-for-10-new.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-06-27",
+  "content_hash": "06621cbadc6194cea247db1f3d8c64591d8cfcdbba55a8b6da8273297f03791d",
+  "word_count": 79,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/06/google-docs-adds-support-for-10-new.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Sign in to Google Docs, click 'Settings', and select the interface language you prefer."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/315cb9ca5ace3ec1e2eb",
+  "classification_input_hash": "28ce9e242e8f20020a4e51987ecc91816b744445c11ae4f7aeecd4b0125345cd"
+}

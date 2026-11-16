@@ -1,0 +1,47 @@
+{
+  "id": "d66b095b838d77fc350b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/08/horizontal-navigation-global-footer-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Horizontal navigation, global footer and more in Google Sites",
+  "published_at": "2010-08-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3837848110937583268",
+  "aliases": [],
+  "feed_published_at": "2010-08-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/08/horizontal-navigation-global-footer-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-08-19",
+  "content_hash": "d2fe3721281b7dfa50349a73704925c25ebdd06b355dde9ba0476d70f46b578d",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/08/horizontal-navigation-global-footer-and.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now add horizontal navigation to your site’s layout in one of three different options: boxes, tabs, and links."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/d66b095b838d77fc350b",
+  "classification_input_hash": "33a114cfa6f97c0f2c086123219666cb616ba606e88f18bff881f00d9ff25579"
+}

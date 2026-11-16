@@ -1,0 +1,47 @@
+{
+  "id": "fcc69bf70d017d7e6857",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/how-we-built-new-tool-without-ever-meeting-person",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-03-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "title": "How we built a new tool without ever meeting in person",
+  "published_at": "2021-03-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-03-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/how-we-built-new-tool-without-ever-meeting-person",
+  "description": "Meet Threadit, a tool that helps you make short video recordings to share your work and connect with your team.",
+  "author": {
+    "@type": "Person",
+    "name": "Keller Smith"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "afdd2778a8cb2243316d85f29b25666da8b7910b791fc3c5a791c1b2486c04c5",
+  "word_count": 646,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/how-we-built-new-tool-without-ever-meeting-person",
+  "last_checked_at": "2026-11-16T11:11:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We use Threadit to show each other our progress, ask questions or request feedback without needing to coordinate schedules."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:37+00:00",
+  "content_updated_at": "2026-11-16T11:11:37+00:00",
+  "path": "articles/google/2021/fcc69bf70d017d7e6857",
+  "classification_input_hash": "a4e501cc518827eac0b815f76f61b4411da79e26233708766e47dbaa7d29b4fe"
+}

@@ -1,0 +1,5 @@
+# Updated version of Google Apps Directory Sync tool available
+
+Source: https://workspaceupdates.googleblog.com/2011/05/updated-version-of-google-apps_19.html
+
+A new version of the Google Apps Directory Sync tool is now available for download. This includes some improvements to OAuth authentication. <br /><br /><b>Editions included:</b> <br />Google Apps for Business, Government and Education <br /><br /><b>How to access what's new:</b> <br /><a href="http://www.google.com/support/a/bin/answer.py?answer=106368">Download page</a> <br /><br /><b>For more information:</b> <br /><a href="http://www.postini.com/webdocs/gads/rel_notes/">Release notes</a><br /><br /><a href="http://whatsnew.googleapps.com"><b>whatsnew.googleapps.com</b></a> <br /><a href="http://feedburner.google.com/fb/a/mailverify?uri=GoogleAppsUpdates&amp;loc=en_US"><b>Get these product update alerts by email</b></a> <br /><a href="http://fusion.google.com/add?source=atgs&feedurl=http%3A//feeds.feedburner.com/GoogleAppsUpdates"><b>Subscribe to the RSS feed of these updates</b></a>

@@ -1,0 +1,54 @@
+{
+  "id": "1a0458c49c17a1630b07",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/01/g-suite-price-change.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "New pricing for G Suite Basic and Business Editions",
+  "published_at": "2019-01-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7615685863203029107",
+  "aliases": [],
+  "feed_published_at": "2019-01-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/01/g-suite-price-change.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "http://services.google.com/fh/files/blogs/g_suite_timeline.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/blogs/g_suite_timeline.pdf",
+      "label": ""
+    },
+    {
+      "url": "http://services.google.com/fh/files/blogs/g_suite_timeline.pdf",
+      "label": "Click to view image details"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2019-01-16",
+  "content_hash": "bf73c417d60146c922289573c4c7bb7f1aebbcdb5f7cbb7e8bf9ee7046bec058",
+  "word_count": 511,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/01/g-suite-price-change.html",
+  "last_checked_at": "2026-11-16T11:12:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:25+00:00",
+  "content_updated_at": "2026-11-16T11:12:25+00:00",
+  "path": "articles/google/2019/1a0458c49c17a1630b07",
+  "classification_input_hash": "231f3d80e5fd7e01de7add99bfacbc536714a1bf22a25852b6987f6b5624619a"
+}

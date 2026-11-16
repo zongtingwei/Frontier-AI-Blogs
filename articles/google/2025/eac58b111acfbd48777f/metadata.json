@@ -1,0 +1,47 @@
+{
+  "id": "eac58b111acfbd48777f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/new-to-gmail-share-emails-in-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "New to Gmail: share emails in Google Chat",
+  "published_at": "2025-12-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4141329908845047141",
+  "aliases": [],
+  "feed_published_at": "2025-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/new-to-gmail-share-emails-in-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-02",
+  "content_hash": "d6b6f62b4e58e420dbd244960e8e96d63f8b110f760ac815e0d49650c8e2c3d3",
+  "word_count": 417,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/new-to-gmail-share-emails-in-google-chat.html",
+  "last_checked_at": "2026-11-16T11:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Starting from a Gmail thread, you can initiate a chat with the existing email recipients, a subset, or a new group."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:22+00:00",
+  "content_updated_at": "2026-11-16T11:09:22+00:00",
+  "path": "articles/google/2025/eac58b111acfbd48777f",
+  "classification_input_hash": "3f2560183cdc31f95d2740823f7b25d237c441001f4cb282188eb75c6002cf47"
+}

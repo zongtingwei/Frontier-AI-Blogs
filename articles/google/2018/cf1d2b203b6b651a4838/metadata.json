@@ -1,0 +1,54 @@
+{
+  "id": "cf1d2b203b6b651a4838",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/predicting-eye-disease-with-moorfields-eye-hospital",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:28+00:00",
+  "title": "Predicting eye disease with Moorfields Eye Hospital",
+  "published_at": "2018-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/predicting-eye-disease-with-moorfields-eye-hospital",
+  "description": "In August, we announced the first stage of our joint research partnership with Moorfields Eye Hospital, which showed how AI could match world-leading doctors at recommending the correct course of tre…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c31dc1471534f9437f6c27930d01cb65cdf8dc689d9b1acec810fcb858ed7ea1",
+  "word_count": 533,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/predicting-eye-disease-with-moorfields-eye-hospital",
+  "last_checked_at": "2026-11-16T11:09:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Now we’re excited to start working on the next research challenge – whether we can help clinicians predict eye diseases before symptoms set in."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:30+00:00",
+  "content_updated_at": "2026-11-16T11:09:30+00:00",
+  "path": "articles/google/2018/cf1d2b203b6b651a4838",
+  "classification_input_hash": "622b0738e0fe477142c408423ba8fe1b762c132b0c3d278421b54443b0a471ef"
+}

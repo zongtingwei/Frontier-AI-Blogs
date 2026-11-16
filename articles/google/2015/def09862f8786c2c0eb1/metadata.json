@@ -1,0 +1,47 @@
+{
+  "id": "def09862f8786c2c0eb1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/09/programmatically-transfer-ownership-of.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Programmatically transfer ownership of Drive content and Google+ pages",
+  "published_at": "2015-09-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1831517240021256081",
+  "aliases": [],
+  "feed_published_at": "2015-09-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/09/programmatically-transfer-ownership-of.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-09-17",
+  "content_hash": "4ad1e6ddb25391017f40b25e13bc914f84e319e67e129038c4d3dc4116d83d86",
+  "word_count": 136,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/09/programmatically-transfer-ownership-of.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "programmatically transfer ownership of Google Drive content and Google+ pages—in bulk—from one employee to another"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/def09862f8786c2c0eb1",
+  "classification_input_hash": "2d31db1711225c2f8dbcf5007856cffbfb2e1821dc143de94593cdd0ccc306fb"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "303bbaef93552d730b1b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-vibe-coded-quiz",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "title": "Take our I/O 2026 quiz, vibe coded in Google AI Studio.",
+  "published_at": "2026-05-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-vibe-coded-quiz",
+  "description": "We used Google AI Studio to vibe code a quiz about our top I/O 2026 announcements.",
+  "author": {
+    "@type": "Person",
+    "name": "Zahra Thompson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "de91bb1d7aa485a3453a1a22af82083db16828489710a58515c8bbca0dba3970",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-vibe-coded-quiz",
+  "last_checked_at": "2026-11-16T11:05:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "I uploaded sources including announcements and design inspiration. Gemini delivered a helpful, creative, highly specific prompt I took to Google AI Studio."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:08+00:00",
+  "content_updated_at": "2026-11-16T11:05:08+00:00",
+  "path": "articles/google/2026/303bbaef93552d730b1b",
+  "classification_input_hash": "4f6853629a990df3fa510ade6f0c17aa9c4dc92b8671fa2e4a3632aecce08434"
+}

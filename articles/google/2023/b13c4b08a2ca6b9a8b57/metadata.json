@@ -1,0 +1,54 @@
+{
+  "id": "b13c4b08a2ca6b9a8b57",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/youtube-enhancing-the-user-experience",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:42+00:00",
+  "title": "YouTube: Enhancing the user experience",
+  "published_at": "2023-06-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/youtube-enhancing-the-user-experience",
+  "description": "It’s all about using our technology and research to help enrich people’s lives. Like YouTube — and its mission to give everyone a voice and show them the world.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "362edbe1d1f224bb11175f6fdd5c1efcb16c7801251d5d75043dc4e156024147",
+  "word_count": 635,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/youtube-enhancing-the-user-experience",
+  "last_checked_at": "2026-11-16T11:04:49+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Flamingo analyzes the initial video frames, and explains what’s being shown on screen (e.g. “a dog balancing a stack of crackers on its head”)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:49+00:00",
+  "content_updated_at": "2026-11-16T11:04:49+00:00",
+  "path": "articles/google/2023/b13c4b08a2ca6b9a8b57",
+  "classification_input_hash": "b6adb7a3251517600693e47ec9faff7e391b10c0896324e8bdeb313dccc65f2b"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "fbf76d71df32ebf69167",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/voice-typing-and-automatic-captions-in-additional-browsers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Expanding voice typing and automatic captions to additional browsers",
+  "published_at": "2024-05-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7452478635378483071",
+  "aliases": [],
+  "feed_published_at": "2024-05-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/voice-typing-and-automatic-captions-in-additional-browsers.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-23",
+  "content_hash": "4e0d2e39ae34401563f69c3d29234d29d94280a875a3e123574d8e23056b3d54",
+  "word_count": 274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/voice-typing-and-automatic-captions-in-additional-browsers.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Starting today, we’re expanding support for voice typing and captions features to additional browsers, such as Edge and Safari."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/fbf76d71df32ebf69167",
+  "classification_input_hash": "d86107eed36f564bb45a51d27d9fccabe8a0d6bc60985e04dd9aa2827da621fa"
+}

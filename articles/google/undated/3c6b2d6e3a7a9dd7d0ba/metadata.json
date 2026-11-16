@@ -1,0 +1,51 @@
+{
+  "id": "3c6b2d6e3a7a9dd7d0ba",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Towards Multi-Method Evaluation of AI in Health: Integrating Benchmarks, Autoraters, and Expert Evaluation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2611.05127",
+  "canonical_url": "https://arxiv.org/pdf/2611.05127",
+  "final_url": "https://arxiv.org/pdf/2611.05127",
+  "aliases": [
+    "https://arxiv.org/pdf/2611.05127"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/3c6b2d6e3a7a9dd7d0ba",
+  "content_hash": "de5bb9d7ebea79a2b7350c0f11079ada4e1c67a06a6599763d38157c595ecc1b",
+  "file_hash": "a97e7930d65dc33a2cdf235b2402bbf8a6ef25cf6a53bd4bc46922528a768f83",
+  "file_path": "files/a97e7930d65dc33a2cdf235b2402bbf8a6ef25cf6a53bd4bc46922528a768f83.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a97e7930d65dc33a2cdf235b2402bbf8a6ef25cf6a53bd4bc46922528a768f83",
+      "content_hash": "de5bb9d7ebea79a2b7350c0f11079ada4e1c67a06a6599763d38157c595ecc1b",
+      "path": "files/a97e7930d65dc33a2cdf235b2402bbf8a6ef25cf6a53bd4bc46922528a768f83.pdf",
+      "archived_at": "2026-11-16T15:35:43+00:00"
+    }
+  ],
+  "word_count": 5854,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:43+00:00",
+  "last_checked_at": "2026-11-16T15:35:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale"
+  ],
+  "content_updated_at": "2026-11-16T15:35:43+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:43+00:00"
+}

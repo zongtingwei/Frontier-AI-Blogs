@@ -1,0 +1,43 @@
+{
+  "id": "a06f152d9b2eae965bab",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-lunar-new-year",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:38+00:00",
+  "title": "搞定春節大小事的 9 個 Gemini 實用方法",
+  "published_at": "2026-02-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-13",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-lunar-new-year",
+  "description": "過年不想再為紅包金額或親戚問候煩惱？這 9 個 Google Gemini 隱藏用法讓你開外掛！無論是客製化拜年圖、秒懂 Z 世代梗，還是規劃年後瘦身，交給 AI 助手讓你「馬」上搞定，從容迎接新年！",
+  "author": {
+    "@type": "Person",
+    "name": "Google Gemini 團隊"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "3a596f56d8d1564acc111f15b1c032cb652c9a4c8d04f9d561d115730c79b6f3",
+  "word_count": 1371,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-lunar-new-year",
+  "last_checked_at": "2026-11-16T11:18:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:48+00:00",
+  "content_updated_at": "2026-11-16T11:18:48+00:00",
+  "path": "articles/google/2026/a06f152d9b2eae965bab",
+  "classification_input_hash": "1ab6380275cecafdb6e2b318c939bf090a4259510c543a698d78fb07f55b6407"
+}

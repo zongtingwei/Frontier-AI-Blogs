@@ -1,0 +1,47 @@
+{
+  "id": "c1b7bf5081a58d754d17",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/01/easily-share-google-drive-files-to-google-calendar-meeting-attendees.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Easily share Google Drive files to Google Calendar meeting attendees",
+  "published_at": "2024-01-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5502642249286210508",
+  "aliases": [],
+  "feed_published_at": "2024-01-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/01/easily-share-google-drive-files-to-google-calendar-meeting-attendees.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-01-11",
+  "content_hash": "96716073bf47649bbe12fa648677c2210cc3241168f33670789e7d81e32bc689",
+  "word_count": 316,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/01/easily-share-google-drive-files-to-google-calendar-meeting-attendees.html",
+  "last_checked_at": "2026-11-16T11:10:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the option to share any file with all meeting participants on a Google Calendar invite via the sharing dialog within a file"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:22+00:00",
+  "content_updated_at": "2026-11-16T11:10:22+00:00",
+  "path": "articles/google/2024/c1b7bf5081a58d754d17",
+  "classification_input_hash": "a71d3f7749ea34730b797e2522ad30edeae14b3abbaa318d2d1c785ab00dfb2e"
+}

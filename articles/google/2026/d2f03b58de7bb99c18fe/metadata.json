@@ -1,0 +1,47 @@
+{
+  "id": "d2f03b58de7bb99c18fe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/a-centralized-hub-for-meeting-resources-on-the-new-Google-Meet-homepage.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "A centralized hub for meeting resources on the new Google Meet homepage",
+  "published_at": "2026-07-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8411189408202255544",
+  "aliases": [],
+  "feed_published_at": "2026-07-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:03:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/a-centralized-hub-for-meeting-resources-on-the-new-Google-Meet-homepage.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-21",
+  "content_hash": "1c4feee10c40d7737ef60c764e03bdff3a3bcea6616e596ba5ae4345471c23ea",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/a-centralized-hub-for-meeting-resources-on-the-new-Google-Meet-homepage.html",
+  "last_checked_at": "2026-11-16T11:03:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Find meeting notes, recordings, and transcripts from past meetings without digging through your inbox or Drive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:00+00:00",
+  "content_updated_at": "2026-11-16T11:03:00+00:00",
+  "path": "articles/google/2026/d2f03b58de7bb99c18fe",
+  "classification_input_hash": "05a92b4eff571860cb6b9a191b81fe475523b5a135eef9e94e203d37b914c486"
+}

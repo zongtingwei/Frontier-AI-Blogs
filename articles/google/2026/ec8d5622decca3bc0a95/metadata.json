@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Take actions on your notebooks from Gemini Notebook directly in the Gemini app",
   "published_at": "2026-10-23",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:56+00:00",
   "content_updated_at": "2026-11-16T08:38:56+00:00",
   "path": "articles/google/2026/ec8d5622decca3bc0a95",
-  "classification_input_hash": "9c4eddcafad47deb4f518fcea3fda1f26bfd0acca4eb43fb90016545d9bb4521"
+  "classification_input_hash": "9c4eddcafad47deb4f518fcea3fda1f26bfd0acca4eb43fb90016545d9bb4521",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2346942041380139541",
+  "source_language": "en"
 }

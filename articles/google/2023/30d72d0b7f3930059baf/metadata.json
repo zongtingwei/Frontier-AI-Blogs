@@ -1,0 +1,49 @@
+{
+  "id": "30d72d0b7f3930059baf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-colab-ai-coding-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-05-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:34+00:00",
+  "title": "AI-powered coding, free of charge with Colab",
+  "published_at": "2023-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-05-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-colab-ai-coding-features",
+  "description": "Colab will soon add AI coding features like code completions, natural language to code generation and even a code-assisting chatbot.",
+  "author": {
+    "@type": "Person",
+    "name": "Chris Perry"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7d86d6968e7e1436366ee306d66fef303b3cdda7adb926587a69589186754290",
+  "word_count": 465,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-colab-ai-coding-features",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Codey was fine-tuned on a large dataset of high quality, permissively licensed code from external sources to improve performance on coding tasks.",
+    "productivity": "Natural language to code generation helps you generate larger blocks of code, writing whole functions from comments or prompts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/30d72d0b7f3930059baf",
+  "classification_input_hash": "c4e2caf7844bd175d95d7126c35e2b60faaa70edeb55d9a688f25d2ee8c4294c"
+}

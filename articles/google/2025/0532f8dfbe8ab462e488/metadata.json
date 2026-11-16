@@ -1,0 +1,47 @@
+{
+  "id": "0532f8dfbe8ab462e488",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/context-aware-access-notebooklm-.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Admins can now deploy Context-Aware Access for NotebookLM and NotebookLM Plus",
+  "published_at": "2025-03-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4008733569904152011",
+  "aliases": [],
+  "feed_published_at": "2025-03-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/context-aware-access-notebooklm-.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-17",
+  "content_hash": "5c57d6c3dc68dc45daf841ec83670b6abe890578311b8e259a729910c0564e8a",
+  "word_count": 211,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/context-aware-access-notebooklm-.html",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This can help provide granular access controls without the need for a VPN, and give users access to Google Workspace resources based on organizational policies."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/0532f8dfbe8ab462e488",
+  "classification_input_hash": "6f67a108758c20ade970fc391faf1e5772c548a2bb425708a4458223b3298e29"
+}

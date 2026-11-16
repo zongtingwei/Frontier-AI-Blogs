@@ -1,0 +1,47 @@
+{
+  "id": "f3aad3a0cc7f061ad52f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-were-using-predictive-analytics-during-final-four",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-03-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:51+00:00",
+  "title": "Tip off: how we’re using predictive analytics during the Final Four",
+  "published_at": "2018-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-03-31",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-were-using-predictive-analytics-during-final-four",
+  "description": "We're applying our own data analytics and machine learning technologies to NCAA historical data in order to make real-time predictions during the Final Four in San Antonio.",
+  "author": {
+    "@type": "Person",
+    "name": "Courtney Blacker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6509bb4d5b25ab53c71b48ed689b092da14bced8a7f22acd9c5138e4d90f2150",
+  "word_count": 771,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-were-using-predictive-analytics-during-final-four",
+  "last_checked_at": "2026-11-16T11:21:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "built a data processing workflow using Google Cloud Platform technologies like BigQuery and Cloud Datalab"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:01+00:00",
+  "content_updated_at": "2026-11-16T11:21:01+00:00",
+  "path": "articles/google/2018/f3aad3a0cc7f061ad52f",
+  "classification_input_hash": "b331f30de1c4faaadd36e345471ad6e33df3bc0e1f3964fd23899f46befd076e"
+}

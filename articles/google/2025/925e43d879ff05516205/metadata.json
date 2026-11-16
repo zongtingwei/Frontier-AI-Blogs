@@ -1,0 +1,47 @@
+{
+  "id": "925e43d879ff05516205",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/early-preview-rooms-refreshed-ui-google-meet-hardware-touch-controllers_0734236953.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Coming soon: A refreshed user interface for Google Meet hardware touch controllers, test it now in preview",
+  "published_at": "2025-08-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1017884595909670252",
+  "aliases": [],
+  "feed_published_at": "2025-08-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/early-preview-rooms-refreshed-ui-google-meet-hardware-touch-controllers_0734236953.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-18",
+  "content_hash": "cfc8cbf0a8ff0916bc44a007289fd89d9ed83c6e7c5d50528d71e5b7c69ffc5b",
+  "word_count": 644,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/early-preview-rooms-refreshed-ui-google-meet-hardware-touch-controllers_0734236953.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If you need to access more advanced features, like camera controls or the meeting layout, you can find them under the “More actions” menu."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/925e43d879ff05516205",
+  "classification_input_hash": "99067d388ded3c6446ecf6feeaa7b4d2d12f538352ed23135239ca98a511e6c1"
+}

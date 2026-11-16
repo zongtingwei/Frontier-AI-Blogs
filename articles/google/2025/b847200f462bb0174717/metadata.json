@@ -1,0 +1,47 @@
+{
+  "id": "b847200f462bb0174717",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/find-and-use-google-chat-apps-new-menu.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Quickly find and use Google Chat apps and Workspace actions with the redesigned integrations menu",
+  "published_at": "2025-10-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8521208163764112370",
+  "aliases": [],
+  "feed_published_at": "2025-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/find-and-use-google-chat-apps-new-menu.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-01",
+  "content_hash": "f4571863cf2fe252d2e8bb62ba06d1fe459a0ec602a55c3be7e99db7e75237b4",
+  "word_count": 195,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/find-and-use-google-chat-apps-new-menu.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "press the “+” button and see options to create a calendar invite, upload a Drive file, send a Meet link, or more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/b847200f462bb0174717",
+  "classification_input_hash": "0e6855074ecfd7ae433e1698ece2bd2ecaac126372936847396cd3e020c883e1"
+}

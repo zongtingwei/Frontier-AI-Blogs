@@ -1,0 +1,43 @@
+{
+  "id": "68a3f7f535bf0dcb211f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/april-ai-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:15+00:00",
+  "title": "Google DeepMind: Bringing together two world-class AI teams",
+  "published_at": "2023-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/april-ai-update",
+  "description": "We announced some changes that will accelerate our progress in AI and help us develop more capable AI systems more safely and responsibly.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8cfac28ff0822d4d33224f7b57c82cb9645d18f9e83829ecba5f62c2115134fc",
+  "word_count": 464,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/april-ai-update",
+  "last_checked_at": "2026-11-16T11:08:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:22+00:00",
+  "content_updated_at": "2026-11-16T11:08:22+00:00",
+  "path": "articles/google/2023/68a3f7f535bf0dcb211f",
+  "classification_input_hash": "aead3b5a6e57400795a6c98c08124e948d535f5f19151a51cbd45c153eab1f38"
+}

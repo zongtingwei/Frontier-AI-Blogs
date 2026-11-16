@@ -1,0 +1,51 @@
+{
+  "id": "397182af0dcfbeb68c10",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/agi-safety-paper",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:05+00:00",
+  "title": "Read Google DeepMind’s new paper on responsible artificial general intelligence (AGI).",
+  "published_at": "2025-04-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/agi-safety-paper",
+  "description": "Artificial general intelligence (AGI), AI that’s at least as capable as humans at most cognitive tasks, could be here within the coming years. It has the power to transf…",
+  "author": null,
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/evaluating-potential-cybersecurity-threats-of-advanced-ai/An_Approach_to_Technical_AGI_Safety_Apr_2025.pdf",
+      "label": "An Approach to Technical AGI Safety and Security"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e6967257592aae9d19a05ee2f68ae68d280b41eff3103453fa2723450c3665a3",
+  "word_count": 169,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/agi-safety-paper",
+  "last_checked_at": "2026-11-16T11:19:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Today, we're sharing our views on AGI safety and security as we navigate the path toward this transformational technology."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:16+00:00",
+  "content_updated_at": "2026-11-16T11:19:16+00:00",
+  "path": "articles/google/2025/397182af0dcfbeb68c10",
+  "classification_input_hash": "05663eeddffb084f532f5695ae2443676a38463a0ffd87ebd040a549a4a51045"
+}

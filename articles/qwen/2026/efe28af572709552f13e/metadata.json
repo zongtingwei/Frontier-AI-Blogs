@@ -8,7 +8,8 @@
   "title": "Qwen-Scope: Decoding Intelligence, Unleashing Potential",
   "published_at": "2026-04-30",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-04-30",
   "date_source": "official_feed",
@@ -42,5 +43,8 @@
   "first_archived_at": "2026-11-16T08:39:04+00:00",
   "content_updated_at": "2026-11-16T08:39:04+00:00",
   "path": "articles/qwen/2026/efe28af572709552f13e",
-  "classification_input_hash": "dd04246de608efc4c44aeedf72a74359fd47748ed4d1c590c2b8181b4eec3bf9"
+  "classification_input_hash": "dd04246de608efc4c44aeedf72a74359fd47748ed4d1c590c2b8181b4eec3bf9",
+  "aliases": [],
+  "source_identity": "qwen:qwen-scope",
+  "source_language": "en-US"
 }

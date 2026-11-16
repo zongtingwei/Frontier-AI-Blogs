@@ -1,0 +1,47 @@
+{
+  "id": "a005533c4349b6412c84",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/04/google-chat-notifications-from-chat-gmail-ios-focus-mode.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Specify which Google Chat notifications from Chat and Gmail to receive when your iOS device is in Focus mode",
+  "published_at": "2022-04-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3092047066630536220",
+  "aliases": [],
+  "feed_published_at": "2022-04-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/04/google-chat-notifications-from-chat-gmail-ios-focus-mode.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-04-15",
+  "content_hash": "e47c148ff6c30cf7f13c79565e5c90fd2844b0262bcf1c87a2929083536846c7",
+  "word_count": 133,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/04/google-chat-notifications-from-chat-gmail-ios-focus-mode.html",
+  "last_checked_at": "2026-11-16T11:11:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "specify which Google Chat and Gmail contacts you still want notifications from when your iOS device is in Focus mode"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:05+00:00",
+  "content_updated_at": "2026-11-16T11:11:05+00:00",
+  "path": "articles/google/2022/a005533c4349b6412c84",
+  "classification_input_hash": "a15f8c5c03c6b7d230b7b0c7b8c9b0a9a5224080b3314e8a197f520d06b8cde9"
+}

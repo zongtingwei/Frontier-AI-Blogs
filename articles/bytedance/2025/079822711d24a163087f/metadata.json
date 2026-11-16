@@ -1,0 +1,51 @@
+{
+  "id": "079822711d24a163087f",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "VeOmni: Scaling Any Modality Model Training with Model-Centric Distributed Recipe Zoo",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2508.02317",
+  "canonical_url": "https://arxiv.org/pdf/2508.02317",
+  "final_url": "https://arxiv.org/pdf/2508.02317",
+  "aliases": [
+    "https://arxiv.org/pdf/2508.02317"
+  ],
+  "published_at": "2025-08-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/079822711d24a163087f",
+  "content_hash": "a36158ce3e634f367f2ab96586ec5497d1a867920d8d612c56436b20d7bd0028",
+  "file_hash": "0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6",
+  "file_path": "files/0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6",
+      "content_hash": "a36158ce3e634f367f2ab96586ec5497d1a867920d8d612c56436b20d7bd0028",
+      "path": "files/0ec84abdbbc84a4510f42e38eef94c67f894ea2e1f2c09e676a151c8390472d6.pdf",
+      "archived_at": "2026-11-16T15:36:59+00:00"
+    }
+  ],
+  "word_count": 10272,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:59+00:00",
+  "last_checked_at": "2026-11-16T15:36:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training"
+  ],
+  "content_updated_at": "2026-11-16T15:36:59+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:59+00:00"
+}

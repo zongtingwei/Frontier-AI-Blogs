@@ -1,0 +1,60 @@
+{
+  "id": "97f23da4fdfb2c5ffdb9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-podcast-episode-7-towards-the-future",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:45+00:00",
+  "title": "The Podcast: Episode 7: Towards the future",
+  "published_at": "2019-09-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/the-podcast-episode-7-towards-the-future",
+  "description": "AI researchers around the world are trying to create a general purpose learning system that can learn to solve a broad range of problems without being taught how.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "http://incompleteideas.net/book/bookdraft2017nov5.pdf",
+    "https://arxiv.org/abs/0712.3329",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/0712.3329",
+      "label": "Shane Legg and Marcus Hutter: Paper on defining machine intelligence"
+    },
+    {
+      "url": "http://incompleteideas.net/book/bookdraft2017nov5.pdf",
+      "label": "Richard S. Sutton and Andrew G. Barto: Reinforcement Learning: An Introduction"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "624f485b92771dff5f8d84999cd79cd06dfd1fa8c2ef43b84d3007d633fe35b7",
+  "word_count": 200,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-podcast-episode-7-towards-the-future",
+  "last_checked_at": "2026-11-16T11:04:52+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:52+00:00",
+  "content_updated_at": "2026-11-16T11:04:52+00:00",
+  "path": "articles/google/2019/97f23da4fdfb2c5ffdb9",
+  "classification_input_hash": "c3050eadaeebeb85011b219cc3453d31bc18b18e46d91669a70c8a48372e300b"
+}

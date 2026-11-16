@@ -1,0 +1,49 @@
+{
+  "id": "e7804e853781af2651db",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:25+00:00",
+  "title": "Lyria 3 Pro: Create longer tracks in more Google products",
+  "published_at": "2026-03-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro",
+  "description": "We are bringing Lyria 3 to the tools where professionals work and create every day.",
+  "author": {
+    "@type": "Person",
+    "name": "Myriam Hamed Torres"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8368d6938362e42ec7fbe7452a0880c20ce7e38a36d0d1154079b8b0c6b95a94",
+  "word_count": 660,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/lyria-3-pro",
+  "last_checked_at": "2026-11-16T11:05:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Lyria 3 Pro better understands musical composition, so you can now prompt for specific elements like intros, verses, choruses and bridges.",
+    "productivity": "With Lyria 3 and Lyria 3 Pro in Vids, you can add custom music that matches your style for everything from creative projects to marketing videos."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:32+00:00",
+  "content_updated_at": "2026-11-16T11:05:32+00:00",
+  "path": "articles/google/2026/e7804e853781af2651db",
+  "classification_input_hash": "a00c5cfb0cf716ddd21986ef5bcf0aaf89e34f039dfa3105856b4aebe9a3dae8"
+}

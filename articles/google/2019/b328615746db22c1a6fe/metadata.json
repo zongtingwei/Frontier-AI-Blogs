@@ -1,0 +1,43 @@
+{
+  "id": "b328615746db22c1a6fe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/tracking-our-progress-on-flood-forecasting",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:27+00:00",
+  "title": "Tracking our progress on flood forecasting",
+  "published_at": "2019-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/tracking-our-progress-on-flood-forecasting",
+  "description": "Since our Flood Forecasting pilot began last year, we’ve expanded our coverage, maintained high accuracy, and optimized our alerts.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9e023293d562d53d44b2ea1095ab80748aa2be842972ad2ebdedcbe2c7cd9aa5",
+  "word_count": 801,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/tracking-our-progress-on-flood-forecasting",
+  "last_checked_at": "2026-11-16T11:07:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:34+00:00",
+  "content_updated_at": "2026-11-16T11:07:34+00:00",
+  "path": "articles/google/2019/b328615746db22c1a6fe",
+  "classification_input_hash": "b7cd1ec7f445d0df0b67be0a700ede6b0cef8c45c21996ec5df54d0fb04ebcdb"
+}

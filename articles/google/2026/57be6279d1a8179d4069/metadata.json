@@ -1,0 +1,43 @@
+{
+  "id": "57be6279d1a8179d4069",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:07+00:00",
+  "title": "How we’re protecting energy affordability in Oklahoma",
+  "published_at": "2026-04-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement",
+  "description": "A new agreement between Google and OG&E to protect energy affordability in Oklahoma.",
+  "author": {
+    "@type": "Person",
+    "name": "Will Conkling"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "24b1efdd6581559e19d8109d258097d0779a8b930f3880318c2f18cf813c294a",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/oklahoma-energy-affordability-agreement",
+  "last_checked_at": "2026-11-16T11:18:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:18+00:00",
+  "content_updated_at": "2026-11-16T11:18:18+00:00",
+  "path": "articles/google/2026/57be6279d1a8179d4069",
+  "classification_input_hash": "245bc9de75b3b62681ce9a1df45e56c85ca57c5d3f39a53c8ae9c5391d4ce1ef"
+}

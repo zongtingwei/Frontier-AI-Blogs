@@ -1,0 +1,51 @@
+{
+  "id": "59d2e8ab0c56735324db",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+  "description": null,
+  "url": "https://robotics-transformer2.github.io/assets/rt2.pdf",
+  "canonical_url": "https://robotics-transformer2.github.io/assets/rt2.pdf",
+  "final_url": "https://robotics-transformer2.github.io/assets/rt2.pdf",
+  "aliases": [
+    "https://robotics-transformer2.github.io/assets/rt2.pdf"
+  ],
+  "published_at": "2023-07-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/59d2e8ab0c56735324db",
+  "content_hash": "573342eacc08e8dbb8405f693ed6a656c047c395cade5bb90f61a546408a4b0b",
+  "file_hash": "616292b0e0f06c0a6d2f41a12249457e6eeec81837553cf176cb5b56c02dc404",
+  "file_path": "files/616292b0e0f06c0a6d2f41a12249457e6eeec81837553cf176cb5b56c02dc404.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "616292b0e0f06c0a6d2f41a12249457e6eeec81837553cf176cb5b56c02dc404",
+      "content_hash": "573342eacc08e8dbb8405f693ed6a656c047c395cade5bb90f61a546408a4b0b",
+      "path": "files/616292b0e0f06c0a6d2f41a12249457e6eeec81837553cf176cb5b56c02dc404.pdf",
+      "archived_at": "2026-11-16T15:30:18+00:00"
+    }
+  ],
+  "word_count": 12912,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:18+00:00",
+  "last_checked_at": "2026-11-16T15:30:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/rt-2-new-model-translates-vision-and-language-into-action"
+  ],
+  "content_updated_at": "2026-11-16T15:30:18+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:18+00:00"
+}

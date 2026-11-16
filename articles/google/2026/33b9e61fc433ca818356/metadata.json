@@ -1,0 +1,49 @@
+{
+  "id": "33b9e61fc433ca818356",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:29+00:00",
+  "title": "Google Cloud 推出 Gemini 代理",
+  "published_at": "2026-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-08",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini",
+  "description": "Google Cloud 推出單一且通用的 Gemini 代理，具備深度情境脈絡可透過單一提示框，自主處理各項工作；具備多代理調度能力與靈活的底層模型選擇，並提供全方位的企業級安全、身分與政策治理機制。內建於 Workspace 且整合至企業現有系統，作為個人代理或團隊成員協作。",
+  "author": {
+    "@type": "Person",
+    "name": "Thomas Kurian"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "5f2b35957a785df15773a3bc7e41119b2fa7e87685b43fa541187ca2e44a6c8e",
+  "word_count": 3004,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/google-cloud-gemini",
+  "last_checked_at": "2026-11-16T11:17:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 的代理式能力建立在以下核心架構原則之上",
+    "productivity": "Gemini 能以內嵌（Inline）的方式運作：直接於電子郵件對話串（thread）、文件及 Google Chat 聊天室內提供服務"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:39+00:00",
+  "content_updated_at": "2026-11-16T11:17:39+00:00",
+  "path": "articles/google/2026/33b9e61fc433ca818356",
+  "classification_input_hash": "d148b7f9b30d096cff83f06b18a41850e71805d861a027539709c82526525289"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "df78770d13b491dcd7d6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/calendar-api-working-location-read-write-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Programmatically read and write working locations with the Calendar API, now generally available",
+  "published_at": "2023-08-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5498945979834413313",
+  "aliases": [],
+  "feed_published_at": "2023-08-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/calendar-api-working-location-read-write-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/googleapis/google-api-java-client-services"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/googleapis/google-api-java-client-services",
+      "label": "Client Libraries"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2023-08-16",
+  "content_hash": "44ecfee19119b5bf5b3c76a9a8ed65964e0f5308b23e2aa29e41ed12d4e75d82",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/calendar-api-working-location-read-write-generally-available.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using this information, you can better adapt on-site resources and update other third-party surfaces, such as hot desk booking tools."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/df78770d13b491dcd7d6",
+  "classification_input_hash": "5c50221e56d7cf46d22f8ca9552284eb03e8d27959bd401f1045d92904b70768"
+}

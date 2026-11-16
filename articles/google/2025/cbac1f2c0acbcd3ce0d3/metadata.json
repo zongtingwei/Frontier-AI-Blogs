@@ -1,0 +1,47 @@
+{
+  "id": "cbac1f2c0acbcd3ce0d3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/understand-videos-using-gemini-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Understand your videos much faster using Gemini in Google Drive",
+  "published_at": "2025-05-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3360859851692889363",
+  "aliases": [],
+  "feed_published_at": "2025-05-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/understand-videos-using-gemini-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-28",
+  "content_hash": "d5a590067e3829436a9e7329da19adc3c044b6cdad858df178953fb20a4cae24",
+  "word_count": 399,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/understand-videos-using-gemini-google-drive.html",
+  "last_checked_at": "2026-11-16T11:09:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To access this feature, double-click on a video from the Google Drive file list and click on \"Ask Gemini\" (star button) in the top right corner."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:44+00:00",
+  "content_updated_at": "2026-11-16T11:09:44+00:00",
+  "path": "articles/google/2025/cbac1f2c0acbcd3ce0d3",
+  "classification_input_hash": "7b0b2fc7912511a6c66f0d402fe3799cd0e123ca8bfdecc9a6ce340002fe2dec"
+}

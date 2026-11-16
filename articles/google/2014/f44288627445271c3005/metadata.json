@@ -1,0 +1,43 @@
+{
+  "id": "f44288627445271c3005",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/get-with-program-open-source-coding",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-03-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:19+00:00",
+  "title": "Get with the program: open source coding with Google Summer of Code",
+  "published_at": "2014-03-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-03-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/get-with-program-open-source-coding",
+  "description": "We’re celebrating the 10th year of the program in 2014, and we’d love to see more student applicants than ever before.",
+  "author": {
+    "@type": "Person",
+    "name": "Carol Smith"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fbe2297cfb4bf7cfea8dda09177c5588db719a8012960ddf148852b1b7365a8d",
+  "word_count": 377,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/get-with-program-open-source-coding",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2014/f44288627445271c3005",
+  "classification_input_hash": "1b9349de3511de80cb1865c9532ac2ffe21330a50b1a4502508c4177dfbbc278"
+}

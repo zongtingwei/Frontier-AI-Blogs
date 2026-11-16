@@ -1,0 +1,47 @@
+{
+  "id": "3daae9f4f655e473467b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/08/new-bulk-mail-filter-in-gmail-spam.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "New bulk mail filter in Gmail Spam settings",
+  "published_at": "2014-08-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8625021949326011074",
+  "aliases": [],
+  "feed_published_at": "2014-08-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/08/new-bulk-mail-filter-in-gmail-spam.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-08-07",
+  "content_hash": "311b9aab4f001675918d23854e0ef01e92c37347366f4603f934e3784628b248",
+  "word_count": 91,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/08/new-bulk-mail-filter-in-gmail-spam.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can turn on more stringent filtering of bulk mail using a single checkbox"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/3daae9f4f655e473467b",
+  "classification_input_hash": "9c2a41d2b8e198e6a4cd1b01bccd88ca9eae2cde9a8e4c50bbdff44c7fe9d0cd"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "0270150633b50edf3339",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
+  ],
+  "title": "ByteDance Seed and BYD Lithium Battery Partner to Launch AI Lab for Battery R&D",
+  "published_at": "2025-06-18",
+  "source_language": "en",
+  "source_identity": "seed:261",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/字节跳动-seed-与比亚迪锂电池深化合作-将成立-ai-联合实验室加速电池研发"
+  ],
+  "feed_published_at": "2025-06-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d",
+  "description": "ByteDance Seed and BYD Lithium Battery Partner to Launch AI Lab for Battery R&D",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2504.18728",
+    "https://github.com/bytedance/bamboo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/bytedance/bamboo",
+      "label": "https://github.com/bytedance/bamboo"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.18728",
+      "label": "https://arxiv.org/abs/2504.18728"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-06-18",
+  "content_hash": "86dd9833b93a55ec6d4e08a0173f4a930c8195ff77dccc1da6a68d48ff603868",
+  "word_count": 1606,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/bytedance-seed-and-byd-lithium-battery-partner-to-launch-ai-lab-for-battery-r-d",
+  "last_checked_at": "2026-11-16T11:19:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:37+00:00",
+  "content_updated_at": "2026-11-16T11:19:37+00:00",
+  "path": "articles/bytedance/2025/0270150633b50edf3339",
+  "classification_input_hash": "f517dfa705b849bfeed532ad2bad06642a224523a71aba6ba651f9e8ca01fb12"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "d75a0405796910c08972",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/reporting-rules-are-now-activity-rules.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Reporting rules are now activity rules",
+  "published_at": "2025-09-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-314925584223752904",
+  "aliases": [],
+  "feed_published_at": "2025-09-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/reporting-rules-are-now-activity-rules.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-24",
+  "content_hash": "94f2d95d048861da576bf45e9475d73372ce95abbec67d3180d88d43b2b52a48",
+  "word_count": 357,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/reporting-rules-are-now-activity-rules.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins gain the ability to configure notification frequencies and access more descriptive alerts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/d75a0405796910c08972",
+  "classification_input_hash": "170d2053d412ec9460318288feac76810b08d49f1008780abd4cc1825e05cc3e"
+}

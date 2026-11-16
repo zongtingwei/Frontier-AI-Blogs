@@ -1,0 +1,51 @@
+{
+  "id": "7a7d38500197da719f85",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Double Blind Evals: Resolving the Dual Confidentiality Dilemma in AI Safety Auditing",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/7a7d38500197da719f85",
+  "content_hash": "780036f62549afbd39468f66b1480fc83d0b15a3ff167058df2e5bc3fbb5895c",
+  "file_hash": "99f600a98a59d3fad6ed21334f524c4eb4350578e3c47c147b6355756fa0f257",
+  "file_path": "files/99f600a98a59d3fad6ed21334f524c4eb4350578e3c47c147b6355756fa0f257.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "99f600a98a59d3fad6ed21334f524c4eb4350578e3c47c147b6355756fa0f257",
+      "content_hash": "780036f62549afbd39468f66b1480fc83d0b15a3ff167058df2e5bc3fbb5895c",
+      "path": "files/99f600a98a59d3fad6ed21334f524c4eb4350578e3c47c147b6355756fa0f257.pdf",
+      "archived_at": "2026-11-16T15:32:31+00:00"
+    }
+  ],
+  "word_count": 5112,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:31+00:00",
+  "last_checked_at": "2026-11-16T15:32:31+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations"
+  ],
+  "content_updated_at": "2026-11-16T15:32:31+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:31+00:00"
+}

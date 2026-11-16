@@ -1,0 +1,60 @@
+{
+  "id": "6b09ac1d30d593e6c5a4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-podcast-episode-5-out-of-the-lab",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:47+00:00",
+  "title": "The Podcast: Episode 5: Out of the lab",
+  "published_at": "2019-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/the-podcast-episode-5-out-of-the-lab",
+  "description": "The ambition of AI research is to create systems that can help to solve problems in the real world.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "http://dx.doi.org/10.1371/journal.pone.0202344",
+    "https://arxiv.org/pdf/1906.05433v1.pdf?source=post_page---------------------------",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1906.05433v1.pdf?source=post_page---------------------------",
+      "label": "Research paper: Tackling Climate Change with Machine Learning"
+    },
+    {
+      "url": "http://dx.doi.org/10.1371/journal.pone.0202344",
+      "label": "Francis Crick Institute: machine learning models that can help predict heart disease"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1e151811ee0f7aefa4c3edccf0e7fdfd74d4c05ee5968a87258b6fddc36403ba",
+  "word_count": 374,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-podcast-episode-5-out-of-the-lab",
+  "last_checked_at": "2026-11-16T11:04:54+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:54+00:00",
+  "content_updated_at": "2026-11-16T11:04:54+00:00",
+  "path": "articles/google/2019/6b09ac1d30d593e6c5a4",
+  "classification_input_hash": "830b9bb0bb3657aa9e5b92503ba844382b465d53312b657e66caec816d203300"
+}

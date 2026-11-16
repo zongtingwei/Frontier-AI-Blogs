@@ -1,0 +1,50 @@
+{
+  "id": "a9ada7d94d592873f2db",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/open-source-and-open-data",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-09-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:07+00:00",
+  "title": "Open source and open data",
+  "published_at": "2019-09-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-09-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/open-source-and-open-data",
+  "description": "At Google, we’ve long believed that open data and open source are good not only for us and our industry, but also benefit the world at large.",
+  "author": {
+    "@type": "Person",
+    "name": "Hal Varian"
+  },
+  "resources": [
+    "https://github.com/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "236a34440c1534daf075f411f4c17d0ecac8261547bcf8afacfd25833effd6f0",
+  "word_count": 727,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/open-source-and-open-data",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/a9ada7d94d592873f2db",
+  "classification_input_hash": "891dd0eb65a7d5a21578726d8597e649da93bfb249f95c7e7df70332cff6cdd6"
+}

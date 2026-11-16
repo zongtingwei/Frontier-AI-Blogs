@@ -1,0 +1,47 @@
+{
+  "id": "c2d73ee736e9945a1686",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/build-and-deploy-single-app-across-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Build and deploy a single app across Chat, Gmail, Calendar, Drive and more with the Workspace add-ons framework",
+  "published_at": "2025-07-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8152611752187872890",
+  "aliases": [],
+  "feed_published_at": "2025-07-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/build-and-deploy-single-app-across-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-31",
+  "content_hash": "db1d35b8e645a88ed0ae5d5e15032d31f6f6ded893af59ae64bd9e8aec365ff7",
+  "word_count": 549,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/build-and-deploy-single-app-across-chat.html",
+  "last_checked_at": "2026-11-16T11:09:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These integrations with Google Chat enable link previews, quick search, and access management all within Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:38+00:00",
+  "content_updated_at": "2026-11-16T11:09:38+00:00",
+  "path": "articles/google/2025/c2d73ee736e9945a1686",
+  "classification_input_hash": "8dba0154d13ca8320ce55c830e36555c8708bdce04b8c3d4995c428edf783f90"
+}

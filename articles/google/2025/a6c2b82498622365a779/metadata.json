@@ -1,0 +1,47 @@
+{
+  "id": "a6c2b82498622365a779",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/create-videos-from-slides-gemini-in-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Create videos from your existing Google Slides presentations using Gemini in Google Vids",
+  "published_at": "2025-09-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3788113107551748053",
+  "aliases": [],
+  "feed_published_at": "2025-09-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/create-videos-from-slides-gemini-in-vids.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-24",
+  "content_hash": "698043fc198b558fdbcf207906c2cd0a31d0b2f4a192916b328e5db3802a6c60",
+  "word_count": 393,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/create-videos-from-slides-gemini-in-vids.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Vids will then create scenes from each slide and insert scripts, voiceovers and background music."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/a6c2b82498622365a779",
+  "classification_input_hash": "29aff9f445c7aabbff8c37cfbbcf8b49a03910136500a81ad6b6065c56cd8e1b"
+}

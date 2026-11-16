@@ -1,0 +1,52 @@
+{
+  "id": "a47a46ac37978ebf15ce",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:00+00:00",
+  "title": "We’re announcing new community investments in Missouri.",
+  "published_at": "2026-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs",
+  "description": "We’re helping build the state’s next-generation workforce and investing in energy programs.",
+  "author": null,
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Press_Release__Google_Deepens_Missouri_Roots.pdf",
+    "https://www.gstatic.com/marketing-cms/44/6b/dbb3456040b486886bb8aff87588/the-capacity-commitment-framework-ccf-jan.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.gstatic.com/marketing-cms/44/6b/dbb3456040b486886bb8aff87588/the-capacity-commitment-framework-ccf-jan.pdf",
+      "label": "Capacity Commitment Framework"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Press_Release__Google_Deepens_Missouri_Roots.pdf",
+      "label": "Read our full announcement."
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "89e6d1d432fb389a3a03ad37b6cbdd74b9f66d126ed124779020d59621150373",
+  "word_count": 168,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/missouri-programs",
+  "last_checked_at": "2026-11-16T11:18:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:10+00:00",
+  "content_updated_at": "2026-11-16T11:18:10+00:00",
+  "path": "articles/google/2026/a47a46ac37978ebf15ce",
+  "classification_input_hash": "9a72b6762d33461a38ee54e14aeb2a455e6969a748405cdd156187c9fe7e0441"
+}

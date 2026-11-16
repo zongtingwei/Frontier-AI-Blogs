@@ -1,0 +1,84 @@
+{
+  "id": "e5d7a3e5bbf3e104796c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/visual-grounding-in-video-for-unsupervised-word-translation",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:40+00:00",
+  "title": "Visual Grounding in Video for Unsupervised Word Translation",
+  "published_at": "2020-03-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/visual-grounding-in-video-for-unsupervised-word-translation",
+  "description": "Our goal is to use visual grounding to improve unsupervised word mapping between languages. The key idea is to establish a common visual representation between two languages by learning embeddings fr…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Gunnar Sigurðsson"
+    },
+    {
+      "@type": "Person",
+      "name": "Jean-Baptiste Alayrac"
+    },
+    {
+      "@type": "Person",
+      "name": "Aida Nematzadeh"
+    },
+    {
+      "@type": "Person",
+      "name": "Lucas Smaira"
+    },
+    {
+      "@type": "Person",
+      "name": "Mateusz Malinowski"
+    },
+    {
+      "@type": "Person",
+      "name": "João Carreira"
+    },
+    {
+      "@type": "Person",
+      "name": "Phil Blunsom"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Zisserman"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d55ff270aafed854f481471be28818cffd7acb58153ac3b5d951c871f163f92f",
+  "word_count": 424,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/visual-grounding-in-video-for-unsupervised-word-translation",
+  "last_checked_at": "2026-11-16T11:04:47+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our model leverages the visual similarity of videos by associating videos with their corresponding narrations in a shared embedding space between languages."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:47+00:00",
+  "content_updated_at": "2026-11-16T11:04:47+00:00",
+  "path": "articles/google/2020/e5d7a3e5bbf3e104796c",
+  "classification_input_hash": "3c136f4eb5208d78674bad16e8691acc336f33d2f69e25202eb2f884358fe7bb"
+}

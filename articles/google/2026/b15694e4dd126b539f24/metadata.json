@@ -1,0 +1,52 @@
+{
+  "id": "b15694e4dd126b539f24",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Efficacy of Scalable Airline-led Contrail Avoidance",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2603.06909",
+  "canonical_url": "https://arxiv.org/pdf/2603.06909",
+  "final_url": "https://arxiv.org/pdf/2603.06909",
+  "aliases": [
+    "https://arxiv.org/pdf/2603.06909"
+  ],
+  "published_at": "2026-03-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/b15694e4dd126b539f24",
+  "content_hash": "66bbd6a1e56f32efaf4204193c7e1c29d4ff8a7246fc2a1fd7bd58c470d0fc81",
+  "file_hash": "507248648d2f25f7e22945a1e2b581f94bf42d15fecf81435680abff3743fb10",
+  "file_path": "files/507248648d2f25f7e22945a1e2b581f94bf42d15fecf81435680abff3743fb10.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "507248648d2f25f7e22945a1e2b581f94bf42d15fecf81435680abff3743fb10",
+      "content_hash": "66bbd6a1e56f32efaf4204193c7e1c29d4ff8a7246fc2a1fd7bd58c470d0fc81",
+      "path": "files/507248648d2f25f7e22945a1e2b581f94bf42d15fecf81435680abff3743fb10.pdf",
+      "archived_at": "2026-11-16T15:36:39+00:00"
+    }
+  ],
+  "word_count": 10039,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:39+00:00",
+  "last_checked_at": "2026-11-16T15:36:39+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-skies",
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-research"
+  ],
+  "content_updated_at": "2026-11-16T15:36:39+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:39+00:00"
+}

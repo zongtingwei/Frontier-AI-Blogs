@@ -1,0 +1,54 @@
+{
+  "id": "5508d9cab430af3f0019",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/updates-to-github-app-for-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Updates to the GitHub app for Google Chat",
+  "published_at": "2025-06-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2572162783109389137",
+  "aliases": [],
+  "feed_published_at": "2025-06-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/updates-to-github-app-for-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-06-25",
+  "content_hash": "9f06684d7817186c3b9c60fac73563af69e0e9628dcd0ffa2c12e1e80d75b7ed",
+  "word_count": 325,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/updates-to-github-app-for-google-chat.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Create scheduled reminders, providing a new way for teams to stay on top of open pull requests."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/5508d9cab430af3f0019",
+  "classification_input_hash": "693a3733bd21e2de03a08b6626c40100dfba8b0c77ef9fd15f6ebd5f8600d238"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "39968e577fb7e2c7172c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/granular-oauth-consent-in-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Granular OAuth consent in Google Apps Editor Add-ons",
+  "published_at": "2025-08-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6796606626290202808",
+  "aliases": [],
+  "feed_published_at": "2025-08-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/granular-oauth-consent-in-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-11",
+  "content_hash": "056ea611c4b719daa78339b473b4fdf78d1953a28f3d9e8615622b574d1e4be8",
+  "word_count": 407,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/granular-oauth-consent-in-google-apps.html",
+  "last_checked_at": "2026-11-16T11:09:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows developers to put in such safeguards as short-circuiting a script execution if not all scopes are granted."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:37+00:00",
+  "content_updated_at": "2026-11-16T11:09:37+00:00",
+  "path": "articles/google/2025/39968e577fb7e2c7172c",
+  "classification_input_hash": "c809d0b92fa5672bcf11807676619029c4120d907b90f318ef9fcfc8e8b9cb9b"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "794c8e2fd8b8f89cddaf",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2609.00111",
+  "canonical_url": "https://arxiv.org/pdf/2609.00111",
+  "final_url": "https://arxiv.org/pdf/2609.00111",
+  "aliases": [
+    "https://arxiv.org/pdf/2609.00111"
+  ],
+  "published_at": "2026-09-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/794c8e2fd8b8f89cddaf",
+  "content_hash": "aed7cca027a566c852e5a0b6750b608995dbb8cd971c9359ddcbd74286f2842b",
+  "file_hash": "b53c66b6797c053dc6238944ec38080acc9efd7ef9712395b85e083573fbc4aa",
+  "file_path": "files/b53c66b6797c053dc6238944ec38080acc9efd7ef9712395b85e083573fbc4aa.pdf",
+  "pages": 40,
+  "extraction_quality": {
+    "pages": 40,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b53c66b6797c053dc6238944ec38080acc9efd7ef9712395b85e083573fbc4aa",
+      "content_hash": "aed7cca027a566c852e5a0b6750b608995dbb8cd971c9359ddcbd74286f2842b",
+      "path": "files/b53c66b6797c053dc6238944ec38080acc9efd7ef9712395b85e083573fbc4aa.pdf",
+      "archived_at": "2026-11-16T15:21:25+00:00"
+    }
+  ],
+  "word_count": 23270,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:25+00:00",
+  "last_checked_at": "2026-11-16T15:21:25+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen-drive-1.0"
+  ],
+  "content_updated_at": "2026-11-16T15:21:25+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:25+00:00"
+}

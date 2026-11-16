@@ -1,0 +1,47 @@
+{
+  "id": "6432d6fbfa745969f58b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ai-trends-business-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:01+00:00",
+  "title": "5 ways AI will shape businesses in 2025",
+  "published_at": "2024-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ai-trends-business-2025",
+  "description": "Learn more about Google Cloud’s AI predictions for businesses in 2025.",
+  "author": {
+    "@type": "Person",
+    "name": "Oliver Parker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7239052f8873d2678338168a9f7090f89667a004edc7deb88e4a7874cdc9aa7b",
+  "word_count": 574,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ai-trends-business-2025",
+  "last_checked_at": "2026-11-16T11:19:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Employee agents will be able to streamline internal processes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:12+00:00",
+  "content_updated_at": "2026-11-16T11:19:12+00:00",
+  "path": "articles/google/2024/6432d6fbfa745969f58b",
+  "classification_input_hash": "8d9154f862cf4d4a3782b70ad05b870fdc99de48ca1f62d0039a60173a5f9832"
+}

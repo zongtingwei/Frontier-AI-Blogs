@@ -1,0 +1,47 @@
+{
+  "id": "ecbec61577d7dc7e48c1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/05/check-when-your-google-meet-meeting.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Check when your Google Meet meeting codes expire to ensure smooth future meeting experiences",
+  "published_at": "2021-05-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2973756121377217692",
+  "aliases": [],
+  "feed_published_at": "2021-05-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/05/check-when-your-google-meet-meeting.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-05-12",
+  "content_hash": "b0677be6b96e9979502c4220f76678093b9890a28d7934b745e62b7ca1badc22",
+  "word_count": 469,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/05/check-when-your-google-meet-meeting.html",
+  "last_checked_at": "2026-11-16T11:11:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We strongly recommend you use the table below to ensure your meeting codes are valid, especially for meetings you plan far in advance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:26+00:00",
+  "content_updated_at": "2026-11-16T11:11:26+00:00",
+  "path": "articles/google/2021/ecbec61577d7dc7e48c1",
+  "classification_input_hash": "37151fd5e85e0712d496c02ac1a1425091136bd4b3dc55e3ce33fccb5bf179b3"
+}

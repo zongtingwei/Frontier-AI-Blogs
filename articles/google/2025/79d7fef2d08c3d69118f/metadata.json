@@ -1,0 +1,47 @@
+{
+  "id": "79d7fef2d08c3d69118f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/notebooklm-and-notebooklm-plus-now-workspace-core-service.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "NotebookLM and NotebookLM Plus now available as a Google Workspace core service with enterprise-grade data protection",
+  "published_at": "2025-02-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-404290496261323637",
+  "aliases": [],
+  "feed_published_at": "2025-02-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/notebooklm-and-notebooklm-plus-now-workspace-core-service.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-05",
+  "content_hash": "06ac3d8b3ca3b7b09b9daa4fa561eeac55b84db6e4b186c3a719680623aac1ab",
+  "word_count": 682,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/notebooklm-and-notebooklm-plus-now-workspace-core-service.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Marketers can use NotebookLM to help summarize customer trends and purchase behaviors, draft communications, create campaign briefs, and more"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/79d7fef2d08c3d69118f",
+  "classification_input_hash": "97fa950048cfd21432ddfa51ed10ace8d4789ff60d8ab3a4c6bf98fc6b84bdf4"
+}

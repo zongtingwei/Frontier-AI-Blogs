@@ -1,0 +1,47 @@
+{
+  "id": "1aae4516456f3ce4b352",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-the-cloud-operating-model-meets-enterprise-cio-needs",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:44+00:00",
+  "title": "Connecting the dots: how the cloud operating model meets enterprise CIO needs",
+  "published_at": "2018-07-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-the-cloud-operating-model-meets-enterprise-cio-needs",
+  "description": "How the cloud operating model meets enterprise CIO needs",
+  "author": {
+    "@type": "Person",
+    "name": "Gregor Hohpe"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6668a2a9915bd6eb0d5883523ad309ced4a6b1a392aa2bef77d335e51357fcc1",
+  "word_count": 1477,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-the-cloud-operating-model-meets-enterprise-cio-needs",
+  "last_checked_at": "2026-11-16T11:20:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Automated deployments and upgrades are a critical  part of keeping your environment secure"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:54+00:00",
+  "content_updated_at": "2026-11-16T11:20:54+00:00",
+  "path": "articles/google/2018/1aae4516456f3ce4b352",
+  "classification_input_hash": "e7dc32eaae89aefaa83ca4e1a7082a94d4cdd3ae8abd3bcca9ceb7e2441e6ccb"
+}

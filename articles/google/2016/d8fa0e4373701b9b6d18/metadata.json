@@ -1,0 +1,47 @@
+{
+  "id": "d8fa0e4373701b9b6d18",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/10/page-numbers-now-in-table-of-contents.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Page numbers now in table of contents in Google Docs",
+  "published_at": "2016-10-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8071209304147441534",
+  "aliases": [],
+  "feed_published_at": "2016-10-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/10/page-numbers-now-in-table-of-contents.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-10-05",
+  "content_hash": "c765eea7f42bf7cfd1303deecce91c222eab5336b941d08973a80709131d7d3c",
+  "word_count": 139,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/10/page-numbers-now-in-table-of-contents.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The table of contents in Google Docs makes it easy to organize and navigate long and complex documents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/d8fa0e4373701b9b6d18",
+  "classification_input_hash": "d7ae8bc8c3ea8c6acafe47ba90e39ff68d5bd1f2d42f4dd58fd5e6d41eae5209"
+}

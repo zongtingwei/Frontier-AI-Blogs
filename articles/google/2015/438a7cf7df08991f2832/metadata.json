@@ -1,0 +1,47 @@
+{
+  "id": "438a7cf7df08991f2832",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/07/changing-how-google-apps-admins-set-new.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Changing how Google Apps admins set new retention rules in Google Apps Vault",
+  "published_at": "2015-07-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5862759780904452371",
+  "aliases": [],
+  "feed_published_at": "2015-07-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/07/changing-how-google-apps-admins-set-new.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-07-06",
+  "content_hash": "422b4b96a34c5b47319cc34c90d5e997e69248dd187a165f4af51532ebc7a18c",
+  "word_count": 362,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/07/changing-how-google-apps-admins-set-new.html",
+  "last_checked_at": "2026-11-16T11:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins will be prompted to select one of the following options when setting up a new rule"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:24+00:00",
+  "content_updated_at": "2026-11-16T11:13:24+00:00",
+  "path": "articles/google/2015/438a7cf7df08991f2832",
+  "classification_input_hash": "9f26bedcbe3c4c10254767f15d3e5ec8120896dd610f429d161298dec03aef03"
+}

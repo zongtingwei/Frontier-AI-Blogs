@@ -1,0 +1,158 @@
+{
+  "id": "319e2392be50284291b0",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:06+00:00",
+  "title": "Accelerating Mathematical and Scientific Discovery with Gemini Deep Think",
+  "published_at": "2026-02-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think",
+  "description": "Gemini Deep Think is accelerating discovery in maths, physics, and computer science by acting as a powerful scientific companion for researchers.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Thang Luong"
+    },
+    {
+      "@type": "Person",
+      "name": "Vahab Mirrokni"
+    }
+  ],
+  "resources": [
+    "http://arxiv.org/abs/2602.03837",
+    "https://arxiv.org/abs/2601.07222",
+    "https://arxiv.org/abs/2601.18557",
+    "https://arxiv.org/abs/2601.21442",
+    "https://arxiv.org/abs/2601.22401",
+    "https://arxiv.org/abs/2601.23229",
+    "https://arxiv.org/abs/2601.23245",
+    "https://arxiv.org/abs/2602.02450",
+    "https://arxiv.org/abs/2602.03837",
+    "https://arxiv.org/abs/2602.10177",
+    "https://arxiv.org/pdf/2602.03837",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/superhuman/tree/main/aletheia"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2602.10177",
+      "label": "1"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.03837",
+      "label": "2"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.23245",
+      "label": "Feng26"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.02450",
+      "label": "LeeSeo26"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.22401",
+      "label": "Feng et al., 2026b"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.21442",
+      "label": "BKKKZ26"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.18557",
+      "label": "FYZ26"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.23229",
+      "label": "ACGKMP26"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.07222",
+      "label": "work"
+    },
+    {
+      "url": "https://github.com/google-deepmind/superhuman/tree/main/aletheia",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.10177",
+      "label": "paper"
+    },
+    {
+      "url": "http://arxiv.org/abs/2602.03837",
+      "label": "second paper"
+    },
+    {
+      "url": "http://arxiv.org/abs/2602.03837",
+      "label": "“Accelerating Research with Gemini” paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "Sections 4.1 and 4.2."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "Section 3.1"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "Section 8.3"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "Section 8.4"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "Section 6.1"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "our paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "Section 3.2"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.03837",
+      "label": "Section 3.1"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8d946afd13e7078571081ffba55380a5cf94f0ea6ec01e3781e5346c44fd0934",
+  "word_count": 1906,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think",
+  "last_checked_at": "2026-11-16T11:03:09+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It features a natural language verifier to identify flaws in candidate solutions and enable an iterative process of generating and revising solutions.",
+    "productivity": "We also detail tactical techniques like “balanced prompting” —requesting simultaneous proof *or* refutation to prevent confirmation bias—and code-assisted verification."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:09+00:00",
+  "content_updated_at": "2026-11-16T11:03:09+00:00",
+  "path": "articles/google/2026/319e2392be50284291b0",
+  "classification_input_hash": "0f687de4010668367b43eb84625bd2654d8d35a23dfaabe902667f03497bc05d"
+}

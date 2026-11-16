@@ -1,0 +1,43 @@
+{
+  "id": "3843cd6eb54244636c32",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-digit-pi-2022",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-06-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:01+00:00",
+  "title": "A bigger piece of the pi: Finding the 100-trillionth digit",
+  "published_at": "2022-06-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-06-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-digit-pi-2022",
+  "description": "In 2019, Googler Emma Haruka Iwao broke the Pi record — and now she’s done it again.",
+  "author": {
+    "@type": "Person",
+    "name": "Emma Haruka Iwao"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dc264ee1a1195ac1bafbc2aa3932a1e37012683deeb3838f9a2080e15868c555",
+  "word_count": 1027,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/new-digit-pi-2022",
+  "last_checked_at": "2026-11-16T11:20:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:12+00:00",
+  "content_updated_at": "2026-11-16T11:20:12+00:00",
+  "path": "articles/google/2022/3843cd6eb54244636c32",
+  "classification_input_hash": "0e30e143d8bba22e87e994c2b58b72d821e8affec031a4f361033d860ff2ece1"
+}

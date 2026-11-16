@@ -1,0 +1,49 @@
+{
+  "id": "f603f0c79799d44047fe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-io-2024-100-announcements",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:44+00:00",
+  "title": "100 things we announced at I/O 2024",
+  "published_at": "2024-05-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-io-2024-100-announcements",
+  "description": "Learn more about (almost) everything announced at Google I/O 2024.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d145f7eb709cd63e7eba8d34f926e31e301992ab94745686dbe4b7c6d3ae5431",
+  "word_count": 2956,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-io-2024-100-announcements",
+  "last_checked_at": "2026-11-16T11:06:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We added audio understanding in the Gemini API and AI Studio, so Gemini 1.5 Pro can now reason across image and audio for videos uploaded in AI Studio.",
+    "productivity": "Later this year in Labs, you can even ask Gemini to automatically organize email attachments in Drive, generate a sheet with the data and then analyze it with Data Q&A."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:51+00:00",
+  "content_updated_at": "2026-11-16T11:06:51+00:00",
+  "path": "articles/google/2024/f603f0c79799d44047fe",
+  "classification_input_hash": "e0acaf5e3c35222c9e317a6c1387b559d11f10800583315857320536107154fd"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "89f857108bcba4edb8bc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/share-chats-canvases-and-generated-media-from-the-Gemini-app-securely-via-Google-Drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Share chats, canvases, and generated media from the Gemini app securely via Google Drive",
+  "published_at": "2026-05-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6929961589913916674",
+  "aliases": [],
+  "feed_published_at": "2026-05-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/share-chats-canvases-and-generated-media-from-the-Gemini-app-securely-via-Google-Drive.html",
+  "language": "en",
+  "page_published_at": "2026-05-28",
+  "content_hash": "660af4f88aaa98e8682e92a786ea8a985bbd864ff0b00656baa4b1d38fa206d8",
+  "word_count": 295,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/share-chats-canvases-and-generated-media-from-the-Gemini-app-securely-via-Google-Drive.html",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If enabled by your admin, you can share your Gemini conversations, canvases, and media from the web interface using the standard Drive sharing menu."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/89f857108bcba4edb8bc",
+  "classification_input_hash": "b8910352964d27d8047716d17000bbd8538105f06948ef52fb7fd588b5b3fedb"
+}

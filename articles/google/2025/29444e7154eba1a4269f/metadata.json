@@ -1,0 +1,47 @@
+{
+  "id": "29444e7154eba1a4269f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/continuous-framing-logitech-series-one-room-kits-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Support for continuous framing on select Logitech Google Meet on ChromeOS",
+  "published_at": "2025-04-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-929459921708021188",
+  "aliases": [],
+  "feed_published_at": "2025-04-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/continuous-framing-logitech-series-one-room-kits-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-01",
+  "content_hash": "7712a9b761067362f8e2d33afe2bd060a43932b32120060905026d7d85c37a98",
+  "word_count": 263,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/continuous-framing-logitech-series-one-room-kits-google-meet.html",
+  "last_checked_at": "2026-11-16T11:09:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When enabled, the camera will continuously adjust to optimally frame those in the meeting room, including participants coming and leaving the room."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:50+00:00",
+  "content_updated_at": "2026-11-16T11:09:50+00:00",
+  "path": "articles/google/2025/29444e7154eba1a4269f",
+  "classification_input_hash": "d95ca94db56910b892b9fced5b572b4a4753de0fe8b0201c16de9a91425a8a81"
+}

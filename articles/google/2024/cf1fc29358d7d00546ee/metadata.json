@@ -1,0 +1,163 @@
+{
+  "id": "cf1fc29358d7d00546ee",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/gemma-scope-helping-the-safety-community-shed-light-on-the-inner-workings-of-language-models",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:56+00:00",
+  "title": "Gemma Scope: helping the safety community shed light on the inner workings of language models",
+  "published_at": "2024-07-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/gemma-scope-helping-the-safety-community-shed-light-on-the-inner-workings-of-language-models",
+  "description": "Announcing a comprehensive, open suite of sparse autoencoders for language model interpretability.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Language Model Interpretability team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2004.12265",
+    "https://arxiv.org/abs/2202.05262",
+    "https://arxiv.org/abs/2304.14997",
+    "https://arxiv.org/abs/2310.06824",
+    "https://arxiv.org/abs/2403.00745",
+    "https://arxiv.org/abs/2403.19647",
+    "https://arxiv.org/abs/2406.04093",
+    "https://arxiv.org/abs/2407.14435",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/mishax",
+    "https://huggingface.co/google/gemma-2-2b",
+    "https://huggingface.co/google/gemma-2-2bb",
+    "https://huggingface.co/google/gemma-2-9b",
+    "https://huggingface.co/google/gemma-scope",
+    "https://proceedings.neurips.cc/paper_files/paper/2021/file/4f5c422f4d49a5a807eda27434231040-Paper.pdf",
+    "https://storage.googleapis.com/gemma-scope/gemma-scope-report.pdf",
+    "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+    "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/google/gemma-2-9b",
+      "label": "Gemma 2 9B"
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-2-2b",
+      "label": "Gemma 2 2B"
+    },
+    {
+      "url": "https://github.com/google-deepmind/mishax",
+      "label": "Mishax"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.05262",
+      "label": "recall facts"
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.06824",
+      "label": "the factuality of the text"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "meaningful patterns"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.19647",
+      "label": "tiny models"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html",
+      "label": "a single layer in larger models"
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-2-2bb",
+      "label": "Gemma 2 2B"
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-2-9b",
+      "label": "9B"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.14435",
+      "label": "JumpReLU SAE architecture"
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.12265",
+      "label": "causal"
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/4f5c422f4d49a5a807eda27434231040-Paper.pdf",
+      "label": "interventions"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.14997",
+      "label": "automatic"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.19647",
+      "label": "circuit"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.00745",
+      "label": "analysis"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.04093",
+      "label": "evaluating"
+    },
+    {
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/index.html",
+      "label": "sparse autoencoders"
+    },
+    {
+      "url": "https://storage.googleapis.com/gemma-scope/gemma-scope-report.pdf",
+      "label": "Read the Gemma Scope technical report"
+    },
+    {
+      "url": "https://huggingface.co/google/gemma-scope",
+      "label": "Download Gemma Scope"
+    },
+    {
+      "url": "https://github.com/google-deepmind/mishax",
+      "label": "Check out Mishax"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5d54c327446cf929c1f38fa5a71ea1cb091eeac40796ba67410d127163d8a81e",
+  "word_count": 1127,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gemma-scope-helping-the-safety-community-shed-light-on-the-inner-workings-of-language-models",
+  "last_checked_at": "2026-11-16T11:04:03+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Sparse autoencoders leverage this fact to discover a set of possible features, and break down each activation into a small number of them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:03+00:00",
+  "content_updated_at": "2026-11-16T11:04:03+00:00",
+  "path": "articles/google/2024/cf1fc29358d7d00546ee",
+  "classification_input_hash": "386b627e9ea02b12ad9fb9b33231623f54d9252c97e5df9f8bc46b0fee8b4bdb"
+}

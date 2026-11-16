@@ -1,0 +1,71 @@
+{
+  "id": "5f2adf422defdfb5171e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-kaggle--benchmarks-locally",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:59+00:00",
+  "title": "Kaggle is making AI benchmark creation effortless",
+  "published_at": "2026-06-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-kaggle--benchmarks-locally",
+  "description": "Today, we’re launching local development for Kaggle Benchmarks.",
+  "author": {
+    "@type": "Person",
+    "name": "Nicholas Kang"
+  },
+  "resources": [
+    "https://github.com/Kaggle/kaggle-benchmarks",
+    "https://github.com/Kaggle/kaggle-cli/blob/main/docs/benchmarks.md",
+    "https://github.com/Kaggle/kaggle-skills",
+    "https://github.com/Kaggle/kaggle-skills/blob/main/write-kaggle-benchmarks/SKILL.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/Kaggle/kaggle-skills/blob/main/write-kaggle-benchmarks/SKILL.md",
+      "label": "write-kaggle-benchmarks skill"
+    },
+    {
+      "url": "https://github.com/Kaggle/kaggle-benchmarks",
+      "label": "kaggle-benchmarks SDK"
+    },
+    {
+      "url": "https://github.com/Kaggle/kaggle-cli/blob/main/docs/benchmarks.md",
+      "label": "Kaggle CLI"
+    },
+    {
+      "url": "https://github.com/Kaggle/kaggle-skills",
+      "label": "https://github.com/Kaggle/kaggle-skills"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "fb47576b59185f1a26e7a2e64cde4b31e9aca73e96a0a9fabbcf2104f0928354",
+  "word_count": 424,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-kaggle--benchmarks-locally",
+  "last_checked_at": "2026-11-16T11:05:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "As AI models evolve from simple chatbots into reasoning agents that write code, use tools and solve complex problems, traditional benchmarks are no longer enough.",
+    "productivity": "Our new update enables developers to create, validate, push, run and download tasks directly from their local development environments like Antigravity, VSCode, Cursor and coding agents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:04+00:00",
+  "content_updated_at": "2026-11-16T11:05:04+00:00",
+  "path": "articles/google/2026/5f2adf422defdfb5171e",
+  "classification_input_hash": "f16f5886526914d2b8c14773875877263964e44fdd800dc54d8e51aa60297c23"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "22f16af23a179a54aa63",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-gen-ai-content-transparency-c2pa",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:54+00:00",
+  "title": "How we’re increasing transparency for gen AI content with the C2PA",
+  "published_at": "2024-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-gen-ai-content-transparency-c2pa",
+  "description": "The latest C2PA provenance technology aims to help people better understand how a particular piece of content was created and modified over time.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurie Richardson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "296964d68c9cc05e3fbf3dc9e90587d9c73079527b4e884d7eb8e1735afba3d9",
+  "word_count": 705,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-gen-ai-content-transparency-c2pa",
+  "last_checked_at": "2026-11-16T11:09:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This version is more secure against a wider range of tampering attacks due to stricter technical requirements for validating the history of the content’s provenance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:01+00:00",
+  "content_updated_at": "2026-11-16T11:09:01+00:00",
+  "path": "articles/google/2024/22f16af23a179a54aa63",
+  "classification_input_hash": "d605bdc87c0add54d7329504607180a86e9bcef5d0e2e3d1afe2562e54eaf346"
+}

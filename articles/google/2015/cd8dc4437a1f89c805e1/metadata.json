@@ -1,0 +1,47 @@
+{
+  "id": "cd8dc4437a1f89c805e1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/09/new-version-of-google-apps-migration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New version of Google Apps Migration for IBM Notes (GAMIN) (v 5.0)",
+  "published_at": "2015-09-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2390604676497330658",
+  "aliases": [],
+  "feed_published_at": "2015-09-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/09/new-version-of-google-apps-migration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-09-17",
+  "content_hash": "84cb6baa9b8f3686ce7c099b8090e2c7189ff87433f656a7ace68c107fccaa1a",
+  "word_count": 197,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/09/new-version-of-google-apps-migration.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "GAMIN now uses the Gmail API for mail migration and label creation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/cd8dc4437a1f89c805e1",
+  "classification_input_hash": "481066418fd6d682e4bb2d1a016923f58ed8d875e2cc3594bb9bf606d8f0ffa7"
+}

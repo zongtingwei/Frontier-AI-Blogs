@@ -1,0 +1,49 @@
+{
+  "id": "1ae65a9705e900d42d4d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/google-gemini-learnlm-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:14+00:00",
+  "title": "Learn in newer, deeper ways with Gemini",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-20",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/google-gemini-learnlm-update",
+  "description": "Read about Google’s learning news from I/O 2025, including that we’re infusing LearnLM directly into Gemini 2.5.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Gomes"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5ab8dcdad0802865d859979c7325310edcabdf1ffc53d6942953047bc659898f",
+  "word_count": 1396,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/google-gemini-learnlm-update",
+  "last_checked_at": "2026-11-16T11:35:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we’re infusing LearnLM directly into Gemini 2.5, which is now the world’s leading model for learning",
+    "productivity": "NotebookLM is a tool that enables you to research and learn from a specific set of sources"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:25+00:00",
+  "content_updated_at": "2026-11-16T11:35:25+00:00",
+  "path": "articles/google/2025/1ae65a9705e900d42d4d",
+  "classification_input_hash": "cc6e5fe9956561b00aca3e1cbed1baba60c753cc6ccebd08f4484a6393652634"
+}

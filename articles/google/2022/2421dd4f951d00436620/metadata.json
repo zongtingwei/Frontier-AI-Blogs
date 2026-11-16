@@ -1,0 +1,82 @@
+{
+  "id": "2421dd4f951d00436620",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/discovering-when-an-agent-is-present-in-a-system",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:37+00:00",
+  "title": "Discovering when an agent is present in a system",
+  "published_at": "2022-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/discovering-when-an-agent-is-present-in-a-system",
+  "description": "We want to build safe, aligned artificial general intelligence (AGI) systems that pursue the intended goals of its designers. Causal influence diagrams (CIDs) are a way to model decision-making situa…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zachary Kenton",
+      "alternateName": "Zac Kenton"
+    },
+    {
+      "@type": "Person",
+      "name": "Ramana Kumar"
+    },
+    {
+      "@type": "Person",
+      "name": "Sebastian Farquhar"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonathan Richens"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt MacDermott"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Everitt"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2208.08345",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2208.08345",
+      "label": "Discovering Agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/2208.08345",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7b73c9315546ff0aa5dd7757467dee1c0ee19998c452ff7e3b99d60db1cc0315",
+  "word_count": 917,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/discovering-when-an-agent-is-present-in-a-system",
+  "last_checked_at": "2026-11-16T11:03:44+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:44+00:00",
+  "content_updated_at": "2026-11-16T11:03:44+00:00",
+  "path": "articles/google/2022/2421dd4f951d00436620",
+  "classification_input_hash": "68ed6f39865a2c8d056e030080c826eecdeaac9e3a9b79b99eb83d6820c21dbd"
+}

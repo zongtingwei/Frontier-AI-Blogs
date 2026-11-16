@@ -1,0 +1,58 @@
+{
+  "id": "560eefd8aed4b8ba925b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/himss-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:02+00:00",
+  "title": "How healthcare organizations are using generative AI search and agents",
+  "published_at": "2025-03-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/himss-2025",
+  "description": "Google Cloud and healthcare organizations share new partnerships at HIMSS 2025.",
+  "author": {
+    "@type": "Person",
+    "name": "Aashima Gupta"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/measuring_admin_burden_2024_ebook.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/measuring_admin_burden_2024_ebook.pdf",
+      "label": "administrative burdens in healthcare"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6ecb2f21bea2a9e2979580568228291c012a67fdb329aecf72fb2ea15e6e4453",
+  "word_count": 987,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/himss-2025",
+  "last_checked_at": "2026-11-16T11:19:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "build AI agents with Gemini’s advanced reasoning, Google-quality search and enterprise data",
+    "productivity": "reduce administrative burden on doctors and nurses, and help them provide better care",
+    "life-sciences": "Biotech company Freenome is working with Google Cloud to improve colorectal cancer screening rates"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:14+00:00",
+  "content_updated_at": "2026-11-16T11:19:14+00:00",
+  "path": "articles/google/2025/560eefd8aed4b8ba925b",
+  "classification_input_hash": "d0e9aae8272c1d8146600674f6c8de22e3fa9b69104aa416cf4a60ac25d5fbe6"
+}

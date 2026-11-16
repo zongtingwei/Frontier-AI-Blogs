@@ -1,0 +1,67 @@
+{
+  "id": "2a81a395ee598ba5bebd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/robocat-a-self-improving-robotic-agent",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:28+00:00",
+  "title": "RoboCat: A self-improving robotic agent",
+  "published_at": "2023-06-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/robocat-a-self-improving-robotic-agent",
+  "description": "Robots are quickly becoming part of our everyday lives, but they’re often only programmed to perform specific tasks well. While harnessing recent advances in AI could lead to robots that could help i…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "RoboCat team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2306.11706",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2306.11706",
+      "label": "Our latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.11706",
+      "label": "Read our paper on arXiv"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "fb10c58a2519ecf8ec0ef28f05f4d22e0e9f7ce01b593a428dae0891f979b68b",
+  "word_count": 911,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/robocat-a-self-improving-robotic-agent",
+  "last_checked_at": "2026-11-16T11:04:36+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:36+00:00",
+  "content_updated_at": "2026-11-16T11:04:36+00:00",
+  "path": "articles/google/2023/2a81a395ee598ba5bebd",
+  "classification_input_hash": "deb3975dd486b3d65020c34a3f53b967d6354911eaf69dbbd9734cf2dc1e330b"
+}

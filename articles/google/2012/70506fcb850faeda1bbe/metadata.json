@@ -1,0 +1,47 @@
+{
+  "id": "70506fcb850faeda1bbe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/09/nicknames-for-google-groups.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Nicknames for Google Groups",
+  "published_at": "2012-09-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-146167864029134756",
+  "aliases": [],
+  "feed_published_at": "2012-09-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/09/nicknames-for-google-groups.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-09-12",
+  "content_hash": "2b2204e46acdf779c9973ebd35b1084d88d8ac231955d246c00bd26797f39df2",
+  "word_count": 82,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/09/nicknames-for-google-groups.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Apps administrators now have the ability to create nicknames for Google Groups."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/70506fcb850faeda1bbe",
+  "classification_input_hash": "af25c32609ca21a7b56b98f38748ec27ed28b9994083d4d3ffe4927f5a36d625"
+}

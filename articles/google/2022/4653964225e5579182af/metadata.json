@@ -1,0 +1,47 @@
+{
+  "id": "4653964225e5579182af",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/custom-digital-signage-for-google-meet-hardware-appspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Easily customize digital signage on your Google Meet hardware through Appspace",
+  "published_at": "2022-08-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7353462043039410398",
+  "aliases": [],
+  "feed_published_at": "2022-08-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/custom-digital-signage-for-google-meet-hardware-appspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-29",
+  "content_hash": "d762ecd7631bea8c027f9e2f6f3db4e5e0e111ebce1fd7be1ab59a7ee6ec02db",
+  "word_count": 530,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/custom-digital-signage-for-google-meet-hardware-appspace.html",
+  "last_checked_at": "2026-11-16T11:10:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update makes it easier for you to use Appspace as a source for content to display on your Google Meet hardware devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:56+00:00",
+  "content_updated_at": "2026-11-16T11:10:56+00:00",
+  "path": "articles/google/2022/4653964225e5579182af",
+  "classification_input_hash": "68d8e0f520e139854ee22c4b65ec1de5adb801a478cd4c9e0f5bd0104d430611"
+}

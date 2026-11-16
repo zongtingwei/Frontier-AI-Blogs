@@ -1,0 +1,49 @@
+{
+  "id": "3583c2994d11a79df68a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/colab-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "title": "Introducing Learn Mode: your personal coding tutor in Google Colab",
+  "published_at": "2026-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/colab-updates",
+  "description": "Two new improvements to Colab’s Gemini agent give you more control over how Google Colab works and how it helps you learn.",
+  "author": {
+    "@type": "Person",
+    "name": "Spencer Shumway"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2eb83a14a214ba8bcfbc31b263189cc47396bb1320343ff0d83b67ba951637ad",
+  "word_count": 438,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/colab-updates",
+  "last_checked_at": "2026-11-16T11:05:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Custom Instructions are stored directly within your notebook and applied to future Gemini chats in that notebook.",
+    "productivity": "Learn Mode turns Gemini into a personal coding tutor that provides step-by-step guidance instead of writing code for you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:21+00:00",
+  "content_updated_at": "2026-11-16T11:05:21+00:00",
+  "path": "articles/google/2026/3583c2994d11a79df68a",
+  "classification_input_hash": "b4d62513963e9e426efa1868c061ebce25313ef434cd21b1c61fca2e8d4acea8"
+}

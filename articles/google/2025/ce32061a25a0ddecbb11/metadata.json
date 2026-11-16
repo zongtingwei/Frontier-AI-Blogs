@@ -1,0 +1,43 @@
+{
+  "id": "ce32061a25a0ddecbb11",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bryson-dechambeau",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:52+00:00",
+  "title": "Golf champ Bryson DeChambeau is partnering with Google Cloud to explore AI and sports performance.",
+  "published_at": "2025-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bryson-dechambeau",
+  "description": "Bryson DeChambeau is kicking off a partnership with Google Cloud to expand his AI aspirations.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt A.V. Chaban"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9685e6a71afa04fc0cd4dc8fe672e66f4461bb027645ecde9f0cb2382e4faccb",
+  "word_count": 199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/bryson-dechambeau",
+  "last_checked_at": "2026-11-16T11:19:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:02+00:00",
+  "content_updated_at": "2026-11-16T11:19:02+00:00",
+  "path": "articles/google/2025/ce32061a25a0ddecbb11",
+  "classification_input_hash": "bc05e7a0b600e64c06ee33b2865388d0b8520bd43945e14030406c7e9ca63a1d"
+}

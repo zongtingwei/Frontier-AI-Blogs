@@ -1,0 +1,47 @@
+{
+  "id": "ddddbd68c30065039611",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/02/classic-hangouts-will-be-upgraded-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Classic Hangouts will be upgraded to Google Chat beginning March 22, 2022",
+  "published_at": "2022-02-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1774535060446375679",
+  "aliases": [],
+  "feed_published_at": "2022-02-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/02/classic-hangouts-will-be-upgraded-to.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-02-22",
+  "content_hash": "c22d28a07444ee5d2e878db6b0f87165da3f16b6a79b4e7b709630be14821209",
+  "word_count": 476,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/02/classic-hangouts-will-be-upgraded-to.html",
+  "last_checked_at": "2026-11-16T11:11:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "making Google Chat the default chat application"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:11+00:00",
+  "content_updated_at": "2026-11-16T11:11:11+00:00",
+  "path": "articles/google/2022/ddddbd68c30065039611",
+  "classification_input_hash": "7a7fec5591d04e4699b1ade118570fb18975419d154e67385c77bd5aa39a08ee"
+}

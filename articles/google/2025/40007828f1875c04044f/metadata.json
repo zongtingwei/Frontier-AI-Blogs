@@ -1,0 +1,49 @@
+{
+  "id": "40007828f1875c04044f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-studio-updates-more-control",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:41+00:00",
+  "title": "Leveling up your developer experience in Google AI Studio",
+  "published_at": "2025-10-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-studio-updates-more-control",
+  "description": "AI Studio has released new updates that give developers even more control.",
+  "author": {
+    "@type": "Person",
+    "name": "Logan Kilpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "979885d8703198a3dcf7e77913b13ae4001a43337a61cc5bae351b777e680b61",
+  "word_count": 460,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-studio-updates-more-control",
+  "last_checked_at": "2026-11-16T11:08:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can now save your system instructions, create templates and reuse them across chats.",
+    "productivity": "We've completely overhauled the API Key page with project grouping and renaming."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:48+00:00",
+  "content_updated_at": "2026-11-16T11:08:48+00:00",
+  "path": "articles/google/2025/40007828f1875c04044f",
+  "classification_input_hash": "213647e447d1b56d5b26e2b55b6f1221a26c05e389c3224cf2efd6244ca29652"
+}

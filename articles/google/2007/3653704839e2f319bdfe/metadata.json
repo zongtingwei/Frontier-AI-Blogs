@@ -1,0 +1,47 @@
+{
+  "id": "3653704839e2f319bdfe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/03/mail-fetcher-added-to-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Mail Fetcher added to Gmail",
+  "published_at": "2007-03-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1591473418081521139",
+  "aliases": [],
+  "feed_published_at": "2007-03-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/03/mail-fetcher-added-to-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-03-05",
+  "content_hash": "d9ef0e8e1dfe287371912e5593659f10b0882f7d7b30d205817fdb31be77f223",
+  "word_count": 64,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/03/mail-fetcher-added-to-gmail.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail's Mail Fetcher can download messages from up to five other email accounts, centralizing all your email in your Gmail account."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/3653704839e2f319bdfe",
+  "classification_input_hash": "d9c476d601d70ebd48e2dd075e1a6c912809216fcf479735e00b4ef59b3494a4"
+}

@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
-  "final_url": "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
+  "final_url": "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
   "aliases": [
+    "https://assets.claude.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf",
     "https://www-cdn.anthropic.com/8b8380204f74670be75e81c820ca8dda846ab289.pdf"
   ],
   "published_at": "2026-04-07",
@@ -45,7 +46,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:26+00:00",
-  "last_checked_at": "2026-11-13T15:06:07+00:00",
+  "last_checked_at": "2026-11-16T15:18:10+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/institute/recursive-self-improvement",

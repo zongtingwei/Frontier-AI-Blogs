@@ -1,0 +1,44 @@
+{
+  "id": "f666c27d5ed60d9847f3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/release-notes-podcast-search",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:43+00:00",
+  "title": "Watch a podcast discussion about Gemini 3 and the future of Search.",
+  "published_at": "2025-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/release-notes-podcast-search",
+  "description": "Learn how Gemini 3 powers Google Search with Generative UI, Nano Banana, and interactive graphics.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1c70c6543c1284465cafdf2b50324f2be0a9213bcebb56c70433a97dcc01fc57",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/products/release-notes-podcast-search",
+  "last_checked_at": "2026-11-16T11:06:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "how Gemini 3 uses advanced reasoning and coding capabilities to solve complex user questions — creating everything from physics simulations to live graphs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:50+00:00",
+  "content_updated_at": "2026-11-16T11:06:50+00:00",
+  "path": "articles/google/2025/f666c27d5ed60d9847f3",
+  "classification_input_hash": "a9df247bb09da9bc562dbf87f2b0c0ef97c4d8f537350fa45c79e5fb9526ddd5"
+}

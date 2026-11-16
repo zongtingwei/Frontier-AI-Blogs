@@ -1,0 +1,47 @@
+{
+  "id": "a4f9d52d7020dff9559d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/alert-center-management-collaboration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "New alert management and collaboration features in the alert center beta",
+  "published_at": "2019-04-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8061255546638979962",
+  "aliases": [],
+  "feed_published_at": "2019-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/alert-center-management-collaboration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-10",
+  "content_hash": "7efce4a1d55bb390e7ecbd4aa780f7d01c44d14bcda2591ed0a1614024284c3f",
+  "word_count": 352,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/alert-center-management-collaboration.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "make it easier for admins to manage and collaborate on alerts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/a4f9d52d7020dff9559d",
+  "classification_input_hash": "84b8f0f97c8409fddacab4bbd6662876d51e480bfa4168a15618033af867eb1e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5cad5135949d1913ac8f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/google-meet-hardware-clearer-re-enrollment.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Clearer re-enrollment for Google Meet hardware devices",
+  "published_at": "2024-07-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4073457581173587903",
+  "aliases": [],
+  "feed_published_at": "2024-07-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/google-meet-hardware-clearer-re-enrollment.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-17",
+  "content_hash": "0104311db2357ad45b7177adec7a0a5abe4b85d997d6064f8e408afb66914de7",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/google-meet-hardware-clearer-re-enrollment.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "if you re-enroll a device without first deprovisioning it, the Admin console will create a completely new record with a new device ID"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/5cad5135949d1913ac8f",
+  "classification_input_hash": "77ac614a40e603863e158d5fd4718914abb6e6a9ebdcb95a81fa8c80a7e8bfd1"
+}

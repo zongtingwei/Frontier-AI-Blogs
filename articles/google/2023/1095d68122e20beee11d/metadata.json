@@ -1,0 +1,51 @@
+{
+  "id": "1095d68122e20beee11d",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Performance and structural coverage of the latest, in-development AlphaFold model",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/a-glimpse-of-the-next-generation-of-alphafold/alphafold_latest_oct2023.pdf"
+  ],
+  "published_at": "2023-10-31",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/1095d68122e20beee11d",
+  "content_hash": "a1ebbc6b945cfdd7367b5e95c0aaff38577178766d467fde75d0bdff1977ccab",
+  "file_hash": "a0fc862cef636ed2022ce42be12e2c5d1d1d7aad986d71485a96e1719913f22b",
+  "file_path": "files/a0fc862cef636ed2022ce42be12e2c5d1d1d7aad986d71485a96e1719913f22b.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a0fc862cef636ed2022ce42be12e2c5d1d1d7aad986d71485a96e1719913f22b",
+      "content_hash": "a1ebbc6b945cfdd7367b5e95c0aaff38577178766d467fde75d0bdff1977ccab",
+      "path": "files/a0fc862cef636ed2022ce42be12e2c5d1d1d7aad986d71485a96e1719913f22b.pdf",
+      "archived_at": "2026-11-16T15:25:16+00:00"
+    }
+  ],
+  "word_count": 9190,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:16+00:00",
+  "last_checked_at": "2026-11-16T15:25:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/a-glimpse-of-the-next-generation-of-alphafold"
+  ],
+  "content_updated_at": "2026-11-16T15:25:16+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:16+00:00"
+}

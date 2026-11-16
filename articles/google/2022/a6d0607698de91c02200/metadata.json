@@ -1,0 +1,47 @@
+{
+  "id": "a6d0607698de91c02200",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/improved-performance-for-google-meet-effects-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Improved quality and performance for Google Meet effects on the web",
+  "published_at": "2022-08-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6576717118956694557",
+  "aliases": [],
+  "feed_published_at": "2022-08-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/improved-performance-for-google-meet-effects-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-15",
+  "content_hash": "a67e9d49eae3fe855ab9c20f057e048d810dde7910ffef638a19c345b6a2d69c",
+  "word_count": 311,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/improved-performance-for-google-meet-effects-web.html",
+  "last_checked_at": "2026-11-16T11:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "these effects can now be processed in the cloud"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:57+00:00",
+  "content_updated_at": "2026-11-16T11:10:57+00:00",
+  "path": "articles/google/2022/a6d0607698de91c02200",
+  "classification_input_hash": "93c16b6460b7866dc130bec6ec52ed7ebef50615105c3a8f290b259498b78b69"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "9df347e2f555a5220139",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-tips-tricks-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:39+00:00",
+  "title": "24 of our favorite AI tips from 2024",
+  "published_at": "2024-12-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-tips-tricks-2024",
+  "description": "Here are Google’s best AI tips and tricks from 2024.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "37cc2519bcdb04f0ed2bbf91be07c89a27bcdd836f306e7e79fe2f40fb3cf5e3",
+  "word_count": 1629,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-tips-tricks-2024",
+  "last_checked_at": "2026-11-16T11:07:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gems are custom versions of Gemini that you can customize to specific needs so you don’t have to rewrite basic instructions.",
+    "productivity": "There are various ways it can present content to you, including as FAQs, briefing documents and timelines."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:46+00:00",
+  "content_updated_at": "2026-11-16T11:07:46+00:00",
+  "path": "articles/google/2024/9df347e2f555a5220139",
+  "classification_input_hash": "ec206564f38b02c2e0f971f2aa94cc3575559185b17554320ab72ef6907340e7"
+}

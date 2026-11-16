@@ -1,0 +1,44 @@
+{
+  "id": "d6ae23193da1ff6227f2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-ai-agent",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:12+00:00",
+  "title": "Help boost your daily productivity with CC, a new experimental AI agent from Google Labs.",
+  "published_at": "2025-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-ai-agent",
+  "description": "CC is our new experimental AI productivity agent from Google Labs, built with Gemini to help you stay organized and get things done. When you sign up, it connects your G…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "58206b11fa8d145d53ee1d6d92f977389ee38cb4a38f4176190c510ea484a27d",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/cc-ai-agent",
+  "last_checked_at": "2026-11-16T11:19:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This briefing synthesizes your schedule, key tasks and updates into one clear summary"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:23+00:00",
+  "content_updated_at": "2026-11-16T11:19:23+00:00",
+  "path": "articles/google/2025/d6ae23193da1ff6227f2",
+  "classification_input_hash": "c977d6a64afdc78eb56b27e3a3c05076883620e1764ec75ca97ed7065b057efb"
+}

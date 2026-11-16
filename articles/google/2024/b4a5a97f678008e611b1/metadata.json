@@ -1,0 +1,47 @@
+{
+  "id": "b4a5a97f678008e611b1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/gemini-in-side-panel-of-google-drive-pdf-viewer.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Gemini in the side panel of Google Drive introduces a new PDF viewing experience",
+  "published_at": "2024-07-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7240025402789494637",
+  "aliases": [],
+  "feed_published_at": "2024-07-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/gemini-in-side-panel-of-google-drive-pdf-viewer.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-30",
+  "content_hash": "3a81b5ac0e96a993d0ebb185755b70e045c0366fc922187e6875bd96c4a3ef1f",
+  "word_count": 322,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/gemini-in-side-panel-of-google-drive-pdf-viewer.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "**Create new content:** Use PDF contents to make something new, like a study guide or an email draft."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/b4a5a97f678008e611b1",
+  "classification_input_hash": "fab04b04b3e5b8311f936f551febe1426e7af68393fcb56b6251da0b97257fad"
+}

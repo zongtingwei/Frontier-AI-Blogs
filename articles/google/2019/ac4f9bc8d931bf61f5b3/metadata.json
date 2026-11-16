@@ -1,0 +1,47 @@
+{
+  "id": "ac4f9bc8d931bf61f5b3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/07/Google-for-education-transformation-report.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Coming Soon: Transformation reports from Google for Education",
+  "published_at": "2019-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1775469354895858737",
+  "aliases": [],
+  "feed_published_at": "2019-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/07/Google-for-education-transformation-report.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-07-29",
+  "content_hash": "1d647dee806060a2c2b4e6725df7668f1d16d176b862a6ef605a1ed6241b48ba",
+  "word_count": 401,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/07/Google-for-education-transformation-report.html",
+  "last_checked_at": "2026-11-16T11:12:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The transformation report is a free tool designed to help quantify an organization’s Google for Education implementation across our products and programs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:10+00:00",
+  "content_updated_at": "2026-11-16T11:12:10+00:00",
+  "path": "articles/google/2019/ac4f9bc8d931bf61f5b3",
+  "classification_input_hash": "c120d58dc0a852b9bd54092659047bf250b4c97ebb67f8ca6ebf144179997b90"
+}

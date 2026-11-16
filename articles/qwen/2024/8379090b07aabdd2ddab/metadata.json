@@ -1,0 +1,67 @@
+{
+  "id": "8379090b07aabdd2ddab",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-coder-family",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-coder-family",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-coder-family"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:40+00:00",
+  "title": "Qwen2.5-Coder Series: Powerful, Diverse, Practical.",
+  "published_at": "2024-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-11-12",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-coder-family",
+  "description": "GITHUB HUGGING FACE MODELSCOPE KAGGLE DEMO DISCORD\nIntroduction Today, we are excited to open source the “Powerful”, “Diverse”, and “Practical” Qwen2.5-Coder series, dedicated to continuously promoting the development of Open CodeLLMs.\nPowerful: Qwen2.5-Coder-32B-Instruct has become the current SOTA open-source code model, matching the coding capabilities of GPT-4o. While demonstrating strong and comprehensive coding abilities, it also possesses good general and mathematical skills; Diverse: Building on the previously open-sourced two sizes of 1.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2.5-Coder",
+    "https://huggingface.co/collections/Qwen/qwen25-coder-66eaa22e6f99801bf65b0c2f",
+    "https://huggingface.co/spaces/Qwen/Qwen2.5-Coder-demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-Coder",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen25-coder-66eaa22e6f99801bf65b0c2f",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-Coder-demo",
+      "label": "DEMO"
+    }
+  ],
+  "language": "en",
+  "content_hash": "2847028c192445ff67e5b89464e1a2d6a852d3d5add72e633c4bc1a006cd9068",
+  "word_count": 1231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-coder-family",
+  "last_checked_at": "2026-11-16T11:13:48+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-9168\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen2.5-Coder-32B-Instruct has become the current SOTA open-source code model, matching the coding capabilities of GPT-4o"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:48+00:00",
+  "content_updated_at": "2026-11-16T11:13:48+00:00",
+  "path": "articles/qwen/2024/8379090b07aabdd2ddab",
+  "classification_input_hash": "5106dad0fca95eb2e79661f313e4563fb1d12693abe64aa46859ae9b2119a66d"
+}

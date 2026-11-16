@@ -1,0 +1,75 @@
+{
+  "id": "232a72ad4f5f0a65bc39",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-ai-to-plan-head-and-neck-cancer-treatments",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:29+00:00",
+  "title": "Using AI to plan head and neck cancer treatments",
+  "published_at": "2018-09-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/using-ai-to-plan-head-and-neck-cancer-treatments",
+  "description": "Early results from our partnership with the Radiotherapy Department at University College London Hospitals NHS Foundation Trust suggest that we are well on our way to developing an artificial intelli…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1809.04430",
+    "https://github.com/deepmind/surface-distance",
+    "https://github.com/deepmind/tcia-ct-scan-dataset",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1809.04430",
+      "label": "Early results"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.04430",
+      "label": "The findings"
+    },
+    {
+      "url": "https://github.com/deepmind/surface-distance",
+      "label": "new performance metric"
+    },
+    {
+      "url": "https://github.com/deepmind/tcia-ct-scan-dataset",
+      "label": "high-quality segmentations"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ac0bed5607500b362827ef50c7e970a889bdd5fee72f447a0ee1a1a9cd2ed4b5",
+  "word_count": 475,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-ai-to-plan-head-and-neck-cancer-treatments",
+  "last_checked_at": "2026-11-16T11:06:36+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "This segmentation process is an essential but time-consuming step when planning radiotherapy treatment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:36+00:00",
+  "content_updated_at": "2026-11-16T11:06:36+00:00",
+  "path": "articles/google/2018/232a72ad4f5f0a65bc39",
+  "classification_input_hash": "7b9bb210aef3284c80031dd4b13132a08ef035bd62e5b35488ee48d32a955c52"
+}

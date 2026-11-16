@@ -1,0 +1,55 @@
+{
+  "id": "995c2eba59dd23ab77ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/keeping-private-information-private",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:27+00:00",
+  "title": "Keeping your private information private",
+  "published_at": "2020-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/keeping-private-information-private",
+  "description": "Updates to our privacy and security work, including changing our data retention practices for our core products to keep less data by default.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42852.pdf",
+    "https://services.google.com/fh/files/blogs/google_framework_responsible_data_protection_regulation.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42852.pdf",
+      "label": "differential privacy"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_framework_responsible_data_protection_regulation.pdf",
+      "label": "regulatory framework"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1ca73ec10b1eeb7aecfc3a960bdb81c99e5bd2a61373c995f17c76e9e58aaaf4",
+  "word_count": 1309,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/keeping-private-information-private",
+  "last_checked_at": "2026-11-16T11:02:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:34+00:00",
+  "content_updated_at": "2026-11-16T11:02:34+00:00",
+  "path": "articles/google/2020/995c2eba59dd23ab77ba",
+  "classification_input_hash": "ec8f5330baac97b90be94db6df9f8a9453be6927cbf16bb8b8d26b01ed265ce8"
+}

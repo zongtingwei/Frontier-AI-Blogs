@@ -1,0 +1,47 @@
+{
+  "id": "3c2f47e10bdf75108359",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/07/making-two-step-verification-deployment-easier.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Making two-step verification (2SV) deployment easier",
+  "published_at": "2017-07-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8248035797170289211",
+  "aliases": [],
+  "feed_published_at": "2017-07-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/07/making-two-step-verification-deployment-easier.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-07-20",
+  "content_hash": "a0e432d7fd592ced77f1446c69a3e4a6ee60c27db85e88b776718b71d838f757",
+  "word_count": 300,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/07/making-two-step-verification-deployment-easier.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "G Suite admins can specify an enrollment period during which newly created users can sign in with just their passwords and complete their 2SV setup"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/3c2f47e10bdf75108359",
+  "classification_input_hash": "a85d037ce84f250e72ab3bffaac6c2d570a7c03a86d5e292a1d137f517463611"
+}

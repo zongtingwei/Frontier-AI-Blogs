@@ -1,0 +1,49 @@
+{
+  "id": "4cad34c5584e9d5dffd7",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-gemini-3",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:17+00:00",
+  "title": "Gemini 應用程式：與 Gemini 3 迎接智慧新時代",
+  "published_at": "2025-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-18",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-gemini-3",
+  "description": "我們今天將發布 Gemini 應用程式的重大更新，一切都始於 Gemini 3。",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "864d3177b544359eefe39d928e37d053dcf1f7bc603ecc4722dc44f467a0ee7d",
+  "word_count": 786,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-gemini-3",
+  "last_checked_at": "2026-11-16T11:19:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "它具備全球最頂尖的跨文字、圖像、音訊和影片推理能力",
+    "productivity": "只需要求它「整理我的收件匣」，它就會檢視電子郵件、排序任務優先順序，並草擬回覆讓你批准。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:27+00:00",
+  "content_updated_at": "2026-11-16T11:19:27+00:00",
+  "path": "articles/google/2025/4cad34c5584e9d5dffd7",
+  "classification_input_hash": "5d8e964cf79b5f00481de7d6acfb625973ab11fa973371458cd1e6e4f84f5c56"
+}

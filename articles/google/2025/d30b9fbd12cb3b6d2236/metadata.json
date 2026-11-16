@@ -1,0 +1,51 @@
+{
+  "id": "d30b9fbd12cb3b6d2236",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Defeating Prompt Injections by Design",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2503.18813",
+  "canonical_url": "https://arxiv.org/pdf/2503.18813",
+  "final_url": "https://arxiv.org/pdf/2503.18813",
+  "aliases": [
+    "https://arxiv.org/pdf/2503.18813"
+  ],
+  "published_at": "2025-06-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/d30b9fbd12cb3b6d2236",
+  "content_hash": "6bcf6d042a5953209a0d3c9361266e9ac35fd80f5b6bf23619ccf0381544889d",
+  "file_hash": "c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7",
+  "file_path": "files/c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7.pdf",
+  "pages": 125,
+  "extraction_quality": {
+    "pages": 125,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7",
+      "content_hash": "6bcf6d042a5953209a0d3c9361266e9ac35fd80f5b6bf23619ccf0381544889d",
+      "path": "files/c3719f6ce73eecf45e3764debef8a3d8ff8c9233b37d128c558b694ec3790cc7.pdf",
+      "archived_at": "2026-11-16T15:23:30+00:00"
+    }
+  ],
+  "word_count": 50963,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:30+00:00",
+  "last_checked_at": "2026-11-16T15:23:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/advancing-geminis-security-safeguards"
+  ],
+  "content_updated_at": "2026-11-16T15:23:30+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:30+00:00"
+}

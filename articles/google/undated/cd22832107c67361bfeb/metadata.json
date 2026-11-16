@@ -1,0 +1,51 @@
+{
+  "id": "cd22832107c67361bfeb",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A general reinforcement learning algorithm that masters chess, shogi and Go through self-play",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/cd22832107c67361bfeb",
+  "content_hash": "469a08805b36be896f633e6ded6a31a0af87149d1f1c6448633b8a3d741b9d19",
+  "file_hash": "9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f",
+  "file_path": "files/9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f",
+      "content_hash": "469a08805b36be896f633e6ded6a31a0af87149d1f1c6448633b8a3d741b9d19",
+      "path": "files/9e298fbfbcfbb50c46379707cc77a9eaec303e9d310dbbb85a31d04896da4b5f.pdf",
+      "archived_at": "2026-11-16T15:29:04+00:00"
+    }
+  ],
+  "word_count": 15647,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:04+00:00",
+  "last_checked_at": "2026-11-16T15:29:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go"
+  ],
+  "content_updated_at": "2026-11-16T15:29:04+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:04+00:00"
+}

@@ -8,7 +8,8 @@
   "title": "Qwen-Image-2512: Finer Details, Greater Realism",
   "published_at": "2025-12-31",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2025-12-31",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:10+00:00",
   "content_updated_at": "2026-11-16T08:39:10+00:00",
   "path": "articles/qwen/2025/bdd68b80c0137628a023",
-  "classification_input_hash": "dff1f06d0a452a094eceea30b4e3882fe5a1657e09e5893aa3f4953807bc0ff0"
+  "classification_input_hash": "dff1f06d0a452a094eceea30b4e3882fe5a1657e09e5893aa3f4953807bc0ff0",
+  "aliases": [],
+  "source_identity": "qwen:qwen-image-2512",
+  "source_language": "en-US"
 }

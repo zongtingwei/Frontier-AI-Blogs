@@ -1,0 +1,133 @@
+{
+  "id": "a317c6055e7597dd262c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/2024-ai-extraordinary-progress-advancement",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:37+00:00",
+  "title": "2024: A year of extraordinary progress and advancement in AI",
+  "published_at": "2025-01-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/2024-ai-extraordinary-progress-advancement",
+  "description": "As we move into 2025, we’re looking back at the astonishing progress in AI in 2024.",
+  "author": {
+    "@type": "Person",
+    "name": "Demis Hassabis"
+  },
+  "resources": [
+    "http://papers.neurips.cc/paper/5423-generative-adversarial-nets.pdf",
+    "https://ai.google/static/documents/ai-responsibility-2024-update.pdf",
+    "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+    "https://arxiv.org/abs/2305.09617",
+    "https://arxiv.org/abs/2409.06613",
+    "https://arxiv.org/abs/2409.08022",
+    "https://arxiv.org/pdf/2307.02764",
+    "https://arxiv.org/pdf/2404.18416",
+    "https://github.com/Google-Health/imaging-research/tree/master/derm-foundation",
+    "https://github.com/Google-Health/imaging-research/tree/master/path-foundation",
+    "https://github.com/google-research-datasets/scin",
+    "https://github.com/google-research/circuit_training",
+    "https://github.com/google-research/circuit_training/?tab=readme-ov-file#PreTrainedModelCheckpoint",
+    "https://github.com/google/jax",
+    "https://proceedings.neurips.cc/paper_files/paper/2014/file/a14ac55a4f27472c5d894ec1c3c743d2-Paper.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/jax",
+      "label": "JAX"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf",
+      "label": "outperformed"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2307.02764",
+      "label": "improved confidence-based deferral"
+    },
+    {
+      "url": "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+      "label": "ALOHA Unleashed"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.06613",
+      "label": "DemoStart"
+    },
+    {
+      "url": "https://github.com/google-research/circuit_training/?tab=readme-ov-file#PreTrainedModelCheckpoint",
+      "label": "pre-trained checkpoint"
+    },
+    {
+      "url": "https://github.com/google-research/circuit_training",
+      "label": "AlphaChip open source release"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.08022",
+      "label": "AlphaProteo"
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2014/file/a14ac55a4f27472c5d894ec1c3c743d2-Paper.pdf",
+      "label": "Sequence to Sequence Learning with Neural Networks"
+    },
+    {
+      "url": "http://papers.neurips.cc/paper/5423-generative-adversarial-nets.pdf",
+      "label": "Generative Adversarial Nets"
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.09617",
+      "label": "Med-PaLM 2"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.18416",
+      "label": "achieves"
+    },
+    {
+      "url": "https://github.com/Google-Health/imaging-research/tree/master/derm-foundation",
+      "label": "Derm Foundation"
+    },
+    {
+      "url": "https://github.com/Google-Health/imaging-research/tree/master/path-foundation",
+      "label": "Path Foundation"
+    },
+    {
+      "url": "https://github.com/google-research-datasets/scin",
+      "label": "Skin Condition Image Network (SCIN) dataset"
+    },
+    {
+      "url": "https://ai.google/static/documents/ai-responsibility-2024-update.pdf",
+      "label": "AI Responsibility Lifecycle framework"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "11f997a6b9c20baaa7aa72006e6a300d88cafe366cd2cc93b5fc5af99fba3c51",
+  "word_count": 3838,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/2024-ai-extraordinary-progress-advancement",
+  "last_checked_at": "2026-11-16T11:07:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "The FACTS Grounding dataset comprises 1,719 examples, each carefully crafted to require long-form responses grounded in the context document provided.",
+    "productivity": "a new agentic feature in Gemini Advanced that saves people hours of research work by creating and executing multi-step plans for finding answers to complicated questions",
+    "life-sciences": "By accurately predicting the structure of proteins, DNA, RNA, ligands and more, and how they interact, we hope it will transform our understanding of the biological world and drug discovery."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:44+00:00",
+  "content_updated_at": "2026-11-16T11:07:44+00:00",
+  "path": "articles/google/2025/a317c6055e7597dd262c",
+  "classification_input_hash": "3aff29b9066546af2656341bbd73ed3e71aa0897fa58d9dbcaa8b6f6db3bed7a"
+}

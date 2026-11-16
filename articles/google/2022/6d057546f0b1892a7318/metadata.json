@@ -1,0 +1,70 @@
+{
+  "id": "6d057546f0b1892a7318",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/benchmarking-the-next-generation-of-never-ending-learners",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:20+00:00",
+  "title": "Benchmarking the next generation of never-ending learners",
+  "published_at": "2022-11-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/benchmarking-the-next-generation-of-never-ending-learners",
+  "description": "Our new paper, NEVIS’22: A Stream of 100 Tasks Sampled From 30 Years of Computer Vision Research, proposes a playground to study the question of efficient knowledge transfer in a controlled and repro…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Marc’Aurelio Ranzato"
+    },
+    {
+      "@type": "Person",
+      "name": "Amal Rannen-Triki"
+    }
+  ],
+  "resources": [
+    "http://github.com/deepmind/dm_nevis",
+    "https://arxiv.org/abs/2211.11747",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2211.11747",
+      "label": "NEVIS’22: A Stream of 100 Tasks Sampled From 30 Years of Computer Vision Research"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.11747",
+      "label": "our paper"
+    },
+    {
+      "url": "http://github.com/deepmind/dm_nevis",
+      "label": "our code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "de35cd248fdd88e125d18bb4e0372928d2f49793539ced021013db3e57159c19",
+  "word_count": 896,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/benchmarking-the-next-generation-of-never-ending-learners",
+  "last_checked_at": "2026-11-16T11:06:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:26+00:00",
+  "content_updated_at": "2026-11-16T11:06:26+00:00",
+  "path": "articles/google/2022/6d057546f0b1892a7318",
+  "classification_input_hash": "1e2bf3dd282f2074bfb3236ba1a75ecea1c27f3f5c507ea69b3eede44c256d21"
+}

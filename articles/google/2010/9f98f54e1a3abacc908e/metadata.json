@@ -1,0 +1,47 @@
+{
+  "id": "9f98f54e1a3abacc908e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/new-ability-to-removeinclude-individual.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "New ability to remove/include individual users from contact sharing",
+  "published_at": "2010-05-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2128454267286147842",
+  "aliases": [],
+  "feed_published_at": "2010-05-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/new-ability-to-removeinclude-individual.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-05-05",
+  "content_hash": "2b4bce4bf31348deaa9f4778dc03ba654aa01b9b4c76b1b2b39e324c51219489",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/new-ability-to-removeinclude-individual.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Administrators now have the ability to remove individual users from appearing in contact sharing"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/9f98f54e1a3abacc908e",
+  "classification_input_hash": "220889f5e417cb0660c84b60f4c6e90554928729f3ad859d26bf24c70a3284de"
+}

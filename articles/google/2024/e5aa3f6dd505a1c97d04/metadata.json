@@ -1,0 +1,43 @@
+{
+  "id": "e5aa3f6dd505a1c97d04",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:15+00:00",
+  "title": "Meet Willow, our state-of-the-art quantum chip",
+  "published_at": "2024-12-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip",
+  "description": "Our new quantum chip demonstrates error correction and performance that paves the way to a useful, large-scale quantum computer.",
+  "author": {
+    "@type": "Person",
+    "name": "Hartmut Neven"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7ead878d8d6559a722781ce23fc90aebc0788ca7a3e62d1d8fde2e0805be7832",
+  "word_count": 1605,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip",
+  "last_checked_at": "2026-11-16T11:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:22+00:00",
+  "content_updated_at": "2026-11-16T11:05:22+00:00",
+  "path": "articles/google/2024/e5aa3f6dd505a1c97d04",
+  "classification_input_hash": "87cebf1e7a90936c62207fb5f1afe238d7921d9a2f4f5f17a45d103158830e96"
+}

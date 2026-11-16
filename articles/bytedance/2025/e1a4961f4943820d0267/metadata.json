@@ -8,6 +8,8 @@
   "title": "Built on Seed1.6-Flash, Seed-1.6-Embedding Launched",
   "published_at": "2025-06-28",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/foundation"
   ],
   "feed_published_at": "2025-06-28",
@@ -40,5 +42,10 @@
   "first_archived_at": "2026-11-16T08:39:17+00:00",
   "content_updated_at": "2026-11-16T08:39:17+00:00",
   "path": "articles/bytedance/2025/e1a4961f4943820d0267",
-  "classification_input_hash": "e70713f088627905fb0212684fd329a9082839ed2afbe07954b1d9cfaca1476c"
+  "classification_input_hash": "e70713f088627905fb0212684fd329a9082839ed2afbe07954b1d9cfaca1476c",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-1-6-embedding-基于-seed1-6-flash-构建的多模态向量化模型"
+  ],
+  "source_identity": "seed:1788493128340",
+  "source_language": "en"
 }

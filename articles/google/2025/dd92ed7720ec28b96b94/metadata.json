@@ -1,0 +1,47 @@
+{
+  "id": "dd92ed7720ec28b96b94",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home-launch",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:42+00:00",
+  "title": "Gemini for Home: The helpful home gets an AI upgrade",
+  "published_at": "2025-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home-launch",
+  "description": "Learn more about Gemini for Home, powering new, smarter AI features for Google Nest and other smart home products.",
+  "author": {
+    "@type": "Person",
+    "name": "Anish Kattukaran"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b763d5bdb45ae464559c0da90b871fa34fecc234afb72229d0655646ffe577ff",
+  "word_count": 2229,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home-launch",
+  "last_checked_at": "2026-11-16T11:34:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini for Home fixes this by moving from simply alerting and recording to interpreting and understanding."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:53+00:00",
+  "content_updated_at": "2026-11-16T11:34:53+00:00",
+  "path": "articles/google/2025/dd92ed7720ec28b96b94",
+  "classification_input_hash": "a9426fee87dfc34fa4788019cb9349e03715abca9bfa0f76954ec6130a62cf96"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "4b28e57a02854b3793af",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/how-evolutionary-selection-can-train-more-capable-self-driving-cars",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:23+00:00",
+  "title": "How evolutionary selection can train more capable self-driving cars",
+  "published_at": "2019-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/how-evolutionary-selection-can-train-more-capable-self-driving-cars",
+  "description": "Waymo’s self-driving vehicles employ neural networks to perform many driving tasks, from detecting objects and predicting how others will behave, to planning a car's next moves. Training an individua…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yu-hsin Chen"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "62634e34b979df249ae92cd442f1fd06453b280b08a6308c14319a5b59ed4472",
+  "word_count": 1440,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/how-evolutionary-selection-can-train-more-capable-self-driving-cars",
+  "last_checked_at": "2026-11-16T11:04:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:31+00:00",
+  "content_updated_at": "2026-11-16T11:04:31+00:00",
+  "path": "articles/google/2019/4b28e57a02854b3793af",
+  "classification_input_hash": "983f49d59d13bc687a72a6067b9ee17d12932b0c50150557a41b472d68b4d440"
+}

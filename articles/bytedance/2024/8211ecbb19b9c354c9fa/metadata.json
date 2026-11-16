@@ -1,0 +1,47 @@
+{
+  "id": "8211ecbb19b9c354c9fa",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:30:20+00:00",
+  "url": "https://seed.bytedance.com/en/blog/peking-university-bytedance-doubao-large-model-system-software-joint-laboratory-established-focusing-on-key-issues-in-ai-system-software",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true"
+  ],
+  "title": "Peking University-ByteDance \"Doubao Large Model System Software Joint Laboratory\" established, focusing on key issues in AI system software",
+  "published_at": "2024-12-12",
+  "source_language": "en",
+  "source_identity": "seed:1763524154681",
+  "aliases": [],
+  "feed_published_at": "2024-12-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:30:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/peking-university-bytedance-doubao-large-model-system-software-joint-laboratory-established-focusing-on-key-issues-in-ai-system-software",
+  "description": "Peking University-ByteDance \"Doubao Large Model System Software Joint Laboratory\" established, focusing on key issues in AI system software",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-12",
+  "content_hash": "284c8f9feb1442e646245f0b827fe25a03f8b86ce37a0f09a80799c1cbf6d5fd",
+  "word_count": 1477,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/peking-university-bytedance-doubao-large-model-system-software-joint-laboratory-established-focusing-on-key-issues-in-ai-system-software",
+  "last_checked_at": "2026-11-16T11:30:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we will continue to explore innovations in model architecture, training frameworks, and inference optimization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:30:48+00:00",
+  "content_updated_at": "2026-11-16T11:30:48+00:00",
+  "path": "articles/bytedance/2024/8211ecbb19b9c354c9fa",
+  "classification_input_hash": "d6b5764ba9545807317ae6f7c40e8bd472432cd36122ea8cd568c31d8d0b459f"
+}

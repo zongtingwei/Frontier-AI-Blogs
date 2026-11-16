@@ -1,0 +1,56 @@
+{
+  "id": "66012e264fa72f8d874b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/tracing-the-evolution-of-proteins-back-to-the-origin-of-life",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:47+00:00",
+  "title": "Tracing the evolution of proteins back to the origin of life",
+  "published_at": "2022-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/tracing-the-evolution-of-proteins-back-to-the-origin-of-life",
+  "description": "Looking hundreds of millions of years into a protein’s past with AlphaFold to learn about the beginnings of life itself. Pedro Beltrao is a geneticist at ETH Zurich in Switzerland. He shares his Alph…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3a0631d48115e005a8816764f71cdde71c3696205707e9b2fe0a8664a932c915",
+  "word_count": 569,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/tracing-the-evolution-of-proteins-back-to-the-origin-of-life",
+  "last_checked_at": "2026-11-16T11:04:54+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Using AlphaFold and comparing the three-dimensional shape of proteins, it retains the signal for extended time",
+    "life-sciences": "the 3D structure of proteins is conserved for longer than the sequence that encodes that shape."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:54+00:00",
+  "content_updated_at": "2026-11-16T11:04:54+00:00",
+  "path": "articles/google/2022/66012e264fa72f8d874b",
+  "classification_input_hash": "ad2e60b9cda8a01e816613047f9ca7fdf173a508c6efbe123a08eb2d458651c2"
+}

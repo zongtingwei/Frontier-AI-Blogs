@@ -1,0 +1,47 @@
+{
+  "id": "80d12e64233d14e61a02",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/new-security-and-connectivity-features.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "New security and connectivity features for Android users",
+  "published_at": "2011-04-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2638018021835707266",
+  "aliases": [],
+  "feed_published_at": "2011-04-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/new-security-and-connectivity-features.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-07",
+  "content_hash": "c82000a8ee2edf976e8601cab8119f9c062e9afab77ae5f05871d59e530393ca",
+  "word_count": 230,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/new-security-and-connectivity-features.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Find contact information for any user in your company’s directory via the Lookup App"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/80d12e64233d14e61a02",
+  "classification_input_hash": "68e2b3f0536f57cceb7eb9914e2a929b61ade6feae19fa549d789938fe430e34"
+}

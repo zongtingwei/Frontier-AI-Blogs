@@ -1,0 +1,82 @@
+{
+  "id": "b9a55bef2849cfcbb3ac",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-ai-to-predict-retinal-disease-progression",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:41+00:00",
+  "title": "Using AI to predict retinal disease progression",
+  "published_at": "2020-05-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/using-ai-to-predict-retinal-disease-progression",
+  "description": "Vision loss among the elderly is a major healthcare issue: about one in three people have some vision-reducing disease by the age of 65. Age-related macular degeneration (AMD) is the most common caus…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jason Yim"
+    },
+    {
+      "@type": "Person",
+      "name": "Reena Chopra"
+    },
+    {
+      "@type": "Person",
+      "name": "Jeffrey De Fauw"
+    },
+    {
+      "@type": "Person",
+      "name": "Joseph Ledsam"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1904.05478",
+    "https://github.com/Google-Health/imaging-research/tree/master/wet-amd-prediction",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1904.05478",
+      "label": "exAMD"
+    },
+    {
+      "url": "https://github.com/Google-Health/imaging-research/tree/master/wet-amd-prediction",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/Google-Health/imaging-research/tree/master/wet-amd-prediction",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "873945952ee40e5038a45a7b6338361ea4f078840592221d89aa506cde774f9f",
+  "word_count": 1625,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-ai-to-predict-retinal-disease-progression",
+  "last_checked_at": "2026-11-16T11:04:48+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "We demonstrate that our system is able to perform as well as, or better than, clinicians at predicting whether an eye will convert to exAMD in the next 6 months."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:48+00:00",
+  "content_updated_at": "2026-11-16T11:04:48+00:00",
+  "path": "articles/google/2020/b9a55bef2849cfcbb3ac",
+  "classification_input_hash": "c8baa5f28e2ee2c51aa643ab7a03814600ffaa80c8a5d1833340940f08e98827"
+}

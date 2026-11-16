@@ -1,0 +1,47 @@
+{
+  "id": "f43dbaaa2d94e8084724",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/06/ability-to-enforce-2-step-verification.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Ability to enforce 2-step verification for users",
+  "published_at": "2012-06-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5130356515570285106",
+  "aliases": [],
+  "feed_published_at": "2012-06-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/06/ability-to-enforce-2-step-verification.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-06-20",
+  "content_hash": "3636d4170a3d09d0f7166271d7b50b8dc684306e012d387dd5729cae9c61bba1",
+  "word_count": 79,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/06/ability-to-enforce-2-step-verification.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Domain admins now have the ability to enforce 2-step verification for users in their domain through the control panel."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/f43dbaaa2d94e8084724",
+  "classification_input_hash": "7bbcc996e3029167f6ad0c3f3ff50be68937d67e476cea2ababe3ceef7354866"
+}

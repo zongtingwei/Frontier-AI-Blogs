@@ -1,0 +1,47 @@
+{
+  "id": "6d123a7e35f04d8ea8b7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-business-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:42+00:00",
+  "title": "5 ways to use NotebookLM Plus for your business",
+  "published_at": "2025-01-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-business-tips",
+  "description": "NotebookLM Plus can be used for businesses and larger organizations. Here are five tips to get started with NotebookLM.",
+  "author": {
+    "@type": "Person",
+    "name": "Kelly Schaefer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e1834035013666cdc815afdd4ace863fe43e0a6fe91ecd7831916b8e72d5b961",
+  "word_count": 600,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-business-tips",
+  "last_checked_at": "2026-11-16T11:18:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These centralized resources can be used to streamline onboarding, so new employees get quick access to essential information"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:52+00:00",
+  "content_updated_at": "2026-11-16T11:18:52+00:00",
+  "path": "articles/google/2025/6d123a7e35f04d8ea8b7",
+  "classification_input_hash": "7c9726ae1458ce74ad66de4007b7bfe37a69c66077554398d12ed2089a1836bb"
+}

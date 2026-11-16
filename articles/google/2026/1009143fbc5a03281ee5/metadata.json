@@ -1,0 +1,56 @@
+{
+  "id": "1009143fbc5a03281ee5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/mental-health-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:22+00:00",
+  "title": "An update on our mental health work",
+  "published_at": "2026-04-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/mental-health-updates",
+  "description": "We’re sharing an update on our mental health work, including some new changes to better connect people with the right information.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Megan Jones Bell"
+  },
+  "resources": [
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/designing-gemini-apps-youth.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/designing-gemini-apps-youth.pdf",
+      "label": "existing specific protections for minors"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "f4af215d0b52ffeaed10053f8b374738e500396dd3056025cfccc909fe0bff41",
+  "word_count": 739,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/mental-health-updates",
+  "last_checked_at": "2026-11-16T11:05:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We have trained Gemini not to agree with or reinforce false beliefs, and instead gently distinguish subjective experience from objective fact.",
+    "life-sciences": "When a conversation might signal a user may need information about mental health Gemini will surface a redesigned \"Help is available\" module — developed with clinical experts — to provide more effective and immediate connections to care."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:29+00:00",
+  "content_updated_at": "2026-11-16T11:05:29+00:00",
+  "path": "articles/google/2026/1009143fbc5a03281ee5",
+  "classification_input_hash": "16d819c52dcdfa3f51ef3dac9d75902de452b6256269eba88cb8df95972fcca2"
+}

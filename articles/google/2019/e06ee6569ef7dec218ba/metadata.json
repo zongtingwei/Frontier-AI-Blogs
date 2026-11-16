@@ -1,0 +1,43 @@
+{
+  "id": "e06ee6569ef7dec218ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/be-internet-awesome-media-literacy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-06-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:12+00:00",
+  "title": "Helping kids learn to evaluate what they see online",
+  "published_at": "2019-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-06-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/be-internet-awesome-media-literacy",
+  "description": "Be Internet Awesome adds new media literacy lessons in its digital safety and citizenship program to help kids spot disinformation online.",
+  "author": {
+    "@type": "Person",
+    "name": "Amy Mascott"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e4a99b37f3a98372e22a15342fea7ce8d7b5a53b63023db031aedffcd0b1360f",
+  "word_count": 403,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/be-internet-awesome-media-literacy",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/e06ee6569ef7dec218ba",
+  "classification_input_hash": "fcc9afc8563e60f515c68576be99f511db8480a6e165bd15a620f94ca1ab5fba"
+}

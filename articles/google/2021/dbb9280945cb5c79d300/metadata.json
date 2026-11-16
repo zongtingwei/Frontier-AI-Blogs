@@ -1,0 +1,47 @@
+{
+  "id": "dbb9280945cb5c79d300",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/abuse-notification-emails-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "New notifications when Drive content violates abuse program policies ",
+  "published_at": "2021-12-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5481566200682548435",
+  "aliases": [],
+  "feed_published_at": "2021-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/abuse-notification-emails-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-14",
+  "content_hash": "bc836bdb5ccc0b36618acc7e8a7d631968a8083d9fd1194b80bdfc46b00d9ba2",
+  "word_count": 240,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/abuse-notification-emails-google-drive.html",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the owner of the item in Google Drive will receive an email notifying them of the action taken, and alerting them of how to request a review"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2021/dbb9280945cb5c79d300",
+  "classification_input_hash": "04a610615f8a28d0978d6dbe17019aa1894e314fe50a05d1108776f87f53799a"
+}

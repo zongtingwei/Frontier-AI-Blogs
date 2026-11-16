@@ -1,0 +1,47 @@
+{
+  "id": "f1f6f831a423dbf3403d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/refine-in-chat-additional-language-support.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Expanding language support for refining messages with Gemini in Google Chat",
+  "published_at": "2026-05-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1921880468139610628",
+  "aliases": [],
+  "feed_published_at": "2026-05-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:05+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/refine-in-chat-additional-language-support.html",
+  "language": "en",
+  "page_published_at": "2026-05-14",
+  "content_hash": "5e06ef3690fc0368042599a983155c28cb5ffa80ba403e8e0e92c78a2ffdcb94",
+  "word_count": 275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/refine-in-chat-additional-language-support.html",
+  "last_checked_at": "2026-11-16T11:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By leveraging Gemini to adjust wording, grammar, and spelling, users can communicate more effectively across different languages and regions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:05+00:00",
+  "content_updated_at": "2026-11-16T11:05:05+00:00",
+  "path": "articles/google/2026/f1f6f831a423dbf3403d",
+  "classification_input_hash": "ebe22d7953848bb82bda6b0bc29b3fede78bba0d9fc3f30fa2c78bb21032f7e7"
+}

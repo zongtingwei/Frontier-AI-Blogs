@@ -1,0 +1,49 @@
+{
+  "id": "21c8440db86e9c0ccf6c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-expansion",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:22+00:00",
+  "title": "Expanding access to Opal, our no-code AI mini-app builder",
+  "published_at": "2025-10-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-expansion",
+  "description": "We’re bringing Opal to 15 new countries and making it even easier to build.",
+  "author": {
+    "@type": "Person",
+    "name": "Megan Li"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "357da222ee3b023a2ee1e8fd6aebe1005930dd059d2f0cf0e08cee672f0ac2df",
+  "word_count": 406,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/opal-expansion",
+  "last_checked_at": "2026-11-16T11:19:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "give users the ability to build AI-powered mini-apps, using just natural language — no coding required.",
+    "productivity": "Whether you’re automating a complex business process, accelerating your marketing efforts or bringing a creative vision to life, Opal is here to help you build."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:30+00:00",
+  "content_updated_at": "2026-11-16T11:19:30+00:00",
+  "path": "articles/google/2025/21c8440db86e9c0ccf6c",
+  "classification_input_hash": "b9f8afa258f6f8bc831511f2bebccf9eb6a930b967bb699bb349b0e167dde081"
+}

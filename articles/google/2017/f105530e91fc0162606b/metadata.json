@@ -1,0 +1,43 @@
+{
+  "id": "f105530e91fc0162606b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-enterprise-technology-next-step-computing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-03-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:15+00:00",
+  "title": "Google Cloud: enterprise technology for the Next step in computing",
+  "published_at": "2017-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-03-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-enterprise-technology-next-step-computing",
+  "description": "Today, and over the next three days at Google Cloud Next ‘17, hundreds of Googlers, assisted by thousands of our customers and partners, will show new ways that businesses can imagine, learn and build with Google Cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b405900d8da883aceda76c6fa464c8758fbb652ec70c789dac040076f81f7729",
+  "word_count": 614,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-enterprise-technology-next-step-computing",
+  "last_checked_at": "2026-11-16T11:21:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:26+00:00",
+  "content_updated_at": "2026-11-16T11:21:26+00:00",
+  "path": "articles/google/2017/f105530e91fc0162606b",
+  "classification_input_hash": "3c4905bc923d183b023c4749c7dcfcc908dc5f033d8fe6e9db43ab9a1479e4c2"
+}

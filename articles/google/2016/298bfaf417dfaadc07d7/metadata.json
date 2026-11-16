@@ -1,0 +1,54 @@
+{
+  "id": "298bfaf417dfaadc07d7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/08/inbox-by-gmail-evolving-the-inbox.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Inbox by Gmail: Evolving the inbox to save you time",
+  "published_at": "2016-08-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8199833992044816454",
+  "aliases": [],
+  "feed_published_at": "2016-08-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/08/inbox-by-gmail-evolving-the-inbox.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2016-08-09",
+  "content_hash": "23e5c32be505252b245d5ed8a1336a6eb09ff1bc0b011b1e50180a585d4351b8",
+  "word_count": 471,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/08/inbox-by-gmail-evolving-the-inbox.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help you organize your email and save you time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/298bfaf417dfaadc07d7",
+  "classification_input_hash": "ce4f2565d6b49245a4bea9da8f0e1ead227f33bce3486cd22d9e05bf99489390"
+}

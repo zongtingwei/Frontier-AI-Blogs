@@ -1,0 +1,47 @@
+{
+  "id": "500403611e9e1e18f51a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/streamlining-admin-controls-for-gemini-enterprise-in-the-Google-Workspace-Admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Streamlining admin controls for Gemini Enterprise in the Google Workspace Admin console",
+  "published_at": "2026-04-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7640742382887673829",
+  "aliases": [],
+  "feed_published_at": "2026-04-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:13+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/streamlining-admin-controls-for-gemini-enterprise-in-the-Google-Workspace-Admin-console.html",
+  "language": "en",
+  "page_published_at": "2026-04-17",
+  "content_hash": "fa00f70e955a3a2f6b5e32f39bdf142a6dbb15b60f97cd0d1257d086fdcfa063",
+  "word_count": 326,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/streamlining-admin-controls-for-gemini-enterprise-in-the-Google-Workspace-Admin-console.html",
+  "last_checked_at": "2026-11-16T11:05:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "While we’ve unified the service on/off switch for all Gemini Enterprise editions, we’ve maintained independent controls over access to Workspace data based on your license."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:13+00:00",
+  "content_updated_at": "2026-11-16T11:05:13+00:00",
+  "path": "articles/google/2026/500403611e9e1e18f51a",
+  "classification_input_hash": "758b3df996cccc3ef4e423cf905cdb2ca8014f5d4c1283ff6c6f4c7bc60e916a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e3b34dca226ac3c66f07",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/05/more-control-apps-script-policies-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "More admin control over Apps Script projects with Google Cloud Console management ",
+  "published_at": "2019-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9131527402403791282",
+  "aliases": [],
+  "feed_published_at": "2019-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/05/more-control-apps-script-policies-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-05-16",
+  "content_hash": "e61b7ae517ee6c4fa6f0463c067af567efcc4c924eda8c036cfb80db7fec3d40",
+  "word_count": 462,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/05/more-control-apps-script-policies-google.html",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Developers no longer need to visit the Cloud Console to enable Google APIs - simply enabling it in the Apps Script editor is now all that’s needed"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/e3b34dca226ac3c66f07",
+  "classification_input_hash": "746e312c589eb34271e380fdebc484574c6288696320277564e39cad929b92e8"
+}

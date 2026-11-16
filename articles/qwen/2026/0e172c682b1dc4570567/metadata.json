@@ -8,7 +8,8 @@
   "title": "Qwen-VLA: From Understanding the World to Acting in It",
   "published_at": "2026-05-29",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-05-29",
   "date_source": "official_feed",
@@ -36,5 +37,8 @@
   "first_archived_at": "2026-11-16T08:39:02+00:00",
   "content_updated_at": "2026-11-16T08:39:02+00:00",
   "path": "articles/qwen/2026/0e172c682b1dc4570567",
-  "classification_input_hash": "94bd7104114919b68712e37551e5707f7e30171c0c2d99b8c38055bba007c9a0"
+  "classification_input_hash": "94bd7104114919b68712e37551e5707f7e30171c0c2d99b8c38055bba007c9a0",
+  "aliases": [],
+  "source_identity": "qwen:qwenvla",
+  "source_language": "en-US"
 }

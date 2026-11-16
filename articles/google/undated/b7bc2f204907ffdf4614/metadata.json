@@ -1,0 +1,51 @@
+{
+  "id": "b7bc2f204907ffdf4614",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Imagen 3",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2408.07009",
+  "canonical_url": "https://arxiv.org/pdf/2408.07009",
+  "final_url": "https://arxiv.org/pdf/2408.07009",
+  "aliases": [
+    "https://arxiv.org/pdf/2408.07009"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/b7bc2f204907ffdf4614",
+  "content_hash": "e252014c3542d364d75aa30b2ee3418af9eb55624b65af0eb0a2bb41c65bc8b0",
+  "file_hash": "5e573e82919e41f1f79f28cf5acadfe5dc2317fc5deaee3dd6dab9d3340fa0e8",
+  "file_path": "files/5e573e82919e41f1f79f28cf5acadfe5dc2317fc5deaee3dd6dab9d3340fa0e8.pdf",
+  "pages": 35,
+  "extraction_quality": {
+    "pages": 35,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "5e573e82919e41f1f79f28cf5acadfe5dc2317fc5deaee3dd6dab9d3340fa0e8",
+      "content_hash": "e252014c3542d364d75aa30b2ee3418af9eb55624b65af0eb0a2bb41c65bc8b0",
+      "path": "files/5e573e82919e41f1f79f28cf5acadfe5dc2317fc5deaee3dd6dab9d3340fa0e8.pdf",
+      "archived_at": "2026-11-16T15:35:38+00:00"
+    }
+  ],
+  "word_count": 13857,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:38+00:00",
+  "last_checked_at": "2026-11-16T15:35:38+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-august-2024"
+  ],
+  "content_updated_at": "2026-11-16T15:35:38+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:38+00:00"
+}

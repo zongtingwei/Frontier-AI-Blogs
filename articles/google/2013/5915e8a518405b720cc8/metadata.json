@@ -1,0 +1,43 @@
+{
+  "id": "5915e8a518405b720cc8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-shedding-more-light",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:04+00:00",
+  "title": "Transparency Report: Shedding more light on National Security Letters",
+  "published_at": "2013-03-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-shedding-more-light",
+  "description": "Starting today, we’re now including data about NSLs in our Transparency Report.",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Salgado"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2a6ae01095ace9c8132e94acff6ff46c57081eab3267faafadca24b6be75fa33",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-shedding-more-light",
+  "last_checked_at": "2026-11-16T11:13:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:11+00:00",
+  "content_updated_at": "2026-11-16T11:13:11+00:00",
+  "path": "articles/google/2013/5915e8a518405b720cc8",
+  "classification_input_hash": "aff28907120749a32e0cbe0a93a8f815ee68c2c7c3134ed5ad21c99e1fc32bf9"
+}

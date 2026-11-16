@@ -1,0 +1,47 @@
+{
+  "id": "64ccd222c23b4b0aa5ea",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/10/new-domain-management-features-in-admin.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New domain management features in the Admin SDK",
+  "published_at": "2015-10-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-771674488906823886",
+  "aliases": [],
+  "feed_published_at": "2015-10-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/10/new-domain-management-features-in-admin.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-10-05",
+  "content_hash": "9873a8382e19293565fbd01f419f38d5104a4f307783f717ec8b0bbf322f0e92",
+  "word_count": 284,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/10/new-domain-management-features-in-admin.html",
+  "last_checked_at": "2026-11-16T11:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These new APIs let you programmatically manage domains for your Google Apps account"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:22+00:00",
+  "content_updated_at": "2026-11-16T11:13:22+00:00",
+  "path": "articles/google/2015/64ccd222c23b4b0aa5ea",
+  "classification_input_hash": "c522aa9307e15a196cdd876a1d71e53b12bed0fd43ec4fd6d963cab352a60d45"
+}

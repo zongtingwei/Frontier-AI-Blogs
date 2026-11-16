@@ -1,0 +1,47 @@
+{
+  "id": "309cbb6143d11db35d3e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/09/use-google-drive-and-files-app-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Use Google Drive and the Files app to organize content on your iOS 11 device",
+  "published_at": "2017-09-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-101178392141369364",
+  "aliases": [],
+  "feed_published_at": "2017-09-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/09/use-google-drive-and-files-app-to.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-09-28",
+  "content_hash": "12b151cf418f280821fdf6d0e660f312c96e5c40dc34db7a2aeb0956bcb54b6e",
+  "word_count": 222,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/09/use-google-drive-and-files-app-to.html",
+  "last_checked_at": "2026-11-16T11:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With Google Drive, you can access and edit your files across the many devices and platforms you work on."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:52+00:00",
+  "content_updated_at": "2026-11-16T11:12:52+00:00",
+  "path": "articles/google/2017/309cbb6143d11db35d3e",
+  "classification_input_hash": "ff2332aab86858a76378c49f5562bb557551695a9b2f69c2441e03e5b4f648ab"
+}

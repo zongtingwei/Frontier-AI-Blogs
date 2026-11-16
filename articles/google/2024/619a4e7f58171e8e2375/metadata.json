@@ -1,0 +1,72 @@
+{
+  "id": "619a4e7f58171e8e2375",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:21+00:00",
+  "title": "AI achieves silver-medal standard solving International Mathematical Olympiad problems",
+  "published_at": "2024-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level",
+  "description": "Breakthrough models AlphaProof and AlphaGeometry 2 solve advanced reasoning problems in mathematics",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaProof team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "AlphaGeometry team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d3505ed209626ecf47cad79925345a540fb5a423db3959600f1b809a2c6c0604",
+  "word_count": 1658,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level",
+  "last_checked_at": "2026-11-16T11:06:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Each proof that was found and verified is used to reinforce AlphaProof’s language model, enhancing its ability to solve subsequent, more challenging problems."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:26+00:00",
+  "content_updated_at": "2026-11-16T11:06:26+00:00",
+  "path": "articles/google/2024/619a4e7f58171e8e2375",
+  "classification_input_hash": "305c71139c3b1770d6ebedcbbbd68c330d566757e7206ca2de3ede353883d65f"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3d224c74d579752db878",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/02/translation-and-undo-smartquotes-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Translation and undo smartquotes in documents",
+  "published_at": "2010-07-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2745040932848939075",
+  "aliases": [],
+  "feed_published_at": "2010-07-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/02/translation-and-undo-smartquotes-in.html",
+  "language": "en",
+  "page_published_at": "2010-07-27",
+  "content_hash": "b001c35d041b23c1b4a507ad9c8dc3523db033b89947d72f05cf0b872886932e",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/02/translation-and-undo-smartquotes-in.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Docs now supports automatic translation into 53 different languages."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/3d224c74d579752db878",
+  "classification_input_hash": "bb8f15d3fce8db2c5872238aeae5347b868d315ebd08007cf0889b8966b81969"
+}

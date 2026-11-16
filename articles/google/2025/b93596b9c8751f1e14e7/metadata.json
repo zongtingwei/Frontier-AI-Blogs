@@ -1,0 +1,49 @@
+{
+  "id": "b93596b9c8751f1e14e7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-examples-demos",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:20+00:00",
+  "title": "15 examples of what Gemini 3 can do",
+  "published_at": "2025-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-examples-demos",
+  "description": "Learn how Gemini 3, Google’s latest model, can help you learn anything, build anything and plan anything.",
+  "author": {
+    "@type": "Person",
+    "name": "Zahra Thompson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b3601fb4feaebc38af05ec8bcd730defd678e4a8ec3bfae2994a05921cb1f9e3",
+  "word_count": 1298,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-examples-demos",
+  "last_checked_at": "2026-11-16T11:09:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Dynamic view uses the model’s agentic coding capabilities to design and code a custom user interface in real-time, perfectly suited to your prompt.",
+    "productivity": "With just a recording of your practice presentation and your slides, Gemini 3 can act as your presentation coach."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:27+00:00",
+  "content_updated_at": "2026-11-16T11:09:27+00:00",
+  "path": "articles/google/2025/b93596b9c8751f1e14e7",
+  "classification_input_hash": "16f281b3281694664d3902b741b52d946af850dfc943fe6a33380597cd44b6a9"
+}

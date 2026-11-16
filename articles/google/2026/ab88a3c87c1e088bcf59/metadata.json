@@ -1,0 +1,76 @@
+{
+  "id": "ab88a3c87c1e088bcf59",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:56+00:00",
+  "title": "DiffusionGemma: 4x faster text generation",
+  "published_at": "2026-06-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation",
+  "description": "An overview of DiffusionGemma, an exceptionally fast text generation model with up to 4x faster speeds.",
+  "author": {
+    "@type": "Person",
+    "name": "Brendan O&#x27;Donoghue"
+  },
+  "resources": [
+    "https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/guides/dllm/diffusiongemma.md",
+    "https://github.com/google/hackable_diffusion",
+    "https://huggingface.co/collections/RedHatAI/diffusiongemma-26b-a4b-it",
+    "https://huggingface.co/collections/mlx-community/diffusiongemma",
+    "https://huggingface.co/google/diffusiongemma-26B-A4B-it"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/mlx-community/diffusiongemma",
+      "label": "MLX"
+    },
+    {
+      "url": "https://huggingface.co/collections/RedHatAI/diffusiongemma-26b-a4b-it",
+      "label": "Red Hat"
+    },
+    {
+      "url": "https://huggingface.co/google/diffusiongemma-26B-A4B-it",
+      "label": "Hugging Face Transformers"
+    },
+    {
+      "url": "https://github.com/google/hackable_diffusion",
+      "label": "Hackable Diffusion"
+    },
+    {
+      "url": "https://github.com/NVIDIA-NeMo/Automodel/blob/main/docs/guides/dllm/diffusiongemma.md",
+      "label": "NeMo"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "73fea0c7c2c159476138cdea8dbc7898b04c6381bfef79236640be2589f0f4a8",
+  "word_count": 936,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation",
+  "last_checked_at": "2026-11-16T11:04:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Instead of predicting words sequentially, it drafts an entire 256-token paragraph simultaneously.",
+    "productivity": "For rapid experimentation, we are releasing a fine-tuning tutorial using [Hackable Diffusion](https://github.com/google/hackable_diffusion), a modular JAX toolbox designed for composability."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:59+00:00",
+  "content_updated_at": "2026-11-16T11:04:59+00:00",
+  "path": "articles/google/2026/ab88a3c87c1e088bcf59",
+  "classification_input_hash": "72c65d37bcc0df7790cb79b1ab307df1f7ce88f08c574dcd24d7b34904f2e4a5"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5490bc92fe41ddbce5d9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/01/view-google-slides-speaker-notes-in-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "View speaker notes while presenting Google Slides in Google Meet",
+  "published_at": "2023-01-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2663821029456589553",
+  "aliases": [],
+  "feed_published_at": "2023-01-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/01/view-google-slides-speaker-notes-in-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-01-12",
+  "content_hash": "0cc39c3d724118bd4ddb8ad4af275e64a34754fcf3835eaeaa3f40789750e63e",
+  "word_count": 233,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/01/view-google-slides-speaker-notes-in-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now view your speaker notes within Google Meet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2023/5490bc92fe41ddbce5d9",
+  "classification_input_hash": "1d25258bc3f94023663f58d39be01a2c7a773cf6f5a1430fe539cf981577647b"
+}

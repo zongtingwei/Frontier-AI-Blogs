@@ -1,0 +1,51 @@
+{
+  "id": "c1a8c60a7996961176f4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Distributional AGI Safety",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.16856",
+  "canonical_url": "https://arxiv.org/pdf/2512.16856",
+  "final_url": "https://arxiv.org/pdf/2512.16856",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.16856"
+  ],
+  "published_at": "2026-05-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/c1a8c60a7996961176f4",
+  "content_hash": "bf2cc6763d08591e496a7d96baa2d82a78f788b27c05c279d3a594a997ee351c",
+  "file_hash": "0d57f8961ff51520c905d0dcd7b822222c3c36852a544d1cba2ead045dbc0384",
+  "file_path": "files/0d57f8961ff51520c905d0dcd7b822222c3c36852a544d1cba2ead045dbc0384.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0d57f8961ff51520c905d0dcd7b822222c3c36852a544d1cba2ead045dbc0384",
+      "content_hash": "bf2cc6763d08591e496a7d96baa2d82a78f788b27c05c279d3a594a997ee351c",
+      "path": "files/0d57f8961ff51520c905d0dcd7b822222c3c36852a544d1cba2ead045dbc0384.pdf",
+      "archived_at": "2026-11-16T15:31:57+00:00"
+    }
+  ],
+  "word_count": 15558,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:57+00:00",
+  "last_checked_at": "2026-11-16T15:31:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research"
+  ],
+  "content_updated_at": "2026-11-16T15:31:57+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:57+00:00"
+}

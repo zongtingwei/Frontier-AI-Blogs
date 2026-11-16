@@ -1,0 +1,47 @@
+{
+  "id": "614413259790ae5f2b8a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/find-job-with-google-ai-tools",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:55+00:00",
+  "title": "Try these 3 Google AI tools to help find your next job.",
+  "published_at": "2026-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-26",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/find-job-with-google-ai-tools",
+  "description": "Use Google AI tools — like Career Dreamer, NotebookLM and Gemini Live — for resumes, cover letters, interview prep and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dd5d166aa6892bb16d20e6e87ef6dda3ca9e5e4b624c1532df0385118b7248a5",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/find-job-with-google-ai-tools",
+  "last_checked_at": "2026-11-16T11:04:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Practice answering sample interview questions, and ask it for live feedback on your responses."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:57+00:00",
+  "content_updated_at": "2026-11-16T11:04:57+00:00",
+  "path": "articles/google/2026/614413259790ae5f2b8a",
+  "classification_input_hash": "8900925ca1d86e5638e99cac16672013410115a82fca929bcf4add1e6a28b98b"
+}

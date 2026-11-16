@@ -1,0 +1,49 @@
+{
+  "id": "39bf1c6886026264f9ff",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-tools-jules-api",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:05+00:00",
+  "title": "New ways to build with Jules, our AI coding agent",
+  "published_at": "2025-10-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-tools-jules-api",
+  "description": "We're giving you more control and flexibility by expanding where and how you can use Jules, Google’s AI-powered coding agent. Jules helps developers go from idea to working code faster by assisting with tasks across the software development workflow: generating code, fixing bugs, writing tests, improving performance and more. Jules is designed to act like a collaborator, working alongside you as you build your project.Today, we’re introducing Jules Tools, our new lightweight, command-line interface, and we’re sharing an early look at the Jules API, which will allow you to integrate Jules directly into your own systems and workflows.Jules ToolsJules Tools is our new command-line interface, allowing you to bring Jules directly into your terminal, where you can start, stop and verify tasks right next to your own commands. It’s the simplest way to move from talking to Jules in chat to running alongside it in your actual workflow.",
+  "author": {
+    "@type": "Person",
+    "name": "Kathy Korevec"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3b2eee7cf05a45f6a1fc95d1ed098f700fbc51f675d5f74bfeb87c70ef829e21",
+  "word_count": 452,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-tools-jules-api",
+  "last_checked_at": "2026-11-16T11:19:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Jules helps developers go from idea to working code faster by assisting with tasks across the software development workflow: generating code, fixing bugs, writing tests, improving performance and more.",
+    "productivity": "You can trigger tasks when a bug is filed in Slack, wire Jules into your CI/CD pipeline and extend to new surfaces where you want Jules to be present."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:16+00:00",
+  "content_updated_at": "2026-11-16T11:19:16+00:00",
+  "path": "articles/google/2025/39bf1c6886026264f9ff",
+  "classification_input_hash": "e1af827db2cdcb6e8b1ef11a70f2bfaa28c89e2e69683b282ec2bafc9c94733a"
+}

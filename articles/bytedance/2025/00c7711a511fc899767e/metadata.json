@@ -1,0 +1,58 @@
+{
+  "id": "00c7711a511fc899767e",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "Seed Research | New ultra-sparse architecture reduces inference costs by up to 83% compared to MoE!",
+  "published_at": "2025-02-12",
+  "source_language": "en",
+  "source_identity": "seed:1763522793930",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-research-全新超稀疏架构-推理成本较-moe-最高可降-83"
+  ],
+  "feed_published_at": "2025-02-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe",
+  "description": "Seed Research | New ultra-sparse architecture reduces inference costs by up to 83% compared to MoE!",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2411.12364"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2411.12364",
+      "label": "https://arxiv.org/abs/2411.12364"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-02-12",
+  "content_hash": "793f5f0427f37923bd48783ab2e76e1e539ff689227b82f710c2ae9134ba9c1d",
+  "word_count": 1695,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-research-new-ultra-sparse-architecture-reduces-inference-costs-by-up-to-83-compared-to-moe",
+  "last_checked_at": "2026-11-16T11:19:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This research points to a promising direction for developing more efficient and scalable language models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:42+00:00",
+  "content_updated_at": "2026-11-16T11:19:42+00:00",
+  "path": "articles/bytedance/2025/00c7711a511fc899767e",
+  "classification_input_hash": "2083e6a06901a2417226f030a01e8889e26f88fb3e6fb074ff90a1f08365136b"
+}

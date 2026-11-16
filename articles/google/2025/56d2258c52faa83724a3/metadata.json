@@ -1,0 +1,47 @@
+{
+  "id": "56d2258c52faa83724a3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/how-we-built-gemini-robotics",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:25+00:00",
+  "title": "How we built the new family of Gemini Robotics models",
+  "published_at": "2025-04-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/how-we-built-gemini-robotics",
+  "description": "Robots powered by Gemini Robotics models can learn complex actions like preparing salads and even folding an origami fox.",
+  "author": {
+    "@type": "Person",
+    "name": "Joel Meares"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f5593479a128e01693129fa04370b3330eb3780713426fd207944b427f2d46f5",
+  "word_count": 907,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/how-we-built-gemini-robotics",
+  "last_checked_at": "2026-11-16T11:08:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Google DeepMind is also introducing Gemini Robotics, its most advanced vision-language-action model, which allows robots to reason about a scene, interact with the user and take action."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:33+00:00",
+  "content_updated_at": "2026-11-16T11:08:33+00:00",
+  "path": "articles/google/2025/56d2258c52faa83724a3",
+  "classification_input_hash": "0340cea36492b235e9a696f9b47930b0396abd6c99f8732dae5eddcc590ff719"
+}

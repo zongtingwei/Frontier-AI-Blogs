@@ -1,0 +1,88 @@
+{
+  "id": "f06785000aa0d5f759eb",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/unlocking-high-accuracy-differentially-private-image-classification-through-scale",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:39+00:00",
+  "title": "Unlocking High-Accuracy Differentially Private Image Classification through Scale",
+  "published_at": "2022-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/unlocking-high-accuracy-differentially-private-image-classification-through-scale",
+  "description": "According to empirical evidence from prior works, utility degradation in DP-SGD becomes more severe on larger neural network models – including the ones regularly used to achieve the best performance…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Soham De"
+    },
+    {
+      "@type": "Person",
+      "name": "Leonard Berrada"
+    },
+    {
+      "@type": "Person",
+      "name": "Jamie Hayes"
+    },
+    {
+      "@type": "Person",
+      "name": "Samuel L. Smith"
+    },
+    {
+      "@type": "Person",
+      "name": "Borja Balle"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2112.04359",
+    "https://arxiv.org/abs/2201.04845",
+    "https://github.com/deepmind/jax_privacy",
+    "https://github.com/google-deepmind",
+    "https://link.springer.com/content/pdf/10.1007/11681878_14.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2112.04359",
+      "label": "DeepMind paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.04845",
+      "label": "recent paper"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.1007/11681878_14.pdf",
+      "label": "proposed"
+    },
+    {
+      "url": "https://github.com/deepmind/jax_privacy",
+      "label": "on GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "04591d0a12d5459db2a3ce9201ead9fe166935b0fee8926e94c0c10f0103b0ea",
+  "word_count": 695,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/unlocking-high-accuracy-differentially-private-image-classification-through-scale",
+  "last_checked_at": "2026-11-16T11:04:46+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:46+00:00",
+  "content_updated_at": "2026-11-16T11:04:46+00:00",
+  "path": "articles/google/2022/f06785000aa0d5f759eb",
+  "classification_input_hash": "f9fb4c6c49b21aeace1e811a6000eb5688c8574bf7d12fe62b05f29683243225"
+}

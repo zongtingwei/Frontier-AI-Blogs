@@ -1,0 +1,47 @@
+{
+  "id": "0275d51dc9581c812971",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/11/slides-audio-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Rollout update for adding audio to Google Slides presentations",
+  "published_at": "2019-11-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7309266020400859153",
+  "aliases": [],
+  "feed_published_at": "2019-11-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/11/slides-audio-update.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-11-11",
+  "content_hash": "ece7264831d9cb756542a882d67724f7f54164ab9612cd8561fafe41288b1ffd",
+  "word_count": 112,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/11/slides-audio-update.html",
+  "last_checked_at": "2026-11-16T11:12:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "announced the ability to add audio to Google Slides presentations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:05+00:00",
+  "content_updated_at": "2026-11-16T11:12:05+00:00",
+  "path": "articles/google/2019/0275d51dc9581c812971",
+  "classification_input_hash": "fa62583d7065c61ca157bad617aa1ad2da10a2fd0b72710490a3e802f9cda205"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "9e364d6d5d6b387219ea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/flutter-create-winner",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-08-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:10+00:00",
+  "title": "Flutter Create's big winner is a self-taught \"beginner\"",
+  "published_at": "2019-08-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-08-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/flutter-create-winner",
+  "description": "Zebiao Hu is a self-taught developer who won the Flutter Create $10K grand prize.",
+  "author": {
+    "@type": "Person",
+    "name": "Martin Aguinis"
+  },
+  "resources": [
+    "https://github.com/zesage/flutter_compass?source=post_page---------------------------"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/zesage/flutter_compass?source=post_page---------------------------",
+      "label": "compass application"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "5fb54d690c2da3dc8425b325471341e5f1f4f4c8a56fcb822058a7c6e262472e",
+  "word_count": 730,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/flutter-create-winner",
+  "last_checked_at": "2026-11-16T11:12:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "So he decided to upgrade the design to display the data using an interactive globe."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:17+00:00",
+  "content_updated_at": "2026-11-16T11:12:17+00:00",
+  "path": "articles/google/2019/9e364d6d5d6b387219ea",
+  "classification_input_hash": "774f7c106e24899b2dd6454425f4cf9408a555436d253f489f4c1a93965bd8a3"
+}

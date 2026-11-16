@@ -1,0 +1,43 @@
+{
+  "id": "2368217ffaef9c23de6e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/introducing-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-10-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:31+00:00",
+  "title": "Introducing Google Cloud",
+  "published_at": "2016-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-10-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/introducing-google-cloud",
+  "description": "Announcing Google Cloud, Google's unique and broad portfolio of products, technologies and services that let customers operate easily in a digital world, with the performance they demand.",
+  "author": {
+    "@type": "Person",
+    "name": "Diane Greene"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "34c595a5e0042eff30d7a939823432b6699424bdecb262e74c779920a38a9df1",
+  "word_count": 449,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/introducing-google-cloud",
+  "last_checked_at": "2026-11-16T11:21:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:42+00:00",
+  "content_updated_at": "2026-11-16T11:21:42+00:00",
+  "path": "articles/google/2016/2368217ffaef9c23de6e",
+  "classification_input_hash": "ce5e3b6b59374e985c3d8d353f2ddfff3ccb0b51cd72d19f450d04e5bfbcf39a"
+}

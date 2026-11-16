@@ -1,0 +1,84 @@
+{
+  "id": "aef5bcdad98975aa456b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:29+00:00",
+  "title": "DeepMind papers at ICML 2017 (part three)",
+  "published_at": "2017-08-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three",
+  "description": "The final part of our three-part series that gives an overview of the papers we are presenting at the ICML 2017 Conference in Sydney, Australia.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1612.08810",
+    "https://arxiv.org/abs/1703.01161",
+    "https://arxiv.org/abs/1703.01310",
+    "https://arxiv.org/abs/1704.01212",
+    "https://arxiv.org/pdf/1703.01988.pdf",
+    "https://arxiv.org/pdf/1706.08606.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1706.08606.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01310",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.08810",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01161",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1703.01988.pdf",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.01212",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4726a63215bc235dc604df448892f81c71babd34d90c838369973c2b490bf29e",
+  "word_count": 1038,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three",
+  "last_checked_at": "2026-11-16T11:09:31+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "treating an expensive simulation of quantum chemistry properties as a supervised dataset to be learnt by extending neural networks to operate on graphs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:31+00:00",
+  "content_updated_at": "2026-11-16T11:09:31+00:00",
+  "path": "articles/google/2017/aef5bcdad98975aa456b",
+  "classification_input_hash": "6abacde3f62e9344f3bdeef292a672ebf6332d987147999bc6abafb59cb13ed3"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "edbb083e3c116d58ec7f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/04/gmail-contacts-and-google-integration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Gmail, Contacts, and Google+ integration",
+  "published_at": "2012-04-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3359551082089650214",
+  "aliases": [],
+  "feed_published_at": "2012-04-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/04/gmail-contacts-and-google-integration.html",
+  "language": "en",
+  "page_published_at": "2012-04-03",
+  "content_hash": "c487403e277c866d28fa2a1c8d80f53ebe6ddc9c449dd87920a5b40db9ffad38",
+  "word_count": 127,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/04/gmail-contacts-and-google-integration.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users on Google+ can now manage their contacts more efficiently in Gmail."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/edbb083e3c116d58ec7f",
+  "classification_input_hash": "7cf578b05961a1480705d23c50496da21193c09f26de6f09a1224d6b97a3726d"
+}

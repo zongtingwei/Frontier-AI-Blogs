@@ -1,0 +1,43 @@
+{
+  "id": "7e8a31f6f45b712c5c3f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-were-partnering-citrix-deliver-cloud-based-desktop-apps",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-07-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:07+00:00",
+  "title": "How we’re collaborating with Citrix to deliver cloud-based desktop apps",
+  "published_at": "2017-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-07-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-were-partnering-citrix-deliver-cloud-based-desktop-apps",
+  "description": "Today, we’re announcing a collaboration with Citrix to help deliver desktop applications running in a cloud-hosted environment.",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "db5d2c5ef659aa6e54f702b5b072804ba551f3480c8b636f744f6c3e5b98905d",
+  "word_count": 385,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-were-partnering-citrix-deliver-cloud-based-desktop-apps",
+  "last_checked_at": "2026-11-16T11:21:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:18+00:00",
+  "content_updated_at": "2026-11-16T11:21:18+00:00",
+  "path": "articles/google/2017/7e8a31f6f45b712c5c3f",
+  "classification_input_hash": "0f14549e084f50dba5b127fa5059e4006c7c99bf7b9836dccb3b70f52125b6c3"
+}

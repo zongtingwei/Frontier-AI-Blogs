@@ -1,0 +1,64 @@
+{
+  "id": "cda213290baa858eb9a4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:57+00:00",
+  "title": "Measuring the impact of learning with AI in Sierra Leone and beyond",
+  "published_at": "2026-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond",
+  "description": "Google DeepMind shares results from a randomized controlled trial in Sierra Leone, measuring the impact of AI in education on student learning and engagement.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zoubin Ghahramani",
+      "jobTitle": "VP, Research"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf",
+      "label": "the results and technical report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "884957446148b014006d9c6750212788e718d359c5e12609855c0d647c0f2ffd",
+  "word_count": 913,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond",
+  "last_checked_at": "2026-11-16T11:04:03+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini responded by posing scaffolding questions in 76% of its messages, providing direct solutions in only 2% of cases.",
+    "productivity": "By using the tool for lesson preparation, they discovered new ways to explain familiar topics like fractions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:03+00:00",
+  "content_updated_at": "2026-11-16T11:04:03+00:00",
+  "path": "articles/google/2026/cda213290baa858eb9a4",
+  "classification_input_hash": "0b1968962bb53a43acb1f2b6fd09f53b0b483f36a5d18c10e12b71fb44d6af9c"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "e3af9c87a8f83bf191d7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/easily-steer-ai-voiceover-and-avatar-speaking-with-emotions-pacing-and-sound-effects.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Easily control the emotions and pacing of AI avatars and AI voiceovers in Google Vids",
+  "published_at": "2026-07-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8279128617701640084",
+  "aliases": [],
+  "feed_published_at": "2026-07-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:03:01+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/easily-steer-ai-voiceover-and-avatar-speaking-with-emotions-pacing-and-sound-effects.html",
+  "language": "en",
+  "page_published_at": "2026-07-16",
+  "content_hash": "3cddf57489bacc2bc76f20b119b5a1ec11fc500a50f9565d230df5031ebd4d66",
+  "word_count": 269,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/easily-steer-ai-voiceover-and-avatar-speaking-with-emotions-pacing-and-sound-effects.html",
+  "last_checked_at": "2026-11-16T11:03:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When typing open brackets (“[“) Vids will offer a menu of steering tags to customize pacing, emotional delivery, and sound effects.",
+    "productivity": "If you’re short on time, just click \"Apply audio tags\" for Vids to automatically populate your script with tags based on the content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:01+00:00",
+  "content_updated_at": "2026-11-16T11:03:01+00:00",
+  "path": "articles/google/2026/e3af9c87a8f83bf191d7",
+  "classification_input_hash": "ed96268ced74d21cfb7ba64976d94a6bf37dc4c01e7707149bee692b66bed85c"
+}

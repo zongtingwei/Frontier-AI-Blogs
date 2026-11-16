@@ -1,0 +1,72 @@
+{
+  "id": "24f3a58610c18d6881a1",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/data-architecture-or-losses-what-contributes-most-to-multimodal-transformer-success",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:36+00:00",
+  "title": "Data, Architecture, or Losses: What Contributes Most to Multimodal Transformer Success?",
+  "published_at": "2021-02-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/data-architecture-or-losses-what-contributes-most-to-multimodal-transformer-success",
+  "description": "In this work, we examine what aspects of multimodal transformers – attention, losses, and pretraining data – are important in their success at multimodal pretraining. We find that Multimodal attentio…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Aida Nematzadeh"
+    },
+    {
+      "@type": "Person",
+      "name": "Lisa Anne Hendricks"
+    },
+    {
+      "@type": "Person",
+      "name": "Jean-Baptiste Alayrac"
+    },
+    {
+      "@type": "Person",
+      "name": "Rosalia Schneider"
+    },
+    {
+      "@type": "Person",
+      "name": "John Mellor"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "9c1f9de6e9d668a680b9e9f5d6deb73bf0fa43dfa6ad0083c3b59ae871e6fee6",
+  "word_count": 442,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/data-architecture-or-losses-what-contributes-most-to-multimodal-transformer-success",
+  "last_checked_at": "2026-11-16T11:03:43+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We find that Multimodal attention, where both language and image transformers attend to each other, is crucial for these models’ success."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:43+00:00",
+  "content_updated_at": "2026-11-16T11:03:43+00:00",
+  "path": "articles/google/2021/24f3a58610c18d6881a1",
+  "classification_input_hash": "7257397f381e0f110b2cb795027fcdc6f330a0f00627ad6860d910e34114d97b"
+}

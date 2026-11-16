@@ -1,0 +1,47 @@
+{
+  "id": "b249dd00aa3ad14cc99c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/06/unified-page-for-managing-themes.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Unified page for managing themes, settings and fonts in Google Sites",
+  "published_at": "2013-06-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9210903832983166009",
+  "aliases": [],
+  "feed_published_at": "2013-06-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/06/unified-page-for-managing-themes.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-06-28",
+  "content_hash": "562f19f8b62c136b288b26fc758e694f5c65db4040f0e799896f98a049a304f8",
+  "word_count": 67,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/06/unified-page-for-managing-themes.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now manage your settings for themes, colors and fonts from the same place"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/b249dd00aa3ad14cc99c",
+  "classification_input_hash": "732d3a4582a48c7fbe67066f6d1ede887d56584c63d4fee077aa57f488df26a3"
+}

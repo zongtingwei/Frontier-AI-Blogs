@@ -1,0 +1,58 @@
+{
+  "id": "217f70d0af1d165264f5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/android-gemini-mobile-world-congress-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/feed/android-gemini-mobile-world-congress-2025"
+  ],
+  "last_attempt_at": "2026-11-16T11:34:49+00:00",
+  "title": "We’re at MWC showcasing the latest AI features on Android.",
+  "published_at": "2025-03-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/feed/android-gemini-mobile-world-congress-2025",
+  "description": "This week at MWC in Barcelona, we’re showing how AI on Android can help you day-to-day with fun, interactive demos for attendees. You can learn how Gemini Live can help …",
+  "author": {
+    "@type": "Person",
+    "name": "Menaka Shroff (MK)"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7ad3f9c5b6a705e2f8432d389fdb2e227b69a03cdc2368eab889e6518b0d4953",
+  "word_count": 509,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/feed/android-gemini-mobile-world-congress-2025",
+  "last_checked_at": "2026-11-16T11:35:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’re also showing new live video and screen-sharing capabilities in Gemini Live"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:06+00:00",
+  "content_updated_at": "2026-11-16T11:35:06+00:00",
+  "path": "articles/google/2025/217f70d0af1d165264f5",
+  "classification_input_hash": "c6a9946f7f2d2220b3a33ae8d4f9c26f6f57db325cb88b85e7e0ab4324ee0c0c",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/feed/android-gemini-mobile-world-congress-2025",
+      "language": "zh-tw",
+      "content_hash": "b934f6ccd0eae43516ed8116b7f62e3cdfeb568200786784de62fd24c11fc1cf",
+      "file": "original.zh-be96735d706ad0eb9aa7.md"
+    }
+  ]
+}

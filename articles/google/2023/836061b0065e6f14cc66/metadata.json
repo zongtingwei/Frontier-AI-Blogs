@@ -1,0 +1,47 @@
+{
+  "id": "836061b0065e6f14cc66",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/expanding-grading-systems-in-google-classroom.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Expanding grading systems in Google Classroom",
+  "published_at": "2023-08-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-16935731866028512",
+  "aliases": [],
+  "feed_published_at": "2023-08-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/expanding-grading-systems-in-google-classroom.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-28",
+  "content_hash": "8ce8cd90f8ef5af2aed78ff543c9a15fcd5a3bf061e66c8473bd87e2b55e5c90",
+  "word_count": 333,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/expanding-grading-systems-in-google-classroom.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "teachers can create assignments right away and any existing assignments will automatically have their newly selected grading scale"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/836061b0065e6f14cc66",
+  "classification_input_hash": "6ee1e82df3dee08c7779308c6804b4624156c68a02b46b199cffed115a90e75c"
+}

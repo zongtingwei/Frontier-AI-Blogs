@@ -1,0 +1,49 @@
+{
+  "id": "865bd5e780bc476423aa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/introducing-ability-to-loop-over-list-of-items-in-Workspace-Studio.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Introducing the ability to loop over a list of items in Workspace Studio",
+  "published_at": "2026-06-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8073290179867229183",
+  "aliases": [],
+  "feed_published_at": "2026-06-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/introducing-ability-to-loop-over-list-of-items-in-Workspace-Studio.html",
+  "language": "en",
+  "page_published_at": "2026-06-02",
+  "content_hash": "d4a99a0d7c6aa1bac9b6eef5f274de2981b11c0c9b957894bc56554dafa17681",
+  "word_count": 403,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/introducing-ability-to-loop-over-list-of-items-in-Workspace-Studio.html",
+  "last_checked_at": "2026-11-16T11:05:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the <b>Ask Gemini</b> step has a new configuration section called <b>Response format</b> where you can decide if the output of the step should be in text or list format.",
+    "productivity": "Draft an email for each sales lead based on your sales tracker Google Sheet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:00+00:00",
+  "content_updated_at": "2026-11-16T11:05:00+00:00",
+  "path": "articles/google/2026/865bd5e780bc476423aa",
+  "classification_input_hash": "f72199b218a81a53f42ccbd241eeec1aafaf9d9b6152c8311586a899a7ca8271"
+}

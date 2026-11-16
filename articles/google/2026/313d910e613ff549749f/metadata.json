@@ -1,0 +1,43 @@
+{
+  "id": "313d910e613ff549749f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/dreambeans",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:56+00:00",
+  "title": "Meet Dreambeans, an app that connects you with what matters",
+  "published_at": "2026-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/dreambeans",
+  "description": "Dreambeans uses Google’s latest AI capabilities to proactively curate daily stories that connect you with what matters most.",
+  "author": {
+    "@type": "Person",
+    "name": "Gozde Oznur"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fd760e9e63d3b9c5c706bb213aeaf06aadbe1fdd98a73cad3e3e5dcb7a6e6038",
+  "word_count": 449,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/dreambeans",
+  "last_checked_at": "2026-11-16T11:18:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:06+00:00",
+  "content_updated_at": "2026-11-16T11:18:06+00:00",
+  "path": "articles/google/2026/313d910e613ff549749f",
+  "classification_input_hash": "92b620f45486a4bdb3ab53cff2effb0a2caf313fba0ac68c693f329b5c732c1f"
+}

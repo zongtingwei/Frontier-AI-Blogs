@@ -1,0 +1,50 @@
+{
+  "id": "1c9b4c0591e22d083d25",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/new-approach-enabling-abundant-wireless-connectivity",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-10-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:36+00:00",
+  "title": "A new approach to enabling abundant wireless connectivity",
+  "published_at": "2018-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-10-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/new-approach-enabling-abundant-wireless-connectivity",
+  "description": "Google is enabling CBRS networks with new suite of products, starting with SAS.",
+  "author": {
+    "@type": "Person",
+    "name": "Mat Varghese"
+  },
+  "resources": [
+    "https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/pcast_spectrum_report_final_july_20_2012.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://obamawhitehouse.archives.gov/sites/default/files/microsites/ostp/pcast_spectrum_report_final_july_20_2012.pdf",
+      "label": "Presidential study"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7a7434f523c79d494096d169b60f984b324003c5e73ff2a4def27821e8963156",
+  "word_count": 407,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/new-approach-enabling-abundant-wireless-connectivity",
+  "last_checked_at": "2026-11-16T11:20:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:47+00:00",
+  "content_updated_at": "2026-11-16T11:20:47+00:00",
+  "path": "articles/google/2018/1c9b4c0591e22d083d25",
+  "classification_input_hash": "d9d96a3e7fd596cccbb91f46fbdf199fb271998f432496aed4f0c25269c3271d"
+}

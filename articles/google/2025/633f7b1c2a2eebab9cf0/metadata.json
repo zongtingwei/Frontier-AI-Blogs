@@ -1,0 +1,49 @@
+{
+  "id": "633f7b1c2a2eebab9cf0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-july-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:40+00:00",
+  "title": "New in Gemini Code Assist: Agent Mode and IDE enhancements",
+  "published_at": "2025-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-july-2025",
+  "description": "Code Assist’s June updates bring two big changes: a new agent mode and IDE enhancements.",
+  "author": {
+    "@type": "Person",
+    "name": "Jerome Simms"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fda1051b8e7861a751958fc482c22fa361f7f610543cdeea2037f116e4a18961",
+  "word_count": 872,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-july-2025",
+  "last_checked_at": "2026-11-16T11:09:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It analyzes the entire codebase, not just the open file, to model your application. This includes its architecture, dependencies, coding patterns and the relationships between different components.",
+    "productivity": "With agent mode, you can now make a single request, and Code Assist will orchestrate all the changes across the codebase."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:47+00:00",
+  "content_updated_at": "2026-11-16T11:09:47+00:00",
+  "path": "articles/google/2025/633f7b1c2a2eebab9cf0",
+  "classification_input_hash": "95e8843535ce958ca7827f571814972aabac6d86595ff042a96fc4a915e04293"
+}

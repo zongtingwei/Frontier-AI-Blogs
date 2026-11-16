@@ -1,0 +1,44 @@
+{
+  "id": "5849391f29be6b484888",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/sharing-gems",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-09-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "title": "You can now share your custom Gems in the Gemini app.",
+  "published_at": "2025-09-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-09-18",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/sharing-gems",
+  "description": "You can now share your custom Gems in the Gemini app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8b1307dba9b2e9cc5d671bf8b14f6f396d0e50c9b340753cc2752a6f543037a7",
+  "word_count": 140,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/sharing-gems",
+  "last_checked_at": "2026-11-16T11:09:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Sharing Gems works just like sharing files in Google Drive, giving you control over who can view or edit your Gem."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:40+00:00",
+  "content_updated_at": "2026-11-16T11:09:40+00:00",
+  "path": "articles/google/2025/5849391f29be6b484888",
+  "classification_input_hash": "69667570f5df82c7685877361da63d5aefcbf45cbe20084d84fff973ccd21fe3"
+}

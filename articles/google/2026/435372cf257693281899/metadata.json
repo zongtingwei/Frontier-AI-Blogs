@@ -1,0 +1,49 @@
+{
+  "id": "435372cf257693281899",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/ingredients-to-video-portrait-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Ingredients to Video in Veo 3.1 now supports portrait-sized clips in Google Vids",
+  "published_at": "2026-01-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4338113823948710255",
+  "aliases": [],
+  "feed_published_at": "2026-01-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:38+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/ingredients-to-video-portrait-vids.html",
+  "language": "en",
+  "page_published_at": "2026-01-13",
+  "content_hash": "560dc4fa2e57796f73c28011da1826a5eae9703e8d2d4a8d5be4981d3d813bc9",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/ingredients-to-video-portrait-vids.html",
+  "last_checked_at": "2026-11-16T11:06:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "generate portrait-sized clips with faster pace and engaging shots, all while delivering realistic audio and maintaining consistency of objects, characters, and backgrounds.",
+    "productivity": "Customers using images of their office, products, and teammates to produce immersive video content in marketing, announcements, explainer videos, and more, can now easily size these for sharing on social channels."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:38+00:00",
+  "content_updated_at": "2026-11-16T11:06:38+00:00",
+  "path": "articles/google/2026/435372cf257693281899",
+  "classification_input_hash": "e1d16b8793649bc722cf11698e1ebc1136e64fe92c49c3a63167a35e979ed0c8"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6e236cd51524192fe36b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/google-voice-three-way-call-support-and-updated-user-interface.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Voice gets support for three way calling and a refreshed in-call user interface ",
+  "published_at": "2025-05-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1652792897557212243",
+  "aliases": [],
+  "feed_published_at": "2025-05-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/google-voice-three-way-call-support-and-updated-user-interface.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-01",
+  "content_hash": "2d403bc75f39049640dd10a0bc0d773e72a606d50254338fa34e6c3b87bb83d8",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/google-voice-three-way-call-support-and-updated-user-interface.html",
+  "last_checked_at": "2026-11-16T11:09:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To host a call with three participants by merging two calls together - Select “Add” to lookup the contact you wish to add to the call and then “Merge” to bring the calls together."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:47+00:00",
+  "content_updated_at": "2026-11-16T11:09:47+00:00",
+  "path": "articles/google/2025/6e236cd51524192fe36b",
+  "classification_input_hash": "21fec624db92d7ce4d59142795cec2f25b592d0541aed45a5264c19e6581750e"
+}

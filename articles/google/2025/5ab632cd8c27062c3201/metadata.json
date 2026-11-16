@@ -1,0 +1,49 @@
+{
+  "id": "5ab632cd8c27062c3201",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/weekly-recap-10-31-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - October 31, 2025",
+  "published_at": "2025-11-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5180429654501911018",
+  "aliases": [],
+  "feed_published_at": "2025-11-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/weekly-recap-10-31-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-01",
+  "content_hash": "b0e4d7a57e46f51ce9d3db4126eb6c6a0db658436a61a3766b8f580721dc7d99",
+  "word_count": 924,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/weekly-recap-10-31-2025.html",
+  "last_checked_at": "2026-11-16T11:09:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini will automatically curate a list of sources linked in your document and you can choose to ask it to only pull details from those sources when providing writing assistance via the side panel.",
+    "productivity": "Then, export the presentation from the Gemini app directly to Google Slides to continue to refine or collaborate with others."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:26+00:00",
+  "content_updated_at": "2026-11-16T11:09:26+00:00",
+  "path": "articles/google/2025/5ab632cd8c27062c3201",
+  "classification_input_hash": "f95f5bf1abf7a74b56d4ff53be4316a16f62699a680c3c9cb53062f8e6b26e4e"
+}

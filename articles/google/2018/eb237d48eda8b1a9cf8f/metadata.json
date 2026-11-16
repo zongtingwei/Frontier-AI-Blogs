@@ -1,0 +1,47 @@
+{
+  "id": "eb237d48eda8b1a9cf8f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/custom-navigation-links-new-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Add custom links to the navigation bar in the new Google Sites",
+  "published_at": "2018-04-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3430250491390952418",
+  "aliases": [],
+  "feed_published_at": "2018-04-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:45+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/custom-navigation-links-new-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-11",
+  "content_hash": "6effb7712fba21652886f5fa534f6a31262cee3ea345a403048d2456f994cf02",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/custom-navigation-links-new-sites.html",
+  "last_checked_at": "2026-11-16T11:12:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The navigation bar is how users get around a website, and it helps them find important resources quickly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:45+00:00",
+  "content_updated_at": "2026-11-16T11:12:45+00:00",
+  "path": "articles/google/2018/eb237d48eda8b1a9cf8f",
+  "classification_input_hash": "f1651815a13ad74771eaab830dc86a58c4e710832c9c4a05924da7df4f35130c"
+}

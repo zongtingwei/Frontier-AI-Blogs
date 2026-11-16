@@ -1,0 +1,43 @@
+{
+  "id": "dff17df0446301027c2b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:07+00:00",
+  "title": "Google Maps navigation gets a powerful boost with Gemini",
+  "published_at": "2025-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens",
+  "description": "Getting around is easier than ever thanks to Gemini capabilities and our trusted real-world information.",
+  "author": {
+    "@type": "Person",
+    "name": "Amanda Leicht Moore"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2dc56b47c6d3ca9217a5aa50f6a2ed880d8113270c99ae24a3330b8d869af4e4",
+  "word_count": 736,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/maps/gemini-navigation-features-landmark-lens",
+  "last_checked_at": "2026-11-16T11:35:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:16+00:00",
+  "content_updated_at": "2026-11-16T11:35:16+00:00",
+  "path": "articles/google/2025/dff17df0446301027c2b",
+  "classification_input_hash": "b05385c489217f784fc851edcec3a5b85fa598d3e6e6e6b4e0cfeed617f2f30d"
+}

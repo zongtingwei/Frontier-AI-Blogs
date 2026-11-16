@@ -1,0 +1,47 @@
+{
+  "id": "71b38c99a9ca674017d9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/08/optimize-experience-working-with-office.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Optimize the experience working with Office files on your Chromebook",
+  "published_at": "2014-08-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6110919567466129833",
+  "aliases": [],
+  "feed_published_at": "2014-08-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/08/optimize-experience-working-with-office.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-08-08",
+  "content_hash": "875089109c36fd87f3a30681a720d51ffd9aa6467891372d758f345894bc6759",
+  "word_count": 103,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/08/optimize-experience-working-with-office.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "can now edit Office files natively from Drive and Gmail"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/71b38c99a9ca674017d9",
+  "classification_input_hash": "be9fb396777009bf9bc51acdb0163eabf281d5abcf2844fdbb2ed40420292834"
+}

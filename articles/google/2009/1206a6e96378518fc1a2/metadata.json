@@ -1,0 +1,47 @@
+{
+  "id": "1206a6e96378518fc1a2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/12/export-all-documents-email-as.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Export all documents, email as an attachment and improved search in Google Docs",
+  "published_at": "2009-12-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-401740122647829520",
+  "aliases": [],
+  "feed_published_at": "2009-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/12/export-all-documents-email-as.html",
+  "language": "en",
+  "page_published_at": "2009-12-09",
+  "content_hash": "9f9d25e47f6fa4be34b3111f1a12ab0190d54edf480e70ccc25beb32c6d19a88",
+  "word_count": 358,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/12/export-all-documents-email-as.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now export all your Documents, Spreadsheets and Presentations at once directly from the Docs list."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/1206a6e96378518fc1a2",
+  "classification_input_hash": "9cbff5de49fa7ea8e5336155ecabd5929b60cab1333bfd007f839274a693b32f"
+}

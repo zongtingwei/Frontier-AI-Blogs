@@ -6,10 +6,11 @@
   "first_seen_at": "2026-11-16T07:13:03+00:00",
   "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
   "discovered_via": [
-    "https://deepmind.google/blog/"
+    "https://deepmind.google/blog/",
+    "https://deepmind.google/sitemap.xml"
   ],
   "title": "SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds",
-  "last_attempt_at": "2026-11-16T07:13:25+00:00",
+  "last_attempt_at": "2026-11-16T11:13:58+00:00",
   "published_at": "2025-11-13",
   "date_source": "structured_metadata",
   "modified_at": "2026-07-06",
@@ -47,9 +48,9 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
-  "last_checked_at": "2026-11-16T07:13:27+00:00",
+  "last_checked_at": "2026-11-16T11:14:01+00:00",
   "last_error": null,
-  "etag": "\"0ol1RA\"",
+  "etag": "\"hzE7fA\"",
   "http_last_modified": null,
   "tags": [
     "llm"
@@ -61,5 +62,7 @@
   "first_archived_at": "2026-11-16T07:13:27+00:00",
   "content_updated_at": "2026-11-16T07:13:27+00:00",
   "path": "articles/google/2025/3058cf74e84fa35cb523",
-  "classification_input_hash": "fdd3bdcdc68262eb195da779d74478d181e2b2ef2096160381ec7f8207f232d9"
+  "classification_input_hash": "fdd3bdcdc68262eb195da779d74478d181e2b2ef2096160381ec7f8207f232d9",
+  "aliases": [],
+  "sitemap_lastmod": "2026-07-06"
 }

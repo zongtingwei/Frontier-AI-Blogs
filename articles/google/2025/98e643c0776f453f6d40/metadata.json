@@ -1,0 +1,47 @@
+{
+  "id": "98e643c0776f453f6d40",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/improving-cover-images-experience-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Improving the cover images experience in Google Docs",
+  "published_at": "2025-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7688471839252673604",
+  "aliases": [],
+  "feed_published_at": "2025-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/improving-cover-images-experience-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-11",
+  "content_hash": "cf8bcde44ec23415d8db4953d2b6846abc56dfc3ebcf44875976e1a1b83a2c12",
+  "word_count": 334,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/improving-cover-images-experience-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Cover images can only be added to documents set to pageless mode, allowing the image to span the entire width of the document."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/98e643c0776f453f6d40",
+  "classification_input_hash": "9f278cacc67aec6b903ede3dd72570425e41cbf44e06a6cb473165153a33a67b"
+}

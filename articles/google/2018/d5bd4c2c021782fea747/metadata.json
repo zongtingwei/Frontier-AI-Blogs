@@ -1,0 +1,43 @@
+{
+  "id": "d5bd4c2c021782fea747",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/working-accenture-help-enterprises-move-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:38+00:00",
+  "title": "Working with Accenture to help enterprises move to the cloud",
+  "published_at": "2018-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/working-accenture-help-enterprises-move-cloud",
+  "description": "Today we’re announcing a collaboration with Accenture to form the Accenture Google Cloud Business Group, or AGBG.",
+  "author": {
+    "@type": "Person",
+    "name": "Kevin Ichhpurani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6b1f700c90022d8faea1ffe49a805170162456ac668887d0a2439b74571ac5e2",
+  "word_count": 381,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/working-accenture-help-enterprises-move-cloud",
+  "last_checked_at": "2026-11-16T11:20:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:49+00:00",
+  "content_updated_at": "2026-11-16T11:20:49+00:00",
+  "path": "articles/google/2018/d5bd4c2c021782fea747",
+  "classification_input_hash": "7a4f56e532e9342cd57d9468c89fe3bf7ac8e86e6a02b7d289afaaf7f046857d"
+}

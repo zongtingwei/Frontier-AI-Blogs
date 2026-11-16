@@ -1,0 +1,43 @@
+{
+  "id": "2ad49dd9b65fe3aef9a7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:39+00:00",
+  "title": "New experts join Google’s AI & Economy team",
+  "published_at": "2026-09-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench",
+  "description": "We are expanding our AI & Economy team with world-class academic advisors, fellows, and core internal researchers.",
+  "author": {
+    "@type": "Person",
+    "name": "Scott Strand"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9fb7e86f776c113f47b2cab8a4c0ad7803d09440fcf5baef5b01af7ccc1769b8",
+  "word_count": 637,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench",
+  "last_checked_at": "2026-11-16T11:02:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:46+00:00",
+  "content_updated_at": "2026-11-16T11:02:46+00:00",
+  "path": "articles/google/2026/2ad49dd9b65fe3aef9a7",
+  "classification_input_hash": "20db623690f71393a66bdad75985340990f60a0ca3c4f74dfb22742e6a40c803"
+}

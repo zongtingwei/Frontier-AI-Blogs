@@ -1,0 +1,43 @@
+{
+  "id": "5da9567842e49af653b5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/giant-cranes-and-video-games-how-io-went-digital",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:25+00:00",
+  "title": "Giant cranes and video games: How I/O went digital",
+  "published_at": "2021-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-05-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/giant-cranes-and-video-games-how-io-went-digital",
+  "description": "When I/O 2020 was canceled, teams across Google knew they'd have to find away to make next year — this year — happen. So they did.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a2d6144e7def2d48772291fd145106652ff7cf48d5c4426fc76bbe64750eb07",
+  "word_count": 1413,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/giant-cranes-and-video-games-how-io-went-digital",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/5da9567842e49af653b5",
+  "classification_input_hash": "f6530cbc6c7a30e56124ebb1b2ec6793b27b1720dfa2ab2280b89d5f88665b46"
+}

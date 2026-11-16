@@ -1,0 +1,43 @@
+{
+  "id": "8adffa970ac2a0dadb20",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/octo-google-clouds-two-way-innovation-street",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:47+00:00",
+  "title": "OCTO: Google Cloud’s two-way innovation street",
+  "published_at": "2018-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/octo-google-clouds-two-way-innovation-street",
+  "description": "Office of the CTO, or OCTO, is a team made up of senior Google technology experts and former enterprise CTOs.",
+  "author": {
+    "@type": "Person",
+    "name": "Will Grannis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f99d1787acf4101bd032b13309fcd00540234d54d6ab36aab80c951bb52f7b3c",
+  "word_count": 869,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/octo-google-clouds-two-way-innovation-street",
+  "last_checked_at": "2026-11-16T11:20:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:57+00:00",
+  "content_updated_at": "2026-11-16T11:20:57+00:00",
+  "path": "articles/google/2018/8adffa970ac2a0dadb20",
+  "classification_input_hash": "32812985bee97c9be5384a98e56f4e24226bfe9b727492f2a437ba5b7dd9c783"
+}

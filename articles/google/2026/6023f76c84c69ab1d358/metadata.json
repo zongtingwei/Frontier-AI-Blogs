@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/adjust-video-clip-playback-speed-directly-in-Google-Vids.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Adjust video clip playback speed directly in Google Vids",
   "published_at": "2026-10-23",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:57+00:00",
   "content_updated_at": "2026-11-16T08:38:57+00:00",
   "path": "articles/google/2026/6023f76c84c69ab1d358",
-  "classification_input_hash": "d3e20cd14c3ab65f337ba0c1fdd03f69907776ff211b416378c6e2c7bcca0254"
+  "classification_input_hash": "d3e20cd14c3ab65f337ba0c1fdd03f69907776ff211b416378c6e2c7bcca0254",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3007508744798502677",
+  "source_language": "en"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "a4b8694abc24fb4f1213",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/polish-shortcut-gmail-web-and-mobile.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Refine emails faster with updates to the “Polish” shortcut in Gmail",
+  "published_at": "2024-10-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6718012100631270472",
+  "aliases": [],
+  "feed_published_at": "2024-10-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/polish-shortcut-gmail-web-and-mobile.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-28",
+  "content_hash": "113cb82efabdcad675b5ca95e53cb5fc7a18182667eac3434be58f5bc77ee398",
+  "word_count": 290,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/polish-shortcut-gmail-web-and-mobile.html",
+  "last_checked_at": "2026-11-16T11:10:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Swiping on the shortcut text will automatically show a polished email output. From there, users can tap a refinement chip (Formalize, Elaborate or Shorten) to edit the draft in place."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:02+00:00",
+  "content_updated_at": "2026-11-16T11:10:02+00:00",
+  "path": "articles/google/2024/a4b8694abc24fb4f1213",
+  "classification_input_hash": "edb1159033663a10268027fd12bdb70228bc41b931582d5524e4d5f63a4a59f7"
+}

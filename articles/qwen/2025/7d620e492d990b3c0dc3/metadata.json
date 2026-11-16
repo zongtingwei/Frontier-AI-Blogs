@@ -1,0 +1,89 @@
+{
+  "id": "7d620e492d990b3c0dc3",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-omni",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-omni",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-omni"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:42+00:00",
+  "title": "Qwen2.5 Omni: See, Hear, Talk, Write, Do It All!",
+  "published_at": "2025-03-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-27",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-omni",
+  "description": "QWEN CHAT HUGGING FACE MODELSCOPE DASHSCOPE GITHUB PAPER DEMO DISCORD\nWe release Qwen2.5-Omni, the new flagship end-to-end multimodal model in the Qwen series. Designed for comprehensive multimodal perception, it seamlessly processes diverse inputs including text, images, audio, and video, while delivering real-time streaming responses through both text generation and natural speech synthesis. To try the latest model, feel free to visit Qwen Chat and choose Qwen2.5-Omni-7B. The model is now openly available on Hugging Face, ModelScope, DashScope,and GitHub, with technical documentation available in our Paper.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2.5-Omni",
+    "https://github.com/QwenLM/Qwen2.5-Omni/assets/Qwen2.5_Omni.pdf",
+    "https://github.com/QwenLM/Qwen2.5-Omni/blob/main/assets/Qwen2.5_Omni.pdf",
+    "https://huggingface.co/Qwen/Qwen2.5-Omni-7B",
+    "https://huggingface.co/spaces/Qwen/Qwen2.5-Omni-7B-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Omni-7B",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-Omni",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-Omni/blob/main/assets/Qwen2.5_Omni.pdf",
+      "label": "PAPER"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-Omni-7B-Demo",
+      "label": "DEMO"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Omni-7B",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-Omni",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-Omni/assets/Qwen2.5_Omni.pdf",
+      "label": "Paper"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-Omni-7B-Demo",
+      "label": "Demo"
+    }
+  ],
+  "language": "en",
+  "content_hash": "597e7e2757a701199fdcb99ce647364ecab3a815159c5a80fcb4b5a800c48cd3",
+  "word_count": 507,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-omni",
+  "last_checked_at": "2026-11-16T11:13:48+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-5cd4\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We propose Thinker-Talker architecture, an end-to-end multimodal model designed to perceive diverse modalities, including text, images, audio, and video"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:48+00:00",
+  "content_updated_at": "2026-11-16T11:13:48+00:00",
+  "path": "articles/qwen/2025/7d620e492d990b3c0dc3",
+  "classification_input_hash": "d061369175c0d8cd330535c7d2a6893f94fb6b43f9ffdeb15c6e3f6414aeab17"
+}

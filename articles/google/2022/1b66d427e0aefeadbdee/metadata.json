@@ -1,0 +1,47 @@
+{
+  "id": "1b66d427e0aefeadbdee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/expanding-research-on-digital-wellbeing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-06-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:59+00:00",
+  "title": "Expanding research on digital wellbeing",
+  "published_at": "2022-05-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-06-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/expanding-research-on-digital-wellbeing",
+  "description": "Dr. Nicholas Allen of the University of Oregon shares new research on Google Health Studies to study how smartphone use impacts wellbeing.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Nicholas Allen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "65d6142128c9cc37fbce984a25ef6a110a3ddd9e921af28be55ab3cb71544099",
+  "word_count": 773,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/expanding-research-on-digital-wellbeing",
+  "last_checked_at": "2026-11-16T11:11:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The study will also use participants’ phones to directly measure many of the well-established building blocks of wellbeing, such as sleep and physical activity."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:06+00:00",
+  "content_updated_at": "2026-11-16T11:11:06+00:00",
+  "path": "articles/google/2022/1b66d427e0aefeadbdee",
+  "classification_input_hash": "75da2b33ff082926b6b67c1737627c24c6077ab0f3182940de6f61c2ea82b11d"
+}

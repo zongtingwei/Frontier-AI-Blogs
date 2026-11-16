@@ -1,0 +1,47 @@
+{
+  "id": "96e2f449d13ce849c59d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/09/coming-soon-new-google-meet-hardware.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Coming soon: new Google Meet Hardware devices",
+  "published_at": "2021-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2425404266993794250",
+  "aliases": [],
+  "feed_published_at": "2021-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/09/coming-soon-new-google-meet-hardware.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-09-08",
+  "content_hash": "2892e79414b4dff32301dc34891ab140c1c01a465db431372d90567b67d21083",
+  "word_count": 620,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/09/coming-soon-new-google-meet-hardware.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hybrid working requires more immersive, interactive video-enabled devices to make meetings more inclusive for both in-office and remote workers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/96e2f449d13ce849c59d",
+  "classification_input_hash": "27f7864b7f6173e129e7224af846eeca7509c96ed9a5c11edc3f6aedc0fac213"
+}

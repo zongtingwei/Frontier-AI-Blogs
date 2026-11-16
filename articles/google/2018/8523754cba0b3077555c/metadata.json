@@ -1,0 +1,43 @@
+{
+  "id": "8523754cba0b3077555c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/datally-emergency-bank-bedtime-mode",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-08-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:34+00:00",
+  "title": "Don’t run out of data: Two new ways Datally can help",
+  "published_at": "2018-08-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-08-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/datally-emergency-bank-bedtime-mode",
+  "description": "Emergency bank and Bedtime mode in Datally help you tame your data.",
+  "author": {
+    "@type": "Person",
+    "name": "Mengling Li"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "17252ac0fb22cba217b77b7dd68fbc19d6e1a6874d69d2d4ce590bcbcccf5855",
+  "word_count": 199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/datally-emergency-bank-bedtime-mode",
+  "last_checked_at": "2026-11-16T11:12:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:41+00:00",
+  "content_updated_at": "2026-11-16T11:12:41+00:00",
+  "path": "articles/google/2018/8523754cba0b3077555c",
+  "classification_input_hash": "040a290c52ff73a2af67a83ea60fff79ddebdfb972edf1ba76390054e470d7a4"
+}

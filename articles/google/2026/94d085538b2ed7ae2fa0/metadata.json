@@ -1,0 +1,111 @@
+{
+  "id": "94d085538b2ed7ae2fa0",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:58+00:00",
+  "title": "Investing in multi-agent AI safety research",
+  "published_at": "2026-06-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-11",
+  "canonical_url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+  "description": "Google DeepMind and partners are announcing a new technical research funding call of up to $10M for researchers worldwide to strengthen multi-agent safety.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/about",
+      "@id": "https://deepmind.google/about/"
+    },
+    {
+      "@type": "Organization",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/about",
+      "@id": "https://deepmind.google/about/"
+    },
+    {
+      "@type": "Organization",
+      "name": "Schmidt Sciences"
+    },
+    {
+      "@type": "Organization",
+      "name": "Schmidt Sciences"
+    },
+    {
+      "@type": "Organization",
+      "name": "Cooperative AI Foundation",
+      "url": "https://www.cooperativeai.com/foundation"
+    },
+    {
+      "@type": "Organization",
+      "name": "Cooperative AI Foundation",
+      "url": "https://www.cooperativeai.com/foundation"
+    },
+    {
+      "@type": "Organization",
+      "name": "ARIA",
+      "url": "https://aria.org.uk"
+    },
+    {
+      "@type": "Organization",
+      "name": "ARIA",
+      "url": "https://aria.org.uk"
+    },
+    {
+      "@type": "Organization",
+      "name": "Google.org",
+      "url": "https://google.org"
+    },
+    {
+      "@type": "Organization",
+      "name": "Google.org",
+      "url": "https://google.org"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2512.16856",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2512.16856",
+      "label": "we"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.16856",
+      "label": "2025 research"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "b92d7c9da2a5fdd5ba7b359253e2a042481c8d606ab3e358e97b07a9f91cbcd0",
+  "word_count": 626,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+  "last_checked_at": "2026-11-16T11:05:01+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Understanding the safety-relevant properties of interacting agent populations, including investigating how collective capabilities emerge and scale, how networks fail or become volatile and how to detect dangerous, unexpected population-level properties."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:01+00:00",
+  "content_updated_at": "2026-11-16T11:05:01+00:00",
+  "path": "articles/google/2026/94d085538b2ed7ae2fa0",
+  "classification_input_hash": "bbfab657f3b178726232cabbda19f90e5dfdb681703d62ec8eab8ac57942f66a"
+}

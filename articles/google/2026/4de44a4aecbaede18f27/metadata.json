@@ -1,0 +1,47 @@
+{
+  "id": "4de44a4aecbaede18f27",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/ask-gemini-in-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Introducing Ask Gemini in Chat: your new partner in productivity ",
+  "published_at": "2026-08-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4872096291189989581",
+  "aliases": [],
+  "feed_published_at": "2026-08-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:51+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/ask-gemini-in-chat.html",
+  "language": "en",
+  "page_published_at": "2026-08-19",
+  "content_hash": "0e399b654ad6fbc07084e720d9c67d1cf114d9784f8598feb9f3a2dbd6647e88",
+  "word_count": 641,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/ask-gemini-in-chat.html",
+  "last_checked_at": "2026-11-16T11:02:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ask Gemini in Chat provides many of the functions previously available in the Gemini side panel in Chat, including finding files, capturing action items and summarizing conversations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:51+00:00",
+  "content_updated_at": "2026-11-16T11:02:51+00:00",
+  "path": "articles/google/2026/4de44a4aecbaede18f27",
+  "classification_input_hash": "6319eda33269f22dc9dd4717bacfb82244ed4168d64c957658bb7401affcceb8"
+}

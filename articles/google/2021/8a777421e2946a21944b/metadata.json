@@ -1,0 +1,47 @@
+{
+  "id": "8a777421e2946a21944b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/whale-tale-about-responsibility-and-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:54+00:00",
+  "title": "A whale of a tale about responsibility and AI",
+  "published_at": "2021-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/whale-tale-about-responsibility-and-ai",
+  "description": "Google AI for Social Good’s Bioacoustics team leveraged the AI Principles to open source a ML model that helps detect the presence of whales.",
+  "author": {
+    "@type": "Person",
+    "name": "Julie Cattiau"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d782e9ee3f92ea2ae7ce78d03a2c35cc10511df42a8ea0fd82d8bbd90ddb1d9f",
+  "word_count": 315,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/whale-tale-about-responsibility-and-ai",
+  "last_checked_at": "2026-11-16T11:08:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "helps biologists study whale behaviors, patterns, population and potential human interactions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:01+00:00",
+  "content_updated_at": "2026-11-16T11:08:01+00:00",
+  "path": "articles/google/2021/8a777421e2946a21944b",
+  "classification_input_hash": "4476a183a9046f1473e84acb0b0cf814ed7f7c492702eadf8a19b3a8199449cd"
+}

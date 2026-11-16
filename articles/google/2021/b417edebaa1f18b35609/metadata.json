@@ -1,0 +1,47 @@
+{
+  "id": "b417edebaa1f18b35609",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ai-dermatology-preview-io-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:25+00:00",
+  "title": "Using AI to help find answers to common skin conditions",
+  "published_at": "2021-05-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/ai-dermatology-preview-io-2021",
+  "description": "Our AI-powered tool that will be available later this year helps anyone identify skin conditions using their phone’s camera.",
+  "author": {
+    "@type": "Person",
+    "name": "Peggy Bui, MD"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fff14a783ebc04e03e27de93a027a72b0f51426c51b2b3bb62eb48790d5a0fb8",
+  "word_count": 743,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/ai-dermatology-preview-io-2021",
+  "last_checked_at": "2026-11-16T11:07:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The AI model analyzes this information and draws from its knowledge of 288 conditions to give you a list of possible matching conditions that you can then research further."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:33+00:00",
+  "content_updated_at": "2026-11-16T11:07:33+00:00",
+  "path": "articles/google/2021/b417edebaa1f18b35609",
+  "classification_input_hash": "7800976caf020cdeb56119263e30d165f3a79106fa93eee6492eab20b604d501"
+}

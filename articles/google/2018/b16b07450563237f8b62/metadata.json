@@ -1,0 +1,47 @@
+{
+  "id": "b16b07450563237f8b62",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/07/cloud-search-third-party.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Expand the content your company searches with third-party indexing in Cloud Search",
+  "published_at": "2018-07-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4781023408722189252",
+  "aliases": [],
+  "feed_published_at": "2018-07-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/07/cloud-search-third-party.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-07-25",
+  "content_hash": "278d4c46db6cb2c069c1adf9f48558bd4de71d406a07850b23a13dbd8708fa4f",
+  "word_count": 248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/07/cloud-search-third-party.html",
+  "last_checked_at": "2026-11-16T11:12:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Cloud Search can now intelligently and securely index your data beyond G Suite"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:36+00:00",
+  "content_updated_at": "2026-11-16T11:12:36+00:00",
+  "path": "articles/google/2018/b16b07450563237f8b62",
+  "classification_input_hash": "5188789bcc1d4b23d996c0101b76ccc7476ab281b08ade466659d9c97d970853"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6d870c9e4e01b6d84337",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/data-loss-prevention-policies-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Data loss prevention policies for Google Calendar now available in beta",
+  "published_at": "2026-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2205061689944568400",
+  "aliases": [],
+  "feed_published_at": "2026-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/data-loss-prevention-policies-for.html",
+  "language": "en",
+  "page_published_at": "2026-02-11",
+  "content_hash": "35b2f66c4836b18fdf3352d13c75d4510809240163eb9d7ccf3763582ec09d9c",
+  "word_count": 405,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/data-loss-prevention-policies-for.html",
+  "last_checked_at": "2026-11-16T11:06:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "administrators can now prevent sensitive data from being shared in the event details for Calendar, including event title, location, and description."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:32+00:00",
+  "content_updated_at": "2026-11-16T11:06:32+00:00",
+  "path": "articles/google/2026/6d870c9e4e01b6d84337",
+  "classification_input_hash": "1d975e3096f141469cb8596104eb80d7f143e92698eab35ef7bce0ca3c30b113"
+}

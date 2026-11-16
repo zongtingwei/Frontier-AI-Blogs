@@ -1,0 +1,149 @@
+{
+  "id": "5c825d7264dacffd6d7b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/imitating-interactive-intelligence",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:20+00:00",
+  "title": "Imitating Interactive Intelligence",
+  "published_at": "2020-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/imitating-interactive-intelligence",
+  "description": "We first create a simulated environment, the Playroom, in which virtual robots can engage in a variety of interesting interactions by moving around, manipulating objects, and speaking to each other. …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Josh Abramson"
+    },
+    {
+      "@type": "Person",
+      "name": "Arun Ahuja"
+    },
+    {
+      "@type": "Person",
+      "name": "Arthur Brussee"
+    },
+    {
+      "@type": "Person",
+      "name": "Federico Carnevale"
+    },
+    {
+      "@type": "Person",
+      "name": "Mary Cassin"
+    },
+    {
+      "@type": "Person",
+      "name": "Stephen Clark"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrew Dudzik"
+    },
+    {
+      "@type": "Person",
+      "name": "Petko Georgiev"
+    },
+    {
+      "@type": "Person",
+      "name": "Aurelia Guy"
+    },
+    {
+      "@type": "Person",
+      "name": "Tim Harley"
+    },
+    {
+      "@type": "Person",
+      "name": "Felix Hill"
+    },
+    {
+      "@type": "Person",
+      "name": "Alden Hung"
+    },
+    {
+      "@type": "Person",
+      "name": "Zachary Kenton",
+      "alternateName": "Zac Kenton"
+    },
+    {
+      "@type": "Person",
+      "name": "Jessica Landon"
+    },
+    {
+      "@type": "Person",
+      "name": "Timothy Lillicrap"
+    },
+    {
+      "@type": "Person",
+      "name": "Kory W. Mathewson"
+    },
+    {
+      "@type": "Person",
+      "name": "Alistair Muldal"
+    },
+    {
+      "@type": "Person",
+      "name": "Adam Santoro"
+    },
+    {
+      "@type": "Person",
+      "name": "Nikolay Savinov"
+    },
+    {
+      "@type": "Person",
+      "name": "Vikrant Varma"
+    },
+    {
+      "@type": "Person",
+      "name": "Gregory Wayne"
+    },
+    {
+      "@type": "Person",
+      "name": "Nathaniel Wong"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Zhu"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "11bc153d0273d12fe91bcd04bfa98778f103776f401870984d418dc074b68fa6",
+  "word_count": 1150,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/imitating-interactive-intelligence",
+  "last_checked_at": "2026-11-16T11:04:27+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our agents each consume images and language as inputs and produce physical actions and language actions as outputs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:27+00:00",
+  "content_updated_at": "2026-11-16T11:04:27+00:00",
+  "path": "articles/google/2020/5c825d7264dacffd6d7b",
+  "classification_input_hash": "ae3c11821b9c2b74e7047bf584b9514599069960fdb5a7baeed457bf5ba60953"
+}

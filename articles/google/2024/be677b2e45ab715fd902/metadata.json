@@ -1,0 +1,47 @@
+{
+  "id": "be677b2e45ab715fd902",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/appsheet-automations-using-google-forms-in-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Available in open beta: Build AppSheet automations using Google Forms",
+  "published_at": "2024-05-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1033056504655914989",
+  "aliases": [],
+  "feed_published_at": "2024-05-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/appsheet-automations-using-google-forms-in-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-01",
+  "content_hash": "a3b8952de52a1c2451a4bc28789befb374ab8e5af6fa81b6f4c5e31a84e91645",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/appsheet-automations-using-google-forms-in-beta.html",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These automations can then take many different actions, such as sending notifications or approval requests"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/be677b2e45ab715fd902",
+  "classification_input_hash": "cffdbd3329fa82fbc4e8b3014c7d3ba8c29d335e08802f8e38e9b30ba280919f"
+}

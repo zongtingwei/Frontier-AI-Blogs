@@ -1,0 +1,50 @@
+{
+  "id": "36386c838c7a2d4e36ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/building-india-first-products-and-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-01-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:23+00:00",
+  "title": "Google for India: Building India-first products and features",
+  "published_at": "2017-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-01-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/building-india-first-products-and-features",
+  "description": "Introducing Android Oreo (Go edition), Google Go, Files Go, the Google Assistant for the JioPhone, two-wheeler mode in Google Maps, and improvements to our mobile payments app Tez.",
+  "author": {
+    "@type": "Person",
+    "name": "Caesar Sengupta"
+  },
+  "resources": [
+    "http://icrier.org/pdf/Estimating_eValue_of_Internet%20Based%20Applications.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://icrier.org/pdf/Estimating_eValue_of_Internet%20Based%20Applications.pdf",
+      "label": "crossed"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e524b7a64b75ce433b8e46e2286c300e84063896d3fc50336a279188c061fd7f",
+  "word_count": 1091,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/building-india-first-products-and-features",
+  "last_checked_at": "2026-11-16T11:12:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:31+00:00",
+  "content_updated_at": "2026-11-16T11:12:31+00:00",
+  "path": "articles/google/2017/36386c838c7a2d4e36ba",
+  "classification_input_hash": "747d31965382956b611802dd0be8c2b2038ebafed80eb89cd58ad0442d21f10a"
+}

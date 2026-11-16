@@ -1,0 +1,54 @@
+{
+  "id": "d63b911df67c25459cb0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/running-guide-agent",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:59+00:00",
+  "title": "Running Guide agent: A step towards running unbounded",
+  "published_at": "2026-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/running-guide-agent",
+  "description": "Running Guide agent is an AI agent that provides real-time audio navigation and obstacle detection to help BLV athletes run independently.",
+  "author": {
+    "@type": "Person",
+    "name": "Robin Dua"
+  },
+  "resources": [
+    "https://huggingface.co/google/gemma-4-E4B"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/google/gemma-4-E4B",
+      "label": "Gemma 4 E4B"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "99102dfe8a1eb367d2b0f2cddb5264dcd0b83e562c63da035f64434717af797f",
+  "word_count": 586,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/running-guide-agent",
+  "last_checked_at": "2026-11-16T11:18:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "this path handles complex multimodal inputs (image and text) for high-level scene understanding entirely on device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:09+00:00",
+  "content_updated_at": "2026-11-16T11:18:09+00:00",
+  "path": "articles/google/2026/d63b911df67c25459cb0",
+  "classification_input_hash": "32e5465375eef73a92e8abd57992e4fe26a280414c477c01508e6eb47f0e33a2"
+}

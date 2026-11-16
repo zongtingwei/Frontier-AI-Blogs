@@ -1,0 +1,47 @@
+{
+  "id": "35b8c77a67521bfae7df",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/g-suite-enterprise-for-education-is-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "G Suite Enterprise for Education is Now Available",
+  "published_at": "2018-04-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3074686402407570836",
+  "aliases": [],
+  "feed_published_at": "2018-04-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/g-suite-enterprise-for-education-is-now.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-18",
+  "content_hash": "e137fbf545504d8eb2a3abddc03c373ea1f5fe665ee473b7975da25aecc6618c",
+  "word_count": 955,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/g-suite-enterprise-for-education-is-now.html",
+  "last_checked_at": "2026-11-16T11:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This tool helps educators and students stay on top of schedules, documents and emails, and can even suggest files that need attention."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:44+00:00",
+  "content_updated_at": "2026-11-16T11:12:44+00:00",
+  "path": "articles/google/2018/35b8c77a67521bfae7df",
+  "classification_input_hash": "bb7213fdbb0fdd12a662027f37d6faa6643fd410425b7c7dfca818dd8fbc3a6a"
+}

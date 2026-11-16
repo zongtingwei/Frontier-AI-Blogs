@@ -1,0 +1,47 @@
+{
+  "id": "1eff8de1aaff19b882ff",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/07/google-credential-provider-for-windows-now-supports-FIDO2-compliant-physical-security-keys-as-a-second-factor-for-authentication.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Credential Provider for Windows (GCPW) now supports FIDO2-compliant physical security keys as a second factor for authentication",
+  "published_at": "2026-07-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4781801473273568934",
+  "aliases": [],
+  "feed_published_at": "2026-07-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:03:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/07/google-credential-provider-for-windows-now-supports-FIDO2-compliant-physical-security-keys-as-a-second-factor-for-authentication.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-13",
+  "content_hash": "28fc5bf1afdbe8878f8cf5a712da107b18bf1d36f6d65fb6b0c3926a34990d99",
+  "word_count": 133,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/07/google-credential-provider-for-windows-now-supports-FIDO2-compliant-physical-security-keys-as-a-second-factor-for-authentication.html",
+  "last_checked_at": "2026-11-16T11:03:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update helps organizations improve their security posture by enabling administrators to enforce 2-Step Verification (2SV) using hardware security keys at the Windows login screen."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:02+00:00",
+  "content_updated_at": "2026-11-16T11:03:02+00:00",
+  "path": "articles/google/2026/1eff8de1aaff19b882ff",
+  "classification_input_hash": "7bf16223b4e4af338aa6df3c5a8de84ed9f917c8a13717756dea90917e23c429"
+}

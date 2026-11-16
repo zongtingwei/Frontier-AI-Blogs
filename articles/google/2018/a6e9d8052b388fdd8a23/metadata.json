@@ -1,0 +1,47 @@
+{
+  "id": "a6e9d8052b388fdd8a23",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/09/whitelist-third-party-bots-for-hangouts-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Whitelist third-party bots for Hangouts Chat",
+  "published_at": "2018-09-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1703929559497857129",
+  "aliases": [],
+  "feed_published_at": "2018-09-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/09/whitelist-third-party-bots-for-hangouts-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-09-26",
+  "content_hash": "78fa427b6f7959a3361288500cfd2d3b82c2c1f6186eeb50b6bb5cfbea5d2fb7",
+  "word_count": 319,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/09/whitelist-third-party-bots-for-hangouts-chat.html",
+  "last_checked_at": "2026-11-16T11:12:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Bots provide a conversational way for you to connect to services in Chat, such as looking up information, scheduling meetings, performing tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:32+00:00",
+  "content_updated_at": "2026-11-16T11:12:32+00:00",
+  "path": "articles/google/2018/a6e9d8052b388fdd8a23",
+  "classification_input_hash": "d71cddca14ede787273a1f56f5109a7d2ba8c7349cd04428b82a45ac1388a60f"
+}

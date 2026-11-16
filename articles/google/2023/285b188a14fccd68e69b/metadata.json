@@ -1,0 +1,47 @@
+{
+  "id": "285b188a14fccd68e69b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Pin links to the top of the navigation bar in the Admin console",
+  "published_at": "2023-07-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8473859284905854120",
+  "aliases": [],
+  "feed_published_at": "2023-07-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-07-05",
+  "content_hash": "798f692dfb6895ae934b4b483ff336313d2fac8eb3bf80eab7e1a323ad77016a",
+  "word_count": 146,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/07/pin-links-in-the-google-admin-console.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "helping to save clicks and navigate to relevant pages faster"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/285b188a14fccd68e69b",
+  "classification_input_hash": "a036fca1f9c7accf77b3e2606861602e46b67c9087203a8e681967ff8ba4873d"
+}

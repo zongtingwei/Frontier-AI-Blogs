@@ -1,0 +1,47 @@
+{
+  "id": "93b9e6631e545941dd44",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/client-side-encryption-full-sheets-support.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Now generally available: Convert your Client-side encrypted Google Sheets after a Vault or Takeout export",
+  "published_at": "2025-09-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1803897580534629516",
+  "aliases": [],
+  "feed_published_at": "2025-09-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/client-side-encryption-full-sheets-support.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-16",
+  "content_hash": "7d19ffeb66842a068d0037b314d71b89d052720101bac3feaeeb380752c60e97",
+  "word_count": 248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/client-side-encryption-full-sheets-support.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The conversion tool allows customers of client-side encryption to maintain ownership over, access to, and perform analysis of sensitive data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/93b9e6631e545941dd44",
+  "classification_input_hash": "a084de0ea18f57043cf3900c6fdbd8a848296239d4424d82f178b39a4e96ca11"
+}

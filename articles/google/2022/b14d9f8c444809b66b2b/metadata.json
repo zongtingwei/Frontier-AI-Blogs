@@ -1,0 +1,47 @@
+{
+  "id": "b14d9f8c444809b66b2b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/check-up-consumer-developments-2022",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:07+00:00",
+  "title": "The Check Up: helping people live healthier lives",
+  "published_at": "2022-03-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/check-up-consumer-developments-2022",
+  "description": "Here’s a recap of how we’re helping people live healthier lives from our Google Health event, The Check Up.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c245cf03d97868f71cb68599adcf8896cf24d92db3dbcda232a06bf4b835706f",
+  "word_count": 844,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/check-up-consumer-developments-2022",
+  "last_checked_at": "2026-11-16T11:11:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The goal was to test our PPG (Photoplethysmography) AFib algorithm, which passively looks at heart rate data, to alert people to signs of an irregular heart rhythm."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:14+00:00",
+  "content_updated_at": "2026-11-16T11:11:14+00:00",
+  "path": "articles/google/2022/b14d9f8c444809b66b2b",
+  "classification_input_hash": "d6eb1a95fcf3c31a497a9890cee1b37ff7cd28526ec68a91f78b7e3523909712"
+}

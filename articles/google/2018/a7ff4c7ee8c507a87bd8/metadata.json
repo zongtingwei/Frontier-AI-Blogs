@@ -1,0 +1,43 @@
+{
+  "id": "a7ff4c7ee8c507a87bd8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/its-safer-internet-day-key-tools-protect-yourself-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-02-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:47+00:00",
+  "title": "It’s Safer Internet Day: key tools to protect yourself online",
+  "published_at": "2018-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-02-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/its-safer-internet-day-key-tools-protect-yourself-online",
+  "description": "It's Safer Internet Day—an opportunity to come together to talk about online safety. We are committed to keeping you safe online, both on our products and across the internet.",
+  "author": {
+    "@type": "Person",
+    "name": "Stephan Micklitz"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3d1781d0a61e717e4944e7dc806843cbb8d564ad0ce953aef4cdfe0e45c931d0",
+  "word_count": 758,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/its-safer-internet-day-key-tools-protect-yourself-online",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2018/a7ff4c7ee8c507a87bd8",
+  "classification_input_hash": "3a04503da1a6b59625bb5a7b86bb0e7076c7d5096ccefa39bb2ba80b1d352ffa"
+}

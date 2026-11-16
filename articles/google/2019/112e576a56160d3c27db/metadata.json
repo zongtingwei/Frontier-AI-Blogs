@@ -1,0 +1,43 @@
+{
+  "id": "112e576a56160d3c27db",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-research-india-ai-lab-bangalore",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:00+00:00",
+  "title": "Google Research India: an AI lab in Bangalore",
+  "published_at": "2019-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-research-india-ai-lab-bangalore",
+  "description": "We’re announcing Google Research India––a research lab in Bangalore with the mission to conduct computer science and AI research in India.",
+  "author": {
+    "@type": "Person",
+    "name": "Jay Yagnik"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8e1a421e72757ff053b7fc84d333eb47fbe682c5c93e377451596d3c3d5d36bb",
+  "word_count": 398,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-research-india-ai-lab-bangalore",
+  "last_checked_at": "2026-11-16T11:09:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:07+00:00",
+  "content_updated_at": "2026-11-16T11:09:07+00:00",
+  "path": "articles/google/2019/112e576a56160d3c27db",
+  "classification_input_hash": "4e5a05145857e41410b2258aa12b73d1f8d02925ea3549968a1545438ea98a8c"
+}

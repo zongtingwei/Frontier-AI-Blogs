@@ -1,0 +1,47 @@
+{
+  "id": "d1579c3829f2a5701877",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/05/new-product-google-apps-password-sync.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New Product: Google Apps Password Sync for Active Directory",
+  "published_at": "2012-05-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9029331142198592906",
+  "aliases": [],
+  "feed_published_at": "2012-05-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/05/new-product-google-apps-password-sync.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-05-30",
+  "content_hash": "e725408ca95cc1b889199fb54e710997bf4dd27a2e9eb30db00eff98f2fd7765",
+  "word_count": 111,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/05/new-product-google-apps-password-sync.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "synchronize their users' passwords from Active Directory to Google Apps as they are changed"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/d1579c3829f2a5701877",
+  "classification_input_hash": "a4503fec8ab2edbc79719f513e6ac5cdbd891bce73c51be9d9fdc3bcb718487d"
+}

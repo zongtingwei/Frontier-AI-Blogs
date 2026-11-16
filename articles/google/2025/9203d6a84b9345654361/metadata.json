@@ -1,0 +1,47 @@
+{
+  "id": "9203d6a84b9345654361",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/gemini-for-google-workspace-now-supports-more-languages",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:38+00:00",
+  "title": "Gemini for Google Workspace 現已支援繁體中文",
+  "published_at": "2025-02-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-20",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-for-google-workspace-now-supports-more-languages",
+  "description": "Gemini for Google Workspace 擴大支援包含繁體中文在內的 17 種其他語言，未來在 Google 文件、Google 試算表、雲端硬碟和 Gmail 側邊面板中的 Gemini ，台灣用戶可使用中文執行更多 Gemini 功能。",
+  "author": {
+    "@type": "Person",
+    "name": "Google Workspace 團隊"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "719ef79ff7b6cee9363c4690bf4e8afe89f555efcd1ac69bf50ccfdf7d0f87bb",
+  "word_count": 969,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-for-google-workspace-now-supports-more-languages",
+  "last_checked_at": "2026-11-16T11:19:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "行銷團隊經常求助於 Google 文件中的 Gemini，以為其行銷活動撰寫簡潔且引人注目的文案"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:47+00:00",
+  "content_updated_at": "2026-11-16T11:19:47+00:00",
+  "path": "articles/google/2025/9203d6a84b9345654361",
+  "classification_input_hash": "f7a5b8b26fa0a2f0078aa56aa9319f49ff5f7c0de1de652aeed54db612bdcce2"
+}

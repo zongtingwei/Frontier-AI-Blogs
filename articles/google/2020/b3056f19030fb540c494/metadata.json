@@ -1,0 +1,267 @@
+{
+  "id": "b3056f19030fb540c494",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/agent57-outperforming-the-human-atari-benchmark",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:13+00:00",
+  "title": "Agent57: Outperforming the human Atari benchmark",
+  "published_at": "2020-03-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/agent57-outperforming-the-human-atari-benchmark",
+  "description": "The Atari57 suite of games is a long-standing benchmark to gauge agent performance across a wide range of tasks. We’ve developed Agent57, the first deep reinforcement learning agent to obtain a score…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Adrià Puigdomènech"
+    },
+    {
+      "@type": "Person",
+      "name": "Bilal Piot"
+    },
+    {
+      "@type": "Person",
+      "name": "Steven Kapturowski"
+    },
+    {
+      "@type": "Person",
+      "name": "Pablo Sprechmann"
+    },
+    {
+      "@type": "Person",
+      "name": "Alex Vitvitskyi"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhaohan Daniel Guo",
+      "alternateName": "Daniel Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Charles Blundell"
+    }
+  ],
+  "resources": [
+    "http://www.pyoudeyer.com/ims.pdf",
+    "https://arxiv.org/abs/1207.4708",
+    "https://arxiv.org/abs/1410.3916",
+    "https://arxiv.org/abs/1509.06461",
+    "https://arxiv.org/abs/1511.05952",
+    "https://arxiv.org/abs/1511.06581",
+    "https://arxiv.org/abs/1606.01868",
+    "https://arxiv.org/abs/1611.04717",
+    "https://arxiv.org/abs/1703.01260",
+    "https://arxiv.org/abs/1703.01310",
+    "https://arxiv.org/abs/1703.01988",
+    "https://arxiv.org/abs/1706.03762",
+    "https://arxiv.org/abs/1711.09846",
+    "https://arxiv.org/abs/1803.00933",
+    "https://arxiv.org/abs/1805.09801",
+    "https://arxiv.org/abs/1810.02274",
+    "https://arxiv.org/abs/1810.12894",
+    "https://arxiv.org/abs/1811.01483",
+    "https://arxiv.org/abs/1908.04683",
+    "https://arxiv.org/abs/1911.08265",
+    "https://arxiv.org/abs/1912.06910",
+    "https://arxiv.org/abs/2002.06038",
+    "https://arxiv.org/abs/2003.13350",
+    "https://arxiv.org/pdf/0706.3639.pdf",
+    "https://arxiv.org/pdf/0805.3415.pdf",
+    "https://arxiv.org/pdf/1507.04296.pdf",
+    "https://arxiv.org/pdf/1507.06527.pdf",
+    "https://arxiv.org/pdf/1509.06461.pdf",
+    "https://arxiv.org/pdf/1511.05952.pdf",
+    "https://arxiv.org/pdf/1511.06581.pdf",
+    "https://arxiv.org/pdf/1703.01988.pdf",
+    "https://arxiv.org/pdf/1705.05363.pdf",
+    "https://arxiv.org/pdf/1810.12894.pdf",
+    "https://github.com/google-deepmind",
+    "https://link.springer.com/content/pdf/10.3758/BF03210977.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2003.13350",
+      "label": "Agent57,"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0706.3639.pdf",
+      "label": "intelligent"
+    },
+    {
+      "url": "https://arxiv.org/abs/1207.4708",
+      "label": "the Arcade Learning environment"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1509.06461.pdf",
+      "label": "double DQN"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1511.05952.pdf",
+      "label": "prioritised experience replay"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1511.06581.pdf",
+      "label": "dueling architecture"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1507.04296.pdf",
+      "label": "Gorila DQN"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1507.06527.pdf",
+      "label": "Deep Recurrent Q-Network"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1810.12894.pdf",
+      "label": "best performing methods on Montezuma’s Revenge"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1703.01988.pdf",
+      "label": "episodic memory"
+    },
+    {
+      "url": "https://link.springer.com/content/pdf/10.3758/BF03210977.pdf",
+      "label": "recognising novel experiences"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1705.05363.pdf",
+      "label": "controllable states"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.09846",
+      "label": "training a population of agents"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.09801",
+      "label": "directly learning the values of the hyperparameters by gradient descent"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.06910",
+      "label": "centralized bandit to learn the value of hyperparameters"
+    },
+    {
+      "url": "https://arxiv.org/pdf/0805.3415.pdf",
+      "label": "sliding-window UCB bandit"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.08265",
+      "label": "MuZero"
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.04683",
+      "label": "far from achieving optimal performance"
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.13350",
+      "label": "here"
+    },
+    {
+      "url": "https://arxiv.org/abs/1509.06461",
+      "label": "Deep reinforcement learning with double Q-learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.06581",
+      "label": "Dueling network architectures for deep reinforcement learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.05952",
+      "label": "P\"rioritized experience replay."
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.00933",
+      "label": "Distributed prioritized experience replay"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.06038",
+      "label": "Never Give Up: Learning Directed Exploration Strategies"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.3916",
+      "label": "Memory networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01988",
+      "label": "\"Neural episodic control\""
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "Attention is all you need"
+    },
+    {
+      "url": "http://www.pyoudeyer.com/ims.pdf",
+      "label": "Intrinsic motivation systems for autonomous mental development."
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.01868",
+      "label": "Unifying count-based exploration and intrinsic motivation"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01310",
+      "label": "Count-based exploration with neural density models"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.01260",
+      "label": "Ex2: Exploration with exemplar models for deep reinforcement learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1611.04717",
+      "label": "Exploration: A study of count-based exploration for deep reinforcement learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.12894",
+      "label": "Exploration by random network distillation"
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.01483",
+      "label": "Contingency-aware exploration in reinforcement learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.02274",
+      "label": "Episodic curiosity through reachability"
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.06038",
+      "label": "Never Give Up: Learning Directed Exploration Strategies"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.09846",
+      "label": "Population based training of neural networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/1805.09801",
+      "label": "Meta-gradient reinforcement learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.06910",
+      "label": "Adapting Behaviour for Learning Progress."
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "695cd7ce87308accaea7a673bd6bc912da2123f49fad3efc35184738895197d3",
+  "word_count": 3887,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/agent57-outperforming-the-human-atari-benchmark",
+  "last_checked_at": "2026-11-16T11:03:21+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:21+00:00",
+  "content_updated_at": "2026-11-16T11:03:21+00:00",
+  "path": "articles/google/2020/b3056f19030fb540c494",
+  "classification_input_hash": "d8c0ec9c1630c127655314c205c83a00dddd9366b24ea067d9c0d1639b4b69eb"
+}

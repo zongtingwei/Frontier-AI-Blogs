@@ -1,0 +1,49 @@
+{
+  "id": "70c75f7c7d1f53b18808",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/nano-banana-google-products",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:35+00:00",
+  "title": "Nano Banana is coming to Google Search, NotebookLM and Photos.",
+  "published_at": "2025-10-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/nano-banana-google-products",
+  "description": "Google is bringing AI image editing with Nano Banana to Search, NotebookLM and Photos.",
+  "author": {
+    "@type": "Person",
+    "name": "Naina Raisinghani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fe6a6073d138e112dd494155181fbd313b189942871750c873a185f20a356b32",
+  "word_count": 205,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/nano-banana-google-products",
+  "last_checked_at": "2026-11-16T11:06:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "generates contextual illustrations based on your sources",
+    "productivity": "It brings 6 new styles to overviews (like watercolor and anime), generates contextual illustrations based on your sources and powers a new format called Brief, for when you only need quick insights."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:41+00:00",
+  "content_updated_at": "2026-11-16T11:06:41+00:00",
+  "path": "articles/google/2025/70c75f7c7d1f53b18808",
+  "classification_input_hash": "451f2cfd9b95b64cb69b3c628d15c828975916543bfa2a706066ea25c3d37053"
+}

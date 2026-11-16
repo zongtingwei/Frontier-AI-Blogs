@@ -1,0 +1,47 @@
+{
+  "id": "ab55a10f3b07e24bf57a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/upcoming-change-to-default-setting-for-downloading-Google-Meet-recordings.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Upcoming change to default setting for downloading Google Meet recordings",
+  "published_at": "2026-04-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1791360786541389731",
+  "aliases": [],
+  "feed_published_at": "2026-04-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:22+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/upcoming-change-to-default-setting-for-downloading-Google-Meet-recordings.html",
+  "language": "en",
+  "page_published_at": "2026-04-01",
+  "content_hash": "0cf43d7bb494d06fae65c0fb5991f35418375f8d198205ae90da3cc652717e93",
+  "word_count": 322,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/upcoming-change-to-default-setting-for-downloading-Google-Meet-recordings.html",
+  "last_checked_at": "2026-11-16T11:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Recording owners retain the ability to manually restrict downloading and copying for individual recordings through the file sharing settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:22+00:00",
+  "content_updated_at": "2026-11-16T11:05:22+00:00",
+  "path": "articles/google/2026/ab55a10f3b07e24bf57a",
+  "classification_input_hash": "411e3b100ea9c3baa37aca254de62c06111c029a7d3c63e077ec506e50ada304"
+}

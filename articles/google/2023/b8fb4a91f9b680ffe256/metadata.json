@@ -1,0 +1,49 @@
+{
+  "id": "b8fb4a91f9b680ffe256",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_07_bard-new-languages-features",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:46+00:00",
+  "title": "Bard 正式支援繁體中文，功能更新同步登場",
+  "published_at": "2023-07-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_07_bard-new-languages-features",
+  "description": "Google Bard 現在支援繁體中文，並新增多項功能，包括聆聽回覆、調整回覆風格、固定對話、匯出程式碼、分享對話、使用圖片作為提示等，讓使用者可以更輕鬆地與 Bard 互動，激發創意並提升生產力。",
+  "author": {
+    "@type": "Person",
+    "name": "Jack Krawczyk"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "cde31a508125485211bdc1565bb1380431680049510cad07db1d33fa1ffae9f0",
+  "word_count": 887,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_07_bard-new-languages-features",
+  "last_checked_at": "2026-11-16T11:19:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Bard 是一項以大型語言模型為基礎打造的對話式 AI 服務",
+    "productivity": "另外，Bard 也能夠透過以下四項全新功能，協助你更有效率地完成任務"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:57+00:00",
+  "content_updated_at": "2026-11-16T11:19:57+00:00",
+  "path": "articles/google/2023/b8fb4a91f9b680ffe256",
+  "classification_input_hash": "b025c3517954704cfb1c2a418f4c8cb7b10b16f3fe4f295cc8ac4d541d85a46d"
+}

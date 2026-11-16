@@ -1,0 +1,47 @@
+{
+  "id": "88a3cf2599861d0eef95",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/gemini-enterprise-for-financial-service-and-legal",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:43+00:00",
+  "title": "Gemini Enterprise 現為各行各業量身打造專屬解決方案",
+  "published_at": "2026-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-26",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-enterprise-for-financial-service-and-legal",
+  "description": "Google Cloud 推出專為金融服務與法務領域設計的 Gemini Enterprise 解決方案，透過開箱即用、具備專業技能的 AI 代理與連接器，將頂尖的 AI 技術導入工作流程。這一系列解決方案不僅具備高度的安全性與合規性，確保業務資料完全保留於內部，更能無縫整合第三方代理及合作夥伴生態系，加速自動化繁瑣任務，將 AI 投資價值最大化。",
+  "author": {
+    "@type": "Person",
+    "name": "Thomas Kurian"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "aece1a016e8b637f5d0653f468c9e165298fc81ee80a341acb05e4c5ffcde4be",
+  "word_count": 1512,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/gemini-enterprise-for-financial-service-and-legal",
+  "last_checked_at": "2026-11-16T11:17:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "這些量身打造的技能為重複性任務建立捷徑，舉凡從套用品牌準則、格式化報告，到存取特定資料都能輕鬆完成"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:53+00:00",
+  "content_updated_at": "2026-11-16T11:17:53+00:00",
+  "path": "articles/google/2026/88a3cf2599861d0eef95",
+  "classification_input_hash": "d0043f95699fd7211182cfb583ad8eaa82697be314737d2edb2971f771f8db4e"
+}

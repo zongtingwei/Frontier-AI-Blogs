@@ -1,0 +1,51 @@
+{
+  "id": "8460e613f277c420dc0c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "DemoStart: Demonstration-led auto-curriculum applied to sim-to-real with multi-fingered robots",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2409.06613",
+  "canonical_url": "https://arxiv.org/pdf/2409.06613",
+  "final_url": "https://arxiv.org/pdf/2409.06613",
+  "aliases": [
+    "https://arxiv.org/pdf/2409.06613"
+  ],
+  "published_at": "2024-09-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/8460e613f277c420dc0c",
+  "content_hash": "b4a7275b868e041feafb0446da15105808f0878a222d79b84e0ebc67fda9f898",
+  "file_hash": "8b3ec66f143e36ea6f97fcff60dcddf79bd8301f60a2b59f31b6f285628fa154",
+  "file_path": "files/8b3ec66f143e36ea6f97fcff60dcddf79bd8301f60a2b59f31b6f285628fa154.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8b3ec66f143e36ea6f97fcff60dcddf79bd8301f60a2b59f31b6f285628fa154",
+      "content_hash": "b4a7275b868e041feafb0446da15105808f0878a222d79b84e0ebc67fda9f898",
+      "path": "files/8b3ec66f143e36ea6f97fcff60dcddf79bd8301f60a2b59f31b6f285628fa154.pdf",
+      "archived_at": "2026-11-16T15:23:51+00:00"
+    }
+  ],
+  "word_count": 12200,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:51+00:00",
+  "last_checked_at": "2026-11-16T15:23:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/advances-in-robot-dexterity"
+  ],
+  "content_updated_at": "2026-11-16T15:23:51+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:51+00:00"
+}

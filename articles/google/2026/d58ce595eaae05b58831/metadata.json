@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:08+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Publish a Sheets canvas as a standalone link",
   "published_at": "2026-11-11",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T07:13:31+00:00",
   "content_updated_at": "2026-11-16T07:13:31+00:00",
   "path": "articles/google/2026/d58ce595eaae05b58831",
-  "classification_input_hash": "cce1b0fa875006f703954dd78d53567b25b92b20174de72894bbde7fb50bceed"
+  "classification_input_hash": "cce1b0fa875006f703954dd78d53567b25b92b20174de72894bbde7fb50bceed",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6081176763328823620",
+  "source_language": "en"
 }

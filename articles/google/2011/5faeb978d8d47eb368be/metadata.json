@@ -1,0 +1,47 @@
+{
+  "id": "5faeb978d8d47eb368be",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/01/not-looking-at-your-gmail-window.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Not looking at your Gmail window? Desktop notifications for email and chat now available",
+  "published_at": "2011-01-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6238931019924966514",
+  "aliases": [],
+  "feed_published_at": "2011-01-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/01/not-looking-at-your-gmail-window.html",
+  "language": "en",
+  "page_published_at": "2011-01-26",
+  "content_hash": "34a7bb3c18d8dc1c4981300a7815feaeacc68a8a64780662d52e0ba99212bc24",
+  "word_count": 189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/01/not-looking-at-your-gmail-window.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "display pop-ups whenever a chat message or new email arrives"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/5faeb978d8d47eb368be",
+  "classification_input_hash": "68b741163b04ed6b6c7336ef214310c91974c6cb11168160763f8288ae0dbb5f"
+}

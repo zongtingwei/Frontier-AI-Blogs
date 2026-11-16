@@ -1,0 +1,43 @@
+{
+  "id": "d43c5eef92ce2ffba0a0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:23+00:00",
+  "title": "How Google Beam connects military families globally",
+  "published_at": "2026-10-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members",
+  "description": "Google and the USO bring 3D Google Beam to 20 locations, helping military families reconnect. Watch the docuseries to see these emotional reunions.",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b7c8b7a40b7842995a436a812a8d2f8b5f9a6faca650cf528414dce4f625135d",
+  "word_count": 551,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-beam-uso-docuseries-service-members",
+  "last_checked_at": "2026-11-16T11:02:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:29+00:00",
+  "content_updated_at": "2026-11-16T11:02:29+00:00",
+  "path": "articles/google/2026/d43c5eef92ce2ffba0a0",
+  "classification_input_hash": "77b43ddfc42314a6361605438ce4b5e0fe3526e1a26c98a5189736a67ade327b"
+}

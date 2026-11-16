@@ -1,0 +1,51 @@
+{
+  "id": "a588846248bcc336e0a9",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Neural Representation of Sketch Drawings",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1704.03477",
+  "canonical_url": "https://arxiv.org/pdf/1704.03477",
+  "final_url": "https://arxiv.org/pdf/1704.03477",
+  "aliases": [
+    "https://arxiv.org/pdf/1704.03477"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/a588846248bcc336e0a9",
+  "content_hash": "18863e203da64bc0ffa65ac7008ce57af173416b809c1bf06ce986bc5c6ce4fd",
+  "file_hash": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+  "file_path": "files/fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24",
+      "content_hash": "18863e203da64bc0ffa65ac7008ce57af173416b809c1bf06ce986bc5c6ce4fd",
+      "path": "files/fef6d6aa6b653df28f804c5a69c099cdfd45d6a39fd883ad039d4b4dda42fa24.pdf",
+      "archived_at": "2026-11-16T15:25:37+00:00"
+    }
+  ],
+  "word_count": 7610,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:37+00:00",
+  "last_checked_at": "2026-11-16T15:25:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/learning-to-write-programs-that-generate-images"
+  ],
+  "content_updated_at": "2026-11-16T15:25:37+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:37+00:00"
+}

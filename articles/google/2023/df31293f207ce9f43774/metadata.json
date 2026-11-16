@@ -1,0 +1,47 @@
+{
+  "id": "df31293f207ce9f43774",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/release-notes-06-02-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - June 2, 2023",
+  "published_at": "2023-06-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-34949881171526029",
+  "aliases": [],
+  "feed_published_at": "2023-06-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/release-notes-06-02-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-02",
+  "content_hash": "4e8c819aaceb64b1a82aae1168583251e1240e8d68e7968d3dab2cd42be5867c",
+  "word_count": 594,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/release-notes-06-02-2023.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The option to use a hardware keyboard to insert ranges in a formula via the arrow keys in the Google Sheets app."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/df31293f207ce9f43774",
+  "classification_input_hash": "1b9477e28adf220861316c5d512b5066c87db7227ed39da33b3aec4518e39c23"
+}

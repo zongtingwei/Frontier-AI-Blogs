@@ -1,0 +1,57 @@
+{
+  "id": "16108ef8e2e1d3cee963",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Open-Endedness is Essential for Artificial Superhuman Intelligence",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2406.04268v1",
+  "canonical_url": "https://arxiv.org/pdf/2406.04268v1",
+  "final_url": "https://arxiv.org/pdf/2406.04268v1",
+  "aliases": [
+    "https://arxiv.org/pdf/2406.04268v1"
+  ],
+  "published_at": "2024-06-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/16108ef8e2e1d3cee963",
+  "content_hash": "d48bad2fdf6ab2e8f3d3a6aee7cd44a513b3092a2a858a095413ab30e830bd5e",
+  "file_hash": "40b1f56033d9b9c2ad82d2aa9dcd2123af637fc2de7e88c96b9dc93477a643a1",
+  "file_path": "files/40b1f56033d9b9c2ad82d2aa9dcd2123af637fc2de7e88c96b9dc93477a643a1.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "40b1f56033d9b9c2ad82d2aa9dcd2123af637fc2de7e88c96b9dc93477a643a1",
+      "content_hash": "d48bad2fdf6ab2e8f3d3a6aee7cd44a513b3092a2a858a095413ab30e830bd5e",
+      "path": "files/40b1f56033d9b9c2ad82d2aa9dcd2123af637fc2de7e88c96b9dc93477a643a1.pdf",
+      "archived_at": "2026-11-16T15:23:27+00:00"
+    }
+  ],
+  "word_count": 16266,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:27+00:00",
+  "last_checked_at": "2026-11-16T15:23:27+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/google-deepmind-at-icml-2024"
+  ],
+  "content_updated_at": "2026-11-16T15:23:27+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:27+00:00",
+  "tag_evidence": {
+    "llm": "Open-Endedness is Essential for Artificial Superhuman Intelligence"
+  },
+  "classification_input_hash": "321533833f7a47b5092acfe04f80a6e183eaaac50a369aa2658589a33ece9753"
+}

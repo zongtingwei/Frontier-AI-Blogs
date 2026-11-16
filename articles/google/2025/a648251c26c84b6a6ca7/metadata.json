@@ -1,0 +1,47 @@
+{
+  "id": "a648251c26c84b6a6ca7",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-updated-image-editing-model",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:23+00:00",
+  "title": "Gemini 圖片編輯功能大升級",
+  "published_at": "2025-08-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-26",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-updated-image-editing-model",
+  "description": "Gemini 圖片編輯功能迎來重大升級！體驗由 Google DeepMind 打造的全新模型，無論是變換服裝場景或融合多張照片，都能精準保留人物與寵物的樣貌神韻，讓你輕鬆揮灑創意，生成心目中的完美圖像。",
+  "author": {
+    "@type": "Person",
+    "name": "Nicole Brichtova"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "1f84531214f60c291ef060b1255c4cdeb0c0e794720f06ae280f58b7061969a0",
+  "word_count": 510,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-updated-image-editing-model",
+  "last_checked_at": "2026-11-16T11:19:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "我們正式在 Gemini 應用程式中推出由 Google DeepMind 打造的全新圖片生成與編輯模型。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:33+00:00",
+  "content_updated_at": "2026-11-16T11:19:33+00:00",
+  "path": "articles/google/2025/a648251c26c84b6a6ca7",
+  "classification_input_hash": "d502596f67a0aca3835a637d464fbbe24c30fe8f8868393122a64fbc75a0cb5a"
+}

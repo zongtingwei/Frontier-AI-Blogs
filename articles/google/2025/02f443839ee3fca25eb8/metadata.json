@@ -1,0 +1,44 @@
+{
+  "id": "02f443839ee3fca25eb8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/deepmind-primordial-soup-collaboration",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:11+00:00",
+  "title": "Darren Aronofsky's Primordial Soup and Google DeepMind are partnering to explore AI’s role in storytelling.",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/deepmind-primordial-soup-collaboration",
+  "description": "Today, we’re announcing a partnership between Google DeepMind and Primordial Soup, a new venture dedicated to storytelling innovation founded by pioneering director Darr…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "21c60423a3cf843694b6c0f97b9bb13688432147bc812a1793f8f7eff870eb22",
+  "word_count": 176,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/deepmind-primordial-soup-collaboration",
+  "last_checked_at": "2026-11-16T11:19:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The partnership’s vision is to put the world’s best video generation model into the hands of top filmmakers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:22+00:00",
+  "content_updated_at": "2026-11-16T11:19:22+00:00",
+  "path": "articles/google/2025/02f443839ee3fca25eb8",
+  "classification_input_hash": "9d1f695ffac06419a460da28e7012dc114ade42612c23ca4afaee3b1fcd34856"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "68c21fe2f5eb52dea95a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/11/secure-ldap-now-available-simplify-login.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Secure LDAP now generally available to simplify the management of traditional applications",
+  "published_at": "2018-11-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5059349405994441647",
+  "aliases": [],
+  "feed_published_at": "2018-11-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/11/secure-ldap-now-available-simplify-login.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-11-26",
+  "content_hash": "5610a09113fbfdb91823705395a21f670b66ede2d0223cc516295f74a3913188",
+  "word_count": 358,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/11/secure-ldap-now-available-simplify-login.html",
+  "last_checked_at": "2026-11-16T11:12:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Secure LDAP lets you manage access to traditional LDAP-based apps and IT infrastructure using the G Suite identity and access management (IAM) platform."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:28+00:00",
+  "content_updated_at": "2026-11-16T11:12:28+00:00",
+  "path": "articles/google/2018/68c21fe2f5eb52dea95a",
+  "classification_input_hash": "874e2cbba6044e5df9979be0efd29fffd765799addeca82756601dc909568f82"
+}

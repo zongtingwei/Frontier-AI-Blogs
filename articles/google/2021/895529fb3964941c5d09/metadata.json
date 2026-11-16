@@ -1,0 +1,47 @@
+{
+  "id": "895529fb3964941c5d09",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/configure-member-restrictions-for-groups.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Configure member restrictions for groups, now generally available",
+  "published_at": "2021-12-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5179272364251117697",
+  "aliases": [],
+  "feed_published_at": "2021-12-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/configure-member-restrictions-for-groups.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-15",
+  "content_hash": "416c73e77966ed1dbb4564429e90d7e5de463a441f8b400f24182cc6c8d83340",
+  "word_count": 272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/configure-member-restrictions-for-groups.html",
+  "last_checked_at": "2026-11-16T11:11:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Member restrictions allow admins and end users who are group owners to limit group inclusion in several important ways"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:16+00:00",
+  "content_updated_at": "2026-11-16T11:11:16+00:00",
+  "path": "articles/google/2021/895529fb3964941c5d09",
+  "classification_input_hash": "1904a163ab13beb6f938fbc72067bef456f92ec55ec38eb07377f3f4ce6dafe5"
+}

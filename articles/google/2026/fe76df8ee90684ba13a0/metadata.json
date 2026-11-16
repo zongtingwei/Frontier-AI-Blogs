@@ -1,0 +1,50 @@
+{
+  "id": "fe76df8ee90684ba13a0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:37+00:00",
+  "title": "A new deep learning model maps global methane emissions from space.",
+  "published_at": "2026-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space",
+  "description": "Google and NASA JPL developed an AI model to map and quantify global methane emissions from space using EMIT.",
+  "author": {
+    "@type": "Person",
+    "name": "Vishal Batchu"
+  },
+  "resources": [
+    "https://github.com/google-research/mapl"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-research/mapl",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "63c5f061ce45be1b9169f18442543549058d1224455928144669412bc563e85a",
+  "word_count": 315,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space",
+  "last_checked_at": "2026-11-16T11:17:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:48+00:00",
+  "content_updated_at": "2026-11-16T11:17:48+00:00",
+  "path": "articles/google/2026/fe76df8ee90684ba13a0",
+  "classification_input_hash": "4052234d3034729fab2b01abb7a238a3a3df14d7cade03796c0061e4c7c89683"
+}

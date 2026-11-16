@@ -1,0 +1,109 @@
+{
+  "id": "0c2d4bc5250543d12cab",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/shared-success-in-building-a-safer-open-source-community",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-09-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:54+00:00",
+  "title": "Shared success in building a safer open source community",
+  "published_at": "2022-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-09-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/shared-success-in-building-a-safer-open-source-community",
+  "description": "In this post we will provide an update on Google's open source security efforts.",
+  "author": {
+    "@type": "Person",
+    "name": "Eric Brewer"
+  },
+  "resources": [
+    "https://github.com/CVEProject/cve-schema/blob/master/schema/v5.0/docs/versions.md",
+    "https://github.com/RustSec/advisory-db",
+    "https://github.com/cloudsecurityalliance/gsd-database",
+    "https://github.com/golang/vulndb",
+    "https://github.com/google/oss-fuzz",
+    "https://github.com/google/oss-fuzz/tree/master/projects",
+    "https://github.com/ossf/scorecard#public-data",
+    "https://github.com/ossf/scorecard/blob/main/docs/checks.md#branch-protection",
+    "https://github.com/ossf/scorecard/blob/main/docs/checks.md#dangerous-workflow",
+    "https://github.com/ossf/scorecard/blob/main/docs/checks.md#fuzzing",
+    "https://github.com/ossf/scorecard/blob/main/docs/checks.md#signed-releases",
+    "https://github.com/pypa/advisory-database"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/pypa/advisory-database",
+      "label": "Python"
+    },
+    {
+      "url": "https://github.com/RustSec/advisory-db",
+      "label": "Rust"
+    },
+    {
+      "url": "https://github.com/golang/vulndb",
+      "label": "Go"
+    },
+    {
+      "url": "https://github.com/cloudsecurityalliance/gsd-database",
+      "label": "Global Security Database"
+    },
+    {
+      "url": "https://github.com/CVEProject/cve-schema/blob/master/schema/v5.0/docs/versions.md",
+      "label": "new CVE 5.0 JSON"
+    },
+    {
+      "url": "https://github.com/ossf/scorecard/blob/main/docs/checks.md#branch-protection",
+      "label": "branch protection settings"
+    },
+    {
+      "url": "https://github.com/ossf/scorecard/blob/main/docs/checks.md#dangerous-workflow",
+      "label": "dangerous workflows"
+    },
+    {
+      "url": "https://github.com/ossf/scorecard/blob/main/docs/checks.md#signed-releases",
+      "label": "signing their releases"
+    },
+    {
+      "url": "https://github.com/ossf/scorecard/blob/main/docs/checks.md#fuzzing",
+      "label": "using fuzzing"
+    },
+    {
+      "url": "https://github.com/ossf/scorecard#public-data",
+      "label": "1 million projects"
+    },
+    {
+      "url": "https://github.com/google/oss-fuzz",
+      "label": "OSS-Fuzz"
+    },
+    {
+      "url": "https://github.com/google/oss-fuzz/tree/master/projects",
+      "label": "500+"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "5be0d3a6ce168fd248fc72b2c6918cbab0fe506d6f2ba21ddb9fd0f9004da95a",
+  "word_count": 1825,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/shared-success-in-building-a-safer-open-source-community",
+  "last_checked_at": "2026-11-16T11:11:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Scorecards evaluates a project’s adherence to security best practice and assigns scores that developers can consult before consuming a dependency."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:01+00:00",
+  "content_updated_at": "2026-11-16T11:11:01+00:00",
+  "path": "articles/google/2022/0c2d4bc5250543d12cab",
+  "classification_input_hash": "2e51b50e65b8c6faf7c9b2ceaa11c93515aa293a57bd1fe7cc895407ded777c6"
+}

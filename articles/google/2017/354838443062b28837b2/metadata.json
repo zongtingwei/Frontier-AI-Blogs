@@ -1,0 +1,52 @@
+{
+  "id": "354838443062b28837b2",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/strengthening-our-commitment-to-canadian-research",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:27+00:00",
+  "title": "Strengthening our commitment to Canadian research",
+  "published_at": "2017-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/strengthening-our-commitment-to-canadian-research",
+  "description": "Three months ago we announced the opening of DeepMind’s first ever international AI research laboratory in Edmonton, Canada. Today, we are thrilled to announce that we are strengthening our commitmen…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d0e83cc3e24d2ea327ffacb0dfdaad1757db4bf6ed71006f72f9e5b7e2d50500",
+  "word_count": 1717,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/strengthening-our-commitment-to-canadian-research",
+  "last_checked_at": "2026-11-16T11:04:35+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:35+00:00",
+  "content_updated_at": "2026-11-16T11:04:35+00:00",
+  "path": "articles/google/2017/354838443062b28837b2",
+  "classification_input_hash": "e4680498b56cc8bf876339697ee0007f9f7d9900d8319e53da199151ef2cf3cd"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "8772414765b134fe3b88",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:37+00:00",
+  "title": "Google Beam expands with new regions, partners, and customers",
+  "published_at": "2026-09-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion",
+  "description": "Google Beam expands to 6 countries and partners with Industrious to boost meeting connection by 50%. See how to book your session at new locations.",
+  "author": {
+    "@type": "Person",
+    "name": "Aaron Luber"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f0b0d98038de4c251c7d795cb5f1dc25eb9688f4f6c1beca9b111f8d0fbcab72",
+  "word_count": 550,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion",
+  "last_checked_at": "2026-11-16T11:02:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We conducted a pilot earlier this year, in which we heard firsthand how distributed teams are connecting for manager check-ins, interviews, and client consultations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:45+00:00",
+  "content_updated_at": "2026-11-16T11:02:45+00:00",
+  "path": "articles/google/2026/8772414765b134fe3b88",
+  "classification_input_hash": "5e7fba876ab5d486672f936feef245239ee4243ad3e656b6ca62b0ee4606e65f"
+}

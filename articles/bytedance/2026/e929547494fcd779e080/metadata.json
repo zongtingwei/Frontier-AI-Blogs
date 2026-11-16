@@ -1,0 +1,50 @@
+{
+  "id": "e929547494fcd779e080",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true"
+  ],
+  "title": "Seed Alignment & Preparedness team looking for global talents",
+  "published_at": "2026-10-14",
+  "source_language": "en",
+  "source_identity": "seed:1791946231297",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-alignment-preparedness-全球顶尖人才招募启动"
+  ],
+  "feed_published_at": "2026-10-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:17:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents",
+  "description": "Seed Alignment & Preparedness team looking for global talents",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-14",
+  "content_hash": "e20c5fbd815e6f4036a17071d3a84419626922456e802f281ea5abbfeebb56b5",
+  "word_count": 570,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents",
+  "last_checked_at": "2026-11-16T11:17:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Develop model specifications and safety policies, build rigorous safety evaluation systems, and improve models' ability to identify and defend against risks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:30+00:00",
+  "content_updated_at": "2026-11-16T11:17:30+00:00",
+  "path": "articles/bytedance/2026/e929547494fcd779e080",
+  "classification_input_hash": "61752c3cd1f12db1a819b6f0f8cdbf56c998c7270346369a9ea5be8d3283d216"
+}

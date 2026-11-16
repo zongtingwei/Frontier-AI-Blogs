@@ -1,0 +1,47 @@
+{
+  "id": "9ff83dd4f402f914601f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/ending-larger-attachments-in-gmail-new-50MB-limit-for-Enterprise-Plus.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Sending larger attachments in Gmail: New 50MB limits for Enterprise Plus customers",
+  "published_at": "2026-02-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-599602998315323469",
+  "aliases": [],
+  "feed_published_at": "2026-02-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:30+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/ending-larger-attachments-in-gmail-new-50MB-limit-for-Enterprise-Plus.html",
+  "language": "en",
+  "page_published_at": "2026-02-24",
+  "content_hash": "e4fb0c2bf73386f6e512e37469f609ba63f3ffb3c986ed9cf7ec073c940a8eb1",
+  "word_count": 369,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/ending-larger-attachments-in-gmail-new-50MB-limit-for-Enterprise-Plus.html",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows users to send large presentations, comprehensive spreadsheets, and high-resolution PDFs as direct attachments without needing to upload them to Google Drive first."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2026/9ff83dd4f402f914601f",
+  "classification_input_hash": "2299495758e72f05561c9e8d80c1cbc6a500e0b8b1aeabe3ac2ca9311d9a742c"
+}

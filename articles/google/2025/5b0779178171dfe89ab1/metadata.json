@@ -1,0 +1,46 @@
+{
+  "id": "5b0779178171dfe89ab1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/deep-research-workspace-app-integration",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:25+00:00",
+  "title": "Gemini Deep Research can now connect to your Gmail, Docs, Drive and even Chat.",
+  "published_at": "2025-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-06",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/deep-research-workspace-app-integration",
+  "description": "Learn more about how Google Workspace apps now work with Gemini’s Deep Research tool.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a0ef7b4937e2caf343d494423138eed94883a2ec7748bf361c5b2aa0560553c",
+  "word_count": 171,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/deep-research-workspace-app-integration",
+  "last_checked_at": "2026-11-16T11:09:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This means you can create even more comprehensive reports by pulling in information directly from your Gmail, Drive (including Docs, Slides, Sheets and PDFs) and Google Chat, alongside a variety of sources from the web.",
+    "productivity": "Now you can start a market analysis for a new product by having Deep Research analyze your team's initial brainstorming docs, related email threads and project plans."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:31+00:00",
+  "content_updated_at": "2026-11-16T11:09:31+00:00",
+  "path": "articles/google/2025/5b0779178171dfe89ab1",
+  "classification_input_hash": "e3fb13300ff7f53e126124f9245cb6de61ac61ecc2c46b64d8790da8177f6307"
+}

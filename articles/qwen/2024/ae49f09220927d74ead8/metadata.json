@@ -1,0 +1,69 @@
+{
+  "id": "ae49f09220927d74ead8",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-coder",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-coder",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-coder"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Qwen2.5-Coder: Code More, Learn More!",
+  "published_at": "2024-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-19",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-coder",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nIntroduction In early April, we introduced CodeQwen1.5, which garnered significant attention from the community. Since then, we have been working to enhance the coding model. Today, we are excited to announce the release of the next generation of open-source coding models, Qwen2.5-Coder, and officially rename CodeQwen to Qwen-Coder. We think “Coder” is more human-like and agile, reflecting our vision of it becoming a true coding partner in the future.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2.5-Coder",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/spaces/Qwen/Qwen2.5-Coder-7B-Instruct"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-Coder",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-Coder-7B-Instruct",
+      "label": "DEMO"
+    }
+  ],
+  "language": "en",
+  "content_hash": "50e84f17510253e37421fa862204ddad380307ebb89f91126e69009ef35b2aac",
+  "word_count": 727,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-coder",
+  "last_checked_at": "2026-11-16T11:13:44+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-64e7\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen2.5-Coder builds on the strong Qwen2.5 and continues training on a larger scale of code data, including source code, text-code grounding data, and synthetic data, totaling 5.5 trillion tokens.",
+    "productivity": "Qwen2.5-Coder supports up to 128K tokens of context, covers 92 programming languages, and has achieved remarkable improvements across various code-related evaluation tasks, including code generation, multi-programming code generation, code completion, and code repair."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:44+00:00",
+  "content_updated_at": "2026-11-16T11:13:44+00:00",
+  "path": "articles/qwen/2024/ae49f09220927d74ead8",
+  "classification_input_hash": "175f2aa8e31f578b98f7bfeec83e555c57dcd40bda4537fc29d0fd8b1aad8798"
+}

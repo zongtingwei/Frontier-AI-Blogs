@@ -1,0 +1,47 @@
+{
+  "id": "35ce1b8c11189690a10c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/11/elevate-your-quizzing-and-grading.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Elevate your quizzing and grading experience with two G Suite for Education beta programs",
+  "published_at": "2018-11-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7670683308846825987",
+  "aliases": [],
+  "feed_published_at": "2018-11-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/11/elevate-your-quizzing-and-grading.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-11-29",
+  "content_hash": "671e2d1ff037a3aaba341c2579096b981148d4252e23f8bb1151f09f5c2ec77c",
+  "word_count": 259,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/11/elevate-your-quizzing-and-grading.html",
+  "last_checked_at": "2026-11-16T11:12:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a beta for a new Gradebook to better enable teachers to keep their assignments and grades in one place, and keep this important task more organized."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:28+00:00",
+  "content_updated_at": "2026-11-16T11:12:28+00:00",
+  "path": "articles/google/2018/35ce1b8c11189690a10c",
+  "classification_input_hash": "5152fd472378fadc58c3c72a426a098a0c27cc3b38ab202225c056f1aabdce46"
+}

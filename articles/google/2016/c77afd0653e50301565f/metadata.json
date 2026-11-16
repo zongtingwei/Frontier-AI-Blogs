@@ -1,0 +1,47 @@
+{
+  "id": "c77afd0653e50301565f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gras-helps-build-sustainable-ethical-supply-chains-using-google-maps-apis-and-google-cloud-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-11-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:26+00:00",
+  "title": "GRAS helps build sustainable, ethical supply chains using Google Maps APIs and Google Cloud Platform",
+  "published_at": "2016-03-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-11-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gras-helps-build-sustainable-ethical-supply-chains-using-google-maps-apis-and-google-cloud-platform",
+  "description": "Meo Carbon Solutions helps reduce ecological and social risks of expanding agriculture into natural habitats with GRAS, developed with Google Maps APIs and Google Cloud Platform.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Norbert Schmitz"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "961da7ba368fe132fa6d1ecd6ed133654d93ce86f77356adbe83296d21cf492a",
+  "word_count": 629,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gras-helps-build-sustainable-ethical-supply-chains-using-google-maps-apis-and-google-cloud-platform",
+  "last_checked_at": "2026-11-16T11:21:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "auditors can compare before-and-after maps of a certain area, and based on changes to the habitat, either grant or deny certifications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:37+00:00",
+  "content_updated_at": "2026-11-16T11:21:37+00:00",
+  "path": "articles/google/2016/c77afd0653e50301565f",
+  "classification_input_hash": "8ca1d9c53b1f2ccc73725dfbe195ddd69dcfc7d48d1a6570fce290e31e435942"
+}

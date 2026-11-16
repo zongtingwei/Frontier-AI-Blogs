@@ -1,0 +1,47 @@
+{
+  "id": "613e82e80895127e481b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Automatically add sources to your Gemini Notebooks in Workspace Studio",
+  "published_at": "2026-08-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5327390031259521499",
+  "aliases": [],
+  "feed_published_at": "2026-08-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-07",
+  "content_hash": "04c2aaba902365abfc4a746cc5d9930ed7c1bd6d73fe2298f1bd66b991d5d03e",
+  "word_count": 252,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/automatically-add-sources-to-your-Gemini-Notebooks-in-Workspace-Studio.html",
+  "last_checked_at": "2026-11-16T11:02:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, this new integration lets you automate adding sources to your Gemini Notebooks as part of a recurring workflow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:54+00:00",
+  "content_updated_at": "2026-11-16T11:02:54+00:00",
+  "path": "articles/google/2026/613e82e80895127e481b",
+  "classification_input_hash": "7e1f1a46495c68507d80387d5b2acea988c9215083557851d86655796bb903ac"
+}

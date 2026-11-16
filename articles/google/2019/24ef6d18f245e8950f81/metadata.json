@@ -1,0 +1,43 @@
+{
+  "id": "24ef6d18f245e8950f81",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/cant-mess-new-screen-cleaner-files-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-04-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "title": "Can’t mess with this: new Screen Cleaner in the Files app",
+  "published_at": "2019-04-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-04-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/cant-mess-new-screen-cleaner-files-app",
+  "description": "Files has always helped people keep things tidy inside their phones—organizing media, sharing files offline, and freeing up space. Now it cleans the outside, too.",
+  "author": {
+    "@type": "Person",
+    "name": "Medha Goli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d5cf53f9cbf515601b4a918501304ec84899b59f1113c415d3d385cafa8023bb",
+  "word_count": 158,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/cant-mess-new-screen-cleaner-files-app",
+  "last_checked_at": "2026-11-16T11:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:26+00:00",
+  "content_updated_at": "2026-11-16T11:12:26+00:00",
+  "path": "articles/google/2019/24ef6d18f245e8950f81",
+  "classification_input_hash": "5d943691bb4efdc2d88d554a8fcad19f64d7d030d6a286223c5378aa317bf9bb"
+}

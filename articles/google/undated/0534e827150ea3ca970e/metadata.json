@@ -1,0 +1,51 @@
+{
+  "id": "0534e827150ea3ca970e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AlphaGenome 2 predicts regulatory activity and variant effects across cell states",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/0534e827150ea3ca970e",
+  "content_hash": "29a0e2cc3198651129f51bebe12f9d80b1e3dfc64a2ab22f06f154525e9a84fe",
+  "file_hash": "bf9a560ce501f252a397df40d1ebb28879a026ffc4b150aa7478bbafaede10e9",
+  "file_path": "files/bf9a560ce501f252a397df40d1ebb28879a026ffc4b150aa7478bbafaede10e9.pdf",
+  "pages": 78,
+  "extraction_quality": {
+    "pages": 78,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "bf9a560ce501f252a397df40d1ebb28879a026ffc4b150aa7478bbafaede10e9",
+      "content_hash": "29a0e2cc3198651129f51bebe12f9d80b1e3dfc64a2ab22f06f154525e9a84fe",
+      "path": "files/bf9a560ce501f252a397df40d1ebb28879a026ffc4b150aa7478bbafaede10e9.pdf",
+      "archived_at": "2026-11-16T15:21:36+00:00"
+    }
+  ],
+  "word_count": 52775,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:36+00:00",
+  "last_checked_at": "2026-11-16T15:21:36+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease"
+  ],
+  "content_updated_at": "2026-11-16T15:21:36+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:36+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "d197b058500aba886eab",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weather-lab-ai-cyclone-prediction-tracking",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:51+00:00",
+  "title": "How we’re using AI to help track and predict cyclones",
+  "published_at": "2025-08-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weather-lab-ai-cyclone-prediction-tracking",
+  "description": "We’re partnering with the National Hurricane Center, supporting their forecasts and warnings this cyclone season.",
+  "author": {
+    "@type": "Person",
+    "name": "Joel Meares"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ba5fd04d717bd7f18666b14e2b1f67c9d25bc57e37fcbd52ab7cf85e2487749c",
+  "word_count": 965,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weather-lab-ai-cyclone-prediction-tracking",
+  "last_checked_at": "2026-11-16T11:19:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:02+00:00",
+  "content_updated_at": "2026-11-16T11:19:02+00:00",
+  "path": "articles/google/2025/d197b058500aba886eab",
+  "classification_input_hash": "2769ee811b38967250b8ac091b5de598e8e8faa40f6edfebc1ae86e151626fca"
+}

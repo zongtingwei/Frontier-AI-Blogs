@@ -1,0 +1,49 @@
+{
+  "id": "62743d0cb27706b0381c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/health-developer-tool-thecheckup",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-03-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:38+00:00",
+  "title": "New tools to help developers build better health apps",
+  "published_at": "2023-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-03-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/health-developer-tool-thecheckup",
+  "description": "Today at The Check Up, we introduced Open Health Stack, a suite of open-source building blocks to help developers build digital health apps.",
+  "author": {
+    "@type": "Person",
+    "name": "Fred Hersch"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "51bb4c02c301094f82971727e1ccebb2904fbeb47c1c45b8a0b41699bbb13b86",
+  "word_count": 507,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/health-developer-tool-thecheckup",
+  "last_checked_at": "2026-11-16T11:10:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "With Open Health Stack, developers can more easily build FHIR-based apps, enhance patient privacy and analyze data.",
+    "life-sciences": "Intellisoft Consulting, a health IT developer based in Kenya, is building a maternal health app called “Mama’s Hub” to support community health volunteers and pregnant women in rural communities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:45+00:00",
+  "content_updated_at": "2026-11-16T11:10:45+00:00",
+  "path": "articles/google/2023/62743d0cb27706b0381c",
+  "classification_input_hash": "a1ab718608ae5be9609ed47a33c590e46ce45a96278228e8a72533d06896d9f9"
+}

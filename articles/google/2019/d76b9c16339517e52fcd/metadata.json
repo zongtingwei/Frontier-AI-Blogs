@@ -1,0 +1,54 @@
+{
+  "id": "d76b9c16339517e52fcd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/calljoy-small-business-phone-technology",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-05-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:16+00:00",
+  "title": "Helping small business phones get smart with CallJoy",
+  "published_at": "2019-05-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-05-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/calljoy-small-business-phone-technology",
+  "description": "Every day, local small businesses receive 400 million calls from consumers. CallJoy’s phone technology helps them answer with intelligence.",
+  "author": {
+    "@type": "Person",
+    "name": "Bob Summers"
+  },
+  "resources": [
+    "https://www.sba.gov/sites/default/files/advocacy/2018-Small-Business-Profiles-US.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.sba.gov/sites/default/files/advocacy/2018-Small-Business-Profiles-US.pdf",
+      "label": "30.2 million small businesses"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3e7e95c84e7fb686fd34f77aa59e01eb525c1440dad985a6f6255412abebd00b",
+  "word_count": 538,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/calljoy-small-business-phone-technology",
+  "last_checked_at": "2026-11-16T11:12:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows small business owners to tag and search each conversation based on topic."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:23+00:00",
+  "content_updated_at": "2026-11-16T11:12:23+00:00",
+  "path": "articles/google/2019/d76b9c16339517e52fcd",
+  "classification_input_hash": "da2b61647ecdd54cef8c2b365ded06f1d74ac5f3674401a655f9c865689c2205"
+}

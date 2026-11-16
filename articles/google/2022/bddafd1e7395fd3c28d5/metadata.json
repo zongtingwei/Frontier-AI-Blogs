@@ -1,0 +1,47 @@
+{
+  "id": "bddafd1e7395fd3c28d5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/09/release-notes-09022022.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - September 2, 2022",
+  "published_at": "2022-09-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7416747069319240614",
+  "aliases": [],
+  "feed_published_at": "2022-09-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/09/release-notes-09022022.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-09-02",
+  "content_hash": "dc0e4ec5ea8ae136f85c601e99d617e90c01d052c88a71b408605c563da16669",
+  "word_count": 645,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/09/release-notes-09022022.html",
+  "last_checked_at": "2026-11-16T11:10:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Work Insights allows for optimal visibility into your organization’s digital transformation journey, and helps to improve collaboration, promote growth, and much more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:55+00:00",
+  "content_updated_at": "2026-11-16T11:10:55+00:00",
+  "path": "articles/google/2022/bddafd1e7395fd3c28d5",
+  "classification_input_hash": "d479dfb83e37dc86d45c8ead41add2f367b2c04a42c4bec5cf5abf03844b1a87"
+}

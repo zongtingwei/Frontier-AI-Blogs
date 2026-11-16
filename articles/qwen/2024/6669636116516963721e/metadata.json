@@ -1,0 +1,74 @@
+{
+  "id": "6669636116516963721e",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2-audio",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2-audio",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2-audio"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:44+00:00",
+  "title": "Qwen2-Audio: Chat with Your Voice!",
+  "published_at": "2024-08-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-08-09",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2-audio",
+  "description": "DEMO PAPER GITHUB HUGGING FACE MODELSCOPE DISCORD\nTo achieve the objective of building an AGI system, the model should be capable of understanding information from different modalities. Thanks to the rapid development of large language models, LLMs are now capable of understanding language and reasoning. Previously we have taken a step forward to extend our LLM, i.e., Qwen, to more modalities, including vision and audio, and built Qwen-VL and Qwen-Audio. Today, we release Qwen2-Audio, the next version of Qwen-Audio, which is capable of accepting audio and text inputs and generating text outputs.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2407.10759",
+    "https://github.com/QwenLM/Qwen2-Audio",
+    "https://huggingface.co/collections/Qwen/qwen2-audio-66b628d694096020e0c52ff6",
+    "https://huggingface.co/spaces/Qwen/Qwen2-Audio-Instruct-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2-Audio-Instruct-Demo",
+      "label": "DEMO"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.10759",
+      "label": "PAPER"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen2-Audio",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen2-audio-66b628d694096020e0c52ff6",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "e6cdc327d7cd55cba6ab4d88bfd0a3cf22451507a8746826b9f26c1a5bf0e6b1",
+  "word_count": 800,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2-audio",
+  "last_checked_at": "2026-11-16T11:13:51+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-114b5\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "DEMO PAPER GITHUB HUGGING FACE MODELSCOPE DISCORD",
+    "productivity": "DEMO PAPER GITHUB HUGGING FACE MODELSCOPE DISCORD"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:51+00:00",
+  "content_updated_at": "2026-11-16T11:13:51+00:00",
+  "path": "articles/qwen/2024/6669636116516963721e",
+  "classification_input_hash": "0b2ac388dccae7412fc7d0ce0087d25695c7ca999c5f29a7b5241849c0faf7d0"
+}

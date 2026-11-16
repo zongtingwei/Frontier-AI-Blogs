@@ -1,0 +1,46 @@
+{
+  "id": "fdf2b3ead1fa63c24b26",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/antigravity-teamwork-multi-agent",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:47+00:00",
+  "title": "Pairing Google Antigravity with Gemini 3.7 Flash solves notable multi-agent math and engineering problems.",
+  "published_at": "2026-08-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-31",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/antigravity-teamwork-multi-agent",
+  "description": "Gemini 3.7 Flash powers autonomous agent teams in Antigravity to solve open math problems, build CPU emulators, and optimize OSS.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8aec52d9f06bb4ad9871d3e3686cbe07b382b09d186a23774966fc2408955a0d",
+  "word_count": 167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/antigravity-teamwork-multi-agent",
+  "last_checked_at": "2026-11-16T11:02:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a framework that allows autonomous teams of AI agents to collaborate, critique, and iterate over hours or days to solve complex, long-horizon challenges.",
+    "productivity": "Built a cycle-accurate, out-of-order RISC-V CPU simulator from scratch that boots the xv6 operating system to shell with 0.71% cycle alignment error against hardware ground truth."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:54+00:00",
+  "content_updated_at": "2026-11-16T11:02:54+00:00",
+  "path": "articles/google/2026/fdf2b3ead1fa63c24b26",
+  "classification_input_hash": "ab6e456539b415ad27a9606dfc797a5b0acdb90dd83d289a0656304a76ec41ea"
+}

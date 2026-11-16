@@ -1,0 +1,56 @@
+{
+  "id": "a530bb684ccc3c4b162e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/world-health-organization-google-collaboration-health-information",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-05-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "title": "Our collaboration with WHO to improve public health",
+  "published_at": "2023-05-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-05-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/world-health-organization-google-collaboration-health-information",
+  "description": "Our collaboration with WHO will focus on providing credible health information to positively impact the health of billions of people.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/who_google_covid_case_study.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/who_google_covid_case_study.pdf",
+      "label": "this case study"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "721ba437402dd4dea91a70926135d5b2d091dd13feadf1678c9777f6a3bbe822",
+  "word_count": 589,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/world-health-organization-google-collaboration-health-information",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "OHS aims to make it easier and cheaper to build patient-centered solutions with recommended practices, that share health information across systems and work offline.",
+    "life-sciences": "To help them access trustworthy information our Knowledge Panels cite content from reliable sources covering hundreds of conditions from the common cold to anxiety."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/a530bb684ccc3c4b162e",
+  "classification_input_hash": "a1b802b150dbf20c858edaac354c965e0e31bca8f074f9d05ed1cbfbe0390ca7"
+}

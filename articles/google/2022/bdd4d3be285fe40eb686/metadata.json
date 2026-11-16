@@ -1,0 +1,43 @@
+{
+  "id": "bdd4d3be285fe40eb686",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/when-should-you-talk-to-kids-about-online-safety",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:42+00:00",
+  "title": "When should you talk to kids about online safety?",
+  "published_at": "2022-08-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/when-should-you-talk-to-kids-about-online-safety",
+  "description": "We surveyed families across Asia Pacific to learn about how they talked to their children about online safety.",
+  "author": {
+    "@type": "Person",
+    "name": "Natalia Cano"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e831cc02690bf76d0c4f589c144fef49fe8f7d38354feeeaa707d1c3c1cc90bb",
+  "word_count": 1082,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/when-should-you-talk-to-kids-about-online-safety",
+  "last_checked_at": "2026-11-16T11:05:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:49+00:00",
+  "content_updated_at": "2026-11-16T11:05:49+00:00",
+  "path": "articles/google/2022/bdd4d3be285fe40eb686",
+  "classification_input_hash": "70c0f55de7fff29d3e0af29c4ca532ac8ef9c66e1678cb5e0196caee064eda5b"
+}

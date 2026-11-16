@@ -1,0 +1,49 @@
+{
+  "id": "e4e45a4f5813521bc728",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_next-chapter-of-our-gemini-era",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:45+00:00",
+  "title": "迎接 Gemini 世代的全新篇章",
+  "published_at": "2024-02-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_next-chapter-of-our-gemini-era",
+  "description": "Google Gemini，一個超越人類專家的 AI 模型，正式亮相。透過 Gemini Advanced，Google 將為使用者帶來更智慧的 AI 體驗，涵蓋個人生產力、企業應用等多個領域。",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "2a9e406d22b1222b0ec7b9980a0212261129aea2c8f03c08860ccab77e4b7709",
+  "word_count": 647,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_next-chapter-of-our-gemini-era",
+  "last_checked_at": "2026-11-16T11:19:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "MMLU（massive multitask language understanding，大規模多任務語言理解）的評測結合了 57 個領域，用來測試 AI 模型的知識和解決問題的能力",
+    "productivity": "Gemini 可協助企業提升營運效能、讓開發者更快速完成程式編碼"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:56+00:00",
+  "content_updated_at": "2026-11-16T11:19:56+00:00",
+  "path": "articles/google/2024/e4e45a4f5813521bc728",
+  "classification_input_hash": "2f35286512acbe3712af41f4de75d2a06e6e0987e2f782229c5929f1d20815f4"
+}

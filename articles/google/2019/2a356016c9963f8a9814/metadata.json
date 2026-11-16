@@ -1,0 +1,43 @@
+{
+  "id": "2a356016c9963f8a9814",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/when-will-santa-be-here",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-12-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:02+00:00",
+  "title": "When will Santa be here? Find out for yourself!",
+  "published_at": "2019-12-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-12-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/when-will-santa-be-here",
+  "description": "Santa Tracker is back. Follow Santa Claus as he flies around the world with new merry surprises.",
+  "author": {
+    "@type": "Person",
+    "name": "Christin Parcerisa"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "261a37683dd2b3b07e7b8a37e9961f303ad633fd494d0a5eeda43d0a7cc21025",
+  "word_count": 496,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/when-will-santa-be-here",
+  "last_checked_at": "2026-11-16T11:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:09+00:00",
+  "content_updated_at": "2026-11-16T11:12:09+00:00",
+  "path": "articles/google/2019/2a356016c9963f8a9814",
+  "classification_input_hash": "8d3efa1c8bc01a582426829da63884069aca91935955daa8eaf96d98c61253ac"
+}

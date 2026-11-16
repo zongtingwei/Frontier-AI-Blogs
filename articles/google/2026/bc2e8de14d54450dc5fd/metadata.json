@@ -1,0 +1,47 @@
+{
+  "id": "bc2e8de14d54450dc5fd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/weekly-recap-03-27-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - March 27, 2026",
+  "published_at": "2026-03-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2762059968663791463",
+  "aliases": [],
+  "feed_published_at": "2026-03-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/weekly-recap-03-27-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-03-27",
+  "content_hash": "24d76846d46e71f6ef1e61589992b6597cf1bf225e9645930d12f14b30224bc7",
+  "word_count": 272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/weekly-recap-03-27-2026.html",
+  "last_checked_at": "2026-11-16T11:05:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This makes it easier for hosts to handle large volumes of requests and helps reduce the attention and time needed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:26+00:00",
+  "content_updated_at": "2026-11-16T11:05:26+00:00",
+  "path": "articles/google/2026/bc2e8de14d54450dc5fd",
+  "classification_input_hash": "5f228acba382227058e3d706119d6744f38592f6d6255910adb0e8b97e3e778e"
+}

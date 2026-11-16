@@ -1,0 +1,51 @@
+{
+  "id": "8b21a44daeb829e5b053",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Scaling Memory-Augmented Neural Networks with Sparse Reads and Writes",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1610.09027",
+  "canonical_url": "https://arxiv.org/pdf/1610.09027",
+  "final_url": "https://arxiv.org/pdf/1610.09027",
+  "aliases": [
+    "https://arxiv.org/pdf/1610.09027"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/8b21a44daeb829e5b053",
+  "content_hash": "18a84400dec65ed1839c399702254e688e1606c65b8c3ac4fc762e94601bebd8",
+  "file_hash": "c18dfa7f26622ab3ec7b1015a45fc5c010cc638ae6092a55e36475ad4e97c0c2",
+  "file_path": "files/c18dfa7f26622ab3ec7b1015a45fc5c010cc638ae6092a55e36475ad4e97c0c2.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c18dfa7f26622ab3ec7b1015a45fc5c010cc638ae6092a55e36475ad4e97c0c2",
+      "content_hash": "18a84400dec65ed1839c399702254e688e1606c65b8c3ac4fc762e94601bebd8",
+      "path": "files/c18dfa7f26622ab3ec7b1015a45fc5c010cc638ae6092a55e36475ad4e97c0c2.pdf",
+      "archived_at": "2026-11-16T15:23:54+00:00"
+    }
+  ],
+  "word_count": 8968,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:54+00:00",
+  "last_checked_at": "2026-11-16T15:23:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-3"
+  ],
+  "content_updated_at": "2026-11-16T15:23:54+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:54+00:00"
+}

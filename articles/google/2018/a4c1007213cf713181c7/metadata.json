@@ -1,0 +1,47 @@
+{
+  "id": "a4c1007213cf713181c7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/06/gmail-ios-high-priority-notifications.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Receive notifications on your iOS device for high-priority emails only ",
+  "published_at": "2018-06-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5809215752376324329",
+  "aliases": [],
+  "feed_published_at": "2018-06-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/06/gmail-ios-high-priority-notifications.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-06-14",
+  "content_hash": "f19c6943737a1c685b9f74616691724984df49cfc8d83a05ded0152e2ca07419",
+  "word_count": 187,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/06/gmail-ios-high-priority-notifications.html",
+  "last_checked_at": "2026-11-16T11:12:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "alerts you only when *important* emails land in your Gmail inbox, so you know when your attention is really required"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:42+00:00",
+  "content_updated_at": "2026-11-16T11:12:42+00:00",
+  "path": "articles/google/2018/a4c1007213cf713181c7",
+  "classification_input_hash": "be2450288c8218a9681cb7357132009db1720cc7c9ade124381c21f3f44aea4d"
+}

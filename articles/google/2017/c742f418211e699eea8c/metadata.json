@@ -1,0 +1,43 @@
+{
+  "id": "c742f418211e699eea8c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sap-google-data-custodian-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-06-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:09+00:00",
+  "title": "The SAP-Google data custodian partnership",
+  "published_at": "2017-06-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-06-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sap-google-data-custodian-partnership",
+  "description": "Together, SAP and Google are working on a data custodian model that allows customers with specific needs to manage sensitive data on a public cloud platform.",
+  "author": {
+    "@type": "Person",
+    "name": "David B. Cross"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4390bbd3c0d5ae150f1c84a49a1fd093e7ecf6f395d8f9b4dd0a68e3a2333543",
+  "word_count": 428,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sap-google-data-custodian-partnership",
+  "last_checked_at": "2026-11-16T11:21:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:19+00:00",
+  "content_updated_at": "2026-11-16T11:21:19+00:00",
+  "path": "articles/google/2017/c742f418211e699eea8c",
+  "classification_input_hash": "7c2e783a1a997fd1fd2ca37b9f7e5e8f9685a8091e4aeb41eda9c0ebbbabd25c"
+}

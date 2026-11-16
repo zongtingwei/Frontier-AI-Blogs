@@ -1,0 +1,43 @@
+{
+  "id": "1f284661a14fcf74704e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/cleaner-data-centers-batteries-included",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-12-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:10+00:00",
+  "title": "Cleaner data centers, batteries included",
+  "published_at": "2020-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-12-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/cleaner-data-centers-batteries-included",
+  "description": "On the rare occasions when a Google data center is affected by a power outage, we have to be ready to ramp up millions of watts of backup electricity in seconds. This is a daunting challenge, which our industry has typically met using diesel generators. But now we’re aiming to demonstrate that a better, cleaner solution has advanced far enough to keep the internet up and running. In Belgium, we’ll soon install the first ever battery-based system for replacing generators at a hyperscale data center. In the event of a power disruption, the system will help keep our users’ searches, e-mails, and videos on the move—without the pollution associated with burning diesel. But even more important is what will happen when Google doesn’t need emergency power. Whereas diesel generators sit idle most of the year, batteries are multi-talented team players: when we’re not using them, they’ll be available as an asset that strengthens the broader electric grid. Worldwide, we estimate there are over 20 gigawatts of backup diesel generators in service across the data center industry, representing a massive opportunity to deploy cleaner solutions. Our project in Belgium is a first step that we hope will lay the groundwork for a big vision: a world in which backup systems at data centers go from climate change problems to critical components in carbon-free energy systems. ",
+  "author": {
+    "@type": "Person",
+    "name": "Joe Kava"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ab7d17a62c6bb4e76d7bf9dde5f250a766dfda5e572e94f165259a848ec7875f",
+  "word_count": 629,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/cleaner-data-centers-batteries-included",
+  "last_checked_at": "2026-11-16T11:20:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:21+00:00",
+  "content_updated_at": "2026-11-16T11:20:21+00:00",
+  "path": "articles/google/2020/1f284661a14fcf74704e",
+  "classification_input_hash": "5778b124cae9b2fd38606e7e103c6dea17dad4604e8bc216d77ac472ffb53e37"
+}

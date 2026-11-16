@@ -1,0 +1,47 @@
+{
+  "id": "31481c718f8e4a86a3ee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-in-google-cloud-in-february-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-03-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:06+00:00",
+  "title": "Cloud Covered: What was new in Google Cloud in February",
+  "published_at": "2021-03-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-03-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-in-google-cloud-in-february-2021",
+  "description": "See what’s new with Google Cloud, including the Intelligent Vaccine Impact solutions, new subsea network cable, new API management, and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "37fbf73a236a013cccbd0ffb92160805d189d731c31f1a005f05e37558f98bcf",
+  "word_count": 722,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-in-google-cloud-in-february-2021",
+  "last_checked_at": "2026-11-16T11:20:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The Intelligent Vaccine Impact solution will also increase vaccine availability and equitable access to those who need it"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:17+00:00",
+  "content_updated_at": "2026-11-16T11:20:17+00:00",
+  "path": "articles/google/2021/31481c718f8e4a86a3ee",
+  "classification_input_hash": "a8f0b4d85321119ae4af8cde0b46ae2fe5f518c51b1ecd4c17ae1b9a972f4526"
+}

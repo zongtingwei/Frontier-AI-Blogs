@@ -1,0 +1,47 @@
+{
+  "id": "a10d2249fc032762e0b4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-gold-icpc",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:55+00:00",
+  "title": "Gemini achieved gold-medal performance at the International Collegiate Programming Contest World Finals.",
+  "published_at": "2025-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-gold-icpc",
+  "description": "Gemini achieves gold status at the ICPC, marking a new leap in AI's abstract problem-solving.",
+  "author": {
+    "@type": "Person",
+    "name": "TK Breuer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "392daab056b125b90a24dcd44ac0f525c1a2636850b4d6547df1cc55bc155bda",
+  "word_count": 162,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-gold-icpc",
+  "last_checked_at": "2026-11-16T11:19:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "An advanced version of Gemini 2.5 Deep Think has achieved gold-medal level performance"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:06+00:00",
+  "content_updated_at": "2026-11-16T11:19:06+00:00",
+  "path": "articles/google/2025/a10d2249fc032762e0b4",
+  "classification_input_hash": "fe6da8b4f26954e4b52a713fb9fdac902c9fec5ce8690b868f8dd53ab90e5b2c"
+}

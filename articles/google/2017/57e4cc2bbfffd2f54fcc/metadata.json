@@ -1,0 +1,43 @@
+{
+  "id": "57e4cc2bbfffd2f54fcc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sap-google-cloud-platform-new-certifications-and-more",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-09-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:04+00:00",
+  "title": "SAP on Google Cloud Platform—new certifications and more",
+  "published_at": "2017-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-09-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sap-google-cloud-platform-new-certifications-and-more",
+  "description": "Google Cloud Platform continues to become a better place to run your SAP applications.",
+  "author": {
+    "@type": "Person",
+    "name": "Pramod Mahadevan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5291868a37cd8c5f3dc73d7b048da6122a3db2c80f39c81d18847cfcdb0a914e",
+  "word_count": 647,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/sap-google-cloud-platform-new-certifications-and-more",
+  "last_checked_at": "2026-11-16T11:21:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:14+00:00",
+  "content_updated_at": "2026-11-16T11:21:14+00:00",
+  "path": "articles/google/2017/57e4cc2bbfffd2f54fcc",
+  "classification_input_hash": "4d8cc2a41582b358c0127c247ca21ef0bc629fe58959034adc1f4d444907b382"
+}

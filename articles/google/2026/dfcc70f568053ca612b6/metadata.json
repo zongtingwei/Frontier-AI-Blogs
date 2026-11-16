@@ -1,0 +1,47 @@
+{
+  "id": "dfcc70f568053ca612b6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/08/managing-unsolicited-event-invitations-with-user-blocking-in-Google-Calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Managing unsolicited event invitations with user blocking in Google Calendar",
+  "published_at": "2026-08-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4690288798740541498",
+  "aliases": [],
+  "feed_published_at": "2026-08-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/08/managing-unsolicited-event-invitations-with-user-blocking-in-Google-Calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-18",
+  "content_hash": "491b92f9c7ba9ac3aba3b5354ecbadd520fa83c8bda793c8e34598ab8bd99465",
+  "word_count": 286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/08/managing-unsolicited-event-invitations-with-user-blocking-in-Google-Calendar.html",
+  "last_checked_at": "2026-11-16T11:02:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When you block a user in Google Calendar, the current event is automatically removed and you no longer receive new calendar invitations from that person."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:52+00:00",
+  "content_updated_at": "2026-11-16T11:02:52+00:00",
+  "path": "articles/google/2026/dfcc70f568053ca612b6",
+  "classification_input_hash": "ecce66782d08144a0cdcb0678a71f4f6c4316acfd870d0c2ede0cb9d701dcff9"
+}

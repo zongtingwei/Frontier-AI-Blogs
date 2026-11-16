@@ -1,0 +1,47 @@
+{
+  "id": "cb479f6c02556b099e3b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/migrating-from-microsoft-outlook-is-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Migrating from Microsoft Outlook® is now even easier for end-users with new Google Apps Migration for Microsoft Outlook® tool",
+  "published_at": "2010-05-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7876499021590501424",
+  "aliases": [],
+  "feed_published_at": "2010-05-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/migrating-from-microsoft-outlook-is-now.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-05-26",
+  "content_hash": "2cbf996b98bad78d58e02778cbe5804a51b14b62ad9f97f26da05ae85358c70d",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/migrating-from-microsoft-outlook-is-now.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "moves email, calendar and contact data from Outlook® profiles, PST files and Exchange accounts to Google Apps"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/cb479f6c02556b099e3b",
+  "classification_input_hash": "e77e841df46ed00f71f085384d16a42f0c7e199afae1ab627ea710ac2253eb8e"
+}

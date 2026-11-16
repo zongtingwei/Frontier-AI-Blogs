@@ -1,0 +1,54 @@
+{
+  "id": "d9873729b01d9ab6933e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "title": "Take our pop quiz for Gemini’s first anniversary",
+  "published_at": "2024-12-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-06",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz",
+  "description": "Google’s AI model, Gemini, was launched with Gemini 1.0 one year ago. Take this pop quiz to see how well you’ve been paying attention!",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [
+    "https://abc.xyz/assets/bd/7b/d57831684953be8bcc2c5a42aee8/2024-q2-earnings-transcript.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://abc.xyz/assets/bd/7b/d57831684953be8bcc2c5a42aee8/2024-q2-earnings-transcript.pdf",
+      "label": "longest context window"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "5eff73ae536236b95b89e99dc206a9ecb94a2f860a4582229933fb22ba473069",
+  "word_count": 5058,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-anniversary-quiz",
+  "last_checked_at": "2026-11-16T11:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "CodeGemma specializes in code completion and code generation tasks; RecurrentGemma is well-suited for text generation tasks and requires less memory and can generate long sequences faster than Gemma."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:05+00:00",
+  "content_updated_at": "2026-11-16T11:10:05+00:00",
+  "path": "articles/google/2024/d9873729b01d9ab6933e",
+  "classification_input_hash": "cff5aec5bd316621853ea1dd260c437eb11fc8bfae19ca248f7e1b2a0b0384bc"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "9e3006dfbb69c2992346",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/01/hangouts-meet-metrics-in-reports-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Hangouts Meet metrics in Reports API; tablet support now available",
+  "published_at": "2018-01-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8905893881864586305",
+  "aliases": [],
+  "feed_published_at": "2018-01-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/01/hangouts-meet-metrics-in-reports-api.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-01-22",
+  "content_hash": "3cebf1c5fdf5a9d87aedb701ee11cb6c8ac06dbdc99c1e221fbf0fd5a432618a",
+  "word_count": 279,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/01/hangouts-meet-metrics-in-reports-api.html",
+  "last_checked_at": "2026-11-16T11:12:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These new metrics provide details on the duration, size, and device-specific characteristics of the Meet calls across your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:49+00:00",
+  "content_updated_at": "2026-11-16T11:12:49+00:00",
+  "path": "articles/google/2018/9e3006dfbb69c2992346",
+  "classification_input_hash": "5754acaa7dc55ff4e61363b8597a167101d1fd39621b8e2871569ec2479c3912"
+}

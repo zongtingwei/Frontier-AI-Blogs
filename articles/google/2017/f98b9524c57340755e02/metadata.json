@@ -1,0 +1,134 @@
+{
+  "id": "f98b9524c57340755e02",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-papers-at-nips-2017",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:27+00:00",
+  "title": "DeepMind papers at NIPS 2017",
+  "published_at": "2017-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/deepmind-papers-at-nips-2017",
+  "description": "Between 04-09 December, thousands of researchers and experts will gather for the Thirty-first Annual Conference on Neural Information Processing Systems (NIPS) in Long Beach, California.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1606.05312",
+    "https://arxiv.org/abs/1612.01474",
+    "https://arxiv.org/abs/1703.07370",
+    "https://arxiv.org/abs/1705.09279",
+    "https://arxiv.org/abs/1706.01427",
+    "https://arxiv.org/abs/1706.01433",
+    "https://arxiv.org/abs/1706.03741",
+    "https://arxiv.org/abs/1706.04859",
+    "https://arxiv.org/abs/1707.02747",
+    "https://arxiv.org/abs/1707.04175",
+    "https://arxiv.org/abs/1707.06203",
+    "https://arxiv.org/abs/1707.06600",
+    "https://arxiv.org/abs/1709.07116",
+    "https://arxiv.org/abs/1711.00832",
+    "https://arxiv.org/abs/1711.00937",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepmind-papers-at-nips-2017/DeepMind_Itinerary_NIPS2017.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1707.02747",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.04859",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.09279",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01433",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.00937",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.07116",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.07370",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06203",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01427",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1612.01474",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.05312",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03741",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.06600",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.04175",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.00832",
+      "label": "paper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepmind-papers-at-nips-2017/DeepMind_Itinerary_NIPS2017.pdf",
+      "label": "itinerary"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "1d5237e0f2b6f10c0f2089add7ffe28c0c049a7f5cabc9bc1667874cae87417f",
+  "word_count": 1992,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-papers-at-nips-2017",
+  "last_checked_at": "2026-11-16T11:09:29+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the model is able to generate high quality images, videos and speech as well as doing high-quality speaker conversion."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:29+00:00",
+  "content_updated_at": "2026-11-16T11:09:29+00:00",
+  "path": "articles/google/2017/f98b9524c57340755e02",
+  "classification_input_hash": "a3a12ab22dadb58718b1fc359687cd50375851ff1b5043933054e36ef4f205a1"
+}

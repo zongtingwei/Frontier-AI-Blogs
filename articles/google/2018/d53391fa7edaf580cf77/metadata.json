@@ -1,0 +1,47 @@
+{
+  "id": "d53391fa7edaf580cf77",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/introducing-new-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "With new security and intelligent features, the new Gmail means business",
+  "published_at": "2018-04-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3977541306718754095",
+  "aliases": [],
+  "feed_published_at": "2018-04-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/introducing-new-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-25",
+  "content_hash": "29f701ff80dafb1fb3b2b4f5e76d4073845e9e6db2e5af1febca5807ba6e59fa",
+  "word_count": 592,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/introducing-new-gmail.html",
+  "last_checked_at": "2026-11-16T11:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Smart Reply processes hundreds of millions of messages daily and already drives more than 10 percent of email replies on mobile."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:44+00:00",
+  "content_updated_at": "2026-11-16T11:12:44+00:00",
+  "path": "articles/google/2018/d53391fa7edaf580cf77",
+  "classification_input_hash": "03029c2aeb938e6cc90ffbc4d1ba4dfdb7b7c79a6bebc09198a1cd148b7cdaf7"
+}

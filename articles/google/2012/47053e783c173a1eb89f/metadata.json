@@ -1,0 +1,47 @@
+{
+  "id": "47053e783c173a1eb89f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/03/scheduled-release-track-features-update_13.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "Scheduled Release track features update 3/13/12",
+  "published_at": "2012-03-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8925832523583967757",
+  "aliases": [],
+  "feed_published_at": "2012-03-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/03/scheduled-release-track-features-update_13.html",
+  "language": "en",
+  "page_published_at": "2012-03-13",
+  "content_hash": "1e633b0920d8fbcf593e5e291b9d1647e165f0e0e61d06fdb7c05ad514cf8eb3",
+  "word_count": 139,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/03/scheduled-release-track-features-update_13.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Docs: See full names in document and presentation comments (instead of showing email addresses)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/47053e783c173a1eb89f",
+  "classification_input_hash": "390c9225216e82f3eb03441a524e964cba1f9afb0113ddd4b76199afa5c062a8"
+}

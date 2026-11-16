@@ -1,0 +1,43 @@
+{
+  "id": "0075bc317900bfa16c66",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/draw-line-snow-using-tech-kids-around-holidays",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-12-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:26+00:00",
+  "title": "Draw a line in the snow: using tech with kids around the holidays",
+  "published_at": "2018-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-12-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/draw-line-snow-using-tech-kids-around-holidays",
+  "description": "Help for parents with tech related stress over the holidays, featuring tips from FOSI and ways to use Family Link as a helpful tool.",
+  "author": {
+    "@type": "Person",
+    "name": "Joseph Leong"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eb2a49fb597c70697f5f6be84ee47a528e05df5911afc843cc3fcb445e52adde",
+  "word_count": 501,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/draw-line-snow-using-tech-kids-around-holidays",
+  "last_checked_at": "2026-11-16T11:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:33+00:00",
+  "content_updated_at": "2026-11-16T11:12:33+00:00",
+  "path": "articles/google/2018/0075bc317900bfa16c66",
+  "classification_input_hash": "1fa68cc0374257d2dcc5418e1e45fa207c99467fd403c1856b69b660ac3b7a90"
+}

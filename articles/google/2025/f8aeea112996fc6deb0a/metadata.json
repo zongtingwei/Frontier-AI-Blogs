@@ -1,0 +1,47 @@
+{
+  "id": "f8aeea112996fc6deb0a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/11/secondary-calendar-management-with-dedicated-owners.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Improving secondary calendar management with dedicated owners",
+  "published_at": "2025-11-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8154616492385449068",
+  "aliases": [],
+  "feed_published_at": "2025-11-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/11/secondary-calendar-management-with-dedicated-owners.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-11",
+  "content_hash": "5bf3bec99aba8c5184901b9f94111aae843853c2b80dcc26927e3746f4c5e468",
+  "word_count": 409,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/11/secondary-calendar-management-with-dedicated-owners.html",
+  "last_checked_at": "2026-11-16T11:09:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Additionally, we’re introducing the ability to transfer secondary calendar ownership to another user in the same organization, through Google Calendar settings (for end users) or the Admin console (for admins)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:24+00:00",
+  "content_updated_at": "2026-11-16T11:09:24+00:00",
+  "path": "articles/google/2025/f8aeea112996fc6deb0a",
+  "classification_input_hash": "9ed71657e486de04575cefbd6c05dc83bd43dc3790fb8843a7a7c9e70f6dd9ed"
+}

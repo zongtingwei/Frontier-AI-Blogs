@@ -1,0 +1,47 @@
+{
+  "id": "858332e4245fe6fe5756",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/05/release-notes-05-12-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - May 12, 2023",
+  "published_at": "2023-05-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5332073692597207204",
+  "aliases": [],
+  "feed_published_at": "2023-05-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/05/release-notes-05-12-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-05-12",
+  "content_hash": "04505fd66eb7192752b2302d55c272790a86d82b7416d94bda87eca018a4e644",
+  "word_count": 221,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/05/release-notes-05-12-2023.html",
+  "last_checked_at": "2026-11-16T11:10:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Pooled storage provides a more simple and flexible way to manage storage, as all storage is shared across the organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:35+00:00",
+  "content_updated_at": "2026-11-16T11:10:35+00:00",
+  "path": "articles/google/2023/858332e4245fe6fe5756",
+  "classification_input_hash": "0a7ada84b85eec5d15ac819c3448d81af652483312bbda87eb7f64e9ddd8ffdf"
+}

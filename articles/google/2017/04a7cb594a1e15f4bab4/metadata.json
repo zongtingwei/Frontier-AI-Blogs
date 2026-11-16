@@ -1,0 +1,73 @@
+{
+  "id": "04a7cb594a1e15f4bab4",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/understanding-agent-cooperation",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:52+00:00",
+  "title": "Understanding Agent Cooperation",
+  "published_at": "2017-02-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/understanding-agent-cooperation",
+  "description": "We employ deep multi-agent reinforcement learning to model the emergence of cooperation. The new notion of sequential social dilemmas allows us to model how rational agents interact, and arrive at mo…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Joel Leibo"
+    },
+    {
+      "@type": "Person",
+      "name": "Marc Lanctot"
+    },
+    {
+      "@type": "Person",
+      "name": "Thore Graepel"
+    },
+    {
+      "@type": "Person",
+      "name": "Vinicius Zambaldi"
+    },
+    {
+      "@type": "Person",
+      "name": "Janusz Marecki"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/papers/multi-agent-rl-in-ssd.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/papers/multi-agent-rl-in-ssd.pdf",
+      "label": "Multi-agent Reinforcement Learning in Sequential Social Dilemmas"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8393b1b19de9a552efdca5d70738ebd94f8cd99334868509dadcab18b7711b69",
+  "word_count": 896,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/understanding-agent-cooperation",
+  "last_checked_at": "2026-11-16T11:04:59+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:59+00:00",
+  "content_updated_at": "2026-11-16T11:04:59+00:00",
+  "path": "articles/google/2017/04a7cb594a1e15f4bab4",
+  "classification_input_hash": "94327672103cde95daa743617a1444d6e32a341d03d8e4a1e537394e61bd5c93"
+}

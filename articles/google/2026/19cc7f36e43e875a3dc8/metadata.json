@@ -1,0 +1,47 @@
+{
+  "id": "19cc7f36e43e875a3dc8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/edit-your-ai-generated-scripts-when-you-convert-slides-to-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Edit your AI-generated scripts when you convert Slides to Vids",
+  "published_at": "2026-04-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8367926360807359951",
+  "aliases": [],
+  "feed_published_at": "2026-04-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/edit-your-ai-generated-scripts-when-you-convert-slides-to-vids.html",
+  "language": "en",
+  "page_published_at": "2026-04-09",
+  "content_hash": "3d2ce4fd87576157fb0bf89c251c7726fe5892030eb02392d063f9a4ae554f42",
+  "word_count": 370,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/edit-your-ai-generated-scripts-when-you-convert-slides-to-vids.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Review and adjust the AI-generated script or choose to use your original speaker notes for each slide before the video draft is created."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/19cc7f36e43e875a3dc8",
+  "classification_input_hash": "34d9f1bb72d012fcbc8bb639783fa70f4ab047df664429a796878136f06c6a1b"
+}

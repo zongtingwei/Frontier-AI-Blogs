@@ -1,0 +1,47 @@
+{
+  "id": "ec66f82fc81869384488",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:24+00:00",
+  "title": "How to shape your slides and videos with Gemini Notebook",
+  "published_at": "2026-10-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos",
+  "description": "Gemini Notebook is giving more creative control in the creation of Slide Decks and Video Overviews.",
+  "author": {
+    "@type": "Person",
+    "name": "Viraj Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8603c195abead2fdeeed7c185de573da421f1ae2dd285efa3c16711198e77d7b",
+  "word_count": 290,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos",
+  "last_checked_at": "2026-11-16T11:02:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can review the plan in the studio panel by clicking “Review outline notes” for slides and \"Review producer notes” for video"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:32+00:00",
+  "content_updated_at": "2026-11-16T11:02:32+00:00",
+  "path": "articles/google/2026/ec66f82fc81869384488",
+  "classification_input_hash": "ec31f4681238d4898863dd77e44381b386f4a5731bd5ad6c81aa7e338e2eb68e"
+}

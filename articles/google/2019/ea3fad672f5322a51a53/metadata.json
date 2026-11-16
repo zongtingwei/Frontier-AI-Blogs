@@ -1,0 +1,47 @@
+{
+  "id": "ea3fad672f5322a51a53",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/06/five-apps-saml-comeet-foodee-hive-launchdarkly-recog.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Five new third-party applications added to G Suite pre-integrated SAML apps catalog",
+  "published_at": "2019-06-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9132269085408309831",
+  "aliases": [],
+  "feed_published_at": "2019-06-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/06/five-apps-saml-comeet-foodee-hive-launchdarkly-recog.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-06-19",
+  "content_hash": "4f880247dd9a9daa89105171098b352e85956c6ab5d358f7431941f998ba41ab",
+  "word_count": 284,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/06/five-apps-saml-comeet-foodee-hive-launchdarkly-recog.html",
+  "last_checked_at": "2026-11-16T11:12:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With Single-Sign-On (SSO), users can access all of their enterprise cloud applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:13+00:00",
+  "content_updated_at": "2026-11-16T11:12:13+00:00",
+  "path": "articles/google/2019/ea3fad672f5322a51a53",
+  "classification_input_hash": "bcebb17450e0a8e548701f44c80a0e4943a28b914af4e1aef520ca4dba89e591"
+}

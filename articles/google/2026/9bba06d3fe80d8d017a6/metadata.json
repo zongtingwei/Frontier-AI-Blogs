@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Immersive explorations now available in the Gemini app",
   "published_at": "2026-10-28",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:54+00:00",
   "content_updated_at": "2026-11-16T08:38:54+00:00",
   "path": "articles/google/2026/9bba06d3fe80d8d017a6",
-  "classification_input_hash": "7eafd47e8f0497310f0814ee8184692ac447745fdbb069da6705d626ae4caac9"
+  "classification_input_hash": "7eafd47e8f0497310f0814ee8184692ac447745fdbb069da6705d626ae4caac9",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6060664350694248858",
+  "source_language": "en"
 }

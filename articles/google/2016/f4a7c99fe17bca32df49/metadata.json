@@ -1,0 +1,56 @@
+{
+  "id": "f4a7c99fe17bca32df49",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/applying-machine-learning-to-radiotherapy-planning-for-head-neck-cancer",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:08+00:00",
+  "title": "Applying machine learning to radiotherapy planning for head & neck cancer",
+  "published_at": "2016-08-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/applying-machine-learning-to-radiotherapy-planning-for-head-neck-cancer",
+  "description": "We’re excited to announce a new research partnership with the Radiotherapy Department at University College London Hospitals NHS Foundation Trust, which provides world-leading cancer treatment.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "9524d113efa2e04d000c21d584931870e177ebe8af25c1187adaae7bf5c79728",
+  "word_count": 607,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/applying-machine-learning-to-radiotherapy-planning-for-head-neck-cancer",
+  "last_checked_at": "2026-11-16T11:03:13+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Clinicians will remain responsible for deciding radiotherapy treatment plans but it is hoped that the segmentation process could be reduced from up to four hours to around an hour.",
+    "life-sciences": "The process, known as segmentation, involves drawing around different parts of the anatomy and feeding the information through to a radiotherapy machine, which can then target cancers while leaving healthy tissue unharmed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:13+00:00",
+  "content_updated_at": "2026-11-16T11:03:13+00:00",
+  "path": "articles/google/2016/f4a7c99fe17bca32df49",
+  "classification_input_hash": "5fae9eda2db5e6b5e4f027e1ecd8a8006bd3f041311bad4983594529b1d17460"
+}

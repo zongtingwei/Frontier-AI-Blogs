@@ -1,0 +1,47 @@
+{
+  "id": "c64b99b19b06f897b5bf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/10/securely-log-in-to-hangouts-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Securely log in to Hangouts Chat desktop apps with SSO or security keys",
+  "published_at": "2018-10-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3513737800465420294",
+  "aliases": [],
+  "feed_published_at": "2018-10-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/10/securely-log-in-to-hangouts-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-10-18",
+  "content_hash": "fc9d39d84ce30ecd09c994de73f2ffe0d9c51d687d321f905bee343e5ee0d560",
+  "word_count": 158,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/10/securely-log-in-to-hangouts-chat.html",
+  "last_checked_at": "2026-11-16T11:12:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "employees can use the same, easy sign-in process for Chat that they use to access all of their enterprise cloud applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:29+00:00",
+  "content_updated_at": "2026-11-16T11:12:29+00:00",
+  "path": "articles/google/2018/c64b99b19b06f897b5bf",
+  "classification_input_hash": "f02b70848397aab3d8bf6f5c9bc379dc883d561a2faf890415fc4cf4a6e87bd2"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "854aeb4af5f0eabe5dcf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/07/analyze-connected-sheets-data-with-delegated-access.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Allow collaborators to analyze data in Connected Sheets with delegated access",
+  "published_at": "2022-07-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4265487065176271215",
+  "aliases": [],
+  "feed_published_at": "2022-07-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/07/analyze-connected-sheets-data-with-delegated-access.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-07-18",
+  "content_hash": "cc5d72c9116e92e1e4af3b5800f7a2b791def9fbeb154568be5f19252ddae272",
+  "word_count": 303,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/07/analyze-connected-sheets-data-with-delegated-access.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Connected Sheets links Google Sheets to BigQuery, so you can analyze large BigQuery datasets using familiar spreadsheet tools and operations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/854aeb4af5f0eabe5dcf",
+  "classification_input_hash": "785e0ab5790fe0d65274783c3c805afa96148419e72cad4bbc405343368d049c"
+}

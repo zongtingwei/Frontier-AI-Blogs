@@ -1,0 +1,51 @@
+{
+  "id": "477df3235a434371e927",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Towards Autonomous Mathematics Research",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2602.10177",
+  "canonical_url": "https://arxiv.org/pdf/2602.10177",
+  "final_url": "https://arxiv.org/pdf/2602.10177",
+  "aliases": [
+    "https://arxiv.org/pdf/2602.10177"
+  ],
+  "published_at": "2026-03-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/477df3235a434371e927",
+  "content_hash": "a404ebe555a689a316f0d1f7eec27ca083a95b07ef6402210a21e85f66695647",
+  "file_hash": "760f19e2700097765b4c9736bc469f3800ea49b81d12b3de926b13dadeaef0fb",
+  "file_path": "files/760f19e2700097765b4c9736bc469f3800ea49b81d12b3de926b13dadeaef0fb.pdf",
+  "pages": 42,
+  "extraction_quality": {
+    "pages": 42,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "760f19e2700097765b4c9736bc469f3800ea49b81d12b3de926b13dadeaef0fb",
+      "content_hash": "a404ebe555a689a316f0d1f7eec27ca083a95b07ef6402210a21e85f66695647",
+      "path": "files/760f19e2700097765b4c9736bc469f3800ea49b81d12b3de926b13dadeaef0fb.pdf",
+      "archived_at": "2026-11-16T15:31:28+00:00"
+    }
+  ],
+  "word_count": 20545,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:28+00:00",
+  "last_checked_at": "2026-11-16T15:31:28+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think"
+  ],
+  "content_updated_at": "2026-11-16T15:31:28+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:28+00:00"
+}

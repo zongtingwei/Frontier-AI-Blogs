@@ -1,0 +1,56 @@
+{
+  "id": "4a63d711c3b73e4834ed",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphagos-next-move",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:30+00:00",
+  "title": "AlphaGo's next move",
+  "published_at": "2017-05-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphagos-next-move",
+  "description": "With just three stones on the board, it was clear that this was going to be no ordinary game of Go.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "David Silver"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d9b5abdb24896478865f4f1c09319f267b16463452db11ee82815847b4d0e2ce",
+  "word_count": 903,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphagos-next-move",
+  "last_checked_at": "2026-11-16T11:03:37+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:37+00:00",
+  "content_updated_at": "2026-11-16T11:03:37+00:00",
+  "path": "articles/google/2017/4a63d711c3b73e4834ed",
+  "classification_input_hash": "bdd291c2b5c9a3ba587fc174bc736961a3d3278be0f17bc0c1b5616a81185120"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "abfe8d85735df533d5e0",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Large-Scale Visual Speech Recognition",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1807.05162",
+  "canonical_url": "https://arxiv.org/pdf/1807.05162",
+  "final_url": "https://arxiv.org/pdf/1807.05162",
+  "aliases": [
+    "https://arxiv.org/pdf/1807.05162"
+  ],
+  "published_at": "2018-10-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/abfe8d85735df533d5e0",
+  "content_hash": "267e11cb8fbbb176b781ae05563b5d5c50a2627cba6e05a548fa3237c64417ec",
+  "file_hash": "0ce7f6be81accf122e1c5c717c32427f27a91feaf7aa20aee0a3aac7691ffa67",
+  "file_path": "files/0ce7f6be81accf122e1c5c717c32427f27a91feaf7aa20aee0a3aac7691ffa67.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0ce7f6be81accf122e1c5c717c32427f27a91feaf7aa20aee0a3aac7691ffa67",
+      "content_hash": "267e11cb8fbbb176b781ae05563b5d5c50a2627cba6e05a548fa3237c64417ec",
+      "path": "files/0ce7f6be81accf122e1c5c717c32427f27a91feaf7aa20aee0a3aac7691ffa67.pdf",
+      "archived_at": "2026-11-16T15:32:40+00:00"
+    }
+  ],
+  "word_count": 10428,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:40+00:00",
+  "last_checked_at": "2026-11-16T15:32:40+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/google-ai-principles-updates-six-months"
+  ],
+  "content_updated_at": "2026-11-16T15:32:40+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:40+00:00"
+}

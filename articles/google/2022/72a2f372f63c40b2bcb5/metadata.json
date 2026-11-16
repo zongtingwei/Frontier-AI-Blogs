@@ -1,0 +1,47 @@
+{
+  "id": "72a2f372f63c40b2bcb5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-individual",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:57+00:00",
+  "title": "New Google Workspace features to help solo business owners",
+  "published_at": "2022-06-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-individual",
+  "description": "Google Workspace Individual helps solo business owners grow their business with appointment scheduling, email marketing, eSignature and more.",
+  "author": {
+    "@type": "Person",
+    "name": "John Shriver-Blake"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "725d8cbeb4bae20d4ae896ad33737ef530febbea85e35e4d870e3fe04177027f",
+  "word_count": 1350,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-individual",
+  "last_checked_at": "2026-11-16T11:35:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re natively integrating eSignature in Google Docs, so you can quickly execute agreements from the familiar interface of Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:08+00:00",
+  "content_updated_at": "2026-11-16T11:35:08+00:00",
+  "path": "articles/google/2022/72a2f372f63c40b2bcb5",
+  "classification_input_hash": "e0e6ba541cb54886ddff36b2cfa8a24750de4dba51e23885a33e0eba32e0380f"
+}

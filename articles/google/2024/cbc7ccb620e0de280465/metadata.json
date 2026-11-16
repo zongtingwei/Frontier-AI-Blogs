@@ -1,0 +1,54 @@
+{
+  "id": "cbc7ccb620e0de280465",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:11+00:00",
+  "title": "DataGemma: Using real-world data to address AI hallucinations",
+  "published_at": "2024-09-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm",
+  "description": "Introducing DataGemma, the first open models designed to connect LLMs with extensive real-world data drawn from Google's Data Commons.",
+  "author": {
+    "@type": "Person",
+    "name": "Prem Ramaswami"
+  },
+  "resources": [
+    "https://huggingface.co/collections/google/datagemma-release-66df7636084d2b150a4e6643"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/google/datagemma-release-66df7636084d2b150a4e6643",
+      "label": "starting now"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "56ad90e202fb0b96d7e25c7dd3e6d19333ba1c76fce116ce974023eb91387ce3",
+  "word_count": 778,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-datagemma-ai-llm",
+  "last_checked_at": "2026-11-16T11:07:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "DataGemma retrieves relevant contextual information from Data Commons *before* the model initiates response generation, thereby minimizing the risk of hallucinations and enhancing the accuracy of responses."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:18+00:00",
+  "content_updated_at": "2026-11-16T11:07:18+00:00",
+  "path": "articles/google/2024/cbc7ccb620e0de280465",
+  "classification_input_hash": "3166f4b968f3f4c433cd24e2b32df38d375493225a4bde85279951a9b72f2012"
+}

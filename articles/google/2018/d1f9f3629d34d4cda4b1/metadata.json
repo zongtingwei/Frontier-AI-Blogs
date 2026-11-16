@@ -1,0 +1,47 @@
+{
+  "id": "d1f9f3629d34d4cda4b1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/12/view-google-calendar-attachments-in-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "View Google Calendar attachments in Hangouts Meet",
+  "published_at": "2018-12-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-770384025432739221",
+  "aliases": [],
+  "feed_published_at": "2018-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/12/view-google-calendar-attachments-in-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-12-10",
+  "content_hash": "c3eb6f9fa0819875c05e550fc7dabe6d2f7492e8370a6ab404237270d486d5ab",
+  "word_count": 142,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/12/view-google-calendar-attachments-in-meet.html",
+  "last_checked_at": "2026-11-16T11:12:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "view the attachments that were included in Google Calendar, directly from a Hangouts Meet meeting"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:27+00:00",
+  "content_updated_at": "2026-11-16T11:12:27+00:00",
+  "path": "articles/google/2018/d1f9f3629d34d4cda4b1",
+  "classification_input_hash": "217b273463b554899f13909a8a69aa80ce8cc0ab2123a9d134d42afd8b47f93f"
+}

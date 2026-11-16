@@ -1,0 +1,47 @@
+{
+  "id": "0f48e9a8884eec72e158",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/catch-me-up-in-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Stay up to date on the latest changes to your files in Drive using “Catch me up”",
+  "published_at": "2025-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3252243349209089547",
+  "aliases": [],
+  "feed_published_at": "2025-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/catch-me-up-in-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-03",
+  "content_hash": "11987bb7d3048ecd260304dfceea4146a7eef6f93b9344f41ac2f2485d6ecbb6",
+  "word_count": 441,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/catch-me-up-in-google-drive.html",
+  "last_checked_at": "2026-11-16T11:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This includes file edits on Docs and file comments on Docs, Sheets, and Slides."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:43+00:00",
+  "content_updated_at": "2026-11-16T11:09:43+00:00",
+  "path": "articles/google/2025/0f48e9a8884eec72e158",
+  "classification_input_hash": "433b93c77b588dc11cb970b7e8767a0812bba7c7fbc843bc2a8662087192b696"
+}

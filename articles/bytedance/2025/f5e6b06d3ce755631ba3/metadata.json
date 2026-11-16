@@ -8,6 +8,9 @@
   "title": "ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks",
   "published_at": "2025-04-17",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/frontier-research"
   ],
   "feed_published_at": "2025-04-17",
@@ -52,5 +55,10 @@
   "first_archived_at": "2026-11-16T08:39:20+00:00",
   "content_updated_at": "2026-11-16T08:39:20+00:00",
   "path": "articles/bytedance/2025/f5e6b06d3ce755631ba3",
-  "classification_input_hash": "47c4de226fe6a8da39e9e37e87360886c0282fa0030cb96e6b4a83ec75034c8a"
+  "classification_input_hash": "47c4de226fe6a8da39e9e37e87360886c0282fa0030cb96e6b4a83ec75034c8a",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/字节-seed-智能体模型-ui-tars-1-5-开源-多项-benchmark-取得-sota-表现"
+  ],
+  "source_identity": "seed:1763521951994",
+  "source_language": "en"
 }

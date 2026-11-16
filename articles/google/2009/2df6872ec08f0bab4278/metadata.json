@@ -1,0 +1,47 @@
+{
+  "id": "2df6872ec08f0bab4278",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/11/ability-to-invite-larger-groups.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Ability to invite larger groups, keyboard shortcuts and new features preview in Google Calendar",
+  "published_at": "2009-11-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5010196065437669325",
+  "aliases": [],
+  "feed_published_at": "2009-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/11/ability-to-invite-larger-groups.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-11-24",
+  "content_hash": "5aa78a2de713dee159d7f761f7d987ebc0f86b5fa1e6c848ca99a5c3897de726",
+  "word_count": 176,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/11/ability-to-invite-larger-groups.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You now have the ability to invite more than 500 invitees to events. The new increased limit is 25,000 invitees."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/2df6872ec08f0bab4278",
+  "classification_input_hash": "1adc04f143930b708c21b53e0827037b5a577f354aa1557d594218143cb3a38f"
+}

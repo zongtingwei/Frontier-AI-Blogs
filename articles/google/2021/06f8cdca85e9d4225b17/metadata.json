@@ -1,0 +1,87 @@
+{
+  "id": "06f8cdca85e9d4225b17",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/advancing-sports-analytics-through-ai-research",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:07+00:00",
+  "title": "Advancing sports analytics through AI research",
+  "published_at": "2021-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/advancing-sports-analytics-through-ai-research",
+  "description": "Creating testing environments to help progress AI research out of the lab and into the real world is immensely challenging. Given AI’s long association with games, it is perhaps no surprise that spor…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Karl Tuyls"
+    },
+    {
+      "@type": "Person",
+      "name": "Shayegan Omidshafiei"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniel Hennes"
+    },
+    {
+      "@type": "Person",
+      "name": "Jerome Connor"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhe Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Adrià Recasens Continente"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/pdf/1703.01170.pdf",
+    "https://ecmlpkdd2019.org/downloads/paper/701.pdf",
+    "https://github.com/google-deepmind",
+    "https://github.com/statsbomb/open-data"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ecmlpkdd2019.org/downloads/paper/701.pdf",
+      "label": "Player Vectors"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1703.01170.pdf",
+      "label": "survey"
+    },
+    {
+      "url": "https://github.com/statsbomb/open-data",
+      "label": "dataset link"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2f39604839023e3640bde844d6c22be9039e1edcf06ca96b1e49f3bd6686f987",
+  "word_count": 1698,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/advancing-sports-analytics-through-ai-research",
+  "last_checked_at": "2026-11-16T11:03:12+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:12+00:00",
+  "content_updated_at": "2026-11-16T11:03:12+00:00",
+  "path": "articles/google/2021/06f8cdca85e9d4225b17",
+  "classification_input_hash": "2c2ff9cd0595bdd2e58c98451d6849b698fffa97ee723c51b834cb73c9ee2760"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "072e6331d41bc523c7aa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace-ai-prompt-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:29+00:00",
+  "title": "5 tips for writing great prompts for Gemini in the Workspace side panel",
+  "published_at": "2024-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace-ai-prompt-tips",
+  "description": "Gemini in the Workspace side panel allows you to chat with Gemini across Gmail, Docs, Sheets, Slides and Drive — all without ever leaving the app you’re in.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "78c3691bb9e181b5984c97f101166dce7a7141bc4e1ae9a800e6427a855735a3",
+  "word_count": 1112,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace-ai-prompt-tips",
+  "last_checked_at": "2026-11-16T11:35:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Generally when we talk about prompt writing, there are four main things to consider: persona, task, context and format",
+    "productivity": "The side panel allows you to chat with Gemini to summarize, analyze and generate content from emails and files across Gmail, Docs, Sheets, Slides and Drive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:40+00:00",
+  "content_updated_at": "2026-11-16T11:35:40+00:00",
+  "path": "articles/google/2024/072e6331d41bc523c7aa",
+  "classification_input_hash": "62d19497166cc7ed875b81e435a9b1cc74f2779e4ac733b54978ce41eb159607"
+}

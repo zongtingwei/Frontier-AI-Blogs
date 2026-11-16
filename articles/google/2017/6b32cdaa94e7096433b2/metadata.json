@@ -1,0 +1,47 @@
+{
+  "id": "6b32cdaa94e7096433b2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-ai-can-help-make-safer-baby-food-and-other-products",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-07-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:07+00:00",
+  "title": "How AI can help make safer baby food (and other products)",
+  "published_at": "2017-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-07-31",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-ai-can-help-make-safer-baby-food-and-other-products",
+  "description": "Whether you’re growing cucumbers or building your own robot arm, machine learning can help. Takeshi Ogino of Kewpie tells us how they used ML to ensure the quality and safety of the ingredients that go into their food products.",
+  "author": {
+    "@type": "Person",
+    "name": "Takeshi Ogino"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ebe9cdd4d30d847838d81f7911fa210a39e445f859e70762a65628b6a7fc4ff7",
+  "word_count": 1194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-ai-can-help-make-safer-baby-food-and-other-products",
+  "last_checked_at": "2026-11-16T11:21:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The AI-enabled inspection system performs a rough removal of defective ingredients, then our trained staff inspects that work to ensure nothing slips through."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:19+00:00",
+  "content_updated_at": "2026-11-16T11:21:19+00:00",
+  "path": "articles/google/2017/6b32cdaa94e7096433b2",
+  "classification_input_hash": "47e8b3a27d2f86e3e9dd6954692734a99203080adde5207ee0856fcfb316c1d2"
+}

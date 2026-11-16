@@ -1,0 +1,47 @@
+{
+  "id": "cf1235dbd894a61f5490",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-data-un-global-goals",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:08+00:00",
+  "title": "Using data and AI to track progress toward the UN Global Goals",
+  "published_at": "2023-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-data-un-global-goals",
+  "description": "Data Commons works with the UN and ONE to track progress toward the SDGs.",
+  "author": {
+    "@type": "Person",
+    "name": "James Manyika"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eb0d043727fe752e8ffe391ab849c66a126fe9aff4b03da4f832a9d772ef7d94",
+  "word_count": 871,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-data-un-global-goals",
+  "last_checked_at": "2026-11-16T11:07:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users will be able to easily explore and download SDG data by region, country and Goal."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:15+00:00",
+  "content_updated_at": "2026-11-16T11:07:15+00:00",
+  "path": "articles/google/2023/cf1235dbd894a61f5490",
+  "classification_input_hash": "9bb7c728476046486e36193283fece84d490da64a88c1d2cb38ed4fb3809b17d"
+}

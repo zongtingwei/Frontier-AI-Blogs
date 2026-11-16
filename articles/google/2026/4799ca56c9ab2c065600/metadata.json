@@ -1,0 +1,47 @@
+{
+  "id": "4799ca56c9ab2c065600",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/gemini-google-colab",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "I replaced traditional coding tests with real conversations about how my students solve problems using AI.",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/gemini-google-colab",
+  "description": "Replace coding tests with AI-driven interviews using Google Gemini in Colab. See how this professor evaluates student judgment. Read the full report.",
+  "author": {
+    "@type": "Person",
+    "name": "Prof. Ts. Dr. Nurfadhlina Mohd Sharef"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ae9e9a9057b7be4758230cf91f6b16516d09e3dbcea2ba8aebc9a1d2265aa419",
+  "word_count": 187,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/gemini-google-colab",
+  "last_checked_at": "2026-11-16T11:34:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "they use Gemini in Google Colab as a personal tutor"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:37+00:00",
+  "content_updated_at": "2026-11-16T11:34:37+00:00",
+  "path": "articles/google/2026/4799ca56c9ab2c065600",
+  "classification_input_hash": "923a69a5ae22ba9d8c6e8e93e841b3af369e725f37ef12e0e884d61cc4140cb3"
+}

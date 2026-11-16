@@ -1,0 +1,47 @@
+{
+  "id": "3cea45b68ce95c5d99b3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/03/convert-text-to-all-caps-and-more-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Convert text to all CAPS and more in Google Docs",
+  "published_at": "2017-03-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3840331687565450621",
+  "aliases": [],
+  "feed_published_at": "2017-03-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/03/convert-text-to-all-caps-and-more-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-03-28",
+  "content_hash": "acfe01bec692192796a7826ec2cb04095be63bf3e6689f5583e9ef72489c7d3a",
+  "word_count": 198,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/03/convert-text-to-all-caps-and-more-in.html",
+  "last_checked_at": "2026-11-16T11:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "choose “Capitalization” from the Format menu in Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:57+00:00",
+  "content_updated_at": "2026-11-16T11:12:57+00:00",
+  "path": "articles/google/2017/3cea45b68ce95c5d99b3",
+  "classification_input_hash": "50cf8a1c4b277fb7d92b91bca9494ef3f565ba200e27d3960fce8b2a47869479"
+}

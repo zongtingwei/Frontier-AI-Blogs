@@ -1,0 +1,75 @@
+{
+  "id": "732373e65e4eb7938809",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-papers-nips-part-1",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:25+00:00",
+  "title": "DeepMind Papers @ NIPS (Part 1)",
+  "published_at": "2016-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/deepmind-papers-nips-part-1",
+  "description": "Over the next three blogposts, we're going to share with you brief descriptions of the papers we are presenting at the NIPS 2016 Conference in Barcelona.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1606.02647",
+    "https://arxiv.org/abs/1606.04080",
+    "https://arxiv.org/abs/1612.00222",
+    "https://arxiv.org/pdf/1606.04695.pdf",
+    "https://github.com/google-deepmind",
+    "https://papers.nips.cc/paper/6253-blazing-the-trails-before-beating-the-path-sample-efficient-monte-carlo-planning.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1612.00222",
+      "label": "the paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1606.04695.pdf",
+      "label": "the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.04080",
+      "label": "the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.02647",
+      "label": "the paper"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/6253-blazing-the-trails-before-beating-the-path-sample-efficient-monte-carlo-planning.pdf",
+      "label": "the paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "fd197936909221fafd22f6eba752fb4399eae50f25c9a8e4901915df5b37e734",
+  "word_count": 1286,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-papers-nips-part-1",
+  "last_checked_at": "2026-11-16T11:03:32+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:32+00:00",
+  "content_updated_at": "2026-11-16T11:03:32+00:00",
+  "path": "articles/google/2016/732373e65e4eb7938809",
+  "classification_input_hash": "5d325be25ea2a22182f3859023bbf94b44ff83299810aaca6afb8b89e1a135c8"
+}

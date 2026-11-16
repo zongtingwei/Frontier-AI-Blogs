@@ -1,0 +1,49 @@
+{
+  "id": "1d4a5eee77fed5824866",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/pixel/six-months-gemini-pixel-six-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:21+00:00",
+  "title": "6 updates for Gemini on Pixel that make it better than ever",
+  "published_at": "2025-02-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-24",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/pixel/six-months-gemini-pixel-six-updates",
+  "description": "Learn about major updates launched for Gemini on Pixel in recent months.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3b4bc30390d7e5433682a8c66734e7e6f1df78da44836c7297f1d10cc3ca149f",
+  "word_count": 838,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/pixel/six-months-gemini-pixel-six-updates",
+  "last_checked_at": "2026-11-16T11:35:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This includes Flash, Flash Thinking and Pro — each of which is for specific use cases.",
+    "productivity": "It uses Gemini models to search dozens of websites and explore complex topics for you and delivers its findings in easy-to-read reports."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:32+00:00",
+  "content_updated_at": "2026-11-16T11:35:32+00:00",
+  "path": "articles/google/2025/1d4a5eee77fed5824866",
+  "classification_input_hash": "3061af50c368ee9ac9141f8506a9527044ac41c5fd65118f7ba4932835b982b9"
+}

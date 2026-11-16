@@ -1,0 +1,47 @@
+{
+  "id": "79546ec4daa6b0d75c34",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/02/google-docs-adds-print-preview.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Google Docs adds print preview",
+  "published_at": "2009-02-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2804442254349748591",
+  "aliases": [],
+  "feed_published_at": "2009-02-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/02/google-docs-adds-print-preview.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-02-05",
+  "content_hash": "ff3c1b0c77406b75a8278618e16ebaf0fbc4cd323028b9c248ceac000e56a123",
+  "word_count": 73,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/02/google-docs-adds-print-preview.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Docs now supports print preview so you can see what documents will look like on paper before you print"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/79546ec4daa6b0d75c34",
+  "classification_input_hash": "da941e1eeb164d65e4976acf1b6d6d49d6eb533b50650a8995b0d169fc68bd1c"
+}

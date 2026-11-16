@@ -1,0 +1,49 @@
+{
+  "id": "8a4cd4b427a8d4c13a9a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/westinghouse",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:58+00:00",
+  "title": "How Westinghouse is reenergizing nuclear power with — and for — AI",
+  "published_at": "2025-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/westinghouse",
+  "description": "Westinghouse has partnered with Google Cloud to develop a custom AI-powered platform.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt A.V. Chaban"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7bfa6518d9794f0728c56f3fed0255b036fbdafb9ee5f25145c4cd371b28fdc5",
+  "word_count": 756,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/westinghouse",
+  "last_checked_at": "2026-11-16T11:19:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "How Westinghouse is reenergizing nuclear power with — and for — AI",
+    "productivity": "How Westinghouse is reenergizing nuclear power with — and for — AI"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:08+00:00",
+  "content_updated_at": "2026-11-16T11:19:08+00:00",
+  "path": "articles/google/2025/8a4cd4b427a8d4c13a9a",
+  "classification_input_hash": "44946f3a239eff6fcc2123bac9cefe5532add78dcbbee2ce300e8b7a383fcc75"
+}

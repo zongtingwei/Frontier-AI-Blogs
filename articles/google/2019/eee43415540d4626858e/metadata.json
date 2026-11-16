@@ -1,0 +1,47 @@
+{
+  "id": "eee43415540d4626858e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/01/alert-center-improvements-g-suite.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Improving the alert center with new alerts and controls ",
+  "published_at": "2019-01-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3759613238633921223",
+  "aliases": [],
+  "feed_published_at": "2019-01-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/01/alert-center-improvements-g-suite.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-01-08",
+  "content_hash": "11417992a2fa54e3dd8e7bd3e7a5a5bfe9bd91af0e96575c55538eb6f95f3e62",
+  "word_count": 620,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/01/alert-center-improvements-g-suite.html",
+  "last_checked_at": "2026-11-16T11:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The alert center provides a single, comprehensive view of essential security-related notifications, alerts, and actions across G Suite."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:26+00:00",
+  "content_updated_at": "2026-11-16T11:12:26+00:00",
+  "path": "articles/google/2019/eee43415540d4626858e",
+  "classification_input_hash": "1e60e5e6bd72b12c81ffbaffa0673249221af4d96d941a1e2d281fa2e329f401"
+}

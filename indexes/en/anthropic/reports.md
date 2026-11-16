@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/anthropic/reports.md)
 
-**138 reports** · PDFs, original text and bilingual summaries
+**141 reports** · PDFs, original text and bilingual summaries
 
 [Official system cards](https://www.anthropic.com/system-cards)
 
@@ -25,9 +25,9 @@
 | 2026-07-24 | [Claude Opus 5 System Card: Technical Report Summary](../../../articles/anthropic/2026/ca5873aabf29c655e07b/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/ca5873aabf29c655e07b/files/897768f0f6f1724f3109279ab3f6458c9fbf496b56d5d2be14cab3a4f91ca472.pdf?raw=1) |
 | 2026-07 | [Claude Opus 5 System Card: Anthropic’s Official Capability and Safety Assessment](../../../articles/anthropic/undated/e961e540833434aff6fc/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/e961e540833434aff6fc/files/0950dae1ba6b341e4f1a009e535e0f025625efeca21bd043a9a5ae148a3f2e6b.pdf?raw=1) |
 | 2026-06-30 | [Claude Sonnet 5 System Card: Capability, Safety, and Alignment Evaluations](../../../articles/anthropic/2026/e9e03b1f0dde2f703aba/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/e9e03b1f0dde2f703aba/files/0ce49aa473c3037455b45579980fd0b55708c1066df3f5f99f92bb3169d9b9b7.pdf?raw=1) |
+| 2026-06-30 | [Claude Sonnet 5 System Card: Anthropic’s Model Safety and Capability Evaluation Report](../../../articles/anthropic/undated/9e7091939d4986c91f78/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/9e7091939d4986c91f78/files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf?raw=1) |
 | 2026-06-09 | [Claude Fable 5 and Mythos 5 System Card: Capabilities, Deployment Safeguards, and Risk Evaluations](../../../articles/anthropic/2026/6ba772e68b7dd9057c55/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/6ba772e68b7dd9057c55/files/d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a.pdf?raw=1) |
 | 2026-06-09 | [Claude Fable 5 and Mythos 5 System Card: Capabilities, Safeguards, and Risk Assessment](../../../articles/anthropic/undated/62e81ca8e899a0dd2992/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/62e81ca8e899a0dd2992/files/f95d413845ad8624f384ba026963f2bad2158f10f2626575bb45e823e3c2e0ca.pdf?raw=1) |
-| 2026-06 | [Claude Sonnet 5 System Card: Anthropic’s Model Safety and Capability Evaluation Report](../../../articles/anthropic/undated/9e7091939d4986c91f78/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/9e7091939d4986c91f78/files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf?raw=1) |
 | 2026-05-28 | [Claude Opus 4.8 System Card: A Technical Report on Pre-Deployment Safety, Alignment, and Capability Evaluations](../../../articles/anthropic/undated/e3783fada3f61ec4a987/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/e3783fada3f61ec4a987/files/0df5d061b6688c2d5839476620d66960011cb69043185dbed87ed1f68ab76d8f.pdf?raw=1) |
 | 2026-05-28 | [Claude Opus 4.8 System Card: Capabilities, Safety, and Risk Assessment](../../../articles/anthropic/2026/1bb97aee252c50ba930e/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/1bb97aee252c50ba930e/files/97f11ae3fb305c7105c958599bcf90f216669543393220f674610ddb83ee611a.pdf?raw=1) |
 | 2026-04-16 | [Claude Opus 4.7 System Card: Capability, Safety, and Model Welfare Assessments](../../../articles/anthropic/undated/bac05932b08421ee18a7/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/bac05932b08421ee18a7/files/a7729a0e5eb61dc6818f553ae3c27ab774411cd5ab4ed7f414456d74a05c26d2.pdf?raw=1) |
@@ -50,8 +50,8 @@
 | 2025-10 | [Claude Haiku 4.5 System Card: Safety Evaluation of a Small Hybrid Reasoning Model](../../../articles/anthropic/undated/ce7f658738435dcbdfc5/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/ce7f658738435dcbdfc5/files/1b9ae5f4f66a65c1b37a031179af3dba35959471a3a5d195e4fe700b87558141.pdf?raw=1) |
 | 2025-09-29 | [Claude Sonnet 4.5 System Card: Anthropic's Safety and Capability Assessment of a Hybrid Reasoning Model](../../../articles/anthropic/undated/86836a603686c9565176/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/86836a603686c9565176/files/d5d1ce28fea101ae3b201a5d4da100090a5d6b73246f7da820cafd7dbb11100e.pdf?raw=1) |
 | 2025-08 | [Claude Opus 4.1 System Card Appendix: Safety Evaluations and RSP Compliance](../../../articles/anthropic/undated/7514a215ee9f0a2248b3/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/7514a215ee9f0a2248b3/files/b2b5beba3ed386a58de760e664f5c98b90a6ce1275c7ee66da8beb70e106e0f2.pdf?raw=1) |
-| 2025-05-22 | [Claude Opus 4 and Claude Sonnet 4 System Card: Safety Assessment Report](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/files/5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb.pdf?raw=1) |
-| 2025-05-01 | [Claude Opus 4 and Claude Sonnet 4 System Card: Safety Testing and Alignment Assessment](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf?raw=1) |
+| 2025-05-22 | [Claude Opus 4 and Claude Sonnet 4 System Card: Safety Testing and Alignment Assessment](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2025/f02dddbf8d59637d7c9c/files/48d4d98c5767d02308ba68b595e344c4fd53fbef11f0f9ac351e8752a9129764.pdf?raw=1) |
+| 2025-05-01 | [Claude Opus 4 and Claude Sonnet 4 System Card: Safety Assessment Report](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2025/ee446d453c6f2c7dbf60/files/5e3e63370473db1f1e499642ef8400250e19aba8cbb5f84f2b919cf2b27898cb.pdf?raw=1) |
 | 2025-05 | [Claude Opus 4 and Claude Sonnet 4 Safety System Card](../../../articles/anthropic/undated/e4486da192ccc5acc90b/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/e4486da192ccc5acc90b/files/c358464289e24283fc9d5613d2a676fd8aaba510f1449bcedae01a74d8232ab4.pdf?raw=1) |
 | 2025-02 | [Claude 3.7 Sonnet System Card: Safety Evaluations and the ASL-2 Decision for a Hybrid Reasoning Model](../../../articles/anthropic/undated/cbe31d3a0cee38f570a8/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/cbe31d3a0cee38f570a8/files/82947a46fc2d1b9a1d69501ef973fc3c5b328b703b9a17bd8a143c2672f8a1a6.pdf?raw=1) |
 
@@ -78,14 +78,13 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 4 reports</summary>
+<summary><strong>Undated</strong> · 3 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | Undated | [Claude Opus 4 and Claude Sonnet 4 System Card: Safety and Alignment Evaluations](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/bfec26dcab80fd29a9d0/files/2c192534d928c61d033366903bceb86039c80dac1e9684417b6250e267186799.pdf?raw=1) |
 | Undated | [AI Safety Level 3 Deployment Safeguards Report: Measures and Evidence on CBRN Misuse Prevention](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/bec9d9710fb2b84da0f2/files/de0bf3a06812be3bd1bc02180474c1247f4e25652a2fe3b098231382f5e43523.pdf?raw=1) |
 | Undated | [Responsible Scaling Policy Risk Evaluation Report for Claude 3 Opus](../../../articles/anthropic/undated/18f9163fe847539b3220/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/18f9163fe847539b3220/files/d0347bc77082ae2ec5d658b26026c2d89d73cacdd01dda7055222f02d240829a.pdf?raw=1) |
-| Undated | [August 2026 Risk Report: Model Misalignment, R&D Automation, and Biological and Chemical Risks](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 
@@ -119,11 +118,12 @@
 ## Technical reports
 
 <details open>
-<summary><strong>2026</strong> · 28 reports</summary>
+<summary><strong>2026</strong> · 31 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
 | 2026-11-08 | [Multi-agent organizations may improve task performance while reducing adherence to behavioral standards](../../../articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/2480d0f34bf4850ed842/files/22ff1e0404858d61bf7367327ee2cd76b4318e14e8b3d3ff070c3b37966af5a4.pdf?raw=1) |
+| 2026-11-06 | [Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/README.en.md) | Other | [PDF](../../../articles/anthropic/2026/ad4b1ba64b78c076596d/files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf?raw=1) |
 | 2026-11-04 | [Diffuse AI Control on Fuzzy Tasks: An Adversarial Evaluation of Diffuse AI Threats](../../../articles/anthropic/2026/72b3c12326564b30750b/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/72b3c12326564b30750b/files/8858355cae98467cc49b7842dcc6f725dd2ecea7408d109ce70b3cdee63b4beb.pdf?raw=1) |
 | 2026-10-26 | [Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy](../../../articles/anthropic/2026/bb53142f1c3f54e0bea9/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/anthropic/2026/bb53142f1c3f54e0bea9/files/ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56.pdf?raw=1) |
 | 2026-10-22 | [Appendix to the Report on LLM-Based Formal Software Verification: Proof Scope, Scale, and Evaluation Setup](../../../articles/anthropic/2026/9234b3d489e90dac0d0d/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/9234b3d489e90dac0d0d/files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf?raw=1) |
@@ -131,10 +131,12 @@
 | 2026-10-12 | [GRAFT: Using Gradient Routing to Localize and Remove Reward Hacking in Reinforcement Learning](../../../articles/anthropic/2026/f1b421eabbce060d3366/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/f1b421eabbce060d3366/files/4444dfd69d99fde973f5f0cc1613f24ae1ec8a9a8e353258b8b9c2d49cf6a393.pdf?raw=1) |
 | 2026-09-30 | [Report on Performance Degradation in Multi-User, Multi-Agent Collaboration](../../../articles/anthropic/2026/85d8462fc5046ac4f3af/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/85d8462fc5046ac4f3af/files/d57efb1e2019b8ffbe2a19cddc0c50e927b8dc66421150ec53f0654fc791ff7e.pdf?raw=1) |
 | 2026-09-27 | [Red-Teaming Auto Mode: Evaluating Blocking Classifiers Against Malicious Coding Agents](../../../articles/anthropic/2026/14d066a36af9ec76025e/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/14d066a36af9ec76025e/files/dac36aa7779a343bcb095070ea620cad06cebefa903c3e61f20b1e4346b5b637.pdf?raw=1) |
+| 2026-09-24 | [Appendix to "Project Swap: What happens when agents trade for us?"](../../../articles/anthropic/2026/fb816d2b8655e30cd5c8/README.en.md) | Other | [PDF](../../../articles/anthropic/2026/fb816d2b8655e30cd5c8/files/5b6eaaccef4c22f708f5c9c30123a19ba4933a6dd1d0db30da80af8e8c5799a5.pdf?raw=1) |
 | 2026-09-24 | [Project Swap: An Experiment in AI-Agent Book Trading](../../../articles/anthropic/2026/7b05633a7b37d8159883/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/7b05633a7b37d8159883/files/10531fffe551adf8fe7a1a16536e17571bddfa6a5d2ac0cfaac6605602770a3f.pdf?raw=1) |
 | 2026-09-17 | [Accelerating Open-Source Biomolecular Models with Claude: Exact, Fast, and Big Inference Optimizations](../../../articles/anthropic/2026/69d2412c29b61efb8765/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/anthropic/2026/69d2412c29b61efb8765/files/b8aab2c9cc4cfffb34203aa0c2561a09393ef95d4df6c0733001675656ce24a7.pdf?raw=1) |
 | 2026-09-10 | [Detecting and Countering Misuse of AI: September 2026 Threat Intelligence Report](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/2026/6c43cfd5a39ae70d0d20/files/cdea01e84f61de63ad80eabaa949047290921eaa2bec738d401b06eef6adfb1c.pdf?raw=1) |
 | 2026-08-26 | [Training Alignment Auditors via Reinforcement Learning: Technical Report](../../../articles/anthropic/2026/d76d0f74ccf94506eef5/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/d76d0f74ccf94506eef5/files/6a0cba150df7a6dd5caef8ccf4cccbb6c9757b0504ccb3b739c69bd5ed5e7f7f.pdf?raw=1) |
+| 2026-08-18 | [Automated processing of raw NMR and LC-MS data with Claude Opus 5 on Claude Science](../../../articles/anthropic/2026/fb047440482edfff4255/README.en.md) | Other | [PDF](../../../articles/anthropic/2026/fb047440482edfff4255/files/1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e.pdf?raw=1) |
 | 2026-08-18 | [Autonomous de novo Protein Binder Design with Claude: Technical Report](../../../articles/anthropic/2026/93dcf4954c62009e2b6f/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/anthropic/2026/93dcf4954c62009e2b6f/files/2361bb06922f18db55f76ad5da0ed6e6150df24b2aadbc30fd4ff3c54d32d4b0.pdf?raw=1) |
 | 2026-08-17 | [CHIVE: Evaluating Explanations of LLM Behavior with Counterfactual Experiments—Technical Report](../../../articles/anthropic/2026/9548ebd28d75031a5080/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/9548ebd28d75031a5080/files/c16c6f5ee52d4250417df4773e8e9bfc7511e0aac7df63ace40d2cdb1a1243a9.pdf?raw=1) |
 | 2026-07-29 | [CryptanalysisBench: A report on evaluating large language models’ cryptanalysis capabilities](../../../articles/anthropic/2026/7754f144a9ff3e4c8260/README.en.md) | LLMs | [PDF](../../../articles/anthropic/2026/7754f144a9ff3e4c8260/files/94666fda1ea9464d88b3dfa8566f2a3b1ad40373d31ce8d859d6ce0e93394137.pdf?raw=1) |
@@ -226,7 +228,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 31 reports</summary>
+<summary><strong>Undated</strong> · 32 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -261,6 +263,7 @@
 | Undated | [Studying Alignment with a General Language Assistant: Prompting, Preference Modeling, and Pretraining Transfer](../../../articles/anthropic/undated/198d6974de0bd55c65c4/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/198d6974de0bd55c65c4/files/8028204e5ddb7b028b07729257fb2588eaf9bb9cbcc27e77da19f0287103d069.pdf?raw=1) |
 | Undated | [Predictability, Emergent Capabilities, and Deployment Risks in Large Generative Models](../../../articles/anthropic/undated/15a56b3241ffc1b83538/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/15a56b3241ffc1b83538/files/defbb85afa89e79bf20c2495551b4cf7b79e427cf4fe70014c18cdd4ecd55c36.pdf?raw=1) |
 | Undated | [Sabotage Risk Report: Claude Opus 4.6](../../../articles/anthropic/undated/14eb1514853430b851e0/README.en.md) | LLMs | [PDF](../../../articles/anthropic/undated/14eb1514853430b851e0/files/d5979442d3896ce3ee5a57bd71245bf71fec358045a152b9165ab6c98574d670.pdf?raw=1) |
+| Undated | [August 2026 Risk Report: Model Misalignment, R&D Automation, and Biological and Chemical Risks](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/README.en.md) | LLMs · Productivity | [PDF](../../../articles/anthropic/undated/026a83dad2dbfcec0d5f/files/d76815f8c0bd284a33c7017d642d0734ba903ae63f7c1e6ca7778b35b2c40fa4.pdf?raw=1) |
 
 </details>
 

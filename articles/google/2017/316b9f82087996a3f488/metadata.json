@@ -1,0 +1,47 @@
+{
+  "id": "316b9f82087996a3f488",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/10/record-hangouts-meet-meeting-and-save.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Record a Hangouts Meet meeting and save it to Google Drive",
+  "published_at": "2017-10-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6948709757501673988",
+  "aliases": [],
+  "feed_published_at": "2017-10-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/10/record-hangouts-meet-meeting-and-save.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-10-31",
+  "content_hash": "e86ba207c6c3a2e7852f9274af5fa67b5949e138a3640e2bc5d5858d15cd1610",
+  "word_count": 274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/10/record-hangouts-meet-meeting-and-save.html",
+  "last_checked_at": "2026-11-16T11:12:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "meetings have many purposes. Sometimes not every teammate can attend, or there is a need to share or reference notes from meetings after they have ended"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:51+00:00",
+  "content_updated_at": "2026-11-16T11:12:51+00:00",
+  "path": "articles/google/2017/316b9f82087996a3f488",
+  "classification_input_hash": "f40ea4d9a1ace7cfd9acf9018262eac5c98d6de3358bc9ba6f4ef30185951b92"
+}

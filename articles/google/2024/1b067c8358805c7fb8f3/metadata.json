@@ -1,0 +1,49 @@
+{
+  "id": "1b067c8358805c7fb8f3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-learning-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:08+00:00",
+  "title": "5 ways Gemini can help students study smarter",
+  "published_at": "2024-08-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-learning-features",
+  "description": "These new Gemini features help students learn new material and study smarter.",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Coimbra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "32271fccb908ad171c5c5f142d9e3c3cb935260cdc6e8c5241ca9730edf4fb56",
+  "word_count": 630,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-learning-features",
+  "last_checked_at": "2026-11-16T11:10:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini will walk you through one question at a time, providing feedback and hints if you get stuck along the way.",
+    "productivity": "With Gemini Advanced, you can upload up to 10 documents at a time — like a class syllabus or your notes — and ask Gemini to explain the content or create a custom study guide."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:16+00:00",
+  "content_updated_at": "2026-11-16T11:10:16+00:00",
+  "path": "articles/google/2024/1b067c8358805c7fb8f3",
+  "classification_input_hash": "e05bf6a63e9fbd2fc8477558be02e886c41fe896493f52deb78777cdc1de7a0d"
+}

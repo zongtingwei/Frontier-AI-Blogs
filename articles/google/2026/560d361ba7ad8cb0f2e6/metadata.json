@@ -1,0 +1,44 @@
+{
+  "id": "560d361ba7ad8cb0f2e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-april-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:11+00:00",
+  "title": "Find out what’s new in the Gemini app in April's Gemini Drop.",
+  "published_at": "2026-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-april-2026",
+  "description": "Gemini Drops is our regular monthly update on how to get the most out of the Gemini app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0a88207405cd2995ecfc99c765938bfc6092286a9bfb3cd47ad4b8d520c5c17c",
+  "word_count": 184,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-april-2026",
+  "last_checked_at": "2026-11-16T11:05:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can now mix and customize high-fidelity sound in entirely new ways with Lyria 3 Pro."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:18+00:00",
+  "content_updated_at": "2026-11-16T11:05:18+00:00",
+  "path": "articles/google/2026/560d361ba7ad8cb0f2e6",
+  "classification_input_hash": "61ceb4f97d003c661972260b6bb4f6e6f5a2e2bd7ecdb086e607dab5f01144a0"
+}

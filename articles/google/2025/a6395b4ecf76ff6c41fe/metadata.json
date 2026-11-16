@@ -1,0 +1,47 @@
+{
+  "id": "a6395b4ecf76ff6c41fe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/summarize-responses-with-gemini-google-forms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Use Gemini in Google Forms to summarize form responses ",
+  "published_at": "2025-06-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5326076065855865244",
+  "aliases": [],
+  "feed_published_at": "2025-06-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/summarize-responses-with-gemini-google-forms.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-10",
+  "content_hash": "f3661e0bf39a6b9b179d4cacf94bf948fc32c210a90b828a348c42f48a58cbb5",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/summarize-responses-with-gemini-google-forms.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If you’re happy with the summary, click “Copy” to use the summary in a document, email or Slides presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/a6395b4ecf76ff6c41fe",
+  "classification_input_hash": "87c931583f5ae2199a33b44e59dd653ce2dee7eba3e01ef419cfd627107f6cd3"
+}

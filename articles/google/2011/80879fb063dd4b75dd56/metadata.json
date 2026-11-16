@@ -1,0 +1,47 @@
+{
+  "id": "80879fb063dd4b75dd56",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/imap-mail-migration-tool-deprecation.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "IMAP mail migration tool deprecation",
+  "published_at": "2011-04-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5089177538685393338",
+  "aliases": [],
+  "feed_published_at": "2011-04-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/imap-mail-migration-tool-deprecation.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-13",
+  "content_hash": "122007a60a3eb12c5f86fb6144489126601799f9963d1d2bca99d94b8ca22097",
+  "word_count": 93,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/imap-mail-migration-tool-deprecation.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The IMAP mail migration tool in the administrator Control Panel will no longer be accessible as of April 30th."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/80879fb063dd4b75dd56",
+  "classification_input_hash": "3cfebbc7e21e24b5589b82b6d00e4e00c1186dc7e39c0cd8a8af59861dd601a1"
+}

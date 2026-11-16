@@ -1,0 +1,47 @@
+{
+  "id": "e3813e2aad25d4946fb2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/meet-hardware-settings-update-reboot-alert-log-time-zone.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Upcoming changes to reboot, alert, and log settings for Google Meet hardware devices",
+  "published_at": "2025-08-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7483060253316507389",
+  "aliases": [],
+  "feed_published_at": "2025-08-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/meet-hardware-settings-update-reboot-alert-log-time-zone.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-05",
+  "content_hash": "4e5afff7022481f4f69d98f090781993a8de225ca76e83cdfb47ba201fa810b9",
+  "word_count": 740,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/meet-hardware-settings-update-reboot-alert-log-time-zone.html",
+  "last_checked_at": "2026-11-16T11:09:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Soon, you'll be able to select specific days of the week for reboots. This change will make scheduled reboots happen more predictably."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:37+00:00",
+  "content_updated_at": "2026-11-16T11:09:37+00:00",
+  "path": "articles/google/2025/e3813e2aad25d4946fb2",
+  "classification_input_hash": "877fc7e1def3a7f954bac73151ac6038ce403d3e8435b3836b973798ae1ee7da"
+}

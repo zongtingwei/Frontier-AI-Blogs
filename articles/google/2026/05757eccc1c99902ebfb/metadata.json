@@ -1,0 +1,50 @@
+{
+  "id": "05757eccc1c99902ebfb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:35+00:00",
+  "title": "Supporting the White House Ratepayer Protection Pledge: Google’s approach for responsible energy growth",
+  "published_at": "2026-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth",
+  "description": "Google signs the White House Ratepayer Protection Pledge and shares details about protecting ratepayers, the electric grid and creating jobs.",
+  "author": {
+    "@type": "Person",
+    "name": "Amanda Peterson Corio"
+  },
+  "resources": [
+    "https://www.gstatic.com/marketing-cms/44/6b/dbb3456040b486886bb8aff87588/the-capacity-commitment-framework-ccf-jan.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.gstatic.com/marketing-cms/44/6b/dbb3456040b486886bb8aff87588/the-capacity-commitment-framework-ccf-jan.pdf",
+      "label": "Capacity Commitment Framework"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a1c7364a97319f16b92ef8487784b483e387e4910ad52a20a72821980af9ecd5",
+  "word_count": 1030,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/affordability-pledge-responsible-energy-growth",
+  "last_checked_at": "2026-11-16T11:18:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:45+00:00",
+  "content_updated_at": "2026-11-16T11:18:45+00:00",
+  "path": "articles/google/2026/05757eccc1c99902ebfb",
+  "classification_input_hash": "222694e13e1529ed291fc0177a6e9e245c27406950abef4a3a4be165028fe7ef"
+}

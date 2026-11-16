@@ -1,0 +1,47 @@
+{
+  "id": "b580079afabba8e78e7c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/new-google-meet-hardware-device-filters-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Save time managing your Meet Hardware fleet with new device filters",
+  "published_at": "2024-08-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5792993591356319566",
+  "aliases": [],
+  "feed_published_at": "2024-08-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/new-google-meet-hardware-device-filters-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-15",
+  "content_hash": "eda3d35b2aeb4bfa266e0486cfb6051af26b32b4182f5a13b95659197fe785b9",
+  "word_count": 366,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/new-google-meet-hardware-device-filters-admin-console.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Quickly finding groups of devices allows you to save time and resources managing and troubleshooting your devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/b580079afabba8e78e7c",
+  "classification_input_hash": "44397c095511e0ce6446684f377c7730ddd1704485de5fa8f4595f32f0123b3d"
+}

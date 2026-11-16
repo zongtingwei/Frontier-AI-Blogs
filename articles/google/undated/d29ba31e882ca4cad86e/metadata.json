@@ -1,0 +1,44 @@
+{
+  "id": "d29ba31e882ca4cad86e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "title": "I/O 2026",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection",
+  "description": "At Google I/O 2026, we shared how we’re making AI more helpful for everyone. See everything we announced.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2996ab3983605dd0feab3a95dae0f0b511f0126c14e8d5662c7eaa502cb5a801",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection",
+  "last_checked_at": "2026-11-16T11:05:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Omni can create anything from any input, starting with video, and is a leap forward in world understanding, multimodality and editing"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:06+00:00",
+  "content_updated_at": "2026-11-16T11:05:06+00:00",
+  "path": "articles/google/undated/d29ba31e882ca4cad86e",
+  "classification_input_hash": "fe14ba7bbb960319dd778b59f2d11234342e8a14c181db9318fb6e457c09c53a"
+}

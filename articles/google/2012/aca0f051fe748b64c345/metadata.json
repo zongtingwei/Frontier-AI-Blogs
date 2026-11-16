@@ -1,0 +1,47 @@
+{
+  "id": "aca0f051fe748b64c345",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/04/new-gmail-features-youtube-video-image.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New Gmail features: YouTube video + image sharing, People widget, Adding people to Google Plus",
+  "published_at": "2012-04-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7037121325617444126",
+  "aliases": [],
+  "feed_published_at": "2012-04-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/04/new-gmail-features-youtube-video-image.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-04-23",
+  "content_hash": "09e8ceb8997e6ae266ffc58cfa03b11a3fdc08aeab337d538d51dae4e53eaf1b",
+  "word_count": 104,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/04/new-gmail-features-youtube-video-image.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Share YouTube videos and inline images in Gmail messages with one-click"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/aca0f051fe748b64c345",
+  "classification_input_hash": "f9fd6ecd8761ec55433c7540fea804e6ae54c23686bbcc4417b67d9fcbec0511"
+}

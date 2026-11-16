@@ -1,0 +1,47 @@
+{
+  "id": "a08a9f55319f38efbd9b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/meet-participan.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "More Google Meet participant controls for education meetings",
+  "published_at": "2020-09-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6325454694218124934",
+  "aliases": [],
+  "feed_published_at": "2020-09-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/meet-participan.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-14",
+  "content_hash": "5b74b1ee29b5c2073549267c9ec318bc4f92a663e02bd9056565fef038cd73ff",
+  "word_count": 495,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/meet-participan.html",
+  "last_checked_at": "2026-11-16T11:11:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To control access to their meetings, hosts can turn \"Quick access\" on or off."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:46+00:00",
+  "content_updated_at": "2026-11-16T11:11:46+00:00",
+  "path": "articles/google/2020/a08a9f55319f38efbd9b",
+  "classification_input_hash": "4ce836b9dea0ed16f02478da66802fa178ef3e73990570449efe1c715775250d"
+}

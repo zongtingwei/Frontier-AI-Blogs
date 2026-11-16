@@ -1,0 +1,47 @@
+{
+  "id": "16e63fb25eceb430ed5f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/data-loss-prevention-policies-for-Google-Calendar-now-available-in-GA.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Data loss prevention policies for Google Calendar now available in GA",
+  "published_at": "2026-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4871746137475298702",
+  "aliases": [],
+  "feed_published_at": "2026-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/data-loss-prevention-policies-for-Google-Calendar-now-available-in-GA.html",
+  "language": "en",
+  "page_published_at": "2026-06-03",
+  "content_hash": "e06588515063a356d61fb88f381e3fdaa4436569fe3816c2814541e7901f4628",
+  "word_count": 402,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/data-loss-prevention-policies-for-Google-Calendar-now-available-in-GA.html",
+  "last_checked_at": "2026-11-16T11:05:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "DLP rules scan free-text fields in the event, including the event’s title, description, and location fields."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:00+00:00",
+  "content_updated_at": "2026-11-16T11:05:00+00:00",
+  "path": "articles/google/2026/16e63fb25eceb430ed5f",
+  "classification_input_hash": "152dcf9855a983df06f23d37f55c77aa589b6796c32f16a6f0c5990f890491ab"
+}

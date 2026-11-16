@@ -1,0 +1,47 @@
+{
+  "id": "fc5d37c5af53a1c5f3c2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/07/release-notes-07-14-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - July 14, 2023",
+  "published_at": "2023-07-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8360523809477016409",
+  "aliases": [],
+  "feed_published_at": "2023-07-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/07/release-notes-07-14-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-07-14",
+  "content_hash": "005ec99c5925b2231785a9e7152da5494678eda69802f8b0527f06d676f68f1d",
+  "word_count": 759,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/07/release-notes-07-14-2023.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This means Connected Sheets users will be able to analyze data from queries that scan even larger data sets in Sheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/fc5d37c5af53a1c5f3c2",
+  "classification_input_hash": "3f218c603916ac76a8c7eb7f5c8a7dc8091193e693fedcc0fadf5e2a9b68781d"
+}

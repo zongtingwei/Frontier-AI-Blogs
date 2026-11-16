@@ -1,0 +1,44 @@
+{
+  "id": "229358eafd460f7af2a7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/release-notes-podcast-project-genie",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:32+00:00",
+  "title": "Hear more about interactive world models in our latest podcast.",
+  "published_at": "2026-01-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/release-notes-podcast-project-genie",
+  "description": "The latest episode of the Google AI: Release Notes podcast focuses on Genie 3, a real-time, interactive world model. Host Logan Kilpatrick chats with Diego Rivas, Shlomi…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f83c7c0657ac05428617840db311508466b3254247d0ab734cd1f86e0104cb90",
+  "word_count": 109,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/release-notes-podcast-project-genie",
+  "last_checked_at": "2026-11-16T11:06:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Genie 3, a real-time, interactive world model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:36+00:00",
+  "content_updated_at": "2026-11-16T11:06:36+00:00",
+  "path": "articles/google/2026/229358eafd460f7af2a7",
+  "classification_input_hash": "3469510c249cfa1e00b2794de16ba707f628ae478f5982e0ad2950e55c2be3d7"
+}

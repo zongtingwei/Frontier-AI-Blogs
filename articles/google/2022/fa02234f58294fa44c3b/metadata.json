@@ -1,0 +1,47 @@
+{
+  "id": "fa02234f58294fa44c3b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/using-ai-to-study-12-years-of-representation-in-tv",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:30+00:00",
+  "title": "Using AI to study 12 years of representation in TV",
+  "published_at": "2022-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/using-ai-to-study-12-years-of-representation-in-tv",
+  "description": "A new report from the Geena Davis Institute, Google Research and USC uses AI to analyze representation in media.",
+  "author": {
+    "@type": "Person",
+    "name": "Komal Singh"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6a9a36c1c4f8ca17c40cb361a967b898c16cbc4970035d3ed5bdeff84092c294",
+  "word_count": 1171,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/using-ai-to-study-12-years-of-representation-in-tv",
+  "last_checked_at": "2026-11-16T11:05:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To reveal the insights in this study, 440 hours of footage were processed in less than 24 hours."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:37+00:00",
+  "content_updated_at": "2026-11-16T11:05:37+00:00",
+  "path": "articles/google/2022/fa02234f58294fa44c3b",
+  "classification_input_hash": "cc1de6a1245667c8ec70bf56a59501be879dfad2213fdab067bee37b6da8bf02"
+}

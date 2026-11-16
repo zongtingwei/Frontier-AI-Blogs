@@ -1,0 +1,43 @@
+{
+  "id": "c05a4c1fac5396e1763a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/family-link-holiday-setup-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:18+00:00",
+  "title": "5 tips for peace of mind with your family’s new device this holiday",
+  "published_at": "2025-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/family-link-holiday-setup-tips",
+  "description": "Set up your child's new phone or tablet for a safer holiday with these quick tips for Google Family Link.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5b9d1406f0c322bee138768f9ec3a652a6c4dbb77b096f0a1250152efa158efa",
+  "word_count": 573,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/family-link-holiday-setup-tips",
+  "last_checked_at": "2026-11-16T11:09:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:25+00:00",
+  "content_updated_at": "2026-11-16T11:09:25+00:00",
+  "path": "articles/google/2025/c05a4c1fac5396e1763a",
+  "classification_input_hash": "9f7de6d3eb170a5071cd7af82d9e9a604daac99623c46794f9996e2684d886ff"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "773df7b3558b6e81f2db",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/create-presentations-with-nano-banana-pro-in-mixboard-and-more",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:14+00:00",
+  "title": "Create presentations with Nano Banana Pro in Mixboard and more",
+  "published_at": "2025-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/create-presentations-with-nano-banana-pro-in-mixboard-and-more",
+  "description": "Learn more about recent updates to Google Labs’ Mixboard, like presentations, doodling and Nano Banana Pro.",
+  "author": {
+    "@type": "Person",
+    "name": "Jaclyn Konzelmann"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c2e469fb8692d2cd646227948172c80778ff4fb09b97e09c145ed212f1b75995",
+  "word_count": 391,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/create-presentations-with-nano-banana-pro-in-mixboard-and-more",
+  "last_checked_at": "2026-11-16T11:19:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With Nano Banana Pro, you can elevate your presentation’s content to stunning, higher-fidelity visuals and text to easily communicate your ideas.",
+    "productivity": "Mixboard can now transform the content from your main board into a compelling presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:25+00:00",
+  "content_updated_at": "2026-11-16T11:19:25+00:00",
+  "path": "articles/google/2025/773df7b3558b6e81f2db",
+  "classification_input_hash": "6e0775c3b76fdbe8b14fdcfd11c2b1e1700c6290dd71e5a85e79da6cdce21558"
+}

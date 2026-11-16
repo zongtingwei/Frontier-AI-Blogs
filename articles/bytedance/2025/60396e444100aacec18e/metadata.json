@@ -8,6 +8,8 @@
   "title": "Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views",
   "published_at": "2025-11-27",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=20&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/visual"
   ],
   "feed_published_at": "2025-11-27",
@@ -40,5 +42,10 @@
   "first_archived_at": "2026-11-16T08:39:14+00:00",
   "content_updated_at": "2026-11-16T08:39:14+00:00",
   "path": "articles/bytedance/2025/60396e444100aacec18e",
-  "classification_input_hash": "eaa6855bdeca82e2a3fbee15429de357ad5b964ffe0cb6d5155a044fe88da0b1"
+  "classification_input_hash": "eaa6855bdeca82e2a3fbee15429de357ad5b964ffe0cb6d5155a044fe88da0b1",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/depth-anything-3-单一-transformer-架构实现任意视角空间重建"
+  ],
+  "source_identity": "seed:1764215765565",
+  "source_language": "en"
 }

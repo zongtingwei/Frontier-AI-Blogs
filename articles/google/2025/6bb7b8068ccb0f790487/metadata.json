@@ -1,0 +1,49 @@
+{
+  "id": "6bb7b8068ccb0f790487",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/generative-ai-io-keynote-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:05+00:00",
+  "title": "How we used generative media at I/O 2025",
+  "published_at": "2025-06-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/generative-ai-io-keynote-2025",
+  "description": "From the keynote countdown to speaker title cards and beyond, generative AI took the stage at I/O 2025.",
+  "author": {
+    "@type": "Person",
+    "name": "Marvin Chow"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "226a02d46e25d197ea879cf85da596f52d10e7e32f2c556c24c46d95ea84ed72",
+  "word_count": 1598,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/generative-ai-io-keynote-2025",
+  "last_checked_at": "2026-11-16T11:05:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Once the team had these written instructions, they switched to using our workhorse model, Gemini 2.0 Flash with image generation, to generate a range of proposed image outputs, based on the previously-generated list.",
+    "productivity": "We used the image to video feature in AI Studio and Vertex AI Studio — powered by Veo 2 — to create this and other speaker title card videos."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:12+00:00",
+  "content_updated_at": "2026-11-16T11:05:12+00:00",
+  "path": "articles/google/2025/6bb7b8068ccb0f790487",
+  "classification_input_hash": "814de28cd5a7579e5bd0796777d780da3e8b86c5de31aa00635c3e017af22049"
+}

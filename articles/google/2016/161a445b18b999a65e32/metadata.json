@@ -1,0 +1,51 @@
+{
+  "id": "161a445b18b999a65e32",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Interaction Networks for Learning about Objects, Relations and Physics",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1612.00222",
+  "canonical_url": "https://arxiv.org/pdf/1612.00222",
+  "final_url": "https://arxiv.org/pdf/1612.00222",
+  "aliases": [
+    "https://arxiv.org/pdf/1612.00222"
+  ],
+  "published_at": "2016-12-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/161a445b18b999a65e32",
+  "content_hash": "d002cfd78e20ce909411d2cfee4504bf795364b98d2cdfdc7e70386c476c6e45",
+  "file_hash": "e284689154610a66e6bee2ebe7b641210ef4858483c7d67aa93e168834d3a807",
+  "file_path": "files/e284689154610a66e6bee2ebe7b641210ef4858483c7d67aa93e168834d3a807.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e284689154610a66e6bee2ebe7b641210ef4858483c7d67aa93e168834d3a807",
+      "content_hash": "d002cfd78e20ce909411d2cfee4504bf795364b98d2cdfdc7e70386c476c6e45",
+      "path": "files/e284689154610a66e6bee2ebe7b641210ef4858483c7d67aa93e168834d3a807.pdf",
+      "archived_at": "2026-11-16T15:24:27+00:00"
+    }
+  ],
+  "word_count": 7198,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:27+00:00",
+  "last_checked_at": "2026-11-16T15:24:27+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-1"
+  ],
+  "content_updated_at": "2026-11-16T15:24:27+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:27+00:00"
+}

@@ -8,6 +8,8 @@
   "title": "Seed 2.0 Official Launch",
   "published_at": "2026-02-14",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=12&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=20&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/foundation"
   ],
   "feed_published_at": "2026-02-14",
@@ -40,5 +42,10 @@
   "first_archived_at": "2026-11-16T07:24:44+00:00",
   "content_updated_at": "2026-11-16T07:24:44+00:00",
   "path": "articles/bytedance/2026/90620ce33a88f5190c8a",
-  "classification_input_hash": "0d2c0122a3cb2f191521accfa6d1a5f4ed45c22d06c823f92e97ddb46a2ef5a4"
+  "classification_input_hash": "0d2c0122a3cb2f191521accfa6d1a5f4ed45c22d06c823f92e97ddb46a2ef5a4",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed2-0-正式发布"
+  ],
+  "source_identity": "seed:1771041810188",
+  "source_language": "en"
 }

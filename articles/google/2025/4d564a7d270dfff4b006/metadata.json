@@ -1,0 +1,47 @@
+{
+  "id": "4d564a7d270dfff4b006",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-updates-february-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:40+00:00",
+  "title": "Gemini 2.0 is now available to everyone",
+  "published_at": "2025-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-updates-february-2025",
+  "description": "We’re announcing new updates to Gemini 2.0 Flash, plus introducing Gemini 2.0 Flash-Lite and Gemini 2.0 Pro Experimental.",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f646bf6900cba8d59e31b185d8957b2babbcd3b5897ca33109ccab05ed2c3ba5",
+  "word_count": 1184,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-updates-february-2025",
+  "last_checked_at": "2026-11-16T11:19:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "All of these models will feature multimodal input with text output on release"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:48+00:00",
+  "content_updated_at": "2026-11-16T11:19:48+00:00",
+  "path": "articles/google/2025/4d564a7d270dfff4b006",
+  "classification_input_hash": "62535deb002b0a3b8d4c169680806f31b842ff4aa843d8f3fc3dc6757c7d6128"
+}

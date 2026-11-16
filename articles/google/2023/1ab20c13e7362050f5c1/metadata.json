@@ -1,0 +1,82 @@
+{
+  "id": "1ab20c13e7362050f5c1",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/codoc-developing-reliable-ai-tools-for-healthcare",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:39+00:00",
+  "title": "Developing reliable AI tools for healthcare",
+  "published_at": "2023-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/codoc-developing-reliable-ai-tools-for-healthcare",
+  "description": "We’ve published our joint paper with Google Research in Nature Medicine, which proposes CoDoC (Complementarity-driven Deferral-to-Clinical Workflow), an AI system that learns when to rely on predicti…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Krishnamurthy (Dj) Dvijotham"
+    },
+    {
+      "@type": "Person",
+      "name": "Taylan Cemgil"
+    },
+    {
+      "@type": "Organization",
+      "name": "CoDoC team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "http://github.com/deepmind/codoc",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/codoc"
+  ],
+  "resource_links": [
+    {
+      "url": "http://github.com/deepmind/codoc",
+      "label": "CoDoC’s code on GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind/codoc",
+      "label": "Download CoDoC's code on GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "624e7edb49c13a5c701b781cd64ea0208d8d2582aa7a12473e2d480e7b386f48",
+  "word_count": 1024,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/codoc-developing-reliable-ai-tools-for-healthcare",
+  "last_checked_at": "2026-11-16T11:03:46+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "CoDoC was able to reduce the number of cases that needed to be read by a clinician by two thirds.",
+    "life-sciences": "We also showed how CoDoC could hypothetically improve the triage of chest X-rays for onward testing for tuberculosis."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:46+00:00",
+  "content_updated_at": "2026-11-16T11:03:46+00:00",
+  "path": "articles/google/2023/1ab20c13e7362050f5c1",
+  "classification_input_hash": "53776e0b96c396d3222cabaaa929c5564df98dd26c5d1ae15222b775cc4032df"
+}

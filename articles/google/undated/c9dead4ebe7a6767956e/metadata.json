@@ -1,0 +1,52 @@
+{
+  "id": "c9dead4ebe7a6767956e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini Robotics On-Device 2 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/gemini-robotics-on-device-2",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-On-Device-2-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-On-Device-2-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/gemini-robotics-on-device-2",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Robotics-On-Device-2-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 30 July 2026",
+  "date_source": null,
+  "path": "articles/google/undated/c9dead4ebe7a6767956e",
+  "content_hash": "e545012ae3494b8410b969a7b93d4b9aaacef64614e0964b57d47f923a9000eb",
+  "file_hash": "d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568",
+  "file_path": "files/d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568",
+      "content_hash": "e545012ae3494b8410b969a7b93d4b9aaacef64614e0964b57d47f923a9000eb",
+      "path": "files/d7fe703c0fba456137c7e9cd7c22c997c78e67a24be6a44ed1078b25a492a568.pdf",
+      "archived_at": "2026-11-16T15:20:48+00:00"
+    }
+  ],
+  "word_count": 686,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:48+00:00",
+  "last_checked_at": "2026-11-16T15:20:48+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:48+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:48+00:00"
+}

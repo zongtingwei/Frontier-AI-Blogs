@@ -1,0 +1,56 @@
+{
+  "id": "4216bc1e253b4c415920",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/using-new-technology-and-old-books-to-combat-disease",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-12-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:43+00:00",
+  "title": "Using new technology and old books to combat disease",
+  "published_at": "2022-12-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-12-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/using-new-technology-and-old-books-to-combat-disease",
+  "description": "A team at Google Brain is using decades-old datasets mined by Google Books to combat insect-borne diseases.",
+  "author": {
+    "@type": "Person",
+    "name": "Nikki Savickas"
+  },
+  "resources": [
+    "https://www.biorxiv.org/content/10.1101/2022.09.01.504601v2"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2022.09.01.504601v2",
+      "label": "team was able to train a neural network"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6c2e22b9438a1c9e24545b912711b0e8dd4d66c93cd661a47b6d7f72d8d6ebfb",
+  "word_count": 850,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/using-new-technology-and-old-books-to-combat-disease",
+  "last_checked_at": "2026-11-16T11:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "A comprehensive search turned up over 100 datasets of varying sizes — datasets that had been long forgotten by the USDA, and everyone else.",
+    "life-sciences": "Of those, TropIQ’s test revealed 10 molecules that showed a higher level of repellency than DEET."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:50+00:00",
+  "content_updated_at": "2026-11-16T11:10:50+00:00",
+  "path": "articles/google/2022/4216bc1e253b4c415920",
+  "classification_input_hash": "ae4a50d7c756413868766b0aea450a3c668b77e56e6cb51d26c3e15022743f5d"
+}

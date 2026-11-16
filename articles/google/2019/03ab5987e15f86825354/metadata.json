@@ -1,0 +1,47 @@
+{
+  "id": "03ab5987e15f86825354",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/08/jamboard-updates-edit-open-jams-easily.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Edit and open jams on Jamboard more easily ",
+  "published_at": "2019-08-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2102289239080266038",
+  "aliases": [],
+  "feed_published_at": "2019-08-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:09+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/08/jamboard-updates-edit-open-jams-easily.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-08-08",
+  "content_hash": "a960d9c3ce7e05cfc383cad489d3bcaa9d6462a069c544939da68ce55fffe745",
+  "word_count": 686,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/08/jamboard-updates-edit-open-jams-easily.html",
+  "last_checked_at": "2026-11-16T11:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These updates will make it easier for all users to visualize their ideas and collaborate through jams."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:09+00:00",
+  "content_updated_at": "2026-11-16T11:12:09+00:00",
+  "path": "articles/google/2019/03ab5987e15f86825354",
+  "classification_input_hash": "c5759c82a59d13ea19f666b5522c3c23de2247dc8861b6f3892ecc5a4dc10159"
+}

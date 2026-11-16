@@ -8,7 +8,8 @@
   "title": "Qwen3-ASR & Qwen3-ForcedAligner is Now Open Sourced: Robust, Streaming and Multilingual!",
   "published_at": "2026-01-29",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-01-29",
   "date_source": "official_feed",
@@ -42,5 +43,8 @@
   "first_archived_at": "2026-11-16T08:39:08+00:00",
   "content_updated_at": "2026-11-16T08:39:08+00:00",
   "path": "articles/qwen/2026/b8c552fd350a2b9141ee",
-  "classification_input_hash": "080b0737325437caadbc5051f472dec7e38023ee127e21e7c9d71306d93f9e28"
+  "classification_input_hash": "080b0737325437caadbc5051f472dec7e38023ee127e21e7c9d71306d93f9e28",
+  "aliases": [],
+  "source_identity": "qwen:qwen3asr",
+  "source_language": "en-US"
 }

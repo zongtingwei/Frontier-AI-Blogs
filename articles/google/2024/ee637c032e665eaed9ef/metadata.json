@@ -1,0 +1,61 @@
+{
+  "id": "ee637c032e665eaed9ef",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-ai-healthcare-accessibility",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-10-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:02+00:00",
+  "title": "How we’re using AI to make emergency healthcare more accessible",
+  "published_at": "2024-10-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-10-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-healthcare-accessibility",
+  "description": "Google explores how its technology can help solve global challenges like access to emergency health services.",
+  "author": {
+    "@type": "Person",
+    "name": "Shravya Shetty"
+  },
+  "resources": [
+    "https://cdn.who.int/media/docs/default-source/bulletin/online-first/blt.24.292287.pdf?sfvrsn=89273aad_3",
+    "https://doi.org/10.2105/AJPH.2022.307198"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.who.int/media/docs/default-source/bulletin/online-first/blt.24.292287.pdf?sfvrsn=89273aad_3",
+      "label": "conversation"
+    },
+    {
+      "url": "https://doi.org/10.2105/AJPH.2022.307198",
+      "label": "vaccination sites"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "49a8804d5b14357952d4fd55e8f353e5a2a2b2bf2846eb71eed58c51771ba55c",
+  "word_count": 609,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-healthcare-accessibility",
+  "last_checked_at": "2026-11-16T11:10:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Together we used insights derived from Google Maps to create a tool that identifies hotspot areas where it takes women a long time to reach care.",
+    "life-sciences": "Evidence shows that long travel times from home to health facilities significantly impact outcomes of pregnancy and childbirth for mothers and newborns."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:09+00:00",
+  "content_updated_at": "2026-11-16T11:10:09+00:00",
+  "path": "articles/google/2024/ee637c032e665eaed9ef",
+  "classification_input_hash": "b7678fd617af40829d42a464ec5956be463f0bdadae52d4384763602cb080633"
+}

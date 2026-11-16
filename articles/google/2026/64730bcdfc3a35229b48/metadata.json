@@ -1,0 +1,58 @@
+{
+  "id": "64730bcdfc3a35229b48",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:42+00:00",
+  "title": "New insights from Google’s AI & Economy ATLAS",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026",
+  "description": "We’ve translated ATLAS’s millions of global data points into an interactive, open-access experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Zanna Iscenko"
+  },
+  "resources": [
+    "https://ai.google/static/documents/AI-in-Science.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/AI-in-Science.pdf",
+      "label": "research"
+    },
+    {
+      "url": "https://ai.google/static/documents/AI-in-Science.pdf",
+      "label": "new study"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "37e9102a1e3d5786ead6bbaff5554ab10f4fb944160052ca5d4d056ee16aab37",
+  "word_count": 714,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026",
+  "last_checked_at": "2026-11-16T11:02:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Scientists are reporting significant time gains based on AI, with savings of just below seven hours a week, freeing up more time for research."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:50+00:00",
+  "content_updated_at": "2026-11-16T11:02:50+00:00",
+  "path": "articles/google/2026/64730bcdfc3a35229b48",
+  "classification_input_hash": "daf2d3b4fa7db6fab80c544fe6826d1fcf7daa83ed1ea85e31ee11de791def1c"
+}

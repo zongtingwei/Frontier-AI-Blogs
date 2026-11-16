@@ -1,0 +1,47 @@
+{
+  "id": "acd2b91aab0e54789de0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/05/updated-version-of-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Updated version of Google Apps Migration for Microsoft Outlook®",
+  "published_at": "2011-05-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-973790088128262232",
+  "aliases": [],
+  "feed_published_at": "2011-05-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/05/updated-version-of-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-05-02",
+  "content_hash": "2e8a1aad8c627639490e661e9d87cffcf697a6f07cf12864eaecb42f95a8ac88",
+  "word_count": 93,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/05/updated-version-of-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A new command line flag to disable calendar fanouts which is useful when performing test migrations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/acd2b91aab0e54789de0",
+  "classification_input_hash": "9b68f8f6d16f698fba5bd71e67e1e951c323fcabecf77ca968bdb3dd993c3361"
+}

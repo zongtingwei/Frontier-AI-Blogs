@@ -1,0 +1,51 @@
+{
+  "id": "6ab19b1d4756eeb77196",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "FlowAR: Scale-wise Autoregressive Image Generation Meets Flow Matching",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2412.15205",
+  "canonical_url": "https://arxiv.org/pdf/2412.15205",
+  "final_url": "https://arxiv.org/pdf/2412.15205",
+  "aliases": [
+    "https://arxiv.org/pdf/2412.15205"
+  ],
+  "published_at": "2024-12-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2024/6ab19b1d4756eeb77196",
+  "content_hash": "44ec591fa8bdd09c3d23c913236b013ecc16a08c2269b085b8052f0e5c9c91a9",
+  "file_hash": "f2156d3e1ad69e5e1fa89fcf6d4d4f00ed7368874554bfab4018f8bd2bb77675",
+  "file_path": "files/f2156d3e1ad69e5e1fa89fcf6d4d4f00ed7368874554bfab4018f8bd2bb77675.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f2156d3e1ad69e5e1fa89fcf6d4d4f00ed7368874554bfab4018f8bd2bb77675",
+      "content_hash": "44ec591fa8bdd09c3d23c913236b013ecc16a08c2269b085b8052f0e5c9c91a9",
+      "path": "files/f2156d3e1ad69e5e1fa89fcf6d4d4f00ed7368874554bfab4018f8bd2bb77675.pdf",
+      "archived_at": "2026-11-16T15:37:29+00:00"
+    }
+  ],
+  "word_count": 7166,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:37:29+00:00",
+  "last_checked_at": "2026-11-16T15:37:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted"
+  ],
+  "content_updated_at": "2026-11-16T15:37:29+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:37:29+00:00"
+}

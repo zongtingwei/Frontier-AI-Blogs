@@ -1,0 +1,47 @@
+{
+  "id": "b65fcf26515fd24e4d25",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/prepare-for-neet-ug-with-practice-tests-in-Gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Prepare for the NEET UG with practice tests in Gemini",
+  "published_at": "2026-04-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8669079137324547646",
+  "aliases": [],
+  "feed_published_at": "2026-04-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/prepare-for-neet-ug-with-practice-tests-in-Gemini.html",
+  "language": "en",
+  "page_published_at": "2026-04-13",
+  "content_hash": "11c6bb10baa64d660900924653633b96944539ef583b3a905d08e060bc26f182",
+  "word_count": 314,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/prepare-for-neet-ug-with-practice-tests-in-Gemini.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To try it out, just tell Gemini “I want to take a NEET mock exam.”"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/b65fcf26515fd24e4d25",
+  "classification_input_hash": "ba27748ca5b57f987dc9f1d3b2f66c4731158cce91329f88af5f3273e20e6f64"
+}

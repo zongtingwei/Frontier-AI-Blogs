@@ -1,0 +1,47 @@
+{
+  "id": "6d49921414c50bc9914a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/forms-stop-collecting-responses.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Set Google Forms to automatically stop accepting responses based on date and time or response count",
+  "published_at": "2026-01-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4294764106355630214",
+  "aliases": [],
+  "feed_published_at": "2026-01-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/forms-stop-collecting-responses.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-12",
+  "content_hash": "822a7901dc31eba21a75c02cf7700019ad47c7c85313258fe04ee89f5e359af4",
+  "word_count": 274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/forms-stop-collecting-responses.html",
+  "last_checked_at": "2026-11-16T11:06:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "form owners and editors will be able to set a specific date and time to close the form, or set a certain number of responses that will trigger the form to close automatically."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:39+00:00",
+  "content_updated_at": "2026-11-16T11:06:39+00:00",
+  "path": "articles/google/2026/6d49921414c50bc9914a",
+  "classification_input_hash": "423a0e936bea0be8aa44c6efad8a9f62fae9a7022fffeadd04f69aa93ef7716c"
+}

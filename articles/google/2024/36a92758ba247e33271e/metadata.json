@@ -1,0 +1,84 @@
+{
+  "id": "36a92758ba247e33271e",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/introducing-the-frontier-safety-framework",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:26+00:00",
+  "title": "Introducing the Frontier Safety Framework",
+  "published_at": "2024-05-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/introducing-the-frontier-safety-framework",
+  "description": "Our approach to analyzing and mitigating future risks posed by advanced AI models",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Anca Dragan",
+      "jobTitle": "VP of AI Safety & Behavior at Google DeepMind",
+      "image": "https://lh3.googleusercontent.com/J0Ugzujxqy4s1CKf8DSVLxP6PqpVvky7roNxGKx45dgDpFhuQ3aUFISccsCabtrnsYuqEC3LREVS323qbnj6riwOBLL4CEuMdeZm3urNIRtOA7rFENc=s0"
+    },
+    {
+      "@type": "Person",
+      "name": "Helen King"
+    },
+    {
+      "@type": "Person",
+      "name": "Allan Dafoe"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2403.13793",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+      "label": "Frontier Safety Framework"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.13793",
+      "label": "evaluating"
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.13793",
+      "label": "recent paper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+      "label": "Read the technical report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d1413875f32b5e9ece446df1d0ce8052e986aeaa46e59c61d444de8db49c6fce",
+  "word_count": 1002,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/introducing-the-frontier-safety-framework",
+  "last_checked_at": "2026-11-16T11:04:34+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The team developed an evaluation suite to assess risks from critical capabilities, particularly emphasising autonomous LLM agents, and road-tested it on our state of the art models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:34+00:00",
+  "content_updated_at": "2026-11-16T11:04:34+00:00",
+  "path": "articles/google/2024/36a92758ba247e33271e",
+  "classification_input_hash": "d126194985ac778816aaada1ba54344c3f48956c73d153f9af8b6122d14e5767"
+}

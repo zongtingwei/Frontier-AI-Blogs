@@ -1,0 +1,47 @@
+{
+  "id": "099eb04545ee621bcd08",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/04/photos-picker-in-gmail-compose.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Photos picker in Gmail Compose",
+  "published_at": "2014-04-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-130062756265564199",
+  "aliases": [],
+  "feed_published_at": "2014-04-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/04/photos-picker-in-gmail-compose.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-04-29",
+  "content_hash": "93afd3f80d3a358243071aec52af126b8ed5a65e5bddaa8fc4b256d1133d9bb1",
+  "word_count": 88,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/04/photos-picker-in-gmail-compose.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "select a photo or album from Google Photos, upload a new image, or add an image by URL"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/099eb04545ee621bcd08",
+  "classification_input_hash": "2f014d8919dbd1446a7af835e3e4d5d1ab4d3fa907a940a91647ddec87edccf4"
+}

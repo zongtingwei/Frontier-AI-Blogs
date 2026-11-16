@@ -1,0 +1,47 @@
+{
+  "id": "8b5611e982177b9240ef",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/08/convert-files-in-documents-list-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Convert files in the documents list to a Google Docs format",
+  "published_at": "2010-08-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6847263140882775381",
+  "aliases": [],
+  "feed_published_at": "2010-08-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/08/convert-files-in-documents-list-to.html",
+  "language": "en",
+  "page_published_at": "2010-08-11",
+  "content_hash": "f5980ec4547175f23ce48d1c192851196f2139d9ee2b028fc1c1873516d163e4",
+  "word_count": 180,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/08/convert-files-in-documents-list-to.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This includes converting image and PDF files to text using our recently added Optical Character Recognition (OCR) technology."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/8b5611e982177b9240ef",
+  "classification_input_hash": "5aae9e0d0717c16d613a7815de93189b377deddd5ee11ae995a178b4a5a1385a"
+}

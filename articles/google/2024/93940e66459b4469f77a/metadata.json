@@ -1,0 +1,49 @@
+{
+  "id": "93940e66459b4469f77a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/fitbit-webapi-access",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-07-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "title": "Health partners can now more easily access Fitbit heart data",
+  "published_at": "2024-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-07-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/fitbit-webapi-access",
+  "description": "Fitbit's Irregular Rhythm Notification feature is now available via Web API to healthcare providers with user permission.",
+  "author": {
+    "@type": "Person",
+    "name": "Kapil Parakh"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "66eb2b59d774c1510eb324307bcaa3ef5b00dafe2ca7c6d844dbc1c5b58f0b45",
+  "word_count": 474,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/fitbit-webapi-access",
+  "last_checked_at": "2026-11-16T11:10:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "these first-of-their-kind Afib endpoints don't require healthcare partners to build their own app for data exchange.",
+    "life-sciences": "When a patient receives an Irregular Rhythm Notification, the hospital can set up appropriate testing such as event monitors and echocardiograms to make a formal diagnosis and look for underlying issues."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:19+00:00",
+  "content_updated_at": "2026-11-16T11:10:19+00:00",
+  "path": "articles/google/2024/93940e66459b4469f77a",
+  "classification_input_hash": "c343dcfa5adfe716ed9ac2c295054ee392565719d3396946f16e14e7fe758d45"
+}

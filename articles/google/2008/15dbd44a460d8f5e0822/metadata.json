@@ -1,0 +1,47 @@
+{
+  "id": "15dbd44a460d8f5e0822",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/03/gmail-codebase-update-and-new-features.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Gmail code base update and new features available",
+  "published_at": "2008-03-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8980114178142431032",
+  "aliases": [],
+  "feed_published_at": "2008-03-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/03/gmail-codebase-update-and-new-features.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-03-21",
+  "content_hash": "95f220091b02a7a4dba8bf5073dbf6530a27d307abdd9eb6c20f1f75e9507d1d",
+  "word_count": 95,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/03/gmail-codebase-update-and-new-features.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This change brings a faster interface and several new features including group chat from the browser, a streamlined contact manager, colored message labels, improved keyboard shortcuts and bookmarkable messages and searches."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/15dbd44a460d8f5e0822",
+  "classification_input_hash": "b145da7016fb8c1ba90eb7053e1bc5f7ef3b357f4256cc89ba1894b4ae46e519"
+}

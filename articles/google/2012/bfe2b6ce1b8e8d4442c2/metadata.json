@@ -1,0 +1,55 @@
+{
+  "id": "bfe2b6ce1b8e8d4442c2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/using-large-scale-brain-simulations-for",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:20+00:00",
+  "title": "Using large-scale brain simulations for machine learning and A.I.",
+  "published_at": "2012-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/using-large-scale-brain-simulations-for",
+  "description": "Our research team has been working on some new approaches to large-scale machine learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Jeff Dean"
+  },
+  "resources": [
+    "http://research.google.com/archive/unsupervised_icml2012.pdf",
+    "http://www.cs.stanford.edu/~ang/papers/icml07-selftaughtlearning.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://www.cs.stanford.edu/~ang/papers/icml07-selftaughtlearning.pdf",
+      "label": "self-taught learning"
+    },
+    {
+      "url": "http://research.google.com/archive/unsupervised_icml2012.pdf",
+      "label": "the full paper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7344ff463b749de99c8b926b1dc4d7ed0fe45fa2e7e5cfa9e75237e90d0f768d",
+  "word_count": 639,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/using-large-scale-brain-simulations-for",
+  "last_checked_at": "2026-11-16T11:07:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:27+00:00",
+  "content_updated_at": "2026-11-16T11:07:27+00:00",
+  "path": "articles/google/2012/bfe2b6ce1b8e8d4442c2",
+  "classification_input_hash": "b70b9de2d10b86bfd6f2b5a62a0fb7e8154da04ed8ff3597b13206c4e68ce068"
+}

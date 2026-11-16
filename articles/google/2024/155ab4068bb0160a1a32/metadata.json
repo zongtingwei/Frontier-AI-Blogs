@@ -1,0 +1,47 @@
+{
+  "id": "155ab4068bb0160a1a32",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/preview-files-in-google-drive-with-hovercards.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Preview files in Google Drive with new hovercard feature",
+  "published_at": "2024-05-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3599140974930734531",
+  "aliases": [],
+  "feed_published_at": "2024-05-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/preview-files-in-google-drive-with-hovercards.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-16",
+  "content_hash": "7daf6b0a636e341428cb2480d31198c4f2842e4af13c32818408f4381ce2ef4d",
+  "word_count": 305,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/preview-files-in-google-drive-with-hovercards.html",
+  "last_checked_at": "2026-11-16T11:10:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new experience may help save time by enabling you to gain context on your files without having to open the information sidebar"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:14+00:00",
+  "content_updated_at": "2026-11-16T11:10:14+00:00",
+  "path": "articles/google/2024/155ab4068bb0160a1a32",
+  "classification_input_hash": "9c4d4fb3ec72dd25f78fc022ba86f6f991e0b7ec62b2b3d73dd99e7dde96153c"
+}

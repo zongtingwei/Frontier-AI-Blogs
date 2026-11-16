@@ -1,0 +1,52 @@
+{
+  "id": "db0b78b4e9d8f01ee191",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "PaLI-3 Vision Language Models: Smaller, Faster, Stronger",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2310.09199",
+  "canonical_url": "https://arxiv.org/pdf/2310.09199",
+  "final_url": "https://arxiv.org/pdf/2310.09199",
+  "aliases": [
+    "https://arxiv.org/pdf/2310.09199"
+  ],
+  "published_at": "2023-10-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/db0b78b4e9d8f01ee191",
+  "content_hash": "f657bcb755924e0cffdfec0c91a5831309222fad7821c38d58d608366e34770f",
+  "file_hash": "d4767d1ee3f2a08edd41b668b0e38317e5d8387a14027638763aa0f3ce344c46",
+  "file_path": "files/d4767d1ee3f2a08edd41b668b0e38317e5d8387a14027638763aa0f3ce344c46.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d4767d1ee3f2a08edd41b668b0e38317e5d8387a14027638763aa0f3ce344c46",
+      "content_hash": "f657bcb755924e0cffdfec0c91a5831309222fad7821c38d58d608366e34770f",
+      "path": "files/d4767d1ee3f2a08edd41b668b0e38317e5d8387a14027638763aa0f3ce344c46.pdf",
+      "archived_at": "2026-11-16T15:32:57+00:00"
+    }
+  ],
+  "word_count": 8423,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:57+00:00",
+  "last_checked_at": "2026-11-16T15:32:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/google-gemini-update-flash-ai-assistant-io-2024",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:32:57+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:57+00:00"
+}

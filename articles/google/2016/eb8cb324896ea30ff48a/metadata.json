@@ -1,0 +1,47 @@
+{
+  "id": "eb8cb324896ea30ff48a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/06/google-apps-directory-sync-v430-sync.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Google Apps Directory Sync (v4.3.0): Sync additional LDAP attributes into Custom User Fields",
+  "published_at": "2016-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6051685502428266210",
+  "aliases": [],
+  "feed_published_at": "2016-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/06/google-apps-directory-sync-v430-sync.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-06-16",
+  "content_hash": "abda566c28da391c5975ec2dcee037b6c2d1cafb26ddaf50cfa97081a5d6910f",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/06/google-apps-directory-sync-v430-sync.html",
+  "last_checked_at": "2026-11-16T11:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can now use GADS to sync additional LDAP attributes into Custom User Fields"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:03+00:00",
+  "content_updated_at": "2026-11-16T11:13:03+00:00",
+  "path": "articles/google/2016/eb8cb324896ea30ff48a",
+  "classification_input_hash": "73d3551a9e5a89abecd8bdde4efd083dd9fc4f404bfb80a5df65d9ae1a564f96"
+}

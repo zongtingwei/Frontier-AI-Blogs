@@ -1,0 +1,47 @@
+{
+  "id": "52dccb8000fd613d406c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/additional-byod-peripheral-switchers-certified-for-Google-Meet-in-ChromeOS-touch-controller-rooms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Additional BYOD peripheral switchers certified for Google Meet in ChromeOS touch controller rooms",
+  "published_at": "2026-04-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2070275346401387947",
+  "aliases": [],
+  "feed_published_at": "2026-04-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/additional-byod-peripheral-switchers-certified-for-Google-Meet-in-ChromeOS-touch-controller-rooms.html",
+  "language": "en",
+  "page_published_at": "2026-04-13",
+  "content_hash": "ec4c5a0806e4d606c8f58d6a15a60d2d2fb9fd4d080599edea3756b478ca7750",
+  "word_count": 323,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/additional-byod-peripheral-switchers-certified-for-Google-Meet-in-ChromeOS-touch-controller-rooms.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Plug your laptop into a Meet room with a single USB-C cable and easily use the room's display, speaker, microphone, and camera—along with your laptop—for video conferencing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/52dccb8000fd613d406c",
+  "classification_input_hash": "7e5cc58f1270f7cf819d0485039ebf768d50cfbb3ce8dfc7e3621acd2da8f760"
+}

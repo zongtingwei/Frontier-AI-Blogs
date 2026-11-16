@@ -1,0 +1,44 @@
+{
+  "id": "1a9bae34665ed2c91425",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-updates-march-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:27+00:00",
+  "title": "Find out what’s new in the Gemini app in March's Gemini Drop.",
+  "published_at": "2026-03-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-updates-march-2026",
+  "description": "Gemini Drops is our regular monthly update on how to get the most out of the Gemini app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6bdf217cf173e17525945444021e7f4a28d6f873f63366e35d677664160e5a1b",
+  "word_count": 193,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-drop-updates-march-2026",
+  "last_checked_at": "2026-11-16T11:05:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Conversations on 3.1 now flow faster and hold your context twice as long, allowing for more natural, intuitive dialogue without the need to repeat yourself."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:34+00:00",
+  "content_updated_at": "2026-11-16T11:05:34+00:00",
+  "path": "articles/google/2026/1a9bae34665ed2c91425",
+  "classification_input_hash": "8b92b2c5a03ce485b6d2a031f1a3cc55e811a5d35f20b554fd7ee7cd8bbf0fad"
+}

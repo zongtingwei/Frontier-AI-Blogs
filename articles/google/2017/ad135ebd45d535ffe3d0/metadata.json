@@ -1,0 +1,56 @@
+{
+  "id": "ad135ebd45d535ffe3d0",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/a-milestone-for-deepmind-health-and-streams",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:31+00:00",
+  "title": "A milestone for DeepMind Health and Streams",
+  "published_at": "2017-02-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-24",
+  "canonical_url": "https://deepmind.google/blog/a-milestone-for-deepmind-health-and-streams",
+  "description": "In November we announced a groundbreaking five year partnership with the Royal Free London to deploy and expand on Streams, our secure clinical app that aims to improve care by getting the right info…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "fcd0f43e4a315ccd903092ec766e9397745ce7276a36576a891648e0844bda3c",
+  "word_count": 344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/a-milestone-for-deepmind-health-and-streams",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Some of the nurses using Streams at the hospital estimate that the app is saving them up to two hours per day",
+    "life-sciences": "our secure clinical app that aims to improve care by getting the right information to the right clinician at the right time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2017/ad135ebd45d535ffe3d0",
+  "classification_input_hash": "30944c4628e96f9e67c4f75dc209b79fa1ec5006395e991698c271cd7b92c7c4"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "8e97b1cb40edd72c6b6a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evaluating Frontier Models for Dangerous Capabilities",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2403.13793",
+  "canonical_url": "https://arxiv.org/pdf/2403.13793",
+  "final_url": "https://arxiv.org/pdf/2403.13793",
+  "aliases": [
+    "https://arxiv.org/pdf/2403.13793"
+  ],
+  "published_at": "2024-04-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/8e97b1cb40edd72c6b6a",
+  "content_hash": "3670cc9fbf78966372eeb91aa1bcf71b245b6d25b786d98e64a6a066e54ac5ce",
+  "file_hash": "89225ba18d3823a3b766d00833bf77c4540749b4279a2628c1f78e15aadb560e",
+  "file_path": "files/89225ba18d3823a3b766d00833bf77c4540749b4279a2628c1f78e15aadb560e.pdf",
+  "pages": 81,
+  "extraction_quality": {
+    "pages": 81,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "89225ba18d3823a3b766d00833bf77c4540749b4279a2628c1f78e15aadb560e",
+      "content_hash": "3670cc9fbf78966372eeb91aa1bcf71b245b6d25b786d98e64a6a066e54ac5ce",
+      "path": "files/89225ba18d3823a3b766d00833bf77c4540749b4279a2628c1f78e15aadb560e.pdf",
+      "archived_at": "2026-11-16T15:22:57+00:00"
+    }
+  ],
+  "word_count": 32857,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:22:57+00:00",
+  "last_checked_at": "2026-11-16T15:22:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/introducing-the-frontier-safety-framework",
+    "https://deepmind.google/blog/looking-ahead-to-the-ai-seoul-summit"
+  ],
+  "content_updated_at": "2026-11-16T15:22:57+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:22:57+00:00"
+}

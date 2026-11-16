@@ -1,0 +1,47 @@
+{
+  "id": "590868d27e488a3fcbbe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:43+00:00",
+  "title": "6 ways to use NotebookLM to master any subject",
+  "published_at": "2025-09-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features",
+  "description": "This semester, students can use NotebookLM to instantly generate flashcards, quizzes, professional reports and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Marvin Paul"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bdb3d90adcada1aa790a1d98060de55a14177a3095e883916e295547aa3bf9c0",
+  "word_count": 840,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-student-features",
+  "last_checked_at": "2026-11-16T11:18:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "NotebookLM now instantly creates study aids from your documents, including lecture notes, research papers or work reports."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:54+00:00",
+  "content_updated_at": "2026-11-16T11:18:54+00:00",
+  "path": "articles/google/2025/590868d27e488a3fcbbe",
+  "classification_input_hash": "4d5bc406e143ccb5abac5e1e6325e605868af1352fc3a0b561e59396bb3de99c"
+}

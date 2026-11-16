@@ -1,0 +1,47 @@
+{
+  "id": "27d0d7343ae7c382be6d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/democratizing-access-to-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:48+00:00",
+  "title": "Democratizing access to health",
+  "published_at": "2022-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/democratizing-access-to-health",
+  "description": "Dr. Karen DeSalvo reflects on how the pandemic will shape medicine and public health for generations to come.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a375ae48ecec80b4f8b057d5ddc7fc8a2a821d700b3de83fc12bddab0cbeff98",
+  "word_count": 1017,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/democratizing-access-to-health",
+  "last_checked_at": "2026-11-16T11:10:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "We are partnering with Northwestern Medicine to expand access to fetal ultrasound, validating the use of AI to create more automated and accurate evaluations of maternal and fetal health risks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:56+00:00",
+  "content_updated_at": "2026-11-16T11:10:56+00:00",
+  "path": "articles/google/2022/27d0d7343ae7c382be6d",
+  "classification_input_hash": "80e6f31cb2a44aa1900e7673005f3505f656434faf27e775004356699822829e"
+}

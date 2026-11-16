@@ -1,0 +1,47 @@
+{
+  "id": "4c71c9ef75f74dc95ff0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/06/google-drive-event-attachments-7-day.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Google Drive event attachments, 7-day week view and more for the Google Calendar app for iPhone",
+  "published_at": "2015-06-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2940281331899714880",
+  "aliases": [],
+  "feed_published_at": "2015-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/06/google-drive-event-attachments-7-day.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-06-23",
+  "content_hash": "dd2248148c958bd300d18429809d4f99e04d01658dfa0570062c5fb85fb019cd",
+  "word_count": 173,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/06/google-drive-event-attachments-7-day.html",
+  "last_checked_at": "2026-11-16T11:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Add Google Drive files to events (for domains with Drive enabled)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:24+00:00",
+  "content_updated_at": "2026-11-16T11:13:24+00:00",
+  "path": "articles/google/2015/4c71c9ef75f74dc95ff0",
+  "classification_input_hash": "f102dc9396da34bf8ca440143a935695ca14117a31f643972b7fb10ca4964eb9"
+}

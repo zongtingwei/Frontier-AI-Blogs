@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Apply compact form layout for pivot tables in Google Sheets",
   "published_at": "2026-10-28",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:55+00:00",
   "content_updated_at": "2026-11-16T08:38:55+00:00",
   "path": "articles/google/2026/7383a87bb4983d60bf7f",
-  "classification_input_hash": "8c603cca88cd0a71ca6196d57ade90c9464a80cd2fc125396ac39315eba083a8"
+  "classification_input_hash": "8c603cca88cd0a71ca6196d57ade90c9464a80cd2fc125396ac39315eba083a8",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5920048932484556623",
+  "source_language": "en"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "8438fe04266c6b1d2f4f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/03/easy-and-secure-single-sign-on-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Easy and secure single sign-on for popular work apps",
+  "published_at": "2016-03-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8398526282084384879",
+  "aliases": [],
+  "feed_published_at": "2016-03-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/03/easy-and-secure-single-sign-on-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-03-14",
+  "content_hash": "03406e33d961cd59e3a3574532276bb59b77b65cdcce5dc6219d25ecf3ac22f1",
+  "word_count": 251,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/03/easy-and-secure-single-sign-on-for.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "SAML (Security Assertion Markup Language) 2.0 allows individuals to use their Google login credentials to sign in to various enterprise cloud applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/8438fe04266c6b1d2f4f",
+  "classification_input_hash": "4b9d8e17f596e695e521ee3b68fc7183d86f95c955190199b11ebed5c7201944"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "f46607e2ff829e32da19",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/touring-bird-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:06+00:00",
+  "title": "Touring Bird lands with Google to plan your perfect trip",
+  "published_at": "2019-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/touring-bird-google",
+  "description": "Touring Bird, an early stage Area 120 project focused on activities abroad, is now part of Google’s travel team.",
+  "author": {
+    "@type": "Person",
+    "name": "Lax Poojary"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a6bb03758015faec66901e5e619da7ba49f2ce73cc375b698d5e6a3dda388fe6",
+  "word_count": 465,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/touring-bird-google",
+  "last_checked_at": "2026-11-16T11:12:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:13+00:00",
+  "content_updated_at": "2026-11-16T11:12:13+00:00",
+  "path": "articles/google/2019/f46607e2ff829e32da19",
+  "classification_input_hash": "d75ce54c99f3c0837566ae70d31a2043838adfda27f23f9ee514d79f5b828077"
+}

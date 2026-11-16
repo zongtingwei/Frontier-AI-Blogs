@@ -1,0 +1,47 @@
+{
+  "id": "064495cbd11b1c868a14",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/release-notes-10-21-2022.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - October 21, 2022",
+  "published_at": "2022-10-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5116590346601173022",
+  "aliases": [],
+  "feed_published_at": "2022-10-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/release-notes-10-21-2022.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-21",
+  "content_hash": "cf0ff39824b309e1b40886b9819341059e086f0eea3efd22d1237ea17aaa8eb9",
+  "word_count": 1119,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/release-notes-10-21-2022.html",
+  "last_checked_at": "2026-11-16T11:10:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Conversation summaries in Google Chat help you stay on top of messages in Spaces"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:50+00:00",
+  "content_updated_at": "2026-11-16T11:10:50+00:00",
+  "path": "articles/google/2022/064495cbd11b1c868a14",
+  "classification_input_hash": "8ff57efd96c4ff149de1b5975c97ec901ab5c87c699a7bf1fae324e74bec8896"
+}

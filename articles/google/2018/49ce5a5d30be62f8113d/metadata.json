@@ -1,0 +1,47 @@
+{
+  "id": "49ce5a5d30be62f8113d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/partnering-with-kpmg-to-help-more-enterprises-transform-their-businesses",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-04-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:33+00:00",
+  "title": "Partnering with KPMG to help more enterprises transform their businesses",
+  "published_at": "2018-05-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-04-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/partnering-with-kpmg-to-help-more-enterprises-transform-their-businesses",
+  "description": "From advanced data analytics and machine learning to increasing workforce productivity through enterprise mobility, more and more businesses are seeing the value of moving to the cloud. But not all know how to start. Today, we’re announcing our partnership with KPMG to address these needs.",
+  "author": {
+    "@type": "Person",
+    "name": "Kevin Ichhpurani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9652f8e05bae15118e95cb8fdc70996f8deebd1a4e8817ed1d9c7ae2f77c1e84",
+  "word_count": 467,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/partnering-with-kpmg-to-help-more-enterprises-transform-their-businesses",
+  "last_checked_at": "2026-11-16T11:20:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Intelligent Interactions uses Cloud Speech-to-Text and Cloud Translation API alongside KPMG’s custom ML models for customer and call classification to enhance call center agents’ interactions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:43+00:00",
+  "content_updated_at": "2026-11-16T11:20:43+00:00",
+  "path": "articles/google/2018/49ce5a5d30be62f8113d",
+  "classification_input_hash": "4478908e7a9aceecfb390b36f0289751e1077a845e1477fe7b205cee0a430032"
+}

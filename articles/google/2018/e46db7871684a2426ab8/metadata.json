@@ -1,0 +1,43 @@
+{
+  "id": "e46db7871684a2426ab8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/move-mirror-you-move-and-80000-images-move-you",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:55+00:00",
+  "title": "Move Mirror: You move and 80,000 images move with you",
+  "published_at": "2018-07-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/move-mirror-you-move-and-80000-images-move-you",
+  "description": "This AI experiment lets you explore pictures in a fun new way, just by moving around.",
+  "author": {
+    "@type": "Person",
+    "name": "Irene Alvarado"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4abcd570e34fddb42019472b0291a96175a52563d1a44c30d70186ab417fedbd",
+  "word_count": 313,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/move-mirror-you-move-and-80000-images-move-you",
+  "last_checked_at": "2026-11-16T11:07:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:03+00:00",
+  "content_updated_at": "2026-11-16T11:07:03+00:00",
+  "path": "articles/google/2018/e46db7871684a2426ab8",
+  "classification_input_hash": "c9eb251630b17a62a575dfd88edb621bc76b26af65eb7fda6e4029f233bd2bce"
+}

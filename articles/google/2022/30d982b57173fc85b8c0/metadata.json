@@ -1,0 +1,47 @@
+{
+  "id": "30d982b57173fc85b8c0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/health-equity-summit-2022",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-09-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:54+00:00",
+  "title": "Our work toward health equity",
+  "published_at": "2022-09-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-09-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/health-equity-summit-2022",
+  "description": "We’re hosting a Google Health Equity Summit. Here are some of our company and product updates related to our commitment to health equity.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Ivor Horn"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4a7a3468b1ada8cdf22d61a1f3aef384d7ed4b247e3b5c7f8b5aae231e2f786a",
+  "word_count": 831,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/health-equity-summit-2022",
+  "last_checked_at": "2026-11-16T11:11:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "For those enrolled in Medicaid, you’ll also be able to filter nearby healthcare providers that accept Medicaid, alongside an existing filter for Medicare — making it easier to find doctors who accept your plan."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:01+00:00",
+  "content_updated_at": "2026-11-16T11:11:01+00:00",
+  "path": "articles/google/2022/30d982b57173fc85b8c0",
+  "classification_input_hash": "c04b5473158b5ad28782e012eaf96a24f264a05692207306497bfb857932153b"
+}

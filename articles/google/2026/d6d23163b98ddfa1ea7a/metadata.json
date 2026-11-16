@@ -1,0 +1,47 @@
+{
+  "id": "d6d23163b98ddfa1ea7a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
+  "description": "Google Search now features Gemini 4 Hydrogen for smarter, visual results. Get nuanced answers and better link discovery. Try the new experience today.",
+  "author": {
+    "@type": "Person",
+    "name": "Robby Stein"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c04b2c35c3c6c7233a871f8f37c1246a3fd1e9512f6e769fa9f908eb354c6323",
+  "word_count": 281,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
+  "last_checked_at": "2026-11-16T11:34:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With deeper instruction following and tool calling, Search more precisely follows what you want and gives you relevant responses"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:30+00:00",
+  "content_updated_at": "2026-11-16T11:34:30+00:00",
+  "path": "articles/google/2026/d6d23163b98ddfa1ea7a",
+  "classification_input_hash": "66658e6d57e649bc76ec1defcfa42728b40f95a53d619e5d651f6795ff489cdf"
+}

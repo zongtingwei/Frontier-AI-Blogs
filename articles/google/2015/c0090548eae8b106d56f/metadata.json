@@ -1,0 +1,47 @@
+{
+  "id": "c0090548eae8b106d56f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/10/flexible-editing-and-sharing-options.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Flexible editing and sharing options with the latest version of the Google Drive iOS app",
+  "published_at": "2015-10-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4712686631600201515",
+  "aliases": [],
+  "feed_published_at": "2015-10-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/10/flexible-editing-and-sharing-options.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-10-06",
+  "content_hash": "bda1e39a8a6119f2cb4537eca548979dc90a158082710982ee8f69df7ddc7527",
+  "word_count": 123,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/10/flexible-editing-and-sharing-options.html",
+  "last_checked_at": "2026-11-16T11:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Open, edit and save back to Drive using other document editing apps"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:22+00:00",
+  "content_updated_at": "2026-11-16T11:13:22+00:00",
+  "path": "articles/google/2015/c0090548eae8b106d56f",
+  "classification_input_hash": "2c1fb2560fad811e519b37c6af58f24c8dad8d0f9f902bc48ca1bf5a252d162c"
+}

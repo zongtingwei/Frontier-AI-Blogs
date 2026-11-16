@@ -1,0 +1,47 @@
+{
+  "id": "57fae8cb973a3128aa43",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/office-editing-android-google-drive-microsoft.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Office editing on Android brings G Suite collaboration to Microsoft Office files ",
+  "published_at": "2020-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3971138928835922756",
+  "aliases": [],
+  "feed_published_at": "2020-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/office-editing-android-google-drive-microsoft.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-08",
+  "content_hash": "08fa0008a9d302aa62ba91a5c8d8f4c30c658e9ac55140b57a05a867e79e35d6",
+  "word_count": 219,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/office-editing-android-google-drive-microsoft.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Allows you to edit, comment, and collaborate on Microsoft Office files using Google Docs’, Sheets’, and Slides’ powerful real-time collaboration tools."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/57fae8cb973a3128aa43",
+  "classification_input_hash": "d56a8600da1017833b650903b77926630b2ed14996aea4ef869272c6fb99fed7"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e75fcd16b6bc5e925e0f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/11/new-version-of-google-apps-migration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "New version of Google Apps Migration for Microsoft® Exchange tool now available",
+  "published_at": "2011-11-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-461496773615958714",
+  "aliases": [],
+  "feed_published_at": "2011-11-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/11/new-version-of-google-apps-migration.html",
+  "language": "en",
+  "page_published_at": "2011-11-08",
+  "content_hash": "b93e8b6d01525604939634c753e895266ddbf03ddbb0d1b5915c2f1256024c50",
+  "word_count": 216,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/11/new-version-of-google-apps-migration.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Check for configuration errors in connectivity and authentication; and errors in your user list before you run a migration."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/e75fcd16b6bc5e925e0f",
+  "classification_input_hash": "fa9fb75d85843fb42e8b5951cbe6d4988fc157c1717f63c175bdc893bc9cbc02"
+}

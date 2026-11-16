@@ -1,0 +1,49 @@
+{
+  "id": "4a146c2c3efb81648023",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/google-tv/gemini-google-tv",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:05+00:00",
+  "title": "Gemini comes to Google TV",
+  "published_at": "2025-09-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-18",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/google-tv/gemini-google-tv",
+  "description": "You can now use Gemini on Google TV, to do things like get a summary of last season, or even learn new skills from YouTube videos",
+  "author": {
+    "@type": "Person",
+    "name": "Shalini GovilPai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e16cee81b3f91d3579ba62139c389d710be86db659bc6e3f4d2e4723bf6774df",
+  "word_count": 605,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/google-tv/gemini-google-tv",
+  "last_checked_at": "2026-11-16T11:35:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini on Google TV goes beyond simple commands and lets you engage in free-flowing conversations with your big screen.",
+    "productivity": "For school projects: Helping your child with a class project? Ask Gemini: \"Explain why volcanoes erupt to my third grader.\""
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:14+00:00",
+  "content_updated_at": "2026-11-16T11:35:14+00:00",
+  "path": "articles/google/2025/4a146c2c3efb81648023",
+  "classification_input_hash": "d068a6126a5e05fbf90f12e4e347bbb7a02a42c49dbec97dce12d5e6e35bf680"
+}

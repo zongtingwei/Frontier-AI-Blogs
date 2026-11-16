@@ -1,0 +1,47 @@
+{
+  "id": "dd409ba3bb99ddffe032",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/06/admin-audit-api-now-available-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Admin Audit API now available for Google Apps Administrators",
+  "published_at": "2011-06-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3158850108465716458",
+  "aliases": [],
+  "feed_published_at": "2011-06-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/06/admin-audit-api-now-available-for.html",
+  "language": "en",
+  "page_published_at": "2011-06-02",
+  "content_hash": "7679b59c183bb58886f227dd98cc1b4a3a14f17c7f4ee322b5ebd3c3568af5fd",
+  "word_count": 131,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/06/admin-audit-api-now-available-for.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this API administrators can survey the activities of all of the account's administrators in the control panel."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/dd409ba3bb99ddffe032",
+  "classification_input_hash": "e47831a1213e8b27444014a28a2f23a9e76c844ad6207c7439454c66be97b870"
+}

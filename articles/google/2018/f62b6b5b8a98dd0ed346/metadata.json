@@ -1,0 +1,51 @@
+{
+  "id": "f62b6b5b8a98dd0ed346",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/io18-overview",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:31+00:00",
+  "title": "Solving problems with AI for everyone",
+  "published_at": "2018-05-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/io18-overview",
+  "description": "The need for useful and accessible information is as urgent today as it was when Google was founded. What’s changed is our ability to organize information and solve complex, real-world problems thanks to advances in AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "36b5d300a706edab3f82ad57e9c5b2e07fd6c23bc6b6246dcc78c684a6c908d6",
+  "word_count": 1274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/io18-overview",
+  "last_checked_at": "2026-11-16T11:05:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Thanks to our progress in language understanding, you’ll soon be able to have a natural back-and-forth conversation with the Google Assistant without repeating “Hey Google” for each follow-up request.",
+    "productivity": "By understanding the context of an email, we can suggest phrases to help you write quickly and efficiently.",
+    "life-sciences": "We’ve also found that our AI models are able to predict medical events, such as hospital readmissions and length of stays, by analyzing the pieces of information embedded in de-identified health records."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:38+00:00",
+  "content_updated_at": "2026-11-16T11:05:38+00:00",
+  "path": "articles/google/2018/f62b6b5b8a98dd0ed346",
+  "classification_input_hash": "4998ceb1e8add4d9aaafad04065cadb7efcd5cad1b38eb6f7ae395034603395b"
+}

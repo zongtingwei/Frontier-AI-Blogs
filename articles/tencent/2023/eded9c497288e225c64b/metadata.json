@@ -1,0 +1,47 @@
+{
+  "id": "eded9c497288e225c64b",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:02:16+00:00",
+  "url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
+  "discovered_via": [
+    "https://www.tencent.com/post-sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-01-09T15:01:35+00:00",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "title": "Tencent Unveils Hunyuan, its Proprietary Large Foundation Model on Tencent Cloud",
+  "published_at": "2023-09-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-01-09",
+  "canonical_url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
+  "description": "Tencent debuted its proprietary foundation model, Hunyuan, at its flagship Global Digital Ecosystem Summit in Shenzhen today. It is now open to enterprises in China for testing and building apps via APIs on Tencent Cloud",
+  "author": {
+    "name": "monica",
+    "@id": "https://www.tencent.com/#/schema/person/1821284760f77ad32a76c18270506fed"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "d2128db70c88e09e28ca7c505638a942172462aa34ef298578c04ec60c2840bf",
+  "word_count": 792,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the Hunyuan model has over 100 billion parameters, with more than two trillion tokens in pre-training data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/tencent/2023/eded9c497288e225c64b",
+  "classification_input_hash": "c1f4dbc89486d91d7aaa01098fc0183e6c7553714a42278edf5f91db0a501ec7"
+}

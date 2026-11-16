@@ -1,0 +1,59 @@
+{
+  "id": "015637579496831bb814",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/anemia-detection-retina",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:09+00:00",
+  "title": "Detecting hidden signs of anemia from the eye",
+  "published_at": "2020-01-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/anemia-detection-retina",
+  "description": "Machine learning can reveal hidden signs of anemia in the eye from non-invasive images.",
+  "author": {
+    "@type": "Person",
+    "name": "Akinori Mitani"
+  },
+  "resources": [
+    "https://arxiv.org/abs/1904.05478",
+    "https://doi.org/10.1038/s41467-019-13922-8"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1904.05478",
+      "label": "progression of macular degeneration"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-019-13922-8",
+      "label": "Nature Communications"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e71f9774a1ae3ef5189632fa397ff4acdcc8d85d9f4fc78e10006c3cc5e99c47",
+  "word_count": 524,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/anemia-detection-retina",
+  "last_checked_at": "2026-11-16T11:09:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Multiple “explanation” techniques suggest that the optic disc is important for detecting anemia from images of the back of the eye."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:17+00:00",
+  "content_updated_at": "2026-11-16T11:09:17+00:00",
+  "path": "articles/google/2020/015637579496831bb814",
+  "classification_input_hash": "f3c37fa7cc99dd5bfbcf3add0c5a59f1d0b9298201ac16225d6afb3a86666ec1"
+}

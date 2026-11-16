@@ -1,0 +1,47 @@
+{
+  "id": "0facf7c4b4097d7757ba",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/06/undo-send-for-gmail-on-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Undo Send for Gmail on the web",
+  "published_at": "2015-06-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8657596180735292838",
+  "aliases": [],
+  "feed_published_at": "2015-06-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/06/undo-send-for-gmail-on-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-06-22",
+  "content_hash": "b0cc3e4317bea02c4219eb0c262ccfab37f7a45c0ecec96fd1d1ad825b5a8bd1",
+  "word_count": 140,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/06/undo-send-for-gmail-on-web.html",
+  "last_checked_at": "2026-11-16T11:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "'Undo Send' allows people using Gmail to cancel a sent mail if they have second thoughts immediately after sending."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:24+00:00",
+  "content_updated_at": "2026-11-16T11:13:24+00:00",
+  "path": "articles/google/2015/0facf7c4b4097d7757ba",
+  "classification_input_hash": "2eaf199eb307cb2012543e1975f511888e6390f4a24673b4fd507e3219eb92a2"
+}

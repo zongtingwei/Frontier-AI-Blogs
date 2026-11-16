@@ -1,0 +1,79 @@
+{
+  "id": "b386c6a7c48583e10d6b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/open-sourcing-trfl-a-library-of-reinforcement-learning-building-blocks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:13+00:00",
+  "title": "Open sourcing TRFL: a library of reinforcement learning building blocks",
+  "published_at": "2018-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-12",
+  "canonical_url": "https://deepmind.google/blog/open-sourcing-trfl-a-library-of-reinforcement-learning-building-blocks",
+  "description": "Today we are open sourcing a new library of useful building blocks for writing reinforcement learning (RL) agents in TensorFlow. Named TRFL (pronounced ‘truffle’), it represents a collection of key a…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Matteo Hessel"
+    },
+    {
+      "@type": "Person",
+      "name": "Miljan Martic"
+    },
+    {
+      "@type": "Person",
+      "name": "Diego de Las Casas"
+    },
+    {
+      "@type": "Person",
+      "name": "Gabriel Barth-Maron"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/pdf/1709.06560.pdf",
+    "https://github.com/deepmind/trfl/",
+    "https://github.com/deepmind/trfl/blob/master/CONTRIBUTING.md",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/trfl/",
+      "label": "new library"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1709.06560.pdf",
+      "label": "Henderson and colleagues"
+    },
+    {
+      "url": "https://github.com/deepmind/trfl/blob/master/CONTRIBUTING.md",
+      "label": "receive contributions"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "65c706381e3cc6d7eb9098c16882ebe9dfb0474bc9ca0730397cc36b0fe77df1",
+  "word_count": 553,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/open-sourcing-trfl-a-library-of-reinforcement-learning-building-blocks",
+  "last_checked_at": "2026-11-16T11:06:15+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:15+00:00",
+  "content_updated_at": "2026-11-16T11:06:15+00:00",
+  "path": "articles/google/2018/b386c6a7c48583e10d6b",
+  "classification_input_hash": "0f3c89d064cfc9535222dc3084d8bdcf299e5cb0064f494b7644d46d2d039fdf"
+}

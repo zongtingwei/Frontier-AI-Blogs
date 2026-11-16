@@ -1,0 +1,47 @@
+{
+  "id": "dc0bfe4c24299520967e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/03/take-action-faster-with-customizable.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Take action faster with customizable swipe actions in Gmail on iOS",
+  "published_at": "2019-03-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4756380229374248390",
+  "aliases": [],
+  "feed_published_at": "2019-03-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/03/take-action-faster-with-customizable.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-03-28",
+  "content_hash": "cbd5bd77fa94c78ec9ed7f6dc20872e95097d99dcb59253c218fa38df13d85f6",
+  "word_count": 239,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/03/take-action-faster-with-customizable.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now set up swipe actions in Gmail on iOS to do any of the following actions: Archive, Trash, Mark as read/unread, Snooze, and Move to."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/dc0bfe4c24299520967e",
+  "classification_input_hash": "a28135efbebbdd8a916db842f44064bfd403729353c6b20863bb971b4dd351ff"
+}

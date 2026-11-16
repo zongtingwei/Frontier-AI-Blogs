@@ -1,0 +1,47 @@
+{
+  "id": "21f47179815fb7bd23a2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/import-3d-bar-charts-into-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Import 3D bar charts into Google Sheets",
+  "published_at": "2026-07-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4234331682022231775",
+  "aliases": [],
+  "feed_published_at": "2026-07-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/import-3d-bar-charts-into-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-01",
+  "content_hash": "b6674dfbc7cc5778e8112c4fbcddbfa71783200ac287e7fa080f2122ddcefe24",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/import-3d-bar-charts-into-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:04:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Sheets now fully supports the import of 3D bar charts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:53+00:00",
+  "content_updated_at": "2026-11-16T11:04:53+00:00",
+  "path": "articles/google/2026/21f47179815fb7bd23a2",
+  "classification_input_hash": "16a58fabe5504b94da7a7849ae769d154dda4ae447d94ef9132bce9a3c5b322b"
+}

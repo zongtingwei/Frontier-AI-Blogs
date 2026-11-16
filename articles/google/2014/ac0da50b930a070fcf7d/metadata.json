@@ -1,0 +1,47 @@
+{
+  "id": "ac0da50b930a070fcf7d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/01/targeted-legal-holds-in-google-vault.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Targeted legal holds in Google Vault",
+  "published_at": "2014-01-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6952830483441621271",
+  "aliases": [],
+  "feed_published_at": "2014-01-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/01/targeted-legal-holds-in-google-vault.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-01-21",
+  "content_hash": "7b7318ce7a8783a81de5f86ded3ffaccc5afa51d5a003665c0ce036531413428",
+  "word_count": 86,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/01/targeted-legal-holds-in-google-vault.html",
+  "last_checked_at": "2026-11-16T11:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "target specific messages—for example, by date or with certain terms—for indefinite preservation in Vault"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:30+00:00",
+  "content_updated_at": "2026-11-16T11:13:30+00:00",
+  "path": "articles/google/2014/ac0da50b930a070fcf7d",
+  "classification_input_hash": "af03c8c409c0f7a171a65546a068a989fbd093a347c51c0171292f54ce95edd7"
+}

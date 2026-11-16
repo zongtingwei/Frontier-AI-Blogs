@@ -1,0 +1,51 @@
+{
+  "id": "e338d5dbdb3e76ade524",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2505.15917",
+  "canonical_url": "https://arxiv.org/pdf/2505.15917",
+  "final_url": "https://arxiv.org/pdf/2505.15917",
+  "aliases": [
+    "https://arxiv.org/pdf/2505.15917"
+  ],
+  "published_at": "2025-06-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/e338d5dbdb3e76ade524",
+  "content_hash": "51667ad8e43cf48a405ae1d6167bb29a1dc580ca2bf8088cf3045ae6f9bdc843",
+  "file_hash": "6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9",
+  "file_path": "files/6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9.pdf",
+  "pages": 40,
+  "extraction_quality": {
+    "pages": 40,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9",
+      "content_hash": "51667ad8e43cf48a405ae1d6167bb29a1dc580ca2bf8088cf3045ae6f9bdc843",
+      "path": "files/6a430815085bd029846ae7e6ebc96a147a78faf43f6286110f5a2a8f391fa3f9.pdf",
+      "archived_at": "2026-11-16T15:33:58+00:00"
+    }
+  ],
+  "word_count": 22362,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:58+00:00",
+  "last_checked_at": "2026-11-16T15:33:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/research/useful-quantum-computing-applications"
+  ],
+  "content_updated_at": "2026-11-16T15:33:58+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:58+00:00"
+}

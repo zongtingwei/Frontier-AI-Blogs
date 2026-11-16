@@ -1,0 +1,47 @@
+{
+  "id": "2b1daf44664df4dc8208",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/07/improved-sharing-and-more-with-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Improved sharing and more with Google Docs for Mobile",
+  "published_at": "2011-07-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7996084607945997401",
+  "aliases": [],
+  "feed_published_at": "2011-07-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/07/improved-sharing-and-more-with-google.html",
+  "language": "en",
+  "page_published_at": "2011-07-22",
+  "content_hash": "49b3072a936395e303eadbfba9d99ac1d767b786ce990181986572446647a355",
+  "word_count": 187,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/07/improved-sharing-and-more-with-google.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We recently updated the look of Google Docs for mobile browsers and added the ability to sort, narrow, and share multiple docs in your mobile docs list."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/2b1daf44664df4dc8208",
+  "classification_input_hash": "c4780187a91f06fd0476ad3aa38a8ace05c5e8d62f96a7360eeec4f3e09a3feb"
+}

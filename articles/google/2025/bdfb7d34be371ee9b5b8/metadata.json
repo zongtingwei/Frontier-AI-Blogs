@@ -1,0 +1,47 @@
+{
+  "id": "bdfb7d34be371ee9b5b8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/ccc-gemini-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-09-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:10+00:00",
+  "title": "We’re partnering with California Community Colleges to equip millions of students and faculty with Google AI.",
+  "published_at": "2025-09-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-09-12",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/ccc-gemini-partnership",
+  "description": "We're announcing a major partnership with California Community Colleges - the largest higher education system in the United States - to bring our AI tools and training t…",
+  "author": {
+    "@type": "Person",
+    "name": "Bryan Lee"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d8f7b353d92669212184919f2cea8478b3878286e0bb24dddd48c4ed82c05928",
+  "word_count": 203,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/ccc-gemini-partnership",
+  "last_checked_at": "2026-11-16T11:35:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These programs provide practical, hands-on training for AI use and in-demand jobs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:21+00:00",
+  "content_updated_at": "2026-11-16T11:35:21+00:00",
+  "path": "articles/google/2025/bdfb7d34be371ee9b5b8",
+  "classification_input_hash": "09eddfd746126ec2f4b8b90091d1ae81dcba2a7d757a26f3a29179d8b3a4ae7d"
+}

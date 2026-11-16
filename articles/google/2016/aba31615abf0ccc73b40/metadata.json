@@ -1,0 +1,47 @@
+{
+  "id": "aba31615abf0ccc73b40",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/whats-new-with-chrome-devices-for.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "What’s New with Chrome devices for meetings? ",
+  "published_at": "2016-04-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1473262031258701117",
+  "aliases": [],
+  "feed_published_at": "2016-04-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/whats-new-with-chrome-devices-for.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-04",
+  "content_hash": "14e6c1182827468f93858d7d1c198ef1914b2b7debdebf1d58b18977ea6cd42f",
+  "word_count": 411,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/whats-new-with-chrome-devices-for.html",
+  "last_checked_at": "2026-11-16T11:13:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "remote diagnostics enable testing devices for connection quality, video bandwidth, resolution, audio capture"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:13+00:00",
+  "content_updated_at": "2026-11-16T11:13:13+00:00",
+  "path": "articles/google/2016/aba31615abf0ccc73b40",
+  "classification_input_hash": "b7eecc08b955c6effa0ad9546da2576558c9e6a1da2223e05c1b73f44ac7d99e"
+}

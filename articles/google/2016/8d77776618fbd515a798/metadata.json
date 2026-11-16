@@ -1,0 +1,43 @@
+{
+  "id": "8d77776618fbd515a798",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-intel-announce-strategic-alliance-accelerate-cloud-adoption-enterprise",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-11-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:27+00:00",
+  "title": "Google and Intel announce strategic alliance to accelerate cloud adoption in the enterprise",
+  "published_at": "2016-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-11-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-intel-announce-strategic-alliance-accelerate-cloud-adoption-enterprise",
+  "description": "Today, the Google Cloud team is excited to announce a strategic alliance with Intel to support and accelerate enterprise adoption of the cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7d6aea63ac9fe5aa90b4a1c86aa7b6fc29a972eb5fc63302cf92915588fec720",
+  "word_count": 372,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-intel-announce-strategic-alliance-accelerate-cloud-adoption-enterprise",
+  "last_checked_at": "2026-11-16T11:21:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:38+00:00",
+  "content_updated_at": "2026-11-16T11:21:38+00:00",
+  "path": "articles/google/2016/8d77776618fbd515a798",
+  "classification_input_hash": "ea3b4fb4a62a867901241216205462fe17d0afac91b6229cccf4054c4d90ea17"
+}

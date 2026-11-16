@@ -1,0 +1,43 @@
+{
+  "id": "574d9451772f46bccf6f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/kids-online-safety",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-06-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:23+00:00",
+  "title": "Helping kids be safe, confident online explorers",
+  "published_at": "2021-06-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-06-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/kids-online-safety",
+  "description": "We’re always working to better protect children through our products, policies and partnerships with safety experts.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2213c49a2a00403d12773ed82c59f045afc66bfadcc7b1fd012047daadfe268f",
+  "word_count": 759,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/kids-online-safety",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/574d9451772f46bccf6f",
+  "classification_input_hash": "3097e4ae0d448a80eb7e2fdf85d7ea7d079faa48fcd9419114cb90a54fa4724a"
+}

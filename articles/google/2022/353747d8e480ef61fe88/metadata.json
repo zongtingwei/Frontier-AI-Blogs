@@ -1,0 +1,51 @@
+{
+  "id": "353747d8e480ef61fe88",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Acme: A Research Framework for Distributed Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2006.00979",
+  "canonical_url": "https://arxiv.org/pdf/2006.00979",
+  "final_url": "https://arxiv.org/pdf/2006.00979",
+  "aliases": [
+    "https://arxiv.org/pdf/2006.00979"
+  ],
+  "published_at": "2022-09-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/353747d8e480ef61fe88",
+  "content_hash": "4e413e128868fe2625e058b850434d49e648d4de5c7f70ac8e91969c855fb72e",
+  "file_hash": "e2dfe1e7e977dc07723506c82bf237d42c4d24bb14960529222ad95a734e4158",
+  "file_path": "files/e2dfe1e7e977dc07723506c82bf237d42c4d24bb14960529222ad95a734e4158.pdf",
+  "pages": 36,
+  "extraction_quality": {
+    "pages": 36,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e2dfe1e7e977dc07723506c82bf237d42c4d24bb14960529222ad95a734e4158",
+      "content_hash": "4e413e128868fe2625e058b850434d49e648d4de5c7f70ac8e91969c855fb72e",
+      "path": "files/e2dfe1e7e977dc07723506c82bf237d42c4d24bb14960529222ad95a734e4158.pdf",
+      "archived_at": "2026-11-16T15:30:59+00:00"
+    }
+  ],
+  "word_count": 22387,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:59+00:00",
+  "last_checked_at": "2026-11-16T15:30:59+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/acme-a-new-framework-for-distributed-reinforcement-learning"
+  ],
+  "content_updated_at": "2026-11-16T15:30:59+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:59+00:00"
+}

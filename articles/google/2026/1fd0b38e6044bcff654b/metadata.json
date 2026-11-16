@@ -1,0 +1,49 @@
+{
+  "id": "1fd0b38e6044bcff654b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/gain-more-creative-control-over-slide-Decks-and-Video-Overviews-in-Gemini-Notebook.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Gain more creative control over Slide Decks and Video Overviews in Gemini Notebook",
+  "published_at": "2026-10-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5740632165063139187",
+  "aliases": [],
+  "feed_published_at": "2026-10-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/gain-more-creative-control-over-slide-Decks-and-Video-Overviews-in-Gemini-Notebook.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-21",
+  "content_hash": "ebc5c462681a44252d9e07e693d6dcaebb969ffb6a918641f7274747c7d23a63",
+  "word_count": 329,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/gain-more-creative-control-over-slide-Decks-and-Video-Overviews-in-Gemini-Notebook.html",
+  "last_checked_at": "2026-11-16T11:02:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "In chat, Gemini Notebook suggests relevant focus topics, formats, and visual styles based on your sources.",
+    "productivity": "you can preview the slide deck outline or video producer notes in the Studio panel and give written feedback before generating the final output."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:24+00:00",
+  "content_updated_at": "2026-11-16T11:02:24+00:00",
+  "path": "articles/google/2026/1fd0b38e6044bcff654b",
+  "classification_input_hash": "4dd84fa5ed78411306c7e037aa26587d247b5a95bc513d4b148d01753c5ce478"
+}

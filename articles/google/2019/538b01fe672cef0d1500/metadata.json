@@ -1,0 +1,47 @@
+{
+  "id": "538b01fe672cef0d1500",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/05/bulk-update-docs-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Update all linked content with one click in Docs and Slides",
+  "published_at": "2019-05-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2472394331798006907",
+  "aliases": [],
+  "feed_published_at": "2019-05-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/05/bulk-update-docs-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-05-24",
+  "content_hash": "367e9d8d25d8791f65b087aa7c1e379034f821504e255fa1da833113cc8915e5",
+  "word_count": 257,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/05/bulk-update-docs-slides.html",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Linked objects sidebar gives users the ability to quickly access all linked content to see if anything is outdated and update all the content with a single click."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/538b01fe672cef0d1500",
+  "classification_input_hash": "b28cc36691374d5875615f7b281347c24a4e4a15b112c891fc8543336dd5f66b"
+}

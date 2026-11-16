@@ -1,0 +1,47 @@
+{
+  "id": "be0fd3b16462bfd2b5a3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/02/sites-settings-anchor-links-updates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Edit your new Google Sites faster with a revamped Settings menu",
+  "published_at": "2020-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5492063903525512667",
+  "aliases": [],
+  "feed_published_at": "2020-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/02/sites-settings-anchor-links-updates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-02-11",
+  "content_hash": "f79b71d07e9aa57779f50b0e0b1250a878ee3d99ca663e86056e6e0b2f8fd376",
+  "word_count": 253,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/02/sites-settings-anchor-links-updates.html",
+  "last_checked_at": "2026-11-16T11:11:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’ve consolidated the location of several settings into one place, making it easier for site editors to access and configure different options for their sites."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:59+00:00",
+  "content_updated_at": "2026-11-16T11:11:59+00:00",
+  "path": "articles/google/2020/be0fd3b16462bfd2b5a3",
+  "classification_input_hash": "59e7655b3dad522e4f96e650d7c7a88ff6c3849301d5dd27a5242411b4d429f8"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "dee9439f64a024c1940b",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/生成更真实-百轮编辑更稳定-seedream-5-5-发布",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true"
+  ],
+  "title": "生成更真实，百轮编辑更稳定｜Seedream 5.5 发布",
+  "published_at": "2026-11-09",
+  "source_language": "zh",
+  "source_identity": "seed:1794186749126",
+  "aliases": [],
+  "feed_published_at": "2026-11-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83",
+  "description": "生成更真实，百轮编辑更稳定｜Seedream 5.5 发布",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "c02d4bdd685e20b6f5d54968f375dad6d5681fbe2a72f9f600d9af18e46cbf18",
+  "word_count": 1583,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/%E7%94%9F%E6%88%90%E6%9B%B4%E7%9C%9F%E5%AE%9E-%E7%99%BE%E8%BD%AE%E7%BC%96%E8%BE%91%E6%9B%B4%E7%A8%B3%E5%AE%9A-seedream-5-5-%E5%8F%91%E5%B8%83",
+  "last_checked_at": "2026-11-16T11:17:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "实现非编辑区域的像素级保持，消除色彩偏移，降低连续修改中的细节丢失与画质衰减",
+    "productivity": "图像创作模型正在融入专业视觉生产流程"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:29+00:00",
+  "content_updated_at": "2026-11-16T11:17:29+00:00",
+  "path": "articles/bytedance/2026/dee9439f64a024c1940b",
+  "classification_input_hash": "4f378c373826f1f87b39209529265d42010b72cedbfa7fd79d3d706b1ef56214"
+}

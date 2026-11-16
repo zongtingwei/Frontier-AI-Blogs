@@ -1,0 +1,51 @@
+{
+  "id": "230f1ed2dd7805fa91a0",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Parallel WaveNet: Fast High-Fidelity Speech Synthesis",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1711.10433",
+  "canonical_url": "https://arxiv.org/pdf/1711.10433",
+  "final_url": "https://arxiv.org/pdf/1711.10433",
+  "aliases": [
+    "https://arxiv.org/pdf/1711.10433"
+  ],
+  "published_at": "2017-11-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/230f1ed2dd7805fa91a0",
+  "content_hash": "85e63c14f976ad6f9e7dd0e9f0164e0829525f263b7e0077c9ece8e2b4a8515e",
+  "file_hash": "cd227bdc81c5ca084b359f08e61b528d23de796152fdd67472c6f9c3c77eac6a",
+  "file_path": "files/cd227bdc81c5ca084b359f08e61b528d23de796152fdd67472c6f9c3c77eac6a.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cd227bdc81c5ca084b359f08e61b528d23de796152fdd67472c6f9c3c77eac6a",
+      "content_hash": "85e63c14f976ad6f9e7dd0e9f0164e0829525f263b7e0077c9ece8e2b4a8515e",
+      "path": "files/cd227bdc81c5ca084b359f08e61b528d23de796152fdd67472c6f9c3c77eac6a.pdf",
+      "archived_at": "2026-11-16T15:26:49+00:00"
+    }
+  ],
+  "word_count": 5696,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:49+00:00",
+  "last_checked_at": "2026-11-16T15:26:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/high-fidelity-speech-synthesis-with-wavenet"
+  ],
+  "content_updated_at": "2026-11-16T15:26:49+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:49+00:00"
+}

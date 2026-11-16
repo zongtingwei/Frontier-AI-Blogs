@@ -1,0 +1,59 @@
+{
+  "id": "c07d5ff743c29c4747b5",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 1.0 Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+  "aliases": [
+    "https://deepmind.google/gemini/gemini_1_report.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/c07d5ff743c29c4747b5",
+  "content_hash": "7fdef15b0aea9aa362dc10f88f2455ca8e461e26c747212b6ca335dbe57835ac",
+  "file_hash": "e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765",
+  "file_path": "files/e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765.pdf",
+  "pages": 90,
+  "extraction_quality": {
+    "pages": 90,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765",
+      "content_hash": "7fdef15b0aea9aa362dc10f88f2455ca8e461e26c747212b6ca335dbe57835ac",
+      "path": "files/e2ed7c48914289faf666fcbb1de0fcde5d4ec9ae30fe8f28ae8c1f672b9e7765.pdf",
+      "archived_at": "2026-11-16T15:20:47+00:00"
+    }
+  ],
+  "word_count": 33112,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:47+00:00",
+  "last_checked_at": "2026-11-16T15:33:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/ai/gemini-collection",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-gemini",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_bard-becomes-gemini",
+    "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app",
+    "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
+    "https://deepmind.google/blog/2023-a-year-of-groundbreaking-advances-in-ai-and-computing",
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:47+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:47+00:00"
+}

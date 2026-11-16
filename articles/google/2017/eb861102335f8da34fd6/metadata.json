@@ -1,0 +1,47 @@
+{
+  "id": "eb861102335f8da34fd6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-partners-elastic-offer-managed-open-source-search-and-analytics-gcp",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-07-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:32+00:00",
+  "title": "Google Cloud Platform partners with Elastic to offer managed open source search and analytics on GCP",
+  "published_at": "2017-04-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-07-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-partners-elastic-offer-managed-open-source-search-and-analytics-gcp",
+  "description": "Today we’re announcing a new partnership with Elastic to bring managed support of its open source search and analytics platform to Google Cloud Platform.",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1482cfd28b1e617ad25acd07f57ccf67a640d2aaefc882ef1ed12afa053e23a8",
+  "word_count": 516,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-platform-partners-elastic-offer-managed-open-source-search-and-analytics-gcp",
+  "last_checked_at": "2026-11-16T11:20:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This service will allow customers to more easily deploy, manage and scale Elasticsearch on GCP based on their specific needs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:42+00:00",
+  "content_updated_at": "2026-11-16T11:20:42+00:00",
+  "path": "articles/google/2017/eb861102335f8da34fd6",
+  "classification_input_hash": "da0efebe4f11290b97dce6e1797486172bf772a46382d7d27c5fe9609b76a2b5"
+}

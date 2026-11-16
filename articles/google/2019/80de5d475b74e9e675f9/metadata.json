@@ -1,0 +1,67 @@
+{
+  "id": "80de5d475b74e9e675f9",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-ai-to-give-doctors-a-48-hour-head-start-on-life-threatening-illness",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:46+00:00",
+  "title": "Using AI to give doctors a 48-hour head start on life-threatening illness",
+  "published_at": "2019-07-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/using-ai-to-give-doctors-a-48-hour-head-start-on-life-threatening-illness",
+  "description": "Artificial intelligence can now predict one of the leading causes of avoidable patient harm up to two days before it happens, as demonstrated by our latest research published in Nature. Working along…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    },
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://improvement.nhs.uk/documents/251/Patient_Safety_Alert_Stage_2_-_AKI_resources.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://improvement.nhs.uk/documents/251/Patient_Safety_Alert_Stage_2_-_AKI_resources.pdf",
+      "label": "the UK"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "07a36b99d065518f4a0e2ab0cc98275afe1c62ceb7d1cc94ad00736019ebe7ef",
+  "word_count": 1143,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-ai-to-give-doctors-a-48-hour-head-start-on-life-threatening-illness",
+  "last_checked_at": "2026-11-16T11:04:53+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "The app uses the existing national AKI algorithm to flag patient deterioration, supports the review of medical information at the bedside, and enables instant communication between clinical teams.",
+    "life-sciences": "could give doctors a 48-hour head start in treating acute kidney injury (AKI)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:53+00:00",
+  "content_updated_at": "2026-11-16T11:04:53+00:00",
+  "path": "articles/google/2019/80de5d475b74e9e675f9",
+  "classification_input_hash": "db70d596793e8604be3eeeb7758130d67f0daf61b88927e7c9cf086788ffa8c5"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0fa1aaa78ceb2b98e222",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/additional-space-manager-capabilities-in-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Additional space manager capabilities in Google Chat",
+  "published_at": "2023-09-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5157721281230606841",
+  "aliases": [],
+  "feed_published_at": "2023-09-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/additional-space-manager-capabilities-in-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-26",
+  "content_hash": "b3021018afccd353a54bfddc04abbda4e66f342532055833d1f1e480741ca5a2",
+  "word_count": 241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/additional-space-manager-capabilities-in-google-chat.html",
+  "last_checked_at": "2026-11-16T11:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new “Manage apps” and “Manage webhooks” options will allow space managers to control the ability of space members to add and remove apps and webhooks to a space."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:30+00:00",
+  "content_updated_at": "2026-11-16T11:10:30+00:00",
+  "path": "articles/google/2023/0fa1aaa78ceb2b98e222",
+  "classification_input_hash": "e23da31518d2a4fd96260629241a5d7d125f364671cfc4dd3f55e53249320b87"
+}

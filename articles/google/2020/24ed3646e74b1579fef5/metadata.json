@@ -1,0 +1,47 @@
+{
+  "id": "24ed3646e74b1579fef5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/office-editing-default-google-drive-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Office editing mode is now the default editing mode for Office files in Drive on the web",
+  "published_at": "2020-10-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6794110766255896340",
+  "aliases": [],
+  "feed_published_at": "2020-10-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/office-editing-default-google-drive-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-27",
+  "content_hash": "ee34c63ccb9930849ff01ade6f46e8aa5033c002c49b0d9a2e966c33f75585f7",
+  "word_count": 385,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/office-editing-default-google-drive-docs.html",
+  "last_checked_at": "2026-11-16T11:11:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can directly edit, comment, and collaborate on Office files using the familiar interface of Google Docs, Sheets, and Slides"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:43+00:00",
+  "content_updated_at": "2026-11-16T11:11:43+00:00",
+  "path": "articles/google/2020/24ed3646e74b1579fef5",
+  "classification_input_hash": "63f87f59c71803a61a14082ce6024ac7440874ebd9a2a0e5699a797089ec38bf"
+}

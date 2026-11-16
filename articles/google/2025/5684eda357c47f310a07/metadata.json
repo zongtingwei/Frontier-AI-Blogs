@@ -1,0 +1,65 @@
+{
+  "id": "5684eda357c47f310a07",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
+  ],
+  "last_attempt_at": "2026-11-16T11:34:58+00:00",
+  "title": "Google Search with Gemini 3: Our most intelligent search yet",
+  "published_at": "2025-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
+  "description": "Learn more about Gemini 3 and how it’s upgrading Google Search and AI Mode.",
+  "author": {
+    "@type": "Person",
+    "name": "Elizabeth Reid"
+  },
+  "resources": [
+    "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://search.google/pdf/google-about-AI-overviews-AI-Mode.pdf",
+      "label": "query fan-out technique"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3292eedbc7cfea301ac34a01072b56b8092b6890b0edb27657e662c07715e58d",
+  "word_count": 743,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
+  "last_checked_at": "2026-11-16T11:35:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 3 in AI Mode can dynamically create the ideal visual layout for responses on the fly — featuring interactive tools and simulations — tailored to your query."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:10+00:00",
+  "content_updated_at": "2026-11-16T11:35:10+00:00",
+  "path": "articles/google/2025/5684eda357c47f310a07",
+  "classification_input_hash": "d83ae8148312fe5ce9a9416086ff9ce56af6f3113a42d15311af733ad9a6f9e5",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode",
+      "language": "zh-tw",
+      "content_hash": "b3ddc0777ebeb7660750060328e9ebb1d2c2d44d331c12ecc63f6d555435061b",
+      "file": "original.zh-42f03d08eea6c0f99eb6.md"
+    }
+  ]
+}

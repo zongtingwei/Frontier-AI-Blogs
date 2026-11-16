@@ -1,0 +1,43 @@
+{
+  "id": "d0b29783257b5e18ea39",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-finland",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:38+00:00",
+  "title": "Our blueprint for responsible clean energy growth in Finland",
+  "published_at": "2026-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-finland",
+  "description": "Today Google announced new local energy partnerships — including our first ever agreement for a nuclear plant life extension & uprate — to contribute to a resilient, affordable energy future for Finland.",
+  "author": {
+    "@type": "Person",
+    "name": "Enrique Frances"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "32cba37e438943b99a263eb6034ef8dc0589798c9d003189b2366dec9af22b7f",
+  "word_count": 1082,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/clean-energy-finland",
+  "last_checked_at": "2026-11-16T11:17:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:48+00:00",
+  "content_updated_at": "2026-11-16T11:17:48+00:00",
+  "path": "articles/google/2026/d0b29783257b5e18ea39",
+  "classification_input_hash": "83dc8ee4658ef6a442e12d0662b1ab4193e9212d957bbf039b42f2a3f2b3511c"
+}

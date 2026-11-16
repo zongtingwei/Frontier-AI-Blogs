@@ -1,0 +1,79 @@
+{
+  "id": "f4622abfbd68433853dd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:48+00:00",
+  "title": "Gemini Robotics 1.5 brings AI agents into the physical world",
+  "published_at": "2025-09-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world",
+  "description": "We’re powering an era of physical agents — enabling robots to perceive, plan, think, use tools and act to better solve complex, multi-step tasks.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Carolina Parada"
+    }
+  ],
+  "resources": [
+    "https://github.com/embodiedreasoning/ERQA",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/embodiedreasoning/ERQA",
+      "label": "Embodied Reasoning Question Answering"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf",
+      "label": "our tech report"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v2_5_report.pdf",
+      "label": "Gemini Safety Policies"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf",
+      "label": "our tech report"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf",
+      "label": "Read the tech report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a47a9603132708e71800daec2f2270dd2f3af9f42ee9924a5fd13281df1be464",
+  "word_count": 1839,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world",
+  "last_checked_at": "2026-11-16T11:03:55+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Both of these models are built on the core Gemini family of models and have been fine-tuned with different datasets to specialize in their respective roles."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:55+00:00",
+  "content_updated_at": "2026-11-16T11:03:55+00:00",
+  "path": "articles/google/2025/f4622abfbd68433853dd",
+  "classification_input_hash": "ad197658c2b0f2f8b893d486a2bb2bfe3e00e2f341e7560450fefe2152ea2b4a"
+}

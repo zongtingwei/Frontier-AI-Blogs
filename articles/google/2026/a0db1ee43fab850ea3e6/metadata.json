@@ -1,0 +1,56 @@
+{
+  "id": "a0db1ee43fab850ea3e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-live",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:17+00:00",
+  "title": "Gemini 3.1 Flash Live: Making audio AI more natural and reliable",
+  "published_at": "2026-03-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-live",
+  "description": "Gemini 3.1 Flash Live is now available across Google products.",
+  "author": {
+    "@type": "Person",
+    "name": "Valeria Wu"
+  },
+  "resources": [
+    "https://github.com/zai-org/ComplexFuncBench?tab=readme-ov-file"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/zai-org/ComplexFuncBench?tab=readme-ov-file",
+      "label": "ComplexFuncBench Audio"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1659adb17c9489af2abbef1f325c647f74e47b807c4ea060b08b1f937475a31a",
+  "word_count": 919,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-live",
+  "last_checked_at": "2026-11-16T11:18:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve improved 3.1 Flash Live’s overall quality, making it more reliable for developers and enterprises to build voice-first agents that can complete complex tasks at scale.",
+    "productivity": "3.1 Flash Live lets you use your voice to vibe code and quickly iterate."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:27+00:00",
+  "content_updated_at": "2026-11-16T11:18:27+00:00",
+  "path": "articles/google/2026/a0db1ee43fab850ea3e6",
+  "classification_input_hash": "50abe158b87966dde4039d86689b26e89151998a6eb33c6cf606ad6d219c96aa"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "8d689496a95c2b3c0d52",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-health-provider-tools-launch",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-11-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:04+00:00",
+  "title": "Tools to help healthcare providers deliver better care",
+  "published_at": "2019-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-11-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-health-provider-tools-launch",
+  "description": "Google Health is offering tools to help doctors, nurses, and other providers take better care of patients.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. David Feinberg"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/google_security_wp.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/google_security_wp.pdf",
+      "label": "published a white paper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "db25e1777df939fffc128bf7f8ddad552433e89cbcdc10589a4be9089dac0403",
+  "word_count": 713,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-health-provider-tools-launch",
+  "last_checked_at": "2026-11-16T11:12:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "One of those tools aims to make health records more useful, more accessible and more searchable by pulling them into a single, easy-to-use interface for doctors.",
+    "life-sciences": "To ensure that our tools are safe for Ascension doctors and nurses treating real patients, members of our team might come into contact with identifiable patient data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:11+00:00",
+  "content_updated_at": "2026-11-16T11:12:11+00:00",
+  "path": "articles/google/2019/8d689496a95c2b3c0d52",
+  "classification_input_hash": "59c660308cb139ff3a15659b8386da69fc4d7fe46c602773c6ffe8141603d1b0"
+}

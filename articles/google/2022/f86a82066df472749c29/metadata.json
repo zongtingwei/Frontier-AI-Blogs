@@ -1,0 +1,43 @@
+{
+  "id": "f86a82066df472749c29",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/why-app-and-dev-are-perfect-homes-for-developer-tools",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:45+00:00",
+  "title": "Why .app and .dev are perfect homes for developer tools",
+  "published_at": "2022-06-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/why-app-and-dev-are-perfect-homes-for-developer-tools",
+  "description": "#MyDomain is a video series from the Google Registry team that highlights real-world examples of teams using domain names ending in .app, .dev, and .page",
+  "author": {
+    "@type": "Person",
+    "name": "Ben McIllwain"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "de81fde0ffccc79ad0cd08cd296c065c4e9b8dcd00ac86ff1a01e506ecc7551d",
+  "word_count": 282,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/why-app-and-dev-are-perfect-homes-for-developer-tools",
+  "last_checked_at": "2026-11-16T11:10:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:52+00:00",
+  "content_updated_at": "2026-11-16T11:10:52+00:00",
+  "path": "articles/google/2022/f86a82066df472749c29",
+  "classification_input_hash": "0595014e9b914c0e28bdbf8a379d558cc69af027f98bbc16dc7491a26dc2112f"
+}

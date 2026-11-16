@@ -1,0 +1,43 @@
+{
+  "id": "3aca82d56d54fd7c01e7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-pixel-football-club-partnerships",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:52+00:00",
+  "title": "Get closer to the game with Gemini and Pixel",
+  "published_at": "2026-08-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-17",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-pixel-football-club-partnerships",
+  "description": "Google Gemini and Pixel partner with five global football clubs to elevate the fan matchday experience through AI and  Smartphone Technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Eileen Mannion"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a9ee09fa063b61a8ad1ac11f238b2206ef762e5101de2a56e31db64338899c97",
+  "word_count": 468,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-pixel-football-club-partnerships",
+  "last_checked_at": "2026-11-16T11:02:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:59+00:00",
+  "content_updated_at": "2026-11-16T11:02:59+00:00",
+  "path": "articles/google/2026/3aca82d56d54fd7c01e7",
+  "classification_input_hash": "4302c5515004c847ac173461123360b052a74e863f418579bb1c5c2b2131c90b"
+}

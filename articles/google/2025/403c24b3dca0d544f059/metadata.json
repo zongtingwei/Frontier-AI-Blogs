@@ -1,0 +1,49 @@
+{
+  "id": "403c24b3dca0d544f059",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/tips-how-to-use-deep-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:45+00:00",
+  "title": "6 tips to get the most out of Gemini Deep Research",
+  "published_at": "2025-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-21",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/tips-how-to-use-deep-research",
+  "description": "Learn more about using Google’s Deep Research, an AI assistant that helps you explore complex topics and delivers detailed reports.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f304e883783452c1f200531bc615a04c43c8c4173ee07791be719f179bcd27a6",
+  "word_count": 1317,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/tips-how-to-use-deep-research",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "In the chat window, add your question and Deep Research will either provide an instant answer based on the research it’s already done or go back to the web to learn more.",
+    "productivity": "And when you export to docs, all of Deep Research’s citations are included in a works cited section."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/403c24b3dca0d544f059",
+  "classification_input_hash": "9ddb201e5d37a256c549b3464cb14ff90ab476fcaa39706bfdc54360ec8f26ca"
+}

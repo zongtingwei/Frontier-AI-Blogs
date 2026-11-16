@@ -1,0 +1,47 @@
+{
+  "id": "76057f910ba868e99cb7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/08/a-new-google-hangouts-chrome-extension.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "A new Google Hangouts Chrome extension experience",
+  "published_at": "2016-08-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1944348458622833192",
+  "aliases": [],
+  "feed_published_at": "2016-08-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/08/a-new-google-hangouts-chrome-extension.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-08-25",
+  "content_hash": "80d76e99636da129a5527e7c6a05166e4f9a53125c97f3b85cd0dddaee60d6a6",
+  "word_count": 374,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/08/a-new-google-hangouts-chrome-extension.html",
+  "last_checked_at": "2026-11-16T11:13:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "makes it easier to see more chat content"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:00+00:00",
+  "content_updated_at": "2026-11-16T11:13:00+00:00",
+  "path": "articles/google/2016/76057f910ba868e99cb7",
+  "classification_input_hash": "c7197dd56a13082adf7c60ac2c6810afbc1822dbfe6a0064dc271fec7accb537"
+}

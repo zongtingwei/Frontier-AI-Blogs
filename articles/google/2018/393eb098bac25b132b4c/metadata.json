@@ -1,0 +1,51 @@
+{
+  "id": "393eb098bac25b132b4c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Compositional Obverter Communication Learning from Raw Visual Input",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1804.02341",
+  "canonical_url": "https://arxiv.org/pdf/1804.02341",
+  "final_url": "https://arxiv.org/pdf/1804.02341",
+  "aliases": [
+    "https://arxiv.org/pdf/1804.02341"
+  ],
+  "published_at": "2018-04-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/393eb098bac25b132b4c",
+  "content_hash": "d48c36164f44844182d03354ebf1510a5c87fde08c8f36e3da6a2baa38af619d",
+  "file_hash": "2acb817654bb6db2ce7fa3b87f95f6adb6e342a498aafd70c791a126001fbb09",
+  "file_path": "files/2acb817654bb6db2ce7fa3b87f95f6adb6e342a498aafd70c791a126001fbb09.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2acb817654bb6db2ce7fa3b87f95f6adb6e342a498aafd70c791a126001fbb09",
+      "content_hash": "d48c36164f44844182d03354ebf1510a5c87fde08c8f36e3da6a2baa38af619d",
+      "path": "files/2acb817654bb6db2ce7fa3b87f95f6adb6e342a498aafd70c791a126001fbb09.pdf",
+      "archived_at": "2026-11-16T15:25:51+00:00"
+    }
+  ],
+  "word_count": 9886,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:51+00:00",
+  "last_checked_at": "2026-11-16T15:25:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
+  ],
+  "content_updated_at": "2026-11-16T15:25:51+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:51+00:00"
+}

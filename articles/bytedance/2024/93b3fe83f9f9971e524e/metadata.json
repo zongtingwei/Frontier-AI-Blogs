@@ -1,0 +1,51 @@
+{
+  "id": "93b3fe83f9f9971e524e",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Why Does the Effective Context Length of LLMs Fall Short?",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2410.18745",
+  "canonical_url": "https://arxiv.org/pdf/2410.18745",
+  "final_url": "https://arxiv.org/pdf/2410.18745",
+  "aliases": [
+    "https://arxiv.org/pdf/2410.18745"
+  ],
+  "published_at": "2024-10-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2024/93b3fe83f9f9971e524e",
+  "content_hash": "09f050b0922de973a12b4c005013317e6d93601d6af773adfbeea9a6fec7df39",
+  "file_hash": "14014e32937f6a50019c5cde49d5df1e09f86c9599cfc99a1f25cb240763d688",
+  "file_path": "files/14014e32937f6a50019c5cde49d5df1e09f86c9599cfc99a1f25cb240763d688.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "14014e32937f6a50019c5cde49d5df1e09f86c9599cfc99a1f25cb240763d688",
+      "content_hash": "09f050b0922de973a12b4c005013317e6d93601d6af773adfbeea9a6fec7df39",
+      "path": "files/14014e32937f6a50019c5cde49d5df1e09f86c9599cfc99a1f25cb240763d688.pdf",
+      "archived_at": "2026-11-16T15:39:02+00:00"
+    }
+  ],
+  "word_count": 12985,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:39:02+00:00",
+  "last_checked_at": "2026-11-16T15:39:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025"
+  ],
+  "content_updated_at": "2026-11-16T15:39:02+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:39:02+00:00"
+}

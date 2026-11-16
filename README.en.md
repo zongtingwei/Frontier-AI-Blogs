@@ -37,7 +37,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
-<p align="center"><strong data-company="google">58 blogs</strong></p>
+<p align="center"><strong data-company="google">6,768 blogs</strong></p>
 <p align="center"><a href="indexes/en/google/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/google/by-year/README.md">By&nbsp;year</a></p>
 </td>
 </tr>
@@ -46,21 +46,21 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/qwen.svg" width="56" height="56" alt="Alibaba Qwen" /></p>
 <h3 align="center">Alibaba&nbsp;Qwen</h3>
-<p align="center"><strong data-company="qwen">41 blogs</strong></p>
+<p align="center"><strong data-company="qwen">85 blogs</strong></p>
 <p align="center"><a href="indexes/en/qwen/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/qwen/by-year/README.md">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/tencent.svg" width="56" height="56" alt="Tencent Hunyuan" /></p>
 <h3 align="center">Tencent&nbsp;Hunyuan</h3>
-<p align="center"><strong data-company="tencent">12 blogs</strong></p>
+<p align="center"><strong data-company="tencent">17 blogs</strong></p>
 <p align="center"><a href="indexes/en/tencent/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/tencent/by-year/README.md">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/bytedance.svg" width="56" height="56" alt="ByteDance Seed" /></p>
 <h3 align="center">ByteDance&nbsp;Seed</h3>
-<p align="center"><strong data-company="bytedance">38 blogs</strong></p>
+<p align="center"><strong data-company="bytedance">68 blogs</strong></p>
 <p align="center"><a href="indexes/en/bytedance/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/bytedance/by-year/README.md">By&nbsp;year</a></p>
 </td>
 </tr>

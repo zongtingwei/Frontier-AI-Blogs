@@ -1,0 +1,79 @@
+{
+  "id": "89c9d5d9117a6caa7f30",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/advancing-genomics-better-understand-and-treat-disease",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:55+00:00",
+  "title": "Advancing genomics to better understand and treat disease",
+  "published_at": "2022-01-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/advancing-genomics-better-understand-and-treat-disease",
+  "description": "Genome sequencing can help us better understand, diagnose and treat disease. For example, healthcare providers are increasingly using genome sequencing to diagnose rare genetic diseases, such as elevated risk for breast cancer or pulmonary arterial hypertension, which are estimated to affect roughly 8% of the population.At Google Health, we’re applying our technology and expertise to the field of genomics. Here are recent research and industry developments we’ve made to help quickly identify genetic disease and foster the equity of genomic tests across ancestries. This includes an exciting new partnership with Pacific Biosciences to further advance genomic technologies in research and the clinic.",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew Carroll"
+  },
+  "resources": [
+    "https://github.com/Google-Health/genomics-research",
+    "https://github.com/google/deepconsensus",
+    "https://github.com/google/deepvariant",
+    "https://github.com/kishwarshafin/pepper",
+    "https://www.biorxiv.org/content/10.1101/2020.05.29.124255v1",
+    "https://www.medrxiv.org/content/10.1101/2021.10.07.21264628v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2020.05.29.124255v1",
+      "label": "pulmonary arterial hypertension"
+    },
+    {
+      "url": "https://github.com/kishwarshafin/pepper",
+      "label": "PEPPER-Margin-DeepVariant"
+    },
+    {
+      "url": "https://github.com/google/deepvariant",
+      "label": "DeepVariant"
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.1101/2021.10.07.21264628v1",
+      "label": "diseases that are otherwise difficult to diagnose with alternative methods"
+    },
+    {
+      "url": "https://github.com/google/deepconsensus",
+      "label": "DeepConsensus that, in combination with PacBio’s sequencing platforms, creates more"
+    },
+    {
+      "url": "https://github.com/Google-Health/genomics-research",
+      "label": "open-source methods"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "6a565cc415deaee804c776381013668b691c590f9a1fa3d05994f1e37bfa03fe",
+  "word_count": 704,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/advancing-genomics-better-understand-and-treat-disease",
+  "last_checked_at": "2026-11-16T11:08:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "In five cases, the method influenced patient care. For example, the team quickly turned around a diagnosis of Poirier–Bienvenu neurodevelopmental disorder for one infant, allowing for timely, disease-specific treatment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:02+00:00",
+  "content_updated_at": "2026-11-16T11:08:02+00:00",
+  "path": "articles/google/2022/89c9d5d9117a6caa7f30",
+  "classification_input_hash": "9cbd2e1cefa5d5297b498a4fc2424d903152506998f54f2f39f3df70654b94d9"
+}

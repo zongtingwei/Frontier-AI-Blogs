@@ -1,0 +1,76 @@
+{
+  "id": "651d5d4131fcec8ac936",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:33+00:00",
+  "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2",
+  "description": "Introducing EmbeddingGemma 2, an open multimodal embedding model optimized for privacy-first use cases",
+  "author": {
+    "@type": "Person",
+    "name": "Sahil Dua"
+  },
+  "resources": [
+    "https://github.com/Blaizzy/mlx-vlm",
+    "https://huggingface.co/ggml-org/embeddinggemma-2-GGUF",
+    "https://huggingface.co/google/embeddinggemma-2",
+    "https://huggingface.co/litert-community",
+    "https://huggingface.co/spaces/webml-community/embeddinggemma-2-webgpu"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/google/embeddinggemma-2",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/litert-community",
+      "label": "LiteRT Community on Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/spaces/webml-community/embeddinggemma-2-webgpu",
+      "label": "WebGPU"
+    },
+    {
+      "url": "https://github.com/Blaizzy/mlx-vlm",
+      "label": "MLX"
+    },
+    {
+      "url": "https://huggingface.co/ggml-org/embeddinggemma-2-GGUF",
+      "label": "llama.cpp"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d41b8f27abf962d8c73f3f40522eb3833f310d7fa4d0ee0695c428170d2290e8",
+  "word_count": 787,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2",
+  "last_checked_at": "2026-11-16T11:02:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When paired with generative models such as Gemma 4, EmbeddingGemma 2 enables on-device RAG pipelines that understand complex multimodal data.",
+    "productivity": "Pair EmbeddingGemma 2 for local file retrieval with Gemma 4 for contextual reasoning."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:41+00:00",
+  "content_updated_at": "2026-11-16T11:02:41+00:00",
+  "path": "articles/google/2026/651d5d4131fcec8ac936",
+  "classification_input_hash": "3653e6a3b08c6ee074eff087c898df58bb221c5a188647847afb6dab8b41004b"
+}

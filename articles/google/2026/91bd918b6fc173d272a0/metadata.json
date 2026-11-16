@@ -1,0 +1,47 @@
+{
+  "id": "91bd918b6fc173d272a0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/servicenow-now-assist-workspace-marketplace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Deploying ServiceNow Now Assist Virtual Agent from the Google Workspace Marketplace",
+  "published_at": "2026-05-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6416572280195708286",
+  "aliases": [],
+  "feed_published_at": "2026-05-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:05+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/servicenow-now-assist-workspace-marketplace.html",
+  "language": "en",
+  "page_published_at": "2026-05-14",
+  "content_hash": "0b8f5e569d3540c23b99c5495dcb9acaa6f22b6979ad2c02ccaff4a917d7aac5",
+  "word_count": 362,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/servicenow-now-assist-workspace-marketplace.html",
+  "last_checked_at": "2026-11-16T11:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Individuals can get answers from knowledge base articles, create support tickets, check the status of existing requests, and order new items."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:05+00:00",
+  "content_updated_at": "2026-11-16T11:05:05+00:00",
+  "path": "articles/google/2026/91bd918b6fc173d272a0",
+  "classification_input_hash": "60da5ad9ac04e65786f8d75d619251a43fc4d60a793ae324bb34239367f7a063"
+}

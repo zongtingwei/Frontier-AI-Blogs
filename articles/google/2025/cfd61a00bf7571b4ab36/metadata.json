@@ -1,0 +1,47 @@
+{
+  "id": "cfd61a00bf7571b4ab36",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/open-beta-more-options-for-exporting-google-workspace-data.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "More options for exporting your Google Workspace data are available in open beta",
+  "published_at": "2025-04-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5286033254088212995",
+  "aliases": [],
+  "feed_published_at": "2025-04-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/open-beta-more-options-for-exporting-google-workspace-data.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-04",
+  "content_hash": "658119400705ae1d451618d8657b006afad51e1405aad2b1de3a287201b470b3",
+  "word_count": 302,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/open-beta-more-options-for-exporting-google-workspace-data.html",
+  "last_checked_at": "2026-11-16T11:09:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Export data from all or multiple services, such as Gmail, Chat, or Drive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:49+00:00",
+  "content_updated_at": "2026-11-16T11:09:49+00:00",
+  "path": "articles/google/2025/cfd61a00bf7571b4ab36",
+  "classification_input_hash": "3fa1a6bc4fd957f44029597770f087d7b9346410f4b0e200637f68b5548de753"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "f83a454f72cd574d8e8b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/advancing-discovery-of-better-drugs-and-medicine",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:03+00:00",
+  "title": "Advancing discovery of better drugs and medicine",
+  "published_at": "2022-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/advancing-discovery-of-better-drugs-and-medicine",
+  "description": "With the help of AlphaFold, researchers are designing more effective drugs like never before. Karen Akinsanya is President of R&D, Therapeutics, at Schrödinger in New York City. She shares her AlphaF…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "660700f9e912a848459c352690a8249804f8ef7276dedaa903aed0949793cdfd",
+  "word_count": 595,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/advancing-discovery-of-better-drugs-and-medicine",
+  "last_checked_at": "2026-11-16T11:03:05+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "using predictive structures from AlphaFold alongside our structure-refinement and drug-design software potentially allows us to design a molecule that targets a family member of interest",
+    "life-sciences": "we're focused on neurotransmitters for many neurological diseases, including conditions like schizophrenia and bipolar disorder."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:05+00:00",
+  "content_updated_at": "2026-11-16T11:03:05+00:00",
+  "path": "articles/google/2022/f83a454f72cd574d8e8b",
+  "classification_input_hash": "1624ef5f434189f373030d51fcb6e1df8ae3adf6dfb69504784db4953fb22476"
+}

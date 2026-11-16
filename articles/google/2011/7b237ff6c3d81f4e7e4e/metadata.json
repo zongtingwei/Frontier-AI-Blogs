@@ -1,0 +1,47 @@
+{
+  "id": "7b237ff6c3d81f4e7e4e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-directory.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "New version of Google Apps Directory Sync tool available for download",
+  "published_at": "2011-08-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7878576358958516238",
+  "aliases": [],
+  "feed_published_at": "2011-08-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-directory.html",
+  "language": "en",
+  "page_published_at": "2011-08-12",
+  "content_hash": "99d4bf6927271bd679e33b761b15531556eb2529f75e7e5d9438a2ff374f29a9",
+  "word_count": 89,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/08/new-version-of-google-apps-directory.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A new version of the Google Apps Directory Sync tool is now available with improvements to stability and performance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/7b237ff6c3d81f4e7e4e",
+  "classification_input_hash": "7a6885a3bc84495cd5649a9783733ce98dad6c6ee4aa4efd6d21791d31e8cdec"
+}

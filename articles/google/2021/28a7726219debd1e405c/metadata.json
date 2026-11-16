@@ -1,0 +1,43 @@
+{
+  "id": "28a7726219debd1e405c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/santa-claus-is-coming-to-town-and-we-interviewed-him",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:05+00:00",
+  "title": "Santa Claus is coming to town — and we interviewed him",
+  "published_at": "2021-12-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/santa-claus-is-coming-to-town-and-we-interviewed-him",
+  "description": "We talked to Kris Kringle himself about a few ways people around the world can get ready for the big night with help from Google.",
+  "author": {
+    "@type": "Person",
+    "name": "Jack E. Frost"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3c5e8d5396b2a6da47712108dab50be4eff9d1e9fcfe2355b9ac1110b1e113f1",
+  "word_count": 745,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/santa-claus-is-coming-to-town-and-we-interviewed-him",
+  "last_checked_at": "2026-11-16T11:06:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:12+00:00",
+  "content_updated_at": "2026-11-16T11:06:12+00:00",
+  "path": "articles/google/2021/28a7726219debd1e405c",
+  "classification_input_hash": "aba5f50103aea628cf95e25d174a46a5dd8a700bef396a78416f0bbdb085d4e0"
+}

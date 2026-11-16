@@ -1,0 +1,72 @@
+{
+  "id": "e96de98808fad62cd614",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-math",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-math",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-math"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Qwen2.5-Math: The world's leading open-sourced mathematical LLMs",
+  "published_at": "2024-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-19",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-math",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DISCORD\n🚨 Qwen2.5-Math mainly supports solving English and Chinese math problems through CoT and TIR. We do not recommend using this series of models for other tasks. Introduction A month ago, we released the first series of mathematical LLMs - Qwen2-Math - of our Qwen family. Today, we have upgraded it and open-sourced Qwen2.5-Math series, including base models Qwen2.5-Math-1.5B/7B/72B, instruction-tuned models Qwen2.5-Math-1.5B/7B/72B-Instruct, and mathematical reward model Qwen2.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-Agent",
+    "https://github.com/QwenLM/Qwen2-Math",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/spaces/Qwen/Qwen2-Math-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2-Math",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "label": "Qwen-Agent"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2-Math-Demo",
+      "label": "Huggingface"
+    }
+  ],
+  "language": "en",
+  "content_hash": "ce5ce4858e7f8c9fe7e1ef02487106e40e4b4a4ddab6ebf46b8670aaa026712f",
+  "word_count": 1275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-math",
+  "last_checked_at": "2026-11-16T11:13:39+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-863e\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen2.5-Math series models have achieved significant performance improvements compared to the Qwen2-Math series models on the Chinese and English mathematics benchmarks with CoT."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:39+00:00",
+  "content_updated_at": "2026-11-16T11:13:39+00:00",
+  "path": "articles/qwen/2024/e96de98808fad62cd614",
+  "classification_input_hash": "2a96e904210a4d07946a959fe3fd26230471cded3ea5bb43a52d95373f9fb45d"
+}

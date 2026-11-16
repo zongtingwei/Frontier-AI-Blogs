@@ -1,0 +1,47 @@
+{
+  "id": "c0dbf5ef10ccd809fab0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/02/custom-themes-mobile-app-improvements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Custom themes, mobile app improvements for Google Classroom",
+  "published_at": "2015-02-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-107934305096696201",
+  "aliases": [],
+  "feed_published_at": "2015-02-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/02/custom-themes-mobile-app-improvements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-02-25",
+  "content_hash": "7f3fa784380687d5d306c4db3353ebef439818ccbe372b64e8a3a502d1698e3e",
+  "word_count": 239,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/02/custom-themes-mobile-app-improvements.html",
+  "last_checked_at": "2026-11-16T11:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Classroom app allows students to do their work anytime, anywhere"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:27+00:00",
+  "content_updated_at": "2026-11-16T11:13:27+00:00",
+  "path": "articles/google/2015/c0dbf5ef10ccd809fab0",
+  "classification_input_hash": "ba813559cc97f7fbd41edcac8c10338ed57a1c86c8fbeb40f7e855a1df82090a"
+}

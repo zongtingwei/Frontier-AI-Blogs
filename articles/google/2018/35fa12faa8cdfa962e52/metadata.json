@@ -1,0 +1,43 @@
+{
+  "id": "35fa12faa8cdfa962e52",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-google-cloud-security-talks-during-rsa-conference-2018",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:51+00:00",
+  "title": "Announcing Google Cloud Security Talks during RSA Conference 2018",
+  "published_at": "2018-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-03-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-google-cloud-security-talks-during-rsa-conference-2018",
+  "description": "Join us for our Google Cloud Security Talks during RSA Conference 2018.",
+  "author": {
+    "@type": "Person",
+    "name": "Niels Provos"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cb26f662922a84074d076c53936f43a467803203b33ace096473e910608fce78",
+  "word_count": 643,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-google-cloud-security-talks-during-rsa-conference-2018",
+  "last_checked_at": "2026-11-16T11:21:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:02+00:00",
+  "content_updated_at": "2026-11-16T11:21:02+00:00",
+  "path": "articles/google/2018/35fa12faa8cdfa962e52",
+  "classification_input_hash": "f5705216e6cf6de25a2bf8544315228122535273d8841b9ed1e62c5b9350977a"
+}

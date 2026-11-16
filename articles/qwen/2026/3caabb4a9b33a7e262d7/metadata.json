@@ -8,7 +8,8 @@
   "title": "Qwen-RobotManip: Alignment Unlocks Scale for Robotic Manipulation Foundation Models",
   "published_at": "2026-06-16",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-06-16",
   "date_source": "official_feed",
@@ -36,5 +37,8 @@
   "first_archived_at": "2026-11-16T08:39:01+00:00",
   "content_updated_at": "2026-11-16T08:39:01+00:00",
   "path": "articles/qwen/2026/3caabb4a9b33a7e262d7",
-  "classification_input_hash": "3c6748f3c4fcaf3a421d1a56cd11620b6652c7fbf034a7ef6ec1a18a86470de9"
+  "classification_input_hash": "3c6748f3c4fcaf3a421d1a56cd11620b6652c7fbf034a7ef6ec1a18a86470de9",
+  "aliases": [],
+  "source_identity": "qwen:qwen-robotmanip",
+  "source_language": "en-US"
 }

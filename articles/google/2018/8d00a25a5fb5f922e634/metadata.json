@@ -1,0 +1,43 @@
+{
+  "id": "8d00a25a5fb5f922e634",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/search-files-go",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-03-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:45+00:00",
+  "title": "A smarter search for files on your phone with Files Go",
+  "published_at": "2018-03-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-03-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/search-files-go",
+  "description": "We built Files Go to help Android users free up space, find files quickly and share them offline with people nearby. Today, based on feedback we’ve heard over the last three months, we’re introducing three more features to the app to make it even more useful:File search: You should be able to search for files on your phone just like you search the internet. Files Go is now bringing Google’s expertise at search—including instant results, search history, autocomplete and filters—to file management. Now, when you open the Files tab, you can tap the search icon and find all of your files on your phone in a split second. And best of all, it works offline.Show the location of duplicates: From the start, Files Go has made it easy to free up space by removing duplicate files, but people have told us that they’d like to see where these files are located on the phone before they get deleted. So now when Files Go suggests duplicate files for removal, you can long press on the thumbnail, tap the “i” icon and see the location of the file.Remove backed up photos and videos: Files Go now works seamlessly with Google Photos. Once your photos and videos are safely backed up in Google Photos, Files Go can detect that and prompt you to delete those files so you free up more space.We’re excited for you to try these new features, and if you have any thoughts, please leave us feedback in the app.",
+  "author": {
+    "@type": "Person",
+    "name": "Joris van Mens"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "789b20dd0fc0e1080e2c28c863693c0331673131545d171809b8f2eadd940b33",
+  "word_count": 272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/search-files-go",
+  "last_checked_at": "2026-11-16T11:12:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:52+00:00",
+  "content_updated_at": "2026-11-16T11:12:52+00:00",
+  "path": "articles/google/2018/8d00a25a5fb5f922e634",
+  "classification_input_hash": "980814b939ce529000cbf52ce4b1ad0d3f11b7275e6decee1eb31668e876a89a"
+}

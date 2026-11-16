@@ -1,0 +1,17 @@
+# Google Earth AI 结合地理与健康数据预测公共卫生需求
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2026-03-13
+
+博客介绍 Earth AI 将人口动态、卫星表征、天气与当地健康数据结合，用于马拉维诊所利用率预测、邮编级麻疹疫苗覆盖率估计和澳大利亚慢性病需求分析。官方报告，与 WHO 非洲区域办事处评估的霍乱模型结合 TimesFM、PDFM 和天气数据，相比标准模型预测准确性提高超过35%；牛津研究者也用 PDFM 表征改善了巴西登革热的六个月预测。
+
+### 用途
+
+为公共卫生建模提供组合数据的参考，可用于探索诊所资源分配、识别低疫苗覆盖地区，以及提前安排疫情应对物资。
+
+### 证据与限制
+
+原文未说明霍乱准确性指标、标准模型细节或登革热提升幅度；预测改进不等于已降低发病率或死亡率。澳大利亚 PHAI 当时仍为面向部分伙伴的概念验证。
+
+[原文](https://blog.google/innovation-and-ai/technology/health/google-earth-ai-global-public-health)

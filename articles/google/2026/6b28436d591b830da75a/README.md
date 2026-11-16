@@ -1,0 +1,17 @@
+# Pomelli：用代理构建品牌手册和网站
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2026-05-19
+
+Pomelli 新增代理能力，帮助中小企业建立 Business DNA 或品牌身份。用户可上传产品资料和照片，或与代理对话；完成定义后，可生成包含定制图片、字体和颜色的品牌手册，并用几次点击设计和上线完整网站。
+
+### 用途
+
+适合中小企业从已有素材或空白起步，快速整理品牌规范并制作网站和营销内容。
+
+### 证据与限制
+
+博客引用了此前产生大量产品图、社交活动和广告，但未提供独立质量评估或具体数量验证；功能与可用性以博客介绍的当时状态为准。
+
+[原文](https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-agentic-capabilities)

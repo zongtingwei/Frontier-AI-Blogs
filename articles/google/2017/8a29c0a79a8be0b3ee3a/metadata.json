@@ -1,0 +1,56 @@
+{
+  "id": "8a29c0a79a8be0b3ee3a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/distill-communicating-the-science-of-machine-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:28+00:00",
+  "title": "Distill: Communicating the science of machine learning",
+  "published_at": "2017-03-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/distill-communicating-the-science-of-machine-learning",
+  "description": "Like every field of science, the importance of clear communication in machine learning research cannot be over-emphasised: it helps to drive forward the state-of-the art by allowing the research comm…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Shakir Mohamed"
+    },
+    {
+      "@type": "Person",
+      "name": "Helen King"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0023eff21bee72cc581d265a36880c3e5f7d90b3a3141f5b3d7c03963d5d54b8",
+  "word_count": 279,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/distill-communicating-the-science-of-machine-learning",
+  "last_checked_at": "2026-11-16T11:06:35+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:35+00:00",
+  "content_updated_at": "2026-11-16T11:06:35+00:00",
+  "path": "articles/google/2017/8a29c0a79a8be0b3ee3a",
+  "classification_input_hash": "11d7b6014d087097de2b6d513b9325a1fe97459173d495f87e7acaf6c8d1c54e"
+}

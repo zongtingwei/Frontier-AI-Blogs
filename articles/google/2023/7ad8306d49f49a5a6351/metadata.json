@@ -1,0 +1,47 @@
+{
+  "id": "7ad8306d49f49a5a6351",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/01/voice-features-google-docs-slides-improvements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Improvements to voice features in Google Docs and Slides",
+  "published_at": "2023-01-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8961143670160405279",
+  "aliases": [],
+  "feed_published_at": "2023-01-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/01/voice-features-google-docs-slides-improvements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-01-09",
+  "content_hash": "23faf7e053e9fac2b115e2369172caa6a52870a6c00404669a9ea9621abea3ef",
+  "word_count": 222,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/01/voice-features-google-docs-slides-improvements.html",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Type and edit by speaking in Google Docs or in Google Slides speaker notes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2023/7ad8306d49f49a5a6351",
+  "classification_input_hash": "77fac87174c792e4b2b32c0bd2ebd06694a232e438dea82c1d6e08517f529204"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "7d66db2e037aa5621981",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-labs-imagefx-textfx-generative-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:02+00:00",
+  "title": "Try ImageFX and MusicFX, our newest generative AI tools in Labs",
+  "published_at": "2024-02-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-labs-imagefx-textfx-generative-ai",
+  "description": "ImageFX, MusicFX and TextFX help you bring your most creative ideas to life with Google’s latest AI capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Kristin Yim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a51ed823abcad94b724c79b03d93844c559039e4372505f671773778b102a789",
+  "word_count": 554,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-labs-imagefx-textfx-generative-ai",
+  "last_checked_at": "2026-11-16T11:08:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "With feedback and improvements to our underlying MusicLM model, we’re enabling new capabilities like higher-quality audio and faster music generation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:09+00:00",
+  "content_updated_at": "2026-11-16T11:08:09+00:00",
+  "path": "articles/google/2024/7d66db2e037aa5621981",
+  "classification_input_hash": "4bfc0bc3c32679e5e989a79950582cc907f3f2aa83cb9514a46746e6192355b7"
+}

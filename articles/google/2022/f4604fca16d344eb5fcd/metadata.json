@@ -1,0 +1,70 @@
+{
+  "id": "f4604fca16d344eb5fcd",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/probing-image-language-transformers-for-verb-understanding",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:48+00:00",
+  "title": "Probing Image-Language Transformers for Verb Understanding",
+  "published_at": "2022-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/probing-image-language-transformers-for-verb-understanding",
+  "description": "Multimodal Image-Language transformers have achieved impressive results on a variety of tasks that rely on fine-tuning (e.g., visual question answering and image retrieval). We are interested in shed…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lisa Anne Hendricks"
+    },
+    {
+      "@type": "Person",
+      "name": "Aida Nematzadeh"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/multimodal_transformers",
+    "https://github.com/deepmind/svo_probes",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/multimodal_transformers",
+      "label": "benchmark"
+    },
+    {
+      "url": "https://github.com/deepmind/svo_probes",
+      "label": "models"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "676a2d71709a00e16a7e4f5b9963695dd0d402e09d1b02818498c3c3ae9784ed",
+  "word_count": 698,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/probing-image-language-transformers-for-verb-understanding",
+  "last_checked_at": "2026-11-16T11:03:56+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We developed SVO-Probes to better evaluate potential limitations in verb understanding in current models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:56+00:00",
+  "content_updated_at": "2026-11-16T11:03:56+00:00",
+  "path": "articles/google/2022/f4604fca16d344eb5fcd",
+  "classification_input_hash": "68508e40da9627c9f9245921a4f64886fbe73cec163f37bc7a878ce3730beeac"
+}

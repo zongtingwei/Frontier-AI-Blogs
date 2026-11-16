@@ -1,0 +1,46 @@
+{
+  "id": "b8b65fd524b640cafbee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-datacommons",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:24+00:00",
+  "title": "We’re making public data more usable for AI developers with the Data Commons MCP Server.",
+  "published_at": "2025-09-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-datacommons",
+  "description": "Today marks the launch of the Data Commons Model Context Protocol (MCP) Server, which allows developers to query our connected public data with simple, natural language.…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7513b607414db74a0eef405602bd96a101e69b32ae9e55f514618d03526a964e",
+  "word_count": 150,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-datacommons",
+  "last_checked_at": "2026-11-16T11:07:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today marks the launch of the Data Commons Model Context Protocol (MCP) Server, which allows developers to query our connected public data with simple, natural language.",
+    "productivity": "This means Data Commons’ public datasets are instantly accessible and actionable for AI developers and data scientists—without the need for custom code or complex API interactions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:31+00:00",
+  "content_updated_at": "2026-11-16T11:07:31+00:00",
+  "path": "articles/google/2025/b8b65fd524b640cafbee",
+  "classification_input_hash": "889520f3d02f2b6d47ac6f467e2a00253b8a369fed7155db2e242efbe25d8db2"
+}

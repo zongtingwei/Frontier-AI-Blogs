@@ -1,0 +1,47 @@
+{
+  "id": "01be3f766f692adeaae7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/use-dynamic-security-groups-for-group.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Use dynamic security groups for group based policies",
+  "published_at": "2021-07-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-424051932515470082",
+  "aliases": [],
+  "feed_published_at": "2021-07-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/use-dynamic-security-groups-for-group.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-26",
+  "content_hash": "f014639a537e336b249acf7778cdd7958c604e762df8100107bd0d93fba6f802",
+  "word_count": 222,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/use-dynamic-security-groups-for-group.html",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Further, this reduces manual work for Admins and helps improve security by relying on external source of truth systems for user attributes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/01be3f766f692adeaae7",
+  "classification_input_hash": "79632d0b442ba9f4b8ade2a67f9a50a1c2cd748d51d2cef633d93980b0f66b8a"
+}

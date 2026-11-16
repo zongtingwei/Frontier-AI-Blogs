@@ -1,0 +1,51 @@
+{
+  "id": "b20910edbfba7f89d65e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "PaLM: Scaling Language Modeling with Pathways",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2204.02311",
+  "canonical_url": "https://arxiv.org/pdf/2204.02311",
+  "final_url": "https://arxiv.org/pdf/2204.02311",
+  "aliases": [
+    "https://arxiv.org/pdf/2204.02311"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/b20910edbfba7f89d65e",
+  "content_hash": "b8755ae8b60f856b13a916be4c134f9080f8cabfad7f6244af2cc0bb92f15ff8",
+  "file_hash": "1e88f1f3027cd1abecb1713c1c08a89137c7730582549ec7ca78ca329f3f975d",
+  "file_path": "files/1e88f1f3027cd1abecb1713c1c08a89137c7730582549ec7ca78ca329f3f975d.pdf",
+  "pages": 87,
+  "extraction_quality": {
+    "pages": 87,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1e88f1f3027cd1abecb1713c1c08a89137c7730582549ec7ca78ca329f3f975d",
+      "content_hash": "b8755ae8b60f856b13a916be4c134f9080f8cabfad7f6244af2cc0bb92f15ff8",
+      "path": "files/1e88f1f3027cd1abecb1713c1c08a89137c7730582549ec7ca78ca329f3f975d.pdf",
+      "archived_at": "2026-11-16T15:32:41+00:00"
+    }
+  ],
+  "word_count": 45652,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:41+00:00",
+  "last_checked_at": "2026-11-16T15:32:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/making-robots-more-helpful-with-language"
+  ],
+  "content_updated_at": "2026-11-16T15:32:41+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:41+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2e1768a3b40fe1c9fbad",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/collaborate-with-gemini-drive-mobile-ios-android.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Collaborate with Gemini in Google Drive now available on mobile",
+  "published_at": "2025-09-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1105091738861614648",
+  "aliases": [],
+  "feed_published_at": "2025-09-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/collaborate-with-gemini-drive-mobile-ios-android.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-29",
+  "content_hash": "54da2def5e56b023a8f7f70688d0639704d9e8cda08f87f5d83c1d32c9536a62",
+  "word_count": 315,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/collaborate-with-gemini-drive-mobile-ios-android.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Discuss a topic that requires synthesizing information from one or more files in your Drive, either across your files or within a specific folder."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/2e1768a3b40fe1c9fbad",
+  "classification_input_hash": "05d73708199b7b8f8830caf2ff79ba7b62f5bdaed18a2bba6268557c311d2bb1"
+}

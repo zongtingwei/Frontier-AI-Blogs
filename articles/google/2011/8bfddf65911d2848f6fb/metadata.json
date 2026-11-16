@@ -1,0 +1,47 @@
+{
+  "id": "8bfddf65911d2848f6fb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/11/deprecation-of-gmail-app-for-blackberry.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Deprecation of Gmail App for BlackBerry",
+  "published_at": "2011-11-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1838523663732470815",
+  "aliases": [],
+  "feed_published_at": "2011-11-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/11/deprecation-of-gmail-app-for-blackberry.html",
+  "language": "en",
+  "page_published_at": "2011-11-08",
+  "content_hash": "a3748b48cf1e2477737253b0ee81474f1086d8f3cb86c230c050ecd9fc4530ec",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/11/deprecation-of-gmail-app-for-blackberry.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "end support for the Gmail App for Blackberry"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/8bfddf65911d2848f6fb",
+  "classification_input_hash": "16eceba1e42b9ae63b6f868227bc1830b3fb211cef9788c77a3227c036c15132"
+}

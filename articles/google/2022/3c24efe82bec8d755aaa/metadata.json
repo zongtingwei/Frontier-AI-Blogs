@@ -1,0 +1,47 @@
+{
+  "id": "3c24efe82bec8d755aaa",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/06/updated-timing-for-gmail-integrated-view.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Updated timeline for the new integrated view for Gmail",
+  "published_at": "2022-06-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1805373675377332654",
+  "aliases": [],
+  "feed_published_at": "2022-06-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/06/updated-timing-for-gmail-integrated-view.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-06-28",
+  "content_hash": "11a9f9e87d0e2b7e293e2ff217001bf1da2a116ca03bf62ee0ca72feeaf81081",
+  "word_count": 425,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/06/updated-timing-for-gmail-integrated-view.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allows you to easily switch between your inbox, important conversations, and join meetings without having to switch between tabs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/3c24efe82bec8d755aaa",
+  "classification_input_hash": "0edc8c9e61267bc34b8ab2ae904a4e92c26c86eb7d0ad8cb5a874b641eb91657"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "2d6c2ccc958f211c199e",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "OFA: Unifying Architectures, Tasks, and Modalities Through a Simple Sequence-to-Sequence Learning Framework",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2202.03052",
+  "canonical_url": "https://arxiv.org/pdf/2202.03052",
+  "final_url": "https://arxiv.org/pdf/2202.03052",
+  "aliases": [
+    "https://arxiv.org/pdf/2202.03052"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/qwen/undated/2d6c2ccc958f211c199e",
+  "content_hash": "cfcba3cc5c1700f4ac719cb028ad9e3c13e52320e7374e7d23c34f0ee855b7f2",
+  "file_hash": "d06504e087798fe26d48b231a9054c961500d307bc74265937998daf7396d52e",
+  "file_path": "files/d06504e087798fe26d48b231a9054c961500d307bc74265937998daf7396d52e.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d06504e087798fe26d48b231a9054c961500d307bc74265937998daf7396d52e",
+      "content_hash": "cfcba3cc5c1700f4ac719cb028ad9e3c13e52320e7374e7d23c34f0ee855b7f2",
+      "path": "files/d06504e087798fe26d48b231a9054c961500d307bc74265937998daf7396d52e.pdf",
+      "archived_at": "2026-11-16T15:36:05+00:00"
+    }
+  ],
+  "word_count": 12702,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-16T15:36:05+00:00",
+  "last_checked_at": "2026-11-16T15:36:05+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwenlm.github.io/blog/ofa"
+  ],
+  "content_updated_at": "2026-11-16T15:36:05+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:36:05+00:00"
+}

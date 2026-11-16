@@ -1,0 +1,47 @@
+{
+  "id": "d8de18c3d7c950b29db4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/02/google-hangouts-temporary-issues-with-firefox.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Google Hangouts temporarily won’t support phone and video calls on Mozilla Firefox ",
+  "published_at": "2017-02-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2041118665354768786",
+  "aliases": [],
+  "feed_published_at": "2017-02-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/02/google-hangouts-temporary-issues-with-firefox.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-02-24",
+  "content_hash": "c740c09ecb4e71079803c9c3f5d8a1153cf54e9c7818a0f8257117bb440430a8",
+  "word_count": 256,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/02/google-hangouts-temporary-issues-with-firefox.html",
+  "last_checked_at": "2026-11-16T11:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "if you need to make phone or video calls from Hangouts, we encourage you and your employees to temporarily switch to one of the supported browsers below"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:57+00:00",
+  "content_updated_at": "2026-11-16T11:12:57+00:00",
+  "path": "articles/google/2017/d8de18c3d7c950b29db4",
+  "classification_input_hash": "68a05ceb3107634c72e23bad9cc0b0ac35d5b6886ddbdae3b03513e43f150e05"
+}

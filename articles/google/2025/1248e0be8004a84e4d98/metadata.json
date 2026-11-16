@@ -1,0 +1,43 @@
+{
+  "id": "1248e0be8004a84e4d98",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/ai-futures-fund",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:10+00:00",
+  "title": "Helping startups build what’s next with the AI Futures Fund",
+  "published_at": "2025-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/ai-futures-fund",
+  "description": "The AI Futures Fund is a new initiative from Google that invests in and works with startups.",
+  "author": {
+    "@type": "Person",
+    "name": "Jonathan Silber"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "546532c0f1c26a8f21f5b2167f5890c5d234b1f4d488b6a392e90c95143937ae",
+  "word_count": 411,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/ai-futures-fund",
+  "last_checked_at": "2026-11-16T11:19:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:22+00:00",
+  "content_updated_at": "2026-11-16T11:19:22+00:00",
+  "path": "articles/google/2025/1248e0be8004a84e4d98",
+  "classification_input_hash": "b14317cc5d2dbcbbb64a744c024ff2eca008cec53eab6883ad7584e1a92a262e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bcb6a861dd4d42da83f8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/ask-responders-for-rating-in-google-forms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Ask responders for a rating in Google Forms",
+  "published_at": "2024-10-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8568911989127305448",
+  "aliases": [],
+  "feed_published_at": "2024-10-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/ask-responders-for-rating-in-google-forms.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-07",
+  "content_hash": "b31b916c3c8b4474c2e733e371a2a77efaf3ec31f3b79ff9d3d6c5b6a61c40af",
+  "word_count": 248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/ask-responders-for-rating-in-google-forms.html",
+  "last_checked_at": "2026-11-16T11:10:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this update, you'll be able to analyze responses to these questions (e.g. average rating of responses and visual distributions of ratings) using the summary tab of the responses section."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:04+00:00",
+  "content_updated_at": "2026-11-16T11:10:04+00:00",
+  "path": "articles/google/2024/bcb6a861dd4d42da83f8",
+  "classification_input_hash": "96a30451831e3bcd72b4529d4e2aa59d973873bd89524b8e15ccd4bf1858476d"
+}

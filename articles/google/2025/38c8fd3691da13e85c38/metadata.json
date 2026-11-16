@@ -1,0 +1,47 @@
+{
+  "id": "38c8fd3691da13e85c38",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-public-notebooks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:44+00:00",
+  "title": "NotebookLM is adding a new way to share your own notebooks publicly.",
+  "published_at": "2025-06-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-public-notebooks",
+  "description": "Many people who use NotebookLM already share their notebooks with classmates, coworkers, students and friends. Today, we're making sharing and curation easier — with pub…",
+  "author": {
+    "@type": "Person",
+    "name": "Tin-Yun Ho"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d6c22f3c681457c5015a88d8ac5551034ba106fece94863150ca9a0563b7d04a",
+  "word_count": 184,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-public-notebooks",
+  "last_checked_at": "2026-11-16T11:18:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can share a notebook publicly with anyone using NotebookLM with a single link"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:55+00:00",
+  "content_updated_at": "2026-11-16T11:18:55+00:00",
+  "path": "articles/google/2025/38c8fd3691da13e85c38",
+  "classification_input_hash": "1c9acadb54c7c04fa829bfed7957f033da106c9175d22d2b0e306a16f88f22ff"
+}

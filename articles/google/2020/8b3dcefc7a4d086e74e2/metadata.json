@@ -1,0 +1,49 @@
+{
+  "id": "8b3dcefc7a4d086e74e2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/support-public-health-workers-fighting-covid-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-04-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:56+00:00",
+  "title": "Support for public health workers fighting COVID-19",
+  "published_at": "2020-04-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-04-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/support-public-health-workers-fighting-covid-19",
+  "description": "With the start of National Public Health Week in the U.S., we're beginning a series of Doodles to recognize public health workers responding to COVID-19.",
+  "author": {
+    "@type": "Person",
+    "name": "Karen DeSalvo, MD, M.P.H."
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fcff5f041d4e22bada080bd8cd877f99dd87fee554695986e51a896b1ba893af",
+  "word_count": 543,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/support-public-health-workers-fighting-covid-19",
+  "last_checked_at": "2026-11-16T11:12:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "These reports are designed to inform public health officials as they implement and refine social distancing measures designed to prevent the spread of the virus, while protecting essential movement.",
+    "life-sciences": "scientists, like epidemiologists, field researchers, and lab scientists and technicians working to better understand the virus, find new cases, and track and predict and prevent its spread."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:04+00:00",
+  "content_updated_at": "2026-11-16T11:12:04+00:00",
+  "path": "articles/google/2020/8b3dcefc7a4d086e74e2",
+  "classification_input_hash": "6cfde5598bc2b6ac65916fcfc131dbb8b1579a3cc5fb1810382a16e03fcdff36"
+}

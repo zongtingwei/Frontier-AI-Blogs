@@ -1,0 +1,49 @@
+{
+  "id": "81eb4c3a3b2045fee17a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-google-cloud-november-2020",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:10+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in November",
+  "published_at": "2020-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-google-cloud-november-2020",
+  "description": "Get the latest from the Google Cloud blog on remote working with help from Google Workspace and Chromebooks, machine learning (ML) and more in cloud technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "684f09f2332ea9b658187a1b5c5799ec76547605456654f8fc7ca6d8c4195c4c",
+  "word_count": 885,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/what-was-new-google-cloud-november-2020",
+  "last_checked_at": "2026-11-16T11:20:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Viessmann transitions employees to Google Workspace and Chrome Enterprise",
+    "life-sciences": "Google and Harvard partner to improve COVID-19 forecasts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:21+00:00",
+  "content_updated_at": "2026-11-16T11:20:21+00:00",
+  "path": "articles/google/2020/81eb4c3a3b2045fee17a",
+  "classification_input_hash": "181f157a0b695a9de3d461aa86f31988c6f01546a1e671615ed5c82d9714de30"
+}

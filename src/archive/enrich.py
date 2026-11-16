@@ -50,6 +50,20 @@ def chinese(rec, key, provider, stop):
             items = json.loads(choice['message']['content'])['summaries']
             if len(items) != 1:
                 raise ValueError('Invalid Chinese summary count')
+            # PDF extraction introduces page headers, line wraps and ligatures
+            # that make model-selected anchors unreliable. For reports, keep
+            # the model's substantive fields but replace only the evidence
+            # anchor with a short exact excerpt from the archived source.
+            if rec.get('kind') == 'model_report':
+                item = items[0]
+                item['article_id'] = rec['id']
+                body = text.split('\n\n', 2)[2]
+                candidates = [line.strip() for line in body.splitlines()
+                              if line.strip() and not line.startswith('## Page')]
+                anchor = next((line for line in candidates
+                               if len(line.split()) >= 6 and len(line.split()) <= 25), None)
+                if anchor:
+                    item['source_anchor'] = anchor
             errors = zh.validate_summary(items[0], rec, text)
             if errors:
                 issues = errors

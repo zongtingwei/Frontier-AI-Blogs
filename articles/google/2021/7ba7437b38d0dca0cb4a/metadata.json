@@ -1,0 +1,50 @@
+{
+  "id": "7ba7437b38d0dca0cb4a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:34+00:00",
+  "title": "Making every day safer with Google",
+  "published_at": "2021-02-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-2021",
+  "description": "Today, as we celebrate Safer Internet Day, we’re sharing the progress we’ve made to create a safer internet.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [
+    "https://blog.google/documents/99/US_Google_Infographics_0208.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://blog.google/documents/99/US_Google_Infographics_0208.pdf",
+      "label": "50% of Americans"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "269e868685609fa09315db49b0e16dd8841bae7559e378f0f8591cf51eb184dc",
+  "word_count": 813,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-2021",
+  "last_checked_at": "2026-11-16T11:11:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:42+00:00",
+  "content_updated_at": "2026-11-16T11:11:42+00:00",
+  "path": "articles/google/2021/7ba7437b38d0dca0cb4a",
+  "classification_input_hash": "b1881c58e6ae259c337dcc7b396fdf8837d3752be6cc3773d4994fff9ee2244f"
+}

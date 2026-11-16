@@ -1,0 +1,73 @@
+{
+  "id": "75c5497d500eeb62425d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/strengthening-our-partnership-with-the-uk-government-to-support-prosperity-and-security-in-the-ai-era",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:20+00:00",
+  "title": "Strengthening our partnership with the UK government to support prosperity and security in the AI era",
+  "published_at": "2025-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/strengthening-our-partnership-with-the-uk-government-to-support-prosperity-and-security-in-the-ai-era",
+  "description": "We're collaborating with the UK government to accelerate progress in science, education, national security and more.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Lila Ibrahim"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Owen Larter"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_nov25.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_nov25.pdf",
+      "label": "5.5 percentage points"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4afdfc4c23699f0df8abc255d792add9d381c8bf18a72da0a2260e85dc60cf89",
+  "word_count": 953,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/strengthening-our-partnership-with-the-uk-government-to-support-prosperity-and-security-in-the-ai-era",
+  "last_checked_at": "2026-11-16T11:06:24+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini helped save teachers an average of [10 hours per week](https://www.youtube.com/watch?v=oouEQqwiqWw) by streamlining administrative work and brainstorming engaging lesson content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:24+00:00",
+  "content_updated_at": "2026-11-16T11:06:24+00:00",
+  "path": "articles/google/2025/75c5497d500eeb62425d",
+  "classification_input_hash": "c3ab92b1a3d98cbb326c7dc3b1c68ac28f10279e65d7b28d5f7ff8c12ad47e73"
+}

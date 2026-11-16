@@ -1,0 +1,49 @@
+{
+  "id": "749700ddeaf8e77f2d10",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-gemini-pro-imagen-duet-ai-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:06+00:00",
+  "title": "Gemini API and more new AI tools for developers and enterprises",
+  "published_at": "2023-12-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-gemini-pro-imagen-duet-ai-update",
+  "description": "Launching Gemini Pro via the Gemini API and four more AI tools: Imagen 2, MedLM, and Duet AI for Developers and Duet AI in Security Operations.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ae3bf263a1948b4c07cb530ce9e870d2e75040189747883c07d7cb9ff5be2209",
+  "word_count": 548,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-gemini-pro-imagen-duet-ai-update",
+  "last_checked_at": "2026-11-16T11:08:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "can deliver improved results in areas where text-to-image tools often struggle, including rendering text in multiple languages.",
+    "productivity": "offers AI-powered code and chat assistance to help users build applications inside their favorite code editor and software development lifecycle tools."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:13+00:00",
+  "content_updated_at": "2026-11-16T11:08:13+00:00",
+  "path": "articles/google/2023/749700ddeaf8e77f2d10",
+  "classification_input_hash": "d5f5d6e005d0965ca2394e67affedece049501027f9de7ffa659f2c375ab7902"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "d2a6f606ff8d20817568",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/meet-the-students-that-are-changing-the-world-through-technology",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-07-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "title": "Meet the students that are changing the world through technology",
+  "published_at": "2024-07-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-07-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/meet-the-students-that-are-changing-the-world-through-technology",
+  "description": "Meet the winners of this year’s Google for Developers Solution Challenge.",
+  "author": {
+    "@type": "Person",
+    "name": "Jeanine Banks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "582e6ca5d5355efbcd0d9762805135e9b49b25a04fed2d92da40bc64c210c50c",
+  "word_count": 907,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/meet-the-students-that-are-changing-the-world-through-technology",
+  "last_checked_at": "2026-11-16T11:10:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Their solution, ATTI, is a mobile app featuring a friendly voice assistant designed to help individuals with mild dementia manage memory loss."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:20+00:00",
+  "content_updated_at": "2026-11-16T11:10:20+00:00",
+  "path": "articles/google/2024/d2a6f606ff8d20817568",
+  "classification_input_hash": "6a203b4fbbf0c03c6fb7c8dcf4d795b9a4baf77928e7602171463301ea435a7a"
+}

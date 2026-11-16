@@ -1,0 +1,43 @@
+{
+  "id": "e5d95fbc06958ac093be",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-protects-your-privacy-and-keeps-you-control-your-ad-experience",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:26+00:00",
+  "title": "How Google protects your privacy and keeps you in control of your ad experience",
+  "published_at": "2022-01-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-protects-your-privacy-and-keeps-you-control-your-ad-experience",
+  "description": "Whether you’re managing your inbox, browsing the web, or interacting with ads, we know that your privacy is a top priority. That’s why this week, to celebrate Data Privacy Day, we’re highlighting how we keep you safe online – and reminding you of the controls available to you.",
+  "author": {
+    "@type": "Person",
+    "name": "Karin Hennessy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "efc20fee2ef97a1b76a9deec3f3cddfc16bebfe9fdf314ffc79fe657bad6c9a6",
+  "word_count": 692,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-protects-your-privacy-and-keeps-you-control-your-ad-experience",
+  "last_checked_at": "2026-11-16T11:02:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:33+00:00",
+  "content_updated_at": "2026-11-16T11:02:33+00:00",
+  "path": "articles/google/2022/e5d95fbc06958ac093be",
+  "classification_input_hash": "3f1e7eccbbdab4b988a2eb9a27c7426e70f1b22b5165d8d356b2aea42d000e1e"
+}

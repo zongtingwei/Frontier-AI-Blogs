@@ -1,0 +1,47 @@
+{
+  "id": "4a2b439f2c9ce3bf78d4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-robotics-video",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:19+00:00",
+  "title": "Take a closer look at our new Gemini models for robotics.",
+  "published_at": "2025-03-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-12",
+  "canonical_url": "https://blog.google/feed/gemini-robotics-video",
+  "description": "Today, Google DeepMind announced a new family of Gemini models designed for robotics. Gemini Robotics is a vision-language-action (VLA) model that takes natural language…",
+  "author": {
+    "@type": "Person",
+    "name": "Phil Esposito"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "77c0aa4319f82180d9e30609766130d06042bc43eab864415dccefa2980ee141",
+  "word_count": 117,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/feed/gemini-robotics-video",
+  "last_checked_at": "2026-11-16T11:35:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Robotics is a vision-language-action (VLA) model that takes natural language and images as input and outputs actions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:30+00:00",
+  "content_updated_at": "2026-11-16T11:35:30+00:00",
+  "path": "articles/google/2025/4a2b439f2c9ce3bf78d4",
+  "classification_input_hash": "62562fb3c1ba19055536b273899c29e37abb28da8ac87616c2826e2a9bcde582"
+}

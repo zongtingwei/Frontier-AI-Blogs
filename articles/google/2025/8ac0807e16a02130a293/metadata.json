@@ -1,0 +1,47 @@
+{
+  "id": "8ac0807e16a02130a293",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/a-new-web-address-for-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "A new web address for Google Chat",
+  "published_at": "2025-12-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8403335514509503489",
+  "aliases": [],
+  "feed_published_at": "2025-12-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:18+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/a-new-web-address-for-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-11",
+  "content_hash": "3670afccb3c4e97ee8d04d1c3d9083952edcdef62f7e7764135de66b6eb55d10",
+  "word_count": 347,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/a-new-web-address-for-google-chat.html",
+  "last_checked_at": "2026-11-16T11:09:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If you've created an extension that works with Chat, you'll need to make sure it's compatible with the new chat.google.com web address."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:18+00:00",
+  "content_updated_at": "2026-11-16T11:09:18+00:00",
+  "path": "articles/google/2025/8ac0807e16a02130a293",
+  "classification_input_hash": "e9bc7269c50e70b9ebbd8e86d97555031f97d5c975c2e368078c189f796a15ce"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "398173dd9112703c6703",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2610.05699",
+  "canonical_url": "https://arxiv.org/pdf/2610.05699",
+  "final_url": "https://arxiv.org/pdf/2610.05699",
+  "aliases": [
+    "https://arxiv.org/pdf/2610.05699"
+  ],
+  "published_at": "2026-10-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/398173dd9112703c6703",
+  "content_hash": "4d7e2bf1889fdb8cab6128f6a26f3993f463e28ab4f370330097ee83857e75b5",
+  "file_hash": "d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81",
+  "file_path": "files/d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81.pdf",
+  "pages": 41,
+  "extraction_quality": {
+    "pages": 41,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81",
+      "content_hash": "4d7e2bf1889fdb8cab6128f6a26f3993f463e28ab4f370330097ee83857e75b5",
+      "path": "files/d5f791ca6e2aa8ae083cc92a4f7faa396773c176515179d11dbd1df5afae9e81.pdf",
+      "archived_at": "2026-11-16T15:35:50+00:00"
+    }
+  ],
+  "word_count": 19286,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:50+00:00",
+  "last_checked_at": "2026-11-16T15:35:50+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/google-earth-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:35:50+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:50+00:00"
+}

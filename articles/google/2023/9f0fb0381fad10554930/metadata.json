@@ -1,0 +1,51 @@
+{
+  "id": "9f0fb0381fad10554930",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Model evaluation for extreme risks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2305.15324",
+  "canonical_url": "https://arxiv.org/pdf/2305.15324",
+  "final_url": "https://arxiv.org/pdf/2305.15324",
+  "aliases": [
+    "https://arxiv.org/pdf/2305.15324"
+  ],
+  "published_at": "2023-05-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/9f0fb0381fad10554930",
+  "content_hash": "5612e84da1662bd92301c47801182ba5a4e3775c1785a513402f09afdfe41f39",
+  "file_hash": "ecf79ca43258103066592940d96e4c050ec1c4c6e99fcf3c2ea524b21aff817f",
+  "file_path": "files/ecf79ca43258103066592940d96e4c050ec1c4c6e99fcf3c2ea524b21aff817f.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ecf79ca43258103066592940d96e4c050ec1c4c6e99fcf3c2ea524b21aff817f",
+      "content_hash": "5612e84da1662bd92301c47801182ba5a4e3775c1785a513402f09afdfe41f39",
+      "path": "files/ecf79ca43258103066592940d96e4c050ec1c4c6e99fcf3c2ea524b21aff817f.pdf",
+      "archived_at": "2026-11-16T15:31:22+00:00"
+    }
+  ],
+  "word_count": 8748,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:22+00:00",
+  "last_checked_at": "2026-11-16T15:31:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/an-early-warning-system-for-novel-ai-risks"
+  ],
+  "content_updated_at": "2026-11-16T15:31:22+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:22+00:00"
+}

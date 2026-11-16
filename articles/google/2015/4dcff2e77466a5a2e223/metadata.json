@@ -1,0 +1,43 @@
+{
+  "id": "4dcff2e77466a5a2e223",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/android-is-ready-for-work",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-02-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:24+00:00",
+  "title": "Android is ready for work",
+  "published_at": "2015-02-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-02-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/android-is-ready-for-work",
+  "description": "Today we're announcing the Android for Work program to tap the business and innovation potential of Android devices.",
+  "author": {
+    "@type": "Person",
+    "name": "Rajen Sheth"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "20d369f565565ecbb327e2d8d09c6a8d3c5bc019f3ad9264ad450f5d3354fe03",
+  "word_count": 582,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/android-is-ready-for-work",
+  "last_checked_at": "2026-11-16T11:20:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:35+00:00",
+  "content_updated_at": "2026-11-16T11:20:35+00:00",
+  "path": "articles/google/2015/4dcff2e77466a5a2e223",
+  "classification_input_hash": "31ddd6870ccc42b68cfd5378449e09e8e5348c3a99b8632dc564b88f787371d8"
+}

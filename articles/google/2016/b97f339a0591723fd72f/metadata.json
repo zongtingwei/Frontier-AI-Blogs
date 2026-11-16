@@ -1,0 +1,43 @@
+{
+  "id": "b97f339a0591723fd72f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/10-things-you-may-have-missed-at-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-03-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "title": "10 things you may have missed at Google I/O",
+  "published_at": "2016-05-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-03-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/10-things-you-may-have-missed-at-google",
+  "description": "A peek at Google I/O beyond the keynote.",
+  "author": {
+    "@type": "Person",
+    "name": "Emily Wood"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4b5e03d598e501c75572e18cf194b3c817a5855867a72cc515e5bede0a048d6f",
+  "word_count": 1013,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/10-things-you-may-have-missed-at-google",
+  "last_checked_at": "2026-11-16T11:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:03+00:00",
+  "content_updated_at": "2026-11-16T11:13:03+00:00",
+  "path": "articles/google/2016/b97f339a0591723fd72f",
+  "classification_input_hash": "02b9a735b6e39ef60a218ecbbea4ca09e2cd54c5fe2448c96cd180e2089beb51"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "60d9197e3c44576538e7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/jira-and-confluence-app-integrated-with-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Integrate Jira with Gmail to create, update, and track work items directly in your inbox",
+  "published_at": "2025-06-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-150593730848578554",
+  "aliases": [],
+  "feed_published_at": "2025-06-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/jira-and-confluence-app-integrated-with-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-02",
+  "content_hash": "2f9de53f3b7798ea1cde6bfca2a5f1ac4eb9ea346ffd9a4c4c91cff2578b6ec0",
+  "word_count": 206,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/jira-and-confluence-app-integrated-with-gmail.html",
+  "last_checked_at": "2026-11-16T11:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can now create new Jira issues, view up-to-date information about existing issues, and take action all directly from Gmail."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:43+00:00",
+  "content_updated_at": "2026-11-16T11:09:43+00:00",
+  "path": "articles/google/2025/60d9197e3c44576538e7",
+  "classification_input_hash": "2e804bb8c5a77328a8f3727dd1ea026d33053137d7c2a89b252af941d6a64c54"
+}

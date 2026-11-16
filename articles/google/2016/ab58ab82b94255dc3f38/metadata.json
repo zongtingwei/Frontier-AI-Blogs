@@ -1,0 +1,47 @@
+{
+  "id": "ab58ab82b94255dc3f38",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/09/view-deleted-files-with-latest-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "View deleted files with the latest Google Docs, Sheets, and Slides Android apps",
+  "published_at": "2016-09-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6525160312744522959",
+  "aliases": [],
+  "feed_published_at": "2016-09-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/09/view-deleted-files-with-latest-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-09-29",
+  "content_hash": "24da5b0d1c41d2bbd96bd3540b85979d22cb7c6d5be8a5eaeedbe10c781cfa90",
+  "word_count": 155,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/09/view-deleted-files-with-latest-google.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "make it possible to retrieve trashed files you unexpectedly need or accidentally delete"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/ab58ab82b94255dc3f38",
+  "classification_input_hash": "d4ed2a9d21e578053b2668e6996b2594fd30ea22060a1112899e67bfd96804f9"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cc6ccad9fb00d56ec371",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2023-100-announcements",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:10+00:00",
+  "title": "100 things we announced at I/O 2023",
+  "published_at": "2023-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2023-100-announcements",
+  "description": "Google I/O 2023 was filled with news and launches — here are 100 things announced at I/O.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a10b486c7a301dc45c2d046fa4ade889f91da9d7b243cdce064c30d928393bdf",
+  "word_count": 3189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2023-100-announcements",
+  "last_checked_at": "2026-11-16T11:07:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini, our first model created from the ground up to be multimodal, highly capable at different sizes and efficient at integrating with other tools and APIs.",
+    "productivity": "New Sheets AI tools can automate data classification and help you organize events and projects to track and analyze your data faster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:17+00:00",
+  "content_updated_at": "2026-11-16T11:07:17+00:00",
+  "path": "articles/google/2023/cc6ccad9fb00d56ec371",
+  "classification_input_hash": "92bf26d54dcb040dc91b77c3713963d4d0c7e783fa8e1d44f6cc953142ad8f2d"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ca7aad05a16668d9a5dd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/five-things-you-can-do-right-now-to-stay-safer-online",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:22+00:00",
+  "title": "Five things you can do right now to stay safer online",
+  "published_at": "2019-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-02-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/five-things-you-can-do-right-now-to-stay-safer-online",
+  "description": "According to new research from Harris Poll and Google, most people think they’re secure online. But are they doing everything they can?",
+  "author": {
+    "@type": "Person",
+    "name": "Guemmy Kim"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/blogs/google_security_infographic.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/blogs/google_security_infographic.pdf",
+      "label": "U.S. data from a survey"
+    },
+    {
+      "url": "http://services.google.com/fh/files/blogs/google_security_infographic.pdf",
+      "label": "this infographic"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "51d67b3c05b1d7ba89676705cab70da56715861e56444ce231dfd26c3d1c28fe",
+  "word_count": 864,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/five-things-you-can-do-right-now-to-stay-safer-online",
+  "last_checked_at": "2026-11-16T11:12:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:29+00:00",
+  "content_updated_at": "2026-11-16T11:12:29+00:00",
+  "path": "articles/google/2019/ca7aad05a16668d9a5dd",
+  "classification_input_hash": "ab98574ede2dfe36bbdedb7faf20216f6e21c69e1aa20fa108bce54f05e1b774"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "4dbd35469347f622ebf2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/write-working-locations-with-the-google-calendar-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Launching in beta: programmatically write working locations with the Calendar API",
+  "published_at": "2023-06-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-124869204956847326",
+  "aliases": [],
+  "feed_published_at": "2023-06-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/write-working-locations-with-the-google-calendar-api.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/googleapis/google-api-java-client-services"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/googleapis/google-api-java-client-services",
+      "label": "Client Libraries"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2023-06-20",
+  "content_hash": "27fa9616b9a460a32af45aa8cce50a9c9814e2bdc34eb2534c234d6cb559fce4",
+  "word_count": 224,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/write-working-locations-with-the-google-calendar-api.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using the API to write a Calendar user’s working location values can help you synchronize users' working location with third-party tools"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/4dbd35469347f622ebf2",
+  "classification_input_hash": "9d0bb330c775de58fe147b396e556595860ea38dd0eb6c3b6c0e1b0ab94b814e"
+}

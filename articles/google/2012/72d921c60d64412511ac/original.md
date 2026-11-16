@@ -1,0 +1,5 @@
+# Gmail &quot;Compact&quot; density now makes conversations more dense
+
+Source: https://workspaceupdates.googleblog.com/2012/04/gmail-density-now-makes-conversations.html
+
+Gmail's "Compact" conversation view is now more dense, allowing more messages to be viewed in a web browser window.<br /><br /><b>Release track:</b> <br />Rapid<br /><br /><b>Editions included:</b> <br />Google Apps, Google Apps for Business, Government and Education<br /><br /><b>Languages included:</b> <br />All languages supported<br /><br /><b>For more information:</b> <br /><a href="https://plus.google.com/103345707817934461425/posts/FwkdxisTx5e">https://plus.google.com/103345707817934461425/posts/FwkdxisTx5e<br /></a><br /><a href="http://whatsnew.googleapps.com"><b>whatsnew.googleapps.com</b></a> <br /><a href="http://feedburner.google.com/fb/a/mailverify?uri=GoogleAppsUpdates&amp;loc=en_US"><b>Get these product update alerts by email</b></a> <br /><a href="http://fusion.google.com/add?source=atgs&feedurl=http%3A//feeds.feedburner.com/GoogleAppsUpdates"><b>Subscribe to the RSS feed of these updates</b></a>

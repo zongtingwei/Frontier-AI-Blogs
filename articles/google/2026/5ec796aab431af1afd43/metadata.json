@@ -1,0 +1,47 @@
+{
+  "id": "5ec796aab431af1afd43",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-experts-roundtable",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:44+00:00",
+  "title": "Omni experts share what excites them most about the model.",
+  "published_at": "2026-08-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-experts-roundtable",
+  "description": "We interviewed some of the experts behind Gemini Omni to hear what excites them most about the model.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c580ac49e0a4104f6767bb86e6ff86e946e3c6dc6b52aa312a2016a29c9b7eec",
+  "word_count": 176,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-experts-roundtable",
+  "last_checked_at": "2026-11-16T11:17:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Omni Flash, makes generating and editing videos as easy as having a conversation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:54+00:00",
+  "content_updated_at": "2026-11-16T11:17:54+00:00",
+  "path": "articles/google/2026/5ec796aab431af1afd43",
+  "classification_input_hash": "38f3ed1cd0bcb290fdafd4fc58f3f1eb55493e7755fe2f4dda173b4f645deed3"
+}

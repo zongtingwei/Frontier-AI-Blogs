@@ -1,0 +1,58 @@
+{
+  "id": "8cbdc2a6cd0b58739a64",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/why-doesnt-streams-use-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:45+00:00",
+  "title": "Why doesn't Streams use AI?",
+  "published_at": "2017-11-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/why-doesnt-streams-use-ai",
+  "description": "One of the questions I’m most often asked about Streams, our secure mobile healthcare app, is “why is DeepMind making something that doesn’t use artificial intelligence?”",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "c93ea9e0a4bbe3aafa41937a5cd4efa784b853ca42a76e5ffc273d01735d963a",
+  "word_count": 1027,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/why-doesnt-streams-use-ai",
+  "last_checked_at": "2026-11-16T11:04:52+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Streams lets doctors and nurses use a mobile phone to see information about their patients that they need to make decisions about care and treatment.",
+    "life-sciences": "In the early days of DeepMind Health, we met with clinicians at the Royal Free Hospital in London who wanted to know if AI could improve care for patients at risk of acute kidney injury (AKI)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:52+00:00",
+  "content_updated_at": "2026-11-16T11:04:52+00:00",
+  "path": "articles/google/2017/8cbdc2a6cd0b58739a64",
+  "classification_input_hash": "5426baa8e89be6bad2460bd8185a811d8878e38456625696c5b26d682cf8cd9e"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ef8d77c2a59ef8b96184",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/sweetwater-film",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:48+00:00",
+  "title": "AI on Screen premiere: “Sweetwater” short film explores new AI narratives",
+  "published_at": "2025-09-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/sweetwater-film",
+  "description": "AI on Screen program premieres short film Sweetwater, exploring themes around AI and humanity",
+  "author": {
+    "@type": "Person",
+    "name": "Mira Lane"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2402.01662"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2402.01662",
+      "label": "generative ghosts"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "8d8fb059f9a1cfb9a1388fe946f9f03933944c5e73b4fb601a8dbf4964bdf403",
+  "word_count": 395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/sweetwater-film",
+  "last_checked_at": "2026-11-16T11:06:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:55+00:00",
+  "content_updated_at": "2026-11-16T11:06:55+00:00",
+  "path": "articles/google/2025/ef8d77c2a59ef8b96184",
+  "classification_input_hash": "f1e929fe1505fbc5edc416c42c83c3003f6267bf82ec64fec3bb044e8a6e57a4"
+}

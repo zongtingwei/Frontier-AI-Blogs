@@ -1,0 +1,47 @@
+{
+  "id": "f1e5a4d1a34de4cf27cc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/05/hierarchical-navigation-and-other-new.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Hierarchical navigation and other new features in Google Sites",
+  "published_at": "2009-05-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3941360383986047071",
+  "aliases": [],
+  "feed_published_at": "2009-05-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/05/hierarchical-navigation-and-other-new.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-05-19",
+  "content_hash": "47005abfc501e8af897d8452e2320e32960c4189b2aaf3e38a82b280d9c2cca9",
+  "word_count": 229,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/05/hierarchical-navigation-and-other-new.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The site navigation widget can now be organized into a hierarchical tree structure."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/f1e5a4d1a34de4cf27cc",
+  "classification_input_hash": "3c29a042735dc5a142d339026b5141b6e464b19a7dd832ade8b806c875e3f3c9"
+}

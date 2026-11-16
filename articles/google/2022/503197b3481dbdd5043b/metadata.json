@@ -1,0 +1,47 @@
+{
+  "id": "503197b3481dbdd5043b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/docs-sheets-slides-drawings-accessibility-preferences.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "More control over accessibility preferences in Docs, Sheets, Slides, and Drawings",
+  "published_at": "2022-08-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5624521948531315130",
+  "aliases": [],
+  "feed_published_at": "2022-08-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/docs-sheets-slides-drawings-accessibility-preferences.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-15",
+  "content_hash": "d3c535f762fe931a460b0cf1176c79c4dfe1502debb7fe21b0c8ae192a640131",
+  "word_count": 226,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/docs-sheets-slides-drawings-accessibility-preferences.html",
+  "last_checked_at": "2026-11-16T11:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you’re now able to set preferences for each product individually"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:57+00:00",
+  "content_updated_at": "2026-11-16T11:10:57+00:00",
+  "path": "articles/google/2022/503197b3481dbdd5043b",
+  "classification_input_hash": "a22c72908e0bc8f8f1d9f36db0e534685065273c1547c1e3e5763f28490906dc"
+}

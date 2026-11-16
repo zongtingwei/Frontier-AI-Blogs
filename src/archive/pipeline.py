@@ -408,6 +408,7 @@ def write_coverage(records):
     lines += [
               '- [OpenAI 技术报告与模型卡](../indexes/zh/openai/reports.md)',
               '- [Anthropic 技术报告与模型卡](../indexes/zh/anthropic/reports.md)',
+              '- [Google 技术报告与模型卡](../indexes/zh/google/reports.md)',
               '- [更新记录](../digests/README.md)']
     (ROOT / 'reports').mkdir(exist_ok=True)
     (ROOT / 'reports/coverage.md').write_text('\n'.join(lines) + '\n')

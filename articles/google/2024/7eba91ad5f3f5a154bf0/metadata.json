@@ -1,0 +1,43 @@
+{
+  "id": "7eba91ad5f3f5a154bf0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/improving-ai-literacy-in-young-people",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:09+00:00",
+  "title": "How we're improving AI literacy in young people",
+  "published_at": "2024-09-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/improving-ai-literacy-in-young-people",
+  "description": "Google.org is committing $10 million to teach, inspire and engage even more young people around the world in the subject of AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Rowan Barnett"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ec7f92ed7704488533f9e4edab288a37cf2390308eeac6334e8bd1777c5dad11",
+  "word_count": 694,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/improving-ai-literacy-in-young-people",
+  "last_checked_at": "2026-11-16T11:10:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:17+00:00",
+  "content_updated_at": "2026-11-16T11:10:17+00:00",
+  "path": "articles/google/2024/7eba91ad5f3f5a154bf0",
+  "classification_input_hash": "b6a1208e3601b241eeef08e6ba45af200e09bb8ee131d6454066a9e4f435cbf8"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "612a5fca7385afd400e4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/how-to-use-gemini-to-pack-for-your-next-trip",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:27+00:00",
+  "title": "How to use Gemini to pack for your next trip",
+  "published_at": "2024-06-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/how-to-use-gemini-to-pack-for-your-next-trip",
+  "description": "Does packing for holiday stress you out? Learn how to use Gemini to help you with your holiday preparation.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurian Clemence"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f15942af89674ef6db3f228ea68f5d4b4ec014ce5f53e1563b21cb809def5204",
+  "word_count": 359,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/how-to-use-gemini-to-pack-for-your-next-trip",
+  "last_checked_at": "2026-11-16T11:35:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:37+00:00",
+  "content_updated_at": "2026-11-16T11:35:37+00:00",
+  "path": "articles/google/2024/612a5fca7385afd400e4",
+  "classification_input_hash": "fbc094b48eea9fb1d54f53cb58e166b5aef768441dda2b42002ce8ea9590af81"
+}

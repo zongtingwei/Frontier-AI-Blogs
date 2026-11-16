@@ -1,0 +1,88 @@
+{
+  "id": "419a0d7bd8653188b6f4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:40+00:00",
+  "title": "Building AI to accelerate science and improve lives",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people",
+  "description": "The true measure of AI is who it helps. Here’s how it’s impacting lives today. We're focused on key areas where advanced technology can help make extraordinary progress for humanity possible.",
+  "author": {
+    "@type": "Person",
+    "name": "James Manyika"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2403.02522",
+    "https://github.com/google/deepconsensus",
+    "https://github.com/google/deeppolisher",
+    "https://github.com/google/deepvariant",
+    "https://services.google.com/fh/files/misc/future_of_learning.pdf",
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/a-pragmatic-approach-to-ai-governance-in-america.pdf",
+    "https://www.medrxiv.org/content/10.64898/2025.12.10.25341972v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2403.02522",
+      "label": "Health Acoustic Representations"
+    },
+    {
+      "url": "https://www.medrxiv.org/content/10.64898/2025.12.10.25341972v1",
+      "label": "hypertension"
+    },
+    {
+      "url": "https://github.com/google/deepconsensus",
+      "label": "DeepConsensus"
+    },
+    {
+      "url": "https://github.com/google/deepvariant",
+      "label": "DeepVariant"
+    },
+    {
+      "url": "https://github.com/google/deeppolisher",
+      "label": "DeepPolisher"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/future_of_learning.pdf",
+      "label": "expand access"
+    },
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/a-pragmatic-approach-to-ai-governance-in-america.pdf",
+      "label": "will likely be needed"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "239bdc6a001a0519026589ace750665b60c0b559e47359210ad0fa886fcf3e8a",
+  "word_count": 2307,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ai-applications-science-people",
+  "last_checked_at": "2026-11-16T11:02:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "an autonomous AI system that uses simple language instructions to almost instantly predict global crises like disease outbreaks, food shortages, and climate risks",
+    "productivity": "AI can help with research, preparation, and administrative tasks, freeing up time to spend with students.",
+    "life-sciences": "We’re making progress in using AI to improve disease detection and diagnosis, and to better understand health conditions:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:47+00:00",
+  "content_updated_at": "2026-11-16T11:02:47+00:00",
+  "path": "articles/google/2026/419a0d7bd8653188b6f4",
+  "classification_input_hash": "7ad11fc621956d775b76b23e524cecb74739f08702c5ea2abeb480ebd0928afc"
+}

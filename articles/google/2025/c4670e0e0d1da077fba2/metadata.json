@@ -1,0 +1,47 @@
+{
+  "id": "c4670e0e0d1da077fba2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/release-notes-02-14-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - February 14, 2025",
+  "published_at": "2025-02-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6162762380010951287",
+  "aliases": [],
+  "feed_published_at": "2025-02-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/release-notes-02-14-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-14",
+  "content_hash": "783f41e8017e6c88a22b226dcfebc3c36a994aa93fc707d220b8ca8eb8003afb",
+  "word_count": 850,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/release-notes-02-14-2025.html",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we introduced the ability for Google Workspace admins to migrate conversations from channels in Microsoft Teams to spaces in Google Chat in open beta."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/c4670e0e0d1da077fba2",
+  "classification_input_hash": "24903b92ea85d4e08b3d79617157c0e20116d678fc45338f30a25caac16b2288"
+}

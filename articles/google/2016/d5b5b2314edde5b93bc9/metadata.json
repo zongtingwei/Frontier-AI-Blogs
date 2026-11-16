@@ -1,0 +1,47 @@
+{
+  "id": "d5b5b2314edde5b93bc9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/05/new-ways-to-keep-data-flowing-between.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "New ways to keep data flowing between your apps and ours",
+  "published_at": "2016-05-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1378606175822690846",
+  "aliases": [],
+  "feed_published_at": "2016-05-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/05/new-ways-to-keep-data-flowing-between.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-05-18",
+  "content_hash": "df7668d82ba7ad0634b8a23d88faf123d9539b515811e806c03c4982b367de2f",
+  "word_count": 580,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/05/new-ways-to-keep-data-flowing-between.html",
+  "last_checked_at": "2026-11-16T11:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "copying and pasting from a CRM app to a slide presentation, or manually exporting data from a project management app just to turn around and import it back into a spreadsheet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:03+00:00",
+  "content_updated_at": "2026-11-16T11:13:03+00:00",
+  "path": "articles/google/2016/d5b5b2314edde5b93bc9",
+  "classification_input_hash": "3927a178cb8c5fc3105bca1cfcebbe374f8d6938454b4df11fa7c6403c6f5330"
+}

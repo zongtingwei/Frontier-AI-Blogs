@@ -1,0 +1,49 @@
+{
+  "id": "a1684a3d8d6bb7037cda",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/06/new-ui-faster-syncing-and-more-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "New UI, faster syncing and more with the latest version of the Google Drive app for iOS",
+  "published_at": "2015-06-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2824168812475923577",
+  "aliases": [],
+  "feed_published_at": "2015-06-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/06/new-ui-faster-syncing-and-more-with.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-06-03",
+  "content_hash": "5bfc2e898285cc8da406ea9475819c27bd41c18ddca7607fd7378ab41b88e5cc",
+  "word_count": 106,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/06/new-ui-faster-syncing-and-more-with.html",
+  "last_checked_at": "2026-11-16T11:13:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A new version of the Google Drive app for iOS is now available in the App Store. New features include:",
+    "productivity": "A new version of the Google Drive app for iOS is now available in the App Store. New features include:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:25+00:00",
+  "content_updated_at": "2026-11-16T11:13:25+00:00",
+  "path": "articles/google/2015/a1684a3d8d6bb7037cda",
+  "classification_input_hash": "765f6dd7b0ece9ef775e423b8635dcf11d0549e22bb104bb166527e29c7bd4f3"
+}

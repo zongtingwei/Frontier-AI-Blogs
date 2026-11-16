@@ -1,0 +1,47 @@
+{
+  "id": "2594d9340fa69127ddbc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/find-files-shared-with-you-using.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Find files shared with you using updated search operators in Google Drive",
+  "published_at": "2021-03-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-845693564577113013",
+  "aliases": [],
+  "feed_published_at": "2021-03-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/find-files-shared-with-you-using.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-22",
+  "content_hash": "f959a64ac390bcb72b0b2f5523f387d0033b651348653b3df809787c97e3d2f4",
+  "word_count": 458,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/find-files-shared-with-you-using.html",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These updates to our search operators will enable more specific searches to find files shared with you and by you"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/2594d9340fa69127ddbc",
+  "classification_input_hash": "467dac0862a369e9b0a9fdfdd5f29fa6826e60255a2db8cf5f0afa0642d9ae40"
+}

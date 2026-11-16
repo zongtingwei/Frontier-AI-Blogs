@@ -1,0 +1,47 @@
+{
+  "id": "f3c19d69917706671cd2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/gemini-live-google-calendar-tasks-keep.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Incorporate information from Calendar, Tasks, and Keep in your conversations with Gemini Live",
+  "published_at": "2025-08-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-290400628589351813",
+  "aliases": [],
+  "feed_published_at": "2025-08-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/gemini-live-google-calendar-tasks-keep.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-21",
+  "content_hash": "28826d87d75079004779707bff99c20c57fd5c20573c77d1f605733558c9092d",
+  "word_count": 401,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/gemini-live-google-calendar-tasks-keep.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can also ask Live to search for, add or modify events to your calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/f3c19d69917706671cd2",
+  "classification_input_hash": "cd39eae60ba2e35086b219b54cc880a12b4baeb7ccd0c3d8262ef3968162418a"
+}

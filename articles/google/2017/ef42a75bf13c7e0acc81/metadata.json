@@ -1,0 +1,43 @@
+{
+  "id": "ef42a75bf13c7e0acc81",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/the-best-hardware-software-and-ai-together",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:48+00:00",
+  "title": "The best hardware, software and AI—together",
+  "published_at": "2017-10-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/the-best-hardware-software-and-ai-together",
+  "description": "We see tremendous potential for devices to be helpful, make your life easier, and even get better over time when they’re created at the intersection of hardware, software and advanced AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Rick Osterloh"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a05af7ffcfbd61813fa31c25d25aea3cbc30898ab09741187bfee85592eb5e94",
+  "word_count": 755,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/the-best-hardware-software-and-ai-together",
+  "last_checked_at": "2026-11-16T11:06:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:55+00:00",
+  "content_updated_at": "2026-11-16T11:06:55+00:00",
+  "path": "articles/google/2017/ef42a75bf13c7e0acc81",
+  "classification_input_hash": "ec217102b69d24fe1ac16e4196456b693649076611ef27e5ca706a656935bbbc"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6c7524a1d5c73d822942",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/updates-to-gmail-log-events.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Updates to Gmail log events   ",
+  "published_at": "2025-09-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6472737716375168447",
+  "aliases": [],
+  "feed_published_at": "2025-09-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/updates-to-gmail-log-events.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-25",
+  "content_hash": "8d65d96a2f59a7a357a6b01f84a8784b3fed34148d4e5596d8a87fb13e89b577",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/updates-to-gmail-log-events.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Granular audit logs are critical to helping organizations investigate cybersecurity incidents and understand their data usage."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/6c7524a1d5c73d822942",
+  "classification_input_hash": "55ce2fa3f866bacb32bdae533f46ce588a944548e51fe203766a8c02d186faa4"
+}

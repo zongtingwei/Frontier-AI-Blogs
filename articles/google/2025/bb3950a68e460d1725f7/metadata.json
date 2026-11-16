@@ -1,0 +1,47 @@
+{
+  "id": "bb3950a68e460d1725f7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/ai-avatars-in-google-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Deliver your message with AI avatars in Google Vids",
+  "published_at": "2025-08-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8553540571719250044",
+  "aliases": [],
+  "feed_published_at": "2025-08-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/ai-avatars-in-google-vids.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-27",
+  "content_hash": "ff29b341a4341efdb18473f828ed323e791359ab79885d797958416413242da3",
+  "word_count": 488,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/ai-avatars-in-google-vids.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new feature provides a fast, consistent way to create polished video content — for onboarding, announcements, product explainers, and more — without the cameras or coordination headache."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/bb3950a68e460d1725f7",
+  "classification_input_hash": "2d0a8c335b2cbba74f1cd6c2884b68cea40eb10910b8d3280a06794ac85ffa0d"
+}

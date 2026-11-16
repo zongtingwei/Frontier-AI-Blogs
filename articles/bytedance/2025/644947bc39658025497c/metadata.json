@@ -8,6 +8,9 @@
   "title": "Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source",
   "published_at": "2025-04-14",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=60&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/frontier-research"
   ],
   "feed_published_at": "2025-04-14",
@@ -62,5 +65,10 @@
   "first_archived_at": "2026-11-16T08:39:21+00:00",
   "content_updated_at": "2026-11-16T08:39:21+00:00",
   "path": "articles/bytedance/2025/644947bc39658025497c",
-  "classification_input_hash": "d2941bfc7d82b2e786010ad872af5ffb74d409627792da0d7494decb76c719e3"
+  "classification_input_hash": "d2941bfc7d82b2e786010ad872af5ffb74d409627792da0d7494decb76c719e3",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/multi-swe-bench-首个多语言代码修复基准开源"
+  ],
+  "source_identity": "seed:1763522274426",
+  "source_language": "en"
 }

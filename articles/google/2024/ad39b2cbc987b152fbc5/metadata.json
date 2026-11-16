@@ -1,0 +1,43 @@
+{
+  "id": "ad39b2cbc987b152fbc5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/3-artists-reimagine-ai-imagery-through-speculative-photography",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:32+00:00",
+  "title": "3 artists reimagine AI imagery through speculative photography",
+  "published_at": "2024-12-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/3-artists-reimagine-ai-imagery-through-speculative-photography",
+  "description": "We commissioned artists Farah Al Qasimi, Charlie Engman and Max Pinckers to envision possible futures with AI for a new exhibition.",
+  "author": {
+    "@type": "Person",
+    "name": "Eva Kozanecka"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9c62c87f6fa67db197e40e64d2bead7132738eac201179d665e62e2d8540d94e",
+  "word_count": 959,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/3-artists-reimagine-ai-imagery-through-speculative-photography",
+  "last_checked_at": "2026-11-16T11:07:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:39+00:00",
+  "content_updated_at": "2026-11-16T11:07:39+00:00",
+  "path": "articles/google/2024/ad39b2cbc987b152fbc5",
+  "classification_input_hash": "19cfcca359062e12f2747eea95ec1dface4cbedf82f8a34730170dbe58cd4115"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "37795c4d5c131f13a360",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-generative-ai-healthcare",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:19+00:00",
+  "title": "Our progress on generative AI in health",
+  "published_at": "2024-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-generative-ai-healthcare",
+  "description": "At The Check Up, we’re sharing progress on our generative AI efforts in health, including product updates and new research.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [
+    "https://www.seagate.com/files/www-content/our-story/trends/files/idc-seagate-dataage-whitepaper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.seagate.com/files/www-content/our-story/trends/files/idc-seagate-dataage-whitepaper.pdf",
+      "label": "generated"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c28c6144a073bd6b6d5a34a8464596db7468031074de7d3489998f3acb9cb4ae",
+  "word_count": 916,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-generative-ai-healthcare",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Our latest research resulted in state-of-the-art performance on the benchmark for the U.S. Medical Licensing Exam (USMLE)-style questions at 91.1%, and on a video dataset called MedVidQA.",
+    "productivity": "We’re also seeing promising results from our fine-tuned models on complex tasks such as report generation for 2D images like X-rays, as well as 3D images like brain CT scans",
+    "life-sciences": "a research AI system built on a LLM and optimized for diagnostic reasoning and clinical conversations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2024/37795c4d5c131f13a360",
+  "classification_input_hash": "a70af7eea7fd9b9facbbec19f2df4a2f9e0232f569a2ce34a588fedbaa4f7e7f"
+}

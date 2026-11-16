@@ -1,0 +1,47 @@
+{
+  "id": "99b53984afe1bc2ef6c0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/understanding-the-world-through-language",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:43+00:00",
+  "title": "Understanding the world through language",
+  "published_at": "2022-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/understanding-the-world-through-language",
+  "description": "Language is proving to be a powerful tool in advancing AI and building helpful experiences for people worldwide.",
+  "author": {
+    "@type": "Person",
+    "name": "Zoubin Ghahramani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7889288c6b44969c1c0f3523823139c592836c97bf6516d76578003d4118afae",
+  "word_count": 1087,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/understanding-the-world-through-language",
+  "last_checked_at": "2026-11-16T11:07:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Using this system, we recently introduced [PaLM](https://ai.googleblog.com/2022/04/pathways-language-model-palm-scaling-to.html), a new model that achieves state-of-the-art performance on challenging language modeling tasks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:50+00:00",
+  "content_updated_at": "2026-11-16T11:07:50+00:00",
+  "path": "articles/google/2022/99b53984afe1bc2ef6c0",
+  "classification_input_hash": "5f870660f584b933304ca42070b556bbaea6f276c353b2664234381e35d70558"
+}

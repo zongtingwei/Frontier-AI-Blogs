@@ -1,0 +1,47 @@
+{
+  "id": "3d4ee9764b290002f0c5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/blog-post.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Meet eCDN custom rules improvements for new and existing configurations",
+  "published_at": "2025-09-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8272675204367552724",
+  "aliases": [],
+  "feed_published_at": "2025-09-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/blog-post.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-30",
+  "content_hash": "af0f803ee90ef5360b46e85493d80b6002c9e2d81f51aded28cebb6ba67b95e4",
+  "word_count": 653,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/blog-post.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Please note that smaller IP ranges should be listed before large ranges containing them (top-to-bottom)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/3d4ee9764b290002f0c5",
+  "classification_input_hash": "ffea427207c241812fc33422bb0af2b82f4b3c3e9f0a9ec8165a63f895caef36"
+}

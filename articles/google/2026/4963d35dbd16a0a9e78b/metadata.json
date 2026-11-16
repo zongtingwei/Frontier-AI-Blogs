@@ -1,0 +1,56 @@
+{
+  "id": "4963d35dbd16a0a9e78b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-keynote-moment-videos",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:01+00:00",
+  "title": "Catch up on 12 major I/O 2026 moments",
+  "published_at": "2026-05-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-keynote-moment-videos",
+  "description": "Here are 12 of the biggest Google I/O 2026 keynote moments, including news about Gemini Omni, Gemini 3.5 Flash and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Zahra Thompson"
+  },
+  "resources": [
+    "https://github.com/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7350376c15a0f273dbf8e5100e625b032d358bd6d9e70a74cfb64fba94132324",
+  "word_count": 1676,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-keynote-moment-videos",
+  "last_checked_at": "2026-11-16T11:05:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With Omni, you can combine images, audio, video and text as input and generate high-quality videos grounded in Gemini's real-world knowledge.",
+    "productivity": "It gathers urgent updates from your Gmail inbox, tracks upcoming events from your Calendar and compiles relevant follow-up details into a skimmable briefing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:08+00:00",
+  "content_updated_at": "2026-11-16T11:05:08+00:00",
+  "path": "articles/google/2026/4963d35dbd16a0a9e78b",
+  "classification_input_hash": "6e9ff0830c90b260fd7714ccfcbfe9de99b6142eaffca837a7e57be8033485da"
+}

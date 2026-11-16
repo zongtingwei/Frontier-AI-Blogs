@@ -1,0 +1,43 @@
+{
+  "id": "41cfb6bb6a620d0eabdb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/the-global-ai-film-award-is-now-accepting-applications",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:39+00:00",
+  "title": "The Global AI Film Award is now accepting applications",
+  "published_at": "2025-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/the-global-ai-film-award-is-now-accepting-applications",
+  "description": "The Global AI Film Award is now accepting applications from creators using Google AI tools, with the winner awarded a prize of USD 1 million by the 1 Billion Followers Summit.",
+  "author": {
+    "@type": "Person",
+    "name": "Anthony Nakache"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c9efd553ec9c3bde4169693b86c833dbd3ecac17630a78ea2af1d41ba2fa7064",
+  "word_count": 451,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/the-global-ai-film-award-is-now-accepting-applications",
+  "last_checked_at": "2026-11-16T11:08:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:46+00:00",
+  "content_updated_at": "2026-11-16T11:08:46+00:00",
+  "path": "articles/google/2025/41cfb6bb6a620d0eabdb",
+  "classification_input_hash": "9281ba510bb28bf9da0f07da2d57914ab36089b36392a76f4a67f2e1aec40561"
+}

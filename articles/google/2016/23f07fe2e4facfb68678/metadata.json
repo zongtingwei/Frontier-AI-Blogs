@@ -1,0 +1,47 @@
+{
+  "id": "23f07fe2e4facfb68678",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/08/log-analyzer-for-google-drive-for-mac-pc.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "A new log analyzer for Google Drive for Mac/PC",
+  "published_at": "2016-08-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3238689886531780405",
+  "aliases": [],
+  "feed_published_at": "2016-08-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/08/log-analyzer-for-google-drive-for-mac-pc.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-08-09",
+  "content_hash": "b52feb459fbe38920c0d5928d7d7b2d3cd3a998611cb04758d7610436e60c0cb",
+  "word_count": 292,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/08/log-analyzer-for-google-drive-for-mac-pc.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "a tool to help you diagnose common problems with Google Drive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/23f07fe2e4facfb68678",
+  "classification_input_hash": "8b774d7a0cf94bb7d6c9e98b2683ceab12805c2c68f0de81ab91278e33fedf69"
+}

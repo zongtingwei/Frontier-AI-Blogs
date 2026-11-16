@@ -1,0 +1,54 @@
+{
+  "id": "e9c4fb8224c9c7a97663",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AlphaGenome: advancing regulatory variant effect prediction with a unified DNA sequence model",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/papers/alphagenome.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/e9c4fb8224c9c7a97663",
+  "content_hash": "947ac10637d3ca0b674c4357150558e5f97258b890ed62f7a6cb2ffa7d351a9c",
+  "file_hash": "c88fa5167f331bf99a98fd726c5e1e06b19f7098668df5c63f19dd1e8f1259bc",
+  "file_path": "files/c88fa5167f331bf99a98fd726c5e1e06b19f7098668df5c63f19dd1e8f1259bc.pdf",
+  "pages": 103,
+  "extraction_quality": {
+    "pages": 103,
+    "low_text_pages": [
+      65,
+      80
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "c88fa5167f331bf99a98fd726c5e1e06b19f7098668df5c63f19dd1e8f1259bc",
+      "content_hash": "947ac10637d3ca0b674c4357150558e5f97258b890ed62f7a6cb2ffa7d351a9c",
+      "path": "files/c88fa5167f331bf99a98fd726c5e1e06b19f7098668df5c63f19dd1e8f1259bc.pdf",
+      "archived_at": "2026-11-16T15:23:58+00:00"
+    }
+  ],
+  "word_count": 51195,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:58+00:00",
+  "last_checked_at": "2026-11-16T15:23:58+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome"
+  ],
+  "content_updated_at": "2026-11-16T15:23:58+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:58+00:00"
+}

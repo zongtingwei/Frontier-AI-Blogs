@@ -1,0 +1,47 @@
+{
+  "id": "917f67284f941dc14535",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:02+00:00",
+  "title": "Here’s how to make study notebooks in the Gemini app.",
+  "published_at": "2026-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks",
+  "description": "Studying for a test, but not sure where to start? Study notebooks, a new feature in the Gemini app, can help you get organized and learn more efficiently.Think of study …",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cdea9453f109082461fcf7ed6bc509ae3d1e7c0ab61b568f04e59a722aa348de",
+  "word_count": 137,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks",
+  "last_checked_at": "2026-11-16T11:03:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Along the way, Gemini will test your understanding with practice quizzes. And you can track your progress on a custom dashboard that helps you pinpoint what to prioritize next."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:08+00:00",
+  "content_updated_at": "2026-11-16T11:03:08+00:00",
+  "path": "articles/google/2026/917f67284f941dc14535",
+  "classification_input_hash": "6dd332ac1980e2efcae73d08552acac3ea8bec418d4596eac74427c88d26d62a"
+}

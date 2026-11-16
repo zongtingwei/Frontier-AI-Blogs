@@ -1,0 +1,47 @@
+{
+  "id": "ed75fbd277045ce17e2b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/security-center-improvements-collaboration-alerts.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Better manage threats and collaborate in new security center beta",
+  "published_at": "2019-04-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7182309778153608678",
+  "aliases": [],
+  "feed_published_at": "2019-04-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/security-center-improvements-collaboration-alerts.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-10",
+  "content_hash": "69e22320668981e72c253cdeba26a9c52062ab94a6463f96a686a93127ebd40c",
+  "word_count": 450,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/security-center-improvements-collaboration-alerts.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins are able to work together and collaborate to assess their organization’s exposure to security issues"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/ed75fbd277045ce17e2b",
+  "classification_input_hash": "8119454c70fdfc0579a26bfae835db8bb3c38e7e57fe58ab9e8d222f6f2a954e"
+}

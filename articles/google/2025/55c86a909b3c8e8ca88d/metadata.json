@@ -1,0 +1,47 @@
+{
+  "id": "55c86a909b3c8e8ca88d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/google-meet-call-control-updates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Updated design for Google Meet meeting controls on Android and iOS",
+  "published_at": "2025-02-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1186521894372922094",
+  "aliases": [],
+  "feed_published_at": "2025-02-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/google-meet-call-control-updates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-20",
+  "content_hash": "5bbe633db4d71ebee0e67e051443fecf9fbf9500fb4d9c5707f9987aadd45df9",
+  "word_count": 325,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/google-meet-call-control-updates.html",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Simply tap the Emoji toggle to access or hide the reaction picker."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/55c86a909b3c8e8ca88d",
+  "classification_input_hash": "52d3db8f5065d385b4ee3e77098f1c9f66746c88b16d1ec82c7b022edb3aa01e"
+}

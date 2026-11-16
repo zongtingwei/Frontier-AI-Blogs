@@ -1,0 +1,47 @@
+{
+  "id": "67d2dbc094923882a0b2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/02/endpoint-education-upgrade.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Easily manage and secure your school’s accounts and mobile devices centrally in Google Admin console with the Endpoint Education Upgrade",
+  "published_at": "2024-02-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8707367201476441693",
+  "aliases": [],
+  "feed_published_at": "2024-02-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/02/endpoint-education-upgrade.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-02-29",
+  "content_hash": "4f331f70581831660370eb1085097cb757e33f2a869966d9b19e166b3cab710b",
+  "word_count": 335,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/02/endpoint-education-upgrade.html",
+  "last_checked_at": "2026-11-16T11:10:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can better manage and secure the phones and tablets used across their school directly from the Admin console."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:21+00:00",
+  "content_updated_at": "2026-11-16T11:10:21+00:00",
+  "path": "articles/google/2024/67d2dbc094923882a0b2",
+  "classification_input_hash": "4c2db95d04b808f5813f5078c0b138d9b429105f61ea874e0c8d4f16894e17fc"
+}

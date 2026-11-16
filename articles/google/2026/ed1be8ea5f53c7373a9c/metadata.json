@@ -1,0 +1,109 @@
+{
+  "id": "ed1be8ea5f53c7373a9c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-13",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
+  ],
+  "last_attempt_at": "2026-11-16T11:17:29+00:00",
+  "title": "Gemini 4 Argon: Built to solve your hardest problems",
+  "published_at": "2026-10-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+  "description": "We’re giving developers, enterprises, scientists, and consumers access to Gemini 4 Argon, our latest frontier model.",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2610.07304",
+    "https://github.com/embodiedreasoning/ERQA",
+    "https://github.com/google-gemini/gemini-4-demo-vanilla-3D",
+    "https://github.com/google/adk-python",
+    "https://github.com/google/adk-python/commit/1754b3eeb6cdb2c16e3b30619a12066623df132e",
+    "https://github.com/google/adk-python/tree/main/.agents/skills",
+    "https://github.com/grimme-lab/xtb/pulls?q=is%3Apr+author%3Ag8j39+%28created%3A%3E2026-10-05+created%3A%3C2026-10-10%29",
+    "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Alucianommartins+%28created%3A%3E2026-10-05+created%3A%3C2026-10-10%29",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/adk-python",
+      "label": "Agent Development Kit"
+    },
+    {
+      "url": "https://github.com/google/adk-python/tree/main/.agents/skills",
+      "label": ".agents/skills"
+    },
+    {
+      "url": "https://github.com/google/adk-python/commit/1754b3eeb6cdb2c16e3b30619a12066623df132e",
+      "label": "now live in google/adk-python"
+    },
+    {
+      "url": "https://github.com/grimme-lab/xtb/pulls?q=is%3Apr+author%3Ag8j39+%28created%3A%3E2026-10-05+created%3A%3C2026-10-10%29",
+      "label": "xTB repository on GitHub"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Alucianommartins+%28created%3A%3E2026-10-05+created%3A%3C2026-10-10%29",
+      "label": "upstream pull requests"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-4-demo-vanilla-3D",
+      "label": "source code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.07304",
+      "label": "broader class of counterexamples to Grad's conjecture"
+    },
+    {
+      "url": "https://github.com/embodiedreasoning/ERQA",
+      "label": "Embodied Reasoning (ERQA) benchmark"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Argon-Model-Card.pdf",
+      "label": "Gemini 4 Argon Model Card."
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7cbdad547489985819cb0e9574d93a9c36ee429d465c14042ad34a06bd8948e0",
+  "word_count": 3177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+  "last_checked_at": "2026-11-16T11:17:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Argon excels at deep work in complex, real-world tasks across domains including coding, finance, legal, cybersecurity, and science.",
+    "productivity": "In Gemini App, Argon takes an unstructured folder full of project context and formats it into a clean proposal deck for a client",
+    "life-sciences": "Researchers at Gamow Labs used Argon to analyze de-identified genomes from newborns with rare developmental lung disorders."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:39+00:00",
+  "content_updated_at": "2026-11-16T11:17:39+00:00",
+  "path": "articles/google/2026/ed1be8ea5f53c7373a9c",
+  "classification_input_hash": "5680e1b1d2e0f24043858e6ff176b60090a029c66c0d1c5aac2d2464e2ba388f",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon",
+      "language": "zh-tw",
+      "content_hash": "e3a20c746dca4af4f066d0cfe893388796a11db470b4287de932a9100d5a85c8",
+      "file": "original.zh-49ee8942f42d688aecf5.md"
+    }
+  ]
+}

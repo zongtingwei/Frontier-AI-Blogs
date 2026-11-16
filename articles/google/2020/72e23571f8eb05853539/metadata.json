@@ -1,0 +1,47 @@
+{
+  "id": "72e23571f8eb05853539",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/03/shortcuts-for-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Create pointers to any file or folder in Google Drive with shortcuts",
+  "published_at": "2020-03-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2663493297481465801",
+  "aliases": [],
+  "feed_published_at": "2020-03-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/03/shortcuts-for-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-03-26",
+  "content_hash": "5b30e628af31a333a90c8d63cf8630fdb83a3bd6df48818c25bc6453e84a411e",
+  "word_count": 528,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/03/shortcuts-for-google-drive.html",
+  "last_checked_at": "2026-11-16T11:11:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Shortcuts in Drive make it easier to organize content and point users to relevant information and files across various drives."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:58+00:00",
+  "content_updated_at": "2026-11-16T11:11:58+00:00",
+  "path": "articles/google/2020/72e23571f8eb05853539",
+  "classification_input_hash": "a74f4beee83fe4acefcfb523f9208fde2f48ca0ce79c971aaca7e07886934a50"
+}

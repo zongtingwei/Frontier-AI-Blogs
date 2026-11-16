@@ -1,0 +1,47 @@
+{
+  "id": "ecc14d642056ac28cbe6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/project-starline",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:33+00:00",
+  "title": "Project Starline: Feel like you're there, together",
+  "published_at": "2021-05-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/project-starline",
+  "description": "Introducing Project Starline, a technology project that makes you feel like you're together, even when you're apart.",
+  "author": {
+    "@type": "Person",
+    "name": "Clay Bavor"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a70170bc9dcdb109cb642a8432413c31124794db18c88f4faf0b6f7174f947d8",
+  "word_count": 530,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/project-starline",
+  "last_checked_at": "2026-11-16T11:05:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’ve spent thousands of hours testing Project Starline within Google as we connected colleagues between the Bay Area, New York and Seattle."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:40+00:00",
+  "content_updated_at": "2026-11-16T11:05:40+00:00",
+  "path": "articles/google/2021/ecc14d642056ac28cbe6",
+  "classification_input_hash": "ebac5fea812d106ac3a4fd5ca827406916e309fcc8be5a0e1a1b1c4635945743"
+}

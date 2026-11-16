@@ -1,0 +1,47 @@
+{
+  "id": "2d156e35912134c99584",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/11/updated-chat-header-navigation.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Updated Chat header helps you navigate chat more quickly and easily",
+  "published_at": "2025-11-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5042255981167458848",
+  "aliases": [],
+  "feed_published_at": "2025-11-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/11/updated-chat-header-navigation.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-04",
+  "content_hash": "2d87e343652fff6cdac1a6f37cb7d7888a9ff6de9f03e983bc94eedc3e9f640d",
+  "word_count": 265,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/11/updated-chat-header-navigation.html",
+  "last_checked_at": "2026-11-16T11:09:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It includes a side panel where users can access shared content and manage tasks without leaving the conversation view."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:26+00:00",
+  "content_updated_at": "2026-11-16T11:09:26+00:00",
+  "path": "articles/google/2025/2d156e35912134c99584",
+  "classification_input_hash": "855033487a1207d6d4c826b52a7015c9f6af82f747379a19e7aeeb1824f4abf3"
+}

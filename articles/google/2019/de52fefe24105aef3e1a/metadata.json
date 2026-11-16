@@ -1,0 +1,47 @@
+{
+  "id": "de52fefe24105aef3e1a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/12/help-your-team-get-more-out-of-g-suite.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Help your team get more out of G Suite with four new resources",
+  "published_at": "2019-12-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-241356597120164168",
+  "aliases": [],
+  "feed_published_at": "2019-12-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/12/help-your-team-get-more-out-of-g-suite.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-12-18",
+  "content_hash": "4cb2d741ff61dc9622dbb5c8c7815dc304c556d0e802cb8cad2cf6e71b0a8173",
+  "word_count": 205,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/12/help-your-team-get-more-out-of-g-suite.html",
+  "last_checked_at": "2026-11-16T11:12:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ve launched four new ways to help your organization learn how to use G Suite and move to a more modern way of working."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:03+00:00",
+  "content_updated_at": "2026-11-16T11:12:03+00:00",
+  "path": "articles/google/2019/de52fefe24105aef3e1a",
+  "classification_input_hash": "937183c98b08e588c28571b136621ef51c7381273001dbd7b1224e688cf04015"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "9d2bfaec9a63b5851385",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/unsupervised-deep-learning-identifies-semantic-disentanglement-in-single-inferotemporal-face-patch-neurons",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:44+00:00",
+  "title": "Unsupervised deep learning identifies semantic disentanglement in single inferotemporal face patch neurons",
+  "published_at": "2021-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/unsupervised-deep-learning-identifies-semantic-disentanglement-in-single-inferotemporal-face-patch-neurons",
+  "description": "Our brain has an amazing ability to process visual information. We can take one glance at a complex scene, and within milliseconds be able to parse it into objects and their attributes, like colour o…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Irina Higgins",
+      "alternateName": "Irina Jurenka"
+    },
+    {
+      "@type": "Person",
+      "name": "Le Chang"
+    },
+    {
+      "@type": "Person",
+      "name": "Victoria Langston"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Christopher Summerfield"
+    },
+    {
+      "@type": "Person",
+      "name": "Doris Tsao"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1707.08475",
+    "https://arxiv.org/abs/1911.10866",
+    "https://arxiv.org/pdf/1305.0445v2.pdf",
+    "https://arxiv.org/pdf/2002.02886.pdf",
+    "https://github.com/google-deepmind",
+    "https://www.cell.com/neuron/pdf/S0896-6273(17)30509-3.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1305.0445v2.pdf",
+      "label": "hypothesised"
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.10866",
+      "label": "data-efficient"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.08475",
+      "label": "transferable"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.02886.pdf",
+      "label": "fair"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2002.02886.pdf",
+      "label": "machine-learning community"
+    },
+    {
+      "url": "https://www.cell.com/neuron/pdf/S0896-6273(17)30509-3.pdf",
+      "label": "interactions between neuroscience and machine learning"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "fa9f0d97100769af5b6c7337d4de5e14538a26ad9d70840b3e4dd1494ca7efed",
+  "word_count": 1214,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/unsupervised-deep-learning-identifies-semantic-disentanglement-in-single-inferotemporal-face-patch-neurons",
+  "last_checked_at": "2026-11-16T11:04:52+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "These models learn by mapping images into a lower-dimensional representation through an inference neural network, and trying to reconstruct the image using a generation neural network.",
+    "life-sciences": "we found a strong one-to-one mapping between the real neurons and the artificial ones"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:52+00:00",
+  "content_updated_at": "2026-11-16T11:04:52+00:00",
+  "path": "articles/google/2021/9d2bfaec9a63b5851385",
+  "classification_input_hash": "51ff83fac345781bc6b90665888a68abb5f44bcf49ce9ff7d0c0b51dce101e6c"
+}

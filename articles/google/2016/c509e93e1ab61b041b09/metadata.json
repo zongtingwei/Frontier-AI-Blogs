@@ -1,0 +1,47 @@
+{
+  "id": "c509e93e1ab61b041b09",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/12/support-your-gmail-users-more-easily.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Support your Gmail users more easily with revamped bounce messages and message headers",
+  "published_at": "2016-12-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8282659440930907857",
+  "aliases": [],
+  "feed_published_at": "2016-12-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/12/support-your-gmail-users-more-easily.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-12-13",
+  "content_hash": "9e4af850a58df00063e7d247cba4d2fbad4f463cdbee0d1b7cf888362df88d1f",
+  "word_count": 267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/12/support-your-gmail-users-more-easily.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail will be rolling out some user-facing features to make bounce messages and message headers easier to read and understand"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/c509e93e1ab61b041b09",
+  "classification_input_hash": "c0756fe0c5e9fc7333a9978c2f0cfd36256eddbbc5539c74caaf7e48d08896c6"
+}

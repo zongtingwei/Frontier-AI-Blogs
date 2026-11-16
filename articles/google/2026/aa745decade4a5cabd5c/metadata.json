@@ -1,0 +1,44 @@
+{
+  "id": "aa745decade4a5cabd5c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/university-waterloo-labs",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "title": "Check out real-life AI prototypes from the Futures Lab.",
+  "published_at": "2026-05-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/university-waterloo-labs",
+  "description": "University of Waterloo students develop AI prototypes like sign language tutors to reshape the future of education and work.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "143481c2b0cd8cdd4459ea6bf096c6cd6e1cd3a5af0cab3b5c17f4b5e2436f48",
+  "word_count": 240,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/university-waterloo-labs",
+  "last_checked_at": "2026-11-16T11:05:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "An app that teaches Japanese through immersive, AI-generated stories and visuals instead of rote memorization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:07+00:00",
+  "content_updated_at": "2026-11-16T11:05:07+00:00",
+  "path": "articles/google/2026/aa745decade4a5cabd5c",
+  "classification_input_hash": "da3c692b15f4a4d28d5fb145f3a40fc52b9891e5e96208a1602d579e9579d8de"
+}

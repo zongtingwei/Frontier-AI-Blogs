@@ -1,0 +1,44 @@
+{
+  "id": "9fc49265dbfad5e0ade9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/search/gemini-3-ai-mode-more-countries",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:55+00:00",
+  "title": "Gemini 3 and Nano Banana Pro in Search are coming to more countries around the world.",
+  "published_at": "2025-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/search/gemini-3-ai-mode-more-countries",
+  "description": "We're bringing our most intelligent model yet, Gemini 3 Pro, to Google Search in more countries around the world.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e422a9d76b1768b2812447ca7b7c9760652c5631bf1051205bb3fc8ebb3e694d",
+  "word_count": 235,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-ai-mode-more-countries",
+  "last_checked_at": "2026-11-16T11:35:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Thanks to Gemini 3’s state-of-the-art reasoning capabilities, AI Mode can grasp the nuance of your most complex queries."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:06+00:00",
+  "content_updated_at": "2026-11-16T11:35:06+00:00",
+  "path": "articles/google/2025/9fc49265dbfad5e0ade9",
+  "classification_input_hash": "5071a0b069ee4d2ce2ea59cddcba7469e4b6d784321c38fc91965f28920375e3"
+}

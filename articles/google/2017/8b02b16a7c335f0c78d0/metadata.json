@@ -1,0 +1,47 @@
+{
+  "id": "8b02b16a7c335f0c78d0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-maps-apis-are-fighting-hiv-kenya",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-02-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:17+00:00",
+  "title": "How Google Maps APIs are fighting HIV in Kenya",
+  "published_at": "2017-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-02-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-maps-apis-are-fighting-hiv-kenya",
+  "description": "Learn about the UNAIDS project and why they chose Google Maps API to help them in the fight against HIV.",
+  "author": {
+    "@type": "Person",
+    "name": "Cindy Teruya"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "43b3f4c59cd916d247ac3852e9f2a79cc31a7b656ee65d71156e60981d4752c7",
+  "word_count": 1015,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/how-google-maps-apis-are-fighting-hiv-kenya",
+  "last_checked_at": "2026-11-16T11:21:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "the HIV Situation Room, a mobile app designed to help fight the HIV epidemic in Kenya"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:28+00:00",
+  "content_updated_at": "2026-11-16T11:21:28+00:00",
+  "path": "articles/google/2017/8b02b16a7c335f0c78d0",
+  "classification_input_hash": "5bd310d9ebb1eb056b4f5e59347a6ba0f07a988776bf7f4b5633e14ab392a4c3"
+}

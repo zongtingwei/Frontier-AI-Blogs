@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Google Workspace Weekly Recap - October 23, 2026",
   "published_at": "2026-10-23",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:56+00:00",
   "content_updated_at": "2026-11-16T08:38:56+00:00",
   "path": "articles/google/2026/ccc9c6e896b02ca704bb",
-  "classification_input_hash": "4fa54165363bd61a4baeb5c53ee8791ad3b2b09e6348eb47b67ac8d87efd07a2"
+  "classification_input_hash": "4fa54165363bd61a4baeb5c53ee8791ad3b2b09e6348eb47b67ac8d87efd07a2",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6746873309583173916",
+  "source_language": "en"
 }

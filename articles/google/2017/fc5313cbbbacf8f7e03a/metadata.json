@@ -1,0 +1,50 @@
+{
+  "id": "fc5313cbbbacf8f7e03a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/05/upcoming-changes-to-brazilian-account.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Upcoming changes to Brazilian account recovery and 2SV phone numbers for G Suite users",
+  "published_at": "2017-05-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2387285396155469757",
+  "aliases": [],
+  "feed_published_at": "2017-05-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/05/upcoming-changes-to-brazilian-account.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://www.itu.int/dms_pub/itu-t/oth/02/02/T020200001D0003PDFE.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.itu.int/dms_pub/itu-t/oth/02/02/T020200001D0003PDFE.pdf",
+      "label": "announced"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2017-05-02",
+  "content_hash": "9a9683eea1ee2c7acbea8f80ebad93a7c7dabfdbde5188c429347df2f39ab494",
+  "word_count": 300,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/05/upcoming-changes-to-brazilian-account.html",
+  "last_checked_at": "2026-11-16T11:12:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:56+00:00",
+  "content_updated_at": "2026-11-16T11:12:56+00:00",
+  "path": "articles/google/2017/fc5313cbbbacf8f7e03a",
+  "classification_input_hash": "350ecbd3ab5749cee5a9cb81337ae4660ad62c7db8716b314172ec8c007af3e7"
+}

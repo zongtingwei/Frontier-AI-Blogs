@@ -1,0 +1,47 @@
+{
+  "id": "f053877af351152b2738",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-february",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:12+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in February",
+  "published_at": "2019-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-february",
+  "description": "Take a look at what’s new in Google Cloud with this recap of hybrid cloud, a data analytics sandbox, and fighting email spam with machine learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "67561fc45fdf4fd25a53f106e096ddd2abc08c22c41bb4a29d482fe241635373",
+  "word_count": 809,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-february",
+  "last_checked_at": "2026-11-16T11:20:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "BigQuery is a Google Cloud product that lets companies ask questions of their collected data, such as to track business trends over time"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:22+00:00",
+  "content_updated_at": "2026-11-16T11:20:22+00:00",
+  "path": "articles/google/2019/f053877af351152b2738",
+  "classification_input_hash": "3d68c5bd1a57bb506055fd2888351481deaf3eacbd320c3f92bef3b6418e82a4"
+}

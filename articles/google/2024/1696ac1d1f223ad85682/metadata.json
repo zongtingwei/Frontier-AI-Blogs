@@ -1,0 +1,76 @@
+{
+  "id": "1696ac1d1f223ad85682",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/ferminet-quantum-physics-and-chemistry-from-first-principles",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:41+00:00",
+  "title": "FermiNet: Quantum physics and chemistry from first principles",
+  "published_at": "2024-08-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/ferminet-quantum-physics-and-chemistry-from-first-principles",
+  "description": "In August 2024, we published the next phase of our work in Science. Our research proposes a solution to one of the most difficult challenges in computational quantum chemistry: understanding how mole…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "David Pfau"
+    },
+    {
+      "@type": "Person",
+      "name": "James Spencer"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2007.15298",
+    "https://arxiv.org/abs/2211.13672",
+    "https://github.com/deepmind/ferminet",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/ferminet"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/ferminet",
+      "label": "code from this study"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.13672",
+      "label": "Psiformer"
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.15298",
+      "label": "universal function approximators"
+    },
+    {
+      "url": "https://github.com/google-deepmind/ferminet",
+      "label": "Download the code"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "aaa8b237b3ccc8618421013dbe392764d737235ba0754f89ec506b7df179cfda",
+  "word_count": 3265,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/ferminet-quantum-physics-and-chemistry-from-first-principles",
+  "last_checked_at": "2026-11-16T11:03:48+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:48+00:00",
+  "content_updated_at": "2026-11-16T11:03:48+00:00",
+  "path": "articles/google/2024/1696ac1d1f223ad85682",
+  "classification_input_hash": "0eb5b84f11264ab27f7a5b1b4fd2bc224fb38b13c12b90e912172d5fb8d54735"
+}

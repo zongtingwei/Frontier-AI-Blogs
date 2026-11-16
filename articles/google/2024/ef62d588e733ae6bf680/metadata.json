@@ -1,0 +1,49 @@
+{
+  "id": "ef62d588e733ae6bf680",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-deep-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:53+00:00",
+  "title": "Try Deep Research and our new experimental model in Gemini, your AI assistant",
+  "published_at": "2024-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-06",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-deep-research",
+  "description": "Try Deep Research, a new research assistant in Gemini Advanced, and a chat optimized version of Gemini 2.0 Flash Experimental.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Citron"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ed544180df33de713a20e9a874dc0e228c6a61e2d6686bfa7d372cb8ced08b5c",
+  "word_count": 698,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-deep-research",
+  "last_checked_at": "2026-11-16T11:10:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve built a new agentic system that uses Google's expertise of finding relevant information on the web to direct Gemini's browsing and research.",
+    "productivity": "After you enter your question, it creates a multi-step research plan for you to either revise or approve."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:00+00:00",
+  "content_updated_at": "2026-11-16T11:10:00+00:00",
+  "path": "articles/google/2024/ef62d588e733ae6bf680",
+  "classification_input_hash": "5395a7ea3599cc49697f601feba91c53011120a9381c53c00511e6f3533c0412"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "b53ade98e2bd50333645",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/delivering-increased-connectivity-with-our-first-private-trans-atlantic-subsea-cable",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:43+00:00",
+  "title": "Delivering increased connectivity with our first private trans-Atlantic subsea cable",
+  "published_at": "2018-07-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/delivering-increased-connectivity-with-our-first-private-trans-atlantic-subsea-cable",
+  "description": "Today, we’re announcing our newest private subsea cable project: Dunant. This cable crosses the Atlantic Ocean from Virginia Beach in the U.S. to the French Atlantic coast, and will expand our network--already the world’s largest--to help us better serve our users and customers. The Dunant cable is expected to become available in late 2020.",
+  "author": {
+    "@type": "Person",
+    "name": "Jayne Stowell"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "567a54147149882ad128f0838666650205c9b7d7afb9b5a6c28a0f4aa0708afe",
+  "word_count": 967,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/delivering-increased-connectivity-with-our-first-private-trans-atlantic-subsea-cable",
+  "last_checked_at": "2026-11-16T11:20:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:54+00:00",
+  "content_updated_at": "2026-11-16T11:20:54+00:00",
+  "path": "articles/google/2018/b53ade98e2bd50333645",
+  "classification_input_hash": "2331012158a4aee5ca528b4d7d48f2016a087550cbf41e055a4b61511b4282c9"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "7f71627d262849e26dcf",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Vector-based Navigation using Grid-like Representations in Artificial Agents",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/navigating-with-grid-like-representations-in-artificial-agents/Vector-based%20Navigation%20using%20Grid-like%20Representations%20in%20Artificial%20Agents.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/navigating-with-grid-like-representations-in-artificial-agents/Vector-based%20Navigation%20using%20Grid-like%20Representations%20in%20Artificial%20Agents.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/navigating-with-grid-like-representations-in-artificial-agents/Vector-based%20Navigation%20using%20Grid-like%20Representations%20in%20Artificial%20Agents.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/navigating-with-grid-like-representations-in-artificial-agents/Vector-based%20Navigation%20using%20Grid-like%20Representations%20in%20Artificial%20Agents.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/7f71627d262849e26dcf",
+  "content_hash": "6df11872dc54c85d42aa06e032321ce52178a55f57626d76fbe9288e7bb009a8",
+  "file_hash": "0ba6026c1cd6d75dcfc7444aaa8f15184a0bedaeaf9fe84faecc9117455ce5bc",
+  "file_path": "files/0ba6026c1cd6d75dcfc7444aaa8f15184a0bedaeaf9fe84faecc9117455ce5bc.pdf",
+  "pages": 88,
+  "extraction_quality": {
+    "pages": 88,
+    "low_text_pages": [
+      5,
+      10,
+      14,
+      17,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "0ba6026c1cd6d75dcfc7444aaa8f15184a0bedaeaf9fe84faecc9117455ce5bc",
+      "content_hash": "6df11872dc54c85d42aa06e032321ce52178a55f57626d76fbe9288e7bb009a8",
+      "path": "files/0ba6026c1cd6d75dcfc7444aaa8f15184a0bedaeaf9fe84faecc9117455ce5bc.pdf",
+      "archived_at": "2026-11-16T15:25:15+00:00"
+    }
+  ],
+  "word_count": 19441,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:15+00:00",
+  "last_checked_at": "2026-11-16T15:25:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/navigating-with-grid-like-representations-in-artificial-agents"
+  ],
+  "content_updated_at": "2026-11-16T15:25:15+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:15+00:00"
+}

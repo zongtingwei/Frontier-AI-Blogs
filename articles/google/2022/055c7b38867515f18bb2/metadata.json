@@ -1,0 +1,51 @@
+{
+  "id": "055c7b38867515f18bb2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Improving Multimodal Interactive Agents with Reinforcement Learning from Human Feedback",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2211.11602",
+  "canonical_url": "https://arxiv.org/pdf/2211.11602",
+  "final_url": "https://arxiv.org/pdf/2211.11602",
+  "aliases": [
+    "https://arxiv.org/pdf/2211.11602"
+  ],
+  "published_at": "2022-11-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/055c7b38867515f18bb2",
+  "content_hash": "1c005705d6fef04395ae856708c20e6e5110ae9f096435fffe1ca032a57dec01",
+  "file_hash": "285674cd43703a548d92ca607e45da7a362d5f5f2a9d1e3b7ae50dbf18076e12",
+  "file_path": "files/285674cd43703a548d92ca607e45da7a362d5f5f2a9d1e3b7ae50dbf18076e12.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "285674cd43703a548d92ca607e45da7a362d5f5f2a9d1e3b7ae50dbf18076e12",
+      "content_hash": "1c005705d6fef04395ae856708c20e6e5110ae9f096435fffe1ca032a57dec01",
+      "path": "files/285674cd43703a548d92ca607e45da7a362d5f5f2a9d1e3b7ae50dbf18076e12.pdf",
+      "archived_at": "2026-11-16T15:30:45+00:00"
+    }
+  ],
+  "word_count": 13045,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:45+00:00",
+  "last_checked_at": "2026-11-16T15:30:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/building-interactive-agents-in-video-game-worlds"
+  ],
+  "content_updated_at": "2026-11-16T15:30:45+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:45+00:00"
+}

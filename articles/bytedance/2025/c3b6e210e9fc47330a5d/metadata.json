@@ -1,0 +1,51 @@
+{
+  "id": "c3b6e210e9fc47330a5d",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "GR-3 Technical Report",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.15493",
+  "canonical_url": "https://arxiv.org/pdf/2507.15493",
+  "final_url": "https://arxiv.org/pdf/2507.15493",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.15493"
+  ],
+  "published_at": "2025-07-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/c3b6e210e9fc47330a5d",
+  "content_hash": "f1bf696f7428016fd3f7901297cd39561c4e5c6f8cdb92928042d26787ec5227",
+  "file_hash": "9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f",
+  "file_path": "files/9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f",
+      "content_hash": "f1bf696f7428016fd3f7901297cd39561c4e5c6f8cdb92928042d26787ec5227",
+      "path": "files/9c3e23f9ca44d0d3139f950470523130b63493562cc86508704513078a03f30f.pdf",
+      "archived_at": "2026-11-16T15:22:08+00:00"
+    }
+  ],
+  "word_count": 8913,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:22:08+00:00",
+  "last_checked_at": "2026-11-16T15:22:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation"
+  ],
+  "content_updated_at": "2026-11-16T15:22:08+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:22:08+00:00"
+}

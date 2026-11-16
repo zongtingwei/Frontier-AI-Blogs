@@ -1,0 +1,54 @@
+{
+  "id": "09c236c805e3d41d4ffc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-literacy-tools-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:01+00:00",
+  "title": "The latest Google AI literacy resources all in one place",
+  "published_at": "2025-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-literacy-tools-2025",
+  "description": "We’re building helpful AI literacy programs that empower parents and educators and prepare students for an AI-first future.",
+  "author": {
+    "@type": "Person",
+    "name": "Jennie Magiera"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/bia_ai-literacy-guide_en.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/bia_ai-literacy-guide_en.pdf",
+      "label": "now available"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "236029fe7ccf042f99ce8289fa05a3474cce88b663cf9c9c41102c7291903e94",
+  "word_count": 805,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-literacy-tools-2025",
+  "last_checked_at": "2026-11-16T11:09:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "to break down homework questions step-by-step, and how to help their children prepare for exams with custom study guides, or even kick off a creative project or essay."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:09+00:00",
+  "content_updated_at": "2026-11-16T11:09:09+00:00",
+  "path": "articles/google/2025/09c236c805e3d41d4ffc",
+  "classification_input_hash": "836641dedddea22907d1f280472088c5d5ffaa931dbfdd8bad0fdc87a890cb04"
+}

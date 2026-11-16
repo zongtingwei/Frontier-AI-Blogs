@@ -1,0 +1,43 @@
+{
+  "id": "cbcd682a693800b6056a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "We’ve received our first response from the Project Suncatcher prototype satellite.",
+  "published_at": "2026-10-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response",
+  "description": "This week, we reached our \"Hello World\" milestone: the first-ever AI response from a data center class TPU in orbit.",
+  "author": {
+    "@type": "Person",
+    "name": "Travis Beals"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4abda6feb77547099ccee3c788d285769913256ddaaedff5208618efab4c34c9",
+  "word_count": 241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response",
+  "last_checked_at": "2026-11-16T11:17:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:32+00:00",
+  "content_updated_at": "2026-11-16T11:17:32+00:00",
+  "path": "articles/google/2026/cbcd682a693800b6056a",
+  "classification_input_hash": "b8dd2f9723f340e51a72e9dd65c24c31bc61797d908f2a9e58ee337bac0f4b71"
+}

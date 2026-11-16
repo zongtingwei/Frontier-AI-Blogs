@@ -1,0 +1,55 @@
+{
+  "id": "553a582dcb3666bc7d48",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-skies",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:43+00:00",
+  "title": "Operation Blue Skies: Reducing aviation climate impact with AI",
+  "published_at": "2026-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-skies",
+  "description": "Google is partnering with the UK on Operation Blue Skies, an airspace-scale, AI-powered contrail avoidance trial.",
+  "author": {
+    "@type": "Person",
+    "name": "Paul Hodgson"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2603.06909",
+    "https://doi.org/10.5194/acp-24-6071-2024"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2603.06909",
+      "label": "FlightKeys"
+    },
+    {
+      "url": "https://doi.org/10.5194/acp-24-6071-2024",
+      "label": "https://doi.org/10.5194/acp-24-6071-2024"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "37e75427da1d8bec14cb3ab0189cd0eb90685a20c1ecf96e01b87810a99a2c37",
+  "word_count": 792,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-skies",
+  "last_checked_at": "2026-11-16T11:17:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:55+00:00",
+  "content_updated_at": "2026-11-16T11:17:55+00:00",
+  "path": "articles/google/2026/553a582dcb3666bc7d48",
+  "classification_input_hash": "a2702e710b729bf7d194ac8cc70a0220129d292dad39c377a12c3c5e95b6d8fb"
+}

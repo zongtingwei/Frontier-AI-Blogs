@@ -1,0 +1,47 @@
+{
+  "id": "342d69f900a6746c3a24",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/04/even-more-high-quality-google-slides-templates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Introducing even more high-quality Google Slides templates to elevate your presentations",
+  "published_at": "2025-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1826672190343324441",
+  "aliases": [],
+  "feed_published_at": "2025-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/04/even-more-high-quality-google-slides-templates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-04-22",
+  "content_hash": "fede799d6949681c8c020178301e2f475960637e8ee12f05c2262ef8112d2945",
+  "word_count": 365,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/04/even-more-high-quality-google-slides-templates.html",
+  "last_checked_at": "2026-11-16T11:09:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Slides templates enable users to jumpstart their presentation creation, maintain a consistent look and feel, and focus on what matters most—your content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:47+00:00",
+  "content_updated_at": "2026-11-16T11:09:47+00:00",
+  "path": "articles/google/2025/342d69f900a6746c3a24",
+  "classification_input_hash": "f08f5b529f28f36eb84681c88976ae6b2b06f84dea153ee67f236e0e8d835f87"
+}

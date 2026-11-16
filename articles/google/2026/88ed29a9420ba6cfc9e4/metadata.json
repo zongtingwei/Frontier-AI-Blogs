@@ -1,0 +1,47 @@
+{
+  "id": "88ed29a9420ba6cfc9e4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/occupancy-counting-now-available-for-Google-Meet-on-Logitech-room-hardware.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Occupancy counting now available for Google Meet on Logitech room hardware",
+  "published_at": "2026-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-731923174500388122",
+  "aliases": [],
+  "feed_published_at": "2026-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/occupancy-counting-now-available-for-Google-Meet-on-Logitech-room-hardware.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-23",
+  "content_hash": "1c67771578c0248ea33bb49f3cc52cde8921606672c00509be923b1bdf56c6ae",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/occupancy-counting-now-available-for-Google-Meet-on-Logitech-room-hardware.html",
+  "last_checked_at": "2026-11-16T11:02:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can review occupancy data in the Google Admin console and optionally download it as a spreadsheet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:37+00:00",
+  "content_updated_at": "2026-11-16T11:02:37+00:00",
+  "path": "articles/google/2026/88ed29a9420ba6cfc9e4",
+  "classification_input_hash": "ab59f42dbc1663812a717a3e3a08eb682df4514f0d52064e5a9c862f8675b51c"
+}

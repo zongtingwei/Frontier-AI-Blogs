@@ -1,0 +1,49 @@
+{
+  "id": "18599110a360291c3842",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "The new era of browsing: Putting Gemini to work in Chrome",
+  "published_at": "2026-01-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-16",
+  "canonical_url": "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse",
+  "description": "Learn more about new agentic capabilities coming to Chrome, powered by Gemini 3.",
+  "author": {
+    "@type": "Person",
+    "name": "Parisa Tabriz"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2859142fdf4b71d474e6be534dea3c95889ca894560744eddcf36c578de32ad1",
+  "word_count": 1170,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse",
+  "last_checked_at": "2026-11-16T11:34:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Built on Gemini 3, our most intelligent model, we’re integrating powerful new AI features in Chrome",
+    "productivity": "Auto browse can help you optimize your vacation planning by doing some of the mundane work, like researching hotel and flight costs across multiple date options"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:33+00:00",
+  "content_updated_at": "2026-11-16T11:34:33+00:00",
+  "path": "articles/google/2026/18599110a360291c3842",
+  "classification_input_hash": "dd3a46f92bc992bb01858267bcb5b1d9037f9f012820b944d0458a1549352c93"
+}

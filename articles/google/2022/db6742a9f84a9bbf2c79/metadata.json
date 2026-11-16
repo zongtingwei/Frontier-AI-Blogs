@@ -1,0 +1,51 @@
+{
+  "id": "db6742a9f84a9bbf2c79",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "MuZero with Self-competition for Rate Control in VP9 Video Compression",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2202.06626",
+  "canonical_url": "https://arxiv.org/pdf/2202.06626",
+  "final_url": "https://arxiv.org/pdf/2202.06626",
+  "aliases": [
+    "https://arxiv.org/pdf/2202.06626"
+  ],
+  "published_at": "2022-02-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/db6742a9f84a9bbf2c79",
+  "content_hash": "11faea4e2ff2f4f370ea81e86780d2f46b492989e2c185f3dca2bea8a84a4192",
+  "file_hash": "c5dcb7f5aa6ed15d65acd894c714246cc9eeea210ebc1929cfff12139cbc141f",
+  "file_path": "files/c5dcb7f5aa6ed15d65acd894c714246cc9eeea210ebc1929cfff12139cbc141f.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c5dcb7f5aa6ed15d65acd894c714246cc9eeea210ebc1929cfff12139cbc141f",
+      "content_hash": "11faea4e2ff2f4f370ea81e86780d2f46b492989e2c185f3dca2bea8a84a4192",
+      "path": "files/c5dcb7f5aa6ed15d65acd894c714246cc9eeea210ebc1929cfff12139cbc141f.pdf",
+      "archived_at": "2026-11-16T15:24:51+00:00"
+    }
+  ],
+  "word_count": 10309,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:51+00:00",
+  "last_checked_at": "2026-11-16T15:24:51+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/muzeros-first-step-from-research-into-the-real-world"
+  ],
+  "content_updated_at": "2026-11-16T15:24:51+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:51+00:00"
+}

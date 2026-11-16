@@ -1,0 +1,47 @@
+{
+  "id": "afa31720dd56602b983e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/12/google-sync-available-for-syncing.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Google Sync available for syncing Google Calendar to BlackBerry devices",
+  "published_at": "2007-12-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5237836202246947688",
+  "aliases": [],
+  "feed_published_at": "2007-12-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/12/google-sync-available-for-syncing.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-12-12",
+  "content_hash": "c8f10c2daa60ef9b2cfb7c72eb51793ee1b13298e429e6db8fc31c75ba9df960",
+  "word_count": 53,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/12/google-sync-available-for-syncing.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Sync is an application for BlackBerry devices that lets users do two-way syncing between their BlackBerry calendar and their Google Calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/afa31720dd56602b983e",
+  "classification_input_hash": "8fd21bc2b8f54b2d6df063fdd6b176d72b7e6db34f458e0eefe5d20a327c6d35"
+}

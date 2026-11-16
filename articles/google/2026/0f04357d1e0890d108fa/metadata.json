@@ -1,0 +1,47 @@
+{
+  "id": "0f04357d1e0890d108fa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:17+00:00",
+  "title": "See our intelligent eyewear lineup and pre-order your pair",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order",
+  "description": "Pre-order new Google intelligent eyewear from Warby Parker and Gentle Monster. Get hands-free Gemini help and a 12MP camera. Pre-order your pair now.",
+  "author": {
+    "@type": "Person",
+    "name": "Shahram Izadi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dd2900a78f494eee5088baf29c074bde79bac04fc7ca9a7abb4e6724cceef344",
+  "word_count": 1208,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order",
+  "last_checked_at": "2026-11-16T11:02:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The glasses also feature [Gemini’s new Guided Vision](https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live/), which offers conversational audio descriptions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:23+00:00",
+  "content_updated_at": "2026-11-16T11:02:23+00:00",
+  "path": "articles/google/2026/0f04357d1e0890d108fa",
+  "classification_input_hash": "630d618cff031c7db1e6f4c3d3393779ee391f8a85ac06e8194ad5c09e8f277e"
+}

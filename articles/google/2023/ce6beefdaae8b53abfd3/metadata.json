@@ -1,0 +1,47 @@
+{
+  "id": "ce6beefdaae8b53abfd3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/12/certain-google-meet-hardware-information-no-longer-accessible-on-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Certain Google Meet hardware information will no longer be accessible on the Admin console",
+  "published_at": "2023-12-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7239967919011491132",
+  "aliases": [],
+  "feed_published_at": "2023-12-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/12/certain-google-meet-hardware-information-no-longer-accessible-on-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-12-19",
+  "content_hash": "1ade2eaceb9a654bca3a9f734d8ffc69f5d32b1fc860c2838c089fabf062d279",
+  "word_count": 172,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/12/certain-google-meet-hardware-information-no-longer-accessible-on-admin-console.html",
+  "last_checked_at": "2026-11-16T11:10:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This information can still be found by going to the device detail page under the Calendar card"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:23+00:00",
+  "content_updated_at": "2026-11-16T11:10:23+00:00",
+  "path": "articles/google/2023/ce6beefdaae8b53abfd3",
+  "classification_input_hash": "e658a703a411a8c561e39709082672eb8a5df37dafb1f4c933ae9bd747a05418"
+}

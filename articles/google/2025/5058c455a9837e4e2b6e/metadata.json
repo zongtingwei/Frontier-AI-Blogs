@@ -1,0 +1,49 @@
+{
+  "id": "5058c455a9837e4e2b6e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-november-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:30+00:00",
+  "title": "The latest AI news we announced in November",
+  "published_at": "2025-12-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-november-2025",
+  "description": "Here are Google’s latest AI updates from November 2025",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2f5cf38e42a72d61ef5043141e2a9528e578fa358cdbe43fe283c440bf0e94f6",
+  "word_count": 1466,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-november-2025",
+  "last_checked_at": "2026-11-16T11:08:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Now, SIMA 2 can follow human-language instructions in virtual worlds and also think about its goals, converse with users and improve itself over time",
+    "productivity": "It delivers a new agent-first interface for deploying agents that autonomously plan, execute and verify complex tasks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:37+00:00",
+  "content_updated_at": "2026-11-16T11:08:37+00:00",
+  "path": "articles/google/2025/5058c455a9837e4e2b6e",
+  "classification_input_hash": "ed4b58e7e214bc5a784b43e43ebbefacdef3b36dcbf2574fdd71cdc022bd0608"
+}

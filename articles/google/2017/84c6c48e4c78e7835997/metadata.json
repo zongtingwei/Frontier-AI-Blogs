@@ -1,0 +1,47 @@
+{
+  "id": "84c6c48e4c78e7835997",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/connecting-students-across-space-and-time-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-11-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:00+00:00",
+  "title": "Connecting students across space and time with Google Cloud",
+  "published_at": "2017-11-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-11-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/connecting-students-across-space-and-time-google-cloud",
+  "description": "Editor’s note: This week the Google team is in Philadelphia for the EDUCAUSE Annual Conference 2017, an important gathering of higher education technology leaders. If you’re at the event, visit us at booth #1100 to see the latest demos of Google Cloud Platform (GCP), G Suite, devices like Jamboard and virtual reality and augmented reality tools. If you want to be a part of the action from home follow at #EDU17 and our @GoogleForEdu account. If you want to connect with our team but cannot make it to the event contact us.Yesterday we shared some of the inspiring ways we’ve seen researchers, faculty and students in higher education work with GCP to power their big ideas. But it’s not just researchers that can benefit from the cloud. From virtual reality tools like Jump &amp; Tilt Brush to G Suite for Education to GCP, Google tools are helping educators create new, strong connections amongst students, with faculty, and with new parts of the curriculum.Brown University connects students with the past with virtual realityThe Gaspee Affair is an important, but largely forgotten moment in U.S. history. And with its “cannon fire and gunshots and boat chases,” it was also a perfect candidate for reconstruction in virtual reality (VR), says Adam Blumenthal, Virtual Reality Artist-in-Residence and Professor of the Practice at Brown University.  With a team of students and a Jump camera from Google, Blumenthal drafted scripts, designed sets and built a detailed virtual world so that students could interact with the past. “One of the things I love about VR is its ability to put people in places that are otherwise impossible, and in this case that’s stepping back in time in these very authentic recreations,” he says. During production the team has used Tilt Brush, Google’s 3D painting tool, to quickly produce storyboards of 3D scenes as well as to create what Blumenthal calls “virtual reality dioramas” that combine Tilt Brush paint with 2D and 3D assets. Today the prototype of their Gaspee Affair project functions like a virtual museum: students can view the spaces from any angle and interact with its objects. Click here to read the full Brown case study.We want to help more institutions create their own VR experiences for learning. Google’s Daydream team is excited to launch a pilot program to give higher ed institutions the skills and tools to bring these ideas to life. You can get notified about the upcoming 360 video training course, express interest in the Daydream higher education pilot program or learn more about Google’s AR and VR tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Bram Bout"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f0c1f6055323a43b4776ca7aa41c89f25e2365f38d668042bf184b1af30bdc7d",
+  "word_count": 1080,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/connecting-students-across-space-and-time-google-cloud",
+  "last_checked_at": "2026-11-16T11:21:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "students and staff previously had to be on campus in order to access email and documents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:10+00:00",
+  "content_updated_at": "2026-11-16T11:21:10+00:00",
+  "path": "articles/google/2017/84c6c48e4c78e7835997",
+  "classification_input_hash": "7bae2aa49d58084c94c2d7a50cf331430aa6b534e91f24ad538f935025c25b95"
+}

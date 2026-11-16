@@ -1,0 +1,47 @@
+{
+  "id": "42f07d8b454b2c1e0a9f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/powering-a-more-connected-and-collaborative-enterprise",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:21+00:00",
+  "title": "Powering a more connected and collaborative enterprise",
+  "published_at": "2016-06-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/powering-a-more-connected-and-collaborative-enterprise",
+  "description": "Learn about Google Springboard and our completely rebuilt Google Sites.",
+  "author": {
+    "@type": "Person",
+    "name": "Prabhakar Raghavan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0b0f0d0ef93f9f0b385edb9df953e4bbbb49a595317a674b100c048890260038",
+  "word_count": 686,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/powering-a-more-connected-and-collaborative-enterprise",
+  "last_checked_at": "2026-11-16T11:21:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Springboard helps you find the right information that you need at the moment that you need it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:32+00:00",
+  "content_updated_at": "2026-11-16T11:21:32+00:00",
+  "path": "articles/google/2016/42f07d8b454b2c1e0a9f",
+  "classification_input_hash": "06f60d931dafe625d2d6217900b16fe40e43017f373d4c46f70aa3890e5d4f1c"
+}

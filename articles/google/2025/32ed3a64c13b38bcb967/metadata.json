@@ -1,0 +1,55 @@
+{
+  "id": "32ed3a64c13b38bcb967",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/electric-grid-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:37+00:00",
+  "title": "Our investment in AI-powered solutions for the electric grid",
+  "published_at": "2025-04-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/electric-grid-ai",
+  "description": "Google, PJM and Tapestry collaborate to use AI to accelerate grid connections.",
+  "author": {
+    "@type": "Person",
+    "name": "Ruth Porat"
+  },
+  "resources": [
+    "https://gridstrategiesllc.com/wp-content/uploads/National-Load-Growth-Report-2024.pdf",
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/testimony/2025/20250305-haque-testimony-us-house-committee-on-energy-commerce.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://gridstrategiesllc.com/wp-content/uploads/National-Load-Growth-Report-2024.pdf",
+      "label": "forecast"
+    },
+    {
+      "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/testimony/2025/20250305-haque-testimony-us-house-committee-on-energy-commerce.pdf",
+      "label": "PJM interconnection queue"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4ebfe2999b573cf41e4f7d7a967801a4ce210d80d1c854ded351add014203d16",
+  "word_count": 823,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/electric-grid-ai",
+  "last_checked_at": "2026-11-16T11:19:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:44+00:00",
+  "content_updated_at": "2026-11-16T11:19:44+00:00",
+  "path": "articles/google/2025/32ed3a64c13b38bcb967",
+  "classification_input_hash": "6d2057fbcd392455eac5c4f4fb1b021561e8690ebd9d86511451d09c7924c54c"
+}

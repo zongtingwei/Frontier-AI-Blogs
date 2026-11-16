@@ -1,0 +1,43 @@
+{
+  "id": "ffdc476e6570b7b38013",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/maps/how-to-google-maps-screenshot-save-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:15+00:00",
+  "title": "How to save your screenshots to Google Maps",
+  "published_at": "2025-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-08",
+  "canonical_url": "https://blog.google/products-and-platforms/products/maps/how-to-google-maps-screenshot-save-gemini",
+  "description": "Google Maps can now create lists from your screenshots; here’s how to use it.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "53cac6e46da9d020b3e69b2625b46b9e3129865a9cd087259482b38df88c0240",
+  "word_count": 403,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/maps/how-to-google-maps-screenshot-save-gemini",
+  "last_checked_at": "2026-11-16T11:35:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:25+00:00",
+  "content_updated_at": "2026-11-16T11:35:25+00:00",
+  "path": "articles/google/2025/ffdc476e6570b7b38013",
+  "classification_input_hash": "5e743d7392d336285fb6ff949120dcbb478c55e2ff26bb06c8eac655ccd61463"
+}

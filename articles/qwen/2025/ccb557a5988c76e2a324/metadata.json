@@ -8,7 +8,8 @@
   "title": "Qwen3-TTS Update! 49 Timbres + 10 Languages + 9 Dialects",
   "published_at": "2025-12-05",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2025-12-05",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:13+00:00",
   "content_updated_at": "2026-11-16T08:39:13+00:00",
   "path": "articles/qwen/2025/ccb557a5988c76e2a324",
-  "classification_input_hash": "4c53da566dd4272c408befa558ee7fb977b3d023c90a38ecf65e38808020f89c"
+  "classification_input_hash": "4c53da566dd4272c408befa558ee7fb977b3d023c90a38ecf65e38808020f89c",
+  "aliases": [],
+  "source_identity": "qwen:qwen3-tts-1128",
+  "source_language": "en-US"
 }

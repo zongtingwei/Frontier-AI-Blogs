@@ -1,0 +1,56 @@
+{
+  "id": "96bea364c813d7e2b191",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ask-a-techspert-what-does-ai-do-when-it-doesnt-know",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:46+00:00",
+  "title": "Ask a Techspert: What does AI do when it doesn’t know?",
+  "published_at": "2022-02-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/ask-a-techspert-what-does-ai-do-when-it-doesnt-know",
+  "description": "Google teams are teaching AI to know when it doesn’t know, which can reduce harm and build trust in our AI systems.",
+  "author": {
+    "@type": "Person",
+    "name": "Iz Conroy"
+  },
+  "resources": [
+    "https://aclanthology.org/2021.woah-1.5.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://aclanthology.org/2021.woah-1.5.pdf",
+      "label": "our recent research"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3b35cbd7b4722b41a2d7482036c59ac8e6f0c60ab42edaf5b6a7814331377c73",
+  "word_count": 1002,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/ask-a-techspert-what-does-ai-do-when-it-doesnt-know",
+  "last_checked_at": "2026-11-16T11:07:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "By prioritizing these comments, human moderators can correct more than 80% of the mistakes the AI might otherwise have made.",
+    "life-sciences": "Going back to our research in the dermatology space, the differences between skin conditions can be much more subtle than recognizing a car from a dog or a cat"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:53+00:00",
+  "content_updated_at": "2026-11-16T11:07:53+00:00",
+  "path": "articles/google/2022/96bea364c813d7e2b191",
+  "classification_input_hash": "58eb26cceb94579f96d9d78baa4d95d9c1d85f08d1ca660db89f68256dfd91c2"
+}

@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
-  "final_url": "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
+  "final_url": "https://assets.claude.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
   "aliases": [
+    "https://assets.claude.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf",
     "https://www-cdn.anthropic.com/07441e654ad3dfeb0cd090e9361511562825d012.pdf"
   ],
   "published_at": "2026-06-05",
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:02+00:00",
-  "last_checked_at": "2026-11-13T15:06:35+00:00",
+  "last_checked_at": "2026-11-16T15:20:03+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/making-claude-a-chemist"

@@ -1,0 +1,47 @@
+{
+  "id": "29320012b00b35c4d355",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-and-sap-forge-partnership-develop-enterprise-solutions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-03-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:16+00:00",
+  "title": "Google Cloud and SAP forge partnership to develop enterprise solutions",
+  "published_at": "2017-03-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-03-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-and-sap-forge-partnership-develop-enterprise-solutions",
+  "description": "Announcing a new strategic partnership with SAP, focused on developing and integrating Google’s best cloud and machine learning solutions with SAP enterprise applications.",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3b240c059299d43bb14d9107e3d6b70da100e3fb924bd3f6dadaec1a58a98411",
+  "word_count": 909,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-and-sap-forge-partnership-develop-enterprise-solutions",
+  "last_checked_at": "2026-11-16T11:21:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the combination of Gmail with SAP Cloud for Customer, a CRM solution that allow users to link email conversations, search for duplicate contacts and creating new leads"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:27+00:00",
+  "content_updated_at": "2026-11-16T11:21:27+00:00",
+  "path": "articles/google/2017/29320012b00b35c4d355",
+  "classification_input_hash": "6fc2e8b59b3b94c8a50c3b96742aa8414aee36c3abc5ea9081c3a1e5e173e158"
+}

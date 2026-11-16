@@ -1,0 +1,47 @@
+{
+  "id": "a7c5e8067df8fd42bbce",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/07/new-interface-available-for-gmail-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "New interface available for Gmail and Google Calendar",
+  "published_at": "2011-07-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2521752237456451126",
+  "aliases": [],
+  "feed_published_at": "2011-07-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/07/new-interface-available-for-gmail-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-07-01",
+  "content_hash": "b73ea278f9d7dfaa3f8458946aa430e5d823ac45120380f83ed3b939303172e5",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/07/new-interface-available-for-gmail-and.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Improvements to the interface for Gmail and Google Calendar are now available to preview via an Opt-In setting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/a7c5e8067df8fd42bbce",
+  "classification_input_hash": "f89c873ed9def47ec221cc8ee74cc163d97882caa88553f062be371901825d22"
+}

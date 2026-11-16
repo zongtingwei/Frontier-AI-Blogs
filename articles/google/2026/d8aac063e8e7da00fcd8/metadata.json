@@ -1,0 +1,49 @@
+{
+  "id": "d8aac063e8e7da00fcd8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/troubleshoot-formula-errors-in-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Troubleshoot formula errors quickly with Gemini in Google Sheets",
+  "published_at": "2026-06-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-951618623346826761",
+  "aliases": [],
+  "feed_published_at": "2026-06-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:56+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/troubleshoot-formula-errors-in-sheets.html",
+  "language": "en",
+  "page_published_at": "2026-06-22",
+  "content_hash": "81be5acfb824c02ee573331c4691bcef0872b916bc77a3526ccb3ac3f05d4228",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/troubleshoot-formula-errors-in-sheets.html",
+  "last_checked_at": "2026-11-16T11:04:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini can analyze the surrounding data structure to help provide an easy-to-understand explanation of the core issue alongside a corrected version of the formula.",
+    "productivity": "This ensures that both novice users and seasoned data analysts can maintain momentum without having to manually parse error messages  or search external forums for solutions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:56+00:00",
+  "content_updated_at": "2026-11-16T11:04:56+00:00",
+  "path": "articles/google/2026/d8aac063e8e7da00fcd8",
+  "classification_input_hash": "acf77d3feaa69c5ee7abad49639816adc7b8342a6aaad5b0ca3813d1ef7b51ba"
+}

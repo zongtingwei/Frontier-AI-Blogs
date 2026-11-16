@@ -1,0 +1,43 @@
+{
+  "id": "a296f675dfd8a06fd69c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/design/world-usability-day-2018",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-11-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:28+00:00",
+  "title": "The quest for friction-free products: World Usability Day",
+  "published_at": "2018-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-11-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/design/world-usability-day-2018",
+  "description": "To celebrate World Usability Day, Google is hosting workshops and talks about the research that informs our Digital Wellbeing initiative.",
+  "author": {
+    "@type": "Person",
+    "name": "Dave Hogue"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f87df9b909f0271da7db808fd246685bf9b0c018552d3d33f6f38387527b5d64",
+  "word_count": 182,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/design/world-usability-day-2018",
+  "last_checked_at": "2026-11-16T11:12:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:35+00:00",
+  "content_updated_at": "2026-11-16T11:12:35+00:00",
+  "path": "articles/google/2018/a296f675dfd8a06fd69c",
+  "classification_input_hash": "bf516e598f92637bed40709647386807f6f5eb8c1db87e0cc10e8523f9bf3b1c"
+}

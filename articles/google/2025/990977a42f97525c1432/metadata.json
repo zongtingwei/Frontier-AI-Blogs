@@ -1,0 +1,49 @@
+{
+  "id": "990977a42f97525c1432",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/convert-images-to-videos-vids-veo-3.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Convert images to video with Veo 3 in Google Vids",
+  "published_at": "2025-08-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4001381294499945839",
+  "aliases": [],
+  "feed_published_at": "2025-08-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/convert-images-to-videos-vids-veo-3.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-27",
+  "content_hash": "96ba672eb005b5bd0e25ed4e89cc6c766d5382dac9999ae428711dca8e5aba35",
+  "word_count": 364,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/convert-images-to-videos-vids-veo-3.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This experience uses Veo 3 to create dynamic and engaging content effortlessly by transforming product photography, logos, and more from static shots to engaging short videos based on your instructions.",
+    "productivity": "To use this feature, open the right sidebar in Google Vids and select Generate > Upload image."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/990977a42f97525c1432",
+  "classification_input_hash": "de0cbaf0781078db3c5fc548a6d0396f5c893f51cf8d97b1215a9a2f92ba7b3d"
+}

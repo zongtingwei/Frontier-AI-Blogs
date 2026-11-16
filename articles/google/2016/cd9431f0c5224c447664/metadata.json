@@ -1,0 +1,47 @@
+{
+  "id": "cd9431f0c5224c447664",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/09/what-you-love-about-google-search-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "What you love about Google Search — now for Drive",
+  "published_at": "2016-09-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2708282779811550586",
+  "aliases": [],
+  "feed_published_at": "2016-09-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/09/what-you-love-about-google-search-now.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-09-20",
+  "content_hash": "b7771c73cd41f72713104c879ea909799ebd287b440e5a53955c47c504aac82b",
+  "word_count": 413,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/09/what-you-love-about-google-search-now.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can type things like “find my budget spreadsheet from last December” or “show me presentations from Anissa.” Drive will understand what you mean"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/cd9431f0c5224c447664",
+  "classification_input_hash": "aec45f8cb1e95c43629723082aec88212174f32d7b60463ab7a36cb755a43c05"
+}

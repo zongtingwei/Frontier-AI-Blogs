@@ -1,0 +1,51 @@
+{
+  "id": "b4a347fb1e8fafa250d5",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Signature and Cusp Geometry of Hyperbolic Knots",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2111.15323",
+  "canonical_url": "https://arxiv.org/pdf/2111.15323",
+  "final_url": "https://arxiv.org/pdf/2111.15323",
+  "aliases": [
+    "https://arxiv.org/pdf/2111.15323"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/b4a347fb1e8fafa250d5",
+  "content_hash": "ad3f72fdc05d162fcd1d4417779c2e22ed1bc9e1a4cefecaeee798a98c686703",
+  "file_hash": "a3ff9b28747a9c71b13743ceb9a35e8af9bbbd26fec64fda83becb172035635e",
+  "file_path": "files/a3ff9b28747a9c71b13743ceb9a35e8af9bbbd26fec64fda83becb172035635e.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a3ff9b28747a9c71b13743ceb9a35e8af9bbbd26fec64fda83becb172035635e",
+      "content_hash": "ad3f72fdc05d162fcd1d4417779c2e22ed1bc9e1a4cefecaeee798a98c686703",
+      "path": "files/a3ff9b28747a9c71b13743ceb9a35e8af9bbbd26fec64fda83becb172035635e.pdf",
+      "archived_at": "2026-11-16T15:24:46+00:00"
+    }
+  ],
+  "word_count": 14048,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:46+00:00",
+  "last_checked_at": "2026-11-16T15:24:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways"
+  ],
+  "content_updated_at": "2026-11-16T15:24:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:46+00:00"
+}

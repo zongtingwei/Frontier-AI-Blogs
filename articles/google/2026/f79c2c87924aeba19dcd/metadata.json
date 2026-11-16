@@ -1,0 +1,47 @@
+{
+  "id": "f79c2c87924aeba19dcd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "5 new Google Flow Tools designed by visual artists",
+  "published_at": "2026-11-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools",
+  "description": "Google Flow introduces five new creative tools for filmmakers. Maintain character consistency, add retro effects, or polish phone footage. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Arathi Sethumadhavan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6bf5da356341e6804d1e3c3361c055daaeec6bfda678c61265f4eee56260a888",
+  "word_count": 655,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools",
+  "last_checked_at": "2026-11-16T11:17:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It converts images into bitmap, ASCII, CRT, pixel art, and glitch styles, making it easier to design stylized title treatments, transitions, and music video visuals."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:26+00:00",
+  "content_updated_at": "2026-11-16T11:17:26+00:00",
+  "path": "articles/google/2026/f79c2c87924aeba19dcd",
+  "classification_input_hash": "14c22762a8c03fdb07cdc724f5b27df88b007476f310f22a84e803493d68eab2"
+}

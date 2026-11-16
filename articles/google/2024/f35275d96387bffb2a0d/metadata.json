@@ -1,0 +1,43 @@
+{
+  "id": "f35275d96387bffb2a0d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-story-map-google-maps-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-03-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:20+00:00",
+  "title": "How Google's Women Techmakers program is using maps to tell their stories",
+  "published_at": "2024-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-03-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-story-map-google-maps-platform",
+  "description": "Women Techmakers and Google Maps Platform unveil a storytelling project highlighting the journeys of women in tech. Discover personal stories, triumphs, and challenges from trailblazing women around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Rana Abdelhamid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dafef2b531b1afbbab5cb9604b471f27d579680831fb2d28ae2144cf14fad2fa",
+  "word_count": 635,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-story-map-google-maps-platform",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2024/f35275d96387bffb2a0d",
+  "classification_input_hash": "d544507c1101c921a846cc0bce1dae60ea33f5c2625f5ac8959986b80c709423"
+}

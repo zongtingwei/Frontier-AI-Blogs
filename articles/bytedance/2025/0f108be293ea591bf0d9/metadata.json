@@ -8,6 +8,8 @@
   "title": "Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing",
   "published_at": "2025-10-23",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=20&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/visual"
   ],
   "feed_published_at": "2025-10-23",
@@ -40,5 +42,10 @@
   "first_archived_at": "2026-11-16T08:39:15+00:00",
   "content_updated_at": "2026-11-16T08:39:15+00:00",
   "path": "articles/bytedance/2025/0f108be293ea591bf0d9",
-  "classification_input_hash": "a68812048fd3d7c9dda77b504dd8fef20c51ab331aa3da214011f4b586451168"
+  "classification_input_hash": "a68812048fd3d7c9dda77b504dd8fef20c51ab331aa3da214011f4b586451168",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed3d-1-0-发布-一张图生成高精度-3d-模型-纹理生成能力-sota"
+  ],
+  "source_identity": "seed:1761634922701",
+  "source_language": "en"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "c1b5e06788a2a49db5d2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Scheduled Release track features update 11/1/11",
+  "published_at": "2011-11-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1524970021788591270",
+  "aliases": [],
+  "feed_published_at": "2011-11-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update.html",
+  "language": "en",
+  "page_published_at": "2011-11-01",
+  "content_hash": "01552f67b812219c896e6478b87891835f6b1330d89d28d146ece4668c7578af",
+  "word_count": 308,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/11/scheduled-release-track-features-update.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A new option will be available to users when granting access to their Gmail account. This option controls whether a message is marked as read or unread"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/c1b5e06788a2a49db5d2",
+  "classification_input_hash": "6f085bc2925e5d221811d3819b9271264e6e9aec6b769f433b9c4724ebb6a3cc"
+}

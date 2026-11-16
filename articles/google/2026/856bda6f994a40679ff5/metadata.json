@@ -1,0 +1,60 @@
+{
+  "id": "856bda6f994a40679ff5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-southeast-asia-report-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:01+00:00",
+  "title": "How Gemini is speaking the language of Southeast Asia",
+  "published_at": "2026-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-southeast-asia-report-2026",
+  "description": "Gemini is taking off across Southeast Asia, thanks to its local language fluency and the region’s mobile-first population.",
+  "author": {
+    "@type": "Person",
+    "name": "Sapna Chadha"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/gemini-report-sea-2026-en.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini-report-sea-2026-en.pdf",
+      "label": "Gemini Southeast Asia Report"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini-report-sea-2026-en.pdf",
+      "label": "Learn more"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "2839e03b7b1f514e6db6f516120250378658f51758f6c0629e5b27b37a57281d",
+  "word_count": 649,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-southeast-asia-report-2026",
+  "last_checked_at": "2026-11-16T11:03:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini is the overall best-performing large language model (LLM) for Southeast Asian languages.",
+    "productivity": "People frequently rely on Gemini as a research assistant to summarize dense documents and structure messy data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:08+00:00",
+  "content_updated_at": "2026-11-16T11:03:08+00:00",
+  "path": "articles/google/2026/856bda6f994a40679ff5",
+  "classification_input_hash": "ed572dc529b0d001bd06ba0d6ea4f25a36d4d4ce58b6805d352670ba3764b2ef"
+}

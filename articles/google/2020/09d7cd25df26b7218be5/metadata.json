@@ -1,0 +1,47 @@
+{
+  "id": "09d7cd25df26b7218be5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/06/remove-background-noise-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Filter out disruptive noise in Google Meet",
+  "published_at": "2020-06-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9171084325266831540",
+  "aliases": [],
+  "feed_published_at": "2020-06-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/06/remove-background-noise-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-06-30",
+  "content_hash": "c2d9482936d1cb50af20d4a310b3aeb81bd0f61c2e063e4e28f1959ab2b3310b",
+  "word_count": 275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/06/remove-background-noise-google-meet.html",
+  "last_checked_at": "2026-11-16T11:11:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To help limit interruptions to your meeting, Google Meet can now intelligently filter out background noise"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:49+00:00",
+  "content_updated_at": "2026-11-16T11:11:49+00:00",
+  "path": "articles/google/2020/09d7cd25df26b7218be5",
+  "classification_input_hash": "531cb2c1dd9e65c64d7fc58388066d98cca137eddba984790575df5a6246013d"
+}

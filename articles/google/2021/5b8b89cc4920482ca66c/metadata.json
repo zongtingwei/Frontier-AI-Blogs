@@ -1,0 +1,50 @@
+{
+  "id": "5b8b89cc4920482ca66c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/why-were-committing-10-billion-to-advance-cybersecurity",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-08-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "title": "Why we’re committing $10 billion to advance cybersecurity",
+  "published_at": "2021-08-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-08-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/why-were-committing-10-billion-to-advance-cybersecurity",
+  "description": "Today, we are announcing that we will invest $10 billion over the next five years to strengthen cybersecurity.",
+  "author": {
+    "@type": "Person",
+    "name": "Kent Walker"
+  },
+  "resources": [
+    "https://cloud.google.com/security/infrastructure/design/resources/google_infrastructure_whitepaper_fa.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cloud.google.com/security/infrastructure/design/resources/google_infrastructure_whitepaper_fa.pdf",
+      "label": "defense in depth"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "50ad0ba303e97d4b7bf7ef20d1d5c80012ef2c2efbfa975521fc2b00cc9eb40a",
+  "word_count": 1010,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/why-were-committing-10-billion-to-advance-cybersecurity",
+  "last_checked_at": "2026-11-16T11:11:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:28+00:00",
+  "content_updated_at": "2026-11-16T11:11:28+00:00",
+  "path": "articles/google/2021/5b8b89cc4920482ca66c",
+  "classification_input_hash": "350a50dbe98043b5308d9423b25080acd9e0e381516c1521ed0135a957527ad6"
+}

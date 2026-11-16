@@ -1,0 +1,43 @@
+{
+  "id": "de8a14c5a9d6d378e60e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/2026-gemini-startups-forum",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:35+00:00",
+  "title": "Meet the 100+ startups joining our second Google for Startups Gemini Startup Forum",
+  "published_at": "2026-05-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-13",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/2026-gemini-startups-forum",
+  "description": "Learn more about the companies at the forefront of the AI revolution that will participate in the Google for Startups Gemini Startup Forum in June.",
+  "author": {
+    "@type": "Person",
+    "name": "Darren Mowry"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "baeaedd2c3cb3e7cc19e98a35299e1bd170e5b8ea2abd8eb964fcca23f3276b2",
+  "word_count": 358,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/2026-gemini-startups-forum",
+  "last_checked_at": "2026-11-16T11:34:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:45+00:00",
+  "content_updated_at": "2026-11-16T11:34:45+00:00",
+  "path": "articles/google/2026/de8a14c5a9d6d378e60e",
+  "classification_input_hash": "4ebc33ef4de99edec6cb8652d9c3052e4a252720d60cd639122133866ad1b867"
+}

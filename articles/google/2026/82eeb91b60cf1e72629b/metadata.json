@@ -1,0 +1,50 @@
+{
+  "id": "82eeb91b60cf1e72629b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:41+00:00",
+  "title": "Ask a Scientist: How do researchers use AI to predict a cyclone?",
+  "published_at": "2026-09-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions",
+  "description": "A Google DeepMind scientist explains how AI weather prediction works and how it can help warn communities earlier than ever.",
+  "author": {
+    "@type": "Person",
+    "name": "Hannah Hunt"
+  },
+  "resources": [
+    "https://github.com/google-deepmind/weathernext"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/weathernext",
+      "label": "open-sourced"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ff4abd998cc523f618870f2d91c6a546ace40bce1c711e5611e126f830fd81bf",
+  "word_count": 847,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions",
+  "last_checked_at": "2026-11-16T11:17:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:51+00:00",
+  "content_updated_at": "2026-11-16T11:17:51+00:00",
+  "path": "articles/google/2026/82eeb91b60cf1e72629b",
+  "classification_input_hash": "7942cbcd2f5514d024a448364eccc47d8b4c6d5d9a0f42f2062b0a831420a556"
+}

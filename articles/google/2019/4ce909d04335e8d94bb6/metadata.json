@@ -1,0 +1,50 @@
+{
+  "id": "4ce909d04335e8d94bb6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-and-youtube-are-working-protect-2020-us-census",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:03+00:00",
+  "title": "How Google and YouTube are working to protect the 2020 U.S. Census",
+  "published_at": "2019-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-12-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-and-youtube-are-working-protect-2020-us-census",
+  "description": "An update on our work to preserve the integrity of next year's Census count.",
+  "author": {
+    "@type": "Person",
+    "name": "Kristie Canegallo"
+  },
+  "resources": [
+    "https://www.schatz.senate.gov/imo/media/doc/Schatz-Murkowski%202020%20Census%20Resolution.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.schatz.senate.gov/imo/media/doc/Schatz-Murkowski%202020%20Census%20Resolution.pdf",
+      "label": "bipartisan resolution"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0d1c2a6ce429691338716d8f7ff78edf91982a9c48a624e6d5c4f3ad4a589b3e",
+  "word_count": 685,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-google-and-youtube-are-working-protect-2020-us-census",
+  "last_checked_at": "2026-11-16T11:12:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:09+00:00",
+  "content_updated_at": "2026-11-16T11:12:09+00:00",
+  "path": "articles/google/2019/4ce909d04335e8d94bb6",
+  "classification_input_hash": "99c7e842ff20538df216bc8d03525de1a2e0096ab8cb860bb5285626f2f8cbab"
+}

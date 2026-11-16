@@ -1,0 +1,48 @@
+{
+  "id": "17ca380b177970f80564",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/zh/blog/北京大学-字节跳动-豆包大模型系统软件联合实验室-成立-聚焦ai系统软件关键问题",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=72&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=60&order_desc=true"
+  ],
+  "title": "北京大学-字节跳动“豆包大模型系统软件联合实验室”成立，聚焦AI系统软件关键问题",
+  "published_at": "2024-12-12",
+  "source_language": "zh",
+  "source_identity": "seed:1763524411309",
+  "aliases": [],
+  "feed_published_at": "2024-12-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/zh/blog/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8-%E8%B1%86%E5%8C%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6%E8%81%94%E5%90%88%E5%AE%9E%E9%AA%8C%E5%AE%A4-%E6%88%90%E7%AB%8B-%E8%81%9A%E7%84%A6ai%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98",
+  "description": "北京大学-字节跳动“豆包大模型系统软件联合实验室”成立，聚焦AI系统软件关键问题",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-CN",
+  "page_published_at": null,
+  "content_hash": "78d068758a47b4bcbc667842b4cbefd205cf71d0c4370aea623747bd80a7eb2d",
+  "word_count": 1125,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/zh/blog/%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%A6-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8-%E8%B1%86%E5%8C%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6%E8%81%94%E5%90%88%E5%AE%9E%E9%AA%8C%E5%AE%A4-%E6%88%90%E7%AB%8B-%E8%81%9A%E7%84%A6ai%E7%B3%BB%E7%BB%9F%E8%BD%AF%E4%BB%B6%E5%85%B3%E9%94%AE%E9%97%AE%E9%A2%98",
+  "last_checked_at": "2026-11-16T11:19:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "未来，在技术研发方面，我们将以突破关键核心技术为目标，在模型架构、训练框架、推理优化等方面持续探索创新。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:46+00:00",
+  "content_updated_at": "2026-11-16T11:19:46+00:00",
+  "path": "articles/bytedance/2024/17ca380b177970f80564",
+  "classification_input_hash": "b1749a965c807b61cae7bbd7639e36051699edc33f3f8dac7d76b3fc6a0a7df6"
+}

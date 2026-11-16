@@ -1,0 +1,43 @@
+{
+  "id": "d0d315df1eb6ccc04a06",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-spotify-wrapped",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:41+00:00",
+  "title": "Listen to your first-ever 2024 Spotify Wrapped AI podcast, built with NotebookLM",
+  "published_at": "2024-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-spotify-wrapped",
+  "description": "NotebookLM is partnering with Spotify to create a personalized Wrapped AI podcast.",
+  "author": {
+    "@type": "Person",
+    "name": "Janakitti Ratana-Rueangsri"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8e15478fdf498d8b9efae310a3e0b3e28b26b08f2198822dcbe894c42492a255",
+  "word_count": 366,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-spotify-wrapped",
+  "last_checked_at": "2026-11-16T11:18:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:53+00:00",
+  "content_updated_at": "2026-11-16T11:18:53+00:00",
+  "path": "articles/google/2024/d0d315df1eb6ccc04a06",
+  "classification_input_hash": "d9b9187071cd9618e6f15e74955df08bab8823318a9fd9311a1ffd78b5e711f7"
+}

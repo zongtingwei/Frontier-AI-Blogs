@@ -1,0 +1,44 @@
+{
+  "id": "68c1e83d2c9d7547f444",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:22+00:00",
+  "title": "Gemini at Work 2025",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work-2025",
+  "description": "Today, at our Google Cloud event, we’re announcing Gemini Enterprise, the new front door for AI in the workplace.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "336383da6365d39add6910b34e2444dded8d0558c04a1812e42cd4bf8b832df7",
+  "word_count": 95,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work-2025",
+  "last_checked_at": "2026-11-16T11:19:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "it connects company information to help workplaces collaborate and automate tasks with agents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:34+00:00",
+  "content_updated_at": "2026-11-16T11:19:34+00:00",
+  "path": "articles/google/undated/68c1e83d2c9d7547f444",
+  "classification_input_hash": "7bbd15efddbab22e80543730538d65de17d6a6e37eea5e5256b032b284d5c19a"
+}

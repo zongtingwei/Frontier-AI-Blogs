@@ -1,0 +1,54 @@
+{
+  "id": "f84f041e385d9b414c73",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/android-chrome-play/gemini-in-chrome",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:13+00:00",
+  "title": "Chrome 全新 AI 功能正式在台推出",
+  "published_at": "2026-04-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-21",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/android-chrome-play/gemini-in-chrome",
+  "description": "Google 宣布在台推出全新 Chrome AI 功能，整合 Gemini 3.1，讓使用者可直接在瀏覽器中進行即時摘要、跨分頁整合資訊、撰寫郵件與規劃行程，並深度串聯 Gmail、YouTube 等 Google 服務，提升工作與生活效率，同時兼顧隱私與安全性。",
+  "author": {
+    "@type": "Person",
+    "name": "Charmaine Dsilva"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf",
+      "label": "提示詞注入"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "60f4f48949f740432af27d65c27bcc9079d93fce8ee731e5c5c9d1249b84f099",
+  "word_count": 674,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/android-chrome-play/gemini-in-chrome",
+  "last_checked_at": "2026-11-16T11:18:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Chrome 瀏覽器能快速為你摘要冗長的網頁內容，或是執行指令。像是「幫我做一個期末考模擬考題」"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:25+00:00",
+  "content_updated_at": "2026-11-16T11:18:25+00:00",
+  "path": "articles/google/2026/f84f041e385d9b414c73",
+  "classification_input_hash": "f815308d4c3523e806ba3dac7571b8c5034a6f1e63d5b9432ac29f09539d4443"
+}

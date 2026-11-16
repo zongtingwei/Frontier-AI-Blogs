@@ -1,0 +1,55 @@
+{
+  "id": "b78dc1338f077a832447",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini 4 Argon Safety & Security Report",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/b78dc1338f077a832447",
+  "content_hash": "e4e19950fea3e5da8c533319c0b61f470e09d774e5e2379f567156dd626d173d",
+  "file_hash": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
+  "file_path": "files/8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb.pdf",
+  "pages": 217,
+  "extraction_quality": {
+    "pages": 217,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb",
+      "content_hash": "e4e19950fea3e5da8c533319c0b61f470e09d774e5e2379f567156dd626d173d",
+      "path": "files/8124f1900313b733df6329433a1376ca28285c4bd8f9a276a87328ceca956adb.pdf",
+      "archived_at": "2026-11-16T15:21:18+00:00"
+    }
+  ],
+  "word_count": 61502,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:18+00:00",
+  "last_checked_at": "2026-11-16T15:21:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
+    "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale",
+    "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security",
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon",
+    "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence"
+  ],
+  "content_updated_at": "2026-11-16T15:21:18+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:18+00:00"
+}

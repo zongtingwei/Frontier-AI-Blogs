@@ -1,0 +1,43 @@
+{
+  "id": "2fe18315267602c8e016",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-home-voice-assistant-tips",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:32+00:00",
+  "title": "100 new ways to make your day easier with Gemini for Home voice assistant",
+  "published_at": "2026-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-25",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-home-voice-assistant-tips",
+  "description": "Discover voice commands to manage your household. Simplify your morning, mid-day, and evening routines with this handy guide.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Alexander"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "acfcda23daaf9c68db8304ce842e30a3965ce0355fd1eb856a9b498e53c1bf51",
+  "word_count": 2666,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-home-voice-assistant-tips",
+  "last_checked_at": "2026-11-16T11:34:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:42+00:00",
+  "content_updated_at": "2026-11-16T11:34:42+00:00",
+  "path": "articles/google/2026/2fe18315267602c8e016",
+  "classification_input_hash": "1623bc15b5040243848f11ad5211d7bcb6f96621ac2a543a9b8c6c71b18b3652"
+}

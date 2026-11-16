@@ -1,0 +1,59 @@
+{
+  "id": "38c206e905772a5b8620",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/a-review-of-zero-day-in-the-wild-exploits-in-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-04-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "title": "A review of zero-day in-the-wild exploits in 2023",
+  "published_at": "2024-03-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-04-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/a-review-of-zero-day-in-the-wild-exploits-in-2023",
+  "description": "Today, Google released its report “We’re All in this Together: A Year in Review of Zero-Days Exploited In-the-Wild in 2023.”",
+  "author": {
+    "@type": "Person",
+    "name": "Maddie Stone"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Buying_Spying_-_Insights_into_Commercial_Surveillance_Vendors.pdf",
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf",
+      "label": "We’re All in this Together: A Year in Review of Zero-Days Exploited In-the-Wild in 2023"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Buying_Spying_-_Insights_into_Commercial_Surveillance_Vendors.pdf",
+      "label": "Commercial surveillance vendors (CSVs)"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf",
+      "label": "We’re All in this Together: A Year in Review of Zero-Days Exploited In-the-Wild in 2023"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "62349108419500ef2b128df214782e7d103cad003f02f24b4110d93dae14734d",
+  "word_count": 983,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/a-review-of-zero-day-in-the-wild-exploits-in-2023",
+  "last_checked_at": "2026-11-16T11:10:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:22+00:00",
+  "content_updated_at": "2026-11-16T11:10:22+00:00",
+  "path": "articles/google/2024/38c206e905772a5b8620",
+  "classification_input_hash": "08e02db163666c6e5fc62dc6cd11041c6d1768c39c38654a6e44f62ebc5fcadc"
+}

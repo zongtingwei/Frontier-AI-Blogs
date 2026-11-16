@@ -1,0 +1,51 @@
+{
+  "id": "b5a8b17a0e7a4c249bf8",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Google COVID-19 Community Mobility Reports: Anonymization Process Description (version 1.1)",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2004.04145",
+  "canonical_url": "https://arxiv.org/pdf/2004.04145",
+  "final_url": "https://arxiv.org/pdf/2004.04145",
+  "aliases": [
+    "https://arxiv.org/pdf/2004.04145"
+  ],
+  "published_at": "2020-11-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2020/b5a8b17a0e7a4c249bf8",
+  "content_hash": "ac4d25b5acb9360601f0ae3076b703f9f2a5ad397faafeada02f5a1715ffd06f",
+  "file_hash": "cf9bf65fe4403908c98af606610d02cf191cd1eee3ab6a4a556f6334fc468b84",
+  "file_path": "files/cf9bf65fe4403908c98af606610d02cf191cd1eee3ab6a4a556f6334fc468b84.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cf9bf65fe4403908c98af606610d02cf191cd1eee3ab6a4a556f6334fc468b84",
+      "content_hash": "ac4d25b5acb9360601f0ae3076b703f9f2a5ad397faafeada02f5a1715ffd06f",
+      "path": "files/cf9bf65fe4403908c98af606610d02cf191cd1eee3ab6a4a556f6334fc468b84.pdf",
+      "archived_at": "2026-11-16T15:35:13+00:00"
+    }
+  ],
+  "word_count": 2770,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:13+00:00",
+  "last_checked_at": "2026-11-16T15:35:13+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/making-data-useful-public-health"
+  ],
+  "content_updated_at": "2026-11-16T15:35:13+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:13+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0d3208b9c0c97f36911f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "New version of the Google Calendar Connector for Lotus Notes tool available",
+  "published_at": "2011-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-494012083291838588",
+  "aliases": [],
+  "feed_published_at": "2011-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-22",
+  "content_hash": "56b1ceff45185ec6b9b16b7d5e1afc14657bab3f7b29d0d956896dab1443c530",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/new-version-of-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Checks the tool’s and domain configuration. Also identifies any firewalls or proxy restrictions between the Domino server and the web."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/0d3208b9c0c97f36911f",
+  "classification_input_hash": "8deee15d30810934e50bbfa9ab69f54e09c3afb497165f08f80c82ac5529e4a3"
+}

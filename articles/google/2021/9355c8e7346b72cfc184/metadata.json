@@ -1,0 +1,95 @@
+{
+  "id": "9355c8e7346b72cfc184",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:20+00:00",
+  "title": "Building architectures that can handle the world’s data",
+  "published_at": "2021-08-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data",
+  "description": "Most architectures used by AI systems today are specialists. A 2D residual network may be a good choice for processing images, but at best it’s a loose fit for other kinds of data — such as the Lidar…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Drew Jaegle"
+    },
+    {
+      "@type": "Person",
+      "name": "João Carreira"
+    },
+    {
+      "@type": "Person",
+      "name": "Carl Doersch"
+    },
+    {
+      "@type": "Person",
+      "name": "David Ding"
+    },
+    {
+      "@type": "Person",
+      "name": "Catalin Ionescu"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2103.03206",
+    "https://arxiv.org/abs/2107.14795",
+    "https://github.com/deepmind/deepmind-research/tree/master/perceiver",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2103.03206",
+      "label": "published as a preprint on arXiv"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.14795",
+      "label": "new preprint on arXiv"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/perceiver",
+      "label": "open sourced the code"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.14795",
+      "label": "our latest preprint"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/perceiver",
+      "label": "available on Github"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4ab85fa357f08966f00b83812de338d563b72c940e45f68e9a52beab478fa631",
+  "word_count": 1058,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data",
+  "last_checked_at": "2026-11-16T11:03:27+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Perceiver IO can produce a wide variety of outputs from many different inputs, making it applicable to real-world domains like language, vision, and multimodal understanding as well as challenging games like StarCraft II."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:27+00:00",
+  "content_updated_at": "2026-11-16T11:03:27+00:00",
+  "path": "articles/google/2021/9355c8e7346b72cfc184",
+  "classification_input_hash": "9807f7ba5a4e41899837a5ffb92b5667d979722477f6a42ec9f631b396e5ff61"
+}

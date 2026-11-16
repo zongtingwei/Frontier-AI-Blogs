@@ -1,0 +1,56 @@
+{
+  "id": "d0aff809b866993a3e36",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:07+00:00",
+  "title": "Bard becomes Gemini: Try Ultra 1.0 and a new mobile app today",
+  "published_at": "2024-02-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app",
+  "description": "Bard is now known as Gemini, with a mobile app and an Advanced experience that gives you access to our most capable AI model, Ultra 1.0.",
+  "author": {
+    "@type": "Person",
+    "name": "Sissie Hsiao"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf",
+      "label": "Gemini Technical Report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3bdbb2cfc231a7a095b8a3cdf86b832494703baf043784cc8dacc1e327b31ddb",
+  "word_count": 965,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app",
+  "last_checked_at": "2026-11-16T11:07:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini Advanced not only allows you to have longer, more detailed conversations; it also better understands the context from your previous prompts.",
+    "productivity": "Gemini Advanced can be your personal tutor — creating step-by-step instructions, sample quizzes or back-and-forth discussions tailored to your learning style."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:14+00:00",
+  "content_updated_at": "2026-11-16T11:07:14+00:00",
+  "path": "articles/google/2024/d0aff809b866993a3e36",
+  "classification_input_hash": "e0b6428b0525566e95448ac82e7e76e64ea4ab7a4eae030691827e30320d6d60"
+}

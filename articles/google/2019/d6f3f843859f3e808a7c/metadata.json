@@ -1,0 +1,47 @@
+{
+  "id": "d6f3f843859f3e808a7c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/lung-cancer-prediction",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:03+00:00",
+  "title": "A promising step forward for predicting lung cancer",
+  "published_at": "2019-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/lung-cancer-prediction",
+  "description": "Google shares promising research using AI to predict lung cancer.",
+  "author": {
+    "@type": "Person",
+    "name": "Shravya Shetty"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9775fd8918cd11b2c21d1033cbf3071b9bbf1fa11a988389f732b4b5e5f74d5b",
+  "word_count": 631,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/lung-cancer-prediction",
+  "last_checked_at": "2026-11-16T11:07:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "We detected five percent more cancer cases while reducing false-positive exams by more than 11 percent compared to unassisted radiologists in our study."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:10+00:00",
+  "content_updated_at": "2026-11-16T11:07:10+00:00",
+  "path": "articles/google/2019/d6f3f843859f3e808a7c",
+  "classification_input_hash": "a1f60cca4d1cb921e3797fd1b9f55b42e35b50d1cabfdd6c7de292b594acfdc3"
+}

@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/display-custom-policy-in-green-room-before-Google-Meet-Calls.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Display Custom Policy in the Green Room before Google Meet Calls",
   "published_at": "2026-11-03",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:52+00:00",
   "content_updated_at": "2026-11-16T08:38:52+00:00",
   "path": "articles/google/2026/14e418fb528dc0154373",
-  "classification_input_hash": "a81a6a095697b03ccdfadae8a74631d6b42aeef8123780f35294d9926ea32095"
+  "classification_input_hash": "a81a6a095697b03ccdfadae8a74631d6b42aeef8123780f35294d9926ea32095",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3326716515079854252",
+  "source_language": "en"
 }

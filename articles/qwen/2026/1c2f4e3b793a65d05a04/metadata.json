@@ -8,7 +8,8 @@
   "title": "Qwen3.7: The Agent Frontier",
   "published_at": "2026-05-20",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-05-20",
   "date_source": "official_feed",
@@ -44,5 +45,8 @@
   "first_archived_at": "2026-11-16T08:39:03+00:00",
   "content_updated_at": "2026-11-16T08:39:03+00:00",
   "path": "articles/qwen/2026/1c2f4e3b793a65d05a04",
-  "classification_input_hash": "52f0c546725b0132a1993edeae14fa7151a780bcf32e935216654d27a248b75f"
+  "classification_input_hash": "52f0c546725b0132a1993edeae14fa7151a780bcf32e935216654d27a248b75f",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.7",
+  "source_language": "en-US"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "4f619815c670db783cdc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/11/custom-sections-in-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Easily find and navigate your Google Chat conversations by organizing them into custom sections",
+  "published_at": "2024-11-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3929521600759923569",
+  "aliases": [],
+  "feed_published_at": "2024-11-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/11/custom-sections-in-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-11-21",
+  "content_hash": "8992708f6666317d83e7ccdaee5bc17b0fda661844648ba9339879f8c104421b",
+  "word_count": 477,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/11/custom-sections-in-google-chat.html",
+  "last_checked_at": "2026-11-16T11:09:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "custom sections are useful for scenarios in which users want similar conversations about a topic or project to be in the same location in the left-hand menu of Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:59+00:00",
+  "content_updated_at": "2026-11-16T11:09:59+00:00",
+  "path": "articles/google/2024/4f619815c670db783cdc",
+  "classification_input_hash": "45eb348bfca6915481d81c7447e9a4803bcf427795c751e8ab92941720eed550"
+}

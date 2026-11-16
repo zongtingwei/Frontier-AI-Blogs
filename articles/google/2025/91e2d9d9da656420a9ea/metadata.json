@@ -1,0 +1,47 @@
+{
+  "id": "91e2d9d9da656420a9ea",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/lucidchart-and-lucidspark-google-chat-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Introducing Lucidchart and Lucidspark apps in Google Chat ",
+  "published_at": "2025-07-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2569080258508867538",
+  "aliases": [],
+  "feed_published_at": "2025-07-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/lucidchart-and-lucidspark-google-chat-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-10",
+  "content_hash": "6a72bcf0495903504d07cf3475e0d08ad64023640909ab516e4b43ae11cac773",
+  "word_count": 327,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/lucidchart-and-lucidspark-google-chat-apps.html",
+  "last_checked_at": "2026-11-16T11:09:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Type “/lucidsearch” in Chat to find and share Lucid documents instantly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:40+00:00",
+  "content_updated_at": "2026-11-16T11:09:40+00:00",
+  "path": "articles/google/2025/91e2d9d9da656420a9ea",
+  "classification_input_hash": "cdfb4bffb3eb262a46b4220e1a56ea19cb8a9d29853da04e5f56e8f045b98645"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "b106bd4aff37e8c2f658",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "When Chain of Thought is Necessary, Language Models Struggle to Evade Monitors",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2507.05246",
+  "canonical_url": "https://arxiv.org/pdf/2507.05246",
+  "final_url": "https://arxiv.org/pdf/2507.05246",
+  "aliases": [
+    "https://arxiv.org/pdf/2507.05246"
+  ],
+  "published_at": "2025-07-08",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/b106bd4aff37e8c2f658",
+  "content_hash": "052c2774b6a5ba9539f0a26c69dfea9048a4abc35e596301c9a7454a334094ef",
+  "file_hash": "bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825",
+  "file_path": "files/bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825.pdf",
+  "pages": 70,
+  "extraction_quality": {
+    "pages": 70,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825",
+      "content_hash": "052c2774b6a5ba9539f0a26c69dfea9048a4abc35e596301c9a7454a334094ef",
+      "path": "files/bc69d8511ee2a11b0cdb21ed417c93f14e1732ac4935b1dfc82b5d568672f825.pdf",
+      "archived_at": "2026-11-16T15:31:37+00:00"
+    }
+  ],
+  "word_count": 32809,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:37+00:00",
+  "last_checked_at": "2026-11-16T15:31:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepening-our-partnership-with-the-uk-ai-security-institute"
+  ],
+  "content_updated_at": "2026-11-16T15:31:37+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:37+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c887631d67bc6267c28a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/07/keep-dark-mode-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Dark mode now available for Google Keep on web",
+  "published_at": "2019-07-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3150668434865665322",
+  "aliases": [],
+  "feed_published_at": "2019-07-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/07/keep-dark-mode-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-07-09",
+  "content_hash": "931633d210e15abee714266e994b8b8b0e57d87ba358fd9af4fc7519c20cd5f8",
+  "word_count": 167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/07/keep-dark-mode-web.html",
+  "last_checked_at": "2026-11-16T11:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now enable Dark mode for Keep on the web."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:12+00:00",
+  "content_updated_at": "2026-11-16T11:12:12+00:00",
+  "path": "articles/google/2019/c887631d67bc6267c28a",
+  "classification_input_hash": "d3db60c89fe7d67d26ca3e7c100ff462e93297224097506bf15ee99423858035"
+}

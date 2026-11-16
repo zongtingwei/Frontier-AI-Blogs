@@ -1,0 +1,49 @@
+{
+  "id": "20b4b296bf25893a3425",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/gemini-in-appsheet-extract-categorize-summarize.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Extract, categorize, and summarize data in AppSheet with the power of Gemini",
+  "published_at": "2025-10-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3603449456170289084",
+  "aliases": [],
+  "feed_published_at": "2025-10-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/gemini-in-appsheet-extract-categorize-summarize.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-16",
+  "content_hash": "aee6232087a6dade5a54a770ac87bbbf9c7fd7b5d847da7dd3467476077d4ab2",
+  "word_count": 495,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/gemini-in-appsheet-extract-categorize-summarize.html",
+  "last_checked_at": "2026-11-16T11:09:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can now extract information not just from images and PDF files, but also from unstructured text data hosted in your data sources.",
+    "productivity": "Extract purchase details from a PDF contract, categorize order details by fulfillment team, and assign follow up action items"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:32+00:00",
+  "content_updated_at": "2026-11-16T11:09:32+00:00",
+  "path": "articles/google/2025/20b4b296bf25893a3425",
+  "classification_input_hash": "870962161214bd88cfef30284f15d69f381e7ed052eb21270bcae939d1ae3343"
+}

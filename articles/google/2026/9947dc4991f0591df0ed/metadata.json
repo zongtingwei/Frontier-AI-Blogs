@@ -1,0 +1,47 @@
+{
+  "id": "9947dc4991f0591df0ed",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/reconstructing-peles-lost-goal",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:51+00:00",
+  "title": "Reconstructing Pelé’s “lost” goal",
+  "published_at": "2026-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/reconstructing-peles-lost-goal",
+  "description": "See how Google DeepMind AI technology reconstructed Pelé’s legendary 1959 lost goal at Rua Javari in our new mini-documentary.",
+  "author": {
+    "@type": "Person",
+    "name": "Anita Lucchesi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "58e19f678d3b734e78b8482247a164cf608ec7143488ab8183ceb28b2ecacd77",
+  "word_count": 1244,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/reconstructing-peles-lost-goal",
+  "last_checked_at": "2026-11-16T11:18:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we used Performance Control — an approach based on Veo 3 that extracts precise 3D geometry and motion from a modern stunt player to drive video generation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:02+00:00",
+  "content_updated_at": "2026-11-16T11:18:02+00:00",
+  "path": "articles/google/2026/9947dc4991f0591df0ed",
+  "classification_input_hash": "70ba5695f3916b77dd97592afc32df465beb142b54093533e63939a6051243ca"
+}

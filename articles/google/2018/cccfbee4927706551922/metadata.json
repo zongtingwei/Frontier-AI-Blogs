@@ -1,0 +1,49 @@
+{
+  "id": "cccfbee4927706551922",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/making-healthcare-better-for-everyone-including-providers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:28+00:00",
+  "title": "Making healthcare better for everyone—including providers",
+  "published_at": "2018-07-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/making-healthcare-better-for-everyone-including-providers",
+  "description": "In healthcare circles, there’s been a lot of talk over the years about the Institute for Healthcare Improvement’s Triple Aim, a framework with three broad goals",
+  "author": {
+    "@type": "Person",
+    "name": "Gregory J. Moore MD, PhD"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7ea6e0e8e6c6153a31a43508f6881502b67c81924d514c7df39639ae4069320b",
+  "word_count": 688,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/making-healthcare-better-for-everyone-including-providers",
+  "last_checked_at": "2026-11-16T11:20:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "streamlining and automating workflows can reduce the time it takes to accomplish simple tasks like refilling a prescription",
+    "life-sciences": "scanning large, clinically complex data sets or images and flagging areas of concern"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:38+00:00",
+  "content_updated_at": "2026-11-16T11:20:38+00:00",
+  "path": "articles/google/2018/cccfbee4927706551922",
+  "classification_input_hash": "133bc13e2f12ea9fb50a222fc01c77620d9d8b23575ec03d7862129f266d77a1"
+}

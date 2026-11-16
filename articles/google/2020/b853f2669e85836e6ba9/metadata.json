@@ -1,0 +1,54 @@
+{
+  "id": "b853f2669e85836e6ba9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-may-2020",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:20+00:00",
+  "title": "Cloud Covered: What was new in Google Cloud in May",
+  "published_at": "2020-06-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-08-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-may-2020",
+  "description": "See what’s new on Google Cloud, including G Suite Essentials, a guide to optimizing cloud costs, and",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [
+    "http://services.google.com/fh/files/misc/ppp_lending_ai_solution.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://services.google.com/fh/files/misc/ppp_lending_ai_solution.pdf",
+      "label": "PPP Lending AI Solution"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e598f112a9c51ae9dfd379c98447849a171a7276a93ddc73e941709a414d6b12",
+  "word_count": 602,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-in-google-cloud-in-may-2020",
+  "last_checked_at": "2026-11-16T11:20:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "understanding the principles of cloud cost optimization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:31+00:00",
+  "content_updated_at": "2026-11-16T11:20:31+00:00",
+  "path": "articles/google/2020/b853f2669e85836e6ba9",
+  "classification_input_hash": "0ac401bcb56db6c2d09ce9cbfad4743405dabcf4ce3e70c3bc42719225a91991"
+}

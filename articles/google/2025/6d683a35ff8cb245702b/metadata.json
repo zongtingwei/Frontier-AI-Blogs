@@ -1,0 +1,44 @@
+{
+  "id": "6d683a35ff8cb245702b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-april-2025-feature-drop",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:15+00:00",
+  "title": "The latest Workspace feature drop includes Gmail updates, Gemini tools and more.",
+  "published_at": "2025-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-24",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-april-2025-feature-drop",
+  "description": "Our latest Google Workspace feature drop is here with new tools to help you collaborate, stay on top of your to-do list and do your best work. Plus, this latest update h…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a128ddcafea45b4d21cd2fe59218f0dc67d4b69cd8c966cc2560f20e93e0ffbe",
+  "word_count": 205,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-april-2025-feature-drop",
+  "last_checked_at": "2026-11-16T11:35:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Respond faster with contextual Smart Replies and add events directly from emails in Gmail"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:26+00:00",
+  "content_updated_at": "2026-11-16T11:35:26+00:00",
+  "path": "articles/google/2025/6d683a35ff8cb245702b",
+  "classification_input_hash": "7328563e3f3603597717fbaecd6ca1aeeee507bb95036103ea5f42816bf3e2e2"
+}

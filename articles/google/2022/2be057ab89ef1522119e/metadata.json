@@ -1,0 +1,95 @@
+{
+  "id": "2be057ab89ef1522119e",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/in-conversation-with-ai-building-better-language-models",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:22+00:00",
+  "title": "In conversation with AI: building better language models",
+  "published_at": "2022-09-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/in-conversation-with-ai-building-better-language-models",
+  "description": "Our new paper, In conversation with AI: aligning language models with human values, explores a different approach, asking what successful communication between humans and an artificial conversational…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Atoosa Kasirzadeh"
+    },
+    {
+      "@type": "Person",
+      "name": "Iason Gabriel"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2101.05783",
+    "https://arxiv.org/abs/2109.07445",
+    "https://arxiv.org/abs/2112.11446",
+    "https://arxiv.org/abs/2201.08239",
+    "https://arxiv.org/abs/2203.02155",
+    "https://arxiv.org/abs/2209.00731",
+    "https://facctconference.org/static/pdfs_2022/facct22-19.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2203.02155",
+      "label": "InstructGPT"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.11446",
+      "label": "Gopher"
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.08239",
+      "label": "LaMDA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2209.00731",
+      "label": "In conversation with AI: aligning language models with human values"
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.05783",
+      "label": "Persistent Anti-Muslim Bias in Large Language Models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.07445",
+      "label": "Challenges in Detoxifying Language Models"
+    },
+    {
+      "url": "https://facctconference.org/static/pdfs_2022/facct22-19.pdf",
+      "label": "Taxonomy of risks posed by language models"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5db130f0a14c7662bccbcdc5e5fc9bf615f21e1bf89e35d47a5cc83f1802de00",
+  "word_count": 960,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/in-conversation-with-ai-building-better-language-models",
+  "last_checked_at": "2026-11-16T11:06:29+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "there is no one-size-fits-all account of language-model alignment"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:29+00:00",
+  "content_updated_at": "2026-11-16T11:06:29+00:00",
+  "path": "articles/google/2022/2be057ab89ef1522119e",
+  "classification_input_hash": "b17bdfeb9200bcbdb3f2137fa7c68d517f913f0153660ca25eaa99c5fa6de2fb"
+}

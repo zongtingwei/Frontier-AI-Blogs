@@ -1,0 +1,47 @@
+{
+  "id": "94f30cd0478e51a342b8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/01/embed-google-plus-search-in-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Embed Google+ search streams in new Google Sites",
+  "published_at": "2019-01-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6308764578016864892",
+  "aliases": [],
+  "feed_published_at": "2019-01-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/01/embed-google-plus-search-in-google-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-01-15",
+  "content_hash": "f4b09c6efc463d617849f7fe45c74710de53a9fb43e36e02ddda74dc1aa95a76",
+  "word_count": 312,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/01/embed-google-plus-search-in-google-sites.html",
+  "last_checked_at": "2026-11-16T11:12:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now embed a stream of posts from a Google+ search in the new Google Sites."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:25+00:00",
+  "content_updated_at": "2026-11-16T11:12:25+00:00",
+  "path": "articles/google/2019/94f30cd0478e51a342b8",
+  "classification_input_hash": "64f44312a378dfcf75fefa1c08e32e97451c5e865d020f791997d77c1e0a17b0"
+}

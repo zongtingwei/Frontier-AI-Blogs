@@ -1,0 +1,47 @@
+{
+  "id": "b3a86461482bbf84845c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/08/table-resizing-in-documents-and-more.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Table resizing in documents and more Google Docs features",
+  "published_at": "2010-08-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2442284330213395253",
+  "aliases": [],
+  "feed_published_at": "2010-08-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/08/table-resizing-in-documents-and-more.html",
+  "language": "en",
+  "page_published_at": "2010-08-03",
+  "content_hash": "749c17f2487b3b6ba71f787ccb6d0451dcb938e7e71fdf8450a23039267b4c5c",
+  "word_count": 190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/08/table-resizing-in-documents-and-more.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Several new features have been added to Google Docs:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/b3a86461482bbf84845c",
+  "classification_input_hash": "17f88198a89c04ee9b0ad1c1ab6f8dca8ee3b8f627cdc455efc350fc96440b1f"
+}

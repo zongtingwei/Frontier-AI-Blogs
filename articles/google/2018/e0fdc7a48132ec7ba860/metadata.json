@@ -1,0 +1,43 @@
+{
+  "id": "e0fdc7a48132ec7ba860",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/celebrate-15-years-competitive-programming-code-jam-register-today",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-03-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:46+00:00",
+  "title": "Celebrate 15 years of competitive programming with Code Jam: register today",
+  "published_at": "2018-03-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-03-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/celebrate-15-years-competitive-programming-code-jam-register-today",
+  "description": "Code Jam, Google’s largest and most challenging programming competition, is back for its 15th year. Put your coding skills to the test and register today.",
+  "author": {
+    "@type": "Person",
+    "name": "Marisa Pareti"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7108e7d83d989cc366dae4918e6fdd47600f5eef59fd1e9f349698bf48bc8b11",
+  "word_count": 496,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/celebrate-15-years-competitive-programming-code-jam-register-today",
+  "last_checked_at": "2026-11-16T11:12:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:53+00:00",
+  "content_updated_at": "2026-11-16T11:12:53+00:00",
+  "path": "articles/google/2018/e0fdc7a48132ec7ba860",
+  "classification_input_hash": "5084dfcb1a7302be9fabbb571b2e99ab882f7aabb28b1f8690117ee63f77b91e"
+}

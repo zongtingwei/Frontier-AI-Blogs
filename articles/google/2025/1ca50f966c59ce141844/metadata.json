@@ -1,0 +1,47 @@
+{
+  "id": "1ca50f966c59ce141844",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/release-notes-06-20-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - June 20, 2025",
+  "published_at": "2025-06-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7750030992559817784",
+  "aliases": [],
+  "feed_published_at": "2025-06-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/release-notes-06-20-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-20",
+  "content_hash": "32f18f01236cb493ed6ebe07915e2011e6bde07e451d041b353dcde3ead9e4e3",
+  "word_count": 928,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/release-notes-06-20-2025.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To improve Google Drive's mobile upload experience, we've launched more fine grained controls and proactive status updates."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/1ca50f966c59ce141844",
+  "classification_input_hash": "4502898b11254b315da5645153035c20db4dc1e7bbba2ee2d2f6628daa82dca1"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ac5bb1b6c139c6844d5c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/06/edit-history-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "View the edit history of a cell in Sheets",
+  "published_at": "2019-06-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3572230560049287513",
+  "aliases": [],
+  "feed_published_at": "2019-06-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/06/edit-history-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-06-11",
+  "content_hash": "22446fc0d6a8472e80da7a4012397c6ca5c09bc92fe5d5aa2cda5051b2ffcc8b",
+  "word_count": 374,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/06/edit-history-sheets.html",
+  "last_checked_at": "2026-11-16T11:12:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With Show edit history, you can quickly surface the edit history of a cell: who edited, when, and the previous value."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:14+00:00",
+  "content_updated_at": "2026-11-16T11:12:14+00:00",
+  "path": "articles/google/2019/ac5bb1b6c139c6844d5c",
+  "classification_input_hash": "70e340f28c314f008194371013dede76265f5a6a8c1751824dae15280d08d9a7"
+}

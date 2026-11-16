@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
-  "final_url": "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
+  "final_url": "https://assets.claude.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
   "aliases": [
+    "https://assets.claude.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf",
     "https://www-cdn.anthropic.com/e96b5807039a88168733d9687afe41dfbbd5de13.pdf"
   ],
   "published_at": "2026-09-17",
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:47+00:00",
-  "last_checked_at": "2026-11-13T15:06:31+00:00",
+  "last_checked_at": "2026-11-16T15:19:47+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling"

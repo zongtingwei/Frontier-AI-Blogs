@@ -1,0 +1,49 @@
+{
+  "id": "0375b534420602fbc629",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/9-new-ways-google-cloud-machine-learning-can-help-businesses",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:32+00:00",
+  "title": "9 new ways that Google Cloud Machine Learning can help businesses",
+  "published_at": "2016-11-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/9-new-ways-google-cloud-machine-learning-can-help-businesses",
+  "description": "The latest rundown of Google Cloud Machine Learning products and features that can help fuel business intelligence, operational efficiency, productivity and collaboration.",
+  "author": {
+    "@type": "Person",
+    "name": "Philippe Poutonnet"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "8f15fffbc7de551ec32f0e458022eaa4c771f52e68ef9be362fda4f3e092ed80",
+  "word_count": 1051,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/9-new-ways-google-cloud-machine-learning-can-help-businesses",
+  "last_checked_at": "2026-11-16T11:18:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the new Cloud Natural Language API, now generally available, does a better job than ever before at identifying names of people, companies and locations in text",
+    "productivity": "They can now schedule a time and book rooms with machine assistance that includes room suggestions based on previous bookings"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:43+00:00",
+  "content_updated_at": "2026-11-16T11:18:43+00:00",
+  "path": "articles/google/2016/0375b534420602fbc629",
+  "classification_input_hash": "e13d1e76d94891de15eae89c3f5d9879ed24d507908c94c6258cd0d5ae2ab8c5"
+}

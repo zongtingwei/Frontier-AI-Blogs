@@ -1,0 +1,49 @@
+{
+  "id": "04d72c44698522379ef5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-ai-health-information",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:20+00:00",
+  "title": "How we’re using AI to connect people to health information",
+  "published_at": "2024-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-health-information",
+  "description": "We’re improving access to easy-to-understand, relatable, evidence-based information for people to better navigate their health.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "da10c121e9b46ae020ced650427918ac7a34c5788100d7d50d53cc395a310f2c",
+  "word_count": 844,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-ai-health-information",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "The tool has allowed institutions, such as [Mass General Brigham](https://www.youtube.com/@MassGeneralBrigham), to dub first-aid videos from English into Spanish, providing potentially life-saving information to more people.",
+    "life-sciences": "The course, which helps health professionals recognize and address implicit bias in clinical practice to better advocate for patients from underrepresented and underserved communities"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2024/04d72c44698522379ef5",
+  "classification_input_hash": "93fae8fe4f0eabd54fcd4178eb30647a8b9c0bf50aa0df3ee327868f487e0199"
+}

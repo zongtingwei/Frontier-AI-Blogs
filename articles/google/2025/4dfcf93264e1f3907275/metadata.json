@@ -1,0 +1,52 @@
+{
+  "id": "4dfcf93264e1f3907275",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Skillful joint probabilistic weather forecasting from marginals",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2506.10772",
+  "canonical_url": "https://arxiv.org/pdf/2506.10772",
+  "final_url": "https://arxiv.org/pdf/2506.10772",
+  "aliases": [
+    "https://arxiv.org/pdf/2506.10772"
+  ],
+  "published_at": "2025-06-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/4dfcf93264e1f3907275",
+  "content_hash": "743dc7b018034d7b40c7dbbc6a959570c03a2f6b1391949ec015b15757c7acd8",
+  "file_hash": "2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e",
+  "file_path": "files/2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e.pdf",
+  "pages": 53,
+  "extraction_quality": {
+    "pages": 53,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e",
+      "content_hash": "743dc7b018034d7b40c7dbbc6a959570c03a2f6b1391949ec015b15757c7acd8",
+      "path": "files/2141e6fe9b314143a2fe3655f6d41e74e804c573de4987e7e94b16faf313e16e.pdf",
+      "archived_at": "2026-11-16T15:32:08+00:00"
+    }
+  ],
+  "word_count": 16547,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:08+00:00",
+  "last_checked_at": "2026-11-16T15:32:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2",
+    "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones"
+  ],
+  "content_updated_at": "2026-11-16T15:32:08+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:08+00:00"
+}

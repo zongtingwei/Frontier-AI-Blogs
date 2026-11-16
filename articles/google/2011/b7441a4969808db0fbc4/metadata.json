@@ -1,0 +1,47 @@
+{
+  "id": "b7441a4969808db0fbc4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/need-more-characters-for-labels-longer.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Need more characters for labels? Longer labels now available in Gmail",
+  "published_at": "2011-04-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2889806279474962717",
+  "aliases": [],
+  "feed_published_at": "2011-04-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/need-more-characters-for-labels-longer.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-22",
+  "content_hash": "b7aeae2242eeed7a047fcfff8763a076f2148c83c59924af6f63533897295da1",
+  "word_count": 116,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/need-more-characters-for-labels-longer.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now create labels in Gmail with up to 225 characters."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/b7441a4969808db0fbc4",
+  "classification_input_hash": "0fdad57b65c9e6eb1cbced5563d105086830e100dac1468dc306aee3b914b0c3"
+}

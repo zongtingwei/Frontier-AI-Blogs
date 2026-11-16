@@ -1,0 +1,49 @@
+{
+  "id": "4914c72c16a5ed4b8185",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-flow-veo-ai-filmmaking-tool",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:01+00:00",
+  "title": "Meet Flow: AI-powered filmmaking with Veo 3",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-flow-veo-ai-filmmaking-tool",
+  "description": "Today we introduced Flow, a new AI filmmaking tool built with and for creatives for the next wave of storytelling.",
+  "author": {
+    "@type": "Person",
+    "name": "Tom Hume"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ac193cea7f851c8d141ed7d24d24d3b034b2c68abb94a8f5884a457d547deea9",
+  "word_count": 779,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-flow-veo-ai-filmmaking-tool",
+  "last_checked_at": "2026-11-16T11:06:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Behind the scenes, Gemini models make prompting intuitive, so you can describe your vision in everyday language.",
+    "productivity": "Once you’ve created a subject or a scene, you can integrate those same ingredients into different clips and scenes with consistency."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:08+00:00",
+  "content_updated_at": "2026-11-16T11:06:08+00:00",
+  "path": "articles/google/2025/4914c72c16a5ed4b8185",
+  "classification_input_hash": "fc13eb33916b66051ef6bdf90bb5de552aa8942753d4656559940b390e15efa3"
+}

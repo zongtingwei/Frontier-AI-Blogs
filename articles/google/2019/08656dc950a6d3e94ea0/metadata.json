@@ -1,0 +1,54 @@
+{
+  "id": "08656dc950a6d3e94ea0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:03+00:00",
+  "title": "Machine learning can boost the value of wind energy",
+  "published_at": "2019-02-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy",
+  "description": "Carbon-free technologies like renewable energy help combat climate change, but many of them have not reached their full potential. Consider wind power: over the past decade, wind farms have become an important source of carbon-free electricity as the cost of turbines has plummeted and adoption has surged. However, the variable nature of wind itself makes it an unpredictable energy source—less useful than one that can reliably deliver power at a set time.In search of a solution to this problem, last year, DeepMind and Google started applying machine learning algorithms to 700 megawatts of wind power capacity in the central United States. These wind farms—part of Google’s global fleet of renewable energy projects—collectively generate as much electricity as is needed by a medium-sized city.Using a neural network trained on widely available weather forecasts and historical turbine data, we configured the DeepMind system to predict wind power output 36 hours ahead of actual generation. Based on these predictions, our model recommends how to make optimal hourly delivery commitments to the power grid a full day in advance. This is important, because energy sources that can be scheduled (i.e. can deliver a set amount of electricity at a set time) are often more valuable to the grid.Although we continue to refine our algorithm, our use of machine learning across our wind farms has produced positive results. To date, machine learning has boosted the value of our wind energy by roughly 20 percent, compared to the baseline scenario of no time-based commitments to the grid.",
+  "author": {
+    "@type": "Person",
+    "name": "Sims Witherspoon"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-sustainability.appspot.com/pdf/24x7-carbon-free-energy-data-centers.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-sustainability.appspot.com/pdf/24x7-carbon-free-energy-data-centers.pdf",
+      "label": "source carbon-free energy"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "0eceeeb1f4c9a7b007136fe76ffb890435b3c0de9063776f926c556b5cedca05",
+  "word_count": 476,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy",
+  "last_checked_at": "2026-11-16T11:09:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Based on these predictions, our model recommends how to make optimal hourly delivery commitments to the power grid a full day in advance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:10+00:00",
+  "content_updated_at": "2026-11-16T11:09:10+00:00",
+  "path": "articles/google/2019/08656dc950a6d3e94ea0",
+  "classification_input_hash": "d131e2d7fe0426b6ba85ebc6cbb3c643125e5646e55a7ad32ceeb63fb6ea445a"
+}

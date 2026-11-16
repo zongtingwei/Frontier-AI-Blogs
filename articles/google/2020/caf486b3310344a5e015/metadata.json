@@ -1,0 +1,83 @@
+{
+  "id": "caf486b3310344a5e015",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/acme-a-new-framework-for-distributed-reinforcement-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:04+00:00",
+  "title": "Acme: A new framework for distributed reinforcement learning",
+  "published_at": "2020-06-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/acme-a-new-framework-for-distributed-reinforcement-learning",
+  "description": "Acme is a framework for building readable, efficient, research-oriented RL algorithms. At its core Acme is designed to enable simple descriptions of RL agents that can be run at various scales of exe…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/2006.00979",
+    "https://github.com/deepmind/acme",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/bsuite",
+    "https://github.com/google-deepmind/dm_control",
+    "https://github.com/mgbellemare/Arcade-Learning-Environment"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind/dm_control",
+      "label": "control suite"
+    },
+    {
+      "url": "https://github.com/mgbellemare/Arcade-Learning-Environment",
+      "label": "Atari"
+    },
+    {
+      "url": "https://github.com/google-deepmind/bsuite",
+      "label": "bsuite"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.00979",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.00979",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/deepmind/acme",
+      "label": "GitHub repository"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8ecd59a55e0b2021954691f5b2f7e1adb33e38b3e654bd9834a5514283e4f707",
+  "word_count": 860,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/acme-a-new-framework-for-distributed-reinforcement-learning",
+  "last_checked_at": "2026-11-16T11:03:06+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This design allows us to easily create, test, and debug novel agents in small-scale scenarios before scaling them up — all while using the same acting and learning code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:06+00:00",
+  "content_updated_at": "2026-11-16T11:03:06+00:00",
+  "path": "articles/google/2020/caf486b3310344a5e015",
+  "classification_input_hash": "d7db347f7c229a707c60b318b7aea6685a98fd840abba081beef6ec7f1bef4b6"
+}

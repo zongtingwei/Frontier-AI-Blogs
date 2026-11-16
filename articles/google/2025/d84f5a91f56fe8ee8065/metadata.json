@@ -1,0 +1,54 @@
+{
+  "id": "d84f5a91f56fe8ee8065",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/the-gemini-app-is-now-available-for-all-google-workspace-for-education-users.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "The Gemini app is now available to all education users",
+  "published_at": "2025-06-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4649161209965358133",
+  "aliases": [],
+  "feed_published_at": "2025-06-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/the-gemini-app-is-now-available-for-all-google-workspace-for-education-users.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/google_teaching_responsible_ai.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/google_teaching_responsible_ai.pdf",
+      "label": "Teaching responsible use of AI"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-06-20",
+  "content_hash": "e5353db169b2abdc4a08d7111df0392af6471afb97add9dd4b6840c2c63611c1",
+  "word_count": 431,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/the-gemini-app-is-now-available-for-all-google-workspace-for-education-users.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Create lesson plans and extra study materials"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/d84f5a91f56fe8ee8065",
+  "classification_input_hash": "1ae019f2fb735c9e4bbaca2bade9a5ef20cf6f43e6936cf453a887927ab37617"
+}

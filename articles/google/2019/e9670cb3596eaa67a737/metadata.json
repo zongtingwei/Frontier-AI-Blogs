@@ -1,0 +1,85 @@
+{
+  "id": "e9670cb3596eaa67a737",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/unsupervised-learning-the-curious-pupil",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:39+00:00",
+  "title": "Unsupervised learning: The curious pupil",
+  "published_at": "2019-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/unsupervised-learning-the-curious-pupil",
+  "description": "Over the last decade, machine learning has made unprecedented progress in areas as diverse as image recognition, self-driving cars and playing complex games like Go. These successes have been largely…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Alexander Graves"
+    },
+    {
+      "@type": "Person",
+      "name": "Kelly Clancy"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1310.1531",
+    "https://arxiv.org/abs/1803.09179",
+    "https://arxiv.org/abs/1803.10760",
+    "https://arxiv.org/pdf/1807.04919.pdf",
+    "https://github.com/google-deepmind",
+    "https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Vinyals_Show_and_Tell_2015_CVPR_paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1310.1531",
+      "label": "whole scenes rather than individual objects"
+    },
+    {
+      "url": "https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Vinyals_Show_and_Tell_2015_CVPR_paper.pdf",
+      "label": "detailed captions describing the images"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1807.04919.pdf",
+      "label": "detect"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.09179",
+      "label": "synthetic media"
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.10760",
+      "label": "world model"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "659600dcff7cca6d2e14943780003d66cc14e0482af0dc72283ff675ebf0a92e",
+  "word_count": 1964,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/unsupervised-learning-the-curious-pupil",
+  "last_checked_at": "2026-11-16T11:04:46+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Language models, where each word is predicted from the words before it, are perhaps the best known example: these models power the text predictions that pop up on some email and messaging apps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:46+00:00",
+  "content_updated_at": "2026-11-16T11:04:46+00:00",
+  "path": "articles/google/2019/e9670cb3596eaa67a737",
+  "classification_input_hash": "93c1434bea137ebd81d083e6900b267e31bf118db6935ac3813cc0d2c7dcc50f"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "c3db4bf78fdfbbd290cc",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Unifying Count-Based Exploration and Intrinsic Motivation",
+  "description": null,
+  "url": "https://papers.nips.cc/paper/6383-unifying-count-based-exploration-and-intrinsic-motivation.pdf",
+  "canonical_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/afda332245e2af431fb7b672a68b659d-Paper.pdf",
+  "final_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/afda332245e2af431fb7b672a68b659d-Paper.pdf",
+  "aliases": [
+    "https://papers.nips.cc/paper/6383-unifying-count-based-exploration-and-intrinsic-motivation.pdf",
+    "https://proceedings.neurips.cc/paper_files/paper/2016/file/afda332245e2af431fb7b672a68b659d-Paper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/c3db4bf78fdfbbd290cc",
+  "content_hash": "8fb8b369d2beddb97efc6bb98909c5bd68c3181007ec8431e754a138384494e4",
+  "file_hash": "60986ae96951ffb96016f136eeb79a8feda9db0338edbbe163c95551b25e78bd",
+  "file_path": "files/60986ae96951ffb96016f136eeb79a8feda9db0338edbbe163c95551b25e78bd.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "60986ae96951ffb96016f136eeb79a8feda9db0338edbbe163c95551b25e78bd",
+      "content_hash": "8fb8b369d2beddb97efc6bb98909c5bd68c3181007ec8431e754a138384494e4",
+      "path": "files/60986ae96951ffb96016f136eeb79a8feda9db0338edbbe163c95551b25e78bd.pdf",
+      "archived_at": "2026-11-16T15:24:15+00:00"
+    }
+  ],
+  "word_count": 5190,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:15+00:00",
+  "last_checked_at": "2026-11-16T15:24:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-3"
+  ],
+  "content_updated_at": "2026-11-16T15:24:15+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:15+00:00"
+}

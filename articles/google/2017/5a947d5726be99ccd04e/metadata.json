@@ -1,0 +1,51 @@
+{
+  "id": "5a947d5726be99ccd04e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Sobolev Training for Neural Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1706.04859",
+  "canonical_url": "https://arxiv.org/pdf/1706.04859",
+  "final_url": "https://arxiv.org/pdf/1706.04859",
+  "aliases": [
+    "https://arxiv.org/pdf/1706.04859"
+  ],
+  "published_at": "2017-07-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/5a947d5726be99ccd04e",
+  "content_hash": "de2d44f4546072bba89f2c739936d24808fb3eba2d97b3f008cf5f583c54e8bc",
+  "file_hash": "02fcb348b03b52c17e0b1c2846bf3bf62e28d491dc62776471189f7d5412fceb",
+  "file_path": "files/02fcb348b03b52c17e0b1c2846bf3bf62e28d491dc62776471189f7d5412fceb.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "02fcb348b03b52c17e0b1c2846bf3bf62e28d491dc62776471189f7d5412fceb",
+      "content_hash": "de2d44f4546072bba89f2c739936d24808fb3eba2d97b3f008cf5f583c54e8bc",
+      "path": "files/02fcb348b03b52c17e0b1c2846bf3bf62e28d491dc62776471189f7d5412fceb.pdf",
+      "archived_at": "2026-11-16T15:26:23+00:00"
+    }
+  ],
+  "word_count": 10066,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:23+00:00",
+  "last_checked_at": "2026-11-16T15:26:23+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:23+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:23+00:00"
+}

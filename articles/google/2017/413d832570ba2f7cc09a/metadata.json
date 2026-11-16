@@ -1,0 +1,47 @@
+{
+  "id": "413d832570ba2f7cc09a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/07/adding-new-google-metrics-to-admin.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Adding new Google+ metrics to the Admin console and Reports API to better track usage and adoption at the user level",
+  "published_at": "2017-07-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2674339347628849092",
+  "aliases": [],
+  "feed_published_at": "2017-07-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/07/adding-new-google-metrics-to-admin.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-07-11",
+  "content_hash": "4c6b8395d0a1560234557c35ff8f58e62644c5cf41336e752367c70b2e974722",
+  "word_count": 423,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/07/adding-new-google-metrics-to-admin.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can better understand Google+ adoption and engagement in your organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/413d832570ba2f7cc09a",
+  "classification_input_hash": "6709548c0dc0c0ef613184166cdd8163c79c2d7a9b54baed11c50934ac3c1908"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "aee17a3e107c88c3a123",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/environmental-defense-fund-finds-methane-leaks-and-helps-slow-climate-change-using-google-maps-apis",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-11-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:27+00:00",
+  "title": "Environmental Defense Fund finds methane leaks and helps slow climate change using Google Maps APIs",
+  "published_at": "2016-04-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-11-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/environmental-defense-fund-finds-methane-leaks-and-helps-slow-climate-change-using-google-maps-apis",
+  "description": "The Environmental Defense Fund helps combat climate change by locating methane leaks underneath city streets with help from Google Maps APIs.",
+  "author": {
+    "@type": "Person",
+    "name": "Cassie Ely"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7e93be6dde023b79a87fc4c5dfc5fd2fb9f13876032f4ab719b09a7ca0616355",
+  "word_count": 707,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/environmental-defense-fund-finds-methane-leaks-and-helps-slow-climate-change-using-google-maps-apis",
+  "last_checked_at": "2026-11-16T11:21:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:38+00:00",
+  "content_updated_at": "2026-11-16T11:21:38+00:00",
+  "path": "articles/google/2016/aee17a3e107c88c3a123",
+  "classification_input_hash": "48a2402b79c9cd23368fa6d145a1b9fe23fed39e3c4fc60a6730b4dc34eab215"
+}

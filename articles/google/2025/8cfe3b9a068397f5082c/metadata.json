@@ -1,0 +1,47 @@
+{
+  "id": "8cfe3b9a068397f5082c",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-20",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:40+00:00",
+  "title": "Gemini 2.0 全面推出",
+  "published_at": "2025-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-05",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-20",
+  "description": "Google 正式推出 Gemini 2.0 的系列模型，包括 Flash、Pro 及 Flash-Lite：2.0 Pro 在程式碼效能和複雜提示處理上表現最佳，Flash-Lite 則是最具成本效益。立即體驗 Gemini 2.0 的多模態輸入、強大推理能力及更安全的 AI 技術。",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "335da1f4c08df6c077b67a6f190ea25e5ac0ef8a6a58ec0bd716d9a425b1fe61",
+  "word_count": 1073,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-20",
+  "last_checked_at": "2026-11-16T11:19:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "它結合了 Flash 的速度和處理更複雜問題的推理能力"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:49+00:00",
+  "content_updated_at": "2026-11-16T11:19:49+00:00",
+  "path": "articles/google/2025/8cfe3b9a068397f5082c",
+  "classification_input_hash": "385714fc228969c4caae7aff83e758280054207628f3c4301965a9aa8a516f54"
+}

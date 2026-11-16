@@ -1,0 +1,51 @@
+{
+  "id": "7ed04808de4d49a42647",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:02:02+00:00",
+  "url": "https://hunyuan.tencent.com/blog/100041",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "title": "Hy-MT2：面向实际应用场景的高性能多语言翻译模型",
+  "published_at": "2026-05-21",
+  "source_language": "zh",
+  "source_identity": "hunyuan:100041",
+  "aliases": [],
+  "feed_published_at": "2026-05-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:03+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/blog/100041",
+  "language": "zh",
+  "page_published_at": "2026-05-21",
+  "content_hash": "85d15dbe479ff402c8b74fc48bdeac09749b4afb7df31fc300fa3d8e96e902da",
+  "word_count": 1030,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/blog/100041",
+  "last_checked_at": "2026-11-16T11:05:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "在面向机器翻译的中期训练阶段，我们从 Hy 系列预训练模型出发，使用约 1T tokens 的大规模多语言翻译相关数据对其进行持续训练。该阶段旨在强化模型的翻译能力，并为随后的“以语系为核心的后期训练”提供统一的基础。 具体而言，训练数据从两个维度进行组织： - **数据格式**：我们同时使用多语言单语语料库和双语平行翻译语料库，以帮助模型捕捉不同语言之间的语言特性，并加强跨语言的语义映射与源语-目标语对齐。 - **场景覆盖**：数据涵盖了通用翻译、特定领域翻译、真实场景以及指令遵循示例，从而提高了翻译质量、领域适应性、实际翻译的鲁棒性，以及遵循翻译相关指令的能力。",
+    "productivity": "在面向机器翻译的中期训练阶段，我们从 Hy 系列预训练模型出发，使用约 1T tokens 的大规模多语言翻译相关数据对其进行持续训练。该阶段旨在强化模型的翻译能力，并为随后的“以语系为核心的后期训练”提供统一的基础。 具体而言，训练数据从两个维度进行组织： - **数据格式**：我们同时使用多语言单语语料库和双语平行翻译语料库，以帮助模型捕捉不同语言之间的语言特性，并加强跨语言的语义映射与源语-目标语对齐。 - **场景覆盖**：数据涵盖了通用翻译、特定领域翻译、真实场景以及指令遵循示例，从而提高了翻译质量、领域适应性、实际翻译的鲁棒性，以及遵循翻译相关指令的能力。",
+    "life-sciences": "在面向机器翻译的中期训练阶段，我们从 Hy 系列预训练模型出发，使用约 1T tokens 的大规模多语言翻译相关数据对其进行持续训练。该阶段旨在强化模型的翻译能力，并为随后的“以语系为核心的后期训练”提供统一的基础。 具体而言，训练数据从两个维度进行组织： - **数据格式**：我们同时使用多语言单语语料库和双语平行翻译语料库，以帮助模型捕捉不同语言之间的语言特性，并加强跨语言的语义映射与源语-目标语对齐。 - **场景覆盖**：数据涵盖了通用翻译、特定领域翻译、真实场景以及指令遵循示例，从而提高了翻译质量、领域适应性、实际翻译的鲁棒性，以及遵循翻译相关指令的能力。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:03+00:00",
+  "content_updated_at": "2026-11-16T11:05:03+00:00",
+  "path": "articles/tencent/2026/7ed04808de4d49a42647",
+  "classification_input_hash": "599e6dbb88d0585a1180c718300cce7f316e17eac60e62a801a512d11a9ec3b8"
+}

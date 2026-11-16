@@ -1,0 +1,50 @@
+{
+  "id": "b6a0da8199adaefb29ce",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-june-google-cloud-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-07-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:04+00:00",
+  "title": "Cloud Covered: What was new in June on Google Cloud",
+  "published_at": "2021-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-07-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-june-google-cloud-2021",
+  "description": "See what’s new from Google Cloud to help people connect, build and explore.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [
+    "https://www.gstatic.com/gumdrop/sustainability/247-carbon-free-energy.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.gstatic.com/gumdrop/sustainability/247-carbon-free-energy.pdf",
+      "label": "committed"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "15f1eebb3339c067639c4d354d19421c97fc0802bf787ee14690d5a6e394638d",
+  "word_count": 760,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-june-google-cloud-2021",
+  "last_checked_at": "2026-11-16T11:20:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:14+00:00",
+  "content_updated_at": "2026-11-16T11:20:14+00:00",
+  "path": "articles/google/2021/b6a0da8199adaefb29ce",
+  "classification_input_hash": "f5a1bd0df555b10f82c4b43d989e29e8694438ede889cbade6b935229452a220"
+}

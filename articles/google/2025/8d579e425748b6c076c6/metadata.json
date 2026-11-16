@@ -1,0 +1,47 @@
+{
+  "id": "8d579e425748b6c076c6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-app-model-update-january-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-31",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:23+00:00",
+  "title": "Try Gemini 2.0 Flash in the Gemini app.",
+  "published_at": "2025-01-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-31",
+  "canonical_url": "https://blog.google/feed/gemini-app-model-update-january-2025",
+  "description": "The Gemini app is now using Gemini 2.0 Flash. This model delivers fast responses and stronger performance across a number of key benchmarks, providing everyday help with…",
+  "author": {
+    "@type": "Person",
+    "name": "Patrick Kane"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f8a85392a6a6c502c0297e5497a72ac067b2477ca73b30c2af80e7a4198160cb",
+  "word_count": 190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/feed/gemini-app-model-update-january-2025",
+  "last_checked_at": "2026-11-16T11:35:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This model delivers fast responses and stronger performance across a number of key benchmarks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:33+00:00",
+  "content_updated_at": "2026-11-16T11:35:33+00:00",
+  "path": "articles/google/2025/8d579e425748b6c076c6",
+  "classification_input_hash": "b67d1c5b061bee4e2ff6ea31dc5a2b5f6d30f741ea28b6eddd7568aca8568415"
+}

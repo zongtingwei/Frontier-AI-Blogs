@@ -1,0 +1,47 @@
+{
+  "id": "b1c40c773ac47884293a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/12/control-lock-screen-widgets-through.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Control Lock Screen Widgets through Google Apps Device Policy",
+  "published_at": "2012-12-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3711934855096397297",
+  "aliases": [],
+  "feed_published_at": "2012-12-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/12/control-lock-screen-widgets-through.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-12-04",
+  "content_hash": "606a8dfbdf68e9fed82543c220508cb4830fbad47c90024d3a1970e19be76a44",
+  "word_count": 124,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/12/control-lock-screen-widgets-through.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update allows domain admins to enable/disable lock screen widgets through the control panel."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2012/b1c40c773ac47884293a",
+  "classification_input_hash": "5f91c864bb30eeede3fb2a9417b627204dbf06aed390910e266146acdf420c95"
+}

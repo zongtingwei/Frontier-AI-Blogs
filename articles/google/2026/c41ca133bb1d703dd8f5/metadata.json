@@ -1,0 +1,61 @@
+{
+  "id": "c41ca133bb1d703dd8f5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:18+00:00",
+  "title": "Introducing “vibe design” with Stitch",
+  "published_at": "2026-03-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design",
+  "description": "Stitch is evolving into an AI-native platform that allows anyone to create, iterate, and collaborate on high-fidelity UI.",
+  "author": {
+    "@type": "Person",
+    "name": "Rustin Banks"
+  },
+  "resources": [
+    "https://github.com/google-labs-code/stitch-sdk",
+    "https://github.com/google-labs-code/stitch-skills"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-labs-code/stitch-sdk",
+      "label": "SDK"
+    },
+    {
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "label": "skills"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3f2e7825238f880f9268abd26a3ae4be4f2d2def239f99b2bdd3a291bcfedb45",
+  "word_count": 841,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design",
+  "last_checked_at": "2026-11-16T11:18:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a brand new design agent that can reason across the entire project’s evolution",
+    "productivity": "Stitch can automatically generate logical next screens based on the click, mapping out user journeys effortlessly"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:28+00:00",
+  "content_updated_at": "2026-11-16T11:18:28+00:00",
+  "path": "articles/google/2026/c41ca133bb1d703dd8f5",
+  "classification_input_hash": "2ed9e7b9d7205b984876b0c11b8cdce1397985ae950a9c3a1b5f00d011f6abf6"
+}

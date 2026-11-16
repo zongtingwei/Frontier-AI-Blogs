@@ -1,0 +1,55 @@
+{
+  "id": "160a2ec6a41a14383ae7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/lift-as-you-lead-meet-2-women-defining-responsible-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:57+00:00",
+  "title": "“Lift as you lead”: Meet 2 women defining responsible AI",
+  "published_at": "2022-03-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/lift-as-you-lead-meet-2-women-defining-responsible-ai",
+  "description": "Marian Croak and Jen Gennai are defining Responsible AI at Google, applying technical and cultural approaches across the product lifecycle.",
+  "author": {
+    "@type": "Person",
+    "name": "Reena Jana"
+  },
+  "resources": [
+    "https://datacentricai.org/neurips21/papers/112_CameraReady_Data_Cards.pdf",
+    "https://storage.googleapis.com/gresearch/translate-gender-challenge-sets/Data%20Card.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://datacentricai.org/neurips21/papers/112_CameraReady_Data_Cards.pdf",
+      "label": "data cards"
+    },
+    {
+      "url": "https://storage.googleapis.com/gresearch/translate-gender-challenge-sets/Data%20Card.pdf",
+      "label": "card"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "300cd4087deba20068320be64ea58fd3f216c9ebede38db38f246a9c2ea04e1e",
+  "word_count": 961,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/lift-as-you-lead-meet-2-women-defining-responsible-ai",
+  "last_checked_at": "2026-11-16T11:09:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:05+00:00",
+  "content_updated_at": "2026-11-16T11:09:05+00:00",
+  "path": "articles/google/2022/160a2ec6a41a14383ae7",
+  "classification_input_hash": "9e0b6ce8fd0a31076b7364857be088dd5cb11926f278313a8ddad522b7de4f0c"
+}

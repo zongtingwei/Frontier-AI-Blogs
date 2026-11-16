@@ -1,0 +1,49 @@
+{
+  "id": "89a002fa6c77132af701",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/agentic-vision-gemini-3-flash",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:33+00:00",
+  "title": "Introducing Agentic Vision in Gemini 3 Flash",
+  "published_at": "2026-01-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/agentic-vision-gemini-3-flash",
+  "description": "Agentic Vision, a new capability introduced in Gemini 3 Flash, converts image understanding from a static act into an agentic process",
+  "author": {
+    "@type": "Person",
+    "name": "Rohan Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "df6f6bdaf9afae646c470af01ccc43547b50db3283f76cfce1580b76454bd7aa",
+  "word_count": 803,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/agentic-vision-gemini-3-flash",
+  "last_checked_at": "2026-11-16T11:06:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The transformed image is appended to the model's context window. This allows the model to inspect the new data with better context before generating a final response.",
+    "productivity": "By appending these crops back into its context window, the model visually grounds its reasoning to confirm compliance with complex building codes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:37+00:00",
+  "content_updated_at": "2026-11-16T11:06:37+00:00",
+  "path": "articles/google/2026/89a002fa6c77132af701",
+  "classification_input_hash": "a5df204c810d4dd0d5ef01cd28b00fe25da5cfc24d223bed6234fc846e6dc43f"
+}

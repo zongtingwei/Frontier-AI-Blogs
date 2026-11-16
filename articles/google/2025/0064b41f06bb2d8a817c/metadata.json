@@ -1,0 +1,52 @@
+{
+  "id": "0064b41f06bb2d8a817c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/were-expanding-our-presence-in-singapore-to-advance-ai-in-the-asia-pacific-region",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:52+00:00",
+  "title": "We’re expanding our presence in Singapore to advance AI in the Asia-Pacific region",
+  "published_at": "2025-11-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/were-expanding-our-presence-in-singapore-to-advance-ai-in-the-asia-pacific-region",
+  "description": "Google DeepMind opens a new research lab in Singapore to accelerate the development of frontier AI across the Asia-Pacific region through research, talent, and strategic collaborations.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Lila Ibrahim"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "842fdf9bf2fce826d8396a840c7588927869d7135800ced7987b369408e89fcb",
+  "word_count": 626,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/were-expanding-our-presence-in-singapore-to-advance-ai-in-the-asia-pacific-region",
+  "last_checked_at": "2026-11-16T11:05:00+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:00+00:00",
+  "content_updated_at": "2026-11-16T11:05:00+00:00",
+  "path": "articles/google/2025/0064b41f06bb2d8a817c",
+  "classification_input_hash": "1a46eed0062a8ba7e5488cd1a50dcdd83769f987866660e3c3745123626efb5c"
+}

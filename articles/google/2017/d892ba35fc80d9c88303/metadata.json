@@ -1,0 +1,59 @@
+{
+  "id": "d892ba35fc80d9c88303",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/applying-machine-learning-to-mammography-screening-for-breast-cancer",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:21+00:00",
+  "title": "Applying machine learning to mammography screening for breast cancer",
+  "published_at": "2017-11-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-03",
+  "canonical_url": "https://deepmind.google/blog/applying-machine-learning-to-mammography-screening-for-breast-cancer",
+  "description": "We founded DeepMind Health to develop technologies that could help address some of society’s toughest challenges. So we’re very excited to announce that our latest research partnership will focus on …",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf",
+      "label": "victory over the world champion at the ancient game of Go."
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "aff7d984bdef8d4a8eddcfbbe32675b74d72f3fbdbdb2e531d2e96c417d59850",
+  "word_count": 653,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/applying-machine-learning-to-mammography-screening-for-breast-cancer",
+  "last_checked_at": "2026-11-16T11:09:23+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "We hope to use these images to investigate whether machine learning tools can spot signs of cancerous tissue on these X-rays and alert expert radiologists and oncologists more effectively than current screening techniques allow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:23+00:00",
+  "content_updated_at": "2026-11-16T11:09:23+00:00",
+  "path": "articles/google/2017/d892ba35fc80d9c88303",
+  "classification_input_hash": "778eb5ecad33a87ca11f510562305f964f8acbfbaa55d0f39ab8f37a67224b70"
+}

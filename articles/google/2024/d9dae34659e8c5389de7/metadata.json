@@ -1,0 +1,81 @@
+{
+  "id": "d9dae34659e8c5389de7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-open-models",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:02+00:00",
+  "title": "Gemma: Introducing new state-of-the-art open models",
+  "published_at": "2024-02-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-open-models",
+  "description": "Gemma is a family of lightweight, state-of-the art open models built from the same research and technology used to create the Gemini models.",
+  "author": {
+    "@type": "Person",
+    "name": "Jeanine Banks"
+  },
+  "resources": [
+    "http://huggingface.co/google",
+    "https://github.com/NVIDIA/GenerativeAIExamples/tree/main/models/Gemma",
+    "https://github.com/NVIDIA/TensorRT-LLM",
+    "https://github.com/google/jax",
+    "https://github.com/google/maxtext",
+    "https://github.com/keras-team/keras"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/jax",
+      "label": "JAX"
+    },
+    {
+      "url": "https://github.com/keras-team/keras",
+      "label": "Keras 3.0"
+    },
+    {
+      "url": "http://huggingface.co/google",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://github.com/google/maxtext",
+      "label": "MaxText"
+    },
+    {
+      "url": "https://github.com/NVIDIA/GenerativeAIExamples/tree/main/models/Gemma",
+      "label": "NVIDIA NeMo"
+    },
+    {
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "label": "TensorRT-LLM"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "fe4db2ef71a4dbc7967bf9e9f2bf42fb7829eed20e54b2e20252652b0a0ec372",
+  "word_count": 889,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-open-models",
+  "last_checked_at": "2026-11-16T11:07:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Additionally, we used extensive fine-tuning and reinforcement learning from human feedback (RLHF) to align our instruction-tuned models with responsible behaviors.",
+    "productivity": "Vertex AI provides a broad MLOps toolset with a range of tuning options and one-click deployment using built-in inference optimizations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:09+00:00",
+  "content_updated_at": "2026-11-16T11:07:09+00:00",
+  "path": "articles/google/2024/d9dae34659e8c5389de7",
+  "classification_input_hash": "a271b7c8c80a322d008d0179a29c4440a6b7a2877bd61318c0ba24f76536a4ea"
+}

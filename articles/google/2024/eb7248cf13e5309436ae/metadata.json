@@ -1,0 +1,47 @@
+{
+  "id": "eb7248cf13e5309436ae",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/a-new-era-of-discovery",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:50+00:00",
+  "title": "A new era of discovery",
+  "published_at": "2024-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/a-new-era-of-discovery",
+  "description": "James Manyika’s opening remarks from the AI for Science Forum.",
+  "author": {
+    "@type": "Person",
+    "name": "James Manyika"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c32cdcc9b00d323ba7c4ee6c629b8a53b40cfc0b2770c71c043c6fed2749a31a",
+  "word_count": 1397,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/a-new-era-of-discovery",
+  "last_checked_at": "2026-11-16T11:06:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "AlphaMissense, which builds on AlphaFold, enabled my colleagues to categorize almost 90% of 71M possible missense variants — single letter substitutions in DNA — as likely pathogenic or likely benign."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:57+00:00",
+  "content_updated_at": "2026-11-16T11:06:57+00:00",
+  "path": "articles/google/2024/eb7248cf13e5309436ae",
+  "classification_input_hash": "4e6fc16aa0168617e352e1d6bf69d1bfdf2e117218935b349e3b3b160489998b"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "9d8f5ca4f55035cd736e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/gemini-malaysia-universities",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:32+00:00",
+  "title": "Enabling Gemini for Education across all Malaysian public universities",
+  "published_at": "2026-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-29",
+  "canonical_url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/gemini-malaysia-universities",
+  "description": "Gemini for Education is now in all 20 Malaysian public universities, reaching 600,000 students and 75,000 faculty members.",
+  "author": {
+    "@type": "Person",
+    "name": "Olivia Basrin"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/geminieducatorexamguide.pdf",
+      "label": "Gemini Certified Educators"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "fda15bb8538a333684158d51d5495847421a6c7e0ce80daeaa8930580fd80a69",
+  "word_count": 837,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/gemini-malaysia-universities",
+  "last_checked_at": "2026-11-16T11:34:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "They also use NotebookLM for self-directed learning by uploading lecture notes to instantly generate study guides, summaries, and sample quiz questions to prepare for exams."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:43+00:00",
+  "content_updated_at": "2026-11-16T11:34:43+00:00",
+  "path": "articles/google/2026/9d8f5ca4f55035cd736e",
+  "classification_input_hash": "703ab8519b92b198b71803dda342dd70294685aedee4d2f29258041ae8c8f49d"
+}

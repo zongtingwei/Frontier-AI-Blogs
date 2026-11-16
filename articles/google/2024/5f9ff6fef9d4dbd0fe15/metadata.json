@@ -1,0 +1,47 @@
+{
+  "id": "5f9ff6fef9d4dbd0fe15",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:27+00:00",
+  "title": "New ways Google Workspace customers can use Gemini",
+  "published_at": "2024-02-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace",
+  "description": "We’re launching a new offering to help organizations get started with generative AI, plus a standalone experience to chat with Gemini.",
+  "author": {
+    "@type": "Person",
+    "name": "Aparna Pappu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "94a8c78583840f43585856675db8d9b7201257100af257fd2eb09adae5484a07",
+  "word_count": 711,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace",
+  "last_checked_at": "2026-11-16T11:35:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "experiences like Help me write in Docs and Gmail, Enhanced Smart Fill in Sheets and image generation in Slides"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:38+00:00",
+  "content_updated_at": "2026-11-16T11:35:38+00:00",
+  "path": "articles/google/2024/5f9ff6fef9d4dbd0fe15",
+  "classification_input_hash": "09092bd9b15e3a6044e8067f8df9fa69770c801f22dc7dc70e39c04c572405ed"
+}

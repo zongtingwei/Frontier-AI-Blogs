@@ -1,0 +1,47 @@
+{
+  "id": "d15f317660bb346968bb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/google-sheets-suggestions-table-conversion.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Use intelligent suggestions for table conversion in Google Sheets",
+  "published_at": "2024-08-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4698215679197219182",
+  "aliases": [],
+  "feed_published_at": "2024-08-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/google-sheets-suggestions-table-conversion.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-13",
+  "content_hash": "17cf3634d2d89955604aa6e932f24e8758d51ff1919379d871354df65685b46b",
+  "word_count": 285,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/google-sheets-suggestions-table-conversion.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By hovering over that indicator, you can preview the suggestion and then convert your range to a table in one click."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/d15f317660bb346968bb",
+  "classification_input_hash": "2a203693d858fa4cae0b3101335876698d470b1f197fbe8dec0a4ab7c867396c"
+}

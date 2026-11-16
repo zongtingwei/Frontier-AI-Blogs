@@ -1,0 +1,47 @@
+{
+  "id": "b8f1326818148ae8bce1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/copy-sheets-from-one-spreadsheet-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Copy sheets from one spreadsheet to another in the new spreadsheets editor",
+  "published_at": "2010-05-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-779631957101948381",
+  "aliases": [],
+  "feed_published_at": "2010-05-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/copy-sheets-from-one-spreadsheet-to.html",
+  "language": "en",
+  "page_published_at": "2010-05-06",
+  "content_hash": "40e8b7e598fc22ff9caf0f50857c0feaced004d88c5772e77a1bd6f9484f2d00",
+  "word_count": 142,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/copy-sheets-from-one-spreadsheet-to.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "click on the sheet tab at the bottom of the page and select “Copy to...”"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/b8f1326818148ae8bce1",
+  "classification_input_hash": "c565e5813bc04f9ec895e80327b9a2bf3ecea8d65e450777fed836f85147ce5c"
+}

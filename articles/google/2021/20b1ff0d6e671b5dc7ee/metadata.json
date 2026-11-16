@@ -1,0 +1,47 @@
+{
+  "id": "20b1ff0d6e671b5dc7ee",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/be-informed-when-someone-subscribes-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Be informed when someone subscribes to email notifications of your Calendar",
+  "published_at": "2021-03-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3743512044330613728",
+  "aliases": [],
+  "feed_published_at": "2021-03-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/be-informed-when-someone-subscribes-to.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-22",
+  "content_hash": "0276d41d2fd70690936ce42ba8d1898eaad5a846d56a09c280eb5b0ed91617d5",
+  "word_count": 191,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/be-informed-when-someone-subscribes-to.html",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’ll now notify you when someone subscribes to updates made to your Google Calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/20b1ff0d6e671b5dc7ee",
+  "classification_input_hash": "878b10fb0e679b8429315bbc7df1d320d96cb6aa82b1aa80f9a82e9a4080cbb3"
+}

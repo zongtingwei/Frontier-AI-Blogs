@@ -1,0 +1,47 @@
+{
+  "id": "333df88e19778f572ea3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/03/dynamic-email-in-gmail-beta.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Dynamic email in Gmail (beta)",
+  "published_at": "2019-03-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2580304984480020921",
+  "aliases": [],
+  "feed_published_at": "2019-03-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/03/dynamic-email-in-gmail-beta.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-03-26",
+  "content_hash": "a6c7caa263cf50cb396f998f092fd89bd0c6dcda121fa6eb2d6813a37c5d9688",
+  "word_count": 322,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/03/dynamic-email-in-gmail-beta.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "like seeing the latest comment threads from Docs, or taking actions, like filling out forms, or replying to comments inline"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/333df88e19778f572ea3",
+  "classification_input_hash": "347e7a77c355d6b98133009ba2b9e43f63dcf6190a12ab072469d3ef8ba69505"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "7ca0509c4d193e0b1fef",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Psychlab: A Psychology Laboratory for Deep Reinforcement Learning Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1801.08116",
+  "canonical_url": "https://arxiv.org/pdf/1801.08116",
+  "final_url": "https://arxiv.org/pdf/1801.08116",
+  "aliases": [
+    "https://arxiv.org/pdf/1801.08116"
+  ],
+  "published_at": "2018-02-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/7ca0509c4d193e0b1fef",
+  "content_hash": "129e180e0236a334c048e9aaad7ff4512bcbdd3953cd54d9e7bc6e2687b88508",
+  "file_hash": "bd49ae5103b911af51c22b16dbd5ff7f5844808d583b710489ce7ef67eebe468",
+  "file_path": "files/bd49ae5103b911af51c22b16dbd5ff7f5844808d583b710489ce7ef67eebe468.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "bd49ae5103b911af51c22b16dbd5ff7f5844808d583b710489ce7ef67eebe468",
+      "content_hash": "129e180e0236a334c048e9aaad7ff4512bcbdd3953cd54d9e7bc6e2687b88508",
+      "path": "files/bd49ae5103b911af51c22b16dbd5ff7f5844808d583b710489ce7ef67eebe468.pdf",
+      "archived_at": "2026-11-16T15:26:11+00:00"
+    }
+  ],
+  "word_count": 12006,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:11+00:00",
+  "last_checked_at": "2026-11-16T15:26:11+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/open-sourcing-psychlab"
+  ],
+  "content_updated_at": "2026-11-16T15:26:11+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:11+00:00"
+}

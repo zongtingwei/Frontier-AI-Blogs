@@ -1,0 +1,47 @@
+{
+  "id": "78f86d5ea4396ba26044",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/11/new-languages-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "New languages now supported in Google Docs and Slides files, as well as Docs editors templates",
+  "published_at": "2017-11-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8792177978095675132",
+  "aliases": [],
+  "feed_published_at": "2017-11-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/11/new-languages-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-11-08",
+  "content_hash": "fc4e7124111a1a8b91d84cd237cd3a16054f15bc643558ad3ab659d5fe6aa596",
+  "word_count": 131,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/11/new-languages-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:12:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re making Google Docs, Sheets, Slides, and Forms templates available in four new languages"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:51+00:00",
+  "content_updated_at": "2026-11-16T11:12:51+00:00",
+  "path": "articles/google/2017/78f86d5ea4396ba26044",
+  "classification_input_hash": "a4e3bb0678d5c1a692f1206eef97e2e1d5a0f43ccbc7726be9c4903be5be2514"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "68b764db313a7311479c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/drag-images-directly-into-messages-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Drag images directly into messages in Gmail",
+  "published_at": "2010-05-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5459046243853946139",
+  "aliases": [],
+  "feed_published_at": "2010-05-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/drag-images-directly-into-messages-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-05-12",
+  "content_hash": "36a5cfb38dd3fd0590d7e067cd921e88fd6a4268c9391f427056fceafdce058a",
+  "word_count": 92,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/drag-images-directly-into-messages-in.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now drag images directly from your computer into a new message when composing the message."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/68b764db313a7311479c",
+  "classification_input_hash": "2daf73452660209d64747318d83b00b0f6fc112070ca4e43b9dbcd7410d7ddc5"
+}

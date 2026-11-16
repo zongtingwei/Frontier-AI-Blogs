@@ -1,0 +1,47 @@
+{
+  "id": "da830ad701fab3d7bb97",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/workspace-updates-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:42+00:00",
+  "title": "New teaching and learning features in Google Workspace for Education",
+  "published_at": "2023-03-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/workspace-updates-2023",
+  "description": "Check out Google Workspace for Education’s new teaching and learning features in Google Classroom, Docs, Slides, Meet and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Jennifer Holland"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "34ccf137e5cf13ca316087de26ce66316c640c2d5d6fc4c6ef43e318d5bdd2e2",
+  "word_count": 1408,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/workspace-updates-2023",
+  "last_checked_at": "2026-11-16T11:34:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Educators can easily create templates for content they make frequently, like lesson plans and curriculum guides, and save them to reuse later"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:53+00:00",
+  "content_updated_at": "2026-11-16T11:34:53+00:00",
+  "path": "articles/google/2023/da830ad701fab3d7bb97",
+  "classification_input_hash": "2dbd4c5535714d8d8894856d8702cc6cfa0c626183673d24a88c9fb7d3b84251"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "16d66787404f737588a9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:07+00:00",
+  "title": "7 tips to get the most out of Nano Banana Pro",
+  "published_at": "2025-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro",
+  "description": "Here are some tips for writing more effective prompts for image generation and editing in Gemini using Nano Banana Pro.",
+  "author": {
+    "@type": "Person",
+    "name": "Bea Alessio"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a66dbcea34e3fbbc366b3b40d00ea1219b0080df6259ba6af0d224d7beeebc88",
+  "word_count": 1268,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro",
+  "last_checked_at": "2026-11-16T11:06:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When using uploaded images, clearly define the role of each.",
+    "productivity": "Render and apply designs with consistent brand styling to visualize concepts easily."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:15+00:00",
+  "content_updated_at": "2026-11-16T11:06:15+00:00",
+  "path": "articles/google/2025/16d66787404f737588a9",
+  "classification_input_hash": "b41d651821fe789ca2f56790590b21398b8fe51eb30cf1933f4951968ae6e8a7"
+}

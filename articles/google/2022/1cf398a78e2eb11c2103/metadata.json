@@ -1,0 +1,47 @@
+{
+  "id": "1cf398a78e2eb11c2103",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/12/updated-data-takeout-experience.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Updated experience for exporting your organization’s data",
+  "published_at": "2022-12-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5729852523612655808",
+  "aliases": [],
+  "feed_published_at": "2022-12-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/12/updated-data-takeout-experience.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-12-20",
+  "content_hash": "a53d57eefffcea304dbee65c3426d9c371edeab760af0cb88df431862393f074",
+  "word_count": 245,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/12/updated-data-takeout-experience.html",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Export user generated content by organizational unit"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2022/1cf398a78e2eb11c2103",
+  "classification_input_hash": "9ad90bdd3669c4aa1f4ec45b289ca720daed85dee5529116876f4db123fe09f2"
+}

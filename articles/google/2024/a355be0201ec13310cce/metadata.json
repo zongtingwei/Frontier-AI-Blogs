@@ -1,0 +1,49 @@
+{
+  "id": "a355be0201ec13310cce",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/help-me-create-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Create fully stylized documents using Gemini in Google Docs",
+  "published_at": "2024-12-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6564209556603561980",
+  "aliases": [],
+  "feed_published_at": "2024-12-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/help-me-create-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-10",
+  "content_hash": "ff752356be05c7d77eb273403403200c5580a7e1c72dba32a6f52164311eedc5",
+  "word_count": 574,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/help-me-create-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a new feature that lets you build a full document using content in Drive from a single, custom prompt.",
+    "productivity": "A template for a 15-minute daily standup meeting with teammates that includes a table for each individual to leave their updates."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2024/a355be0201ec13310cce",
+  "classification_input_hash": "296be349eda921ad8cdddf0d0daaaea15a99d66eb68cdbe4f53fcb5038782801"
+}

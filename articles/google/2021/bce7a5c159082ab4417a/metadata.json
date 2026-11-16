@@ -1,0 +1,43 @@
+{
+  "id": "bce7a5c159082ab4417a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/our-work-keep-you-safe-online-never-done",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "title": "Our work to keep you safe online is never done",
+  "published_at": "2021-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/our-work-keep-you-safe-online-never-done",
+  "description": "An update on Google's work to keep more people safe online than anyone else with products that are secure by default, private by design and put users in control of their data.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a6186929ff90df0a2faa5647f512fd8f8731e8b5f87478319bd1ba12e0d2b3ba",
+  "word_count": 933,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/our-work-keep-you-safe-online-never-done",
+  "last_checked_at": "2026-11-16T11:11:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:24+00:00",
+  "content_updated_at": "2026-11-16T11:11:24+00:00",
+  "path": "articles/google/2021/bce7a5c159082ab4417a",
+  "classification_input_hash": "06510baf5b02d8ca74bb8951c0a03c622d29cb91f0349ef6690f95dfdcd429cc"
+}

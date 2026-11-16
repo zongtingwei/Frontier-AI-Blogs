@@ -1,0 +1,44 @@
+{
+  "id": "9ff996ab2fc65b5415bf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "We’re announcing Genie 4, our new world model for real-time interactive simulation.",
+  "published_at": "2026-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4",
+  "description": "Today, we’re announcing our research on Genie 4, our new world model that brings unprecedented realism and native audio to real-time interactive simulation.The Genie 4 m…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5cf4ba7fc5b1c46311b741d7c79b5515b12cd63ee02d35b7e89838e77fc3ac4a",
+  "word_count": 212,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4",
+  "last_checked_at": "2026-11-16T11:17:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our new world model that brings unprecedented realism and native audio to real-time interactive simulation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:35+00:00",
+  "content_updated_at": "2026-11-16T11:17:35+00:00",
+  "path": "articles/google/2026/9ff996ab2fc65b5415bf",
+  "classification_input_hash": "25ca62fad54c98c4fedd8b964d05e528390c642c4fc9c4bf49bb2234b3cf3b6b"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "8132b79e394482fe11a5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/when-a-passion-for-bass-and-brass-help-build-better-tools",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:46+00:00",
+  "title": "When a passion for bass and brass help build better tools",
+  "published_at": "2022-04-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/when-a-passion-for-bass-and-brass-help-build-better-tools",
+  "description": "We caught up with Kevin Millikin, a software engineer on the DevTools team. He’s in Salt Lake City this week to present at PyCon US, the largest annual gathering for those using and developing the op…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3659afca48d5edc3bbcfb04dcac0ca162e019ed090fe0751694d043fa79fddad",
+  "word_count": 590,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/when-a-passion-for-bass-and-brass-help-build-better-tools",
+  "last_checked_at": "2026-11-16T11:04:53+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re currently developing a web-based editor to support people working remotely who need to code in Python"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:53+00:00",
+  "content_updated_at": "2026-11-16T11:04:53+00:00",
+  "path": "articles/google/2022/8132b79e394482fe11a5",
+  "classification_input_hash": "b7e281cde78c73e7b4699282fd11bc0b96353fb56b8f5250e48a54d386d50c8c"
+}

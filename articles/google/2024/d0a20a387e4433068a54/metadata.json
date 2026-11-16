@@ -1,0 +1,47 @@
+{
+  "id": "d0a20a387e4433068a54",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/policy-visualization-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Now generally available: Policy visualization across Google Docs, Sheets, Slides, Vids and Drive",
+  "published_at": "2024-12-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2099170106440884714",
+  "aliases": [],
+  "feed_published_at": "2024-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/policy-visualization-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-12-02",
+  "content_hash": "f81629f8421a30e6caa9ba4544ef724320c3d5054a53029daa26f60c7844f67b",
+  "word_count": 301,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/policy-visualization-generally-available.html",
+  "last_checked_at": "2026-11-16T11:09:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can open the side panel to view all restrictions, either using the shield icon or by *going to File > Security limitations.*"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:58+00:00",
+  "content_updated_at": "2026-11-16T11:09:58+00:00",
+  "path": "articles/google/2024/d0a20a387e4433068a54",
+  "classification_input_hash": "cdcd0adbe5bd9af7eaea0de435d27b606f9cca5c78cd60bca4e6c28c78388472"
+}

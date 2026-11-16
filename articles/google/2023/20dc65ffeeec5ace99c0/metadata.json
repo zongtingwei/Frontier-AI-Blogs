@@ -1,0 +1,43 @@
+{
+  "id": "20dc65ffeeec5ace99c0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/assistant/google-assistant-bard-generative-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:28+00:00",
+  "title": "Assistant with Bard: A step toward a more personal assistant",
+  "published_at": "2023-10-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/assistant/google-assistant-bard-generative-ai",
+  "description": "We’re introducing Assistant with Bard, a personal assistant powered by generative AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Sissie Hsiao"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cae02a556ee74cc7966c785e07cef8c379ef45679ad12989253e7aae1c3883ab",
+  "word_count": 574,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/assistant/google-assistant-bard-generative-ai",
+  "last_checked_at": "2026-11-16T11:35:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:39+00:00",
+  "content_updated_at": "2026-11-16T11:35:39+00:00",
+  "path": "articles/google/2023/20dc65ffeeec5ace99c0",
+  "classification_input_hash": "ec2c983b24e1adf5d42041afa1949ae01d82d7ed573670c8514b724997e70353"
+}

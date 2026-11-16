@@ -1,0 +1,47 @@
+{
+  "id": "80e43a4e2ef36d85c015",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/01/streamlining-group-chat-creation-in-hangouts.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Streamlining group chat creation in Google Hangouts on the web",
+  "published_at": "2017-01-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8906263163678009757",
+  "aliases": [],
+  "feed_published_at": "2017-01-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/01/streamlining-group-chat-creation-in-hangouts.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-01-13",
+  "content_hash": "74e5ee6033325c468bf4d498cfef067fb2cfc84ac86892e2f24a90f7a39698ae",
+  "word_count": 217,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/01/streamlining-group-chat-creation-in-hangouts.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we're streamlining how you create group chats to make it easier to create group chats for projects or teams"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2017/80e43a4e2ef36d85c015",
+  "classification_input_hash": "8a999c191bc8bb0733be8073fc268d584207fcf77105a63c011f20693c8d9003"
+}

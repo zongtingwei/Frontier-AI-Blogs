@@ -1,0 +1,43 @@
+{
+  "id": "4f19bfeec22768b136e0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/highlights-from-womens-online-safety-week-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-12-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:15+00:00",
+  "title": "Highlights from Women’s Online Safety Week 2021",
+  "published_at": "2021-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-12-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/highlights-from-womens-online-safety-week-2021",
+  "description": "Turkish Googler Merve Isler leads Women Techmakers efforts in the Caucasus region and recently organized a week of events.",
+  "author": {
+    "@type": "Person",
+    "name": "Rana Abdelhamid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bee3cffe1acb0e07f2169d9fe38b8dce45ef6c86c4058a20332ab86f8d7d1c23",
+  "word_count": 474,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/highlights-from-womens-online-safety-week-2021",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/4f19bfeec22768b136e0",
+  "classification_input_hash": "8f415b541ebc48bba6e76225e61f3b8d45ba77a394439875f213addd21575659"
+}

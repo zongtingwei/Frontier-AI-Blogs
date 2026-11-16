@@ -1,0 +1,47 @@
+{
+  "id": "a0a0659430aca809d369",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/09/google-endpoint-management-personal-work-calendars-android.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "New Google endpoint management setting to show both personal and work entries in Google Calendar on Android devices",
+  "published_at": "2022-09-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2129736913476989599",
+  "aliases": [],
+  "feed_published_at": "2022-09-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/09/google-endpoint-management-personal-work-calendars-android.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-09-12",
+  "content_hash": "f911c6671d65e6c35b2f01100849308a095e33e166eec2dcc75c8c3fe85b8b10",
+  "word_count": 379,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/09/google-endpoint-management-personal-work-calendars-android.html",
+  "last_checked_at": "2026-11-16T11:10:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users with multiple accounts can easily switch accounts when using the Google Calendar app on a mobile device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:54+00:00",
+  "content_updated_at": "2026-11-16T11:10:54+00:00",
+  "path": "articles/google/2022/a0a0659430aca809d369",
+  "classification_input_hash": "73f29505c30afa603e70bf29e5da608cb50c41690f92e2c8c8b3a47c747feb01"
+}

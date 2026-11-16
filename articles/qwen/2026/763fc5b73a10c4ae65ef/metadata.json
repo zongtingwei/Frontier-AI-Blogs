@@ -8,7 +8,8 @@
   "title": "Qwen3.6-35B-A3B: Agentic Coding Power, Now Open to All",
   "published_at": "2026-04-15",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-04-15",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:05+00:00",
   "content_updated_at": "2026-11-16T08:39:05+00:00",
   "path": "articles/qwen/2026/763fc5b73a10c4ae65ef",
-  "classification_input_hash": "9242f08722837273920ab22038f9f54d83e68299e0b6ab3d8ebb323318583f4b"
+  "classification_input_hash": "9242f08722837273920ab22038f9f54d83e68299e0b6ab3d8ebb323318583f4b",
+  "aliases": [],
+  "source_identity": "qwen:qwen3.6-35b-a3b",
+  "source_language": "en-US"
 }

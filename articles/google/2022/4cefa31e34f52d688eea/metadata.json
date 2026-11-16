@@ -1,0 +1,47 @@
+{
+  "id": "4cefa31e34f52d688eea",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/see-how-much-noise-is-being-removed-during-google-meet-calls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "See how much noise is being removed during Google Meet video calls",
+  "published_at": "2022-08-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2761935916323491993",
+  "aliases": [],
+  "feed_published_at": "2022-08-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/see-how-much-noise-is-being-removed-during-google-meet-calls.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-16",
+  "content_hash": "552cb9df483f4273bf62dd5e85b507643b0f14e63677811c61fcd3f16f2ca8d5",
+  "word_count": 262,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/see-how-much-noise-is-being-removed-during-google-meet-calls.html",
+  "last_checked_at": "2026-11-16T11:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Noise cancellation helps make video calls more productive by reducing distractions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:57+00:00",
+  "content_updated_at": "2026-11-16T11:10:57+00:00",
+  "path": "articles/google/2022/4cefa31e34f52d688eea",
+  "classification_input_hash": "c85fd6a2621f28ef27eec99bc41659c15736f6841c5327385c0f3f5a5166357f"
+}

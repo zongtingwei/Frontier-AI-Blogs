@@ -1,0 +1,67 @@
+{
+  "id": "fbf060d7daedc8828a3d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/looking-ahead-to-the-ai-seoul-summit",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:47+00:00",
+  "title": "Looking ahead to the AI Seoul Summit",
+  "published_at": "2024-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/looking-ahead-to-the-ai-seoul-summit",
+  "description": "How summits in Seoul, France and beyond can galvanize international cooperation on frontier AI safety",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Tom Lue"
+    }
+  ],
+  "resources": [
+    "http://arxiv.org/abs/2403.13793",
+    "https://arxiv.org/pdf/2404.14068",
+    "https://assets.publishing.service.gov.uk/media/66474eab4f29e1d07fadca3d/international_scientific_report_on_the_safety_of_advanced_ai_interim_report.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2404.14068",
+      "label": "shared our evolving approach"
+    },
+    {
+      "url": "http://arxiv.org/abs/2403.13793",
+      "label": "early research"
+    },
+    {
+      "url": "https://assets.publishing.service.gov.uk/media/66474eab4f29e1d07fadca3d/international_scientific_report_on_the_safety_of_advanced_ai_interim_report.pdf",
+      "label": "International Scientific Report on the Safety of Advanced AI"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f524ed44ab59e1dca002ffc19aa9f86ae15eef2906e11c71fdba46ddf5c98a9c",
+  "word_count": 1031,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/looking-ahead-to-the-ai-seoul-summit",
+  "last_checked_at": "2026-11-16T11:03:54+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:54+00:00",
+  "content_updated_at": "2026-11-16T11:03:54+00:00",
+  "path": "articles/google/2024/fbf060d7daedc8828a3d",
+  "classification_input_hash": "4d6035cb0b5f417da508f0a78669d45b66bb0069c00d8577b384058c9234545d"
+}

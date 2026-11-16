@@ -1,0 +1,50 @@
+{
+  "id": "017f70b955f7671ec360",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/our-work-to-build-a-more-sustainable-future-in-nebraska",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:56+00:00",
+  "title": "Our work to build a more sustainable future in Nebraska",
+  "published_at": "2024-09-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/our-work-to-build-a-more-sustainable-future-in-nebraska",
+  "description": "How we’re approaching sustainability in Nebraska to support our data center operations in the state.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Townsend"
+  },
+  "resources": [
+    "https://business.unl.edu/research/bureau-of-business-research/bureau-reports/documents/Pierce_County_Solar_Economic_Impact_Memo_07062024.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://business.unl.edu/research/bureau-of-business-research/bureau-reports/documents/Pierce_County_Solar_Economic_Impact_Memo_07062024.pdf",
+      "label": "study"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ac0bb10ba47faacf7bcfda7cac2f3b3e861b5f4fa3068893dbb479e37e91d348",
+  "word_count": 979,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/our-work-to-build-a-more-sustainable-future-in-nebraska",
+  "last_checked_at": "2026-11-16T11:20:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:05+00:00",
+  "content_updated_at": "2026-11-16T11:20:05+00:00",
+  "path": "articles/google/2024/017f70b955f7671ec360",
+  "classification_input_hash": "623e33b1e13bba43847e9dfbcf54e8b268a5c6cf58fff00e0056c0e24be50fd4"
+}

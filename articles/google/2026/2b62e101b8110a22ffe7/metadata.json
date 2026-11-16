@@ -1,0 +1,43 @@
+{
+  "id": "2b62e101b8110a22ffe7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/four-new-interactive-bts-experiences",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:51+00:00",
+  "title": "Try 4 new interactive BTS experiences inside the Gemini app",
+  "published_at": "2026-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/four-new-interactive-bts-experiences",
+  "description": "Google Gemini and BTS are collaborating on a series of interactive features inside the Gemini app.",
+  "author": {
+    "@type": "Person",
+    "name": "Juanjo Marle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "737582009003c2ce2abba14a58c576357ee21a5c16c85cca08012b31371e3cd5",
+  "word_count": 444,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/four-new-interactive-bts-experiences",
+  "last_checked_at": "2026-11-16T11:02:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:58+00:00",
+  "content_updated_at": "2026-11-16T11:02:58+00:00",
+  "path": "articles/google/2026/2b62e101b8110a22ffe7",
+  "classification_input_hash": "7a2c71a9bf4e99401322da06514201e03b9232da0cee5b4e4b2229187444f1b3"
+}

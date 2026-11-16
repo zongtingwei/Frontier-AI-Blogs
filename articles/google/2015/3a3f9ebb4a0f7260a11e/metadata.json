@@ -1,0 +1,47 @@
+{
+  "id": "3a3f9ebb4a0f7260a11e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/11/drag-and-drop-files-directly-into.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Drag and drop files directly into folders in Google Drive",
+  "published_at": "2015-11-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3981794954880671259",
+  "aliases": [],
+  "feed_published_at": "2015-11-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:22+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/11/drag-and-drop-files-directly-into.html",
+  "language": "en",
+  "page_published_at": "2015-11-20",
+  "content_hash": "1bbfecaaf2ed60ffbc071c263d0e933ff444fbe595dbcf65e002b66edec66525",
+  "word_count": 140,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/11/drag-and-drop-files-directly-into.html",
+  "last_checked_at": "2026-11-16T11:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can now drag a file from your desktop directly into Drive folders or subfolders"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:22+00:00",
+  "content_updated_at": "2026-11-16T11:13:22+00:00",
+  "path": "articles/google/2015/3a3f9ebb4a0f7260a11e",
+  "classification_input_hash": "81ad4ba92f6e439c98f6f417e579b4ae786cd3fb78df2b1177b36f51c876e0a5"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "1908c6027b69920ed9da",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:39+00:00",
+  "title": "Our new contrail avoidance trial in Asia-Pacific",
+  "published_at": "2026-09-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights",
+  "description": "We’re partnering with Cathay Pacific to test our AI-powered contrail mitigation technology on ultra-long-haul flights.",
+  "author": {
+    "@type": "Person",
+    "name": "Kemal Armada"
+  },
+  "resources": [
+    "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter10.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter10.pdf",
+      "label": "one-third"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "44077caf31b06fd567b3c4d106bf39b61ad70cc63b5b386279297d320cda552d",
+  "word_count": 697,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights",
+  "last_checked_at": "2026-11-16T11:17:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:50+00:00",
+  "content_updated_at": "2026-11-16T11:17:50+00:00",
+  "path": "articles/google/2026/1908c6027b69920ed9da",
+  "classification_input_hash": "52575c60b28c6d68044ec1a859f7e97b5e5f2d156d09e4454079c0399456de13"
+}

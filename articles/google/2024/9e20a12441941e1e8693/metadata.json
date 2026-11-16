@@ -1,0 +1,43 @@
+{
+  "id": "9e20a12441941e1e8693",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/company-announcements/changes-knowledge-information-gemini-app-deepmind",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-10-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:25+00:00",
+  "title": "The AI opportunity: Updates to our Gemini and Knowledge & Information teams",
+  "published_at": "2024-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-10-17",
+  "canonical_url": "https://blog.google/company-news/inside-google/company-announcements/changes-knowledge-information-gemini-app-deepmind",
+  "description": "Google is making changes to the Gemini app team and Knowledge & Information teams.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "46bd0fa0b8c04c4f5450b10b8e3b421069aa2b3a223b71a580fe14f6173d503a",
+  "word_count": 785,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/company-announcements/changes-knowledge-information-gemini-app-deepmind",
+  "last_checked_at": "2026-11-16T11:35:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:41+00:00",
+  "content_updated_at": "2026-11-16T11:35:41+00:00",
+  "path": "articles/google/2024/9e20a12441941e1e8693",
+  "classification_input_hash": "78b93de1b0e79a54bcc2d096199ac1eaad060d0dcef9cb5fd6178904edbe0188"
+}

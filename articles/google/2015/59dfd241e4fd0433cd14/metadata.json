@@ -1,0 +1,47 @@
+{
+  "id": "59dfd241e4fd0433cd14",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/02/google-docs-editors-url-format-change.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Google Docs editors URL format change",
+  "published_at": "2015-02-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-98090298218736839",
+  "aliases": [],
+  "feed_published_at": "2015-02-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/02/google-docs-editors-url-format-change.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-02-26",
+  "content_hash": "7cf1d4b14636a4a88ce6223f1c115232c85fdad353628218b74bfb3496104819",
+  "word_count": 303,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/02/google-docs-editors-url-format-change.html",
+  "last_checked_at": "2026-11-16T11:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the Docs editors will be able to select which account to use automatically"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:27+00:00",
+  "content_updated_at": "2026-11-16T11:13:27+00:00",
+  "path": "articles/google/2015/59dfd241e4fd0433cd14",
+  "classification_input_hash": "c6d31463a9da2da9187ce1b30661f84e4866700f7001984937b35d35bb022dcb"
+}

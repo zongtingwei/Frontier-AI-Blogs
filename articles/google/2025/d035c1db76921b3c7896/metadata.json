@@ -1,0 +1,47 @@
+{
+  "id": "d035c1db76921b3c7896",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-video-overviews-studio-upgrades",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:41+00:00",
+  "title": "What’s new in NotebookLM: Video Overviews and an upgraded Studio",
+  "published_at": "2025-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-video-overviews-studio-upgrades",
+  "description": "NotebookLM launches Video Overviews and upgrades to the Studio panel.",
+  "author": {
+    "@type": "Person",
+    "name": "Shan Wang"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e9a3cf87787626324b33309b59559155c26649ec5b124d2aba6f0885b7971ad9",
+  "word_count": 599,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-video-overviews-studio-upgrades",
+  "last_checked_at": "2026-11-16T11:18:51+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This makes it uniquely effective for explaining data, demonstrating processes and making abstract concepts more tangible."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:51+00:00",
+  "content_updated_at": "2026-11-16T11:18:51+00:00",
+  "path": "articles/google/2025/d035c1db76921b3c7896",
+  "classification_input_hash": "f7e0bcc16326c5b629e159600167b700bc229c882da62a14ee6e40c76dc5b7d8"
+}

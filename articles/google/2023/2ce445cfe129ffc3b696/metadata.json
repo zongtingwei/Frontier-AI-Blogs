@@ -1,0 +1,43 @@
+{
+  "id": "2ce445cfe129ffc3b696",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/protecting-peoples-privacy-on-health-topics",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-05-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:35+00:00",
+  "title": "Protecting people’s privacy on health topics",
+  "published_at": "2023-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-05-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/protecting-peoples-privacy-on-health-topics",
+  "description": "Editor&#x27;s note – May 12, 2023Last year, we launched an important update to Location History. We remain committed to improving the experience and making it as helpful as possible. We wanted to clarify additional details about how it works and share an update we’re making to further protect user privacy.Location History is off by default, but if you choose to turn it on and our systems identify that you’ve visited certain locations that can be particularly personal, we will delete those entries from Location History soon after you visit. To estimate where you are, we rely on several sources, like GPS and Wi-Fi, so accuracy can be impacted by a variety of factors, like whether you’re inside a building, in a dense area or underground.This deletion applies to certain medical facilities, including counseling centers, domestic violence shelters, abortion clinics, fertility centers, addiction treatment facilities, weight loss clinics, cosmetic surgery clinics, and others. If you visit a general purpose medical facility (like a hospital), the visit may persist.We continue to look for ways to improve the user experience and make it more intuitive. For instance, currently, you can manually add or confirm a visit to a particularly personal place, which may cause the entry to persist. To prevent the inadvertent creation of persistent entries, we’ll soon be rolling out an update where you will no longer be able to add such an entry, and you won’t be prompted to confirm such a visit.As always, we’re committed to providing clear, easy-to-use controls to help you manage your location data. As a reminder, you can delete all or part of your information at any time, or set up auto-delete controls.",
+  "author": {
+    "@type": "Person",
+    "name": "Jen Fitzpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7f7cab68ae3fb40fbba40b669b6447cb07e40d57cb8fe88ec9240772a7759287",
+  "word_count": 991,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/protecting-peoples-privacy-on-health-topics",
+  "last_checked_at": "2026-11-16T11:10:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:41+00:00",
+  "content_updated_at": "2026-11-16T11:10:41+00:00",
+  "path": "articles/google/2023/2ce445cfe129ffc3b696",
+  "classification_input_hash": "ed50dae85ae8cac5d400c414fea4eeaf87f815af2f788cd2e71490af711c6f24"
+}

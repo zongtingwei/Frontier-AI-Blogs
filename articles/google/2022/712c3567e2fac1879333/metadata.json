@@ -1,0 +1,43 @@
+{
+  "id": "712c3567e2fac1879333",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/leslie-coney-csrmp-grad",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-09-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:52+00:00",
+  "title": "One researcher’s take on Google’s mentorship program",
+  "published_at": "2022-09-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-09-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/leslie-coney-csrmp-grad",
+  "description": "Find out how Google’s CS Research Mentorship Program helped University of Washington PhD student Leslie Coney advance her research career.",
+  "author": {
+    "@type": "Person",
+    "name": "Cori Grainger"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ea7aea02d2af6c4e462ac9977baf09f1752b5c7df43aee93a61fd4b67f527109",
+  "word_count": 832,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/leslie-coney-csrmp-grad",
+  "last_checked_at": "2026-11-16T11:11:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:00+00:00",
+  "content_updated_at": "2026-11-16T11:11:00+00:00",
+  "path": "articles/google/2022/712c3567e2fac1879333",
+  "classification_input_hash": "eead7090a8641205cdb515ba691078647fa54fca8d1b0badd41f58937885a229"
+}

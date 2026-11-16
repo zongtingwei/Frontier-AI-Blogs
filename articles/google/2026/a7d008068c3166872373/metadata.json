@@ -1,0 +1,49 @@
+{
+  "id": "a7d008068c3166872373",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-april-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:08+00:00",
+  "title": "The latest AI news we announced in April 2026",
+  "published_at": "2026-05-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-april-2026",
+  "description": "Here are Google’s latest AI updates from April 2026",
+  "author": {
+    "@type": "Person",
+    "name": "Blog Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dd5ef9a150797662dd5ba1c863e7472f9cf4ea18de71a7ad179c8ef25eee66cd",
+  "word_count": 1005,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-april-2026",
+  "last_checked_at": "2026-11-16T11:05:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This platform allows organizations to build and govern autonomous agents for agentic workflows where AI can manage complex, multi-step business processes.",
+    "productivity": "This feature explains the “why” and the “how” through step-by-step guidance rather than just writing code for you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:16+00:00",
+  "content_updated_at": "2026-11-16T11:05:16+00:00",
+  "path": "articles/google/2026/a7d008068c3166872373",
+  "classification_input_hash": "896867ea4614d34ee8cdc7b3d69c212b96e0bce8768179ee6908e1d1896e6672"
+}

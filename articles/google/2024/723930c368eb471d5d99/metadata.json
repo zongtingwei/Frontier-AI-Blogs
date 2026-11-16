@@ -1,0 +1,83 @@
+{
+  "id": "723930c368eb471d5d99",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/mapping-the-misuse-of-generative-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:15+00:00",
+  "title": "Mapping the misuse of generative AI",
+  "published_at": "2024-08-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/mapping-the-misuse-of-generative-ai",
+  "description": "New research analyzes the misuse of multimodal generative AI today, in order to help build safer and more responsible technologies",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Nahema Marchal"
+    },
+    {
+      "@type": "Person",
+      "name": "Rachel Xu"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2405.13554",
+    "https://arxiv.org/abs/2406.11757v1",
+    "https://arxiv.org/abs/2406.13843",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2406.13843",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.13843",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.11757v1",
+      "label": "improving best practices for testing the safety of large language models (LLMs)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.13554",
+      "label": "conducted research with misinformation creators"
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.13843",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f140acc468e01466bf039e18d6f961ce8cb9366a044cb4dbd8d0c1d8a074c2f1",
+  "word_count": 1174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/mapping-the-misuse-of-generative-ai",
+  "last_checked_at": "2026-11-16T11:04:22+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "By analyzing media reports, we identified two main categories of generative AI misuse tactics: the exploitation of generative AI capabilities and the compromise of generative AI systems."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:22+00:00",
+  "content_updated_at": "2026-11-16T11:04:22+00:00",
+  "path": "articles/google/2024/723930c368eb471d5d99",
+  "classification_input_hash": "395f113a8620668e5f8537e2e9c77984a80e50472b0e5c6b2993b602a290e71d"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f50a37e8b4197f33afaf",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/08/googles-contacts-app-v21-now-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Google’s Contacts app (v2.1) now available for more Android devices",
+  "published_at": "2017-08-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-870203685515505502",
+  "aliases": [],
+  "feed_published_at": "2017-08-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/08/googles-contacts-app-v21-now-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-08-23",
+  "content_hash": "1fe3becb08ec33bd360a707a40efc1170807b836df336c95146f22d081824fe2",
+  "word_count": 174,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/08/googles-contacts-app-v21-now-available.html",
+  "last_checked_at": "2026-11-16T11:12:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A simple way to move contacts from a device’s storage into a Google Account, so the contacts are safely backed up and available on all devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:53+00:00",
+  "content_updated_at": "2026-11-16T11:12:53+00:00",
+  "path": "articles/google/2017/f50a37e8b4197f33afaf",
+  "classification_input_hash": "6dfb5b8ffcbc903bbf8338efe8c64089ca5c810ed4349cedf35ac0636e7d6098"
+}

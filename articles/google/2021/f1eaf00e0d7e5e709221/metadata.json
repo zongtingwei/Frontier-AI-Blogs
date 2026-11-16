@@ -1,0 +1,47 @@
+{
+  "id": "f1eaf00e0d7e5e709221",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/05/more-options-to-display-holidays-on-google-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "More options to control which holidays show on your Calendar",
+  "published_at": "2021-05-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5231066772713877929",
+  "aliases": [],
+  "feed_published_at": "2021-05-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/05/more-options-to-display-holidays-on-google-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-05-19",
+  "content_hash": "eeb5e2f60d3fe0c2343c74a47703ce78935aa5a533dcad5bc6c536da06dcd1af",
+  "word_count": 266,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/05/more-options-to-display-holidays-on-google-calendar.html",
+  "last_checked_at": "2026-11-16T11:11:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To provide more control over your calendar, we’re adding a new option to choose which holidays to display."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:26+00:00",
+  "content_updated_at": "2026-11-16T11:11:26+00:00",
+  "path": "articles/google/2021/f1eaf00e0d7e5e709221",
+  "classification_input_hash": "da484fbdb1ed76cbec8eb2959269b2915cf1979419412f68938e008ab3d9349b"
+}

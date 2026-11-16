@@ -1,0 +1,47 @@
+{
+  "id": "fde3fc2b4cb0fd6104fb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/tables",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-09-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:45+00:00",
+  "title": "Make tracking your work easier than ever with Tables",
+  "published_at": "2020-09-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-09-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/tables",
+  "description": "Google beta launches Tables in the U.S. to help teams easily track and automate work.",
+  "author": {
+    "@type": "Person",
+    "name": "Tim Gleason"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ab49c08282dd809085aa854fc49aece4c3ba9eb61bf70ab88046e32934ae234a",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/tables",
+  "last_checked_at": "2026-11-16T11:11:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Tables helps teams track work and automate tasks to save time and supercharge collaboration—without any coding required."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:52+00:00",
+  "content_updated_at": "2026-11-16T11:11:52+00:00",
+  "path": "articles/google/2020/fde3fc2b4cb0fd6104fb",
+  "classification_input_hash": "6481c3e4a345942759a55c684b134768c7cd0381c390f199057caa148fc44f7e"
+}

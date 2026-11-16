@@ -1,0 +1,47 @@
+{
+  "id": "813cde692ac114abe01a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/03/set-start-times-and-import-reminders-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Set start times and import reminders in Tasks",
+  "published_at": "2019-03-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5190358116542135067",
+  "aliases": [],
+  "feed_published_at": "2019-03-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/03/set-start-times-and-import-reminders-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-03-18",
+  "content_hash": "e2c34f1059cd86f70efcdf22c6739e4a33c5f43c75ca1573f81428e971bafdb6",
+  "word_count": 494,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/03/set-start-times-and-import-reminders-in.html",
+  "last_checked_at": "2026-11-16T11:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These features will help make sure all of your to-dos are in Tasks, and ensure that you can keep track of the deadlines associated with them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:20+00:00",
+  "content_updated_at": "2026-11-16T11:12:20+00:00",
+  "path": "articles/google/2019/813cde692ac114abe01a",
+  "classification_input_hash": "d7e5678a99a99f67949a1a75c8b14bbc3a4fdc679b6e85c2238aae0b549b9a60"
+}

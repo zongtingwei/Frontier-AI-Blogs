@@ -1,0 +1,47 @@
+{
+  "id": "6c250e24ac27cb1c438e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update_30.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Scheduled Release track features update 3/30/11",
+  "published_at": "2011-03-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5324289322594090288",
+  "aliases": [],
+  "feed_published_at": "2011-03-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update_30.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-03-30",
+  "content_hash": "fb9dee9c6bd5fec77b506a3823b29fecbbac433a683116e18ed6bf9af57ecebe",
+  "word_count": 191,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/03/scheduled-release-track-features-update_30.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Adding a filter onto a set of data can help you quickly narrow down the data set to find the data you need."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/6c250e24ac27cb1c438e",
+  "classification_input_hash": "43b12bb0a8e4ea4d9772125035bdfd732ecc07b67b666c5316fd48e646271f34"
+}

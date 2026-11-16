@@ -1,0 +1,49 @@
+{
+  "id": "28fa19889a6def44b52a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/5-ways-gemini-live-can-make-your-workday-easier",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:02+00:00",
+  "title": "5 ways Gemini Live can make your workday easier",
+  "published_at": "2024-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/5-ways-gemini-live-can-make-your-workday-easier",
+  "description": "Whether you need help perfecting a presentation or practising a tough talk with your boss, here’s how Gemini Live can step in to help.",
+  "author": {
+    "@type": "Person",
+    "name": "Laurian Clemence"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6773f25a206ebb36237451523e5742dba2a76d0d029eafffcb3ade9ffb73bcb3",
+  "word_count": 687,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/5-ways-gemini-live-can-make-your-workday-easier",
+  "last_checked_at": "2026-11-16T11:35:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "5 ways Gemini Live can make your workday easier",
+    "productivity": "5 ways Gemini Live can make your workday easier"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:12+00:00",
+  "content_updated_at": "2026-11-16T11:35:12+00:00",
+  "path": "articles/google/2024/28fa19889a6def44b52a",
+  "classification_input_hash": "e6ec15a06385e020736f841dd49e38297d42031664a9d12a1134054ea0ec6790"
+}

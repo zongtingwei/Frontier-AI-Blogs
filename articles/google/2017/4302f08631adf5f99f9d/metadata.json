@@ -1,0 +1,51 @@
+{
+  "id": "4302f08631adf5f99f9d",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Visual Interaction Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1706.01433",
+  "canonical_url": "https://arxiv.org/pdf/1706.01433",
+  "final_url": "https://arxiv.org/pdf/1706.01433",
+  "aliases": [
+    "https://arxiv.org/pdf/1706.01433"
+  ],
+  "published_at": "2017-06-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/4302f08631adf5f99f9d",
+  "content_hash": "39067746f7e63660bc358a7d33defe11322de698bc15b3da07ffee372b3d2bd6",
+  "file_hash": "3831739d12bb480d13c40e81d13ddc031279e32458768ca33d4258bae7a0b1fe",
+  "file_path": "files/3831739d12bb480d13c40e81d13ddc031279e32458768ca33d4258bae7a0b1fe.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3831739d12bb480d13c40e81d13ddc031279e32458768ca33d4258bae7a0b1fe",
+      "content_hash": "39067746f7e63660bc358a7d33defe11322de698bc15b3da07ffee372b3d2bd6",
+      "path": "files/3831739d12bb480d13c40e81d13ddc031279e32458768ca33d4258bae7a0b1fe.pdf",
+      "archived_at": "2026-11-16T15:26:14+00:00"
+    }
+  ],
+  "word_count": 6810,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:14+00:00",
+  "last_checked_at": "2026-11-16T15:26:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:14+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:14+00:00"
+}

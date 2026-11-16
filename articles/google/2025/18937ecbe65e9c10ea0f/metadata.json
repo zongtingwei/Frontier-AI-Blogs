@@ -1,0 +1,47 @@
+{
+  "id": "18937ecbe65e9c10ea0f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash-gemini-app",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:16+00:00",
+  "title": "Gemini 3 Flash comes to the Gemini app",
+  "published_at": "2025-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-17",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash-gemini-app",
+  "description": "Introducing Gemini 3 Flash, a major upgrade to your everyday AI. It delivers next-generation intelligence at lightning speeds.For too long, AI forced a choice: big model…",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "56c931c23ea349ebd8f02d07a13bf6c357812027c771c75c4eacdb172f50b2d0",
+  "word_count": 157,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-flash-gemini-app",
+  "last_checked_at": "2026-11-16T11:09:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "And it also delivers a leap in multimodal understanding, so you can ask it questions across images, audio, video and text."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:23+00:00",
+  "content_updated_at": "2026-11-16T11:09:23+00:00",
+  "path": "articles/google/2025/18937ecbe65e9c10ea0f",
+  "classification_input_hash": "40cabd064fe32c6745124d4176783cd02b5af7a2407287e7e8eeac77e57ba5fb"
+}

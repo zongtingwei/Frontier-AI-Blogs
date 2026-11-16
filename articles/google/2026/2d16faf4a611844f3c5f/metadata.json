@@ -1,0 +1,47 @@
+{
+  "id": "2d16faf4a611844f3c5f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/migration-update-on-restricted-access-items.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Migration update on restricted access items",
+  "published_at": "2026-04-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4543831102042534363",
+  "aliases": [],
+  "feed_published_at": "2026-04-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/migration-update-on-restricted-access-items.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-07",
+  "content_hash": "4c7b2e8c5521b98b4f2bd7ae6482b9d6ea6bdc09dd19d71287bad2e735402680",
+  "word_count": 257,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/migration-update-on-restricted-access-items.html",
+  "last_checked_at": "2026-11-16T11:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "After the migration to the limited access setting, any user can audit the files they own with limited access by using the Drive search operators owner:me is:limitedaccess."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:22+00:00",
+  "content_updated_at": "2026-11-16T11:05:22+00:00",
+  "path": "articles/google/2026/2d16faf4a611844f3c5f",
+  "classification_input_hash": "70d1c61cf72bc119127b48f792edeba8fa2e719df901b77bbdfa06ac492b5e80"
+}

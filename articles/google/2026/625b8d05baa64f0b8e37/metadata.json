@@ -1,0 +1,58 @@
+{
+  "id": "625b8d05baa64f0b8e37",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/summer-screen-time-family-fun",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:48+00:00",
+  "title": "3 ways to balance screen time and keep kids engaged this summer",
+  "published_at": "2026-06-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/summer-screen-time-family-fun",
+  "description": "Google and YouTube tools can help build healthy digital habits with fun, creative learning activities all summer long.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/blogs/google_summer_mode_challenge_en.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_summer_mode_challenge_en.pdf",
+      "label": "activity guide for parents"
+    },
+    {
+      "url": "https://services.google.com/fh/files/blogs/google_summer_mode_challenge_en.pdf",
+      "label": "#GoogleSummerMode activity guide"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "fb67a2b8ad41b3cb757b881b8dc0f23c50a21adaa78139797553e7d8e2cf6388",
+  "word_count": 710,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/summer-screen-time-family-fun",
+  "last_checked_at": "2026-11-16T11:04:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Use Guided Learning in Gemini to explore a summer wonder alongside your child — like how a roller coaster works."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:49+00:00",
+  "content_updated_at": "2026-11-16T11:04:49+00:00",
+  "path": "articles/google/2026/625b8d05baa64f0b8e37",
+  "classification_input_hash": "995131f3c31b24e5f77d13b1ffef380096081633c8c2db9faa00832c54fe8dab"
+}

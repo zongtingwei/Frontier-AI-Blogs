@@ -1,0 +1,67 @@
+{
+  "id": "049f37427bb739b412d5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/competitive-programming-with-alphacode",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:45+00:00",
+  "title": "Competitive programming with AlphaCode",
+  "published_at": "2022-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/competitive-programming-with-alphacode",
+  "description": "Solving novel problems and setting a new milestone in competitive programming.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaCode team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/code_contests",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/code_contests",
+      "label": "on GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8b7e1cda1284b29c0c2183ff7422907a55cef5e8995fb480907fe990ef40b7ce",
+  "word_count": 920,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/competitive-programming-with-alphacode",
+  "last_checked_at": "2026-11-16T11:03:52+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our paper details AlphaCode, which uses transformer-based language models to generate code at an unprecedented scale, and then smartly filters to a small set of promising programs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:52+00:00",
+  "content_updated_at": "2026-11-16T11:03:52+00:00",
+  "path": "articles/google/2022/049f37427bb739b412d5",
+  "classification_input_hash": "a005f56e5e2fbf5a7fc17baad58c51208dfe369bc23ba3de4fe46bf74a72f010"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "57f8822392154233be6c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/design/a-space-for-being-salone-del-mobile-milan",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:59+00:00",
+  "title": "Finding \"A Space for Being\" at Salone del Mobile in Milan",
+  "published_at": "2019-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/design/a-space-for-being-salone-del-mobile-milan",
+  "description": "Explore how design affects your biology at “A Space for Being” at Salone in Milan.",
+  "author": {
+    "@type": "Person",
+    "name": "Ivy Ross"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "643e831b537b2d4fd09be900c237c999ce476c4ba4a0f5893aa0da68c3722542",
+  "word_count": 604,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/design/a-space-for-being-salone-del-mobile-milan",
+  "last_checked_at": "2026-11-16T11:06:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "As attendees walk through the spaces, they’ll wear a specially-made wristband that measures biological responses such as heart activity, breathing rate, skin temperature, skin conductivity and motion."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:06+00:00",
+  "content_updated_at": "2026-11-16T11:06:06+00:00",
+  "path": "articles/google/2019/57f8822392154233be6c",
+  "classification_input_hash": "47846ec036d6dc44b2d9900aeeda98882a0c98dee1c7176ede155cf9027cc442"
+}

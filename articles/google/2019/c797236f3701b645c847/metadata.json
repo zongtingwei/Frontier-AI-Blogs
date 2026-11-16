@@ -1,0 +1,59 @@
+{
+  "id": "c797236f3701b645c847",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepminds-health-team-joins-google-health",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:28+00:00",
+  "title": "DeepMind’s health team joins Google Health",
+  "published_at": "2019-09-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/deepminds-health-team-joins-google-health",
+  "description": "Over the last three years, DeepMind has built a team to tackle some of healthcare’s most complex problems—developing AI research and mobile tools that are already having a positive impact on patients…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1809.04430",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1809.04430",
+      "label": "cancer radiotherapy treatment"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "cd4c3f9bd450c4d82b707d20ad7a6592c73c0ae422eded9c70566651b344bc0a",
+  "word_count": 471,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepminds-health-team-joins-google-health",
+  "last_checked_at": "2026-11-16T11:09:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "On the research side, we’ve seen major advances with Moorfields Eye Hospital NHS Foundation Trust in detecting eye disease from scans as accurately as experts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:30+00:00",
+  "content_updated_at": "2026-11-16T11:09:30+00:00",
+  "path": "articles/google/2019/c797236f3701b645c847",
+  "classification_input_hash": "c7084a8053d8c41f1a55c34495ff1643a29498b1bb1e1f44689394e4ec50dac3"
+}

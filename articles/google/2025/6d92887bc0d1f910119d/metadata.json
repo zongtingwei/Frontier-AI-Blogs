@@ -1,0 +1,47 @@
+{
+  "id": "6d92887bc0d1f910119d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-gemini-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:14+00:00",
+  "title": "Bring your app ideas to life with Gemini 3 in Stitch.",
+  "published_at": "2025-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-gemini-3",
+  "description": "Starting today, we’re bringing the power of Gemini 3 to Stitch, our experimental AI-powered design tool. Gemini 3 in Stitch will mean higher quality UI generation to hel…",
+  "author": {
+    "@type": "Person",
+    "name": "Rustin Banks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dff984b0287719327f62a48425fa2d0c0e05723ec5146da145eaf313855d0941",
+  "word_count": 122,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-gemini-3",
+  "last_checked_at": "2026-11-16T11:19:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini 3 in Stitch will mean higher quality UI generation to help you bring any idea to life."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:24+00:00",
+  "content_updated_at": "2026-11-16T11:19:24+00:00",
+  "path": "articles/google/2025/6d92887bc0d1f910119d",
+  "classification_input_hash": "885075d2605353766f1a70a87dbb2556564e462d3549541b6700b5c4ae3a7771"
+}

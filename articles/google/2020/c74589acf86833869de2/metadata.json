@@ -1,0 +1,47 @@
+{
+  "id": "c74589acf86833869de2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/08/improved-mobile-interface-for-new-groups.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Improved mobile interface for new Groups",
+  "published_at": "2020-08-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-121693799411565350",
+  "aliases": [],
+  "feed_published_at": "2020-08-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/08/improved-mobile-interface-for-new-groups.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-08-17",
+  "content_hash": "08e452fa4cbbb0040e4a2ccc249171a7e03f0966c89cfc235c39853ff4086fc4",
+  "word_count": 304,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/08/improved-mobile-interface-for-new-groups.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "makes it easier to complete common tasks, including:\n\n- Finding groups by browsing, searching, or going to favorite groups\n- Managing your membership settings for a group\n- Reading conversations within a group"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/c74589acf86833869de2",
+  "classification_input_hash": "a5ee83e27ccae0eced1780ff319684935241068dff39e746e012451339a611fd"
+}

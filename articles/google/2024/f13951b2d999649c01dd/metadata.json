@@ -1,0 +1,43 @@
+{
+  "id": "f13951b2d999649c01dd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/be-internet-awesome-roblox",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:32+00:00",
+  "title": "Be Internet Awesome World: A fun new game to learn about online safety",
+  "published_at": "2024-09-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/be-internet-awesome-roblox",
+  "description": "Be Internet Awesome World on Roblox will teach kids and teens online safety in an interactive and fun way.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "172f8451d98fee179875d002e1490ead59a127cc815690355993d335d3fbbb38",
+  "word_count": 598,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/be-internet-awesome-roblox",
+  "last_checked_at": "2026-11-16T11:05:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:39+00:00",
+  "content_updated_at": "2026-11-16T11:05:39+00:00",
+  "path": "articles/google/2024/f13951b2d999649c01dd",
+  "classification_input_hash": "417976000f1d58e97c5063ebe48a1c09ffcc4299b1399bc229a81807bc654b30"
+}

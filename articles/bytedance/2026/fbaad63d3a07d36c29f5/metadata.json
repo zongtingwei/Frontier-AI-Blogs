@@ -8,6 +8,8 @@
   "title": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
   "published_at": "2026-07-08",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/visual"
   ],
   "feed_published_at": "2026-07-08",
@@ -42,5 +44,10 @@
   "first_archived_at": "2026-11-16T07:24:41+00:00",
   "content_updated_at": "2026-11-16T07:24:41+00:00",
   "path": "articles/bytedance/2026/fbaad63d3a07d36c29f5",
-  "classification_input_hash": "ff1e4417e40a32fdbe39100690a205608c6655352c23ec3bb20f6e159c90d598"
+  "classification_input_hash": "ff1e4417e40a32fdbe39100690a205608c6655352c23ec3bb20f6e159c90d598",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/不止-生成-更懂-设计-seedream-5-0-pro-发布"
+  ],
+  "source_identity": "seed:1783417209913",
+  "source_language": "en"
 }

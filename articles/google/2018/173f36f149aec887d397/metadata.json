@@ -1,0 +1,51 @@
+{
+  "id": "173f36f149aec887d397",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Few-shot Autoregressive Density Estimation: Towards Learning to Learn Distributions",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1710.10304",
+  "canonical_url": "https://arxiv.org/pdf/1710.10304",
+  "final_url": "https://arxiv.org/pdf/1710.10304",
+  "aliases": [
+    "https://arxiv.org/pdf/1710.10304"
+  ],
+  "published_at": "2018-02-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/173f36f149aec887d397",
+  "content_hash": "a5212d49145f7803acf1a20ece04965ab4854c82362d27a3eb53932a27011678",
+  "file_hash": "53d7637fb5d41027c6ea0ce1d8566560255b9df0a960b59ed944c657ee4181e1",
+  "file_path": "files/53d7637fb5d41027c6ea0ce1d8566560255b9df0a960b59ed944c657ee4181e1.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "53d7637fb5d41027c6ea0ce1d8566560255b9df0a960b59ed944c657ee4181e1",
+      "content_hash": "a5212d49145f7803acf1a20ece04965ab4854c82362d27a3eb53932a27011678",
+      "path": "files/53d7637fb5d41027c6ea0ce1d8566560255b9df0a960b59ed944c657ee4181e1.pdf",
+      "archived_at": "2026-11-16T15:25:53+00:00"
+    }
+  ],
+  "word_count": 5660,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:53+00:00",
+  "last_checked_at": "2026-11-16T15:25:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
+  ],
+  "content_updated_at": "2026-11-16T15:25:53+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:53+00:00"
+}

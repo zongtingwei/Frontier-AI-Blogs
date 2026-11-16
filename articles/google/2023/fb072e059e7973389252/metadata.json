@@ -1,0 +1,47 @@
+{
+  "id": "fb072e059e7973389252",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/quickly-access-more-features-during-meetings-google-meet-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Quickly access more features during meetings, available for Google Meet on the web",
+  "published_at": "2023-06-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6458764356797562686",
+  "aliases": [],
+  "feed_published_at": "2023-06-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/quickly-access-more-features-during-meetings-google-meet-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-26",
+  "content_hash": "0a11cb32dbcc12fb749dd6110e2b17da9971de4fe0b0e7fcf78223165e94b167",
+  "word_count": 254,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/quickly-access-more-features-during-meetings-google-meet-web.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This can be helpful in situations where you want to focus your meeting view to just the presenter or hide participants with distracting video feeds."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/fb072e059e7973389252",
+  "classification_input_hash": "46456a6cddb193bade020305fefac3c2544b5b7feeede0038853bdb9d78ff721"
+}

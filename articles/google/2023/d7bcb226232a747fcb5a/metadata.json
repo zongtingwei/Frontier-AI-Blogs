@@ -1,0 +1,47 @@
+{
+  "id": "d7bcb226232a747fcb5a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/09/ultra-low-latency-viewing-google-meet-live-streams.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Introducing a new ultra-low latency viewer experience for in-domain live streaming in Google Meet",
+  "published_at": "2023-09-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4144912091689147884",
+  "aliases": [],
+  "feed_published_at": "2023-09-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/09/ultra-low-latency-viewing-google-meet-live-streams.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-09-05",
+  "content_hash": "129b3664af8e8673bd0701b6fa8a6a9521dc8f3e210653b723987752503a8a10",
+  "word_count": 473,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/09/ultra-low-latency-viewing-google-meet-live-streams.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Audience interaction through emoji reactions, polls and Q&A."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/d7bcb226232a747fcb5a",
+  "classification_input_hash": "6c4b0963ed9cf90d8d68cb8ce65ef2a9e875022e3b279e9ca167580e5f0c4f4b"
+}

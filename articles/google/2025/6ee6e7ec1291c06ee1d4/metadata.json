@@ -1,0 +1,49 @@
+{
+  "id": "6ee6e7ec1291c06ee1d4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:08+00:00",
+  "title": "The latest AI news we announced in January",
+  "published_at": "2025-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2025",
+  "description": "Here are Google’s latest AI updates from January.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "76260066f15080ed3b601e7aac90f83addd29f9daeb2c89c64090c7793dad811",
+  "word_count": 696,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-january-2025",
+  "last_checked_at": "2026-11-16T11:08:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "which goes beyond current vehicle voice control to allow people to have natural conversations and ask queries while driving",
+    "productivity": "help businesses and their employees with everything from sharing team notebooks and centralizing projects, to streamlining onboarding and making learning more engaging with Audio Overviews."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:15+00:00",
+  "content_updated_at": "2026-11-16T11:08:15+00:00",
+  "path": "articles/google/2025/6ee6e7ec1291c06ee1d4",
+  "classification_input_hash": "9981bff38948ac4a7acbc1c5092137779d2321f2c0ad10d85d889034a39e80d6"
+}

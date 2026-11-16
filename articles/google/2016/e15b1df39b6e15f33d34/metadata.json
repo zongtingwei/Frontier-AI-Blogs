@@ -1,0 +1,43 @@
+{
+  "id": "e15b1df39b6e15f33d34",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/celebrating-my-accounts-first-birthday",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:01+00:00",
+  "title": "Celebrating My Account's first birthday with improvements and new controls",
+  "published_at": "2016-06-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-08-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/celebrating-my-accounts-first-birthday",
+  "description": "We're introducing three new features in My Account to help you easily access your controls and protect your data.",
+  "author": {
+    "@type": "Person",
+    "name": "Guemmy Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e91b135a7f2a18a6854470208aecda38847bc779fe96e3dbe52720c3e771446e",
+  "word_count": 449,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/celebrating-my-accounts-first-birthday",
+  "last_checked_at": "2026-11-16T11:13:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:08+00:00",
+  "content_updated_at": "2026-11-16T11:13:08+00:00",
+  "path": "articles/google/2016/e15b1df39b6e15f33d34",
+  "classification_input_hash": "0cc46c73df2fd62a0be5985e7e708546be7037fdc343aebe6f0e65f232b658d6"
+}

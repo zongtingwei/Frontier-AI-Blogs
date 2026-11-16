@@ -1,0 +1,43 @@
+{
+  "id": "cd3a9f47cab2c88915fe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/recovery-contacts-verify-google-account",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "title": "Recovery Contacts: Sign in with a little help from your friends and family",
+  "published_at": "2025-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/recovery-contacts-verify-google-account",
+  "description": "An overview of Recovery Contacts, so friends and family can verify your identity if you lose access to your Google account.",
+  "author": {
+    "@type": "Person",
+    "name": "Claire Forszt"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f127978a12eee989b1c59abc7de2e74d935ddc2c83532878d7332fee21fc1de9",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/recovery-contacts-verify-google-account",
+  "last_checked_at": "2026-11-16T11:09:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:36+00:00",
+  "content_updated_at": "2026-11-16T11:09:36+00:00",
+  "path": "articles/google/2025/cd3a9f47cab2c88915fe",
+  "classification_input_hash": "71d3337a0835e629a8a3f17587bb1d4210572c96c6a0005be31f23b9e17b5d3e"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "6e2eff22635bc89b7130",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-mental-health",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:06+00:00",
+  "title": "我們協助照顧心理健康的最新進展",
+  "published_at": "2026-04-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-30",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-mental-health",
+  "description": "Google 積極運用 AI 守護心理健康，最新計畫包含：升級 Gemini 以提供「一鍵式」介面的支援連結，並投入 3,000 萬美元資助全球諮詢熱線與培訓。同時，Google 強化了 AI 的臨床安全性，確保在急性狀況下能辨識風險並引導至現實醫療資源，避免強化錯誤信念或有害衝動。針對青少年，則設有防止情感依賴與霸凌的防護網。",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Megan Jones Bell"
+  },
+  "resources": [
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/designing-gemini-apps-youth.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/designing-gemini-apps-youth.pdf",
+      "label": "未成年人"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "1fa20be8c8f5636803be2f48afab6cd1a19662094507513ba7b825ee2c4c980f",
+  "word_count": 775,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-mental-health",
+  "last_checked_at": "2026-11-16T11:18:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "我們已對 Gemini 進行訓練，使其不附和或強化錯誤信念",
+    "life-sciences": "我們持續訓練模型，使其能協助辨識對話中是否透露出使用者正處於急性心理健康狀況"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:17+00:00",
+  "content_updated_at": "2026-11-16T11:18:17+00:00",
+  "path": "articles/google/2026/6e2eff22635bc89b7130",
+  "classification_input_hash": "8240943ce00fcf4631f2c0e6482cc2c44cf598193fe8c09fc2056e3a84acf238"
+}

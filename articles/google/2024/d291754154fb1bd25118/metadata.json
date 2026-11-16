@@ -1,0 +1,49 @@
+{
+  "id": "d291754154fb1bd25118",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-retail",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:46+00:00",
+  "title": "5 ways our latest Gemini models are changing retail",
+  "published_at": "2024-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-retail",
+  "description": "Here are five ways Gemini models and generative AI are helping retailers modernize their businesses.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Steel"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "525a15d05f3d743ccbfb189d16e2a91b79c2ecea8d9ab1ddcb483e46e1622812",
+  "word_count": 927,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-retail",
+  "last_checked_at": "2026-11-16T11:19:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini, our most capable family of AI models yet, can generate text, images, audio, video and code and understand and summarize virtually any type of information",
+    "productivity": "Gemini can help developers code faster with greater confidence, significantly shortening the time it takes for new capabilities to be built and released to customers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:56+00:00",
+  "content_updated_at": "2026-11-16T11:19:56+00:00",
+  "path": "articles/google/2024/d291754154fb1bd25118",
+  "classification_input_hash": "89fb902ec558818b3eea3aa064210218a0c269a6f5f944f3ada2c0d8e82777c9"
+}

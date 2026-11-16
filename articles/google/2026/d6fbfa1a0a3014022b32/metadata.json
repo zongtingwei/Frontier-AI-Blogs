@@ -1,0 +1,46 @@
+{
+  "id": "d6fbfa1a0a3014022b32",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/enable-intelligent-dictation-macos",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:49+00:00",
+  "title": "Here’s how to use intelligent dictation in Gemini for macOS.",
+  "published_at": "2026-08-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/enable-intelligent-dictation-macos",
+  "description": "Enable Google’s new intelligent dictation feature in the Gemini app for macOS and speak naturally into any window on your desktop.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ccaca2a00a33bb5f4a7a2743f2a25d76d72eb226f1e6dbdd32e5dc1fffcf0489",
+  "word_count": 97,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/enable-intelligent-dictation-macos",
+  "last_checked_at": "2026-11-16T11:02:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It automatically removes the “ums” and “ahs,” catches mid-sentence corrections, and drops the formatted text instantly at your cursor.",
+    "productivity": "This intelligent dictation feature allows you to speak naturally into any window on your desktop, transcribing your spoken words into clean, polished text."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:56+00:00",
+  "content_updated_at": "2026-11-16T11:02:56+00:00",
+  "path": "articles/google/2026/d6fbfa1a0a3014022b32",
+  "classification_input_hash": "9cda9b2be5b18ff9bfdaab72af0b023cdf99dd89c4d1e9d26f252b3d44774e76"
+}

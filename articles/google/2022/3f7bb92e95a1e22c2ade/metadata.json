@@ -1,0 +1,47 @@
+{
+  "id": "3f7bb92e95a1e22c2ade",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/12/release-notes-12-30-2022.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - December 30, 2022",
+  "published_at": "2022-12-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1701362149752494441",
+  "aliases": [],
+  "feed_published_at": "2022-12-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/12/release-notes-12-30-2022.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-12-30",
+  "content_hash": "5ad001b6e9b90f3749a9901120dcf399609a5f950b1755dd065339956e35e9a6",
+  "word_count": 54,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/12/release-notes-12-30-2022.html",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Get enhanced spam protection through automatic labeling of suspected spam calls in Google Voice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2022/3f7bb92e95a1e22c2ade",
+  "classification_input_hash": "449651f4309e152ebd15864e9418cf9146bf223c376dcc963febe8cb41d8e7fc"
+}

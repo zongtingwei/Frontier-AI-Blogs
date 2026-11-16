@@ -1,0 +1,44 @@
+{
+  "id": "0d13249155d17bdca8e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:09+00:00",
+  "title": "Google Cloud Next ‘26",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next-2026",
+  "description": "Here’s a look at what Google announced at Google Cloud Next ‘26.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5411bc9c559e712f150bd3cdd5768afedd008128d9ec3b624394473284bd5a0c",
+  "word_count": 162,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/next-2026",
+  "last_checked_at": "2026-11-16T11:18:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Agentic technology is revolutionizing how we work"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:20+00:00",
+  "content_updated_at": "2026-11-16T11:18:20+00:00",
+  "path": "articles/google/undated/0d13249155d17bdca8e6",
+  "classification_input_hash": "9fdfb6fbcf68fc26710e9a166672ea6146588372e264d8afe21beff8ebde61b0"
+}

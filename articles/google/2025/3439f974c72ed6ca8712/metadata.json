@@ -1,0 +1,44 @@
+{
+  "id": "3439f974c72ed6ca8712",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/gemini-new-model-podcast",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:15+00:00",
+  "title": "Listen to our podcast episode all about Gemini 2.5.",
+  "published_at": "2025-03-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-04",
+  "canonical_url": "https://blog.google/feed/gemini-new-model-podcast",
+  "description": "This week, we released Gemini 2.5 Pro, our most intelligent model yet. On the latest episode of the Release Notes podcast, host Logan Kilpatrick goes on a deep dive with…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "eda27336734ce510095e4a81dd104c51522c6329a44f05cd5660d0992a39d01d",
+  "word_count": 145,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/feed/gemini-new-model-podcast",
+  "last_checked_at": "2026-11-16T11:35:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "They discuss the model’s strengths — and also how they test it for overall “vibes.”"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:26+00:00",
+  "content_updated_at": "2026-11-16T11:35:26+00:00",
+  "path": "articles/google/2025/3439f974c72ed6ca8712",
+  "classification_input_hash": "d34e0da9d1980b93813e90cd9655c19fc3e8eb6d33c41458667b06da70d61403"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "52bd1bd4c5e15ac32e3b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/more-secure-sign-in-chrome.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Coming May 7th, 2018: A more secure sign-in flow on Chrome",
+  "published_at": "2018-04-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7240430233754859400",
+  "aliases": [],
+  "feed_published_at": "2018-04-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/more-secure-sign-in-chrome.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-25",
+  "content_hash": "5bc70d45c0551616c5c3abe81cfd6b299cd45f9cd597c900f122ce9f792e4677",
+  "word_count": 443,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/more-secure-sign-in-chrome.html",
+  "last_checked_at": "2026-11-16T11:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "prevent would-be attackers from tricking a user (e.g. via a phishing campaign) into clicking a link"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:44+00:00",
+  "content_updated_at": "2026-11-16T11:12:44+00:00",
+  "path": "articles/google/2018/52bd1bd4c5e15ac32e3b",
+  "classification_input_hash": "a2cd5899b075276d5fc83bed90489a11de06ad83bb100b3965809d1ccaf0d627"
+}

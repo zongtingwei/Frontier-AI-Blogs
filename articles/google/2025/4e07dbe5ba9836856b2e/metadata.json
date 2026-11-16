@@ -1,0 +1,64 @@
+{
+  "id": "4e07dbe5ba9836856b2e",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/google-deepmind-supports-us-department-of-energy-on-genesis",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:22+00:00",
+  "title": "Google DeepMind supports U.S. Department of Energy on Genesis: a national mission to accelerate innovation and scientific discovery",
+  "published_at": "2025-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/google-deepmind-supports-us-department-of-energy-on-genesis",
+  "description": "Google DeepMind supports U.S. Department of Energy on Genesis: a national mission to accelerate innovation and scientific discovery.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Lue"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "43616606ebdd813d9171cba17569b5767b1f56a4a2c18ce1cdcc5a94572f0f29",
+  "word_count": 846,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/google-deepmind-supports-us-department-of-energy-on-genesis",
+  "last_checked_at": "2026-11-16T11:06:28+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "AlphaEvolve enhanced the efficiency of Google's data centers, chip design and AI training processes — including training the large language models underlying AlphaEvolve itself.",
+    "productivity": "This system is designed to help scientists synthesize vast amounts of information to generate novel hypotheses and research proposals, and accelerate the pace of scientific and biomedical discoveries.",
+    "life-sciences": "for liver fibrosis that were validated through laboratory experiments"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:28+00:00",
+  "content_updated_at": "2026-11-16T11:06:28+00:00",
+  "path": "articles/google/2025/4e07dbe5ba9836856b2e",
+  "classification_input_hash": "6dc3447b2cc89a067abfb9755440e1ba247d750208b51bdcb89dbeb0c2c08a58"
+}

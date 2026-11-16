@@ -1,0 +1,49 @@
+{
+  "id": "7f6482cf8cf9eb2243c4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace-may-2024-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:57+00:00",
+  "title": "3 new ways to stay productive with Gemini for Google Workspace",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace-may-2024-updates",
+  "description": "Get more done across Workspace with Gemini 1.5 Pro in the side panel and new features in the Gmail mobile app.",
+  "author": {
+    "@type": "Person",
+    "name": "Aparna Pappu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f3d8d230973eeba796eeeb2339bef8d7cb91911d2ffbd8e8e0eb3bf059666a7a",
+  "word_count": 1062,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-gemini-workspace-may-2024-updates",
+  "last_checked_at": "2026-11-16T11:35:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "With a longer context window and more advanced reasoning, Gemini can answer a wider variety of questions and provide more insightful responses.",
+    "productivity": "With this feature, Gemini can analyze email threads and provide a summarized view directly in the Gmail app."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:07+00:00",
+  "content_updated_at": "2026-11-16T11:35:07+00:00",
+  "path": "articles/google/2024/7f6482cf8cf9eb2243c4",
+  "classification_input_hash": "9ffc09015a8917727da4be6a204b9f9b6b6e48ec796d96c0db07a577ebd5f03b"
+}

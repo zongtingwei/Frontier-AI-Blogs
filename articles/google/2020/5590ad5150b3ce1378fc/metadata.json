@@ -1,0 +1,43 @@
+{
+  "id": "5590ad5150b3ce1378fc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/how-google-search-ads-work",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:40+00:00",
+  "title": "How Google Search ads work",
+  "published_at": "2020-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-12-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/how-google-search-ads-work",
+  "description": "If you’re searching for information on Google where businesses might have relevant services or products to provide, you will likely come across ads. These could be ads from the flower shop down the street, your favorite nonprofit or a large retailer. If there are no useful ads to show for your search, you won’t see any--which is actually the case for a large majority of searches. Our goal is to provide you with relevant information to help you find exactly what you’re looking for. And we only make money if ads are useful and relevant, as indicated by your click on the ad.",
+  "author": {
+    "@type": "Person",
+    "name": "Darshan Kantak"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6f9161f7cc28d956220c51ed654e7a5878cd935fc5133dd797f8f506d3ccac69",
+  "word_count": 993,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/how-google-search-ads-work",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/5590ad5150b3ce1378fc",
+  "classification_input_hash": "8f666c00a6d465a4a204c4c71d6ba9886ac992ccd747f33fbac38f73f74c2428"
+}

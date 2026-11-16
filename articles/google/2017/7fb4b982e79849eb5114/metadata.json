@@ -1,0 +1,47 @@
+{
+  "id": "7fb4b982e79849eb5114",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/innovative-enterprise-sap-and-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-05-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:10+00:00",
+  "title": "Delivering on our partnership with SAP",
+  "published_at": "2017-05-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-05-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/innovative-enterprise-sap-and-google-cloud",
+  "description": "Latest developments since announcing new partnership with SAP, including SAP NetWeaver applications now certified on GCP and SAP Analytics cloud connector for BigQuery.",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b21b12340c7fe38d14d7a790926cf40e57410de369329f69822b66ab82672d87",
+  "word_count": 652,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/innovative-enterprise-sap-and-google-cloud",
+  "last_checked_at": "2026-11-16T11:21:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re collaborating with SAP to create solutions that can help accelerate the digital transformation for enterprises"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:21+00:00",
+  "content_updated_at": "2026-11-16T11:21:21+00:00",
+  "path": "articles/google/2017/7fb4b982e79849eb5114",
+  "classification_input_hash": "436202fb93d02a179f9316f1edbf8c9d6ced920ca9d49f3ca3f6389ad4b8709e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bd4a5734d7689ccb57cb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/01/google-meet-interop-for-webex-zoom-on-logitech-android-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Logitech Android devices for Google Meet can now join Webex and Zoom calls",
+  "published_at": "2025-01-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7798733511724437954",
+  "aliases": [],
+  "feed_published_at": "2025-01-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/01/google-meet-interop-for-webex-zoom-on-logitech-android-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-30",
+  "content_hash": "dcc9122741f43561c874c079ed48d479598c74ea8fac705e58495c8db71ed90c",
+  "word_count": 347,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/01/google-meet-interop-for-webex-zoom-on-logitech-android-devices.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Join a scheduled call by adding a room to an event with Webex or Zoom meeting details."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/bd4a5734d7689ccb57cb",
+  "classification_input_hash": "595cde739d07e34088443eb07cf5bdc70e6d43ba6e671ff9e98e517f437654b1"
+}

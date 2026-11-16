@@ -1,0 +1,178 @@
+{
+  "id": "f36391995872d48e5331",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:49+00:00",
+  "title": "International evaluation of an AI system for breast cancer screening",
+  "published_at": "2020-01-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening",
+  "description": "Screening mammography aims to identify breast cancer before symptoms appear, enabling earlier therapy for more treatable disease. Despite the existence of screening programs worldwide, interpretation…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Scott Mayer McKinney"
+    },
+    {
+      "@type": "Person",
+      "name": "Marcin T. Sieniek"
+    },
+    {
+      "@type": "Person",
+      "name": "Varun Godbole"
+    },
+    {
+      "@type": "Person",
+      "name": "Jonathan Godwin"
+    },
+    {
+      "@type": "Person",
+      "name": "Natasha Antropova"
+    },
+    {
+      "@type": "Person",
+      "name": "Hutan Ashrafian"
+    },
+    {
+      "@type": "Person",
+      "name": "Trevor Back"
+    },
+    {
+      "@type": "Person",
+      "name": "Mary Chesus"
+    },
+    {
+      "@type": "Person",
+      "name": "Greg Corrado",
+      "alternateName": "Greg C Corrado"
+    },
+    {
+      "@type": "Person",
+      "name": "Ara Darzi"
+    },
+    {
+      "@type": "Person",
+      "name": "Mozziyar Etemadi"
+    },
+    {
+      "@type": "Person",
+      "name": "Florencia Garcia-Vicente"
+    },
+    {
+      "@type": "Person",
+      "name": "Fiona Gilbert",
+      "alternateName": "Fiona J Gilbert"
+    },
+    {
+      "@type": "Person",
+      "name": "Mark Halling-Brown"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Sunny Jansen"
+    },
+    {
+      "@type": "Person",
+      "name": "Alan Karthikesalingam"
+    },
+    {
+      "@type": "Person",
+      "name": "Christopher J Kelly"
+    },
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    },
+    {
+      "@type": "Person",
+      "name": "Joseph Ledsam"
+    },
+    {
+      "@type": "Person",
+      "name": "David Melnick"
+    },
+    {
+      "@type": "Person",
+      "name": "Hormuz Mostofi"
+    },
+    {
+      "@type": "Person",
+      "name": "Bernardino Romera-Paredes"
+    },
+    {
+      "@type": "Person",
+      "name": "Lily Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Joshua Jay Reicher"
+    },
+    {
+      "@type": "Person",
+      "name": "Richard Sidebottom"
+    },
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniel Tse"
+    },
+    {
+      "@type": "Person",
+      "name": "Kenneth C. Young"
+    },
+    {
+      "@type": "Person",
+      "name": "Jeffrey De Fauw"
+    },
+    {
+      "@type": "Person",
+      "name": "Shravya Shetty"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d73ac3377dc0c1b0b4d9bc3b4fff8a79e3c72dfa742266c0a9a57d5fc15c5fda",
+  "word_count": 783,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening",
+  "last_checked_at": "2026-11-16T11:03:56+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "we developed an AI system capable of surpassing clinical specialists from the UK and US in predicting breast cancer from mammograms, as confirmed by biopsy."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:56+00:00",
+  "content_updated_at": "2026-11-16T11:03:56+00:00",
+  "path": "articles/google/2020/f36391995872d48e5331",
+  "classification_input_hash": "54ab4085790a0f8205c7deeee43700226e4e413ece9397b3a71af1f7e8aa7edb"
+}

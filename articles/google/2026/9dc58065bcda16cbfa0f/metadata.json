@@ -1,0 +1,49 @@
+{
+  "id": "9dc58065bcda16cbfa0f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-google-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:00+00:00",
+  "title": "How we used Gemini to build Google I/O 2026",
+  "published_at": "2026-06-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-google-ai",
+  "description": "Learn how Googlers used AI to produce Google I/O 2026.",
+  "author": {
+    "@type": "Person",
+    "name": "Marvin Chow"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "897bc10472ed883f0f333f1bd4ea75b82004c6fcc16c23bc760d879dc392213f",
+  "word_count": 2085,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/io-2026-google-ai",
+  "last_checked_at": "2026-11-16T11:05:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To do this, we used Nano Banana to generate sprite sheets from user prompts and reference images via the Gemini API.",
+    "productivity": "We also vibe-coded a mass stem generator in Google Antigravity to automate the production of music stems, like bass, chords, melody and drums."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:07+00:00",
+  "content_updated_at": "2026-11-16T11:05:07+00:00",
+  "path": "articles/google/2026/9dc58065bcda16cbfa0f",
+  "classification_input_hash": "832055663b5e7728064f798433dbd0e5d63d7740cf34858db86790c73376e6f4"
+}

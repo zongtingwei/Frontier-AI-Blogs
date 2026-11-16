@@ -1,0 +1,116 @@
+{
+  "id": "cd0ac9aea8bec014cf3f",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-turbo",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-turbo",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-turbo"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Extending the Context Length to 1M Tokens!",
+  "published_at": "2024-11-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-11-15",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-turbo",
+  "description": "API Documentation (Chinese) HuggingFace Demo ModelScope Demo\nIntroduction After the release of Qwen2.5, we heard the community’s demand for processing longer contexts. In recent months, we have made many optimizations for the model capabilities and inference performance of extremely long context. Today, we are proud to introduce the new Qwen2.5-Turbo version, which features:\nLonger Context Support: We have extended the model’s context length from 128k to 1M, which is approximately 1 million English words or 1.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2402.04617",
+    "https://arxiv.org/abs/2402.05136",
+    "https://arxiv.org/abs/2402.17463",
+    "https://arxiv.org/abs/2404.06654",
+    "https://arxiv.org/abs/2404.14469",
+    "https://arxiv.org/abs/2407.02490",
+    "https://arxiv.org/abs/2407.11963",
+    "https://github.com/QwenLM/Qwen-Agent",
+    "https://github.com/THUDM/LongAlign",
+    "https://github.com/hsiehjackson/RULER",
+    "https://github.com/infinigence/LVEval",
+    "https://huggingface.co/spaces/Qwen/Qwen2.5-Turbo-1M-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-Turbo-1M-Demo",
+      "label": "HuggingFace Demo"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-Turbo-1M-Demo",
+      "label": "HuggingFace Demo"
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen-Agent",
+      "label": "Qwen-Agent"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.17463",
+      "label": "1"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.02490",
+      "label": "2"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.05136",
+      "label": "3"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.04617",
+      "label": "4"
+    },
+    {
+      "url": "https://arxiv.org/abs/2407.11963",
+      "label": "5"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.06654",
+      "label": "6"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.14469",
+      "label": "7"
+    },
+    {
+      "url": "https://github.com/hsiehjackson/RULER",
+      "label": "RULER"
+    },
+    {
+      "url": "https://github.com/infinigence/LVEval",
+      "label": "LV-Eval"
+    },
+    {
+      "url": "https://github.com/THUDM/LongAlign",
+      "label": "LongbenchChat"
+    }
+  ],
+  "language": "en",
+  "content_hash": "1bb7584a57b71d099ac9df0d959b6d176a444613f758642b6fcad7e5660b3392",
+  "word_count": 1358,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-turbo",
+  "last_checked_at": "2026-11-16T11:13:43+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-ecf7\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Using sparse attention mechanisms, we successfully reduced the time to first token for processing a context of 1M tokens from 4.9 minutes to 68 seconds"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:43+00:00",
+  "content_updated_at": "2026-11-16T11:13:43+00:00",
+  "path": "articles/qwen/2024/cd0ac9aea8bec014cf3f",
+  "classification_input_hash": "bd16534b99026e739fef19510526cf5e7b7d002694aaf9fd2f1607afdb62214c"
+}

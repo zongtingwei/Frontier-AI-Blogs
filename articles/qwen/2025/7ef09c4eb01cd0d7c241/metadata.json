@@ -1,0 +1,67 @@
+{
+  "id": "7ef09c4eb01cd0d7c241",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen3-embedding",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen3-embedding",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen3-embedding"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:41+00:00",
+  "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+  "published_at": "2025-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-06-05",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen3-embedding",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DISCORD\nWe release Qwen3 Embedding series, a new proprietary model of the Qwen model family. These models are specifically designed for text embedding, retrieval, and reranking tasks, built on the Qwen3 foundation model. Leveraging Qwen3’s robust multilingual text understanding capabilities, the series achieves state-of-the-art performance across multiple benchmarks for text embedding and reranking tasks. We have open-sourced this series of text embedding and reranking models under the Apache 2.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen3-Embedding",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen3-Embedding",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+      "label": "Qwen3-Embedding-0.6B"
+    }
+  ],
+  "language": "en",
+  "content_hash": "ea5138dcf6dd5fab558d18e463d990d5b7a9380e364af39b6273170474f3a49b",
+  "word_count": 943,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen3-embedding",
+  "last_checked_at": "2026-11-16T11:13:48+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-6d76\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the first stage involves contrastive pre-training with a large volume of weakly supervised data; the second stage focuses on supervised training"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:48+00:00",
+  "content_updated_at": "2026-11-16T11:13:48+00:00",
+  "path": "articles/qwen/2025/7ef09c4eb01cd0d7c241",
+  "classification_input_hash": "ea460dd358b075b02dbffc7e339d7e421bde029365674e37a5bcaad9eda0ac9d"
+}

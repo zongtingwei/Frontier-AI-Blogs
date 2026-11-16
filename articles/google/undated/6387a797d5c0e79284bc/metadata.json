@@ -1,0 +1,51 @@
+{
+  "id": "6387a797d5c0e79284bc",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Discovering Agents",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2208.08345",
+  "canonical_url": "https://arxiv.org/pdf/2208.08345",
+  "final_url": "https://arxiv.org/pdf/2208.08345",
+  "aliases": [
+    "https://arxiv.org/pdf/2208.08345"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/6387a797d5c0e79284bc",
+  "content_hash": "b2cea20a065f8e9ae4eab61fe44bbc7ec0c316d60b3bf85337c9366ed3508270",
+  "file_hash": "d66630da296713734763916db30b9faabed6fda5f7ebf8c9bc9243d111899264",
+  "file_path": "files/d66630da296713734763916db30b9faabed6fda5f7ebf8c9bc9243d111899264.pdf",
+  "pages": 34,
+  "extraction_quality": {
+    "pages": 34,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d66630da296713734763916db30b9faabed6fda5f7ebf8c9bc9243d111899264",
+      "content_hash": "b2cea20a065f8e9ae4eab61fe44bbc7ec0c316d60b3bf85337c9366ed3508270",
+      "path": "files/d66630da296713734763916db30b9faabed6fda5f7ebf8c9bc9243d111899264.pdf",
+      "archived_at": "2026-11-16T15:29:45+00:00"
+    }
+  ],
+  "word_count": 18269,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:45+00:00",
+  "last_checked_at": "2026-11-16T15:29:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/discovering-when-an-agent-is-present-in-a-system"
+  ],
+  "content_updated_at": "2026-11-16T15:29:45+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:45+00:00"
+}

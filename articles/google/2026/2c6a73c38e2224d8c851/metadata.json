@@ -1,0 +1,47 @@
+{
+  "id": "2c6a73c38e2224d8c851",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/now-in-beta-download-client-side-encrypted-Google-Slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Now in beta: Download client-side encrypted Google Slides",
+  "published_at": "2026-04-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5019918597942788151",
+  "aliases": [],
+  "feed_published_at": "2026-04-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/now-in-beta-download-client-side-encrypted-Google-Slides.html",
+  "language": "en",
+  "page_published_at": "2026-04-15",
+  "content_hash": "b82a68c5f7ead4fca689ad5e96f1eeefa9314be9a5428ccdd2f8f820b6b7cfc2",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/now-in-beta-download-client-side-encrypted-Google-Slides.html",
+  "last_checked_at": "2026-11-16T11:05:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Beta users can \"Download and decrypt\" CSE Slides files and export their Slides as PowerPoint files, facilitating seamless interoperability between platforms."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:14+00:00",
+  "content_updated_at": "2026-11-16T11:05:14+00:00",
+  "path": "articles/google/2026/2c6a73c38e2224d8c851",
+  "classification_input_hash": "65c376b66026dc5b384075e19c1abf30fc33849355cfc1cd97836a44b5f3b8f7"
+}

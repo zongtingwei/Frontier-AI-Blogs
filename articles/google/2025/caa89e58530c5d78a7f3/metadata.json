@@ -1,0 +1,61 @@
+{
+  "id": "caa89e58530c5d78a7f3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/deep-research-agent-gemini-api",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:17+00:00",
+  "title": "Build with Gemini Deep Research",
+  "published_at": "2025-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/deep-research-agent-gemini-api",
+  "description": "We have reimagined Gemini Deep Research to be more powerful than ever, now accessible to developers via the new Interactions API.",
+  "author": {
+    "@type": "Person",
+    "name": "Lukas Haas"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2501.14249",
+    "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2501.14249",
+      "label": "Humanity’s Last Exam"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf",
+      "label": "Technical Report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "67cff626c1fa32382be34109730a85aaba33f65bca5e6f902f9761ab2d8afb07",
+  "word_count": 822,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/deep-research-agent-gemini-api",
+  "last_checked_at": "2026-11-16T11:09:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "By scaling multi-step reinforcement learning for search, the agent autonomously navigates complex information landscapes with high accuracy.",
+    "productivity": "Financial firms are using Gemini Deep Research to automate the labor-intensive initial stages of due diligence."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:24+00:00",
+  "content_updated_at": "2026-11-16T11:09:24+00:00",
+  "path": "articles/google/2025/caa89e58530c5d78a7f3",
+  "classification_input_hash": "c00531f2ec1cf9be4ce2e0fca85a23ef77330e560baf28b9d5ca8c825b9d909e"
+}

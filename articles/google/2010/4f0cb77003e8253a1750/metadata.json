@@ -1,0 +1,47 @@
+{
+  "id": "4f0cb77003e8253a1750",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/enhancements-to-new-google-drawings.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Enhancements to new Google Drawings editor",
+  "published_at": "2010-05-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3403798402674999093",
+  "aliases": [],
+  "feed_published_at": "2010-05-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/enhancements-to-new-google-drawings.html",
+  "language": "en",
+  "page_published_at": "2010-05-17",
+  "content_hash": "68be0586eea9c1b6d413184f6217256b6d81f30fc54873f23d46d5d692f964e2",
+  "word_count": 208,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/enhancements-to-new-google-drawings.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Add word art directly from the insert menu."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/4f0cb77003e8253a1750",
+  "classification_input_hash": "d381c6034d0c10cb87fc89a4a17da5a201a33e56542649dbf05d3acd3b8afa37"
+}

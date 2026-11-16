@@ -1,0 +1,43 @@
+{
+  "id": "8a7bf4d7b671115fac0b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-okta-expand-partnership-accelerate-digital-transformation-large-enterprises",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-11-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:28+00:00",
+  "title": "Google and Okta expand partnership to accelerate digital transformation for large enterprises",
+  "published_at": "2016-08-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-11-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-okta-expand-partnership-accelerate-digital-transformation-large-enterprises",
+  "description": "Google and Okta's expanded alliance will help large enterprises transition from legacy on-premise directory infrastructure to the cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Arvind Balakumar"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f6aff024c39b88378e74dab268d9b02132640bd5214460c93cca9d342718fee6",
+  "word_count": 295,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-and-okta-expand-partnership-accelerate-digital-transformation-large-enterprises",
+  "last_checked_at": "2026-11-16T11:21:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:40+00:00",
+  "content_updated_at": "2026-11-16T11:21:40+00:00",
+  "path": "articles/google/2016/8a7bf4d7b671115fac0b",
+  "classification_input_hash": "537f1ca6b7c1568f4ee6ed0b78b5b42446f9922dfbaab2b099f9ab56c8729a46"
+}

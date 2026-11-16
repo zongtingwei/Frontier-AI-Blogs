@@ -1,0 +1,50 @@
+{
+  "id": "6f5a1d5888e2d0052933",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "html",
+  "title": "PaliGemma 2 Model Card",
+  "description": null,
+  "url": "https://ai.google.dev/gemma/docs/paligemma/model-card-2",
+  "canonical_url": "https://ai.google.dev/gemma/docs/paligemma/model-card-2",
+  "final_url": "https://ai.google.dev/gemma/docs/paligemma/model-card-2",
+  "aliases": [
+    "https://ai.google.dev/gemma/docs/paligemma/model-card-2"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 25 February 2025",
+  "date_source": null,
+  "path": "articles/google/undated/6f5a1d5888e2d0052933",
+  "content_hash": "bb43ae339d05aed9a72803e898da2af5d053bcdffa311019dab9737332fb71de",
+  "file_hash": "61e5f86945938f719d1e66e7c24f978376dbfc14d6e213c565e8774a26a06396",
+  "file_path": "files/61e5f86945938f719d1e66e7c24f978376dbfc14d6e213c565e8774a26a06396.html",
+  "pages": null,
+  "extraction_quality": {
+    "pages": null
+  },
+  "revisions": [
+    {
+      "file_hash": "61e5f86945938f719d1e66e7c24f978376dbfc14d6e213c565e8774a26a06396",
+      "content_hash": "bb43ae339d05aed9a72803e898da2af5d053bcdffa311019dab9737332fb71de",
+      "path": "files/61e5f86945938f719d1e66e7c24f978376dbfc14d6e213c565e8774a26a06396.html",
+      "archived_at": "2026-11-16T15:20:50+00:00"
+    }
+  ],
+  "word_count": 2872,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:50+00:00",
+  "last_checked_at": "2026-11-16T15:20:50+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:50+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:50+00:00"
+}

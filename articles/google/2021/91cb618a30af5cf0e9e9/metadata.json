@@ -1,0 +1,47 @@
+{
+  "id": "91cb618a30af5cf0e9e9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/automatic-one-on-one-chat-based-suggestions.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Google Chat will automatically suggest 1:1 chat based on your Google Calendar",
+  "published_at": "2021-03-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-828858768285885324",
+  "aliases": [],
+  "feed_published_at": "2021-03-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/automatic-one-on-one-chat-based-suggestions.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-15",
+  "content_hash": "eba7c6a455b72cf58bf39a2bc80f8ee3e90fc5edabc7d6b7d3856e212f30b7a9",
+  "word_count": 218,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/automatic-one-on-one-chat-based-suggestions.html",
+  "last_checked_at": "2026-11-16T11:11:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We hope this feature makes it easier to share information and files before a meeting begins, let meeting attendees know you’re running late, or share quick follow-ups once a meeting has concluded."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:30+00:00",
+  "content_updated_at": "2026-11-16T11:11:30+00:00",
+  "path": "articles/google/2021/91cb618a30af5cf0e9e9",
+  "classification_input_hash": "61de3f6fa70c7f91901b04593d0154b3867d3c08564dac903614344e5280517d"
+}

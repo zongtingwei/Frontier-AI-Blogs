@@ -1,0 +1,47 @@
+{
+  "id": "f185cc2e94517455d88c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/02/safeguarded-guest-admit-flow-in-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Safeguarded guest admit flow in Google Meet",
+  "published_at": "2026-03-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3501563791070195383",
+  "aliases": [],
+  "feed_published_at": "2026-03-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:28+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/02/safeguarded-guest-admit-flow-in-google-meet.html",
+  "language": "en",
+  "page_published_at": "2026-03-24",
+  "content_hash": "a92bd1e2745af528ecc1c5330b60cbae5e06841b77ab5ab0d372903ce51b9bde",
+  "word_count": 274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/02/safeguarded-guest-admit-flow-in-google-meet.html",
+  "last_checked_at": "2026-11-16T11:05:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Meeting hosts will now get those requests presented in two separate queues."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:28+00:00",
+  "content_updated_at": "2026-11-16T11:05:28+00:00",
+  "path": "articles/google/2026/f185cc2e94517455d88c",
+  "classification_input_hash": "753efbe6356889a20838de2c9e3d53b4561f6e282c1848156e08bf7328988e3f"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "b681bbca35b3121597c1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:10+00:00",
+  "title": "We're launching two specialized TPUs for the agentic era.",
+  "published_at": "2026-04-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next",
+  "description": "The eighth generation of Google’s TPU includes two specialized chips that will power the future of AI.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5a708f6ee00b22b649d2587c4f44cba70222ea25d340d60e5c67da76321db633",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/tpus-8t-8i-cloud-next",
+  "last_checked_at": "2026-11-16T11:18:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "TPU 8t is optimized for training and can run even the most complex models on a single, massive pool of memory."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:20+00:00",
+  "content_updated_at": "2026-11-16T11:18:20+00:00",
+  "path": "articles/google/2026/b681bbca35b3121597c1",
+  "classification_input_hash": "af7ba1b1cf8af6cc77f284ca2d0785580dfac7a1b4428f4929267d7845de1d26"
+}

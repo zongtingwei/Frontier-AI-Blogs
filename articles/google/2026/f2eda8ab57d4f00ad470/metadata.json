@@ -1,0 +1,56 @@
+{
+  "id": "f2eda8ab57d4f00ad470",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:38+00:00",
+  "title": "Uncovering repurposed medicines to fight liver fibrosis",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis",
+  "description": "Stanford geneticist Gary Peltz uses Co-Scientist to identify drug-repurposing candidates that could lead to new treatments for chronic liver disease and fibrosis",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "518795abeae0b1f83b836db970cc03d9d1ed20dc7358d062a2e25aafeb0aa10d",
+  "word_count": 271,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis",
+  "last_checked_at": "2026-11-16T11:04:45+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Peltz asked Co-Scientist to propose three candidates and explain its reasoning.",
+    "life-sciences": "Co-Scientist’s standout pick was the cancer drug vorinostat. In Peltz’s experiments, it blocked 91% of a damage response that can drive liver scarring."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:45+00:00",
+  "content_updated_at": "2026-11-16T11:04:45+00:00",
+  "path": "articles/google/2026/f2eda8ab57d4f00ad470",
+  "classification_input_hash": "e1bb4c2c7ef99e26a1e4d157cc1bd1323812b56511b77ad6af599129d69ceba9"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a79e5dfec6b10e79a1da",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/01/new-google-sites-data-api-features.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "New Google Sites Data API Features",
+  "published_at": "2010-01-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2620406278650016014",
+  "aliases": [],
+  "feed_published_at": "2010-01-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/01/new-google-sites-data-api-features.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-01-26",
+  "content_hash": "13716c9ec024501f32f3ac8361b1c610d4e0364e3f34387ad479094c50ae34da",
+  "word_count": 102,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/01/new-google-sites-data-api-features.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Create and share Google Sites using the Data API."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/a79e5dfec6b10e79a1da",
+  "classification_input_hash": "28fb17d1f558d1c8d49f7ab27d54066d2b1404caa5735ab239a296903bc78d36"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "bfc8a68bf600c4319315",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/an-austrian-star-of-european-computing",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-03-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:17+00:00",
+  "title": "An Austrian star of European computing",
+  "published_at": "2013-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-03-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/an-austrian-star-of-european-computing",
+  "description": "The next film in our computing heritage series pays homage to the work of a student team, nearly 60 years ago in Austria.",
+  "author": {
+    "@type": "Person",
+    "name": "Wolfgang Fasching-Kapfenberger"
+  },
+  "resources": [
+    "http://invention.smithsonian.org/downloads/fa_cohc_tr_zema721212.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://invention.smithsonian.org/downloads/fa_cohc_tr_zema721212.pdf",
+      "label": "As he joked"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4f729474c9e2c2406cd83156163f3e0dd1326a05f97d6b90f343e97f4b58f939",
+  "word_count": 375,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/an-austrian-star-of-european-computing",
+  "last_checked_at": "2026-11-16T11:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:27+00:00",
+  "content_updated_at": "2026-11-16T11:13:27+00:00",
+  "path": "articles/google/2013/bfc8a68bf600c4319315",
+  "classification_input_hash": "ef06e09f3fc69258ae75652205c49c1bc975da55d3ed7d2f5f364b1b8c29fe77"
+}

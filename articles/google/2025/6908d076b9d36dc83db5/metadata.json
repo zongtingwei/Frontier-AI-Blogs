@@ -1,0 +1,47 @@
+{
+  "id": "6908d076b9d36dc83db5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/new-latex-features-in-gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "New LaTeX features in the Gemini app",
+  "published_at": "2025-10-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3493573035003052937",
+  "aliases": [],
+  "feed_published_at": "2025-10-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:27+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/new-latex-features-in-gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-27",
+  "content_hash": "29558713acacba742ce7e004d6820f7b94b4f85ea53043ae6b878fe521c039f5",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/new-latex-features-in-gemini-app.html",
+  "last_checked_at": "2026-11-16T11:09:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now add LaTeX to any document in Canvas by clicking the 𝒇𝚡 button in canvas and edit any LaTeX by clicking on the formula directly in canvas"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:27+00:00",
+  "content_updated_at": "2026-11-16T11:09:27+00:00",
+  "path": "articles/google/2025/6908d076b9d36dc83db5",
+  "classification_input_hash": "986a7851e4bd8a053d94934d66f50f7572c2cdf359b4c9ffcab76e050c997a79"
+}

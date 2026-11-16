@@ -1,0 +1,47 @@
+{
+  "id": "e01074020782097988f1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/30-new-ai-for-social-good-projects",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:58+00:00",
+  "title": "How we’re supporting 30 new AI for Social Good projects",
+  "published_at": "2021-06-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/30-new-ai-for-social-good-projects",
+  "description": "New Google AI for Social Good grants will help researchers and nonprofits improve lives and confront problems around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Milind Tambe"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a62d66f374fd420278c24bbf9f896249ba884ae2eb0ad8ca39948a443a8cd38a",
+  "word_count": 538,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/30-new-ai-for-social-good-projects",
+  "last_checked_at": "2026-11-16T11:07:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The team is building a predictive model to prevent expectant mothers dropping out of supportive telehealth outreach programs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:05+00:00",
+  "content_updated_at": "2026-11-16T11:07:05+00:00",
+  "path": "articles/google/2021/e01074020782097988f1",
+  "classification_input_hash": "fbb6c69b6bf93efa520dc3b924515d0976449f60cd2f048b9eba92ab4b2e3434"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "a772b9a2dc1f56b76cc3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/all-io18-announcements",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-05-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "title": "100 things we announced at I/O ‘18",
+  "published_at": "2018-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-05-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/all-io18-announcements",
+  "description": "Here are 100 things we announced during a bustling three days at Google I/O—in no particular order.",
+  "author": {
+    "@type": "Person",
+    "name": "Alicia Cormie"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c8dbc0f15b3d42642e23e5e967c45f50996b570ba0307648a36448cb961b80ee",
+  "word_count": 3272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/all-io18-announcements",
+  "last_checked_at": "2026-11-16T11:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In the coming months, we're expanding Firebase Test Lab to include iOS to help get your app into a high-quality state—across both Android and iOS—before you even release it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:50+00:00",
+  "content_updated_at": "2026-11-16T11:12:50+00:00",
+  "path": "articles/google/2018/a772b9a2dc1f56b76cc3",
+  "classification_input_hash": "e917e2c993901fd3452624d9f10d2f8512b0b1bd1bdab588d21193225b01d395"
+}

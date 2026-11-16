@@ -1,0 +1,49 @@
+{
+  "id": "9cc4458a3c9062729755",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/flow-available-additional-google-service-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Flow now available as an additional Google service for Workspace customers",
+  "published_at": "2026-01-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2206153488308696323",
+  "aliases": [],
+  "feed_published_at": "2026-01-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/flow-available-additional-google-service-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-16",
+  "content_hash": "ed0c5c1ac1fa7c543082a98232da66c709ce962440f0d3e3f1754a48a58ef18a",
+  "word_count": 370,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/flow-available-additional-google-service-workspace.html",
+  "last_checked_at": "2026-11-16T11:06:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Turn natural language prompts into beautiful images and cinematic scenes that tell a cohesive story.",
+    "productivity": "Educators and students can transform complex subjects—like historical events, scientific processes, or literature summaries—into engaging videos using simple text prompts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:36+00:00",
+  "content_updated_at": "2026-11-16T11:06:36+00:00",
+  "path": "articles/google/2026/9cc4458a3c9062729755",
+  "classification_input_hash": "e708798ac77bce81e8bb3870193c5a6a96276c250a7a3bfe886fa9c4846e338a"
+}

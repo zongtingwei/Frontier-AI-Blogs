@@ -1,0 +1,50 @@
+{
+  "id": "47d5464b6b7580cedd47",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/the-podcast-episode-1-ai-and-neuroscience-the-virtuous-circle",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:25+00:00",
+  "title": "The Podcast: Episode 1: AI and neuroscience - The virtuous circle",
+  "published_at": "2019-08-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/the-podcast-episode-1-ai-and-neuroscience-the-virtuous-circle",
+  "description": "What can the human brain teach us about AI? And what can AI teach us about our own intelligence? These questions underpin a lot of AI research.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f4d14935a3dd99aac511457c5945c54630beb74c546ecbd98637d393b4f84353",
+  "word_count": 201,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/the-podcast-episode-1-ai-and-neuroscience-the-virtuous-circle",
+  "last_checked_at": "2026-11-16T11:04:32+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:32+00:00",
+  "content_updated_at": "2026-11-16T11:04:32+00:00",
+  "path": "articles/google/2019/47d5464b6b7580cedd47",
+  "classification_input_hash": "eb379dc1495465c8fe34af3b96a1903a918b4fe30591e4fae924735264b42ca0"
+}

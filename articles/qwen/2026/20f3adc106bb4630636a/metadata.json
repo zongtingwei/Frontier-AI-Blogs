@@ -8,7 +8,8 @@
   "title": "Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge",
   "published_at": "2026-07-21",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2026-07-21",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:38:59+00:00",
   "content_updated_at": "2026-11-16T08:38:59+00:00",
   "path": "articles/qwen/2026/20f3adc106bb4630636a",
-  "classification_input_hash": "16d157df08bfd27249e41092698ce073ae3696ee3813af1df8bd3c368dfddf6c"
+  "classification_input_hash": "16d157df08bfd27249e41092698ce073ae3696ee3813af1df8bd3c368dfddf6c",
+  "aliases": [],
+  "source_identity": "qwen:qwen-image-3.0",
+  "source_language": "en-US"
 }

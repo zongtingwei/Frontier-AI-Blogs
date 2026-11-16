@@ -1,0 +1,43 @@
+{
+  "id": "1d7359f1e1f5a6860154",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/io19-inspiration-sessions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-05-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:15+00:00",
+  "title": "10 lessons learned from Inspiration Sessions at I/O 2019",
+  "published_at": "2019-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-05-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/io19-inspiration-sessions",
+  "description": "From astronauts to rock stars, speakers at I/O Inspiration Sessions had a lot of knowledge to share.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3e447f81e180b1bb2266853cf0230970e5123694477b5399d490bb997efb38e1",
+  "word_count": 1033,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/io19-inspiration-sessions",
+  "last_checked_at": "2026-11-16T11:12:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:22+00:00",
+  "content_updated_at": "2026-11-16T11:12:22+00:00",
+  "path": "articles/google/2019/1d7359f1e1f5a6860154",
+  "classification_input_hash": "b9b8ad669d3392cfeb43e3743f22328c655cc5821c5c198e04df4fc188bf8442"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "f9c84082a72b7c00eb6b",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/gspo",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:gspo",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/gspo"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
+  "published_at": "2025-07-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-27",
+  "canonical_url": "https://qwenlm.github.io/blog/gspo",
+  "description": "PAPER DISCORD\nIntroduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute.\nTo enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://huggingface.co/papers/2507.18071"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/papers/2507.18071",
+      "label": "PAPER"
+    }
+  ],
+  "language": "en",
+  "content_hash": "824dd19a0e32876a01c97faa3a5d895da84ecc37110cb563539975bc8e34a749",
+  "word_count": 931,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/gspo",
+  "last_checked_at": "2026-11-16T11:13:39+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-6235\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we propose the Group Sequence Policy Optimization (GSPO) algorithm. Unlike previous RL algorithms, GSPO defines the importance ratio based on sequence likelihood"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:39+00:00",
+  "content_updated_at": "2026-11-16T11:13:39+00:00",
+  "path": "articles/qwen/2025/f9c84082a72b7c00eb6b",
+  "classification_input_hash": "7f4f21aa5a02679163c2bfe92fb047afc0efc0934cea52ba4ac6e1acd0429eeb"
+}

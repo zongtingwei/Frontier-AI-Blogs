@@ -1,0 +1,65 @@
+{
+  "id": "cb0c66ecf5a5d35248df",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/population-based-training-of-neural-networks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:57+00:00",
+  "title": "Population based training of neural networks",
+  "published_at": "2017-11-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/population-based-training-of-neural-networks",
+  "description": "Neural networks have shown great success in everything from playing Go and Atari games to image recognition and language translation. But often overlooked is that the success of a neural network at a…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Max Jaderberg"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1711.09846",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1711.09846",
+      "label": "most recent paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.09846",
+      "label": "full paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "56f1b51c2849c188fdd095bc2bf50b7c3acaf7472d09a58de7f0dbe370c1c6ed",
+  "word_count": 947,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/population-based-training-of-neural-networks",
+  "last_checked_at": "2026-11-16T11:04:04+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We have also applied it to one of Google’s state-of-the-art machine translation neural networks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:04+00:00",
+  "content_updated_at": "2026-11-16T11:04:04+00:00",
+  "path": "articles/google/2017/cb0c66ecf5a5d35248df",
+  "classification_input_hash": "8b742363c391d6efd924149d8087e212111d54bdd56b4697c41d265878e2e64b"
+}

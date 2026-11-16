@@ -1,0 +1,49 @@
+{
+  "id": "89f76b33c34d8a035730",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/aeneas",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:25+00:00",
+  "title": "Google DeepMind’s new AI model helps historians interpret ancient texts.",
+  "published_at": "2025-07-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/aeneas",
+  "description": "Aeneas, a new AI model, helps historians interpret, attribute and restore ancient inscriptions.",
+  "author": {
+    "@type": "Person",
+    "name": "TK Breuer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "14cb67f56d9fea10927a34e5adfd7a5668fae3c203d21a47eec289646f5e0ca0",
+  "word_count": 178,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/aeneas",
+  "last_checked_at": "2026-11-16T11:19:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This new generative AI model helps historians interpret, attribute and restore fragmentary ancient texts",
+    "productivity": "An interactive version of Aeneas is freely available to researchers, students and educators"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:34+00:00",
+  "content_updated_at": "2026-11-16T11:19:34+00:00",
+  "path": "articles/google/2025/89f76b33c34d8a035730",
+  "classification_input_hash": "0196447bb39d48b68deef86e19bfde7349dfe099f73d8b3bf804c7134eb01c53"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e262ea74aa25e95566cb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/google-docs-client-side-encryption-export-to-microsoft-word-files.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Export your client-side encrypted documents to Microsoft Word files",
+  "published_at": "2025-03-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1826784767161827533",
+  "aliases": [],
+  "feed_published_at": "2025-03-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/google-docs-client-side-encryption-export-to-microsoft-word-files.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-12",
+  "content_hash": "1a34513f45cbb954b69bd8f0c845305f8fee92a7efbbf2a09131b2b6d7ab1670",
+  "word_count": 178,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/google-docs-client-side-encryption-export-to-microsoft-word-files.html",
+  "last_checked_at": "2026-11-16T11:09:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "To export your client-side encrypted Google Doc to a Microsoft Word file go to *File > Download and decrypt > Microsoft Word (.docx)*."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:53+00:00",
+  "content_updated_at": "2026-11-16T11:09:53+00:00",
+  "path": "articles/google/2025/e262ea74aa25e95566cb",
+  "classification_input_hash": "39c284c27d4b8fd387f601796c92594255b8aecaf9f3969bf1206b818acf52b5"
+}

@@ -1,0 +1,17 @@
+# G Suite 预集成 SAML 应用目录新增 22 个应用
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2018.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2018-01-29
+
+博客介绍在 G Suite 预集成 SAML 应用目录中新增 22 个第三方应用，包括 Wrike、Zoho CRM、Looker、Kintone 和 Rollbar 等。预集成应用可通过 SAML 配置企业单点登录，安装过程比自定义 SAML 应用更简单；管理员仍可安装任何支持 SAML 的自定义应用。
+
+### 用途
+
+管理员可从预集成目录为新增应用配置联邦单点登录，减少逐个建立 SAML 集成的工作量。
+
+### 证据与限制
+
+文章只说明集成目录和安装便利性，没有提供登录性能、安全效果或各应用兼容范围的独立评测；发布对象包括所有 G Suite 版本和 Cloud Identity 客户。
+
+[原文](https://workspaceupdates.googleblog.com/2018/01/twenty-two-third-party-applications.html)

@@ -1,0 +1,49 @@
+{
+  "id": "42f4c85ccdb708d4356e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-updates-june-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:39+00:00",
+  "title": "The latest AI news we announced in June",
+  "published_at": "2025-07-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-june-2025",
+  "description": "Here are Google’s latest AI updates from June 2025",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9a4aa95b48f755356ef74f3bc53ac17eea42dd28b7f43058d3d4754158c0ed10",
+  "word_count": 1024,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-updates-june-2025",
+  "last_checked_at": "2026-11-16T11:08:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Imagen 4 offers significantly improved text rendering over our prior image models",
+    "productivity": "Smart grouping to organize your open tabs and documents, AI image editing in the Gallery app, and the ability to take text from images and turn it into editable text."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:46+00:00",
+  "content_updated_at": "2026-11-16T11:08:46+00:00",
+  "path": "articles/google/2025/42f4c85ccdb708d4356e",
+  "classification_input_hash": "8ada0099a54fcffcf0bd73fab0ab0956568a78927220b9f3c93e465de49fe5d4"
+}

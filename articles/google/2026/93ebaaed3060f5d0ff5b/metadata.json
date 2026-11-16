@@ -1,0 +1,49 @@
+{
+  "id": "93ebaaed3060f5d0ff5b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/generate-custom-music-in-google-vids-powered-by-Lyria-3-and-Lyria-3-Pro.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Generate custom music in Google Vids, powered by Lyria 3 and Lyria 3 Pro",
+  "published_at": "2026-03-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4963149311228237195",
+  "aliases": [],
+  "feed_published_at": "2026-03-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:28+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/generate-custom-music-in-google-vids-powered-by-Lyria-3-and-Lyria-3-Pro.html",
+  "language": "en",
+  "page_published_at": "2026-03-25",
+  "content_hash": "c32d7c5280ed05ee60cb4d7c349ef99254d2a85b6839c28bd2b55c6d0d9250ac",
+  "word_count": 461,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/generate-custom-music-in-google-vids-powered-by-Lyria-3-and-Lyria-3-Pro.html",
+  "last_checked_at": "2026-11-16T11:05:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Using text-based prompting, Vids users can generate clips (about 30 seconds) or longer tracks (up to three minutes) for their video projects.",
+    "productivity": "Instead of having to search for the perfect track, now users can simply write a prompt in Vids to create the exact track they’re looking for."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:28+00:00",
+  "content_updated_at": "2026-11-16T11:05:28+00:00",
+  "path": "articles/google/2026/93ebaaed3060f5d0ff5b",
+  "classification_input_hash": "ffcc64d6697e20e521471b9aa01520a27eeeab1fc6bfbf28e67d434e21fe1986"
+}

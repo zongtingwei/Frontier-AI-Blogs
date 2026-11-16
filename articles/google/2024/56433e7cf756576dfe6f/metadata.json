@@ -1,0 +1,47 @@
+{
+  "id": "56433e7cf756576dfe6f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/long-context-window-ai-models",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:27+00:00",
+  "title": "What is a long context window?",
+  "published_at": "2024-02-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/long-context-window-ai-models",
+  "description": "Gemini 1.5 Pro brings big improvements to speed and efficiency, but one of its innovations is its long context window, which measures how many tokens that the model can process at once.",
+  "author": {
+    "@type": "Person",
+    "name": "Chaim Gartenberg"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3f784696d986b76651f2afccd2ec6e72a1961fd9ac527afef7e6bd9107a98044",
+  "word_count": 897,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/long-context-window-ai-models",
+  "last_checked_at": "2026-11-16T11:08:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "And the longer the context window, the more text, images, audio, code or video a model can take in and process."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:34+00:00",
+  "content_updated_at": "2026-11-16T11:08:34+00:00",
+  "path": "articles/google/2024/56433e7cf756576dfe6f",
+  "classification_input_hash": "d9d31631cb949eb24049d8122418c7501bde9885c6c8db60668c9091d242ba49"
+}

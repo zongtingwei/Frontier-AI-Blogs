@@ -1,0 +1,51 @@
+{
+  "id": "a28bf580069a40148c2c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Mastering the game of Go with deep neural networks and tree search",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/alphago/AlphaGoNaturePaper.pdf"
+  ],
+  "published_at": "2016-01-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/a28bf580069a40148c2c",
+  "content_hash": "19457cc6473e6431cd6764674610dfe51fe30153a592b54af62bfd61b938ba76",
+  "file_hash": "9c9184385a3d37b4f4e9d9715270986c43172747b1d08f29093128c1ef878b60",
+  "file_path": "files/9c9184385a3d37b4f4e9d9715270986c43172747b1d08f29093128c1ef878b60.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9c9184385a3d37b4f4e9d9715270986c43172747b1d08f29093128c1ef878b60",
+      "content_hash": "19457cc6473e6431cd6764674610dfe51fe30153a592b54af62bfd61b938ba76",
+      "path": "files/9c9184385a3d37b4f4e9d9715270986c43172747b1d08f29093128c1ef878b60.pdf",
+      "archived_at": "2026-11-16T15:26:41+00:00"
+    }
+  ],
+  "word_count": 13197,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:41+00:00",
+  "last_checked_at": "2026-11-16T15:26:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/applying-machine-learning-to-mammography-screening-for-breast-cancer"
+  ],
+  "content_updated_at": "2026-11-16T15:26:41+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:41+00:00"
+}

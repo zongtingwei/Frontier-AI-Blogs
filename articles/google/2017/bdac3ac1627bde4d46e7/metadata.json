@@ -1,0 +1,51 @@
+{
+  "id": "bdac3ac1627bde4d46e7",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Count-Based Exploration with Neural Density Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.01310",
+  "canonical_url": "https://arxiv.org/pdf/1703.01310",
+  "final_url": "https://arxiv.org/pdf/1703.01310",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.01310"
+  ],
+  "published_at": "2017-06-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/bdac3ac1627bde4d46e7",
+  "content_hash": "cad9d7b2f4ca52da3e8758bf15621be03d90c7186631192190f7348723ae8387",
+  "file_hash": "c86331629e8ca724ab005546e46313cb24af87518e1ad170e0e46a32cbdc60c2",
+  "file_path": "files/c86331629e8ca724ab005546e46313cb24af87518e1ad170e0e46a32cbdc60c2.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c86331629e8ca724ab005546e46313cb24af87518e1ad170e0e46a32cbdc60c2",
+      "content_hash": "cad9d7b2f4ca52da3e8758bf15621be03d90c7186631192190f7348723ae8387",
+      "path": "files/c86331629e8ca724ab005546e46313cb24af87518e1ad170e0e46a32cbdc60c2.pdf",
+      "archived_at": "2026-11-16T15:27:34+00:00"
+    }
+  ],
+  "word_count": 10982,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:34+00:00",
+  "last_checked_at": "2026-11-16T15:27:34+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
+  ],
+  "content_updated_at": "2026-11-16T15:27:34+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:34+00:00"
+}

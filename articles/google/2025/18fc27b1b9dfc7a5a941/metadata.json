@@ -1,0 +1,47 @@
+{
+  "id": "18fc27b1b9dfc7a5a941",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/image-editing-now-available-in-gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Image editing now available in the Gemini app",
+  "published_at": "2025-08-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8709391416487538876",
+  "aliases": [],
+  "feed_published_at": "2025-08-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/image-editing-now-available-in-gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-26",
+  "content_hash": "324e727058e97f66e8a6ccfc7ac64cbf63a85dc68ec41c9ee4d9e696c4d1c708",
+  "word_count": 307,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/image-editing-now-available-in-gemini-app.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can start with a generated image or upload your own, and then prompt Gemini to combine it with other photos, change the context or location, change details within the image, and more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/18fc27b1b9dfc7a5a941",
+  "classification_input_hash": "f4ef9ee996ea6d98110ac18e7117daa9f6acd87323192f7b60e95b1c769ceb25"
+}

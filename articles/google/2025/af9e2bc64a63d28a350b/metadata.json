@@ -1,0 +1,47 @@
+{
+  "id": "af9e2bc64a63d28a350b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/11/analyze-large-scale-csv-files-in-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Analyze large-scale .csv files in Google Sheets with a new direct-to-BigQuery import",
+  "published_at": "2025-11-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7712794772938270254",
+  "aliases": [],
+  "feed_published_at": "2025-11-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/11/analyze-large-scale-csv-files-in-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-12",
+  "content_hash": "5b9795d77361442f96fb4af90bb4160b303c73eb5163f95c533443026b8d85ae",
+  "word_count": 342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/11/analyze-large-scale-csv-files-in-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:09:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new connectivity expedites the analysis workflow by allowing users to directly ingest large datasets and begin analysis seamlessly, all within a single interface."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:24+00:00",
+  "content_updated_at": "2026-11-16T11:09:24+00:00",
+  "path": "articles/google/2025/af9e2bc64a63d28a350b",
+  "classification_input_hash": "d87fe874c2e4042903b194b678be9dec1f81c49b3c833f48c6f86b9318f9f153"
+}

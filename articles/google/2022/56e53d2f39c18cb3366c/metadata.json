@@ -1,0 +1,69 @@
+{
+  "id": "56e53d2f39c18cb3366c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/intuitive-physics-learning-in-a-deep-learning-model-inspired-by-developmental-psychology",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:15+00:00",
+  "title": "Intuitive physics learning in a deep-learning model inspired by developmental psychology",
+  "published_at": "2022-07-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-11",
+  "canonical_url": "https://deepmind.google/blog/intuitive-physics-learning-in-a-deep-learning-model-inspired-by-developmental-psychology",
+  "description": "Despite significant effort, current AI systems pale in their understanding of intuitive physics, in comparison to even very young children. In the present work, we address this AI problem, specifical…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Luis Perez"
+    },
+    {
+      "@type": "Person",
+      "name": "Ari Weinstein"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter Battaglia"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/physical_concepts",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/physical_concepts",
+      "label": "Physical Concepts dataset"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "f77f27e0b08c0b3f4ce6c855cf6c5ffb93b237ab45d9abfde6607887ca2f8709",
+  "word_count": 659,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/intuitive-physics-learning-in-a-deep-learning-model-inspired-by-developmental-psychology",
+  "last_checked_at": "2026-11-16T11:06:17+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:17+00:00",
+  "content_updated_at": "2026-11-16T11:06:17+00:00",
+  "path": "articles/google/2022/56e53d2f39c18cb3366c",
+  "classification_input_hash": "a2b19b255e8590058dea1c9b579b7bfcfd5cb0ba179028ade70f6844f10d99be"
+}

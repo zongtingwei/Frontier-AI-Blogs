@@ -1,0 +1,47 @@
+{
+  "id": "e655bb3f3283abf72b9b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/join-us-in-the-ai-test-kitchen",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:54+00:00",
+  "title": "Join us in the AI Test Kitchen",
+  "published_at": "2022-08-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/join-us-in-the-ai-test-kitchen",
+  "description": "We’re launching 3 LaMDA demos in the AI Test Kitchen, a new app where you can experience emerging AI technologies.",
+  "author": {
+    "@type": "Person",
+    "name": "Tris Warkentin"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "701762acad7673b6daafd5d71d0d51a6f623af2d11881780e19f5ae9fa8f7427",
+  "word_count": 759,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/join-us-in-the-ai-test-kitchen",
+  "last_checked_at": "2026-11-16T11:07:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "More recently, we’ve run dedicated rounds of adversarial testing to find additional flaws in the model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:01+00:00",
+  "content_updated_at": "2026-11-16T11:07:01+00:00",
+  "path": "articles/google/2022/e655bb3f3283abf72b9b",
+  "classification_input_hash": "785066ce644688d8e252f8ff7af706750c887595c8c1f798c5eaa0a07f0ac122"
+}

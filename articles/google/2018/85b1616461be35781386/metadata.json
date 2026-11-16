@@ -1,0 +1,43 @@
+{
+  "id": "85b1616461be35781386",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-the-cloud-together-diversity-and-inclusion-at-next-18",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-07-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:42+00:00",
+  "title": "Building the cloud together: Diversity and inclusion at Next ‘18",
+  "published_at": "2018-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-07-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-the-cloud-together-diversity-and-inclusion-at-next-18",
+  "description": "Building a cloud for everyone takes inspiration and ideas from all corners of our community. This year at Next ‘18 in San Francisco, we’re celebrating our diverse community of builders and innovators. Here’s a little of what we’ll have in store.",
+  "author": {
+    "@type": "Person",
+    "name": "Nina Harding"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7af41a412ff0ef2e0d6f8c6f0979a776299690e9f603821f3dcd1669698fa957",
+  "word_count": 501,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/building-the-cloud-together-diversity-and-inclusion-at-next-18",
+  "last_checked_at": "2026-11-16T11:20:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:53+00:00",
+  "content_updated_at": "2026-11-16T11:20:53+00:00",
+  "path": "articles/google/2018/85b1616461be35781386",
+  "classification_input_hash": "77565e23742353105692581d99d7c551538712d1d1875c6f728552fc967e6eca"
+}

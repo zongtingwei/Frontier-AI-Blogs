@@ -1,0 +1,47 @@
+{
+  "id": "6a687a3880961b87f3ec",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/new-features-available-in-notebooklm.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "New features available in NotebookLM and NotebookLM Plus",
+  "published_at": "2025-03-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8025829091830626995",
+  "aliases": [],
+  "feed_published_at": "2025-03-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/new-features-available-in-notebooklm.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-19",
+  "content_hash": "9f1b6caf5b222c19ca20ac631bf0a733b6f8d1bc456de31ff670b4c2091d81f0",
+  "word_count": 478,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/new-features-available-in-notebooklm.html",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A new interactive Mind Map lets users navigate complex topics in their notebooks, explore new connections and gain a deeper understanding of their materials."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/6a687a3880961b87f3ec",
+  "classification_input_hash": "e2d4914a23e73d36fc034a1b58bf2d80c3a4de975a52bf2a85194d949206dfef"
+}

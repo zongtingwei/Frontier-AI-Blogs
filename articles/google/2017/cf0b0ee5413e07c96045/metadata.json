@@ -1,0 +1,47 @@
+{
+  "id": "cf0b0ee5413e07c96045",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/07/send-and-receive-chat-messages-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Send and receive chat messages in Hangouts Meet ",
+  "published_at": "2017-07-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2778487185279931851",
+  "aliases": [],
+  "feed_published_at": "2017-07-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/07/send-and-receive-chat-messages-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-07-17",
+  "content_hash": "7c57fa0ae43f4d01100e776dc984a119213d07524b890adffb6f08b43898c63d",
+  "word_count": 206,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/07/send-and-receive-chat-messages-in.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Meeting participants may want to share links, chime in when they can't speak, or contribute to the conversation without interrupting the speaker"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/cf0b0ee5413e07c96045",
+  "classification_input_hash": "c570fda6110e4ef1355ef517c0fe55fbcd05eb8b2e918f4d53335a822458b8e2"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "41b2a534136db3af5369",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/better-data-centers-through-machine",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:04+00:00",
+  "title": "Better data centers through machine learning",
+  "published_at": "2014-05-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/better-data-centers-through-machine",
+  "description": "Today we’re releasing a white paper on how we’re using neural networks to optimize data center operations.",
+  "author": {
+    "@type": "Person",
+    "name": "Joe Kava"
+  },
+  "resources": [
+    "https://docs.google.com/a/google.com/viewer?url=www.google.com/about/datacenters/efficiency/internal/assets/machine-learning-applicationsfor-datacenter-optimization-finalv2.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://docs.google.com/a/google.com/viewer?url=www.google.com/about/datacenters/efficiency/internal/assets/machine-learning-applicationsfor-datacenter-optimization-finalv2.pdf",
+      "label": "white paper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d418379875595728b9d204500eb70a8d462fc12135dc1013fdafbed89e55097b",
+  "word_count": 639,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/better-data-centers-through-machine",
+  "last_checked_at": "2026-11-16T11:19:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:14+00:00",
+  "content_updated_at": "2026-11-16T11:19:14+00:00",
+  "path": "articles/google/2014/41b2a534136db3af5369",
+  "classification_input_hash": "02179196f1e6c5f86ee17832253d6a6fa3b4af5e1a30292d381123638d5932e1"
+}

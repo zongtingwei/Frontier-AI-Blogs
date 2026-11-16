@@ -1,0 +1,47 @@
+{
+  "id": "3c4906e03f66a1fcb245",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/05/additional-ios-data-protection-settings.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": " New iOS Data Protection setting protects data sharing between Google Workspace and personal Google accounts",
+  "published_at": "2021-05-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3226629066762268180",
+  "aliases": [],
+  "feed_published_at": "2021-05-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/05/additional-ios-data-protection-settings.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-05-19",
+  "content_hash": "352ced0faf6efe870e7f59fe99b980bec593cb0febddf7dc88c42a049b949574",
+  "word_count": 288,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/05/additional-ios-data-protection-settings.html",
+  "last_checked_at": "2026-11-16T11:11:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Giving admins the ability to control how data is shared across user accounts helps minimize accidental data sharing."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:26+00:00",
+  "content_updated_at": "2026-11-16T11:11:26+00:00",
+  "path": "articles/google/2021/3c4906e03f66a1fcb245",
+  "classification_input_hash": "185c35f06ef74e184eaa7f413898e5d8c7e110d19d6580eb6dbd75018a18dce0"
+}

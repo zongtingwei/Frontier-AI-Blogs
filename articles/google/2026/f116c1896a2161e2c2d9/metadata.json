@@ -1,0 +1,44 @@
+{
+  "id": "f116c1896a2161e2c2d9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-google-maps-platform-ai-studio",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:17+00:00",
+  "title": "Developers can now build with Google Maps Platform in AI Studio.",
+  "published_at": "2026-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-google-maps-platform-ai-studio",
+  "description": "Developers can now build with Google Maps Platform in AI Studio.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "adb197246155901765a046d4a0bcb244aeb28ffc1f98a301b739fbe380fef871",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-google-maps-platform-ai-studio",
+  "last_checked_at": "2026-11-16T11:02:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now use [Google Maps Platform](https://mapsplatform.google.com/) directly inside Google AI Studio, eliminating the need to leave your workspace to configure billing and credentials."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:24+00:00",
+  "content_updated_at": "2026-11-16T11:02:24+00:00",
+  "path": "articles/google/2026/f116c1896a2161e2c2d9",
+  "classification_input_hash": "21f67f457d217d850ac3f784ccc5064114d8b4c80d7771fb3781de6db5c90a1c"
+}

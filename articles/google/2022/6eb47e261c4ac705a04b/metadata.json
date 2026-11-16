@@ -1,0 +1,47 @@
+{
+  "id": "6eb47e261c4ac705a04b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/maria-divina-o-brien-wtm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:11+00:00",
+  "title": "Maria Divina O’Brien takes us inside the Caribbean tech scene",
+  "published_at": "2022-03-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/maria-divina-o-brien-wtm",
+  "description": "Women Techmakers Ambassador Maria Divina O’Brien of Trinidad and Tobago wants to use technology for social good.",
+  "author": {
+    "@type": "Person",
+    "name": "Rana Abdelhamid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0347eba27e297307ad02285a4839cf5a8d4c8f81a32d1fa7d1c663266b89386f",
+  "word_count": 599,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/maria-divina-o-brien-wtm",
+  "last_checked_at": "2026-11-16T11:11:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Maria and her colleagues are training students to do virtual interviews, create design templates and edit their work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:18+00:00",
+  "content_updated_at": "2026-11-16T11:11:18+00:00",
+  "path": "articles/google/2022/6eb47e261c4ac705a04b",
+  "classification_input_hash": "6d0e602787071ce42a85f3fec6bc6a12152eb991d8ceab3403233f347bb421d0"
+}

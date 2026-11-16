@@ -1,0 +1,51 @@
+{
+  "id": "e95bc4b470e0259d5e5e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Toolbox for Surfacing Health Equity Harms and Biases in Large Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2403.12025",
+  "canonical_url": "https://arxiv.org/pdf/2403.12025",
+  "final_url": "https://arxiv.org/pdf/2403.12025",
+  "aliases": [
+    "https://arxiv.org/pdf/2403.12025"
+  ],
+  "published_at": "2024-10-04",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/e95bc4b470e0259d5e5e",
+  "content_hash": "a30609a21d127f24cacee39874b1beaeeabd35027b77b58061b95780e84400c7",
+  "file_hash": "ef9cb2da24e2b6fcf11f7b9fb2c8776aff3ce280a547c91bf5c8f9e94402c2a0",
+  "file_path": "files/ef9cb2da24e2b6fcf11f7b9fb2c8776aff3ce280a547c91bf5c8f9e94402c2a0.pdf",
+  "pages": 57,
+  "extraction_quality": {
+    "pages": 57,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ef9cb2da24e2b6fcf11f7b9fb2c8776aff3ce280a547c91bf5c8f9e94402c2a0",
+      "content_hash": "a30609a21d127f24cacee39874b1beaeeabd35027b77b58061b95780e84400c7",
+      "path": "files/ef9cb2da24e2b6fcf11f7b9fb2c8776aff3ce280a547c91bf5c8f9e94402c2a0.pdf",
+      "archived_at": "2026-11-16T15:35:49+00:00"
+    }
+  ],
+  "word_count": 27058,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:35:49+00:00",
+  "last_checked_at": "2026-11-16T15:35:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/google-ai-health-equity"
+  ],
+  "content_updated_at": "2026-11-16T15:35:49+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:35:49+00:00"
+}

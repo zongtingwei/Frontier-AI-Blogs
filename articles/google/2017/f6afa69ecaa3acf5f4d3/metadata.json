@@ -1,0 +1,71 @@
+{
+  "id": "f6afa69ecaa3acf5f4d3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/independent-reviewers-release-first-annual-report-on-deepmind-health",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:24+00:00",
+  "title": "Independent Reviewers release first annual report on DeepMind Health",
+  "published_at": "2017-07-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-25",
+  "canonical_url": "https://deepmind.google/blog/independent-reviewers-release-first-annual-report-on-deepmind-health",
+  "description": "Today, a panel of Independent Reviewers has published its first annual report into DeepMind Health. As I wrote in the foreword to their report (written, I add, before I’d read it): “We chose people w…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Mustafa Suleyman"
+    },
+    {
+      "@type": "Person",
+      "name": "Dominic King"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/DeepMind%20Health%20Independent%20Review%20Annual%20Report%202017%20(1).pdf",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/DeepMind%20Health%20Independent%20Review%20Annual%20Report%202017.pdf",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/Independent%20Reviewers%20Annual%20Report%202017%20-%20DMH%20Response.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/DeepMind%20Health%20Independent%20Review%20Annual%20Report%202017.pdf",
+      "label": "first annual report"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/DeepMind%20Health%20Independent%20Review%20Annual%20Report%202017%20(1).pdf",
+      "label": "read their full report here"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/Independent%20Reviewers%20Annual%20Report%202017%20-%20DMH%20Response.pdf",
+      "label": "read what we’ve committed to change here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7cbfb75010a56c32007d721653522bda2f443f1728deea6e656de07947c968e6",
+  "word_count": 440,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/independent-reviewers-release-first-annual-report-on-deepmind-health",
+  "last_checked_at": "2026-11-16T11:06:30+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:30+00:00",
+  "content_updated_at": "2026-11-16T11:06:30+00:00",
+  "path": "articles/google/2017/f6afa69ecaa3acf5f4d3",
+  "classification_input_hash": "af365dccd7a79bbfeed300e6f62bda0ccb3d98d165e6348fd194e5e6ffcd2494"
+}

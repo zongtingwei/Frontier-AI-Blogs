@@ -1,0 +1,47 @@
+{
+  "id": "c91e5fd7901576c211fb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/09/more-tools-for-viewing-document.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "More tools for viewing document revisions",
+  "published_at": "2010-09-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8411555120849687738",
+  "aliases": [],
+  "feed_published_at": "2010-09-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/09/more-tools-for-viewing-document.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-09-28",
+  "content_hash": "30870ca9defa23afcc6ee1ba17b712ed1f7bf5d703768398191573d6a90b0acf",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/09/more-tools-for-viewing-document.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "A new revision history interface is now available in Google documents that makes it even easier to see document revisions when collaborating."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/c91e5fd7901576c211fb",
+  "classification_input_hash": "bc952d2ac8875a3dfdf1ff2e769c7f8372ac9f504632fa6d587b3a19f0afd025"
+}

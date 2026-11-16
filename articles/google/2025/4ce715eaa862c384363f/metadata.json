@@ -1,0 +1,47 @@
+{
+  "id": "4ce715eaa862c384363f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/google-meet-live-stream-viewers-can-now-send-chat-messages-and-more-host-controls.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Live stream viewers can now send chat messages, plus additional host controls",
+  "published_at": "2025-07-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7376632921489227702",
+  "aliases": [],
+  "feed_published_at": "2025-07-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/google-meet-live-stream-viewers-can-now-send-chat-messages-and-more-host-controls.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-02",
+  "content_hash": "85e98b28535c777de7b4ddde60e4a9a68f47e053f2a830ba9d364f57ae851b7f",
+  "word_count": 333,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/google-meet-live-stream-viewers-can-now-send-chat-messages-and-more-host-controls.html",
+  "last_checked_at": "2026-11-16T11:09:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Note that in order to allow viewers to send messages, reading messages must also be turned on."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:41+00:00",
+  "content_updated_at": "2026-11-16T11:09:41+00:00",
+  "path": "articles/google/2025/4ce715eaa862c384363f",
+  "classification_input_hash": "d794fca5bb445b784f0e0914bdf7c146d5a8fb3e615603829e4b4c0e3c79b8af"
+}

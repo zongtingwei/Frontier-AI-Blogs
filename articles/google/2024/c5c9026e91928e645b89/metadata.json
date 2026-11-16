@@ -1,0 +1,65 @@
+{
+  "id": "c5c9026e91928e645b89",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/google-ai-cyber-defense-initiative",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:41+00:00",
+  "title": "How AI can strengthen digital security",
+  "published_at": "2024-02-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-ai-cyber-defense-initiative",
+  "description": "Today, many seasoned security professionals will tell you they’ve been fighting a constant battle against cybercriminals and state-sponsored attackers. They will also tell you that any clear-eyed assessment shows that most of the patches, preventative measures and public awareness campaigns can only succeed at mitigating yesterday’s threats — not the threats waiting in the wings.That could be changing. As the world focuses on the potential of AI — and governments and industry work on a regulatory approach to ensure AI is safe and secure — we believe that AI represents an inflection point for digital security. We’re not alone. More than 40% of people view better security as a top application for AI — and it’s a topic that will be front and center at the Munich Security Conference this weekend.AI is at a definitive crossroads — one where policymakers, security professionals and civil society have the chance to finally tilt the cybersecurity balance from attackers to cyber defenders. At a moment when malicious actors are experimenting with AI, we need bold and timely action to shape the direction of this technology. To support this work, today we’re launching a new AI Cyber Defense Initiative, including a proposed policy and technology agenda contained in our new report: Secure, Empower, Advance: How AI Can Reverse the Defender’s Dilemma.How to tilt the cybersecurity balance from attackers to defendersToday, and for decades, the main challenge in cybersecurity has been that attackers need just one successful, novel threat to break through the best defenses. Defenders, meanwhile, need to deploy the best defenses at all times, across increasingly complex digital terrain — and there’s no margin for error. This is the “Defender&#x27;s Dilemma,” and there’s never been a reliable way to tip that balance.Our experience deploying AI at scale informs our belief that AI can actually reverse this dynamic. AI allows security professionals and defenders to scale their work in threat detection, malware analysis, vulnerability detection, vulnerability fixing and incident response.",
+  "author": {
+    "@type": "Person",
+    "name": "Phil Venables"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/how-ai-can-reverse-defenders-dilemma.pdf",
+    "https://services.google.com/fh/files/misc/how-ai-can-reverse-defenders-dilemma.pdf#page=22"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/how-ai-can-reverse-defenders-dilemma.pdf",
+      "label": "Secure, Empower, Advance: How AI Can Reverse the Defender’s Dilemma"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/how-ai-can-reverse-defenders-dilemma.pdf#page=22",
+      "label": "See our report"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/how-ai-can-reverse-defenders-dilemma.pdf",
+      "label": "the full report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "a678d356af44978fead4f614910c56ce6c9bb8f198cb68c3cc322527f6e7c94a",
+  "word_count": 1196,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-ai-cyber-defense-initiative",
+  "last_checked_at": "2026-11-16T11:05:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We harnessed our Gemini model to successfully fix 15% of bugs discovered by our sanitizer tools during testing, resulting in hundreds of bugs patched.",
+    "productivity": "Internally, our Detection & Response teams have begun applying generative AI to generate incident summaries. As a result, our teams are seeing 51% time savings and higher quality results in incident analyst output."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:48+00:00",
+  "content_updated_at": "2026-11-16T11:05:48+00:00",
+  "path": "articles/google/2024/c5c9026e91928e645b89",
+  "classification_input_hash": "1848ad8f7bbaf1dda74c274ce8b711b139fe7fabfd1e7ba18eadd8253bf2c676"
+}

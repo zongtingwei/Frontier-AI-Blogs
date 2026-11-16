@@ -1,0 +1,47 @@
+{
+  "id": "93a7f7f2fcbe26213e8b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/02/easily-take-action-in-gmail-with-new-right-click-menu.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Easily take action in Gmail with new right-click context menu options",
+  "published_at": "2019-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8148539332168993368",
+  "aliases": [],
+  "feed_published_at": "2019-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/02/easily-take-action-in-gmail-with-new-right-click-menu.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-02-11",
+  "content_hash": "cba7168258fc1a5a4f921e02551eed293587ccc02c0e6bce7cacbdebd717564e",
+  "word_count": 231,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/02/easily-take-action-in-gmail-with-new-right-click-menu.html",
+  "last_checked_at": "2026-11-16T11:12:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Reply to, or forward, an email in one click from the main page"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:21+00:00",
+  "content_updated_at": "2026-11-16T11:12:21+00:00",
+  "path": "articles/google/2019/93a7f7f2fcbe26213e8b",
+  "classification_input_hash": "96f0a763338608fc2f54c5e527a8ed5b00390597fa32771bb50d55000d7d23b4"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "af715c499b0f94e94056",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/bard-google-ai-search-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:31+00:00",
+  "title": "An important next step on our AI journey",
+  "published_at": "2023-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/bard-google-ai-search-updates",
+  "description": "Introducing Bard (now Gemini), Google's conversational AI service — plus, new AI features in Search.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "http://arxiv.org/abs/2202.05924",
+    "https://arxiv.org/abs/1706.03762"
+  ],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/2202.05924",
+      "label": "doubling every six months"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "label": "Transformer"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ecdb80dfe6eb5365b743ff2488aad34cf2ef318941f16dc0f126262153fd47ed",
+  "word_count": 1166,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/bard-google-ai-search-updates",
+  "last_checked_at": "2026-11-16T11:07:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We’re releasing it initially with our lightweight model version of LaMDA. This much smaller model requires significantly less computing power, enabling us to scale to more users, allowing for more feedback."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:38+00:00",
+  "content_updated_at": "2026-11-16T11:07:38+00:00",
+  "path": "articles/google/2023/af715c499b0f94e94056",
+  "classification_input_hash": "7bbd30d752bee8b95db3d3b0f71023bd2704c4319e3bb692a31c52efd9fcfc9e"
+}

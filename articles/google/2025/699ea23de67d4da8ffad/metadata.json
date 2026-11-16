@@ -1,0 +1,49 @@
+{
+  "id": "699ea23de67d4da8ffad",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/gemini-gems-deep-research-available-for-more-google-workspace-customers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Deep Research and Gems in the Gemini app are now available for more Google Workspace customers",
+  "published_at": "2025-03-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5654608910316926681",
+  "aliases": [],
+  "feed_published_at": "2025-03-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/gemini-gems-deep-research-available-for-more-google-workspace-customers.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-13",
+  "content_hash": "70fd9a152338a75101b75c504eca7fbc421270206071c9995fce05d94013b549",
+  "word_count": 574,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/gemini-gems-deep-research-available-for-more-google-workspace-customers.html",
+  "last_checked_at": "2026-11-16T11:09:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You can further customize your Gems by anchoring them to specific files, including Google Docs or Google Sheets via Drive, for even more relevant responses.",
+    "productivity": "You can use Deep Research to understand your business landscape with comprehensive reports on emerging trends in any industry or competitor products and services."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:53+00:00",
+  "content_updated_at": "2026-11-16T11:09:53+00:00",
+  "path": "articles/google/2025/699ea23de67d4da8ffad",
+  "classification_input_hash": "b4f076b2f115781af630ce9cffa61ccce08bdc5789c9e78432c9d7a8860b381d"
+}

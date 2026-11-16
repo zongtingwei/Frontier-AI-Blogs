@@ -1,0 +1,47 @@
+{
+  "id": "6d667daca636b06f6f23",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/gmail-data-classification-labels-android-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Data classification labels in Gmail are now available on all Android and iOS devices",
+  "published_at": "2025-02-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-487360363912146665",
+  "aliases": [],
+  "feed_published_at": "2025-02-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/gmail-data-classification-labels-android-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-11",
+  "content_hash": "584303c0c0b5302500722748dbddef02960bd84b60a051d11db0d511bc384363",
+  "word_count": 395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/gmail-data-classification-labels-android-ios.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "If there are classification labels enabled for Gmail, users will start seeing classification fields in the compose flow on iOS and Android."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/6d667daca636b06f6f23",
+  "classification_input_hash": "1a445b712b3c3f23e572efafcf8b595c69660b4b0374f0495b2e4a46c863362a"
+}

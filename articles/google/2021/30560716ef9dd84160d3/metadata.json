@@ -1,0 +1,59 @@
+{
+  "id": "30560716ef9dd84160d3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-march-google-cloud-2021",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-04-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:05+00:00",
+  "title": "Cloud Covered: What was new in March on Google Cloud",
+  "published_at": "2021-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-04-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-march-google-cloud-2021",
+  "description": "See what’s new in cloud computing at Google, including new sustainability goals, tools to help boost collaboration equity, quick tips to learn cloud, and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Cloud Content Team"
+  },
+  "resources": [
+    "https://github.com/gregsramblings/google-cloud-4-words",
+    "https://github.com/priyankavergadia/GCPSketchnote"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/gregsramblings/google-cloud-4-words",
+      "label": "GitHub page"
+    },
+    {
+      "url": "https://github.com/priyankavergadia/GCPSketchnote",
+      "label": "GCP Sketchnotes"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d0b6ce298d1783a112ba4b4454a7cacabd5c4fa25fddd5adf56a291b9db9dd26",
+  "word_count": 800,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-march-google-cloud-2021",
+  "last_checked_at": "2026-11-16T11:20:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Many features will contribute to what we call collaboration equity, or the ability to contribute equally, regardless of location, role, experience level, language or device preference."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:16+00:00",
+  "content_updated_at": "2026-11-16T11:20:16+00:00",
+  "path": "articles/google/2021/30560716ef9dd84160d3",
+  "classification_input_hash": "5c289f8d720464c56218cbec0e2af5d4b688db7ac2125ea948d6e9d4671d6379"
+}

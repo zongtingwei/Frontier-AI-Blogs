@@ -1,0 +1,51 @@
+{
+  "id": "66653ebf5f9b52a92aa4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Improving alignment of dialogue agents via targeted human judgements",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Authors-Notes/sparrow/sparrow-final.pdf"
+  ],
+  "published_at": "2022-09-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/66653ebf5f9b52a92aa4",
+  "content_hash": "2cb93c920033688a89cd44ce814bf61cf867e1f26e8c71fe5abfcb6c13be97bd",
+  "file_hash": "9ae6a6dc290da219790d5cb1cd4778773ec45a28b50a91a96c9abb37904d4a28",
+  "file_path": "files/9ae6a6dc290da219790d5cb1cd4778773ec45a28b50a91a96c9abb37904d4a28.pdf",
+  "pages": 77,
+  "extraction_quality": {
+    "pages": 77,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9ae6a6dc290da219790d5cb1cd4778773ec45a28b50a91a96c9abb37904d4a28",
+      "content_hash": "2cb93c920033688a89cd44ce814bf61cf867e1f26e8c71fe5abfcb6c13be97bd",
+      "path": "files/9ae6a6dc290da219790d5cb1cd4778773ec45a28b50a91a96c9abb37904d4a28.pdf",
+      "archived_at": "2026-11-16T15:21:02+00:00"
+    }
+  ],
+  "word_count": 37646,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:02+00:00",
+  "last_checked_at": "2026-11-16T15:21:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/news/claudes-constitution"
+  ],
+  "content_updated_at": "2026-11-16T15:21:02+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:02+00:00"
+}

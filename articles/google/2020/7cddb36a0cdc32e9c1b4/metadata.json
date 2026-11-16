@@ -1,0 +1,47 @@
+{
+  "id": "7cddb36a0cdc32e9c1b4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/07/google-meet-policies-delegated-transferred-events.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": " Updating video conferencing policies for delegated and transferred Google Calendar events",
+  "published_at": "2020-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5783050711009443346",
+  "aliases": [],
+  "feed_published_at": "2020-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/07/google-meet-policies-delegated-transferred-events.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-07-29",
+  "content_hash": "1b2e66a92c51dd455e2060b86d8457128d3c35b6521ee53df1ec1c498870ad6c",
+  "word_count": 492,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/07/google-meet-policies-delegated-transferred-events.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Meet video conferencing policies will now be based on the person who owns the calendar event"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/7cddb36a0cdc32e9c1b4",
+  "classification_input_hash": "23e4bf744964ac1220d5c41e3f16c798f4f2ca972ed939c2e6b234474876241c"
+}

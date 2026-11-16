@@ -1,0 +1,47 @@
+{
+  "id": "fcf3eca01131db11aa9b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/03/alternate-runtimes-for-google-workspace-add-ons.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Alternate runtimes makes it easier to build Google Workspace Add-ons, now generally available",
+  "published_at": "2021-03-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3751569689531752096",
+  "aliases": [],
+  "feed_published_at": "2021-03-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/03/alternate-runtimes-for-google-workspace-add-ons.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-03-22",
+  "content_hash": "218f393207cc5d566b4e7cb2f19b7fe394e78b00c8ff1aab22b628e8cec84a6e",
+  "word_count": 301,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/03/alternate-runtimes-for-google-workspace-add-ons.html",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "developers can write Add-ons in any language and on any infrastructure, and then publish them to the Google Workspace Marketplace."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/fcf3eca01131db11aa9b",
+  "classification_input_hash": "a85c7b9ebf78a51bd3f0e101e1e986faad4269d8a5c701767a74a7b2754df9f2"
+}

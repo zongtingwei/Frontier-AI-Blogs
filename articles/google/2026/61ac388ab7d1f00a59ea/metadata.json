@@ -1,0 +1,54 @@
+{
+  "id": "61ac388ab7d1f00a59ea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-26",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:32+00:00",
+  "title": "Safer Internet Day: 5 tips for safe, effective learning",
+  "published_at": "2026-02-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-26",
+  "description": "For the first time, people report that their primary motivation for using AI isn’t entertainment, but learning. Teens in particular are excited about AI and digital tools to support their learning and creativity, but don’t want to go it alone – they want guidance, balance, and support to help them safely navigate the new learning frontier.To support Safer Internet Day, we’re highlighting five ways students, parents, and educators can work together to keep the focus on safe, effective learning.Support learning with smarter online/offline boundariesKnowing when to step away can be as important as knowing when to dive in. Protections like SafeSearch are on by default for kids, and Family Link can support smarter boundaries– including screen-time management, app approvals, content filters, privacy settings, and more. “School time” supports distraction-free learning by limiting device functionality during school and homework hours.Foster critical thinking in the age of AIFrom history to computer science, anyone diving into anything needs to know the “why” as readily as the “what.” Using Guided Learning in Gemini, learners are guided to approach complex problems step-by-step, encouraging critical thinking over shortcuts and answers. Nearly three-quarters of people now use AI for education, and a majority of teachers believe AI will improve student outcomes.Help teens spot AI content and evaluate info onlineAs sophisticated AI tools become more common, understanding the origin and context of media we interact with is more important than ever. Best practices like the “SIFT” method in the Super Searchers training program – Stop, Investigate the source, Find better coverage, and Trace claims – help students critically evaluate online information. “About this image” in Search provides helpful context about the images you come across online and SynthID watermarks identify when an image, audio, or video was created using Google’s AI.Involve parents and guardiansParents can stay involved by understanding the platforms their children use, working together to set family guidelines whether learning, socializing, or more. YouTube’s supervised accounts for teens are designed to respect a teen’s growing autonomy while still ensuring parents are in the loop, providing shared insights into their teens’ channel activity, including the number of uploads, subscriptions and comments. This year, we also introduced a set of quality principles that will make it easier for teens to find higher quality, enriching, age-appropriate content on YouTube.Improve digital citizenshipThe online world is a global community, and good citizenship extends beyond the classroom. With cyberbullying a growing concern, it’s more important than ever to teach the fundamentals of digital citizenship and online safety. Be Internet Awesome provides resources for educators and families to empower young people to be smart, alert, strong, kind, and brave online.Access – with the appropriate guardrails – can open up new avenues of learning, creativity and opportunity for young people. For practical tools and resources to help families explore, learn, and stay protected in an evolving online landscape, check out the Family Guide to Online Safety in 2026 .Google supports Safer Internet Day (SID), a European Commission-led initiative that brings together stakeholders worldwide to promote a safer, more positive internet. SID is organised as part of the European Commission’s Better Internet for Kids initiative.",
+  "author": {
+    "@type": "Person",
+    "name": "Mindy Brooks"
+  },
+  "resources": [
+    "https://services.google.com/fh/files/misc/a_family_guide_to_online_safety_in_2026.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/a_family_guide_to_online_safety_in_2026.pdf",
+      "label": "Family Guide to Online Safety in 2026"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c5a51aa15c3e45c982e6953b0442afc0c32f2e746c290ec2c922b698ad0ff4a9",
+  "word_count": 567,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-day-26",
+  "last_checked_at": "2026-11-16T11:06:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "learners are guided to approach complex problems step-by-step, encouraging critical thinking over shortcuts and answers."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:35+00:00",
+  "content_updated_at": "2026-11-16T11:06:35+00:00",
+  "path": "articles/google/2026/61ac388ab7d1f00a59ea",
+  "classification_input_hash": "388172076ae37e31535647f67cedb4f24faccab28bfcd82d743ce1308ee8cecf"
+}

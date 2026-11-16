@@ -1,0 +1,47 @@
+{
+  "id": "ce8fcefd70fc83c6acad",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/12/use-templates-to-create-files-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Use templates to create files in the Google Docs, Sheets, and Slides mobile apps",
+  "published_at": "2015-12-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7554306086432516797",
+  "aliases": [],
+  "feed_published_at": "2015-12-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/12/use-templates-to-create-files-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-12-15",
+  "content_hash": "9958855edf4e94fc03e757d199ceb65c9a6a9b30bf0b92a91ecd1036fe524e54",
+  "word_count": 234,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/12/use-templates-to-create-files-in-google.html",
+  "last_checked_at": "2026-11-16T11:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "pull together a project proposal in Google Docs, an invoice in Google Sheets, or a case study in Google Slides without spending unnecessary time or resources on formatting"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:22+00:00",
+  "content_updated_at": "2026-11-16T11:13:22+00:00",
+  "path": "articles/google/2015/ce8fcefd70fc83c6acad",
+  "classification_input_hash": "bccbcb0126b97adc331060263ee3e32a6829f96248dd8842c834ff3753a98f15"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "5025eb8e567c0c554c06",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/music-ai-sandbox-now-with-new-features-and-broader-access",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:22+00:00",
+  "title": "Music AI Sandbox, now with new features and broader access",
+  "published_at": "2025-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/music-ai-sandbox-now-with-new-features-and-broader-access",
+  "description": "Google has long collaborated with musicians, producers, and artists in the research and development of music AI tools. Ever since launching the Magenta project, in 2016, we’ve been exploring how AI c…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Lyria team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "baa9c7e490b40333691bc059c9d29fe886691c1c3b20685c3a7917faf54bf68a",
+  "word_count": 232,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/music-ai-sandbox-now-with-new-features-and-broader-access",
+  "last_checked_at": "2026-11-16T11:04:29+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:29+00:00",
+  "content_updated_at": "2026-11-16T11:04:29+00:00",
+  "path": "articles/google/2025/5025eb8e567c0c554c06",
+  "classification_input_hash": "67f10606c5b3c1e9f4b7f5479ef2f66739fa800adf2e701c34b27fc6bb1e2e5b"
+}

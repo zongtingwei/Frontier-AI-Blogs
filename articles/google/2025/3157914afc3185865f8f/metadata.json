@@ -1,0 +1,47 @@
+{
+  "id": "3157914afc3185865f8f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/upcoming-change-to-drive-sharing.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Upcoming Change to Drive Sharing Permissions",
+  "published_at": "2025-09-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2500764097176488857",
+  "aliases": [],
+  "feed_published_at": "2025-09-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/upcoming-change-to-drive-sharing.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-22",
+  "content_hash": "45bb3ccc500ee9fcc9fb2b859b96e7ef9b828266f34d3dad2d6f07f8101711d8",
+  "word_count": 344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/upcoming-change-to-drive-sharing.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Due to the limited access, the owner will still be the only person who can share those pre-existing items."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/3157914afc3185865f8f",
+  "classification_input_hash": "70caba2e70509b056fd8106e1d6747947a83ad96b2ca4e57dbfeadb9cc328f18"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ebe0fcc5b16d10208341",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/02/google-meet-caption-history.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Scroll through live captions and translated captions in Google Meet",
+  "published_at": "2025-02-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6389535803352386786",
+  "aliases": [],
+  "feed_published_at": "2025-02-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/02/google-meet-caption-history.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-02-18",
+  "content_hash": "16698a066fd08b52d8d3526bcb2c0383f943eb327b0eb2e49c8267b8180c3c57",
+  "word_count": 208,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/02/google-meet-caption-history.html",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update makes it possible to scroll back and review the last 30 minutes of captions at your own pace."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/ebe0fcc5b16d10208341",
+  "classification_input_hash": "99fb82c3c5f7b74d85668848103ae8a4fe64c22400da2f5d3fa26ce41174654d"
+}

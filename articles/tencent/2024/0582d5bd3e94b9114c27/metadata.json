@@ -1,0 +1,51 @@
+{
+  "id": "0582d5bd3e94b9114c27",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "OpenAI o1 System Card",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2412.16720",
+  "canonical_url": "https://arxiv.org/pdf/2412.16720",
+  "final_url": "https://arxiv.org/pdf/2412.16720",
+  "aliases": [
+    "https://arxiv.org/pdf/2412.16720"
+  ],
+  "published_at": "2024-12-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2024/0582d5bd3e94b9114c27",
+  "content_hash": "d0ce1f28c5c2e540fdc38cce914de98e46a27b86dab0ebcaefc76000356a5464",
+  "file_hash": "12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a",
+  "file_path": "files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf",
+  "pages": 51,
+  "extraction_quality": {
+    "pages": 51,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a",
+      "content_hash": "d0ce1f28c5c2e540fdc38cce914de98e46a27b86dab0ebcaefc76000356a5464",
+      "path": "files/12718557d4b3bf08fcb180e78fce9df0f174ace5c1ad33b69bac1d6a870fe87a.pdf",
+      "archived_at": "2026-11-16T15:21:46+00:00"
+    }
+  ],
+  "word_count": 17529,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:46+00:00",
+  "last_checked_at": "2026-11-16T15:21:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://hunyuan.tencent.com/blog/100015"
+  ],
+  "content_updated_at": "2026-11-16T15:21:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:46+00:00"
+}

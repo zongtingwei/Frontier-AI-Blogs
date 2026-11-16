@@ -1,0 +1,63 @@
+{
+  "id": "52e8a131f8e18c84d873",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/med-gemma-impact-challenge",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:26+00:00",
+  "title": "Announcing the winners of the MedGemma Impact Challenge",
+  "published_at": "2026-03-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/med-gemma-impact-challenge",
+  "description": "The winners of the MedGemma Impact Challenge demonstrated the potential of Google’s open medical models for solving diverse healthcare challenges.",
+  "author": {
+    "@type": "Person",
+    "name": "Fereshteh Mahvar"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2504.03600",
+    "https://huggingface.co/collections/google/translategemma"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/google/translategemma",
+      "label": "TranslateGemma"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.03600",
+      "label": "MedSAM2"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "3354c3b63a910cca642c2ce274a4ecc1b98c550222bf30fa6b82b0905abd7e73",
+  "word_count": 578,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/med-gemma-impact-challenge",
+  "last_checked_at": "2026-11-16T11:05:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "The system runs entirely on-device, using [MedASR](https://developers.google.com/health-ai-developer-foundations/medasr) for voice input and [TranslateGemma](https://huggingface.co/collections/google/translategemma) for local language output.",
+    "productivity": "uses an agentic workflow to accelerate referrals, turning an hours-long manual retrieval process into a few minutes in rural hospitals.",
+    "life-sciences": "By extracting hypotheses from physician notes and reconciling them against incoming test results, the model assigns confidence scores to flag potential discrepancies or incomplete tests for immediate human review."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:33+00:00",
+  "content_updated_at": "2026-11-16T11:05:33+00:00",
+  "path": "articles/google/2026/52e8a131f8e18c84d873",
+  "classification_input_hash": "65ae225c16cabd78f235ff00ce73497ff0ce8dae0cba7355a2877cbee8f0a51e"
+}

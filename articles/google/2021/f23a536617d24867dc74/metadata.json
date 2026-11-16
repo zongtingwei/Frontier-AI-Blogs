@@ -1,0 +1,47 @@
+{
+  "id": "f23a536617d24867dc74",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/01/better-privacy-when-screen-sharing-chrome.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Better privacy when screen sharing with muted web notifications",
+  "published_at": "2021-01-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6678240276902980159",
+  "aliases": [],
+  "feed_published_at": "2021-01-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/01/better-privacy-when-screen-sharing-chrome.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-01-25",
+  "content_hash": "b44ca96bb96796d84dba6ab760517745d9eb7c62de33a02777c5b535c7c491e2",
+  "word_count": 243,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/01/better-privacy-when-screen-sharing-chrome.html",
+  "last_checked_at": "2026-11-16T11:11:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "prevent sensitive or personal information from accidentally being displayed while sharing your screen"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:36+00:00",
+  "content_updated_at": "2026-11-16T11:11:36+00:00",
+  "path": "articles/google/2021/f23a536617d24867dc74",
+  "classification_input_hash": "a9bab78de950f7ff47234dd364ae0b35ec0a04a5197e9a5343904bac099d0961"
+}

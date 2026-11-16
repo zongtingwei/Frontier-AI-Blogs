@@ -1,0 +1,47 @@
+{
+  "id": "b3f7ec34f4f723a69c7c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/04/update-activate-link-sharing-quickly.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Update: Activate link sharing quickly via the “Get sharable link” icon in Drive web",
+  "published_at": "2016-04-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-64844151737023703",
+  "aliases": [],
+  "feed_published_at": "2016-04-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/04/update-activate-link-sharing-quickly.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-04-05",
+  "content_hash": "dabd694353694d677d5eb547fceef88d4d1a26b43a438ef6f74f157299646b78",
+  "word_count": 123,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/04/update-activate-link-sharing-quickly.html",
+  "last_checked_at": "2026-11-16T11:13:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Turning on link sharing will now require two clicks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:12+00:00",
+  "content_updated_at": "2026-11-16T11:13:12+00:00",
+  "path": "articles/google/2016/b3f7ec34f4f723a69c7c",
+  "classification_input_hash": "98df59bee404bb634193b7b48ae2e6bd69fda01d5ee806d1bd84555415678b9c"
+}

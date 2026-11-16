@@ -1,0 +1,57 @@
+{
+  "id": "182f7f3d95d0a3d068a3",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Red Teaming Language Models with Language Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2202.03286",
+  "canonical_url": "https://arxiv.org/pdf/2202.03286",
+  "final_url": "https://arxiv.org/pdf/2202.03286",
+  "aliases": [
+    "https://arxiv.org/pdf/2202.03286"
+  ],
+  "published_at": "2022-02-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/182f7f3d95d0a3d068a3",
+  "content_hash": "3597bbf0c1a3fc418cfa2eb9c22c70652af0aecce71c89c2bf1fc1f4afc5d5d0",
+  "file_hash": "9d55d0ac9691ff8b9aee8e472dcab867d6650d36b0ae02f94865e3cea3068d51",
+  "file_path": "files/9d55d0ac9691ff8b9aee8e472dcab867d6650d36b0ae02f94865e3cea3068d51.pdf",
+  "pages": 31,
+  "extraction_quality": {
+    "pages": 31,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "9d55d0ac9691ff8b9aee8e472dcab867d6650d36b0ae02f94865e3cea3068d51",
+      "content_hash": "3597bbf0c1a3fc418cfa2eb9c22c70652af0aecce71c89c2bf1fc1f4afc5d5d0",
+      "path": "files/9d55d0ac9691ff8b9aee8e472dcab867d6650d36b0ae02f94865e3cea3068d51.pdf",
+      "archived_at": "2026-11-16T15:30:01+00:00"
+    }
+  ],
+  "word_count": 20620,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:01+00:00",
+  "last_checked_at": "2026-11-16T15:30:01+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/red-teaming-language-models-with-language-models"
+  ],
+  "content_updated_at": "2026-11-16T15:30:01+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:30:01+00:00",
+  "tag_evidence": {
+    "llm": "Red Teaming Language Models with Language Models"
+  },
+  "classification_input_hash": "a8f402b8e34c14793d4c3a0a90b25409a389d5bf2529b1dd3818fe87edbdbdb8"
+}

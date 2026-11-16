@@ -1,0 +1,47 @@
+{
+  "id": "1385f028d7ee22095262",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/07/notification-of-invalid-sharing.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Notification of invalid sharing settings in Google Drive, Docs, Sheets, and Slides",
+  "published_at": "2015-07-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-548122578070598407",
+  "aliases": [],
+  "feed_published_at": "2015-07-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/07/notification-of-invalid-sharing.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-07-20",
+  "content_hash": "443899ec0fcd3e25c652ea43cde1a2ebaa07ab1f113ece51f82b546d8c1eef56",
+  "word_count": 209,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/07/notification-of-invalid-sharing.html",
+  "last_checked_at": "2026-11-16T11:13:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "employees can share files only to the extent allowed by their Google Apps administrators"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:24+00:00",
+  "content_updated_at": "2026-11-16T11:13:24+00:00",
+  "path": "articles/google/2015/1385f028d7ee22095262",
+  "classification_input_hash": "8d6509accccc3f830dd1390297da589fb03e063530a8e75b578c04413fd96c0b"
+}

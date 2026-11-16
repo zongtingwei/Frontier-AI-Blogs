@@ -1,0 +1,47 @@
+{
+  "id": "a2331a52a3ef56d90ad6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/10/hangouts-can-now-be-enabled-for-domains.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Hangouts can now be enabled for domains using Google Apps Vault",
+  "published_at": "2013-10-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1308554418356463881",
+  "aliases": [],
+  "feed_published_at": "2013-10-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/10/hangouts-can-now-be-enabled-for-domains.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-10-21",
+  "content_hash": "f54669bc7d21cb3791de75e723860cec95d4dbb560124a38399e62f2c33189e4",
+  "word_count": 130,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/10/hangouts-can-now-be-enabled-for-domains.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Customers using Google Apps Vault can now activate the new Hangouts in the Admin console"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/a2331a52a3ef56d90ad6",
+  "classification_input_hash": "5eb241fde9f0a5ab6e1eab0ea4bb1b1f6868d39a6b55b916a21ae361fa2ae1a8"
+}

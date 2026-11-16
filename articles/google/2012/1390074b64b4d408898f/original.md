@@ -1,0 +1,11 @@
+# Tune in to I/O Live at 9:30 a.m. PDT on June 27
+
+Source: https://blog.google/innovation-and-ai/technology/developers-tools/tune-in-to-io-live-at-930-am-pdt-on
+
+# Tune in to I/O Live at 9:30 a.m. PDT on June 27
+
+Google I/O, our annual developer conference, begins in just two days, and this year, we’re bringing you more than 130 technical sessions, 20 code labs and 155 Sandbox partners. If you’re not here in San Francisco, you can still sign up for one of our 350+ [I/O Extended](https://developers.google.com/events/io/io-extended) events around the world or tune in to [I/O Live](https://developers.google.com/events/io/io-live) to watch the live stream from wherever you are. **This year’s conference kicks off on June 27 with the first day’s keynote at 9:30 a.m. and the second day’s keynote on June 28 at 10:00 a.m. PDT, so tune in early at [developers.google.com/io](https://developers.google.com/events/io/) to avoid missing the action!**
+
+Bookmark [developers.google.com/io](https://developers.google.com/events/io/) to watch I/O Live from your desktop, or download the [Google I/O mobile app](https://play.google.com/store/apps/details?id=com.google.android.apps.iosched&referrer=utm_source%3Dgoogle%26utm_medium%3Dioliveblogpost%26utm_campaign%3Dio2012) to access the live stream from your phone or tablet. For the truly entrepreneurial, check our [liveblogging gadget](https://developers.google.com/events/io/io-live-gadget-configurator), which lets you add your commentary and the live video feed from the Google I/O keynotes to your blog.
+
+More than [40 sessions](https://developers.google.com/events/io/sessions) on Android, Chrome, Google+ and your favorite APIs will be streamed live, and all remaining session videos will be recorded and available shortly after the conference on [Google Developers Live](https://developers.google.com/live/) and the [conference website](https://developers.google.com/events/io/sessions). Between sessions, we’ll bring you behind-the-scenes footage featuring interviews with Googlers and attendees, tours of the Sandbox and more. The stream will also continue through our After Hours party (June 27 starting at 7:00 p.m. PDT), where we've teamed up with top entertainers, inventors, artists, educators and visionaries from all over the world for an amazing evening.

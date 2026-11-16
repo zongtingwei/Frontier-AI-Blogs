@@ -1,0 +1,47 @@
+{
+  "id": "b6a22cc72f85cb4bed08",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/maps/gemini-google-maps-navigation-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:45+00:00",
+  "title": "New in Maps: Inspiration curated with Gemini, enhanced navigation and more",
+  "published_at": "2024-10-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/maps/gemini-google-maps-navigation-updates",
+  "description": "From helping you explore even more with Immersive View to taking the stress out of your drive, here are updates on Google Maps you won’t want to miss.",
+  "author": {
+    "@type": "Person",
+    "name": "Miriam Daniel"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c2f68d32d10e1f0d36777bcd8e0b1726327143869106e4488f3ee0cc625beac5",
+  "word_count": 1033,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/maps/gemini-google-maps-navigation-updates",
+  "last_checked_at": "2026-11-16T11:34:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "All of these features are made possible thanks to Gemini’s powerful creation, reasoning and summarization capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:55+00:00",
+  "content_updated_at": "2026-11-16T11:34:55+00:00",
+  "path": "articles/google/2024/b6a22cc72f85cb4bed08",
+  "classification_input_hash": "6e94d4f4d679594f1d2542bd6a879a0d67f2b851fd3b8dc34121cc57d3ca454b"
+}

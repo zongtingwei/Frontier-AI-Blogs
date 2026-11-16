@@ -1,0 +1,47 @@
+{
+  "id": "74a35ac027a7522d6a7c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/09/6-new-web-fonts-added-to-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "6 new web fonts added to Google Docs",
+  "published_at": "2010-09-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5105362770207254179",
+  "aliases": [],
+  "feed_published_at": "2010-09-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/09/6-new-web-fonts-added-to-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-09-21",
+  "content_hash": "0bb078cb74f33e5b6ae2d20ae720c08710af90c24f9f9f70012b92935823ef27",
+  "word_count": 69,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/09/6-new-web-fonts-added-to-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using the Google Font API, 6 new web fonts have been added to Google Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/74a35ac027a7522d6a7c",
+  "classification_input_hash": "c881ab3492381992a8534fe716c954eb6a0a927e90a75c6b656512017d8ff8c1"
+}

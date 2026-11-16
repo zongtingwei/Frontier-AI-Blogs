@@ -1,0 +1,54 @@
+{
+  "id": "230a64713b7a49213c2b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/giphy-engineering-intern-goes-gif-stance-google-cloud-vision",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:54+00:00",
+  "title": "A GIPHY engineering intern goes the GIF-stance with Google Cloud Vision",
+  "published_at": "2017-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/giphy-engineering-intern-goes-gif-stance-google-cloud-vision",
+  "description": "In this guest post, a GIPHY summer intern shares the details of her summer project, which was powered by Google Cloud Vision.",
+  "author": {
+    "@type": "Person",
+    "name": "Bethany Davis"
+  },
+  "resources": [
+    "https://github.com/spotify/luigi"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/spotify/luigi",
+      "label": "Luigi"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7ea17ca452a09ca062e4be9eef7295cb26610d63b1b0e4cb0f400220d48ace41",
+  "word_count": 886,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/giphy-engineering-intern-goes-gif-stance-google-cloud-vision",
+  "last_checked_at": "2026-11-16T11:09:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "I was tasked with parsing the data and indexing each GIF, then updating our search query to leverage the new, bolstered metadata."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:01+00:00",
+  "content_updated_at": "2026-11-16T11:09:01+00:00",
+  "path": "articles/google/2017/230a64713b7a49213c2b",
+  "classification_input_hash": "96d270673167d8cf1d298f753a9da997e1b1e52562901a046a8ca09eeacc40ab"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "1484c4417c4d3436f645",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/reach-your-2021-goals-with-custom-apps-no-coding-required",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:07+00:00",
+  "title": "Reach your 2021 goals with custom apps — no coding required",
+  "published_at": "2021-01-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/reach-your-2021-goals-with-custom-apps-no-coding-required",
+  "description": "Experiencing some resolution roadblock? An app made specifically for your goals could renew your motivation.",
+  "author": {
+    "@type": "Person",
+    "name": "Peter Dykstra"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4f7f2b20074b6fc14c2d80853ff06d469e97c35792b60aaa998740709eb3138d",
+  "word_count": 811,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/reach-your-2021-goals-with-custom-apps-no-coding-required",
+  "last_checked_at": "2026-11-16T11:20:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With AppSheet, you can start with a task management app template, to build an app suited exactly to how you like to work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:18+00:00",
+  "content_updated_at": "2026-11-16T11:20:18+00:00",
+  "path": "articles/google/2021/1484c4417c4d3436f645",
+  "classification_input_hash": "d9d3fbaa61e7ff62e6727f9e4213203724c52e7b9e68a8938d705f7b277e7600"
+}

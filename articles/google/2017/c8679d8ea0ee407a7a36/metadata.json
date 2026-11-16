@@ -1,0 +1,108 @@
+{
+  "id": "c8679d8ea0ee407a7a36",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/open-sourcing-sonnet-a-new-library-for-constructing-neural-networks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:13+00:00",
+  "title": "Open sourcing Sonnet - a new library for constructing neural networks",
+  "published_at": "2017-04-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-12",
+  "canonical_url": "https://deepmind.google/blog/open-sourcing-sonnet-a-new-library-for-constructing-neural-networks",
+  "description": "It’s now nearly a year since DeepMind made the decision to switch the entire research organisation to using TensorFlow (TF). It’s proven to be a good choice - many of our models learn significantly f…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Malcolm Reynolds"
+    },
+    {
+      "@type": "Person",
+      "name": "Jack Rae"
+    },
+    {
+      "@type": "Person",
+      "name": "Andreas Fidjeland"
+    },
+    {
+      "@type": "Person",
+      "name": "Fabio Viola"
+    },
+    {
+      "@type": "Person",
+      "name": "Adrià Puigdomènech"
+    },
+    {
+      "@type": "Person",
+      "name": "Frederic Besse"
+    },
+    {
+      "@type": "Person",
+      "name": "Tim Green"
+    },
+    {
+      "@type": "Person",
+      "name": "Sébastien Racanière"
+    },
+    {
+      "@type": "Person",
+      "name": "Gabriel Barth-Maron"
+    },
+    {
+      "@type": "Person",
+      "name": "Diego de Las Casas"
+    }
+  ],
+  "resources": [
+    "http://www.github.com/deepmind/sonnet",
+    "https://arxiv.org/abs/1606.04474",
+    "https://github.com/deepmind/learning-to-learn",
+    "https://github.com/deepmind/sonnet",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/sonnet",
+      "label": "Sonnet"
+    },
+    {
+      "url": "https://github.com/deepmind/learning-to-learn",
+      "label": "code release"
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.04474",
+      "label": "Learning to learn paper"
+    },
+    {
+      "url": "http://www.github.com/deepmind/sonnet",
+      "label": "Github"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5a430d0c4db1fbda802a14d5bef0e5c65c76234e502c9f5b2c3f07a44b356bfa",
+  "word_count": 604,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/open-sourcing-sonnet-a-new-library-for-constructing-neural-networks",
+  "last_checked_at": "2026-11-16T11:06:15+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:15+00:00",
+  "content_updated_at": "2026-11-16T11:06:15+00:00",
+  "path": "articles/google/2017/c8679d8ea0ee407a7a36",
+  "classification_input_hash": "17ec47174778626a6ab9dae80194bb737d8780a6e65d7f73d79a0da6691c64ce"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "e414af0317a567e64355",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/vaccines-how-were-helping",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-01-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:36+00:00",
+  "title": "How we’re helping get vaccines to more people",
+  "published_at": "2021-01-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-01-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/vaccines-how-were-helping",
+  "description": "We’re providing $150M+ to promote vaccine education and equitable distribution, making it easier to find info about the vaccine and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e4c53b64a9e76357d9be76bdff03c2d7de90ac82973ff33955b7eef5d37f410a",
+  "word_count": 878,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/vaccines-how-were-helping",
+  "last_checked_at": "2026-11-16T11:11:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Once vaccines reach their destination, our tools help facilitate pre-screening, scheduling, and follow up.",
+    "life-sciences": "In the coming weeks, COVID-19 vaccination locations will be available in Google Search and Maps, starting with Arizona, Louisiana, Mississippi and Texas, with more states and countries to come."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:43+00:00",
+  "content_updated_at": "2026-11-16T11:11:43+00:00",
+  "path": "articles/google/2021/e414af0317a567e64355",
+  "classification_input_hash": "4fa72a23d8204afd16b0b64dc36516b88166893088b5181665618bd9cc65f89a"
+}

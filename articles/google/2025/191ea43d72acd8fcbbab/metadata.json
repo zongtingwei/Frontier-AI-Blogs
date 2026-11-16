@@ -1,0 +1,46 @@
+{
+  "id": "191ea43d72acd8fcbbab",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-drop-october-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:31+00:00",
+  "title": "Find out what’s new in the Gemini app in October's Gemini Drop.",
+  "published_at": "2025-10-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-24",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-drop-october-2025",
+  "description": "Gemini Drops is our new monthly update on how to get the most out of the Gemini app.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d945ff9082fbae6b37726722cc723f51ea7012d5528d7cd3a1ff62748515d8da",
+  "word_count": 189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-drop-october-2025",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 2.5 Flash updates help provide step-by-step guidance for complex topics. Plus, get more organized responses and better image understanding for your notes or diagrams.",
+    "productivity": "We’ve improved LaTeX rendering in Gemini on the web. You can now easily copy formulas, edit directly in Canvas and download as a polished PDFs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/191ea43d72acd8fcbbab",
+  "classification_input_hash": "015b14a7f8ee8a8ad20e1fb2e2d3bfe3679838b821efc4427de4c34355bd910a"
+}

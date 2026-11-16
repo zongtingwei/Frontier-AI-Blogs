@@ -1,0 +1,49 @@
+{
+  "id": "b1d58ae8e455425d039b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/06/classroom-app-in-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Make Gemini more helpful and relevant to your teaching goals with the Google Classroom app in Gemini",
+  "published_at": "2026-06-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4831726531457185238",
+  "aliases": [],
+  "feed_published_at": "2026-06-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:04:57+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/06/classroom-app-in-gemini.html",
+  "language": "en",
+  "page_published_at": "2026-06-17",
+  "content_hash": "56268f7f08eeb90e3cd72eecb98dbe4f779dc4405ac0e3aab21919a8003e38eb",
+  "word_count": 716,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/06/classroom-app-in-gemini.html",
+  "last_checked_at": "2026-11-16T11:04:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Based on your prompts, Gemini will identify when context from Google Classroom will be relevant, and use it to inform its outputs.",
+    "productivity": "Update assignment titles, descriptions, and more across multiple classes in draft mode, make seating charts, and find old assignments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:57+00:00",
+  "content_updated_at": "2026-11-16T11:04:57+00:00",
+  "path": "articles/google/2026/b1d58ae8e455425d039b",
+  "classification_input_hash": "406f0fe6ec5576c0dd75297213fe8403c04be90248e796bfce205083f766826d"
+}

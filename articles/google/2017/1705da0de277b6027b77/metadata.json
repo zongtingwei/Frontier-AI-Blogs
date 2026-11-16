@@ -1,0 +1,84 @@
+{
+  "id": "1705da0de277b6027b77",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:30+00:00",
+  "title": "DeepMind papers at ICML 2017 (part one)",
+  "published_at": "2017-08-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-10-26",
+  "canonical_url": "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one",
+  "description": "The first of our three-part series, which gives brief descriptions of the papers we are presenting at the ICML 2017 Conference in Sydney, Australia.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1608.05343",
+    "https://arxiv.org/abs/1610.00527",
+    "https://arxiv.org/abs/1703.00522",
+    "https://arxiv.org/abs/1703.03664",
+    "https://arxiv.org/abs/1703.04933",
+    "https://arxiv.org/abs/1703.05449",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1608.05343",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.03664",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.00522",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.05449",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1610.00527",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1703.04933",
+      "label": "paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ca377db137b057205c6bc829710b53af86b8a98e7c5356611eb312f6ee367258",
+  "word_count": 876,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluate the model on class-conditional image generation, text-to-image synthesis, and action-conditional video generation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2017/1705da0de277b6027b77",
+  "classification_input_hash": "6bc065a8dc30c80383ca1bc5e93f0220f6d014683237669672a9f14e6b0ee257"
+}

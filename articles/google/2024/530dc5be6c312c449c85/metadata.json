@@ -1,0 +1,49 @@
+{
+  "id": "530dc5be6c312c449c85",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-video-sources",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:35+00:00",
+  "title": "NotebookLM adds audio and YouTube support, plus easier sharing of Audio Overviews",
+  "published_at": "2024-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-video-sources",
+  "description": "Today, we’re expanding the types of sources you can use with NotebookLM and giving you an easier way to share an Audio Overview.",
+  "author": {
+    "@type": "Person",
+    "name": "Raiza Martin"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f9f493dbc58ec375b0f9cb50db0f850b971b5023944e2c62e7637fa45a56bcba",
+  "word_count": 424,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/notebooklm-audio-video-sources",
+  "last_checked_at": "2026-11-16T11:06:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "When you upload YouTube videos to NotebookLM, it summarizes key concepts and allows for in-depth exploration through inline citations linked directly to the video’s transcript.",
+    "productivity": "You can transform class recordings, handwritten notes and lecture slides into comprehensive study guides with a single click."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:41+00:00",
+  "content_updated_at": "2026-11-16T11:06:41+00:00",
+  "path": "articles/google/2024/530dc5be6c312c449c85",
+  "classification_input_hash": "2b800ae6ba511f1bd5b9adf24852788d337f12bcdde81ca3d36471a1c06c8cb0"
+}

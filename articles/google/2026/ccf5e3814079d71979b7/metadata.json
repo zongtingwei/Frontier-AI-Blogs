@@ -1,0 +1,47 @@
+{
+  "id": "ccf5e3814079d71979b7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/keep-your-sources-up-to-date-with-automatic-Drive-syncing-in-NotebookLM.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Keep your sources up to date with automatic Drive syncing in NotebookLM",
+  "published_at": "2026-05-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7638852699187544941",
+  "aliases": [],
+  "feed_published_at": "2026-05-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:02+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/keep-your-sources-up-to-date-with-automatic-Drive-syncing-in-NotebookLM.html",
+  "language": "en",
+  "page_published_at": "2026-05-26",
+  "content_hash": "1be417af4287f499ce3e31fcd8bff68fe2c0933d17392ffee7743c5b6b54d760",
+  "word_count": 284,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/keep-your-sources-up-to-date-with-automatic-Drive-syncing-in-NotebookLM.html",
+  "last_checked_at": "2026-11-16T11:05:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this update, as the content in your Drive files evolves, the information within the notebook updates automatically to match."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:02+00:00",
+  "content_updated_at": "2026-11-16T11:05:02+00:00",
+  "path": "articles/google/2026/ccf5e3814079d71979b7",
+  "classification_input_hash": "7e554d388315e532bfe602b4b94d64f6660424f5d340be5ba08d0b75f04901fc"
+}

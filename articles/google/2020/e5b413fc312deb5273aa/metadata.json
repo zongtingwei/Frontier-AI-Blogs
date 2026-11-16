@@ -1,0 +1,51 @@
+{
+  "id": "e5b413fc312deb5273aa",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Chip Placement with Deep Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2004.10746",
+  "canonical_url": "https://arxiv.org/pdf/2004.10746",
+  "final_url": "https://arxiv.org/pdf/2004.10746",
+  "aliases": [
+    "https://arxiv.org/pdf/2004.10746"
+  ],
+  "published_at": "2020-04-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2020/e5b413fc312deb5273aa",
+  "content_hash": "ebdf6ecff30fe6f9ef40dc6bd6ebd69165fb9d4666278b051494bb1482967f48",
+  "file_hash": "040c72a4bec5885c7b7fb5f5dfcb6d2d999d7385ab000b72dc4f15848347010a",
+  "file_path": "files/040c72a4bec5885c7b7fb5f5dfcb6d2d999d7385ab000b72dc4f15848347010a.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "040c72a4bec5885c7b7fb5f5dfcb6d2d999d7385ab000b72dc4f15848347010a",
+      "content_hash": "ebdf6ecff30fe6f9ef40dc6bd6ebd69165fb9d4666278b051494bb1482967f48",
+      "path": "files/040c72a4bec5885c7b7fb5f5dfcb6d2d999d7385ab000b72dc4f15848347010a.pdf",
+      "archived_at": "2026-11-16T15:23:45+00:00"
+    }
+  ],
+  "word_count": 9945,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:45+00:00",
+  "last_checked_at": "2026-11-16T15:23:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/how-alphachip-transformed-computer-chip-design"
+  ],
+  "content_updated_at": "2026-11-16T15:23:45+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:45+00:00"
+}

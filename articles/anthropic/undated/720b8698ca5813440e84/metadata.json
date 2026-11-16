@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
-  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
+  "final_url": "https://assets.claude.com/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
   "aliases": [
+    "https://assets.claude.com/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf",
     "https://www-cdn.anthropic.com/files/4zrzovbb/website/02da7f28f74daa1be526d3ded451a4efc86bccdc.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:23+00:00",
-  "last_checked_at": "2026-11-13T15:06:27+00:00",
+  "last_checked_at": "2026-11-16T15:19:25+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/claude-values-models-languages"

@@ -1,0 +1,76 @@
+{
+  "id": "f2570586bfe9085c259e",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/on-the-expressivity-of-markov-reward",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:49+00:00",
+  "title": "On the Expressivity of Markov Reward",
+  "published_at": "2021-12-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/on-the-expressivity-of-markov-reward",
+  "description": "Our main results prove that while reward can express many tasks, there exist instances of each task type that no Markov reward function can capture. We then provide a set of polynomial-time algorithm…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "David Abel"
+    },
+    {
+      "@type": "Person",
+      "name": "Doina Precup"
+    },
+    {
+      "@type": "Person",
+      "name": "Anna Harutyunyan"
+    },
+    {
+      "@type": "Person",
+      "name": "Mark Ho"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Littman"
+    },
+    {
+      "@type": "Person",
+      "name": "Will Dabney"
+    },
+    {
+      "@type": "Person",
+      "name": "Satinder Baveja"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a43d7efb335f17adc35a893e125719396dbb720a99e3ab4ea6efbf79dae1dbc4",
+  "word_count": 707,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/on-the-expressivity-of-markov-reward",
+  "last_checked_at": "2026-11-16T11:03:57+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:57+00:00",
+  "content_updated_at": "2026-11-16T11:03:57+00:00",
+  "path": "articles/google/2021/f2570586bfe9085c259e",
+  "classification_input_hash": "5f0ceae808c6c11b5933b07a38a71c962fa50ea87454a2d9d2a5a666006aefb6"
+}

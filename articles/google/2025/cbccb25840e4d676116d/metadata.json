@@ -1,0 +1,71 @@
+{
+  "id": "cbccb25840e4d676116d",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/how-were-supporting-better-tropical-cyclone-prediction-with-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:22+00:00",
+  "title": "How we're supporting better tropical cyclone prediction with AI",
+  "published_at": "2025-06-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-27",
+  "canonical_url": "https://deepmind.google/blog/how-were-supporting-better-tropical-cyclone-prediction-with-ai",
+  "description": "We’re launching Weather Lab, featuring our experimental cyclone predictions, and we’re partnering with the U.S. National Hurricane Center to support their forecasts and warnings this cyclone season.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Weather Lab team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf?utm_source=&utm_medium=&utm_campaign=&utm_content="
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf?utm_source=&utm_medium=&utm_campaign=&utm_content=",
+      "label": "new paper"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/how-we-re-supporting-better-tropical-cyclone-prediction-with-ai/skillful-joint-probabilistic-weather-forecasting-from-marginals.pdf?utm_source=&utm_medium=&utm_campaign=&utm_content=",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ec434149083994f0e0245283fa514c91a82faff32719e9af9e4f19fd3bd10e5c",
+  "word_count": 1202,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/how-were-supporting-better-tropical-cyclone-prediction-with-ai",
+  "last_checked_at": "2026-11-16T11:02:23+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "NHC expert forecasters are now seeing live predictions from our experimental AI models, alongside other physics-based models and observations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:23+00:00",
+  "content_updated_at": "2026-11-16T11:02:23+00:00",
+  "path": "articles/google/2025/cbccb25840e4d676116d",
+  "classification_input_hash": "d465debd24ca452a0d5a9448ac37473291809d4536282753f4ddb0ffd8ce872d"
+}

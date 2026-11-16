@@ -1,0 +1,54 @@
+{
+  "id": "04c0a223a021baff11dc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/02/updated-version-v15-of-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Updated version (v1.5) of Google Apps Password Sync (GAPS)",
+  "published_at": "2016-02-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8736244866831792444",
+  "aliases": [],
+  "feed_published_at": "2016-02-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/02/updated-version-v15-of-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/google/gaps-support-tool/releases/tag/1.0.1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google/gaps-support-tool/releases/tag/1.0.1",
+      "label": "GAPS support tool"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2016-02-16",
+  "content_hash": "1731d8faa6e3cef61896343662fd4c82165542ff3fee1eb218c6b8084bc8cdc5",
+  "word_count": 191,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/02/updated-version-v15-of-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Improved feedback in the configuration UI to help diagnose issues with authorization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:20+00:00",
+  "content_updated_at": "2026-11-16T11:13:20+00:00",
+  "path": "articles/google/2016/04c0a223a021baff11dc",
+  "classification_input_hash": "fcc5173ef466ca34cf153376b4103e500d8b533af42476b6ab36ffb2c0e79406"
+}

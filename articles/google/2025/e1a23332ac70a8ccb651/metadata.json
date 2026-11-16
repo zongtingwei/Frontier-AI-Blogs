@@ -1,0 +1,47 @@
+{
+  "id": "e1a23332ac70a8ccb651",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/google-meet-live-captions-cantonese.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Google Meet live captions are expanding to Cantonese",
+  "published_at": "2025-10-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3607316934594110477",
+  "aliases": [],
+  "feed_published_at": "2025-10-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/google-meet-live-captions-cantonese.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-09",
+  "content_hash": "7f38181c93793f4e8c54b2ad1629f0990ce0b965f390b3a0ac59e8ff793cc698",
+  "word_count": 190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/google-meet-live-captions-cantonese.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows users to view real-time text of what is being spoken in the meeting, making it easier to follow along and participate."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/e1a23332ac70a8ccb651",
+  "classification_input_hash": "e01f539b9b2407c7431c51b649a0a8390d97cee52c1738aa9cf70a35128867ef"
+}

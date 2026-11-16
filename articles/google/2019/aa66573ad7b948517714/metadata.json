@@ -1,0 +1,80 @@
+{
+  "id": "aa66573ad7b948517714",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/using-wavenet-technology-to-reunite-speech-impaired-users-with-their-original-voices",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:43+00:00",
+  "title": "Using WaveNet technology to reunite speech-impaired users with their original voices",
+  "published_at": "2019-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-03",
+  "canonical_url": "https://deepmind.google/blog/using-wavenet-technology-to-reunite-speech-impaired-users-with-their-original-voices",
+  "description": "As a teenager, Tim Shaw put everything he had into football practice: his dream was to join the NFL. After playing for Penn State in college, his ambitions were finally realised: the Carolina Panther…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yutian Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Norman Casagrande"
+    },
+    {
+      "@type": "Person",
+      "name": "Yu Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Michael Brenner"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1809.10460",
+    "https://arxiv.org/pdf/1809.10460.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1809.10460.pdf",
+      "label": "Sample Efficient Adaptive Text-to-Speech"
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.10460",
+      "label": "Sample Efficient Adaptive Text-to-Speech"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "d5f4bbdc0ce1c0ea29ee0a1d7c600940858714cd8c1f6199e69ac5070079ea85",
+  "word_count": 1707,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/using-wavenet-technology-to-reunite-speech-impaired-users-with-their-original-voices",
+  "last_checked_at": "2026-11-16T11:04:50+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "WaveNet is a generative model trained on many hours of speech and text data from diverse speakers.",
+    "life-sciences": "At DeepMind, we’ve been collaborating with Google and people like Tim Shaw to help develop technologies that can make it easier for people with speech difficulties to communicate."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:50+00:00",
+  "content_updated_at": "2026-11-16T11:04:50+00:00",
+  "path": "articles/google/2019/aa66573ad7b948517714",
+  "classification_input_hash": "d2c230013a080b3b1081e3f212ed6f719e9b11f8ea0c677aa990d336d561ee58"
+}

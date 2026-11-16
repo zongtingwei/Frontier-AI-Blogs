@@ -1,0 +1,47 @@
+{
+  "id": "a968f41aa83828bec571",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-tips-for-parents",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:55+00:00",
+  "title": "5 ways Google parents are using Gemini",
+  "published_at": "2026-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-25",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-tips-for-parents",
+  "description": "How Gemini helps with homework, meal planning and more, so parents have time to focus on the good stuff.",
+  "author": {
+    "@type": "Person",
+    "name": "Chaim Gartenberg"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d48782b7fb92baaf7bdfe2879eace85830c6f79a296ff68731461380af23f966",
+  "word_count": 1013,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-tips-for-parents",
+  "last_checked_at": "2026-11-16T11:04:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "I import the school curriculum and then ask Gemini to generate quizzes to help him check his knowledge,"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:58+00:00",
+  "content_updated_at": "2026-11-16T11:04:58+00:00",
+  "path": "articles/google/2026/a968f41aa83828bec571",
+  "classification_input_hash": "9ab2e56fa1b778a40ede466617f612b831ae3f2bc13f818d4d7cb133bb6fed86"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "c9be88f93c920dfbb4ca",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/more-control-over-gemini-api-costs",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:29+00:00",
+  "title": "Giving you more transparency and control over your Gemini API costs",
+  "published_at": "2026-03-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/more-control-over-gemini-api-costs",
+  "description": "Google introduces new features in AI Studio to enable developers to set monthly spend caps and scale effectively.",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Stephen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "03de4a9a54ec351390b27987e9dc0e9567e97b4f7ce0d4573bf7854b4554a13f",
+  "word_count": 691,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/more-control-over-gemini-api-costs",
+  "last_checked_at": "2026-11-16T11:05:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can monitor usage against three key metrics: Requests Per Minute (RPM), Tokens Per Minute (TPM) and Requests Per Day (RPD), view and filter graphs for these metrics to identify traffic spikes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:36+00:00",
+  "content_updated_at": "2026-11-16T11:05:36+00:00",
+  "path": "articles/google/2026/c9be88f93c920dfbb4ca",
+  "classification_input_hash": "8a40870079ed2bf87bbba36dee5bcca5f53922e2f53a528c10f26c7654c67a37"
+}

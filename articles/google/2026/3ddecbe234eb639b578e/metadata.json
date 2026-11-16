@@ -1,0 +1,43 @@
+{
+  "id": "3ddecbe234eb639b578e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/research-capabilities-intelligence-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:30+00:00",
+  "title": "Research@ 2026: Novel capabilities and intelligence",
+  "published_at": "2026-10-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/research-capabilities-intelligence-2026",
+  "description": "We’re sharing our latest milestones and some of the advanced AI capabilities and intelligence that we’re putting in the hands of experts.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Research"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f7724fbe7059fcec13cd0280da538666a99356ba67fc397b06a1064776d0c94f",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/research-capabilities-intelligence-2026",
+  "last_checked_at": "2026-11-16T11:02:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:37+00:00",
+  "content_updated_at": "2026-11-16T11:02:37+00:00",
+  "path": "articles/google/2026/3ddecbe234eb639b578e",
+  "classification_input_hash": "d880c7a5ff4d2d155dbe41a9d766f4f405c266267b748025efe7e0c8e0e8cfe8"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "37ee11cb48554926b0ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ruth-porat-remarks-asco",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:45+00:00",
+  "title": "AI breakthroughs are bringing hope to cancer research and treatment",
+  "published_at": "2025-06-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/ruth-porat-remarks-asco",
+  "description": "Read Ruth Porat's remarks on AI and cancer research at the American Society of Clinical Oncology.",
+  "author": {
+    "@type": "Person",
+    "name": "Ruth Porat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7f5e40297cf7fefc54ad24a05dea99e20513c1318fbdfce0f8771ab6b96b226d",
+  "word_count": 2930,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/ruth-porat-remarks-asco",
+  "last_checked_at": "2026-11-16T11:08:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Agentic AI systems combine the intelligence of advanced AI with access to tools so they can understand, they can reason, and they can act across complex workflows.",
+    "productivity": "It has the ability to handle tasks like summarizing medical exams, test results, scheduling appointments",
+    "life-sciences": "We developed a deep learning model trained to spot cancer on gigapixel pathology slides, including cases where it might be missed, in particular when reviewed under time constraints."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:52+00:00",
+  "content_updated_at": "2026-11-16T11:08:52+00:00",
+  "path": "articles/google/2025/37ee11cb48554926b0ba",
+  "classification_input_hash": "ef256e3539cd9e6933e4174cf855ff5a16f8e36027b7e0eb63f5fb5e2686ea8b"
+}

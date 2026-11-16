@@ -1,0 +1,47 @@
+{
+  "id": "7cde78e27b35d1f80a24",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/03/expanded-access-for-meet-noise-cancellation.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Expanded access for noise cancellation in Google Meet ",
+  "published_at": "2022-03-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7178770483694686413",
+  "aliases": [],
+  "feed_published_at": "2022-03-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/03/expanded-access-for-meet-noise-cancellation.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-03-23",
+  "content_hash": "549ff7cfa4250bdaa3be2a4f4d69f87d07639270e062e27dab3e804e0d79bfd2",
+  "word_count": 212,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/03/expanded-access-for-meet-noise-cancellation.html",
+  "last_checked_at": "2026-11-16T11:11:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "help improve the quality of meetings by limiting background noise distractions"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:08+00:00",
+  "content_updated_at": "2026-11-16T11:11:08+00:00",
+  "path": "articles/google/2022/7cde78e27b35d1f80a24",
+  "classification_input_hash": "91a8205417c70a2f6a2e6b0687056bbd850f12fc9bf8361daf4e6fb031d929de"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "4cc3e6c17940ac395dfa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-2019-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-02-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:24+00:00",
+  "title": "Cloud Covered: 2019 in Google Cloud",
+  "published_at": "2019-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-02-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-2019-google-cloud",
+  "description": "Cloud computing year in review for 2019: new tools, features, and productivity tips.",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "86a5247450ab713173850de12eb3cce6a40fc3abfb1984a71fa3606d76dbcb47",
+  "word_count": 718,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-2019-google-cloud",
+  "last_checked_at": "2026-11-16T11:20:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Collaboration and productivity tools keep getting better, and in 2019, popular posts explained new ways to be efficient, and new ways to use multiple apps together."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:35+00:00",
+  "content_updated_at": "2026-11-16T11:20:35+00:00",
+  "path": "articles/google/2019/4cc3e6c17940ac395dfa",
+  "classification_input_hash": "f7d0f3869433c971c2da6f310d18da25bfc90e55f767c6218c2e558b81e95e18"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "fd4caa640eadf5a58d45",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/what-full-stack-development-means",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:43+00:00",
+  "title": "What does “full-stack” AI actually mean?",
+  "published_at": "2026-08-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/what-full-stack-development-means",
+  "description": "A Google DeepMind engineer breaks full-stack development into five simple layers and explains how it affects everyday users.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bce9b74ae2fe724cd8175ea90d7727d3db88350076493480a2b68a7e2236e32f",
+  "word_count": 125,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/what-full-stack-development-means",
+  "last_checked_at": "2026-11-16T11:18:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Paige helpfully breaks down full-stack development: infrastructure, security, research, models & tooling, and products."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:02+00:00",
+  "content_updated_at": "2026-11-16T11:18:02+00:00",
+  "path": "articles/google/2026/fd4caa640eadf5a58d45",
+  "classification_input_hash": "5a369bcc264b8060f9f628453d489333745a77299cad4ed1eec27fd03fcda025"
+}

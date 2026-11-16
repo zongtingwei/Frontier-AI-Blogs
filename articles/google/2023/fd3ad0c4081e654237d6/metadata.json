@@ -1,0 +1,47 @@
+{
+  "id": "fd3ad0c4081e654237d6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/05/additional-google-calendar-statuses-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Providing greater visibility with additional Google Calendar statuses in Google Chat",
+  "published_at": "2023-05-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8197741525731845610",
+  "aliases": [],
+  "feed_published_at": "2023-05-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/05/additional-google-calendar-statuses-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-05-02",
+  "content_hash": "d9f48e2c2f30455a18ee1abebbc4b714a3a7227dc53a388cd4e6868b5888ddd8",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/05/additional-google-calendar-statuses-google-chat.html",
+  "last_checked_at": "2026-11-16T11:10:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature gives you a better understanding of others’ availability, helping you plan when to reach out and collaborate."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:36+00:00",
+  "content_updated_at": "2026-11-16T11:10:36+00:00",
+  "path": "articles/google/2023/fd3ad0c4081e654237d6",
+  "classification_input_hash": "bb95b60f16db7d11c5abd6f05564b47024e3a3902468395154e1ffb43d2da313"
+}

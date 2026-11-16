@@ -1,0 +1,47 @@
+{
+  "id": "c2f1fe5f2aabbc84f81c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/11/pin-conversations-in-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Pin conversations in Google Chat",
+  "published_at": "2020-11-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1129373556918115844",
+  "aliases": [],
+  "feed_published_at": "2020-11-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/11/pin-conversations-in-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-11-12",
+  "content_hash": "d23b23a3b85fd83871ca2298f4fdcf09d39827c00b3b493c823c76976aa17217",
+  "word_count": 137,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/11/pin-conversations-in-google-chat.html",
+  "last_checked_at": "2026-11-16T11:11:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This keeps that conversation at the top of your list view in Chat in Gmail"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:42+00:00",
+  "content_updated_at": "2026-11-16T11:11:42+00:00",
+  "path": "articles/google/2020/c2f1fe5f2aabbc84f81c",
+  "classification_input_hash": "c228446ff73b08c195a0f8c6813daf585652443c384d6b1c83a7f5387191fb55"
+}

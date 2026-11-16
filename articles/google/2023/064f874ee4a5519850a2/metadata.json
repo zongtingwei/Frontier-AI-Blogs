@@ -1,0 +1,47 @@
+{
+  "id": "064f874ee4a5519850a2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/gallery-view-for-zoom-interoperability-google-meet-hardware.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": " Gallery view for Zoom interoperability on Google Meet hardware ",
+  "published_at": "2023-08-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2607645955546372853",
+  "aliases": [],
+  "feed_published_at": "2023-08-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/gallery-view-for-zoom-interoperability-google-meet-hardware.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-09",
+  "content_hash": "d154c27c3c3f320bc08a699599d24249c644477f5cdc63bd4f5cb551798bdd27",
+  "word_count": 139,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/gallery-view-for-zoom-interoperability-google-meet-hardware.html",
+  "last_checked_at": "2026-11-16T11:10:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gallery view has replaced Speaker view as the default layout for Zoom calls."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:32+00:00",
+  "content_updated_at": "2026-11-16T11:10:32+00:00",
+  "path": "articles/google/2023/064f874ee4a5519850a2",
+  "classification_input_hash": "aba05ce40d9f3657a304a8f5552d85330a3fea75c1f485bfc693ee0cbdfc27b3"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "dd4a29ad743bd47db0e8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai-global-public-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:13+00:00",
+  "title": "How Google Earth AI’s planetary intelligence is supporting global public health",
+  "published_at": "2026-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai-global-public-health",
+  "description": "An overview of how Google Earth AI is supporting the global health community’s work to predict outbreaks and deliver proactive care.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2510.25954",
+    "https://arxiv.org/pdf/2411.07207"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2411.07207",
+      "label": "PDFM"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.25954",
+      "label": "help"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "bf1d7df4e05722eeec8070cd52bf0fa0f46a42d4b3327ee09a2a5a6babc2a885",
+  "word_count": 695,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai-global-public-health",
+  "last_checked_at": "2026-11-16T11:06:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Including PDFM embeddings significantly raised the predictive accuracy of six-month forecasts, giving local authorities more time to implement preventative measures.",
+    "productivity": "decision-makers spot early warning signs of disease outbreaks and allocate limited resources more efficiently.",
+    "life-sciences": "Earth AI is already in use by researchers to forecast diseases such as dengue fever and cholera, predict clinic utilization in Malawi and identify chronic disease needs in Australia"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:20+00:00",
+  "content_updated_at": "2026-11-16T11:06:20+00:00",
+  "path": "articles/google/2026/dd4a29ad743bd47db0e8",
+  "classification_input_hash": "6ab23bc5fcd79384b952000f9f67d7fb784d5c09272c7007df5206a20193dc1b"
+}

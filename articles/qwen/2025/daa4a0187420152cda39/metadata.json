@@ -1,0 +1,57 @@
+{
+  "id": "daa4a0187420152cda39",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2.5-max",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2.5-max",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2.5-max"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "Qwen2.5-Max: Exploring the Intelligence of Large-scale MoE Model",
+  "published_at": "2025-01-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-28",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2.5-max",
+  "description": "QWEN CHAT API DEMO DISCORD\nIt is widely recognized that continuously scaling both data size and model size can lead to significant improvements in model intelligence. However, the research and industry community has limited experience in effectively scaling extremely large models, whether they are dense or Mixture-of-Expert (MoE) models. Many critical details regarding this scaling process were only disclosed with the recent release of DeepSeek V3. Concurrently, we are developing Qwen2.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://huggingface.co/spaces/Qwen/Qwen2.5-Max-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2.5-Max-Demo",
+      "label": "DEMO"
+    }
+  ],
+  "language": "en",
+  "content_hash": "fd9e1a3675d660252fb4cb9d046c4464b438771a9847922fa20681d15d321310",
+  "word_count": 567,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2.5-max",
+  "last_checked_at": "2026-11-16T11:13:41+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-63bd\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a large-scale MoE model that has been pretrained on over 20 trillion tokens and further post-trained with curated Supervised Fine-Tuning (SFT) and Reinforcement Learning from Human Feedback (RLHF)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:41+00:00",
+  "content_updated_at": "2026-11-16T11:13:41+00:00",
+  "path": "articles/qwen/2025/daa4a0187420152cda39",
+  "classification_input_hash": "e125c2ffcc5b54741eba818016e9817e39f127c61cb11efa1f6b3f1560896020"
+}

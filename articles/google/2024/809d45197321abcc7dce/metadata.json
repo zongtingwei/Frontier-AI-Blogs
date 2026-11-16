@@ -1,0 +1,47 @@
+{
+  "id": "809d45197321abcc7dce",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/google-coalition-for-secure-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:59+00:00",
+  "title": "Introducing the Coalition for Secure AI (CoSAI) and founding member organizations",
+  "published_at": "2024-07-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-coalition-for-secure-ai",
+  "description": "Google announces the Coalition for Secure AI (CoSAI) alongside founding member organizations.",
+  "author": {
+    "@type": "Person",
+    "name": "Heather Adkins"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9e9cb1e4c1069a4e2a142b91457ff375893f3dbe6bf90b95a9b8a123e8310783",
+  "word_count": 592,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/google-coalition-for-secure-ai",
+  "last_checked_at": "2026-11-16T11:08:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This workstream will aim to improve AI security by providing guidance on evaluating provenance, managing third-party model risks, and assessing full AI application provenance"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:06+00:00",
+  "content_updated_at": "2026-11-16T11:08:06+00:00",
+  "path": "articles/google/2024/809d45197321abcc7dce",
+  "classification_input_hash": "e25216590e20ba5c89486b1b81f62a95b958757f5ecee0697980ed0b38fd597c"
+}

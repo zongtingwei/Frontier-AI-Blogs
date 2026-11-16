@@ -1,0 +1,47 @@
+{
+  "id": "faa38aa4adeb2dee0e53",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/03/ten-million-cells-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Google Sheets doubles cell limit ",
+  "published_at": "2022-03-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5207672182162064646",
+  "aliases": [],
+  "feed_published_at": "2022-03-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/03/ten-million-cells-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-03-14",
+  "content_hash": "ea1d580d7204c85ee8c6fc9bf57f982fe522b22e13a7430ee199f9d9aa4857f6",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/03/ten-million-cells-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:11:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "give users the ability to work with their data on a much greater scale in Google Sheets"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:10+00:00",
+  "content_updated_at": "2026-11-16T11:11:10+00:00",
+  "path": "articles/google/2022/faa38aa4adeb2dee0e53",
+  "classification_input_hash": "ed8f26d8c12e7b949eaf0a86237153cdd9e6bd6dd9e63bc9113dd155038fd540"
+}

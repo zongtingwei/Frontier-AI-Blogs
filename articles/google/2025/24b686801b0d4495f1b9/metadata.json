@@ -1,0 +1,47 @@
+{
+  "id": "24b686801b0d4495f1b9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/proactive-summaries-forms-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Get proactive summaries of text responses in Forms",
+  "published_at": "2025-09-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3379089382155497074",
+  "aliases": [],
+  "feed_published_at": "2025-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/proactive-summaries-forms-gemini.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-18",
+  "content_hash": "7ad2a4fa941ae387c0ba3ca76a02e4370ca938717cd69a148f075376704f155e",
+  "word_count": 239,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/proactive-summaries-forms-gemini.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Using Gemini to summarize responses to longer questions helps users more quickly understand the sentiment, analyze feedback, or gain insights from the form without needing to review large amounts of text in detail."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/24b686801b0d4495f1b9",
+  "classification_input_hash": "90deb7a357f3b35ec0c70c34f63d044f265e4cec938542088017b0395255bba0"
+}

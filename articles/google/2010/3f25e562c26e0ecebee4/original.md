@@ -1,0 +1,5 @@
+# iGoogle now replacing the Start Page
+
+Source: https://workspaceupdates.googleblog.com/2010/07/igoogle-now-replacing-start-page.html
+
+The Start Page is being automatically be converted to iGoogle.  The Start Page gadgets your users have configured will be migrated to iGoogle pages, after which users can modify their iGoogle gadgets, tabs and themes.  Your Start Page web address will automatically redirect your users to iGoogle.<br /><br /><b>Editions included:</b><br />Standard, Premier, Education and Partner Editions<br /><br /><b>Languages included:</b><br />All languages supported by the Start Page<br /><br /><b>How to access what's new:</b><br />To reach iGoogle, visit http://partnerpage.google.com/yourdomain.com.  Be sure to replace "yourdomain.com" with your actual domain name.<br /><br /><a href="http://feedburner.google.com/fb/a/mailverify?uri=GoogleAppsUpdates&amp;loc=en_US"><b>Get these product update alerts by email</b></a><br /><a href="http://fusion.google.com/add?source=atgs&feedurl=http%3A//feeds.feedburner.com/GoogleAppsUpdates"><b>Subscribe to the RSS feed of these updates</b></a>

@@ -1,0 +1,47 @@
+{
+  "id": "deeb1e1d875fe32ebe2d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-update-sundar-pichai-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:58+00:00",
+  "title": "The next chapter of our Gemini era",
+  "published_at": "2024-02-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-update-sundar-pichai-2024",
+  "description": "We're bringing Gemini to more Google products. Bard will now be called Gemini, and you can access our most capable AI model, Ultra 1.0, in Gemini Advanced.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3ebd4a67c1d69fca42b0ebb858299167711ed3d09130bbd4069a2658fdfba2ea",
+  "word_count": 605,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-update-sundar-pichai-2024",
+  "last_checked_at": "2026-11-16T11:07:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The largest model Ultra 1.0 is the first to outperform human experts on MMLU (massive multitask language understanding)"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:06+00:00",
+  "content_updated_at": "2026-11-16T11:07:06+00:00",
+  "path": "articles/google/2024/deeb1e1d875fe32ebe2d",
+  "classification_input_hash": "816812f42cdc8337c2f00f60ac866cdb7e944824ee2ea720dc136ee19e84756d"
+}

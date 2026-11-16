@@ -1,0 +1,47 @@
+{
+  "id": "295f9d1e71043907a536",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-one-ai-premium-students-free",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:47+00:00",
+  "title": "College students in the U.S. are now eligible for the best of Google AI — and 2 TB storage — for free",
+  "published_at": "2025-04-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-one-ai-premium-students-free",
+  "description": "Students can get the Google One AI Premium plan for free for 15 months, which includes Gemini Advanced, NotebookLM Plus and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "14af5dd26ed867a8ff3bf6eeb78bdcfe46bc10f1452739d3ea27cb028b4cb6cf",
+  "word_count": 585,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-one-ai-premium-students-free",
+  "last_checked_at": "2026-11-16T11:09:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With one tap, you can create an Audio Overview, make a visual mind map or generate a study guide in seconds."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:54+00:00",
+  "content_updated_at": "2026-11-16T11:09:54+00:00",
+  "path": "articles/google/2025/295f9d1e71043907a536",
+  "classification_input_hash": "848e95201ed5638fa43db2904f3c5687dae5b94173ee6859bb0abfb986bc3ea4"
+}

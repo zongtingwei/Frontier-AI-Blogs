@@ -1,0 +1,47 @@
+{
+  "id": "2ef835f5146aca82dfee",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/09/forms-notifications-addon-gsm.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Form Notifications add-on now available in the G Suite Marketplace",
+  "published_at": "2019-09-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8535133110489982461",
+  "aliases": [],
+  "feed_published_at": "2019-09-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/09/forms-notifications-addon-gsm.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-09-11",
+  "content_hash": "b50645f0f31ebd2fb18eb5ec09989a9ea6438366573c5f694200226fc8b1ebe2",
+  "word_count": 98,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/09/forms-notifications-addon-gsm.html",
+  "last_checked_at": "2026-11-16T11:12:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can use the add-on to receive an email notification once your Google Form has received a set number of responses, or you can use it to send an automated follow-up email"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:08+00:00",
+  "content_updated_at": "2026-11-16T11:12:08+00:00",
+  "path": "articles/google/2019/2ef835f5146aca82dfee",
+  "classification_input_hash": "1cec2d8e9de506b7aabc9c643d1d4a4e8cc0b208f5276a4e35af94f5fe1d4702"
+}

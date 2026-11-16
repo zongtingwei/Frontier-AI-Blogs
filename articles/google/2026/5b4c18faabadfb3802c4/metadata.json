@@ -1,0 +1,68 @@
+{
+  "id": "5b4c18faabadfb3802c4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Gemini 4 Carbon is now available",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
+  "description": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers.",
+  "author": {
+    "@type": "Person",
+    "name": "Koray Kavukcuoglu"
+  },
+  "resources": [
+    "https://github.com/google-gemini/demolab",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/demolab",
+      "label": "front end design skill"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+      "label": "Gemini 4 Carbon Safety and Security report"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf",
+      "label": "model card"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "222089b25a1a8b2823b26b4be16a8f9df60ec30d1a5aaa045781e6d6d813945f",
+  "word_count": 2613,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
+  "last_checked_at": "2026-11-16T11:17:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Carbon is our strongest model with frontier performance in cybersecurity capabilities and long-horizon agentic workflows across complex knowledge work, software engineering, and scientific reasoning.",
+    "productivity": "Across legal, finance, and enterprise operations, Gemini 4 Carbon combines frontier visual understanding, reasoning, and exhaustive retrieval to synthesize grounded insights across large sets of dense documents and data.",
+    "life-sciences": "Gemini 4 Carbon shows strongly improved performance in reasoning across physics, math, and life sciences, synthesizing experimental data, testing hypotheses, and reasoning through multi-step domain problems."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:27+00:00",
+  "content_updated_at": "2026-11-16T11:17:27+00:00",
+  "path": "articles/google/2026/5b4c18faabadfb3802c4",
+  "classification_input_hash": "4a67242b6ee32926d7d626880cffa2f83dfd8218ab453aff8e3cca75c74d8833"
+}

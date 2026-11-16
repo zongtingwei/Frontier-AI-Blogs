@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T07:13:08+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Expanding Gemini in Gmail to more Google Workspace users",
   "published_at": "2026-11-10",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T07:13:32+00:00",
   "content_updated_at": "2026-11-16T07:13:32+00:00",
   "path": "articles/google/2026/3c0619d441f7939574c4",
-  "classification_input_hash": "d9d1880c179fbaf4d995b5409cd41dd1b7a14fc324800eec60d47b997830913f"
+  "classification_input_hash": "d9d1880c179fbaf4d995b5409cd41dd1b7a14fc324800eec60d47b997830913f",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6720281880122032262",
+  "source_language": "en"
 }

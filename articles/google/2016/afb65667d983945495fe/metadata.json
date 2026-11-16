@@ -1,0 +1,47 @@
+{
+  "id": "afb65667d983945495fe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/08/better-tables-and-charts-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Better tables and charts in the Google Docs, Sheets, and Slides Android apps",
+  "published_at": "2016-08-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8720566993027062943",
+  "aliases": [],
+  "feed_published_at": "2016-08-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/08/better-tables-and-charts-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-08-10",
+  "content_hash": "a3f2839bab8ab676e6a82d1c5c531f44f3d32952c528cd255134e774ac89dcb9",
+  "word_count": 207,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/08/better-tables-and-charts-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "make it easy to create tables and improve the look of charts on your mobile phone or tablet"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/afb65667d983945495fe",
+  "classification_input_hash": "1097de4fdf675fc7789dc71c37ffe32bc5e08aafe1d97ca988ef5e0f1aef425e"
+}

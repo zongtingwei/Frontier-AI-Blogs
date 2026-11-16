@@ -1,0 +1,44 @@
+{
+  "id": "bf12166df5690b7c6544",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/workspace-feature-drop-ai-sheets",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-02-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:20+00:00",
+  "title": "Analyze your Google Sheets data faster with this AI update.",
+  "published_at": "2025-02-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-02-28",
+  "canonical_url": "https://blog.google/feed/workspace-feature-drop-ai-sheets",
+  "description": "All Workspace business users now have access to new Gemini capabilities in Sheets, so you can generate insights from your data like correlations, outliers and more. This…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "37c5a2d810906874287616c0b0b103586aeea571d3ee2a34b5305983edd01697",
+  "word_count": 134,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/feed/workspace-feature-drop-ai-sheets",
+  "last_checked_at": "2026-11-16T11:35:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can generate insights from your data like correlations, outliers and more"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:30+00:00",
+  "content_updated_at": "2026-11-16T11:35:30+00:00",
+  "path": "articles/google/2025/bf12166df5690b7c6544",
+  "classification_input_hash": "8ff67c60be7cd0d9703554a249142146c13f68fe505bf7f4614637401514d643"
+}

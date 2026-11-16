@@ -1,0 +1,47 @@
+{
+  "id": "13137f08b01f68321fad",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/google-workspace-public-status-dashboard-and-service-status-alerts-updates.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Updates to Google Workspace Public Status Dashboard and service status alerts",
+  "published_at": "2021-07-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8918745292661562772",
+  "aliases": [],
+  "feed_published_at": "2021-07-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/google-workspace-public-status-dashboard-and-service-status-alerts-updates.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-19",
+  "content_hash": "f585d6b6c6326c29fcaa869fc97e03ff3d9fbe4f5dc48bb6f2aa757d47f5a066",
+  "word_count": 511,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/google-workspace-public-status-dashboard-and-service-status-alerts-updates.html",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This will allow integration with your existing alerting or ticketing systems within your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/13137f08b01f68321fad",
+  "classification_input_hash": "c1db48212b52500dda08a399dbf7ab6365f4002ae10acf555ef7a17b4ded61a1"
+}

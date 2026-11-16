@@ -1,0 +1,47 @@
+{
+  "id": "262d7e1958e00c871609",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/10/google-meet-watermarking-gemini.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "New Watermarking in Google Meet Helps Protect Your Meeting Content",
+  "published_at": "2024-10-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-919390566240819955",
+  "aliases": [],
+  "feed_published_at": "2024-10-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:05+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/10/google-meet-watermarking-gemini.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-10-03",
+  "content_hash": "6416a8e8c187a1775fa36be5444b15bbd292a287d23fa3284bde3599674d15ec",
+  "word_count": 276,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/10/google-meet-watermarking-gemini.html",
+  "last_checked_at": "2026-11-16T11:10:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hosts and co-hosts can turn on watermarking at any time in the meeting. Once watermarking is turned on, it shows on all participants’ screens."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:05+00:00",
+  "content_updated_at": "2026-11-16T11:10:05+00:00",
+  "path": "articles/google/2024/262d7e1958e00c871609",
+  "classification_input_hash": "850c200e2fb5fee946af87204c4c619eeea9349c452c23ef4a1c0540334d50eb"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "9c65ef276c571a0f527d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/tips-from-google-to-stay-safe-while-browsing-the-internet",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:46+00:00",
+  "title": "Building a safer internet, one secure domain at a time",
+  "published_at": "2019-03-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/tips-from-google-to-stay-safe-while-browsing-the-internet",
+  "description": "Google Registry created safe.page so you can learn more about staying safe online. Plus, we’re teaming up with WordPress for a website competition.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Fried"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "aeefc2fbc1d9538699345ccb9b572bac111bd25afd6fdac31e891989183bc4d2",
+  "word_count": 505,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/tips-from-google-to-stay-safe-while-browsing-the-internet",
+  "last_checked_at": "2026-11-16T11:10:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:53+00:00",
+  "content_updated_at": "2026-11-16T11:10:53+00:00",
+  "path": "articles/google/2019/9c65ef276c571a0f527d",
+  "classification_input_hash": "fd6deb2b129ac189061bf123c78ec1e4f52bc0f4c07d3ed9064f918cff003f09"
+}

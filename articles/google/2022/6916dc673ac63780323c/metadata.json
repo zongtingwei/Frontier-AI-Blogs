@@ -1,0 +1,47 @@
+{
+  "id": "6916dc673ac63780323c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/03/blog-post.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Create externally friendly booking pages with appointment scheduling in Google Calendar",
+  "published_at": "2022-03-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7608609494176481393",
+  "aliases": [],
+  "feed_published_at": "2022-03-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:07+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/03/blog-post.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-03-25",
+  "content_hash": "6009a6122e7457ad7cb8e6b6eeddb618bd9929b105a38862ece695ad167ff9a3",
+  "word_count": 346,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/03/blog-post.html",
+  "last_checked_at": "2026-11-16T11:11:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allowing external users, including those without a Google account, to schedule meetings"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:07+00:00",
+  "content_updated_at": "2026-11-16T11:11:07+00:00",
+  "path": "articles/google/2022/6916dc673ac63780323c",
+  "classification_input_hash": "f9bf0c396706c9aa15171869390d9e6c772147720d33471ebaa4770949d1a18a"
+}

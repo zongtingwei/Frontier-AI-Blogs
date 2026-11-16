@@ -1,0 +1,51 @@
+{
+  "id": "7d01b6a4f262c89d30f5",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Improving alignment of dialogue agents via targeted human judgements",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2209.14375",
+  "canonical_url": "https://arxiv.org/pdf/2209.14375",
+  "final_url": "https://arxiv.org/pdf/2209.14375",
+  "aliases": [
+    "https://arxiv.org/pdf/2209.14375"
+  ],
+  "published_at": "2022-09-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/7d01b6a4f262c89d30f5",
+  "content_hash": "b566add752f8a40dd2409bd8b086c88fa534674a8824f201e19c45c2368b14c0",
+  "file_hash": "e7df8fc1e41dfc3b47a781958fc53e6467f3b0ba3b0c10db5040f7924097709a",
+  "file_path": "files/e7df8fc1e41dfc3b47a781958fc53e6467f3b0ba3b0c10db5040f7924097709a.pdf",
+  "pages": 77,
+  "extraction_quality": {
+    "pages": 77,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e7df8fc1e41dfc3b47a781958fc53e6467f3b0ba3b0c10db5040f7924097709a",
+      "content_hash": "b566add752f8a40dd2409bd8b086c88fa534674a8824f201e19c45c2368b14c0",
+      "path": "files/e7df8fc1e41dfc3b47a781958fc53e6467f3b0ba3b0c10db5040f7924097709a.pdf",
+      "archived_at": "2026-11-16T15:31:09+00:00"
+    }
+  ],
+  "word_count": 37665,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:31:09+00:00",
+  "last_checked_at": "2026-11-16T15:31:09+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/building-safer-dialogue-agents"
+  ],
+  "content_updated_at": "2026-11-16T15:31:09+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:31:09+00:00"
+}

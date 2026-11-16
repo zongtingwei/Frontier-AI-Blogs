@@ -1,0 +1,47 @@
+{
+  "id": "312501a23297c391a7ec",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/learning-guide-notebook-lm-workspace-education.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Build a deeper understanding of a topic with Learning Guide in Notebook LM",
+  "published_at": "2025-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4682342325567896141",
+  "aliases": [],
+  "feed_published_at": "2025-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/learning-guide-notebook-lm-workspace-education.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-23",
+  "content_hash": "e683570b117df2136903309de6a17f1bffd6ee17e90162efab3846ddb5bdb51a",
+  "word_count": 219,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/learning-guide-notebook-lm-workspace-education.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Instead of just giving answers, it helps you break down problems step-by-step and adapts explanations to your needs, building a deeper understanding of the subject."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/312501a23297c391a7ec",
+  "classification_input_hash": "62ce895bbc19af438f38c52417780d15ec405e77586ad06353da2c3ad01eda88"
+}

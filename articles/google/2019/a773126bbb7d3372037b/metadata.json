@@ -1,0 +1,47 @@
+{
+  "id": "a773126bbb7d3372037b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/team-drives-improvements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Improvements to organizing and finding Team Drives",
+  "published_at": "2019-04-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3186631579071625260",
+  "aliases": [],
+  "feed_published_at": "2019-04-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:18+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/team-drives-improvements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-16",
+  "content_hash": "97755207190f20c420dc976a23b60a3b14cd5c434804cc1dc53be71f90b36e85",
+  "word_count": 479,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/team-drives-improvements.html",
+  "last_checked_at": "2026-11-16T11:12:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we are introducing improvements to how you organize and find files in Team Drives"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:18+00:00",
+  "content_updated_at": "2026-11-16T11:12:18+00:00",
+  "path": "articles/google/2019/a773126bbb7d3372037b",
+  "classification_input_hash": "401b74ec171865abe6e591c2de722d95e658838e57e62461f2054db21fb6e61b"
+}

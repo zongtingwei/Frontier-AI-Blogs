@@ -1,0 +1,47 @@
+{
+  "id": "eaec50c7d433beb89298",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:41+00:00",
+  "title": "Sharpen your study routine with new Gemini Notebook tools",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026",
+  "description": "An overview of the latest study and learning tools in Gemini Notebook.",
+  "author": {
+    "@type": "Person",
+    "name": "Trond Wuellner"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "429e065f1ba872c20247749207d47806f88d7e7012e6b2445068704f7b957493",
+  "word_count": 460,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026",
+  "last_checked_at": "2026-11-16T11:02:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can follow-up on completed quizzes and flashcards by asking your notebook chat about your performance, helping you figure out where to focus next."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:48+00:00",
+  "content_updated_at": "2026-11-16T11:02:48+00:00",
+  "path": "articles/google/2026/eaec50c7d433beb89298",
+  "classification_input_hash": "b794b012c7c4cf62b08376b3602d45c12b417189fe4adea28677c20c48bbb577"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "54cd42c4a8c70c050704",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini 2.0 Flash Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-2-0-Flash-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 15 April 2025",
+  "date_source": null,
+  "path": "articles/google/undated/54cd42c4a8c70c050704",
+  "content_hash": "e4dac172838db7231103791c45468c2db6ddc5ae37e283e8c58ac86512ea4d1e",
+  "file_hash": "b1575ae4e9dcbc6aef722adab208b9798d26dc39eb2fb63fc7d04bd47b9bd597",
+  "file_path": "files/b1575ae4e9dcbc6aef722adab208b9798d26dc39eb2fb63fc7d04bd47b9bd597.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b1575ae4e9dcbc6aef722adab208b9798d26dc39eb2fb63fc7d04bd47b9bd597",
+      "content_hash": "e4dac172838db7231103791c45468c2db6ddc5ae37e283e8c58ac86512ea4d1e",
+      "path": "files/b1575ae4e9dcbc6aef722adab208b9798d26dc39eb2fb63fc7d04bd47b9bd597.pdf",
+      "archived_at": "2026-11-16T15:20:42+00:00"
+    }
+  ],
+  "word_count": 1543,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:42+00:00",
+  "last_checked_at": "2026-11-16T15:20:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:42+00:00"
+}

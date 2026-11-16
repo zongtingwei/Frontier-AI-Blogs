@@ -1,0 +1,47 @@
+{
+  "id": "d4331743c91c0fb5c4f4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-checks-data-privacy-ai-update",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:04+00:00",
+  "title": "3 things privacy professionals should consider at the intersection of AI and data privacy",
+  "published_at": "2024-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-checks-data-privacy-ai-update",
+  "description": "The Checks team shares three things that privacy professionals should consider when thinking about AI and privacy in 2024.",
+  "author": {
+    "@type": "Person",
+    "name": "Fergus Hurley"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7701af1f979ee6c0adcbb20fe00a11659031591492b3ebb986cf58c463356a7b",
+  "word_count": 895,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-checks-data-privacy-ai-update",
+  "last_checked_at": "2026-11-16T11:07:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "incorporating those principles into all levels of product development and deployment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:11+00:00",
+  "content_updated_at": "2026-11-16T11:07:11+00:00",
+  "path": "articles/google/2024/d4331743c91c0fb5c4f4",
+  "classification_input_hash": "66c15781053d27a4c502ca34d9f56f9d2e9f35f97c3f496c917a9b6004d8dbd0"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5460aa37044f78092e5a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/08/docs-mobile-link-previews-smart-compose.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Google Docs mobile improvements: link previews and Smart Compose",
+  "published_at": "2020-08-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5140056012201889588",
+  "aliases": [],
+  "feed_published_at": "2020-08-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/08/docs-mobile-link-previews-smart-compose.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-08-05",
+  "content_hash": "f9c500ce18df9961e0bb76d6a31a27874a7bec44d547a8becf7dec61aac9be75",
+  "word_count": 554,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/08/docs-mobile-link-previews-smart-compose.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Smart Compose on mobile will help you write documents faster and reduce the chance of spelling and grammatical errors when working on the go."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/5460aa37044f78092e5a",
+  "classification_input_hash": "b88de347920d0d2c7aeb64ca80b181ebbddc4346bb816d9990db012ab5addd22"
+}

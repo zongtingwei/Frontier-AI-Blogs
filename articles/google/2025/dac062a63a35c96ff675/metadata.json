@@ -1,0 +1,58 @@
+{
+  "id": "dac062a63a35c96ff675",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:58+00:00",
+  "title": "WeatherNext 2: Our most advanced weather forecasting model",
+  "published_at": "2025-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2",
+  "description": "The new AI model delivers more efficient, more accurate and higher-resolution global weather predictions.",
+  "author": {
+    "@type": "Person",
+    "name": "The WeatherNext team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2506.10772"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2506.10772",
+      "label": "Functional Generative Network"
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.10772",
+      "label": "Read our paper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4bf6fbb454cad2236c957e0325fd0d1b291f51fa1b4638c0f308b5f96819dd76",
+  "word_count": 926,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-2",
+  "last_checked_at": "2026-11-16T11:18:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a new AI modelling approach called a Functional Generative Network (FGN), which injects ‘noise’ directly into the model architecture"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:08+00:00",
+  "content_updated_at": "2026-11-16T11:18:08+00:00",
+  "path": "articles/google/2025/dac062a63a35c96ff675",
+  "classification_input_hash": "753b901dba02100012ff31b31e767ce5f0d0a29f3d7407e99b7c4565498546f6"
+}

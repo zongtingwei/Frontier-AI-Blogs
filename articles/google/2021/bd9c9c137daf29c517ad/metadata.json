@@ -1,0 +1,47 @@
+{
+  "id": "bd9c9c137daf29c517ad",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/01/release-notes-01-08-2021.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - January 8, 2021",
+  "published_at": "2021-01-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-363037000228255348",
+  "aliases": [],
+  "feed_published_at": "2021-01-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/01/release-notes-01-08-2021.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-01-08",
+  "content_hash": "a896cf99f3005acccf314ba671adac751b5a44ff450870d57951fb93dc396ac6",
+  "word_count": 213,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/01/release-notes-01-08-2021.html",
+  "last_checked_at": "2026-11-16T11:11:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Smart compose and spelling autocorrect are now available when adding comments in Google Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:37+00:00",
+  "content_updated_at": "2026-11-16T11:11:37+00:00",
+  "path": "articles/google/2021/bd9c9c137daf29c517ad",
+  "classification_input_hash": "dfac30771f7ed19200aaf422cb8b87e14d28bdb00ee35d97393c3a495654229d"
+}

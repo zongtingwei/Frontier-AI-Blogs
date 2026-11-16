@@ -1,0 +1,47 @@
+{
+  "id": "80087afab911b52062aa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-in-residence",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-10-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:28+00:00",
+  "title": "How a Google in Residence instructor shaped my computer science career",
+  "published_at": "2023-10-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-10-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-in-residence",
+  "description": "The Google in Residence program pairs Googlers with students at HBCUs and HSIs to share real-world advice about computer science careers.",
+  "author": {
+    "@type": "Person",
+    "name": "Andre Campbell"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f55135f9cf628469c1c099910d634b9687c92a490a3e23d4e22431d6bea39ed6",
+  "word_count": 600,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-in-residence",
+  "last_checked_at": "2026-11-16T11:10:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "I visited Scott’s office hours for homework assignment guidance and, most importantly, interview prep."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:35+00:00",
+  "content_updated_at": "2026-11-16T11:10:35+00:00",
+  "path": "articles/google/2023/80087afab911b52062aa",
+  "classification_input_hash": "e22bdee1446479310587caad724acfd171de0d81fdf0f1624fe8f3a14883fb12"
+}

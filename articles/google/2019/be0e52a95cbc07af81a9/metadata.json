@@ -1,0 +1,47 @@
+{
+  "id": "be0e52a95cbc07af81a9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/powered-by-launchpad",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-08-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:09+00:00",
+  "title": "How local accelerators are powering global startups",
+  "published_at": "2019-08-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-08-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/powered-by-launchpad",
+  "description": "See how Launchpad is helping startups solve global problems by bringing the best of Google to top accelerator partners around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Garrett Wood"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4973570a9eef7afa615d016769eab93edac5db74a11ee9095f95b9ca5c26e4fc",
+  "word_count": 745,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/powered-by-launchpad",
+  "last_checked_at": "2026-11-16T11:12:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We can help food kiosks become more efficient in ordering supplies and developing higher sanitation standards, while also allowing owners to accept mobile payments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:16+00:00",
+  "content_updated_at": "2026-11-16T11:12:16+00:00",
+  "path": "articles/google/2019/be0e52a95cbc07af81a9",
+  "classification_input_hash": "59987c633c0cbeeff2d1e427a4780ddfe2ceb39f719713501d0505b4a920d2a1"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "817c471ccd2000378f7d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/vault-count-api-estimate-size.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Use the Count API to estimate Vault API export sizes",
+  "published_at": "2020-10-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6247967771894106342",
+  "aliases": [],
+  "feed_published_at": "2020-10-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/vault-count-api-estimate-size.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-15",
+  "content_hash": "78482641c9944b82bebd7bc3e2145d2f843aee97d8d6ebe8c7fc09a72af797dd",
+  "word_count": 192,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/vault-count-api-estimate-size.html",
+  "last_checked_at": "2026-11-16T11:11:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can use the number of items to estimate the size of the export, and then choose to proceed with the export or adjust the query to retrieve fewer items."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:43+00:00",
+  "content_updated_at": "2026-11-16T11:11:43+00:00",
+  "path": "articles/google/2020/817c471ccd2000378f7d",
+  "classification_input_hash": "4f91bc33784f60b09f3b2b0f1e0be1025405ee0eb32a0edbb2700124cee8f2fd"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "cb6dd5829498ea46e598",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:06+00:00",
+  "title": "Introducing Gemini: our largest and most capable AI model",
+  "published_at": "2023-12-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai",
+  "description": "Gemini is our most capable and general model, built to be multimodal and optimized for three different sizes: Ultra, Pro and Nano.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2009.03300",
+    "https://arxiv.org/abs/2107.03374",
+    "https://arxiv.org/abs/2311.16502"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.16502",
+      "label": "MMMU"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.03374",
+      "label": "HumanEval"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "753f240cddb1990dbd7bbeda58aa16e9691d1d0dce74abfe50a2e347f8d7127d",
+  "word_count": 2613,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We designed Gemini to be natively multimodal, pre-trained from the start on different modalities. Then we fine-tuned it with additional multimodal data to further refine its effectiveness.",
+    "productivity": "Google AI Studio is a free, web-based developer tool to prototype and launch apps quickly with an API key."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2023/cb6dd5829498ea46e598",
+  "classification_input_hash": "bf9b7a5eac98d51fd10c6b88fbd2960598b4ba720149eec2c813d7f9e5f66b17"
+}

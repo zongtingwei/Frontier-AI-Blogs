@@ -1,0 +1,43 @@
+{
+  "id": "7b4ebf3f41c67cf198fa",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/bringing-the-internet-to-more-indians",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-01-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:49+00:00",
+  "title": "Bringing the Internet to more Indians—starting with 10 million rail passengers a day",
+  "published_at": "2015-09-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-01-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/bringing-the-internet-to-more-indians",
+  "description": "A new project to provide high-speed public Wi-Fi in 400 train stations across India.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "aa0d1af0b3add1dee57f3bd61403781e31e1f3fd193d902ab5f1cd322193d07e",
+  "word_count": 669,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/bringing-the-internet-to-more-indians",
+  "last_checked_at": "2026-11-16T11:12:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:56+00:00",
+  "content_updated_at": "2026-11-16T11:12:56+00:00",
+  "path": "articles/google/2015/7b4ebf3f41c67cf198fa",
+  "classification_input_hash": "0135264d1f1d428f7464851f8a4d5f098c7e9e4f104cb8a89d20fa56525cb1be"
+}

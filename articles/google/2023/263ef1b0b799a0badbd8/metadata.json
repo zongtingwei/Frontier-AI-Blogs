@@ -1,0 +1,47 @@
+{
+  "id": "263ef1b0b799a0badbd8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/11/add-gifs-and-stickers-in-google-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Add GIFs and stickers in Google Slides ",
+  "published_at": "2023-11-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9187698681885059362",
+  "aliases": [],
+  "feed_published_at": "2023-11-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/11/add-gifs-and-stickers-in-google-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-11-06",
+  "content_hash": "f1d3402fb9cea94d4a06ea7188702117c21e8a36232d60e751afdad7e58aa9da",
+  "word_count": 167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/11/add-gifs-and-stickers-in-google-slides.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "GIFs and stickers empower you to build visual, dynamic, and creative presentations"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/263ef1b0b799a0badbd8",
+  "classification_input_hash": "e4369f2bea82dc6941f34da40dcf4ec3391b5792ff1b61e34ee09fa1c4a3346a"
+}

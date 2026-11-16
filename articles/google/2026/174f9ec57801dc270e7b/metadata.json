@@ -1,0 +1,49 @@
+{
+  "id": "174f9ec57801dc270e7b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/how-google-and-taiwan-are-building-an-ai-blueprint-for-public-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:07+00:00",
+  "title": "How Google and Taiwan are building an AI blueprint for public health",
+  "published_at": "2026-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/how-google-and-taiwan-are-building-an-ai-blueprint-for-public-health",
+  "description": "Working with Google, Taiwan uses 20 years of health data and Gemini to bring predictive diabetes care to millions in its  population-wide health system.",
+  "author": {
+    "@type": "Person",
+    "name": "Amy McDonough"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "641a64ed1c46390391c97dbbb3a07c54875f89b8bc57b18ca1482f4e925890e9",
+  "word_count": 632,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/how-google-and-taiwan-are-building-an-ai-blueprint-for-public-health",
+  "last_checked_at": "2026-11-16T11:06:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "This 14,400x efficiency boost allows the system to complete 20,000 evaluations in under 90 minutes, making population-scale risk assessment a scalable tool for public health.",
+    "life-sciences": "The model flags potential data patterns for clinical review and assists doctors to help them intervene before complications occur."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:14+00:00",
+  "content_updated_at": "2026-11-16T11:06:14+00:00",
+  "path": "articles/google/2026/174f9ec57801dc270e7b",
+  "classification_input_hash": "62021625ae252ae4c8ff51abf187bd13ae4259f5754e766e471e8128c12728dc"
+}

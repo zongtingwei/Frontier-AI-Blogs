@@ -1,0 +1,49 @@
+{
+  "id": "4b46cc6d9f262a460e42",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/taking-education-higher-google-cloud-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-11-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:01+00:00",
+  "title": "Taking education higher with Google Cloud Platform",
+  "published_at": "2017-11-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-11-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/taking-education-higher-google-cloud-platform",
+  "description": "Editor’s note: This week the Google team is in Philadelphia for the annual EDUCAUSE conference, a gathering of higher education technology leaders. If you’re at the event, visit us at booth #1100 to see the latest demos of Google Cloud Platform (GCP), G Suite, Jamboard, as well as virtual reality and augmented reality tools. Or follow the action on our @GoogleForEdu account, using the #EDU17 hashtag. If you want to connect with our team but can’t make it to Philadelphia, contact us.I’m continually inspired by all the ways that educational institutions use Google Cloud to expand learning for everyone. Today, eleven years after San Jose City College and Arizona State University became the first to adopt G Suite for Education, we’re announcing that more than 80 million students, faculty and staff now use these tools in higher ed and K12.. Meanwhile, Google Cloud’s product portfolio continues to expand, helping us keep up with educators’ and students’ limitless ideas. Below are a few recent highlights of what institutions have been doing with the help of Google Cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Steven Butschi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "344223f2306dc46fba96ef6ab31bf7c94ea6512bcd92deb3335ecf3abce4d24f",
+  "word_count": 1272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/taking-education-higher-google-cloud-platform",
+  "last_checked_at": "2026-11-16T11:21:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "GCP Education Grants provide computer science (CS) students with hands-on experience with virtualization, containers and other cloud technologies.",
+    "life-sciences": "Using a mathematical and computational approach powered by GCP, the team studied different scenarios under which Zika could spread, projecting its impact on affected populations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:10+00:00",
+  "content_updated_at": "2026-11-16T11:21:10+00:00",
+  "path": "articles/google/2017/4b46cc6d9f262a460e42",
+  "classification_input_hash": "fc83fc62808a6ba946c26786525cbebe6eaa9934b642163cc73d36f8d2958cdb"
+}

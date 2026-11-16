@@ -1,0 +1,52 @@
+{
+  "id": "5d0940484fb887752689",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-and-blizzard-to-release-starcraft-ii-as-an-ai-research-environment",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:27+00:00",
+  "title": "DeepMind and Blizzard to release StarCraft II as an AI research environment",
+  "published_at": "2016-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/deepmind-and-blizzard-to-release-starcraft-ii-as-an-ai-research-environment",
+  "description": "Today at BlizzCon 2016 in Anaheim, California, we announced our collaboration with Blizzard Entertainment to open up StarCraft II to AI and Machine Learning researchers around the world.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Oriol Vinyals"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6c90c38ab5d4cbd8a9e4aa4dd30303131dc5c333a28bd6e26ce5666272097e1f",
+  "word_count": 857,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-and-blizzard-to-release-starcraft-ii-as-an-ai-research-environment",
+  "last_checked_at": "2026-11-16T11:03:34+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:34+00:00",
+  "content_updated_at": "2026-11-16T11:03:34+00:00",
+  "path": "articles/google/2016/5d0940484fb887752689",
+  "classification_input_hash": "418c2efcbcfb5b5ecd322fa7b01a367ae47e5e2f096a8d18979ce450697e663b"
+}

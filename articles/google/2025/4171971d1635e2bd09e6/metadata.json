@@ -1,0 +1,47 @@
+{
+  "id": "4171971d1635e2bd09e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/lab-session-shankar-mahadevan",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:40+00:00",
+  "title": "How Indian music legend Shankar Mahadevan experiments with Music AI Sandbox",
+  "published_at": "2025-04-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/lab-session-shankar-mahadevan",
+  "description": "Go behind the scenes in this new Lab Session and learn how Indian music icon Shankar Mahadevan used Music AI Sandbox to help create the song ''Rubaroo''.",
+  "author": {
+    "@type": "Person",
+    "name": "Arathi Sethumadhavan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6183111a0ea02b267a0e9ccca7a8f1be4273c884b64309ff479957f24b641963",
+  "word_count": 508,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/lab-session-shankar-mahadevan",
+  "last_checked_at": "2026-11-16T11:08:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "He then looped those samples in his digital audio workstation, riffing on vocal melodies, and we went back to Music AI Sandbox to generate additional instrumental elements."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:47+00:00",
+  "content_updated_at": "2026-11-16T11:08:47+00:00",
+  "path": "articles/google/2025/4171971d1635e2bd09e6",
+  "classification_input_hash": "3f6e4023b35dd94b6273e6794f4359673168f533abcaa3c2730932ab5c77abcc"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "4f6fac2b7ce2862b8c08",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/speaker-separation-in-google-meet-for-pixel-7-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Use speaker separation for a more dynamic meeting experience on Pixel 7 devices",
+  "published_at": "2023-04-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4452732635060985156",
+  "aliases": [],
+  "feed_published_at": "2023-04-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/speaker-separation-in-google-meet-for-pixel-7-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-03",
+  "content_hash": "f5195461c5eec1489a4ac6b708c3b2a8cb218d8e59b53b37cc5db52efd74ff80",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/speaker-separation-in-google-meet-for-pixel-7-devices.html",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This makes it easier to distinguish different speakers and hear where they’re coming from for a more immersive, dynamic experience."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/4f6fac2b7ce2862b8c08",
+  "classification_input_hash": "480307706804addff7ae3a7561bbaac78a66e15fe8996a89e83031b8bb1a84c6"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "b8161fa33c7cdb4d7b21",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/4-ways-gemini-enterprise-makes-work-easier-for-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:54+00:00",
+  "title": "4 ways Gemini Enterprise makes work easier for everyone",
+  "published_at": "2025-10-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/4-ways-gemini-enterprise-makes-work-easier-for-everyone",
+  "description": "Here are four ways Gemini Enterprise can help you and your team get time back in your day.",
+  "author": {
+    "@type": "Person",
+    "name": "Maryam Gholami"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1d49787b5d5fbc6db0962ea939606a75e77758b0178da7fef18e0dbeeb980caf",
+  "word_count": 902,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/4-ways-gemini-enterprise-makes-work-easier-for-everyone",
+  "last_checked_at": "2026-11-16T11:19:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "our first multi-modal agents that understand and create text, images, video, and speech",
+    "productivity": "a marketing manager can kickstart a new campaign in minutes instead of days"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:04+00:00",
+  "content_updated_at": "2026-11-16T11:19:04+00:00",
+  "path": "articles/google/2025/b8161fa33c7cdb4d7b21",
+  "classification_input_hash": "7305d670c51dd2e7ebb19e8c9530eb86141f625fdcc67601376440d391e2398d"
+}

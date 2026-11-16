@@ -1,0 +1,43 @@
+{
+  "id": "aacf2ec7966cc6dbf085",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/discover-ai-in-daily-life",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:35+00:00",
+  "title": "An intro to AI, made for students",
+  "published_at": "2022-02-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/discover-ai-in-daily-life",
+  "description": "A new lesson from Google teaches students how artificial intelligence works, and where you see it show up in your every day life.",
+  "author": {
+    "@type": "Person",
+    "name": "Reena Jana"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5206d9cb71692dafbb036c6650e60a4046ba4e440aad1639cafd4d83e549eaa8",
+  "word_count": 436,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/discover-ai-in-daily-life",
+  "last_checked_at": "2026-11-16T11:07:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:42+00:00",
+  "content_updated_at": "2026-11-16T11:07:42+00:00",
+  "path": "articles/google/2022/aacf2ec7966cc6dbf085",
+  "classification_input_hash": "22ea00a32eae8b0046951d5f170f48627f032df3195e2aa112b4192f85d2acfb"
+}

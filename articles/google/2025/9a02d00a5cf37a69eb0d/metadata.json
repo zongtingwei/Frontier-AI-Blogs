@@ -1,0 +1,47 @@
+{
+  "id": "9a02d00a5cf37a69eb0d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/join-client-side-encrypted-meetings-from-google-meet-hardware.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Join a client-side encrypted meeting from a Google Meet Hardware device",
+  "published_at": "2025-07-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6459744324894880563",
+  "aliases": [],
+  "feed_published_at": "2025-07-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/join-client-side-encrypted-meetings-from-google-meet-hardware.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-02",
+  "content_hash": "21f3b5c90bffa9ad6304e2f876e0ffc0ed6977a575181f65f3ce06f75b085024",
+  "word_count": 436,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/join-client-side-encrypted-meetings-from-google-meet-hardware.html",
+  "last_checked_at": "2026-11-16T11:09:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Follow the additional instructions displayed on the room unit to authenticate on your personal device."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:41+00:00",
+  "content_updated_at": "2026-11-16T11:09:41+00:00",
+  "path": "articles/google/2025/9a02d00a5cf37a69eb0d",
+  "classification_input_hash": "8c2a2337c04d4cd48361647817d1fe91a5fff68a54f254d2f849702c011a63e8"
+}

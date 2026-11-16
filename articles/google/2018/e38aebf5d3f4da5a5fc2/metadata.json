@@ -1,0 +1,47 @@
+{
+  "id": "e38aebf5d3f4da5a5fc2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/08/add-buttons-to-sites-more-clicks.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Easily add buttons to improve links in new Google Sites",
+  "published_at": "2018-08-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2893985326839208945",
+  "aliases": [],
+  "feed_published_at": "2018-08-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/08/add-buttons-to-sites-more-clicks.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-08-29",
+  "content_hash": "5c04d80a95076c2940d8845125cd8469bff007e7de8ec4afb9b35c24590aee8d",
+  "word_count": 245,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/08/add-buttons-to-sites-more-clicks.html",
+  "last_checked_at": "2026-11-16T11:12:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These are clickable graphics which link to other content within your site or at an external URL."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:33+00:00",
+  "content_updated_at": "2026-11-16T11:12:33+00:00",
+  "path": "articles/google/2018/e38aebf5d3f4da5a5fc2",
+  "classification_input_hash": "024b4b839312cd5d9a2be93038d818f5b110f266c64d7305282b900fc61b6072"
+}

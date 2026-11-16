@@ -1,0 +1,47 @@
+{
+  "id": "7d75b356e5ecd6670647",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-30-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - May 30, 2025",
+  "published_at": "2025-05-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6937056512999951236",
+  "aliases": [],
+  "feed_published_at": "2025-05-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-30-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-30",
+  "content_hash": "c4e3c5c8926442a0637390a52935b8c5ff46de249ec9f1c151cfa19d42879efa",
+  "word_count": 794,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-30-2025.html",
+  "last_checked_at": "2026-11-16T11:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re adding a new setting to Google Forms which will allow form responders to contact form owners."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:43+00:00",
+  "content_updated_at": "2026-11-16T11:09:43+00:00",
+  "path": "articles/google/2025/7d75b356e5ecd6670647",
+  "classification_input_hash": "7dff0ef30f41b256032d2b5d9f94d970c89730c7cd87f7d53dc1546fd06af644"
+}

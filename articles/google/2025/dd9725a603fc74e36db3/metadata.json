@@ -1,0 +1,49 @@
+{
+  "id": "dd9725a603fc74e36db3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-ai-pro-students-learning",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-09-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "title": "Bringing the best of AI to college students for free",
+  "published_at": "2025-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-09-10",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-ai-pro-students-learning",
+  "description": "We’re committing $1 billion for AI training and resources and rolling out our most advanced AI tools for learning to students for free.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4b77fe1a17d3ccff35250c66da1649bf91cc09416ad117bd82721d8b872ea2a5",
+  "word_count": 891,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-ai-pro-students-learning",
+  "last_checked_at": "2026-11-16T11:09:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a new mode in Gemini that acts as a learning companion guiding you with questions and step-by-step support instead of just giving you the answer.",
+    "productivity": "Using Gemini 2.5 Pro, students can work through things like complex math problems, structure arguments, get started on an essay, prep for a test, get homework help and a lot more."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:40+00:00",
+  "content_updated_at": "2026-11-16T11:09:40+00:00",
+  "path": "articles/google/2025/dd9725a603fc74e36db3",
+  "classification_input_hash": "6d044c1bf7f4d87572cc23910e462965a20a7c80973eec2ae492daac8b7bce23"
+}

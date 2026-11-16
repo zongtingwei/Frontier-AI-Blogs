@@ -1,0 +1,47 @@
+{
+  "id": "fc6f9b294c97d5974092",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/photo-to-video",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:13+00:00",
+  "title": "Turn your photos into videos in Gemini",
+  "published_at": "2025-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-22",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/photo-to-video",
+  "description": "You can now transform your photos into eight-second videos using Veo 3.",
+  "author": {
+    "@type": "Person",
+    "name": "David Sharon"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d2685707af0138b9f08da6c749bfc4d388a7c2a832caa68923947a87c4b6a329",
+  "word_count": 406,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/photo-to-video",
+  "last_checked_at": "2026-11-16T11:09:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Then, describe the scene and any audio instructions, and watch as your still image transforms into a dynamic video."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:20+00:00",
+  "content_updated_at": "2026-11-16T11:09:20+00:00",
+  "path": "articles/google/2025/fc6f9b294c97d5974092",
+  "classification_input_hash": "9d1a8694b14c00e426303548e0b7ed9554d33b02e5949ab149b6ae07678d591c"
+}

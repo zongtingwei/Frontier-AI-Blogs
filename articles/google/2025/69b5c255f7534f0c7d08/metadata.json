@@ -1,0 +1,47 @@
+{
+  "id": "69b5c255f7534f0c7d08",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/context-aware-access-levels-warn-mode.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Deploy Context-Aware Access levels in “Warn” mode",
+  "published_at": "2025-08-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6316685561198415990",
+  "aliases": [],
+  "feed_published_at": "2025-08-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/context-aware-access-levels-warn-mode.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-11",
+  "content_hash": "fd831d83a31c50763f473844228ec48ae94dd664dcdc1c08661682ff55f2ca0d",
+  "word_count": 389,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/context-aware-access-levels-warn-mode.html",
+  "last_checked_at": "2026-11-16T11:09:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "“Warn mode” can be assigned to existing CAA levels and new access levels in the Admin console. CAA levels can be applied at the OU and Group levels."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:37+00:00",
+  "content_updated_at": "2026-11-16T11:09:37+00:00",
+  "path": "articles/google/2025/69b5c255f7534f0c7d08",
+  "classification_input_hash": "86a6ee3f2d44276c67bef32de59c0e5d5baff7339cbdc97a64236211b750883e"
+}

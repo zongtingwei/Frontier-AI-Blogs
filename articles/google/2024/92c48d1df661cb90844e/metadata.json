@@ -1,0 +1,47 @@
+{
+  "id": "92c48d1df661cb90844e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/shared-drive-access-business-starter.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Business Starter customers will soon have access to shared drives ",
+  "published_at": "2024-08-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1131086221212344046",
+  "aliases": [],
+  "feed_published_at": "2024-08-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/shared-drive-access-business-starter.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-26",
+  "content_hash": "9e26976fb589c7d4f6d722adc67c7be1a358403f4d10865ef34c78343f0a6a66",
+  "word_count": 522,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/shared-drive-access-business-starter.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Every member of a shared drive can explore and collaborate in the same files. You can also add users outside your team or organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/92c48d1df661cb90844e",
+  "classification_input_hash": "9aaa68b191d24c6b7ac175c1496b07d8206c43e74719a1efa235120c4f1fa5b2"
+}

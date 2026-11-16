@@ -1,0 +1,51 @@
+{
+  "id": "a4f6c5c204ace6fe22b6",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Quantum computation of stopping power for inertial fusion target design",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2308.12352v1",
+  "canonical_url": "https://arxiv.org/pdf/2308.12352v1",
+  "final_url": "https://arxiv.org/pdf/2308.12352v1",
+  "aliases": [
+    "https://arxiv.org/pdf/2308.12352v1"
+  ],
+  "published_at": "2023-08-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/a4f6c5c204ace6fe22b6",
+  "content_hash": "d990f166f83505c344e18ee0ecc2bb46dab790685247e6ac8223a3f64896547d",
+  "file_hash": "93ef6148f93419e985f95fe3d5da667431fc23b0433cbde23b4e305b56e85db1",
+  "file_path": "files/93ef6148f93419e985f95fe3d5da667431fc23b0433cbde23b4e305b56e85db1.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "93ef6148f93419e985f95fe3d5da667431fc23b0433cbde23b4e305b56e85db1",
+      "content_hash": "d990f166f83505c344e18ee0ecc2bb46dab790685247e6ac8223a3f64896547d",
+      "path": "files/93ef6148f93419e985f95fe3d5da667431fc23b0433cbde23b4e305b56e85db1.pdf",
+      "archived_at": "2026-11-16T15:34:01+00:00"
+    }
+  ],
+  "word_count": 26006,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:34:02+00:00",
+  "last_checked_at": "2026-11-16T15:34:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/research/google-gesda-and-xprize-launch-new-competition-in-quantum-applications"
+  ],
+  "content_updated_at": "2026-11-16T15:34:02+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:34:02+00:00"
+}

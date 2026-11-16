@@ -1,0 +1,51 @@
+{
+  "id": "4aaa2581e194796eb5dd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/ai-breakthroughs-transforming-industries-finance",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:34+00:00",
+  "title": "AI breakthroughs are transforming industries, from healthcare to finance",
+  "published_at": "2025-08-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/ai-breakthroughs-transforming-industries-finance",
+  "description": "Remarks from Ruth Porat, President and Chief Investment Officer, Alphabet and Google at the Jackson Hole Economic Symposium.",
+  "author": {
+    "@type": "Person",
+    "name": "Ruth Porat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "570fe789144956c75e78c567738fda9b79a6ecf597ac44728249591f39a8f98f",
+  "word_count": 2860,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/ai-breakthroughs-transforming-industries-finance",
+  "last_checked_at": "2026-11-16T11:08:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "systems that combine the intelligence of advanced AI models with access to tools, so they can hoover in information and understand, reason, and act across complex workflows",
+    "productivity": "With NotebookLM, you can load reports, articles, videos, audio files into it — and it will ingest and analyze. You can ask it to spot trends, or pluck out details.",
+    "life-sciences": "Google developed a deep learning model trained to spot cancer on pathology slides, including cases where it might be missed when reviewed under time constraints."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:41+00:00",
+  "content_updated_at": "2026-11-16T11:08:41+00:00",
+  "path": "articles/google/2025/4aaa2581e194796eb5dd",
+  "classification_input_hash": "f9cfba3d6bb267e5a54eaa4c1559ce0d44f7c67b9d4b8b02d331092b5526b899"
+}

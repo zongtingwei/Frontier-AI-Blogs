@@ -1,0 +1,43 @@
+{
+  "id": "3d47898c97c68ff7a089",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/presenting-eclipse-megamovie",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-08-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "title": "Presenting the Eclipse Megamovie",
+  "published_at": "2017-08-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-08-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/presenting-eclipse-megamovie",
+  "description": "We’re pleased to present the Eclipse Megamovie, a continuous view of the corona during the eclipse.",
+  "author": {
+    "@type": "Person",
+    "name": "Calvin Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6f74a0686794eb032aa17e41dac896423cd680055bd3b42de9663ea60bd2e205",
+  "word_count": 248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/presenting-eclipse-megamovie",
+  "last_checked_at": "2026-11-16T11:12:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:59+00:00",
+  "content_updated_at": "2026-11-16T11:12:59+00:00",
+  "path": "articles/google/2017/3d47898c97c68ff7a089",
+  "classification_input_hash": "3569d604404436f7e46788d8af36317bcfdcd115b208ac73402a47364b297f78"
+}

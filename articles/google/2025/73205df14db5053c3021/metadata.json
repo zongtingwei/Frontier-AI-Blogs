@@ -1,0 +1,46 @@
+{
+  "id": "73205df14db5053c3021",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-now-available",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-09-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:22+00:00",
+  "title": "Jules, our asynchronous coding agent, is now available for everyone.",
+  "published_at": "2025-08-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-09-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-now-available",
+  "description": "Jules is officially out of beta and launching publicly, powered by Gemini 2.5.During the beta, thousands of developers tackled tens of thousands of tasks, resulting in o…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "679f3e4044faae904f2212bd7e28ef9ba3c21451b16a3808e3b1f2101280883d",
+  "word_count": 246,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules-now-available",
+  "last_checked_at": "2026-11-16T11:19:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Jules now uses the advanced thinking capabilities of Gemini 2.5 Pro to develop coding plans, resulting in higher-quality code outputs.",
+    "productivity": "thousands of developers tackled tens of thousands of tasks, resulting in over 140,000 code improvements"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:32+00:00",
+  "content_updated_at": "2026-11-16T11:19:32+00:00",
+  "path": "articles/google/2025/73205df14db5053c3021",
+  "classification_input_hash": "8d68d59e0dd7bafb33052e87bfe42f3ec5511f8889da0421e9b2019994a69671"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "7434e5ef13e176d2ba04",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/google-workspace-for-education",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-02-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:35+00:00",
+  "title": "More options for learning with Google Workspace for Education",
+  "published_at": "2021-02-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-02-17",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/google-workspace-for-education",
+  "description": "We’re announcing the next era of G Suite for Education: Introducing Google Workspace for Education.",
+  "author": {
+    "@type": "Person",
+    "name": "Shantanu Sinha"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9a4d73c972bb04bce9e0a602c3b19df018fc730405becc8551e2a9117b6b3789",
+  "word_count": 1120,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/google-workspace-for-education",
+  "last_checked_at": "2026-11-16T11:35:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:45+00:00",
+  "content_updated_at": "2026-11-16T11:35:45+00:00",
+  "path": "articles/google/2021/7434e5ef13e176d2ba04",
+  "classification_input_hash": "3b05c2fc6b576d7ecce583b4f1e718230bd8724fd604ff1ab25b479cd8e1ebf9"
+}

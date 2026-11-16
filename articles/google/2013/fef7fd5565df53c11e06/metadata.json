@@ -1,0 +1,47 @@
+{
+  "id": "fef7fd5565df53c11e06",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2013/05/transition-to-new-google-groups-user.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Transition to the new Google Groups user interface",
+  "published_at": "2013-05-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6524219702870283869",
+  "aliases": [],
+  "feed_published_at": "2013-05-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2013/05/transition-to-new-google-groups-user.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2013-05-07",
+  "content_hash": "311beaa213a50b7feb753ea2b381ed26cc40281aafc866fe883a1a4d28f7b4a8",
+  "word_count": 132,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2013/05/transition-to-new-google-groups-user.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ability to move posts to a different discussion, mark it as a duplicate or assign it to someone"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2013/fef7fd5565df53c11e06",
+  "classification_input_hash": "74292d99d716db5d7e6c14ff1516011c467da1d7eb635ad94a091a3b9a3bf2ec"
+}

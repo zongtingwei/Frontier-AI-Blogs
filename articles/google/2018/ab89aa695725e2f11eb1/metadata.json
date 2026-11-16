@@ -1,0 +1,43 @@
+{
+  "id": "ab89aa695725e2f11eb1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/datally-four-new-ways-to-save",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:39+00:00",
+  "title": "Four new ways to save data with Datally",
+  "published_at": "2018-06-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/datally-four-new-ways-to-save",
+  "description": "More ways to save data",
+  "author": {
+    "@type": "Person",
+    "name": "Shardul Deo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "df9578a9c5b345897faf35317520025bbddd62b501f325e051bf571fd736d438",
+  "word_count": 355,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/datally-four-new-ways-to-save",
+  "last_checked_at": "2026-11-16T11:12:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:46+00:00",
+  "content_updated_at": "2026-11-16T11:12:46+00:00",
+  "path": "articles/google/2018/ab89aa695725e2f11eb1",
+  "classification_input_hash": "b63e5ba730ecce15b5afb128af8eb1a73a8d4fbbd044f35d2b74e63fc7d97241"
+}

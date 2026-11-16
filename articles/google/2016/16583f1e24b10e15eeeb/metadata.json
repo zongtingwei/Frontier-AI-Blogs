@@ -1,0 +1,51 @@
+{
+  "id": "16583f1e24b10e15eeeb",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Safe and efficient off-policy reinforcement learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.02647",
+  "canonical_url": "https://arxiv.org/pdf/1606.02647",
+  "final_url": "https://arxiv.org/pdf/1606.02647",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.02647"
+  ],
+  "published_at": "2016-11-07",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/16583f1e24b10e15eeeb",
+  "content_hash": "de009bd37a29ae7fdb991ab6410aac45d14220814362a9bafa3cba6d44d2f88d",
+  "file_hash": "0b19fc1e30bfb2093c59bd5673559cf1a1398cd2c8245db7768706fb21cc9214",
+  "file_path": "files/0b19fc1e30bfb2093c59bd5673559cf1a1398cd2c8245db7768706fb21cc9214.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0b19fc1e30bfb2093c59bd5673559cf1a1398cd2c8245db7768706fb21cc9214",
+      "content_hash": "de009bd37a29ae7fdb991ab6410aac45d14220814362a9bafa3cba6d44d2f88d",
+      "path": "files/0b19fc1e30bfb2093c59bd5673559cf1a1398cd2c8245db7768706fb21cc9214.pdf",
+      "archived_at": "2026-11-16T15:24:53+00:00"
+    }
+  ],
+  "word_count": 10716,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:53+00:00",
+  "last_checked_at": "2026-11-16T15:24:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-1"
+  ],
+  "content_updated_at": "2026-11-16T15:24:53+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:53+00:00"
+}

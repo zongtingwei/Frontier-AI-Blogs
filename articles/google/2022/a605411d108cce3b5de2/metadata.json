@@ -1,0 +1,47 @@
+{
+  "id": "a605411d108cce3b5de2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/07/improving-workspace-experience-on-large-screen-android-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Improving the Google Workspace experience on large screen Android devices",
+  "published_at": "2022-07-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2418874782493940707",
+  "aliases": [],
+  "feed_published_at": "2022-07-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/07/improving-workspace-experience-on-large-screen-android-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-07-25",
+  "content_hash": "4e1255a7669bf2b833efda668fbbdf030f5d48097545b768deb0bd7cac618c5b",
+  "word_count": 424,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/07/improving-workspace-experience-on-large-screen-android-devices.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re adding several new features and functionality to products like Google Drive, Docs, Sheets, Slides, and Keep on Android devices"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/a605411d108cce3b5de2",
+  "classification_input_hash": "747dabab59294bf9940a0e2d51ae04b5bbc6f5278d4ba7f352ac95e1ebfdb8a3"
+}

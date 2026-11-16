@@ -1,0 +1,51 @@
+{
+  "id": "e493f3a88b382f488ca4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "ALOHA Unleashed: A Simple Recipe for Robot Dexterity",
+  "description": null,
+  "url": "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+  "canonical_url": "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+  "final_url": "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf",
+  "aliases": [
+    "https://aloha-unleashed.github.io/assets/aloha_unleashed.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/e493f3a88b382f488ca4",
+  "content_hash": "7215aacc55361445bcd9ea13e9c05efe4e06374ea984153071855ec4ff7c73db",
+  "file_hash": "f37b81b45acc5812327eef2afe4b2c81c15ac0d97b49759406edc1d365f5fd97",
+  "file_path": "files/f37b81b45acc5812327eef2afe4b2c81c15ac0d97b49759406edc1d365f5fd97.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f37b81b45acc5812327eef2afe4b2c81c15ac0d97b49759406edc1d365f5fd97",
+      "content_hash": "7215aacc55361445bcd9ea13e9c05efe4e06374ea984153071855ec4ff7c73db",
+      "path": "files/f37b81b45acc5812327eef2afe4b2c81c15ac0d97b49759406edc1d365f5fd97.pdf",
+      "archived_at": "2026-11-16T15:23:15+00:00"
+    }
+  ],
+  "word_count": 8008,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:15+00:00",
+  "last_checked_at": "2026-11-16T15:23:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/advances-in-robot-dexterity"
+  ],
+  "content_updated_at": "2026-11-16T15:23:15+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:15+00:00"
+}

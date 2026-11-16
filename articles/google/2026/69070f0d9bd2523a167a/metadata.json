@@ -1,0 +1,47 @@
+{
+  "id": "69070f0d9bd2523a167a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/media-teacher-gemini",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "Technology helps my students balance big creative ideas with tight deadlines.",
+  "published_at": "2026-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-05",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/media-teacher-gemini",
+  "description": "Students use Google Drive for video assets and Sheets for production timelines to meet tight deadlines. See how these tools boost classroom output.",
+  "author": {
+    "@type": "Person",
+    "name": "Michelle Bruno"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dd1c1d4e1019ec765a0736a456599ac9875e2845874e72362cf355c94f731f4c",
+  "word_count": 169,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/media-teacher-gemini",
+  "last_checked_at": "2026-11-16T11:34:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we use Google Sheets to assign tasks and manage production timelines"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:35+00:00",
+  "content_updated_at": "2026-11-16T11:34:35+00:00",
+  "path": "articles/google/2026/69070f0d9bd2523a167a",
+  "classification_input_hash": "ba09586b423309d21b865ce5378f9ec432a61dcb651a28f2805121b266b85a8d"
+}

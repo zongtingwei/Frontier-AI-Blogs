@@ -1,0 +1,74 @@
+{
+  "id": "996ebf42db86607d0b91",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/how-weathernext-helped-the-national-hurricane-center-better-predict-hurricane-melissas-historic-landfall-in-jamaica",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:07+00:00",
+  "title": "How WeatherNext helped the National Hurricane Center better predict Hurricane Melissa’s historic landfall in Jamaica",
+  "published_at": "2026-05-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/how-weathernext-helped-the-national-hurricane-center-better-predict-hurricane-melissas-historic-landfall-in-jamaica",
+  "description": "Discover how our WeatherNext AI model helps the National Hurricane Center predict Hurricane Melissa's Category 5 landfall in Jamaica",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "WeatherNext team"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://www.nhc.noaa.gov/data/tcr/AL132025_Melissa.pdf",
+    "https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf",
+      "label": "NHC’s annual verification report"
+    },
+    {
+      "url": "https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf",
+      "label": "NHC’s annual verification report"
+    },
+    {
+      "url": "https://www.nhc.noaa.gov/data/tcr/AL132025_Melissa.pdf",
+      "label": "Read the NHC’s report on Hurricane Melissa"
+    },
+    {
+      "url": "https://www.nhc.noaa.gov/verification/pdfs/Verification_2025.pdf",
+      "label": "Read the NHC’s report on the 2025 hurricane season"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "050690236ae3694267ce715522f0bde407434e2b930cbd9d805e94ee74ebefcd",
+  "word_count": 1099,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/how-weathernext-helped-the-national-hurricane-center-better-predict-hurricane-melissas-historic-landfall-in-jamaica",
+  "last_checked_at": "2026-11-16T11:04:14+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Supported by WeatherNext’s predictions, along with physics-based models like HAFS, and real-time data from satellites and hurricane hunters, the NHC was able to provide the Meteorological Service Jamaica with unprecedented lead time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:14+00:00",
+  "content_updated_at": "2026-11-16T11:04:14+00:00",
+  "path": "articles/google/2026/996ebf42db86607d0b91",
+  "classification_input_hash": "1867d355a7e53a533dcee12c4cca220c40d4e6c00eef38734025681032ba7ce7"
+}

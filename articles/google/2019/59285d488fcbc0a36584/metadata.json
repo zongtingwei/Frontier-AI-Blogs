@@ -1,0 +1,52 @@
+{
+  "id": "59285d488fcbc0a36584",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "ML for Flood Forecasting at Scale",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1901.09583",
+  "canonical_url": "https://arxiv.org/pdf/1901.09583",
+  "final_url": "https://arxiv.org/pdf/1901.09583",
+  "aliases": [
+    "https://arxiv.org/pdf/1901.09583"
+  ],
+  "published_at": "2019-01-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2019/59285d488fcbc0a36584",
+  "content_hash": "99b10270d858d258c2d891a150ab92aca247bde9a2a09febf055d7176e1aa0d5",
+  "file_hash": "a2b676b40899b3fd5e9171ee269b494ebd739e6a17dc4d657c31fa649fef3537",
+  "file_path": "files/a2b676b40899b3fd5e9171ee269b494ebd739e6a17dc4d657c31fa649fef3537.pdf",
+  "pages": 4,
+  "extraction_quality": {
+    "pages": 4,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a2b676b40899b3fd5e9171ee269b494ebd739e6a17dc4d657c31fa649fef3537",
+      "content_hash": "99b10270d858d258c2d891a150ab92aca247bde9a2a09febf055d7176e1aa0d5",
+      "path": "files/a2b676b40899b3fd5e9171ee269b494ebd739e6a17dc4d657c31fa649fef3537.pdf",
+      "archived_at": "2026-11-16T15:33:16+00:00"
+    }
+  ],
+  "word_count": 2126,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:16+00:00",
+  "last_checked_at": "2026-11-16T15:33:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/google-ai-global-flood-forecasting",
+    "https://blog.google/innovation-and-ai/technology/research/helping-communities-prepare-for-natural-disasters"
+  ],
+  "content_updated_at": "2026-11-16T15:33:16+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:16+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5e9ff9a3a6b126bc0e3f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/apps-script-project-history.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "View & compare script versions with Apps Script project history",
+  "published_at": "2023-08-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4893453018816391166",
+  "aliases": [],
+  "feed_published_at": "2023-08-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/apps-script-project-history.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-23",
+  "content_hash": "f346ef6e429867dc3857d999df80b93a5a519471dde7469483f7d78fcc48ee6f",
+  "word_count": 306,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/apps-script-project-history.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "view previously deployed script versions and compare versions to the current script version"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/5e9ff9a3a6b126bc0e3f",
+  "classification_input_hash": "3e913a9f4df09acced35776c91e588f92690d5612e28660d0f9cc6cc36dd8035"
+}

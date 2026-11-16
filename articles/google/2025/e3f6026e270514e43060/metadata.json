@@ -1,0 +1,47 @@
+{
+  "id": "e3f6026e270514e43060",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/catch-up-unread-conversations-gemini-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Catch up on unread messages within a conversation in Google Chat",
+  "published_at": "2025-08-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3578503820709857440",
+  "aliases": [],
+  "feed_published_at": "2025-08-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/catch-up-unread-conversations-gemini-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-18",
+  "content_hash": "c2b6d0443203b7797fd115697240ba7d2a75a55faba7fb321361c5ff8a7509ac",
+  "word_count": 424,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/catch-up-unread-conversations-gemini-chat.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new feature will help you more easily catch up on unread messages within conversations so you can quickly get up to speed and respond as needed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/e3f6026e270514e43060",
+  "classification_input_hash": "54216381573f0558f3bb8ccb3197269dca9002f30f9569bbb815ebe790f6969e"
+}

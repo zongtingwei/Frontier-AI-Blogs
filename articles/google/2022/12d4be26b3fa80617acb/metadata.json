@@ -1,0 +1,51 @@
+{
+  "id": "12d4be26b3fa80617acb",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning Robust Real-Time Cultural Transmission without Human Data",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2203.00715",
+  "canonical_url": "https://arxiv.org/pdf/2203.00715",
+  "final_url": "https://arxiv.org/pdf/2203.00715",
+  "aliases": [
+    "https://arxiv.org/pdf/2203.00715"
+  ],
+  "published_at": "2022-03-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/12d4be26b3fa80617acb",
+  "content_hash": "9e7f40fe534ef3ad9426245113d47d2b3b166545f7a15775509e20ba98bd8b63",
+  "file_hash": "cf1874b76fbb4f4814b64669a98ff398366d373059e9b18f8c86febf8ee9407d",
+  "file_path": "files/cf1874b76fbb4f4814b64669a98ff398366d373059e9b18f8c86febf8ee9407d.pdf",
+  "pages": 53,
+  "extraction_quality": {
+    "pages": 53,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "cf1874b76fbb4f4814b64669a98ff398366d373059e9b18f8c86febf8ee9407d",
+      "content_hash": "9e7f40fe534ef3ad9426245113d47d2b3b166545f7a15775509e20ba98bd8b63",
+      "path": "files/cf1874b76fbb4f4814b64669a98ff398366d373059e9b18f8c86febf8ee9407d.pdf",
+      "archived_at": "2026-11-16T15:29:41+00:00"
+    }
+  ],
+  "word_count": 23526,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:41+00:00",
+  "last_checked_at": "2026-11-16T15:29:41+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/learning-robust-real-time-cultural-transmission-without-human-data"
+  ],
+  "content_updated_at": "2026-11-16T15:29:41+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:41+00:00"
+}

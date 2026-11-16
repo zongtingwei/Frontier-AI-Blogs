@@ -1,0 +1,47 @@
+{
+  "id": "59f76f3ecf69b91e9101",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/08/Office-editing-warning-improvements.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Improved notifications when editing Microsoft Office files in Docs, Sheets, and Slides",
+  "published_at": "2022-08-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7858875862775956444",
+  "aliases": [],
+  "feed_published_at": "2022-08-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/08/Office-editing-warning-improvements.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-08-10",
+  "content_hash": "a03bbaf0b1d9eb254a419e064e761259c4a153c2b113cae104ab77f5c1f05873",
+  "word_count": 292,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/08/Office-editing-warning-improvements.html",
+  "last_checked_at": "2026-11-16T11:10:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Many of our customers utilize Office editing mode to collaborate on Microsoft Office files in Google Docs, Sheets, and Slides."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:58+00:00",
+  "content_updated_at": "2026-11-16T11:10:58+00:00",
+  "path": "articles/google/2022/59f76f3ecf69b91e9101",
+  "classification_input_hash": "333fd07ea74f09962f2f6eb024b52491be1ebc4996ea51225c9330cb8e35f14d"
+}

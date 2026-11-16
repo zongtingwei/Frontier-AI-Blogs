@@ -1,0 +1,47 @@
+{
+  "id": "b273e37bf4798b2ae0ea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/reimagining-future-of-buying-and",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:05+00:00",
+  "title": "Reimagining the future of buying and selling ads online",
+  "published_at": "2012-06-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/reimagining-future-of-buying-and",
+  "description": "We’re introducing DoubleClick Digital Marketing: the first modern ad platform built for the modern digital world.",
+  "author": {
+    "@type": "Person",
+    "name": "Neal Mohan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "66240629c3a0b3a1dc7dc01eb46a18b59d4512074ab62f560c308e3471ac447f",
+  "word_count": 482,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/reimagining-future-of-buying-and",
+  "last_checked_at": "2026-11-16T11:13:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the technologies that buyers currently use to plan, manage, schedule, deliver and measure their online buys"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:12+00:00",
+  "content_updated_at": "2026-11-16T11:13:12+00:00",
+  "path": "articles/google/2012/b273e37bf4798b2ae0ea",
+  "classification_input_hash": "a75a3cf54377c2cc71327ebee1c3b01cf1dd0174b253cb8d5bc7237e8f0d1b38"
+}

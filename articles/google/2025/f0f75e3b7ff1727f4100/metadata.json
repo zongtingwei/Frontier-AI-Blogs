@@ -1,0 +1,109 @@
+{
+  "id": "f0f75e3b7ff1727f4100",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:15+00:00",
+  "title": "FunctionGemma: Bringing bespoke function calling to the edge",
+  "published_at": "2025-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma",
+  "description": "FunctionGemma is a specialized version of our Gemma 3 270M model fine-tuned for function calling.",
+  "author": {
+    "@type": "Person",
+    "name": "Kat Black"
+  },
+  "resources": [
+    "https://github.com/NVIDIA-NeMo/Automodel/blob/main/examples/llm_finetune/gemma/functiongemma_xlam.yaml",
+    "https://github.com/google-ai-edge/LiteRT-LM",
+    "https://github.com/google-ai-edge/LiteRT-LM/blob/main/README.md",
+    "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+    "https://huggingface.co/collections/google/functiongemma",
+    "https://huggingface.co/collections/mlx-community/functiongemma",
+    "https://huggingface.co/datasets/google/mobile-actions",
+    "https://huggingface.co/ggml-org/functiongemma-270m-it-GGUF",
+    "https://huggingface.co/google/functiongemma-270m-it",
+    "https://huggingface.co/spaces/webml-community/FunctionGemma-Physics-Playground"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/collections/google/functiongemma",
+      "label": "Hugging Face Transformers"
+    },
+    {
+      "url": "https://github.com/NVIDIA-NeMo/Automodel/blob/main/examples/llm_finetune/gemma/functiongemma_xlam.yaml",
+      "label": "NVIDIA NeMo"
+    },
+    {
+      "url": "https://github.com/google-ai-edge/LiteRT-LM/blob/main/README.md",
+      "label": "LiteRT-LM"
+    },
+    {
+      "url": "https://huggingface.co/collections/mlx-community/functiongemma",
+      "label": "MLX"
+    },
+    {
+      "url": "https://huggingface.co/ggml-org/functiongemma-270m-it-GGUF",
+      "label": "Llama.cpp"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+      "label": "fine-tuning"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+      "label": "fine-tuning cookbook"
+    },
+    {
+      "url": "https://huggingface.co/spaces/webml-community/FunctionGemma-Physics-Playground",
+      "label": "a game that runs 100% locally in your browser"
+    },
+    {
+      "url": "https://huggingface.co/google/functiongemma-270m-it",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+      "label": "Colab notebook"
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/mobile-actions",
+      "label": "dataset"
+    },
+    {
+      "url": "https://github.com/google-ai-edge/LiteRT-LM",
+      "label": "LiteRT-LM"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "58a9adc6bc3823029645e99e5ead09c5e2af2af03f34fddfda280674c0e88978",
+  "word_count": 926,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma",
+  "last_checked_at": "2026-11-16T11:09:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "In our \"Mobile Actions\" evaluation, fine-tuning transformed the model’s reliability, boosting accuracy from a 58% baseline to 85%.",
+    "productivity": "the model parses the natural language and identifies the correct OS tool to execute the command."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:22+00:00",
+  "content_updated_at": "2026-11-16T11:09:22+00:00",
+  "path": "articles/google/2025/f0f75e3b7ff1727f4100",
+  "classification_input_hash": "447ded5759e15c30aaca8266b8a998b5fbd9cc4d0c8063cd38dc72400d60b647"
+}

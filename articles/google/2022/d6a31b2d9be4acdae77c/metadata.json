@@ -1,0 +1,50 @@
+{
+  "id": "d6a31b2d9be4acdae77c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-make-every-day-safer-with-google",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-05-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:03+00:00",
+  "title": "How we make every day safer with Google",
+  "published_at": "2022-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-05-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-make-every-day-safer-with-google",
+  "description": "An update on how Google keeps more people safe online than anyone else in the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Jen Fitzpatrick"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_2022_PW_Study_Infographic.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_2022_PW_Study_Infographic.pdf",
+      "label": "more than 80%"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "2824d82cbd632ce668d4c3bf836f7bbce198b4751ebe9249716f5dc41590945e",
+  "word_count": 1056,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-make-every-day-safer-with-google",
+  "last_checked_at": "2026-11-16T11:11:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:10+00:00",
+  "content_updated_at": "2026-11-16T11:11:10+00:00",
+  "path": "articles/google/2022/d6a31b2d9be4acdae77c",
+  "classification_input_hash": "85b2b28d382d0dadb186ed8e39522d46fb08cd1660a8f562d82ca6dcb70a1ff2"
+}

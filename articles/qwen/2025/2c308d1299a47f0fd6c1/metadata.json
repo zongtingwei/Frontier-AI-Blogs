@@ -1,0 +1,62 @@
+{
+  "id": "2c308d1299a47f0fd6c1",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen-image",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen-image",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen-image"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:47+00:00",
+  "title": "Qwen-Image: Crafting with Native Text Rendering",
+  "published_at": "2025-08-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-04",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen-image",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nWe are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Generation”.\nThe key features include:\nSuperior Text Rendering: Qwen-Image excels at complex text rendering, including multi-line layouts, paragraph-level semantics, and fine-grained details. It supports both alphabetic languages (e.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen-Image",
+    "https://huggingface.co/Qwen/Qwen-Image"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen-Image",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen-Image",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "69f8b43e3681f1c7aba446329d24be25dc0d66590352ced7705a8e64f656c213",
+  "word_count": 1241,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen-image",
+  "last_checked_at": "2026-11-16T11:13:54+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-9bc4\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:54+00:00",
+  "content_updated_at": "2026-11-16T11:13:54+00:00",
+  "path": "articles/qwen/2025/2c308d1299a47f0fd6c1",
+  "classification_input_hash": "519a7d8a00c7953d0ec277487450f3cb40618cadc913ae5b7dc7a8aed0dcc28c"
+}

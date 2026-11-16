@@ -1,0 +1,49 @@
+{
+  "id": "1018a238ba62f9364c28",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-kaggle-genai-intensive-recap-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:00+00:00",
+  "title": "What you missed at our record-breaking GenAI Intensive course",
+  "published_at": "2025-05-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-kaggle-genai-intensive-recap-2025",
+  "description": "Google and Kaggle’s Gen AI Intensive course, had more than 280,000 signups in just 20 days.",
+  "author": {
+    "@type": "Person",
+    "name": "Nate Keating"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dab2c02418ff88d59351f7c697d0210dd915810092b75a664e66bc4f126b0c27",
+  "word_count": 363,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-kaggle-genai-intensive-recap-2025",
+  "last_checked_at": "2026-11-16T11:09:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "from the basics of large language models (LLMs) to actually using gen AI with tools in production.",
+    "productivity": "We also added a capstone project at the end of the course for participants to get even more hands-on practice implementing concepts they’ve learned."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:07+00:00",
+  "content_updated_at": "2026-11-16T11:09:07+00:00",
+  "path": "articles/google/2025/1018a238ba62f9364c28",
+  "classification_input_hash": "061edb57cd3646d64edfe44eb53a6470108cab59fd82acd8622e55962804200e"
+}

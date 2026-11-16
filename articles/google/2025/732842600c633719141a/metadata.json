@@ -1,0 +1,56 @@
+{
+  "id": "732842600c633719141a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/revealing-a-key-protein-behind-heart-disease",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:20+00:00",
+  "title": "Revealing a key protein behind heart disease",
+  "published_at": "2025-11-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/revealing-a-key-protein-behind-heart-disease",
+  "description": "Discover how scientists used AlphaFold to map the protein behind heart disease and how this breakthrough could transform treatment.",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "46e316743d5f695b04ce65104e8700f8973dd8d359d1d1643f24469336f4a206",
+  "word_count": 483,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/revealing-a-key-protein-behind-heart-disease",
+  "last_checked_at": "2026-11-16T11:06:25+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "He used it to generate atomic-resolution predictions of the protein’s structure and then refined those predicted shapes by comparing them against the cryo-EM image data.",
+    "life-sciences": "ApoB100 forms the molecular scaffold of “bad cholesterol”, which is known to scientists as low-density lipoprotein (LDL)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:25+00:00",
+  "content_updated_at": "2026-11-16T11:06:25+00:00",
+  "path": "articles/google/2025/732842600c633719141a",
+  "classification_input_hash": "46944bafb752b25ea9e12156008b3211fd2d26cd4ce5aa883bba55864e2de9c6"
+}

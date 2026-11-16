@@ -1,0 +1,73 @@
+{
+  "id": "9bd7d4fd93572241221e",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:17+00:00",
+  "title": "Discovering novel algorithms with AlphaTensor",
+  "published_at": "2022-10-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor",
+  "description": "In our paper, published today in Nature, we introduce AlphaTensor, the first artificial intelligence (AI) system for discovering novel, efficient, and provably correct algorithms for fundamental task…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Alhussein Fawzi"
+    },
+    {
+      "@type": "Person",
+      "name": "Matej Balog"
+    },
+    {
+      "@type": "Person",
+      "name": "Bernardino Romera-Paredes"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/alphatensor",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/alphatensor",
+      "label": "AlphaTensor's GitHub repository"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "5bc8fbac25fee7c275749f61eb18f98e18240177c8c4e49d7063644881073096",
+  "word_count": 1459,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor",
+  "last_checked_at": "2026-11-16T11:03:23+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:23+00:00",
+  "content_updated_at": "2026-11-16T11:03:23+00:00",
+  "path": "articles/google/2022/9bd7d4fd93572241221e",
+  "classification_input_hash": "6958f8d02e94762c523e4ef046769659ae3f7dc3f7e0427c544246ea28ea2841"
+}

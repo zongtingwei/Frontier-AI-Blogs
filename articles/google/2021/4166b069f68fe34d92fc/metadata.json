@@ -1,0 +1,49 @@
+{
+  "id": "4166b069f68fe34d92fc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/new-tools-support-vaccine-access-and-distribution",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-07-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "title": "New tools to support vaccine access and distribution",
+  "published_at": "2021-06-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-07-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/new-tools-support-vaccine-access-and-distribution",
+  "description": "We’re introducing two new tools to help public health officials in the U.S. better understand the vaccination needs of their communities.",
+  "author": {
+    "@type": "Person",
+    "name": "Tomer Shekel"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "00140f8305baa8092a2195d98067cdceae3b78b3e73db309831b574f9c0392c9",
+  "word_count": 689,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/new-tools-support-vaccine-access-and-distribution",
+  "last_checked_at": "2026-11-16T11:11:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "The data can be compared across different regions and over time, without sharing the absolute number of queries in any given area.",
+    "life-sciences": "to identify “vaccine deserts,” or areas where people have little or no convenient access to a vaccine site, to inform interventions such as pop-up clinics or new sites."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:29+00:00",
+  "content_updated_at": "2026-11-16T11:11:29+00:00",
+  "path": "articles/google/2021/4166b069f68fe34d92fc",
+  "classification_input_hash": "cd681501ed5c5bb606f034c80c90a8bd59e92287ca68f97fb31fa8018a81d62c"
+}

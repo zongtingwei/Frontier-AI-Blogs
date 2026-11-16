@@ -1,0 +1,71 @@
+{
+  "id": "519c3240184f1215f4fa",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-gemini",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:49+00:00",
+  "title": "隆重推出 Gemini：我們最強大的 AI 模型",
+  "published_at": "2023-12-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-gemini",
+  "description": "Google 推出全新 AI 模型 Gemini，性能超越以往，可處理更複雜的任務，並應用於多種產品與服務。Gemini 將為 Google 在 AI 領域開啟全新的時代。",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2009.03300",
+    "https://arxiv.org/abs/2107.03374",
+    "https://deepmind.google/AlphaCode2_Tech_Report.pdf",
+    "https://deepmind.google/gemini/gemini_1_report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2009.03300",
+      "label": "MMLU"
+    },
+    {
+      "url": "https://deepmind.google/gemini/gemini_1_report.pdf",
+      "label": "Gemini 技術報告"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.03374",
+      "label": "HumanEval"
+    },
+    {
+      "url": "https://deepmind.google/AlphaCode2_Tech_Report.pdf",
+      "label": "AlphaCode 2 技術報告"
+    }
+  ],
+  "language": "zh-tw",
+  "content_hash": "3d563cb275cbcce66cc6f6351a7b8d6034d3effb9fb716e4a75e13d012a31f2d",
+  "word_count": 2748,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-gemini",
+  "last_checked_at": "2026-11-16T11:20:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "我們把 Gemini 設計成原生就是多模態的模型，一開始就在不同的模態上進行預先的訓練",
+    "productivity": "我們迫不及待看到程式設計師更多去使用性能強大的 AI 模型作為協作工具"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:00+00:00",
+  "content_updated_at": "2026-11-16T11:20:00+00:00",
+  "path": "articles/google/2023/519c3240184f1215f4fa",
+  "classification_input_hash": "32708ed3a20f3a0b3580934ad7b99c033499767d394620f49d9474f20ad60c67"
+}

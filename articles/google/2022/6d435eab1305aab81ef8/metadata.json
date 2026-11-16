@@ -1,0 +1,49 @@
+{
+  "id": "6d435eab1305aab81ef8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/how-ai-can-help-in-the-fight-against-breast-cancer",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:10+00:00",
+  "title": "How AI can help in the fight against breast cancer",
+  "published_at": "2022-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/how-ai-can-help-in-the-fight-against-breast-cancer",
+  "description": "Google recently completed research on AI and breast cancer screening. Learn more from the scientists behind the work.",
+  "author": {
+    "@type": "Person",
+    "name": "Nicole Linton"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b81e2919e158d632e7cd0d4b834633daf8d3db4b41339fd06daf5c290e9db52e",
+  "word_count": 807,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/how-ai-can-help-in-the-fight-against-breast-cancer",
+  "last_checked_at": "2026-11-16T11:08:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Using AI, we can identify patients who need additional imaging when they are still in the clinic. We can expedite their care, and, in many cases, eliminate the need for return visits.",
+    "life-sciences": "Sally decided early on that it would be important to do a prospective study, incorporating AI into real-world clinical workflows and measuring the impact."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:18+00:00",
+  "content_updated_at": "2026-11-16T11:08:18+00:00",
+  "path": "articles/google/2022/6d435eab1305aab81ef8",
+  "classification_input_hash": "24aa116868b471d82ffe39fbcaf0132ff209b6f408d8bf5f121284b5092280ee"
+}

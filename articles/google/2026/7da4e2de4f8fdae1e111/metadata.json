@@ -1,0 +1,47 @@
+{
+  "id": "7da4e2de4f8fdae1e111",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/lea-county-new-mexico",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:36+00:00",
+  "title": "We’re exploring a potential data center in Lea County, New Mexico.",
+  "published_at": "2026-09-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/lea-county-new-mexico",
+  "description": "Google is exploring a new data center project in Lea County, New Mexico. While discussions are ongoing, we recognize residents are asking questions about data center dev…",
+  "author": null,
+  "resources": [
+    "https://www.gstatic.com/marketing-cms/86/d2/0fbf33b2476fa90bb7bc3d9971db/data-center-community-impact-report-2025-external-stakeholder-briefing.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.gstatic.com/marketing-cms/86/d2/0fbf33b2476fa90bb7bc3d9971db/data-center-community-impact-report-2025-external-stakeholder-briefing.pdf",
+      "label": "active members"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "251c8747ef9cfabb2ac68137e7c1ded85b7d8c4c2b1baebe9fdec5d47222d62a",
+  "word_count": 185,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/lea-county-new-mexico",
+  "last_checked_at": "2026-11-16T11:17:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:47+00:00",
+  "content_updated_at": "2026-11-16T11:17:47+00:00",
+  "path": "articles/google/2026/7da4e2de4f8fdae1e111",
+  "classification_input_hash": "3541f431a499345537a4967a918a7443183fe55c93c67b4f4164ab6f12e45219"
+}

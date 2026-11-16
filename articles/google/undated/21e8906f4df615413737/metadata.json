@@ -1,0 +1,51 @@
+{
+  "id": "21e8906f4df615413737",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Kanerva Machine: A Generative Distributed Memory",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1804.01756",
+  "canonical_url": "https://arxiv.org/pdf/1804.01756",
+  "final_url": "https://arxiv.org/pdf/1804.01756",
+  "aliases": [
+    "https://arxiv.org/pdf/1804.01756"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/21e8906f4df615413737",
+  "content_hash": "4b33d0a1509200340af67366bef4bdf1c22e6abba6b357358216cb57214733dc",
+  "file_hash": "d3ecec951122a9617ad2fa54a8210c640401cae36060e7e232cf2b6f6786b93a",
+  "file_path": "files/d3ecec951122a9617ad2fa54a8210c640401cae36060e7e232cf2b6f6786b93a.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d3ecec951122a9617ad2fa54a8210c640401cae36060e7e232cf2b6f6786b93a",
+      "content_hash": "4b33d0a1509200340af67366bef4bdf1c22e6abba6b357358216cb57214733dc",
+      "path": "files/d3ecec951122a9617ad2fa54a8210c640401cae36060e7e232cf2b6f6786b93a.pdf",
+      "archived_at": "2026-11-16T15:25:04+00:00"
+    }
+  ],
+  "word_count": 8393,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:04+00:00",
+  "last_checked_at": "2026-11-16T15:25:04+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
+  ],
+  "content_updated_at": "2026-11-16T15:25:04+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:04+00:00"
+}

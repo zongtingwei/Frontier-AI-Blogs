@@ -1,0 +1,89 @@
+{
+  "id": "c9597f98eaf594eb83c0",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/dynamic-language-understanding-adaptation-to-new-knowledge-in-parametric-and-semi-parametric-models",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:09+00:00",
+  "title": "Dynamic language understanding: adaptation to new knowledge in parametric and semi-parametric models",
+  "published_at": "2022-05-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/dynamic-language-understanding-adaptation-to-new-knowledge-in-parametric-and-semi-parametric-models",
+  "description": "To study how semi-parametric QA models and their underlying parametric language models (LMs) adapt to evolving knowledge, we construct a new large-scale dataset, StreamingQA, with human written and g…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Elena Gribovskaya"
+    },
+    {
+      "@type": "Person",
+      "name": "Angeliki Lazaridou"
+    },
+    {
+      "@type": "Person",
+      "name": "Tomáš Kočiský"
+    }
+  ],
+  "resources": [
+    "http://arxiv.org/abs/2205.11388",
+    "https://arxiv.org/abs/2102.01951",
+    "https://arxiv.org/abs/2203.05115",
+    "https://github.com/deepmind/deepmind-research/tree/master/pitfalls_static_language_models",
+    "https://github.com/deepmind/streamingqa",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2102.01951",
+      "label": "Mind the Gap: Assessing Temporal Generalization in Neural Language Models"
+    },
+    {
+      "url": "https://github.com/deepmind/deepmind-research/tree/master/pitfalls_static_language_models",
+      "label": "dynamic language modelling benchmarks"
+    },
+    {
+      "url": "http://arxiv.org/abs/2205.11388",
+      "label": "StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models"
+    },
+    {
+      "url": "https://github.com/deepmind/streamingqa",
+      "label": "StreamingQA"
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.05115",
+      "label": "Internet-augmented language models through few-shot prompting for open-domain question answering"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "69f2f6abced9d216308e38da1ab4785270352f27b499aba3c1e094b42e2135d5",
+  "word_count": 585,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/dynamic-language-understanding-adaptation-to-new-knowledge-in-parametric-and-semi-parametric-models",
+  "last_checked_at": "2026-11-16T11:03:17+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we use few-shot prompting to learn to condition LMs on information returned from the web using Google Search"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:17+00:00",
+  "content_updated_at": "2026-11-16T11:03:17+00:00",
+  "path": "articles/google/2022/c9597f98eaf594eb83c0",
+  "classification_input_hash": "cb7f536c3144c1d05252074964ca518679a9998449b0afea827ac69da7089170"
+}

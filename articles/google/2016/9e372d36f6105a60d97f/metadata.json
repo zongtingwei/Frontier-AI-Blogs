@@ -1,0 +1,70 @@
+{
+  "id": "9e372d36f6105a60d97f",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/reinforcement-learning-with-unsupervised-auxiliary-tasks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:06+00:00",
+  "title": "Reinforcement learning with unsupervised auxiliary tasks",
+  "published_at": "2016-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/reinforcement-learning-with-unsupervised-auxiliary-tasks",
+  "description": "Our primary mission at DeepMind is to push the boundaries of AI, developing programs that can learn to solve any complex problem without needing to be taught how. Our reinforcement learning agents ha…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Max Jaderberg"
+    },
+    {
+      "@type": "Person",
+      "name": "Vlad Mnih",
+      "alternativeName": "Volodymyr Mnih"
+    },
+    {
+      "@type": "Person",
+      "name": "Wojciech Marian Czarnecki"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/pdf/1611.05397.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/1611.05397.pdf",
+      "label": "“Reinforcement Learning with Unsupervised Auxiliary Tasks”"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1611.05397.pdf",
+      "label": "Reinforcement Learning with Unsupervised Auxiliary Tasks"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3b1c64871fe89bcdf5cb22cbde40a539a054cd7f2a8519bd9b257a2eae81655d",
+  "word_count": 548,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/reinforcement-learning-with-unsupervised-auxiliary-tasks",
+  "last_checked_at": "2026-11-16T11:04:13+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:13+00:00",
+  "content_updated_at": "2026-11-16T11:04:13+00:00",
+  "path": "articles/google/2016/9e372d36f6105a60d97f",
+  "classification_input_hash": "cf85d9782e78b488e21cd8165a446116f172c6df5a6a26b4aeab2af4f47dfe54"
+}

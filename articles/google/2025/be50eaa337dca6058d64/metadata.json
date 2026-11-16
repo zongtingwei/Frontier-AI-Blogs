@@ -1,0 +1,47 @@
+{
+  "id": "be50eaa337dca6058d64",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/help-me-create-gemini-google-forms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Use Gemini in Google Forms to quickly create a new form",
+  "published_at": "2025-06-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8111215778990182506",
+  "aliases": [],
+  "feed_published_at": "2025-06-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/help-me-create-gemini-google-forms.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-11",
+  "content_hash": "4fe7e8e692238677ad7141a3d9667bf90e888d72612c567249cf0b0d708e36a1",
+  "word_count": 478,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/help-me-create-gemini-google-forms.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini helps users create a ready-to-customize draft of a form, enabling them to get started with creating high quality forms much faster and save valuable time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/be50eaa337dca6058d64",
+  "classification_input_hash": "161ea56a2b819927394238308703a800598e95500528f47911a36ccab3762e98"
+}

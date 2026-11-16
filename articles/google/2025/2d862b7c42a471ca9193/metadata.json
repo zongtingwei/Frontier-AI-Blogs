@@ -1,0 +1,51 @@
+{
+  "id": "2d862b7c42a471ca9193",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "SIMA 2: A Generalist Embodied Agent for Virtual Worlds",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf"
+  ],
+  "published_at": "2025-12-05",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/2d862b7c42a471ca9193",
+  "content_hash": "bde0318c0c2dde50475974cf340f614310fad49b5d07dc8cfd853d869c1e8e35",
+  "file_hash": "f4da71f6a7c84852dec61b798c6c837ba6a9e0b56ce9b6fd3b3cbc86f33adda4",
+  "file_path": "files/f4da71f6a7c84852dec61b798c6c837ba6a9e0b56ce9b6fd3b3cbc86f33adda4.pdf",
+  "pages": 40,
+  "extraction_quality": {
+    "pages": 40,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f4da71f6a7c84852dec61b798c6c837ba6a9e0b56ce9b6fd3b3cbc86f33adda4",
+      "content_hash": "bde0318c0c2dde50475974cf340f614310fad49b5d07dc8cfd853d869c1e8e35",
+      "path": "files/f4da71f6a7c84852dec61b798c6c837ba6a9e0b56ce9b6fd3b3cbc86f33adda4.pdf",
+      "archived_at": "2026-11-16T15:21:29+00:00"
+    }
+  ],
+  "word_count": 19376,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:29+00:00",
+  "last_checked_at": "2026-11-16T15:21:29+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds"
+  ],
+  "content_updated_at": "2026-11-16T15:21:29+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:29+00:00"
+}

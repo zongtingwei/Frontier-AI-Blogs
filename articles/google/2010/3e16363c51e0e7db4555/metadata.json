@@ -1,0 +1,47 @@
+{
+  "id": "3e16363c51e0e7db4555",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/10/unthreaded-conversation-view-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Unthreaded conversation view in Gmail now available to all Google Apps users",
+  "published_at": "2010-10-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3290656279007654061",
+  "aliases": [],
+  "feed_published_at": "2010-10-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/10/unthreaded-conversation-view-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-10-29",
+  "content_hash": "e925d08eb4aa3054ea961d6c36f804cbed46b4fe30c3e7734879dfefdf2b179e",
+  "word_count": 197,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/10/unthreaded-conversation-view-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "switch between conversation view and the traditional message-based unthreaded view"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/3e16363c51e0e7db4555",
+  "classification_input_hash": "c330d8fe892c1897f6e5607b55e7659dc3fd7a5c174dfec9c7dfe7e634b495b7"
+}

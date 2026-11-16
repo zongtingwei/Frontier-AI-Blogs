@@ -1,0 +1,47 @@
+{
+  "id": "9ef22c72acdff576551e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/tips-prompting-lyria-3",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-02-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:24+00:00",
+  "title": "6 tips for prompting Lyria 3 in the Gemini app",
+  "published_at": "2026-02-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-02-26",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/tips-prompting-lyria-3",
+  "description": "Learn more about Lyria 3, Google DeepMind’s newest generative AI that can help you create your own tunes.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5cadb0bf762ad5727f32a4d6e1ef455978914a8cdde70c95579e02a3a6b993b4",
+  "word_count": 622,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/tips-prompting-lyria-3",
+  "last_checked_at": "2026-11-16T11:06:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "You can use Lyria to come up with your own original 30-second tracks using text, photos or even videos."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:25+00:00",
+  "content_updated_at": "2026-11-16T11:06:25+00:00",
+  "path": "articles/google/2026/9ef22c72acdff576551e",
+  "classification_input_hash": "d6cf200bde7911131934f031ab93727bcae3c6f731299267e41031e422643f7d"
+}

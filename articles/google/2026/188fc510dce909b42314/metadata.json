@@ -1,0 +1,43 @@
+{
+  "id": "188fc510dce909b42314",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/five-ways-google-helps-you-avoid-scammers",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:28+00:00",
+  "title": "How we’re helping you avoid scams this tax season",
+  "published_at": "2026-03-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/five-ways-google-helps-you-avoid-scammers",
+  "description": "Google is sharing five ways it’s helping to protect you from scammers this tax season.",
+  "author": {
+    "@type": "Person",
+    "name": "Eugene Liderman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "42430e3b2cdf685ce903c86f7a1bd6fbcc27db140367fd4919e58de294f27566",
+  "word_count": 826,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/five-ways-google-helps-you-avoid-scammers",
+  "last_checked_at": "2026-11-16T11:05:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:35+00:00",
+  "content_updated_at": "2026-11-16T11:05:35+00:00",
+  "path": "articles/google/2026/188fc510dce909b42314",
+  "classification_input_hash": "8decdb721b995d780611e6f93ff0c3b888d22e28ef68aba44677e941922f9827"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "10c3c00387b3314df7ee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/new-advertising-brands",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:38+00:00",
+  "title": "Introducing simpler brands and solutions for advertisers and publishers",
+  "published_at": "2018-06-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/new-advertising-brands",
+  "description": "We’re introducing new brands for our advertising products: Google Ads, Google Marketing Platform, and Google Ad Manager.",
+  "author": {
+    "@type": "Person",
+    "name": "Sridhar Ramaswamy"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "203506eb3d50320e46115d3d884239b76faa4ebf9c8655841b36a6002e671439",
+  "word_count": 873,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/new-advertising-brands",
+  "last_checked_at": "2026-11-16T11:12:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allow creative, agency, and media teams to collaborate and execute ad campaigns end-to-end in a single place."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:46+00:00",
+  "content_updated_at": "2026-11-16T11:12:46+00:00",
+  "path": "articles/google/2018/10c3c00387b3314df7ee",
+  "classification_input_hash": "d2edf242017d72d57bceb8f7603b595bad6b2aa7a4b44eea1fbdda3939f2d829"
+}

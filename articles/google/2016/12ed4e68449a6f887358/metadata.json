@@ -1,0 +1,53 @@
+{
+  "id": "12ed4e68449a6f887358",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "WaveNet: A Generative Model for Raw Audio",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1609.03499",
+  "canonical_url": "https://arxiv.org/pdf/1609.03499",
+  "final_url": "https://arxiv.org/pdf/1609.03499",
+  "aliases": [
+    "https://arxiv.org/pdf/1609.03499"
+  ],
+  "published_at": "2016-09-19",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/12ed4e68449a6f887358",
+  "content_hash": "1e1a4b9fc6bd655eff1cfe7ef2eda910b81055baa7e9ac4c3a784a1d0daef765",
+  "file_hash": "8cc5d189c0cbed8b2da8177ce20b3fe50fa32eb105d699b86859eec71b4ba64e",
+  "file_path": "files/8cc5d189c0cbed8b2da8177ce20b3fe50fa32eb105d699b86859eec71b4ba64e.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "8cc5d189c0cbed8b2da8177ce20b3fe50fa32eb105d699b86859eec71b4ba64e",
+      "content_hash": "1e1a4b9fc6bd655eff1cfe7ef2eda910b81055baa7e9ac4c3a784a1d0daef765",
+      "path": "files/8cc5d189c0cbed8b2da8177ce20b3fe50fa32eb105d699b86859eec71b4ba64e.pdf",
+      "archived_at": "2026-11-16T15:24:57+00:00"
+    }
+  ],
+  "word_count": 7280,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:57+00:00",
+  "last_checked_at": "2026-11-16T15:24:57+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/high-fidelity-speech-synthesis-with-wavenet",
+    "https://deepmind.google/blog/wavenet-a-generative-model-for-raw-audio",
+    "https://deepmind.google/blog/wavenet-launches-in-the-google-assistant"
+  ],
+  "content_updated_at": "2026-11-16T15:24:57+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:57+00:00"
+}

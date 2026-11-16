@@ -1,0 +1,65 @@
+{
+  "id": "b9fb927a6e80930b2870",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/interpreting-deep-neural-networks-using-cognitive-psychology",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:00+00:00",
+  "title": "Interpreting Deep Neural Networks using Cognitive Psychology",
+  "published_at": "2017-06-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/interpreting-deep-neural-networks-using-cognitive-psychology",
+  "description": "Deep neural networks have learnt to do an amazing array of tasks - from recognising and reasoning about objects in images to playing Atari and Go at super-human levels. As these tasks and network arc…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "David Barrett"
+    },
+    {
+      "@type": "Person",
+      "name": "Samuel Ritter"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1706.08606",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1706.08606",
+      "label": "our latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.08606",
+      "label": "Cognitive Psychology for Deep Neural Networks: A Shape Bias Case Study"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "e4943dd68b8f2804726f3440d545887490a03c5d5d980b14920b3174f0a689ba",
+  "word_count": 1295,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/interpreting-deep-neural-networks-using-cognitive-psychology",
+  "last_checked_at": "2026-11-16T11:04:07+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:07+00:00",
+  "content_updated_at": "2026-11-16T11:04:07+00:00",
+  "path": "articles/google/2017/b9fb927a6e80930b2870",
+  "classification_input_hash": "d6fb43a50d416774e3f48ec01cfd617201b518144e07a2af3b879795d54151d0"
+}

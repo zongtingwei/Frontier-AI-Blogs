@@ -1,0 +1,43 @@
+{
+  "id": "cf5c433ddd04de3a8adf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-detect-remove-and-report-child-sexual-abuse-material",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-11-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:48+00:00",
+  "title": "How we detect, remove and report child sexual abuse material",
+  "published_at": "2022-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-11-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-detect-remove-and-report-child-sexual-abuse-material",
+  "description": "An update on how Google works to detect, remove and report child sexual abuse material.",
+  "author": {
+    "@type": "Person",
+    "name": "Susan Jasper"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5e3b5e98cb5674914372748073bf946cf7a9a877bc4ce64ee859f4c1675deae4",
+  "word_count": 1098,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/how-we-detect-remove-and-report-child-sexual-abuse-material",
+  "last_checked_at": "2026-11-16T11:10:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:55+00:00",
+  "content_updated_at": "2026-11-16T11:10:55+00:00",
+  "path": "articles/google/2022/cf5c433ddd04de3a8adf",
+  "classification_input_hash": "94ce34df01b31db90a10153fb10fb3d56d143f9647c1e3ea3f4f20fd118da50c"
+}

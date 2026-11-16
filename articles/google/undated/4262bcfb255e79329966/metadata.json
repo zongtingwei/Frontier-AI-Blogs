@@ -1,0 +1,52 @@
+{
+  "id": "4262bcfb255e79329966",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Predicting Progression of Age-related Macular Degeneration from Fundus Images using Deep Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1904.05478",
+  "canonical_url": "https://arxiv.org/pdf/1904.05478",
+  "final_url": "https://arxiv.org/pdf/1904.05478",
+  "aliases": [
+    "https://arxiv.org/pdf/1904.05478"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/4262bcfb255e79329966",
+  "content_hash": "6072bade27a373d79494b128ce430a50fe54ae2b30b40af85d844a8ac1168810",
+  "file_hash": "03182cfa4e2887811983bae8c1af79dc75fc99922b2a5e5a4c78d0ae07f50d8f",
+  "file_path": "files/03182cfa4e2887811983bae8c1af79dc75fc99922b2a5e5a4c78d0ae07f50d8f.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "03182cfa4e2887811983bae8c1af79dc75fc99922b2a5e5a4c78d0ae07f50d8f",
+      "content_hash": "6072bade27a373d79494b128ce430a50fe54ae2b30b40af85d844a8ac1168810",
+      "path": "files/03182cfa4e2887811983bae8c1af79dc75fc99922b2a5e5a4c78d0ae07f50d8f.pdf",
+      "archived_at": "2026-11-16T15:28:18+00:00"
+    }
+  ],
+  "word_count": 4814,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:18+00:00",
+  "last_checked_at": "2026-11-16T15:28:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/anemia-detection-retina",
+    "https://deepmind.google/blog/using-ai-to-predict-retinal-disease-progression"
+  ],
+  "content_updated_at": "2026-11-16T15:28:18+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:18+00:00"
+}

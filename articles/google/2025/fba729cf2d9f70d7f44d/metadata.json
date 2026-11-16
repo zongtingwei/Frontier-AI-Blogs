@@ -1,0 +1,47 @@
+{
+  "id": "fba729cf2d9f70d7f44d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/08/weekly-recap-august-18-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Google Workspace Updates Recap - August 15, 2025",
+  "published_at": "2025-08-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7213697786103666870",
+  "aliases": [],
+  "feed_published_at": "2025-08-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/08/weekly-recap-august-18-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-08-15",
+  "content_hash": "24d22268c4b2188e2a9d9140e1844c4c8057101d7814515de0e64cd537ac9c1a",
+  "word_count": 1527,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/08/weekly-recap-august-18-2025.html",
+  "last_checked_at": "2026-11-16T11:09:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can now export Gemini Audit logs to BigQuery Export for further analysis of user activity when interacting with Gemini across Workspace apps."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:35+00:00",
+  "content_updated_at": "2026-11-16T11:09:35+00:00",
+  "path": "articles/google/2025/fba729cf2d9f70d7f44d",
+  "classification_input_hash": "2b1d5dcc27284358fc69332cba1e92675e7d4d8b3d6cc9cdce3cea18348c4363"
+}

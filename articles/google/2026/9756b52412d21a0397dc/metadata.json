@@ -1,0 +1,43 @@
+{
+  "id": "9756b52412d21a0397dc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/gemini-startup-forum-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "More than 100 startups joining our Google for Startups Gemini Startup Forum",
+  "published_at": "2026-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/gemini-startup-forum-2026",
+  "description": "100 startups from 17 countries join the Google Gemini Startup Forum to scale AI solutions. See the full list of this year's cohort.",
+  "author": {
+    "@type": "Person",
+    "name": "Darren Mowry"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5df0bdac0b8a93cff42593b1330a2a8ad7dbd47199c030dfb96537c7fdd57f7c",
+  "word_count": 385,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/entrepreneurs/gemini-startup-forum-2026",
+  "last_checked_at": "2026-11-16T11:34:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:35+00:00",
+  "content_updated_at": "2026-11-16T11:34:35+00:00",
+  "path": "articles/google/2026/9756b52412d21a0397dc",
+  "classification_input_hash": "aa719f73c5167d89eafe458c097d5d48a5f42b4c6e1eeb40fb3a0332e04f524c"
+}

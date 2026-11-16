@@ -1,0 +1,43 @@
+{
+  "id": "6ac9977fb758218ce96b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/deepmind-a24-research-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:54+00:00",
+  "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+  "published_at": "2026-06-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/deepmind-a24-research-partnership",
+  "description": "Today, Google DeepMind and A24 are announcing a first-of-its-kind partnership focused on research. The collaboration pairs a world-leading research lab with the industry…",
+  "author": {
+    "@type": "Person",
+    "name": "Eli Collins"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b8c4e5a5aec1af026a6c31ca525b14e8796c8958b90df7cca9830e5affbce6fe",
+  "word_count": 238,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/deepmind-a24-research-partnership",
+  "last_checked_at": "2026-11-16T11:18:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:04+00:00",
+  "content_updated_at": "2026-11-16T11:18:04+00:00",
+  "path": "articles/google/2026/6ac9977fb758218ce96b",
+  "classification_input_hash": "55e86184116196a8636d069a8b8577c3e6301ea7700acf7d801cdcd9531b3345"
+}

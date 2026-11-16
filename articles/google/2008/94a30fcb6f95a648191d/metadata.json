@@ -1,0 +1,47 @@
+{
+  "id": "94a30fcb6f95a648191d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/10/gmail-for-mobile-adds-features-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Gmail for mobile adds features and support for 40 interface languages",
+  "published_at": "2008-10-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4994527711665073846",
+  "aliases": [],
+  "feed_published_at": "2008-10-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/10/gmail-for-mobile-adds-features-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-10-23",
+  "content_hash": "4498bbfc88e0830a035d692a6c84f0e9dca329777882ea5dc3542d6c28445c1d",
+  "word_count": 136,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/10/gmail-for-mobile-adds-features-and.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "check email across multiple accounts (including both Gmail and Google Apps email accounts), compose messages without a signal"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/94a30fcb6f95a648191d",
+  "classification_input_hash": "1f1b95e9efbcd9a8cd00efd48cca44d275350af4a82b6abb4e92ef6cd5f0ce6a"
+}

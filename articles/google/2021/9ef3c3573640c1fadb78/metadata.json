@@ -1,0 +1,47 @@
+{
+  "id": "9ef3c3573640c1fadb78",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/02/new-calendar-admin-privilege-hierarchy.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "New Calendar admin privilege hierarchy in the Admin console",
+  "published_at": "2021-02-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9191069180874762607",
+  "aliases": [],
+  "feed_published_at": "2021-02-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/02/new-calendar-admin-privilege-hierarchy.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-02-18",
+  "content_hash": "8f43ce12837bf645d6c8dda707c316571d90a5344f01be93c2f0a661123b24be",
+  "word_count": 278,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/02/new-calendar-admin-privilege-hierarchy.html",
+  "last_checked_at": "2026-11-16T11:11:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins can now create more specified custom roles to delegate tasks clearly"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:33+00:00",
+  "content_updated_at": "2026-11-16T11:11:33+00:00",
+  "path": "articles/google/2021/9ef3c3573640c1fadb78",
+  "classification_input_hash": "13e7c35a6fdd7c66ac8ddeace3ebaa90e294478ef6e66e954690f925e0152e22"
+}

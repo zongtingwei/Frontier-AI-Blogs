@@ -1,0 +1,47 @@
+{
+  "id": "2e61e9dcba6b0758e5d1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/03/new-e-discovery-product-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New E-Discovery product: Google Apps Vault",
+  "published_at": "2012-03-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7659383931308887989",
+  "aliases": [],
+  "feed_published_at": "2012-03-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/03/new-e-discovery-product-google-apps.html",
+  "language": "en",
+  "page_published_at": "2012-03-28",
+  "content_hash": "c034c68465f948d7676a2ed15a127e9584c081721bd9a25db02817b1ea424e20",
+  "word_count": 85,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/03/new-e-discovery-product-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allows you to proactively archive, retain, and preserve user email and on the record chats"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/2e61e9dcba6b0758e5d1",
+  "classification_input_hash": "7d3fb59e6f3d1d09f1555fe8d812e1d9f90f854103b862bda3e5dc78b7f165d7"
+}

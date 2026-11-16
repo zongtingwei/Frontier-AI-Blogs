@@ -1,0 +1,43 @@
+{
+  "id": "68550a0206a1ee14d1b1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/tensorflow-lends-hand-build-rock-paper-scissors-machine",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:16+00:00",
+  "title": "TensorFlow lends a hand to build a rock-paper-scissors machine",
+  "published_at": "2017-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/tensorflow-lends-hand-build-rock-paper-scissors-machine",
+  "description": "This summer, one Googler and his son decided to build a machine that could play rock-paper-scissors. The twist? They used machine learning to do it.",
+  "author": {
+    "@type": "Person",
+    "name": "Kaz Sato"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "278cba17936257c97f523e48fa2c1243d3eaf17222dabbbc53e81e49423036fb",
+  "word_count": 488,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/tensorflow-lends-hand-build-rock-paper-scissors-machine",
+  "last_checked_at": "2026-11-16T11:08:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:23+00:00",
+  "content_updated_at": "2026-11-16T11:08:23+00:00",
+  "path": "articles/google/2017/68550a0206a1ee14d1b1",
+  "classification_input_hash": "cd9911e7347846ed9bef99e0f097f1cb201d18df54ce28b9f9f416a057229553"
+}

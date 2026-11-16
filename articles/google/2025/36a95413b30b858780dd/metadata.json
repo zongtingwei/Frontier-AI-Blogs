@@ -1,0 +1,49 @@
+{
+  "id": "36a95413b30b858780dd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/new-gemini-app-tools-to-help-students-in-europe-the-middle-east-and-africa",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-09-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:35+00:00",
+  "title": "New Gemini app tools to help students in Europe, the Middle East and Africa",
+  "published_at": "2025-09-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-09-04",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/new-gemini-app-tools-to-help-students-in-europe-the-middle-east-and-africa",
+  "description": "Try these new tools to learn, study and understand complex topics even better.",
+  "author": {
+    "@type": "Person",
+    "name": "Jennifer Shen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f52ebe0caab1a89a77c9f63aa7b91bbc6462043b3de5d6483e0e23b43b45976a",
+  "word_count": 423,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/new-gemini-app-tools-to-help-students-in-europe-the-middle-east-and-africa",
+  "last_checked_at": "2026-11-16T11:09:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Guided Learning breaks down problems step-by-step, and adapts explanations to your needs",
+    "productivity": "You can ask Gemini to instantly create flashcards and study guides based on your quiz results or other class materials"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:41+00:00",
+  "content_updated_at": "2026-11-16T11:09:41+00:00",
+  "path": "articles/google/2025/36a95413b30b858780dd",
+  "classification_input_hash": "d2b45101f977e8f202ef42b9a9f075bcfff26fb91539d3c31ecf09d99b2d8460"
+}

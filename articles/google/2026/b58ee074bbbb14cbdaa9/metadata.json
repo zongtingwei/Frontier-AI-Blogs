@@ -1,0 +1,43 @@
+{
+  "id": "b58ee074bbbb14cbdaa9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/wildfire-tracking-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:35+00:00",
+  "title": "Ask a Scientist: How can researchers use AI to spot a wildfire?",
+  "published_at": "2026-09-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/wildfire-tracking-ai",
+  "description": "Google Research is exploring how to use AI and satellites to scan the world every 20 minutes and catch wildfires the size of a car.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "dde4e5c0f2cb1f492591afc7aefb280f4c0369824c96a191e377d9a8680aa000",
+  "word_count": 1110,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/wildfire-tracking-ai",
+  "last_checked_at": "2026-11-16T11:17:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:46+00:00",
+  "content_updated_at": "2026-11-16T11:17:46+00:00",
+  "path": "articles/google/2026/b58ee074bbbb14cbdaa9",
+  "classification_input_hash": "262aef4a275a186334eb278b5008df4e32d17cff97c29b669690d600be08fd7e"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6794896749ebe51a541c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/08/sharing-with-groups-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Sharing with Groups in Google Docs",
+  "published_at": "2009-08-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6909910271123712214",
+  "aliases": [],
+  "feed_published_at": "2009-08-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/08/sharing-with-groups-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-08-17",
+  "content_hash": "f5ecb07b3ed74b9686d0bc379ac578abd54a6070b7a60c9404a0c1060ab9a5d1",
+  "word_count": 75,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/08/sharing-with-groups-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "allow a group to edit or view individual documents, spreadsheets, presentations or files"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/6794896749ebe51a541c",
+  "classification_input_hash": "1f99532ecea90bc724a51b5df4eafe975813fb8419405bc397c268d1c748b887"
+}

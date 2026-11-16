@@ -1,0 +1,49 @@
+{
+  "id": "5dcfd590e277ad567240",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/live-from-google-cloud-next-advancing-every-business-in-the-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:30+00:00",
+  "title": "Live from Google Cloud Next: Advancing every business in the Cloud",
+  "published_at": "2018-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/live-from-google-cloud-next-advancing-every-business-in-the-cloud",
+  "description": "Live from Google Cloud Next: Advancing every business in the Cloud",
+  "author": {
+    "@type": "Person",
+    "name": "Diane Greene"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9b7a9f7a9d92b6fba78c224c4fa418157e10fddbc7f7cef94e2925a92ac415ff",
+  "word_count": 1697,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/live-from-google-cloud-next-advancing-every-business-in-the-cloud",
+  "last_checked_at": "2026-11-16T11:20:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "G Suite is so powerful for improving and transforming how we work.",
+    "life-sciences": "We are working with the Broad Institute on genome processing tools and we are developing an API for making healthcare records interoperable, as well as a way to anonymize records."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:41+00:00",
+  "content_updated_at": "2026-11-16T11:20:41+00:00",
+  "path": "articles/google/2018/5dcfd590e277ad567240",
+  "classification_input_hash": "eed45d82d64d2b10cd1cd2dfb24f0d214292b119d9a07eb43138883e5d7e591d"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "f66a8110f2b9c31be373",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/touring-bird-expansion",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-04-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:18+00:00",
+  "title": "Touring Bird takes flight in 200 destinations worldwide",
+  "published_at": "2019-04-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-04-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/touring-bird-expansion",
+  "description": "Touring Bird, an exploratory Area 120 project by Google, lets you explore, compare and book over 75,000 tours and activities.",
+  "author": {
+    "@type": "Person",
+    "name": "Sher Khan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9519d6af9ec2c904b0565c2e944882886703f7a48ec7b7ed5412d8de9e0235ae",
+  "word_count": 538,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/touring-bird-expansion",
+  "last_checked_at": "2026-11-16T11:12:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:25+00:00",
+  "content_updated_at": "2026-11-16T11:12:25+00:00",
+  "path": "articles/google/2019/f66a8110f2b9c31be373",
+  "classification_input_hash": "b9f6748374fafcd07110b7895d98442f9b85130309373b04c284086cadbd89ad"
+}

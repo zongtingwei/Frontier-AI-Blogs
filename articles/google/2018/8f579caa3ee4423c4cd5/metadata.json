@@ -1,0 +1,51 @@
+{
+  "id": "8f579caa3ee4423c4cd5",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Multi-task Deep Reinforcement Learning with PopArt",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1809.04474",
+  "canonical_url": "https://arxiv.org/pdf/1809.04474",
+  "final_url": "https://arxiv.org/pdf/1809.04474",
+  "aliases": [
+    "https://arxiv.org/pdf/1809.04474"
+  ],
+  "published_at": "2018-09-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/8f579caa3ee4423c4cd5",
+  "content_hash": "25b910fc4cca7bfa95213751ac836d7e917cf3566e863f69f3376a2a62f291c1",
+  "file_hash": "909a80cf8cb7208d74c6ae2fe2ef57d19962899306c0d65f62f7d70bec6892f6",
+  "file_path": "files/909a80cf8cb7208d74c6ae2fe2ef57d19962899306c0d65f62f7d70bec6892f6.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "909a80cf8cb7208d74c6ae2fe2ef57d19962899306c0d65f62f7d70bec6892f6",
+      "content_hash": "25b910fc4cca7bfa95213751ac836d7e917cf3566e863f69f3376a2a62f291c1",
+      "path": "files/909a80cf8cb7208d74c6ae2fe2ef57d19962899306c0d65f62f7d70bec6892f6.pdf",
+      "archived_at": "2026-11-16T15:29:43+00:00"
+    }
+  ],
+  "word_count": 9685,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:43+00:00",
+  "last_checked_at": "2026-11-16T15:29:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/preserving-outputs-precisely-while-adaptively-rescaling-targets"
+  ],
+  "content_updated_at": "2026-11-16T15:29:43+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:43+00:00"
+}

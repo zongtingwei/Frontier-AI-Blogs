@@ -1,0 +1,47 @@
+{
+  "id": "f248a235b8be7b34b5cc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/11/google-drive-user-block-comments-mention.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Extending Google Drive user blocking to include comments and mentions",
+  "published_at": "2021-11-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1768737200100732789",
+  "aliases": [],
+  "feed_published_at": "2021-11-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/11/google-drive-user-block-comments-mention.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-11-09",
+  "content_hash": "b973c545772aa310a81a2ab553c53a8e81f275611f0bbebf9f9d9834f5eabb8a",
+  "word_count": 199,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/11/google-drive-user-block-comments-mention.html",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "preventing notifications when there’s an @-mention between you and a blocked user in comments or action items on Google Docs, Sheets, or Slides"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2021/f248a235b8be7b34b5cc",
+  "classification_input_hash": "bd32e889c3c45628ac8fe9aef44e2564d5bf3887c9877c527800a47120b3a36f"
+}

@@ -8,6 +8,7 @@
   "title": "Seed Research | New SOTA in Formal Mathematical Reasoning! BFS-Prover Model Now Open Sourced",
   "published_at": "2025-02-25",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=48&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/frontier-research"
   ],
   "feed_published_at": "2025-02-25",
@@ -52,5 +53,8 @@
   "first_archived_at": "2026-11-16T08:39:22+00:00",
   "content_updated_at": "2026-11-16T08:39:22+00:00",
   "path": "articles/bytedance/2025/9b3106bb3d0b94876c6d",
-  "classification_input_hash": "8beb2cf11d9f242b4e72611e8299af90c991814609c086a8d70de7e605792bd9"
+  "classification_input_hash": "8beb2cf11d9f242b4e72611e8299af90c991814609c086a8d70de7e605792bd9",
+  "aliases": [],
+  "source_identity": "seed:1763524053256",
+  "source_language": "en"
 }

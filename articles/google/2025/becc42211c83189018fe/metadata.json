@@ -1,0 +1,44 @@
+{
+  "id": "becc42211c83189018fe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-ai-hypercomputer-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:53+00:00",
+  "title": "Here’s what’s new with our Google Cloud AI Hypercomputer.",
+  "published_at": "2025-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-ai-hypercomputer-updates",
+  "description": "Our AI Hypercomputer underpins our Cloud customers’ most demanding AI workloads. Its hardware and software layers are optimized to deliver more intelligence per dollar f…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "f493126356f16a73e9d4b9b4d47e6c8bd80c41b876d6ecb9656e7680e2df4abd",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-ai-hypercomputer-updates",
+  "last_checked_at": "2026-11-16T11:19:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Its hardware and software layers are optimized to deliver more intelligence per dollar for training and inference."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:04+00:00",
+  "content_updated_at": "2026-11-16T11:19:04+00:00",
+  "path": "articles/google/2025/becc42211c83189018fe",
+  "classification_input_hash": "8eb2427fe4eba214697b4302e2675e70b200cd7ab80bdd56c474dd57004c9bc5"
+}

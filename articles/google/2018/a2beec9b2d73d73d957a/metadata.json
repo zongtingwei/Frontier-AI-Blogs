@@ -1,0 +1,47 @@
+{
+  "id": "a2beec9b2d73d73d957a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/next-billion-users/400-train-stations-india",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-01-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:23+00:00",
+  "title": "400 Wi-Fi enabled train stations in India and counting",
+  "published_at": "2018-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-01-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/400-train-stations-india",
+  "description": "Google Station, our public Wi-Fi program, now covers 400 train stations in India and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Caesar Sengupta"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "418d126efa4e499bac75c8224a1380fb2dea095195d52594ba697b5d35c948d8",
+  "word_count": 611,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/next-billion-users/400-train-stations-india",
+  "last_checked_at": "2026-11-16T11:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "During his tea breaks, he used the free, high speed Wi-Fi available at the railway station to study online materials in preparation for the Kerala Public Service entrance examinations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:30+00:00",
+  "content_updated_at": "2026-11-16T11:12:30+00:00",
+  "path": "articles/google/2018/a2beec9b2d73d73d957a",
+  "classification_input_hash": "d203f8affc27d67e6478d514dc2f887865d960765ac21d7fd7190e02b37c4d68"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "1f68ad40350b90a8d523",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "html",
+  "title": "EmbeddingGemma Model Card",
+  "description": null,
+  "url": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card",
+  "canonical_url": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card",
+  "final_url": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card",
+  "aliases": [
+    "https://ai.google.dev/gemma/docs/embeddinggemma/model_card"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 25 September 2025",
+  "date_source": null,
+  "path": "articles/google/undated/1f68ad40350b90a8d523",
+  "content_hash": "0518f5bbd4e5a331baa0a61514453d9413114646fce1011cb14a3712d32eb0ea",
+  "file_hash": "4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00",
+  "file_path": "files/4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00.html",
+  "pages": null,
+  "extraction_quality": {
+    "pages": null
+  },
+  "revisions": [
+    {
+      "file_hash": "4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00",
+      "content_hash": "0518f5bbd4e5a331baa0a61514453d9413114646fce1011cb14a3712d32eb0ea",
+      "path": "files/4b85eab83a895633b7a9a2c19ccd1ebafa57a7ac88183d8897df79c1c2e4fe00.html",
+      "archived_at": "2026-11-16T15:20:49+00:00"
+    }
+  ],
+  "word_count": 1670,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:49+00:00",
+  "last_checked_at": "2026-11-16T15:20:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:49+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:49+00:00"
+}

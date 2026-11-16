@@ -1,0 +1,49 @@
+{
+  "id": "9ef764f6b376102de4aa",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_gemma-model-is-now-available-in-vertex-ai",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:45+00:00",
+  "title": "Gemma 正式在 Google Cloud 上開放使用",
+  "published_at": "2024-02-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-08",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_gemma-model-is-now-available-in-vertex-ai",
+  "description": "Google Cloud 推出了輕量級開放模型 Gemma，它可以與 Vertex AI 和 GKE 平台一起使用，專注於客製化和高效能。",
+  "author": {
+    "@type": "Person",
+    "name": "Burak Gokturk"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "cd01ba712dbe66cb4e078f6544a180738b924e8249e24549f24655dcbde968e0",
+  "word_count": 615,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/cloud/2024_02_gemma-model-is-now-available-in-vertex-ai",
+  "last_checked_at": "2026-11-16T11:19:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemma 模型採用與 Gemini 模型相同的技術和基礎架構元件且功能性十足。",
+    "productivity": "開發人員現在也可以直接在 GKE 部署 Gemma，創造自己的生成式 AI 應用程式，用來建構原型或測試模型功能。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:54+00:00",
+  "content_updated_at": "2026-11-16T11:19:54+00:00",
+  "path": "articles/google/2024/9ef764f6b376102de4aa",
+  "classification_input_hash": "61aa6d576b4711bcaaedf1c484a5e225f2f0043c6480461808049459983f72d2"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "729ea4e11add7401b977",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-creative-controls-google-flow",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:42+00:00",
+  "title": "Google Flow brings new creative control features to enhance video editing.",
+  "published_at": "2026-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-creative-controls-google-flow",
+  "description": "At Google I/O, we launched Gemini Omni Flash in Google Flow, bringing new video editing capabilities to creatives. Today we’re rolling out updates via Gemini Omni 1.1 Fl…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ed6142d81cb94c7104e72697c0b512dd0be00c5f728ee1b7c129fe3bf569f6ed",
+  "word_count": 219,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-creative-controls-google-flow",
+  "last_checked_at": "2026-11-16T11:17:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we launched Gemini Omni Flash in Google Flow, bringing new video editing capabilities to creatives"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:52+00:00",
+  "content_updated_at": "2026-11-16T11:17:52+00:00",
+  "path": "articles/google/2026/729ea4e11add7401b977",
+  "classification_input_hash": "8e660fd9d40e9ba04455b1124027d494c10d862efde597ba07eb51e77e0ffa92"
+}

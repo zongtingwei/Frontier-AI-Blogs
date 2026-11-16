@@ -1,0 +1,49 @@
+{
+  "id": "3d98b61b1ff645135d0e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:35+00:00",
+  "title": "New in NotebookLM: Customizing your Audio Overviews and introducing NotebookLM Business",
+  "published_at": "2024-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024",
+  "description": "NotebookLM is piloting a way for teams to collaborate, and introducing a new way to customize Audio Overviews.",
+  "author": {
+    "@type": "Person",
+    "name": "Jason Spielman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d97da18a9573f6d98c5803dd2cbe2514da7773fd520033ac6c1a1b5eb0bc54fa",
+  "word_count": 472,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/notebooklm-update-october-2024",
+  "last_checked_at": "2026-11-16T11:06:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Now you can provide instructions before you generate a \"Deep Dive\" Audio Overview. For example, you can focus on specific topics or adjust the expertise level to suit your audience.",
+    "productivity": "Query your sources, get citations, and explore relevant quotes without interrupting the audio."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:42+00:00",
+  "content_updated_at": "2026-11-16T11:06:42+00:00",
+  "path": "articles/google/2024/3d98b61b1ff645135d0e",
+  "classification_input_hash": "259678c19f3cebc63c2ce12ed81514b97731cd3c1eef502130aff1166ec55b92"
+}

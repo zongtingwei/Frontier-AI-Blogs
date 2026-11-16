@@ -1,0 +1,47 @@
+{
+  "id": "15f318a2408e532392b7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/01/organize-your-folders-and-files-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Organize your folders and files in Google Drive more easily",
+  "published_at": "2016-01-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6865394462018340567",
+  "aliases": [],
+  "feed_published_at": "2016-01-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/01/organize-your-folders-and-files-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-01-12",
+  "content_hash": "91f1c9a380a8fea14e147dc6438723c4336ce2c0aa9080bdc32412367edbbd4a",
+  "word_count": 346,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/01/organize-your-folders-and-files-in.html",
+  "last_checked_at": "2026-11-16T11:13:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "making it easier to move and arrange your files and folders in Google Drive"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:21+00:00",
+  "content_updated_at": "2026-11-16T11:13:21+00:00",
+  "path": "articles/google/2016/15f318a2408e532392b7",
+  "classification_input_hash": "93d922acc40dd07c85c5c430ddb166349fde4983ce117c6cfb0de6cd23ff792b"
+}

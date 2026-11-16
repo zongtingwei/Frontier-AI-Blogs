@@ -1,0 +1,47 @@
+{
+  "id": "3bc42c468c1dd1bd1e29",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-connector.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "New version of the Google Apps Connector for Blackberry Enterprise Services released",
+  "published_at": "2009-11-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2408509932658615482",
+  "aliases": [],
+  "feed_published_at": "2009-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-connector.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-11-24",
+  "content_hash": "d721ad1aa7ee0ab9539a54fcdff527bc54cc410a682a00172fa3b4db9174b616",
+  "word_count": 97,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-connector.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Administrators can now run up to 500 users per Blackberry Enterprise Server"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/3bc42c468c1dd1bd1e29",
+  "classification_input_hash": "a9faab10336c2ae280e982b5896a37e4603b186ca964a3c196211c81e05b8354"
+}

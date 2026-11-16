@@ -1,0 +1,47 @@
+{
+  "id": "bec98119e2d1ce9febc8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ads/helping-publishers-bust-annoying-ads",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:36+00:00",
+  "title": "Helping publishers bust annoying ads",
+  "published_at": "2017-08-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ads/helping-publishers-bust-annoying-ads",
+  "description": "In June we launched the Ad Experience Report to help publishers understand if their site has ads that violate the Coalition’s Better Ads Standards. These data trends can give publishers insights into the most common offending ads.",
+  "author": {
+    "@type": "Person",
+    "name": "Scott Spencer"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "02c7146311c68c0b1295ce4bf01edbb6863a85fe2ad959ac3f13fc3720797283",
+  "word_count": 590,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ads/helping-publishers-bust-annoying-ads",
+  "last_checked_at": "2026-11-16T11:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Instead of pop-ups, publishers can use less disruptive alternatives like full-screen inline ads."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:44+00:00",
+  "content_updated_at": "2026-11-16T11:12:44+00:00",
+  "path": "articles/google/2017/bec98119e2d1ce9febc8",
+  "classification_input_hash": "4af2388be6c2329c6aa18abcc4db63a46d6419015361f97f61c1bf6f1f4d1f36"
+}

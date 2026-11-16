@@ -1,0 +1,51 @@
+{
+  "id": "6a5359b08a41d7b4c6e7",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Distral: Robust Multitask Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1707.04175",
+  "canonical_url": "https://arxiv.org/pdf/1707.04175",
+  "final_url": "https://arxiv.org/pdf/1707.04175",
+  "aliases": [
+    "https://arxiv.org/pdf/1707.04175"
+  ],
+  "published_at": "2017-07-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/6a5359b08a41d7b4c6e7",
+  "content_hash": "f69e9e035f6ec1150eed202adf6bf90c27b7f3fcfc7b1a452a11a91b3f1cdb1d",
+  "file_hash": "573f4e0d85eca7203866cf07e6b29e3757b4b9a2480e325b1a1eb4715f494881",
+  "file_path": "files/573f4e0d85eca7203866cf07e6b29e3757b4b9a2480e325b1a1eb4715f494881.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "573f4e0d85eca7203866cf07e6b29e3757b4b9a2480e325b1a1eb4715f494881",
+      "content_hash": "f69e9e035f6ec1150eed202adf6bf90c27b7f3fcfc7b1a452a11a91b3f1cdb1d",
+      "path": "files/573f4e0d85eca7203866cf07e6b29e3757b4b9a2480e325b1a1eb4715f494881.pdf",
+      "archived_at": "2026-11-16T15:26:55+00:00"
+    }
+  ],
+  "word_count": 7199,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:55+00:00",
+  "last_checked_at": "2026-11-16T15:26:55+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:55+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:55+00:00"
+}

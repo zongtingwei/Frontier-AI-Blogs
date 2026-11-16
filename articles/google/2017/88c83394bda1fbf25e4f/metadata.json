@@ -1,0 +1,43 @@
+{
+  "id": "88c83394bda1fbf25e4f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/please-welcome-diane-bryant-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-11-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:57+00:00",
+  "title": "Please Welcome Diane Bryant to Google Cloud",
+  "published_at": "2017-11-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-11-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/please-welcome-diane-bryant-google-cloud",
+  "description": "I am happy and excited to announce that Diane Bryant, former Group President at Intel, will be joining Google Cloud as our Chief Operating Officer. I can’t think of a person with more relevant experience and talents. She is an engineer with tremendous business focus and an outstanding thirty-year career in technology.Most recently, Diane was head of Intel’s Data Center Group, which generated $17 billion in revenue in 2016. Over her five years as Group President, Diane expanded the business to additionally focus on pervasive cloud computing, network virtualization and the adoption of artificial intelligence solutions. Previously, Bryant was Intel’s Corporate Vice President and Chief Information Officer, where she was responsible for corporate-wide information technology solutions and services.  Diane serves on the board of United Technologies. Throughout her career, Diane has worked to mentor and sponsor women in technology.Google Cloud is the most technologically advanced, most highly available, and most open cloud in the world. We are growing at an extraordinary rate as we enable businesses to become smarter with data, increase their agility, collaborate and secure their information. Diane’s strategic acumen, technical knowledge and client focus will prove invaluable as we accelerate the scale and reach of Google Cloud.I am personally looking forward to working closely with Diane Bryant as we enter what promises to be a great 2018 for Google Cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Diane Greene"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4b1d070f426b0468013951b94f2d9732b39809d9819a4e4004bbb7377bcc57f2",
+  "word_count": 260,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/please-welcome-diane-bryant-google-cloud",
+  "last_checked_at": "2026-11-16T11:21:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:10+00:00",
+  "content_updated_at": "2026-11-16T11:21:10+00:00",
+  "path": "articles/google/2017/88c83394bda1fbf25e4f",
+  "classification_input_hash": "a0dff909c3c6ce541a25000ce09410785fa0a8dbc3932265c8c2b1c6e17bcf75"
+}

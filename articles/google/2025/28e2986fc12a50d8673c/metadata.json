@@ -1,0 +1,47 @@
+{
+  "id": "28e2986fc12a50d8673c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/12/call-queuing-voice.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Call queuing now available for select Google Voice plans",
+  "published_at": "2025-12-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5391182556275137303",
+  "aliases": [],
+  "feed_published_at": "2025-12-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/12/call-queuing-voice.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-08",
+  "content_hash": "f6d207677828690a99c84dea94b7ff4a8d3299318afc51f4437b02b92570500d",
+  "word_count": 346,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/12/call-queuing-voice.html",
+  "last_checked_at": "2026-11-16T11:09:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With this update, when a caller dials a ring group, they will be automatically placed on hold in a queue to wait for the next available person."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:20+00:00",
+  "content_updated_at": "2026-11-16T11:09:20+00:00",
+  "path": "articles/google/2025/28e2986fc12a50d8673c",
+  "classification_input_hash": "47b3c6f1363627d3935101dabe9e156736e9b6b2306131794d94a451cd019ff9"
+}

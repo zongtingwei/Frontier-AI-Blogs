@@ -1,0 +1,47 @@
+{
+  "id": "fa1f89a3817d33f1bfc7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/08/create-original-images-from-text-google-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Create original images from text within Google Slides",
+  "published_at": "2023-08-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5735773603377527385",
+  "aliases": [],
+  "feed_published_at": "2023-08-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/08/create-original-images-from-text-google-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-08-29",
+  "content_hash": "700afc625c19438228484063330900771e8610f1d01561fde37a772a03f0833d",
+  "word_count": 350,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/08/create-original-images-from-text-google-slides.html",
+  "last_checked_at": "2026-11-16T11:10:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "By simply typing a few words in *Help me visualize*, you can easily create original images for your presentations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:31+00:00",
+  "content_updated_at": "2026-11-16T11:10:31+00:00",
+  "path": "articles/google/2023/fa1f89a3817d33f1bfc7",
+  "classification_input_hash": "621cefc53a2e6c9c18317efb545f82cad4a72a0ff982e9ec68161686139499d1"
+}

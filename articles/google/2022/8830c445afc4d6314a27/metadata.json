@@ -1,0 +1,51 @@
+{
+  "id": "8830c445afc4d6314a27",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Imitate and Repurpose: Learning Reusable Robot Movement Skills From Human and Animal Behaviors",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2203.17138",
+  "canonical_url": "https://arxiv.org/pdf/2203.17138",
+  "final_url": "https://arxiv.org/pdf/2203.17138",
+  "aliases": [
+    "https://arxiv.org/pdf/2203.17138"
+  ],
+  "published_at": "2022-03-31",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/8830c445afc4d6314a27",
+  "content_hash": "401413a60c55116df329170e46de6c7571d05ee06510d08c02a05f4a02938260",
+  "file_hash": "a01a3807aac05cfeb1cf94f1d00e1094e91aaef3345a178665cc858c0435d0d8",
+  "file_path": "files/a01a3807aac05cfeb1cf94f1d00e1094e91aaef3345a178665cc858c0435d0d8.pdf",
+  "pages": 30,
+  "extraction_quality": {
+    "pages": 30,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a01a3807aac05cfeb1cf94f1d00e1094e91aaef3345a178665cc858c0435d0d8",
+      "content_hash": "401413a60c55116df329170e46de6c7571d05ee06510d08c02a05f4a02938260",
+      "path": "files/a01a3807aac05cfeb1cf94f1d00e1094e91aaef3345a178665cc858c0435d0d8.pdf",
+      "archived_at": "2026-11-16T15:30:30+00:00"
+    }
+  ],
+  "word_count": 16188,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:30+00:00",
+  "last_checked_at": "2026-11-16T15:30:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/from-motor-control-to-embodied-intelligence"
+  ],
+  "content_updated_at": "2026-11-16T15:30:30+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:30+00:00"
+}

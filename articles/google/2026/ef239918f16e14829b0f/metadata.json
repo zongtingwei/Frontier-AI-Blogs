@@ -1,0 +1,47 @@
+{
+  "id": "ef239918f16e14829b0f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+  "published_at": "2026-09-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber",
+  "description": "Gemini 3.8 Flash and 3.8 Flash Cyber deliver next-generation intelligence for agentic workflows and cybersecurity.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a4702386329bb386011f83f55b1739e5b846fd4738131564be263dc455b4a6a",
+  "word_count": 1778,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber",
+  "last_checked_at": "2026-11-16T11:17:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "frontier-level performance in vulnerability detection and automated patching, available to trusted defenders through our new Fairwind Program"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:33+00:00",
+  "content_updated_at": "2026-11-16T11:17:33+00:00",
+  "path": "articles/google/2026/ef239918f16e14829b0f",
+  "classification_input_hash": "1e1c2d2a8c643daac72660f4ae1bbcb54f3bd259080a72c4947aafe76cfa7d27"
+}

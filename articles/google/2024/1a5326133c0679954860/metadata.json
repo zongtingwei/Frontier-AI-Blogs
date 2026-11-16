@@ -1,0 +1,62 @@
+{
+  "id": "1a5326133c0679954860",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/generating-audio-for-video",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:33+00:00",
+  "title": "Generating audio for video",
+  "published_at": "2024-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/generating-audio-for-video",
+  "description": "Video-to-audio research uses video pixels and text prompts to generate rich soundtracks",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Generative Media team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "821348e26a0f348b9640ed58664b28ac124754846b190c4cb5f62d39b12581e8",
+  "word_count": 1068,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/generating-audio-for-video",
+  "last_checked_at": "2026-11-16T11:04:40+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our V2A system starts by encoding video input into a compressed representation. Then, the diffusion model iteratively refines the audio from random noise."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:40+00:00",
+  "content_updated_at": "2026-11-16T11:04:40+00:00",
+  "path": "articles/google/2024/1a5326133c0679954860",
+  "classification_input_hash": "f619871e117da0be65442187c23940813ef6faaf6adfd76ce11514a11fc04aa2"
+}

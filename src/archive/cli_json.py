@@ -31,7 +31,31 @@ def restricted(message):
 
 def post(url, *, headers, json, timeout, allow_cli=False, root=ROOT):
     """Preserve API-first behavior; use the authorized CLI for unavailable models."""
-    response = requests.post(url, headers=headers, json=json, timeout=timeout)
+    try:
+        response = requests.post(url, headers=headers, json=json, timeout=timeout)
+    except requests.RequestException:
+        # A provider may be unreachable because of DNS, proxy, or transient
+        # network failure. The caller already authorized the local CLI fallback
+        # for these public-source enrichment jobs, so treat this like an
+        # unavailable HTTP response instead of aborting the whole batch.
+        if not allow_cli:
+            raise
+        response = None
+    if response is None:
+        try:
+            message = json['messages'][-1]['content']
+            payload = __import__('json').loads(message)
+            data = complete(json['messages'][0]['content'], payload, root)
+        except ContentRestricted:
+            raise
+        except (OSError, ValueError, RuntimeError, subprocess.TimeoutExpired):
+            raise
+        class CLIResponse:
+            status_code = 200
+            provider_model = 'authorized logged-in Codex CLI'
+            def json(self):
+                return {'choices':[{'finish_reason':'stop','message':{'content':__import__('json').dumps(data,ensure_ascii=False)}}]}
+        return CLIResponse()
     if response.status_code in (400, 403) and restricted(getattr(response, 'text', '')):
         raise ContentRestricted('Source input requires a narrower, non-operational overview')
     if not allow_cli or response.status_code == 200:
@@ -72,13 +96,26 @@ def complete(prompt, payload, root=ROOT):
     folder.mkdir(parents=True,exist_ok=True)
     with LIMIT, tempfile.TemporaryDirectory(prefix='report-json-') as work:
         output = folder / 'response.txt'
-        command = ['codex','--no-daemon','exec','--ephemeral','--sandbox','read-only',
+        cli_home = Path(work) / '.codex'
+        cli_home.mkdir(parents=True, exist_ok=True)
+        for name in ('auth.json', 'config.toml'):
+            source = Path.home() / '.codex' / name
+            if source.is_file():
+                shutil.copy2(source, cli_home / name)
+        command = ['codex','--no-daemon','exec','--ephemeral','--sandbox',
+                   os.environ.get('ARCHIVE_CLI_SANDBOX', 'read-only'),
                    '--skip-git-repo-check','--json','--output-last-message',str(output),'-']
+        model = os.environ.get('ARCHIVE_CLI_MODEL')
+        if model:
+            command[1:1] = ['-m', model]
         effort = os.environ.get('ARCHIVE_CLI_EFFORT')
         if effort in ('low', 'medium', 'high'):
             command[1:1] = ['-c', 'model_reasoning_effort="'+effort+'"']
         with (folder/'events.jsonl').open('w') as log, (folder/'stderr.log').open('w') as err:
-            result = subprocess.run(command, input=text, text=True, stdout=log, stderr=err, cwd=work, timeout=900)
+            env = os.environ.copy()
+            env['CODEX_HOME'] = str(cli_home)
+            result = subprocess.run(command, input=text, text=True, stdout=log, stderr=err,
+                                    cwd=work, env=env, timeout=900)
         events = (folder / 'events.jsonl').read_text(errors='replace')
         if result.returncode and restricted(events):
             write_json(folder / 'restricted.json', {'restricted': True})

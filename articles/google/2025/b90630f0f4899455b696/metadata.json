@@ -1,0 +1,49 @@
+{
+  "id": "b90630f0f4899455b696",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/generate-custom-video-clips-in-google-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Generate custom video clips in Google Vids with Veo 2",
+  "published_at": "2025-05-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6100490054154383239",
+  "aliases": [],
+  "feed_published_at": "2025-05-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/generate-custom-video-clips-in-google-vids.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-06",
+  "content_hash": "6787580c86c60a630b27001606a54265334ee91f979eb988a10ace44d0f1c62d",
+  "word_count": 527,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/generate-custom-video-clips-in-google-vids.html",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Videos are generated at 8 second duration with 720p resolution and 24fps in landscape 16:9 aspect ratio.",
+    "productivity": "After typing in your prompt and clicking “Create”, a preview will appear and selecting “Insert” will add the generated content directly into your Vid."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/b90630f0f4899455b696",
+  "classification_input_hash": "026d46921cac7a585a0926cc9f73b65d70543531b7efe0e52597b50d1a447b88"
+}

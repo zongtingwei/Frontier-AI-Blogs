@@ -1,0 +1,50 @@
+{
+  "id": "145b1060a950b0380fd5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-gesda-and-xprize-launch-new-competition-in-quantum-applications",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-03-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:21+00:00",
+  "title": "Google, GESDA and XPRIZE launch new competition in Quantum Applications",
+  "published_at": "2024-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-03-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-gesda-and-xprize-launch-new-competition-in-quantum-applications",
+  "description": "Today, Google Quantum AI and Google.org are joining XPRIZE and the Geneva Science and Diplomacy Anticipator (GESDA) to launch XPRIZE Quantum Applications.",
+  "author": {
+    "@type": "Person",
+    "name": "Brigitte Hoyer Gosselink"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2308.12352v1"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2308.12352v1",
+      "label": "efficient fusion reactors"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c7a92ac1c3b9221d45e2557ca674416fe798d41ff11d756ba9c80fdd40c7b97d",
+  "word_count": 726,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-gesda-and-xprize-launch-new-competition-in-quantum-applications",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2024/145b1060a950b0380fd5",
+  "classification_input_hash": "7353cc37812b84651d512b06b7801a31b8267fd677f7a10067d8460956e9be6e"
+}

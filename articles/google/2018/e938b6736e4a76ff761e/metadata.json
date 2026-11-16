@@ -1,0 +1,43 @@
+{
+  "id": "e938b6736e4a76ff761e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/googles-new-home-for-coding-competitions",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:27+00:00",
+  "title": "Can’t compete with this: Google’s coding competitions unite on one website",
+  "published_at": "2018-11-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/googles-new-home-for-coding-competitions",
+  "description": "You can now find all of Google’s coding competitions on one website. Here’s how that will improve your competitive programming experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Emily Miller"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "188d51a887a3b7dce7e277c527c8adba74ae4cbe0911a15280f6cd204630f87a",
+  "word_count": 373,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/googles-new-home-for-coding-competitions",
+  "last_checked_at": "2026-11-16T11:12:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:34+00:00",
+  "content_updated_at": "2026-11-16T11:12:34+00:00",
+  "path": "articles/google/2018/e938b6736e4a76ff761e",
+  "classification_input_hash": "69afac787aab4022757f0e167e58c4dbeca08f0e89ad1c389233b89da1839d7d"
+}

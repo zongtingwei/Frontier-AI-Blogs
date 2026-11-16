@@ -1,0 +1,47 @@
+{
+  "id": "d4ae43c0eae8e1931787",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/record-your-screen-directly-from-chrome-with-the-Google-Vids-Screen-Recorder-Chrome-Extension.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Record your screen directly from Chrome with the Google Vids Screen Recorder Chrome Extension",
+  "published_at": "2026-04-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4388590549523280226",
+  "aliases": [],
+  "feed_published_at": "2026-04-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:22+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/record-your-screen-directly-from-chrome-with-the-Google-Vids-Screen-Recorder-Chrome-Extension.html",
+  "language": "en",
+  "page_published_at": "2026-04-02",
+  "content_hash": "b18555688ca1b49fbc477534c5bcecd24199c6eab504c9f0dfbf98a2961cf3e2",
+  "word_count": 370,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/record-your-screen-directly-from-chrome-with-the-Google-Vids-Screen-Recorder-Chrome-Extension.html",
+  "last_checked_at": "2026-11-16T11:05:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Whether you are capturing a quick walkthrough, a bug report, or a presentation, this extension simplifies the creation process by allowing you to record from any tab without interrupting your workflow."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:22+00:00",
+  "content_updated_at": "2026-11-16T11:05:22+00:00",
+  "path": "articles/google/2026/d4ae43c0eae8e1931787",
+  "classification_input_hash": "bce4b6dc464e049505dccea419b579ef69b5cc758fd7169f6256e376fe855e9f"
+}

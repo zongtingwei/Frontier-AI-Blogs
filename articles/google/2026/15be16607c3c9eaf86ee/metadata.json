@@ -1,0 +1,47 @@
+{
+  "id": "15be16607c3c9eaf86ee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/repliqa-quantum-computing-life-sciences",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:05+00:00",
+  "title": "Our new initiative to apply quantum science and AI to the life sciences",
+  "published_at": "2026-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/repliqa-quantum-computing-life-sciences",
+  "description": "Google's REPLIQA program funds academic institutions to apply quantum science and AI to life sciences for scientific breakthroughs.",
+  "author": {
+    "@type": "Person",
+    "name": "Hartmut Neven"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e740fe45ac6ddf1dacc6c22adbc4b7dfe6bdbe2d9da82f3279fbb20cec715212",
+  "word_count": 382,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/repliqa-quantum-computing-life-sciences",
+  "last_checked_at": "2026-11-16T11:18:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "apply advanced quantum science and AI to the life sciences field"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:16+00:00",
+  "content_updated_at": "2026-11-16T11:18:16+00:00",
+  "path": "articles/google/2026/15be16607c3c9eaf86ee",
+  "classification_input_hash": "34b2e13f6561b03f701c80c4d25882568e88e1213b16882bad4be5140bd0cfad"
+}

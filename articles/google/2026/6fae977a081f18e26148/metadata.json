@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Fill with Gemini now provides cell-level citations for web sources and supports larger requests",
   "published_at": "2026-10-28",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:55+00:00",
   "content_updated_at": "2026-11-16T08:38:55+00:00",
   "path": "articles/google/2026/6fae977a081f18e26148",
-  "classification_input_hash": "0fd20f55c9e22ee1a23c9d09e8de85329b91665475c912fa0b6f94cb893008a4"
+  "classification_input_hash": "0fd20f55c9e22ee1a23c9d09e8de85329b91665475c912fa0b6f94cb893008a4",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3858645513632418783",
+  "source_language": "en"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "bdb7c0856a41d3baadca",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/enhanced-ai-function-sheets-google-search.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "The AI function in Google Sheets is now enhanced with Google Search results for more up-to-date answers",
+  "published_at": "2025-10-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1391677280987946143",
+  "aliases": [],
+  "feed_published_at": "2025-10-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/enhanced-ai-function-sheets-google-search.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-14",
+  "content_hash": "6f0aa508451d8b5c00f9c472d1b1897a8db9150cdcaaad4bd8e915306bd58640",
+  "word_count": 303,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/enhanced-ai-function-sheets-google-search.html",
+  "last_checked_at": "2026-11-16T11:09:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "to help you generate text, summarize information, categorize data, and analyze sentiment at scale, directly from any cell in your spreadsheet."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:32+00:00",
+  "content_updated_at": "2026-11-16T11:09:32+00:00",
+  "path": "articles/google/2025/bdb7c0856a41d3baadca",
+  "classification_input_hash": "df967b29512fb02aef936f26aae2c0044c7a9224a133f7feeea883d824af4dcc"
+}

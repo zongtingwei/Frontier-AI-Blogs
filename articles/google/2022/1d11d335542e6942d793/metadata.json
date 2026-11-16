@@ -1,0 +1,51 @@
+{
+  "id": "1d11d335542e6942d793",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Creating Multimodal Interactive Agents with Imitation and Self-Supervised Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2112.03763",
+  "canonical_url": "https://arxiv.org/pdf/2112.03763",
+  "final_url": "https://arxiv.org/pdf/2112.03763",
+  "aliases": [
+    "https://arxiv.org/pdf/2112.03763"
+  ],
+  "published_at": "2022-02-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/1d11d335542e6942d793",
+  "content_hash": "ed6eef35d42497a47159af3dd7cb0afba8daef679ce0b4067c9e6fca4e9e8460",
+  "file_hash": "057f4fbf8dc36b24d3996f41c2df0e23b79d6aafdbad9a3052bf366e5e5e90c7",
+  "file_path": "files/057f4fbf8dc36b24d3996f41c2df0e23b79d6aafdbad9a3052bf366e5e5e90c7.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "057f4fbf8dc36b24d3996f41c2df0e23b79d6aafdbad9a3052bf366e5e5e90c7",
+      "content_hash": "ed6eef35d42497a47159af3dd7cb0afba8daef679ce0b4067c9e6fca4e9e8460",
+      "path": "files/057f4fbf8dc36b24d3996f41c2df0e23b79d6aafdbad9a3052bf366e5e5e90c7.pdf",
+      "archived_at": "2026-11-16T15:29:38+00:00"
+    }
+  ],
+  "word_count": 8551,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:29:38+00:00",
+  "last_checked_at": "2026-11-16T15:29:38+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/creating-interactive-agents-with-imitation-learning"
+  ],
+  "content_updated_at": "2026-11-16T15:29:38+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:29:38+00:00"
+}

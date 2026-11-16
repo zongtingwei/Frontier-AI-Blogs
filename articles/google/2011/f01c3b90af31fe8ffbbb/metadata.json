@@ -1,0 +1,47 @@
+{
+  "id": "f01c3b90af31fe8ffbbb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for_21.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "More control for Administrators for Calendar Labs",
+  "published_at": "2011-04-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9055268027742025079",
+  "aliases": [],
+  "feed_published_at": "2011-04-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for_21.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-21",
+  "content_hash": "f8e0e8756d765583ceebc54ef79aab20e72db8301c52631b5f2be514902b1454",
+  "word_count": 90,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/more-control-for-administrators-for_21.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "administrators can now control whether or not to allow Calendar Labs to be used within their domain"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/f01c3b90af31fe8ffbbb",
+  "classification_input_hash": "7e0732287999c38f25e549d1a6237f59f7b7df2eaf2fd00e2b344811a2d3de55"
+}

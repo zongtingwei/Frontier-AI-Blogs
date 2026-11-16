@@ -1,0 +1,49 @@
+{
+  "id": "bd1f94c64cee28ee0c26",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-05-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "title": "Build rich, interactive web apps with an updated Gemini 2.5 Pro",
+  "published_at": "2025-05-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-05-06",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-updates",
+  "description": "Our updated version of Gemini 2.5 Pro has improved capabilities for coding.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b02c94b7d1fcf918cca5f09f07669eaa1d534718088f4f55f903b6d6571f8d90",
+  "word_count": 243,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-2-5-pro-updates",
+  "last_checked_at": "2026-11-16T11:09:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "it has state-of-the-art performance in video understanding, with a score of 84.8% on the VideoMME benchmark.",
+    "productivity": "Beyond UI-focused development, these improvements extend to other coding tasks such as code transformation, code editing and developing complex agentic workflows."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:53+00:00",
+  "content_updated_at": "2026-11-16T11:09:53+00:00",
+  "path": "articles/google/2025/bd1f94c64cee28ee0c26",
+  "classification_input_hash": "40c1a5d567f4e1482e5a5756a516c0bc932d5e99ec5823b7ef0e29c3267c7e76"
+}

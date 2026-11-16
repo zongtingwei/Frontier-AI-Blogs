@@ -1,0 +1,47 @@
+{
+  "id": "465356651b9ac7708ae4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/new-ways-to-customize-ai-generated-meeting-notes.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "New ways to customize AI-generated meeting notes ",
+  "published_at": "2026-04-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7068194086439537085",
+  "aliases": [],
+  "feed_published_at": "2026-04-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:09+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/new-ways-to-customize-ai-generated-meeting-notes.html",
+  "language": "en",
+  "page_published_at": "2026-04-30",
+  "content_hash": "8fcf40d84db2e4e522b6ee1c7122ee7b5a2bd81e5ebb7ec99b1862f0c2ea50ca",
+  "word_count": 428,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/new-ways-to-customize-ai-generated-meeting-notes.html",
+  "last_checked_at": "2026-11-16T11:05:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can now toggle specific sections on or off via the in-call menu, including Summary, Decisions, Next steps, and Details."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:09+00:00",
+  "content_updated_at": "2026-11-16T11:05:09+00:00",
+  "path": "articles/google/2026/465356651b9ac7708ae4",
+  "classification_input_hash": "027c00104993f523fbaaa69b82019192b47320b03ed3272b8cb7a629177b1ca7"
+}

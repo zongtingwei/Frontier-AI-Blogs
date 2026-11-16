@@ -1,0 +1,111 @@
+{
+  "id": "7dc581be021e92a6909b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/gophercite-teaching-language-models-to-support-answers-with-verified-quotes",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:11+00:00",
+  "title": "GopherCite: Teaching language models to support answers with verified quotes",
+  "published_at": "2022-03-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/gophercite-teaching-language-models-to-support-answers-with-verified-quotes",
+  "description": "Language models like Gopher can “hallucinate” facts that appear plausible but are actually fake. Those who are familiar with this problem know to do their own fact-checking, rather than trusting what…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jacob Menick"
+    },
+    {
+      "@type": "Person",
+      "name": "Maja Trebacz"
+    },
+    {
+      "@type": "Person",
+      "name": "Vladimir Mikulik"
+    },
+    {
+      "@type": "Person",
+      "name": "John Aslanides"
+    },
+    {
+      "@type": "Person",
+      "name": "Francis Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Martin Chadwick"
+    },
+    {
+      "@type": "Person",
+      "name": "Mia Glaese"
+    },
+    {
+      "@type": "Person",
+      "name": "Susannah Young"
+    },
+    {
+      "@type": "Person",
+      "name": "Lucy Campbell-Gillingham"
+    },
+    {
+      "@type": "Person",
+      "name": "Geoffrey Irving"
+    },
+    {
+      "@type": "Person",
+      "name": "Nat McAleese"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1909.08593",
+    "https://arxiv.org/abs/2112.04359",
+    "https://arxiv.org/abs/2112.11446",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2112.11446",
+      "label": "an analysis"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.04359",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1909.08593",
+      "label": "reinforcement learning from human preferences"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "7b2917b21f78906ee01bca9e124f6a479baee51e9363bbb12377a257bf9e50f7",
+  "word_count": 1054,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gophercite-teaching-language-models-to-support-answers-with-verified-quotes",
+  "last_checked_at": "2026-11-16T11:04:19+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "GopherCite attempts to back up all of its factual claims with evidence from the web."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:19+00:00",
+  "content_updated_at": "2026-11-16T11:04:19+00:00",
+  "path": "articles/google/2022/7dc581be021e92a6909b",
+  "classification_input_hash": "0036db19e98d23bd23e0727f5802aee411e0b9c1f2229c536dad6563cd19d401"
+}

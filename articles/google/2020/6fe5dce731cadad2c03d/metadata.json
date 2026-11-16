@@ -1,0 +1,43 @@
+{
+  "id": "6fe5dce731cadad2c03d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/santas-village-is-back-firing-on-all-candy-canes",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:55+00:00",
+  "title": "Santa’s Village is back, firing on all candy canes",
+  "published_at": "2020-12-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/santas-village-is-back-firing-on-all-candy-canes",
+  "description": "Starting on December 24, you can follow Santa on his journey with Santa Tracker. Until then, help Santa prepare for his trip around the world in Santa’s Village.",
+  "author": {
+    "@type": "Person",
+    "name": "Eben-ezer &quot;Scrooge&quot; Carle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "6a86f29153d355f62b9e63459c937800b6ee539296be2f9cdba1969d1163283b",
+  "word_count": 780,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/santas-village-is-back-firing-on-all-candy-canes",
+  "last_checked_at": "2026-11-16T11:06:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:02+00:00",
+  "content_updated_at": "2026-11-16T11:06:02+00:00",
+  "path": "articles/google/2020/6fe5dce731cadad2c03d",
+  "classification_input_hash": "f9cbdf880b33db7bd362c92407d32378ad739d51e45ab27b832c5432ef08626c"
+}

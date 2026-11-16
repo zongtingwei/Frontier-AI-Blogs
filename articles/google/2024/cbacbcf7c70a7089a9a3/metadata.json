@@ -1,0 +1,47 @@
+{
+  "id": "cbacbcf7c70a7089a9a3",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-iphone",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:44+00:00",
+  "title": "Google Gemini 應用程式正式在 iPhone 上推出",
+  "published_at": "2024-11-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-09",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-iphone",
+  "description": "Google 宣布正式推出 iPhone 版的 Google Gemini 應用程式，強大的個人 AI 助理 Gemini 現在也能在 iPhone 上免費使用！Gemini 提供更簡潔流暢的介面，讓 iPhone 用戶輕鬆使用 Gemini 的各項功能，例如激發創意、調整文字、提升學習效率、生成 AI 圖像等。",
+  "author": {
+    "@type": "Person",
+    "name": "Brian Marquardt"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "9c3a8510f3f919cc327e16e3ee49735373847b86638bcec5dd95cdaf322eeb45",
+  "word_count": 624,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-iphone",
+  "last_checked_at": "2026-11-16T11:19:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "遇到任何學科上的問題，都可以向 Gemini 尋求解答，並獲得量身打造的學習計畫。"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:52+00:00",
+  "content_updated_at": "2026-11-16T11:19:52+00:00",
+  "path": "articles/google/2024/cbacbcf7c70a7089a9a3",
+  "classification_input_hash": "3a350d1053b995faf7cfa137d0f8e95f59aa4220ce634b380f2517786f135634"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "aff33de68e512843747c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/12/easily-turn-apps-on-or-off-in-admin.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Easily turn apps on or off in the Admin console",
+  "published_at": "2017-12-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-29384516657662190",
+  "aliases": [],
+  "feed_published_at": "2017-12-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/12/easily-turn-apps-on-or-off-in-admin.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-12-18",
+  "content_hash": "6dbc2a7ab3fbce595cd6ef6dec20048b61a067aa8e51af4dc0dc073bbdb22fa0",
+  "word_count": 274,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/12/easily-turn-apps-on-or-off-in-admin.html",
+  "last_checked_at": "2026-11-16T11:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Controlling the settings for your domain, and the organizational units (OUs) within it, is a critical part of being a G Suite admin."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:50+00:00",
+  "content_updated_at": "2026-11-16T11:12:50+00:00",
+  "path": "articles/google/2017/aff33de68e512843747c",
+  "classification_input_hash": "3287347b512f67378e87c0eb76f4e79a4d6bf62768a6b490a4c270628c86d71b"
+}

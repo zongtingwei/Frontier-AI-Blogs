@@ -1,0 +1,43 @@
+{
+  "id": "ab369b2145e82151a2e1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/introducing-family-link-app-helping-families-navigate-technology-together",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-07-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:48+00:00",
+  "title": "Introducing the Family Link app: Helping families navigate technology together",
+  "published_at": "2017-03-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-07-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/introducing-family-link-app-helping-families-navigate-technology-together",
+  "description": "Navigating technology can be particularly tricky for families with kids. That’s why we developed the Family Link app—to help you stay in the loop while your kid explores on their Android device.",
+  "author": {
+    "@type": "Person",
+    "name": "Pavni Diwanji"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b945780d084fee96c87d1ef220dbc97d2aea40cf65c6ca94132000d52088ad73",
+  "word_count": 472,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/introducing-family-link-app-helping-families-navigate-technology-together",
+  "last_checked_at": "2026-11-16T11:11:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:55+00:00",
+  "content_updated_at": "2026-11-16T11:11:55+00:00",
+  "path": "articles/google/2017/ab369b2145e82151a2e1",
+  "classification_input_hash": "2619eb155b6901bd49510914289f2bf6d390d6cee88ed2610c3b73dfaeae4eeb"
+}

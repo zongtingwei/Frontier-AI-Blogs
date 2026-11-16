@@ -1,0 +1,47 @@
+{
+  "id": "a99bd8319938c0d70ee4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/its-music-week-inside-guide",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-08-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "title": "It's Music Week on Inside Guide",
+  "published_at": "2020-08-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-08-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/its-music-week-inside-guide",
+  "description": "This summer is a weird one. The season known for long days, beaches and cross-country road trips has moved indoors, where a lot of us are spending more time hanging out at home with our families. In this alt-version of summer, people are searching for new ways to spend their time—and we’d like to help.",
+  "author": {
+    "@type": "Person",
+    "name": "Alexander Chen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d56ae75460a10183c6ba44daf113323136bb089905ba3354f9c3280d6a308188",
+  "word_count": 603,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/its-music-week-inside-guide",
+  "last_checked_at": "2026-11-16T11:11:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can play on MIDI or computer keyboards with up to 10 people at once. You don’t need to login or install anything. Just send a link and start playing together."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:54+00:00",
+  "content_updated_at": "2026-11-16T11:11:54+00:00",
+  "path": "articles/google/2020/a99bd8319938c0d70ee4",
+  "classification_input_hash": "83f5e5638d3bbbe2228bd5b1d5e2f81c0761beb1e4708e4d6c22f24bada30719"
+}

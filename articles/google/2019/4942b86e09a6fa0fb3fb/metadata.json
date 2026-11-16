@@ -1,0 +1,50 @@
+{
+  "id": "4942b86e09a6fa0fb3fb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/pigeon-transit-app-new-cities",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-11-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:05+00:00",
+  "title": "Commute better with Pigeon, the crowdsourced transit app",
+  "published_at": "2019-11-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-11-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/pigeon-transit-app-new-cities",
+  "description": "Crowdsourced transit app Pigeon expands to 5 new US cities: SF, Chicago, Boston, D.C. and L.A.",
+  "author": {
+    "@type": "Person",
+    "name": "Laura Rokita"
+  },
+  "resources": [
+    "https://pigeontransit.com/static/pdf/Pigeon_Summer2019_Insights_Report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://pigeontransit.com/static/pdf/Pigeon_Summer2019_Insights_Report.pdf",
+      "label": "NYC Subway Insights Report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ba0c25c7f37f51ee959847b84c4d9a5c0fe8a85e4020de3e0810283c0fca36d1",
+  "word_count": 521,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/pigeon-transit-app-new-cities",
+  "last_checked_at": "2026-11-16T11:12:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:12+00:00",
+  "content_updated_at": "2026-11-16T11:12:12+00:00",
+  "path": "articles/google/2019/4942b86e09a6fa0fb3fb",
+  "classification_input_hash": "40ff49302cb8bfde7e927fde5427d2da701cd6b7aa7dba5dc6702f92b3b521ea"
+}

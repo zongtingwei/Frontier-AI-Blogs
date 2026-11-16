@@ -1,0 +1,47 @@
+{
+  "id": "19b5e0867e8aa9cb93ae",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/07/automatically-provision-users-with-scim.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Automatically provision users with SCIM 2.0",
+  "published_at": "2016-07-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4106491632895065052",
+  "aliases": [],
+  "feed_published_at": "2016-07-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/07/automatically-provision-users-with-scim.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-07-13",
+  "content_hash": "a46e5e03cff86243838ead7f2c10d6d16dbb3f29330b06c514f19906a9364477",
+  "word_count": 328,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/07/automatically-provision-users-with-scim.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "admins will be able to set up automated user provisioning and deprovisioning for Salesforce.com and other apps"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/19b5e0867e8aa9cb93ae",
+  "classification_input_hash": "e8d5dc8d27e0d62ab2f125136af7f4fc88c88047967583ecf6fa7c9a586f4b61"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5bee6f87bef8fe997ec8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/fitbit-study-sleep",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-07-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "title": "A new study using Fitbit data uncovers connections between sleep and disease",
+  "published_at": "2024-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-07-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/fitbit-study-sleep",
+  "description": "The biggest study of its kind using Fitbit devices shows how sleep affects people’s health.",
+  "author": {
+    "@type": "Person",
+    "name": "Logan Schneider, M.D."
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2686c90877ea0d29087d672b54c0d68dff9a6fce955b7bd6b3a2cf3201e4d0c4",
+  "word_count": 568,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/fitbit-study-sleep",
+  "last_checked_at": "2026-11-16T11:10:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Strong associations with sleep irregularity included high blood pressure, obesity, psychiatric disorders (depression, anxiety, bipolar disorder), and migraine headache."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:19+00:00",
+  "content_updated_at": "2026-11-16T11:10:19+00:00",
+  "path": "articles/google/2024/5bee6f87bef8fe997ec8",
+  "classification_input_hash": "aeb53f7c448ff13e8a68ea6306e4db1f20660b8017cdb3b0e2f7d18f0e5cb84f"
+}

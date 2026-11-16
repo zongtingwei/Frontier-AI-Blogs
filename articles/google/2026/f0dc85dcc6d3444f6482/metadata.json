@@ -1,0 +1,69 @@
+{
+  "id": "f0dc85dcc6d3444f6482",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:47+00:00",
+  "title": "Piloting the world's first double-blind AI evaluations",
+  "published_at": "2026-08-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-27",
+  "canonical_url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations",
+  "description": "Building trust in proprietary model benchmarks using cryptographically secure environments",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "William Isaac"
+    },
+    {
+      "@type": "Person",
+      "name": "Sol Messing"
+    },
+    {
+      "@type": "Person",
+      "name": "Kristian Lum"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/piloting-the-worlds-first-double-blind-ai-evaluations/double-blind-evaluations-technical-report.pdf",
+      "label": "technical report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ce258c7baf257ae23e164f62316c29808161ef4c700b395e358cef86796beda7",
+  "word_count": 528,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations",
+  "last_checked_at": "2026-11-16T11:02:49+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The evaluator cannot see the Gemini model weights, and Google cannot see the evaluator’s test prompts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:49+00:00",
+  "content_updated_at": "2026-11-16T11:02:49+00:00",
+  "path": "articles/google/2026/f0dc85dcc6d3444f6482",
+  "classification_input_hash": "d7d80890f00e06761ba1745a432b11e835aeeb396c745c3bd42b2c51cb83afc4"
+}

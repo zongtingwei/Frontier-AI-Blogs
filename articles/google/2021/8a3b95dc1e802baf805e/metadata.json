@@ -1,0 +1,47 @@
+{
+  "id": "8a3b95dc1e802baf805e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/12/release-notes-12-17-2021.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - December 17, 2021",
+  "published_at": "2021-12-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6310815158409745651",
+  "aliases": [],
+  "feed_published_at": "2021-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/12/release-notes-12-17-2021.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-12-17",
+  "content_hash": "0bcaff97c3d0ea7d64ea184c9dffce4124f6027b86e4328d0400799580efff92",
+  "word_count": 503,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/12/release-notes-12-17-2021.html",
+  "last_checked_at": "2026-11-16T11:11:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In Google Slides, editors can now collapse or expand the filmstrip as needed."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:15+00:00",
+  "content_updated_at": "2026-11-16T11:11:15+00:00",
+  "path": "articles/google/2021/8a3b95dc1e802baf805e",
+  "classification_input_hash": "67371d479621cfaabb79c935aaef85f0c40cc4268551c5d0354c3dd33105952b"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "9aa02e80de0a9456bf37",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/12/google-apps-groups-migration-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3601"
+  ],
+  "title": "Google Apps Groups Migration API",
+  "published_at": "2012-12-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-223939955233313117",
+  "aliases": [],
+  "feed_published_at": "2012-12-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/12/google-apps-groups-migration-api.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-12-14",
+  "content_hash": "d0cf5d6586a205fbabaf863513e966a4e1330c768b523fad1814d961c8b5cbf8",
+  "word_count": 83,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/12/google-apps-groups-migration-api.html",
+  "last_checked_at": "2026-11-16T11:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "programmatically migrate emails into Google Groups using the new Groups Migration API"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:31+00:00",
+  "content_updated_at": "2026-11-16T11:13:31+00:00",
+  "path": "articles/google/2012/9aa02e80de0a9456bf37",
+  "classification_input_hash": "64251e0639e789e8d11e4eb0da3bc50f3eae6947fdfaf8563ef70780c0c2dd10"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "04da56324a90d772a6c9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/working-security-researchers-make-web-safer-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-02-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:21+00:00",
+  "title": "Working with security researchers to make the web safer for everyone",
+  "published_at": "2019-02-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-02-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/working-security-researchers-make-web-safer-everyone",
+  "description": "Here’s how we work with the security research community that helps secure Google, and the web as a whole.",
+  "author": {
+    "@type": "Person",
+    "name": "Oxana Comanescu"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2a0e67deaee91005418bfc6923a57c03b9600a8df1b47ee4d6a53b9371f52f83",
+  "word_count": 574,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/working-security-researchers-make-web-safer-everyone",
+  "last_checked_at": "2026-11-16T11:12:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:28+00:00",
+  "content_updated_at": "2026-11-16T11:12:28+00:00",
+  "path": "articles/google/2019/04da56324a90d772a6c9",
+  "classification_input_hash": "6699dc813d0500184e9d8cfeab1fd856d7f8a7b46ae186c6f113788ce994650e"
+}

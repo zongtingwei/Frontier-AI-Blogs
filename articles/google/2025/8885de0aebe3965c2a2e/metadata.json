@@ -1,0 +1,47 @@
+{
+  "id": "8885de0aebe3965c2a2e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/google-chat-gemini-summaries-available-in-four-new-languages.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Preview summaries in the Google Chat home view with the help of Gemini in four additional languages",
+  "published_at": "2025-05-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4200899205717300986",
+  "aliases": [],
+  "feed_published_at": "2025-05-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/google-chat-gemini-summaries-available-in-four-new-languages.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-30",
+  "content_hash": "9f999d92f4d8451da672f2ce251337062a93408eca20d4fbc5e8cc4440774f9e",
+  "word_count": 395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/google-chat-gemini-summaries-available-in-four-new-languages.html",
+  "last_checked_at": "2026-11-16T11:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Upon navigating to a conversation in the home view, click the “Summarize” button to see a quick, bulleted synopsis of the message content."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:43+00:00",
+  "content_updated_at": "2026-11-16T11:09:43+00:00",
+  "path": "articles/google/2025/8885de0aebe3965c2a2e",
+  "classification_input_hash": "65a1f02619a586ca9e640553f67e7da6eb00596b4faf5a51d12f087d06be053c"
+}

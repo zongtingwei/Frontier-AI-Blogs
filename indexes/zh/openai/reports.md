@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**211 份报告** · PDF、原文与中英文摘要
+**212 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deploymentsafety.openai.com/)
 
@@ -128,7 +128,7 @@
 ## 技术报告
 
 <details open>
-<summary><strong>2026</strong> · 16 份报告</summary>
+<summary><strong>2026</strong> · 17 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -148,6 +148,7 @@
 | 2026-04-30 | [HealthBench Professional：基于医生实际对话任务的医疗大模型评测](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf?raw=1) |
 | 2026-04-23 | [GeneBench：基因组学多阶段推断智能体基准报告](../../../articles/openai/2026/76f06c4ec53655180f9d/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/2026/76f06c4ec53655180f9d/files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf?raw=1) |
 | 2026-03-16 | [AI智能体对间接提示注入的脆弱性：大规模公开竞赛评估报告](../../../articles/openai/2026/0294688d48baf8e6ff81/README.md) | 大模型 | [PDF](../../../articles/openai/2026/0294688d48baf8e6ff81/files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf?raw=1) |
+| 2026-03-05 | [CoT-Control评测报告：推理模型难以控制自己的思维链](../../../articles/openai/2026/950c18796bb736c13418/README.md) | 其他 | [PDF](../../../articles/openai/2026/950c18796bb736c13418/files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf?raw=1) |
 
 </details>
 

@@ -1,0 +1,65 @@
+{
+  "id": "222b5880f9dfaa788eee",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/differentiable-neural-computers",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:37+00:00",
+  "title": "Differentiable neural computers",
+  "published_at": "2016-10-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/differentiable-neural-computers",
+  "description": "In a recent study in Nature, we introduce a form of memory-augmented neural network called a differentiable neural computer, and show that it can learn to use its memory to answer questions about com…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Gregory Wayne"
+    },
+    {
+      "@type": "Person",
+      "name": "Alexander Graves"
+    }
+  ],
+  "resources": [
+    "https://github.com/deepmind/dnc",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/dnc",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2caf59a4032fb729723445f2be1d5db4c76d6cf0300b63d3862f820820e37a7a",
+  "word_count": 1667,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/differentiable-neural-computers",
+  "last_checked_at": "2026-11-16T11:03:44+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we introduce a form of memory-augmented neural network called a differentiable neural computer, and show that it can learn to use its memory to answer questions about complex, structured data"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:44+00:00",
+  "content_updated_at": "2026-11-16T11:03:44+00:00",
+  "path": "articles/google/2016/222b5880f9dfaa788eee",
+  "classification_input_hash": "c2b9c4b7dcc25b936c82bb402931b7524600e45742233c420febe62f31e4b74d"
+}

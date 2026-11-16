@@ -1,0 +1,47 @@
+{
+  "id": "2b357dc18420afb04b24",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/09/updates-for-meet-hardware-settings-admin-console.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Updating framing options for Google Meet hardware in the Admin console ",
+  "published_at": "2022-09-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1795660972414084563",
+  "aliases": [],
+  "feed_published_at": "2022-09-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/09/updates-for-meet-hardware-settings-admin-console.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-09-08",
+  "content_hash": "ffcc6ab3fb859c4ea8d2411ce655cc5e43dcc9a8869eafc6cec84e50865d167c",
+  "word_count": 238,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/09/updates-for-meet-hardware-settings-admin-console.html",
+  "last_checked_at": "2026-11-16T11:10:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This helps ensure that each Meet hardware device uses settings that are best suited for the room and participants."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:55+00:00",
+  "content_updated_at": "2026-11-16T11:10:55+00:00",
+  "path": "articles/google/2022/2b357dc18420afb04b24",
+  "classification_input_hash": "47745d9e2d37a06e3defe888162c16eb6affed36961e1fcb67f0a65a1cf2d75d"
+}

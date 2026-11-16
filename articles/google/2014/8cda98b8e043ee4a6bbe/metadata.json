@@ -1,0 +1,47 @@
+{
+  "id": "8cda98b8e043ee4a6bbe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/08/table-cell-border-styling-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Table cell border styling in Google Docs",
+  "published_at": "2014-08-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1231013831047153956",
+  "aliases": [],
+  "feed_published_at": "2014-08-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/08/table-cell-border-styling-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-08-06",
+  "content_hash": "df4c84087605038ca51faa102370bdf7a388f00cc1798333702d36cb2679689f",
+  "word_count": 120,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/08/table-cell-border-styling-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "People working with tables in Google Docs will now be able add styling to the borders of individual cells or groups of cells within the table."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/8cda98b8e043ee4a6bbe",
+  "classification_input_hash": "af42958f205f0a870d4b84d442c41111109adabd6647829938d3f9ef89d24c3e"
+}

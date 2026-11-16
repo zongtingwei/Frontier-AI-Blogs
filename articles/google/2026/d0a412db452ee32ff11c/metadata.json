@@ -1,0 +1,65 @@
+{
+  "id": "d0a412db452ee32ff11c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:35+00:00",
+  "title": "D4RT: Teaching AI to see the world in four dimensions",
+  "published_at": "2026-01-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-30",
+  "canonical_url": "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions",
+  "description": "Meet D4RT, a unified AI model for 4D scene reconstruction and tracking.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Guillaume Le Moing"
+    },
+    {
+      "@type": "Person",
+      "name": "Mehdi S. M. Sajjadi"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2512.08924",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2512.08924",
+      "label": "underlying technical report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2512.08924",
+      "label": "Read our technical report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "35c0d77252e4a1b3ecb3cae5cc17fb9b5849fb72bf747df6541d6851dd798c8d",
+  "word_count": 947,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions",
+  "last_checked_at": "2026-11-16T11:02:36+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:36+00:00",
+  "content_updated_at": "2026-11-16T11:02:36+00:00",
+  "path": "articles/google/2026/d0a412db452ee32ff11c",
+  "classification_input_hash": "070e2d033a33b297f3b14687e82cbf402ad7bdf377610fd000e541f94557ccb4"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "1221d401b8ae6be94dd4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/03/drive-mobile-new-look.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Google Drive is getting a new look on iOS and Android",
+  "published_at": "2019-03-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2330304784640762743",
+  "aliases": [],
+  "feed_published_at": "2019-03-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:20+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/03/drive-mobile-new-look.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-03-12",
+  "content_hash": "17c908acf8b63dd06e16d1cd1848fe9c85c604750216dabd24d7ced506c76bbe",
+  "word_count": 515,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/03/drive-mobile-new-look.html",
+  "last_checked_at": "2026-11-16T11:12:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Drive is not just a way to backup files to the cloud, but a critical way to easily share work, make last minute changes to content, or review important content on the go."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:20+00:00",
+  "content_updated_at": "2026-11-16T11:12:20+00:00",
+  "path": "articles/google/2019/1221d401b8ae6be94dd4",
+  "classification_input_hash": "a0b4d6a86ea6733a3c7ad721a38fdb358389a8d4bb77f882b1cc80c44d440975"
+}

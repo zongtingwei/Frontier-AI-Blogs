@@ -1,0 +1,47 @@
+{
+  "id": "24071dce16c8f2461dc0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/07/tags-in-gadgets-navigation-bar-links.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Tags in gadgets, navigation bar links and pasted HTML enhancements in Google Sites",
+  "published_at": "2009-07-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3512377697441624400",
+  "aliases": [],
+  "feed_published_at": "2009-07-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/07/tags-in-gadgets-navigation-bar-links.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-07-29",
+  "content_hash": "bb8945dbc10cbb6de055425fa5563ccef9704b511c80e1c8b387c02dc9eb7d03",
+  "word_count": 118,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/07/tags-in-gadgets-navigation-bar-links.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Improved handling of HTML pasted from external sources."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/24071dce16c8f2461dc0",
+  "classification_input_hash": "4f4b8d08d4e78dc23913884de924c3ec3f91fbde1c41c07892be94f88a28ac44"
+}

@@ -8,6 +8,8 @@
   "title": "Seed2.1 Officially Released: Advancing AI Productivity",
   "published_at": "2026-06-23",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=0&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=0&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/foundation"
   ],
   "feed_published_at": "2026-06-23",
@@ -42,5 +44,10 @@
   "first_archived_at": "2026-11-16T07:24:41+00:00",
   "content_updated_at": "2026-11-16T07:24:41+00:00",
   "path": "articles/bytedance/2026/3dca707bb39947f4b312",
-  "classification_input_hash": "fcd4b7dde95961019e5dc9abd70c385e76e49a1dfa8f24ad555de94c370697bf"
+  "classification_input_hash": "fcd4b7dde95961019e5dc9abd70c385e76e49a1dfa8f24ad555de94c370697bf",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed2-1-正式发布-深入-ai-生产力"
+  ],
+  "source_identity": "seed:1782171469778",
+  "source_language": "en"
 }

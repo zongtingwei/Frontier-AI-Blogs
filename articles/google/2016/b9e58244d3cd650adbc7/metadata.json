@@ -1,0 +1,83 @@
+{
+  "id": "b9e58244d3cd650adbc7",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/decoupled-neural-interfaces-using-synthetic-gradients",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:12+00:00",
+  "title": "Decoupled Neural Interfaces Using Synthetic Gradients",
+  "published_at": "2016-08-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/decoupled-neural-interfaces-using-synthetic-gradients",
+  "description": "Neural networks are the workhorse of many of the algorithms developed at DeepMind. For example, AlphaGo uses convolutional neural networks to evaluate board positions in the game of Go and DQN and De…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Max Jaderberg"
+    }
+  ],
+  "resources": [
+    "http://www.cis.upenn.edu/~mkearns/finread/BaxterWeaverBartlett.pdf",
+    "http://www.werbos.com/HICChapter13.pdf",
+    "https://arxiv.org/abs/1608.05343",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1608.05343",
+      "label": "Decoupled Neural Interfaces using Synthetic Gradients"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.05343",
+      "label": "paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.05343",
+      "label": "paper"
+    },
+    {
+      "url": "http://www.werbos.com/HICChapter13.pdf",
+      "label": "Werbos"
+    },
+    {
+      "url": "http://www.cis.upenn.edu/~mkearns/finread/BaxterWeaverBartlett.pdf",
+      "label": "Baxter"
+    },
+    {
+      "url": "https://arxiv.org/abs/1608.05343",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "cbfb2a83807691d1f9f4c05ab202b9a25a9fe0090089a2c440cf81e0cc2f3c42",
+  "word_count": 1719,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/decoupled-neural-interfaces-using-synthetic-gradients",
+  "last_checked_at": "2026-11-16T11:03:20+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This graph shows the application of an RNN trained on next character prediction on Penn Treebank, a language modelling problem."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:20+00:00",
+  "content_updated_at": "2026-11-16T11:03:20+00:00",
+  "path": "articles/google/2016/b9e58244d3cd650adbc7",
+  "classification_input_hash": "302a9597a80cde1965e7cad242c72f6de7fc655cdd6e553a95accf7501530951"
+}

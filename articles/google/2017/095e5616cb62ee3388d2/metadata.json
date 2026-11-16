@@ -1,0 +1,47 @@
+{
+  "id": "095e5616cb62ee3388d2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cisco-and-google-partner-open-hybrid-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-10-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:01+00:00",
+  "title": "Cisco and Google partner on a new open hybrid cloud solution spanning on-premises environments and Google Cloud Platform",
+  "published_at": "2017-10-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-10-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cisco-and-google-partner-open-hybrid-cloud",
+  "description": "Today, we’re announcing a new partnership with Cisco to help our customers improve agility and security in a hybrid world with a fully supported, open solution for developing and managing applications on-premises and in Google Cloud.Together, we’re working on a complete solution to develop, run, secure and monitor workloads, enabling customers to optimize their existing investments, plan their cloud migration at their own pace and avoid lock-in. Developers will be able to create new applications in the cloud or on-premises consistently using the same tools, runtime and production environment.At the heart of this architecture are open source platforms, Kubernetes and Istio. Customers will be able to accelerate on-premises app modernization using a Kubernetes-based container strategy that’s consistent with cloud-native technology. On-premises, Cisco’s hyper-converged platform, Cisco HyperFlex, will provide a cloud-ready solution for Kubernetes and containers, and management tools to enforce security and consumption policies.We’re working together to deliver a consistent Kubernetes environment for both on-premises Cisco Private Cloud Infrastructure and Google’s managed Kubernetes service, Google Container Engine. This way, you can write once, deploy anywhere and avoid cloud lock-in, with your choice of management, software, hypervisor and operating system. We’ll also provide a cloud service broker to connect on-premises workloads to Google Cloud Platform (GCP) services for machine learning, scalable databases and data warehousing.With Istio, an open source, container- and microservice-optimized technology that we launched with partners earlier this year, developers can use policy-driven controls to scalably connect, help secure, discover and manage services. Istio is an easy way to create a network mesh of deployed services with load balancing, service-to-service authentication and monitoring built in, without requiring any changes to the actual code running the services. Thus, Istio makes it easier for developers to implement new, more portable services, and creates a separate policy-based platform to configure and manage those services centrally.This partnership to enhance existing on-premises infrastructure and extend it to the cloud addresses tough operational problems that enterprises have traditionally struggled to solve. It also takes advantage of Cisco’s best-of-breed capabilities, including the ability to extend Cisco’s network and security policies and configurations and monitor application behavior across hybrid cloud environments. Let’s take a look at some of the initial patterns we envision this solution addressing: existing on-premises services, hybrid services and local execution.Existing on-premises servicesOur work with Cisco enables app developers to build modern services that scale and can extend their customer reach while consuming data locked in existing systems that have not yet made the move to the cloud. This solution will extend the reach of existing on-premises systems with services running on Google Cloud that communicate using modern APIs. Google’s Apigee API management platform allows developers to quickly and more securely access legacy systems without all the complexity. This approach helps enterprises get up and running in the cloud at their own pace while preserving the value in their existing on-premises investments. Hybrid servicesCustomers will be able to use the Cisco Private Cloud Infrastructure to deploy and manage container clusters powered by Kubernetes. Using a GCP service catalog, they'll be able to easily configure their applications to use remote services, without needing detailed knowledge about how those services are created or managed. Istio can be used to provide runtime metrics, operational insights and service dependency graphs across a hybrid environment.The benefits for developer teams include:The ability to discover available Google Cloud services using a local service catalogAuto-authentication from on-premises to Google Cloud servicesFuture-proofing existing on-premises applications to be cloud readyLocal executionDevelopers want to roll out changes quickly and build services that are easy to port and move across a hybrid environment. This pattern enables development teams to develop on Container Engine and roll out to production on-premises or vice versa, targeting the right environment for their application’s needs.With this pattern, developer teams will get:A single tool (Cisco CloudCenter) to deploy workloads across the hybrid environmentFlexibility to move stateless applications from on-prem to cloud and vice versa A multi-cloud orchestration platform that's natively integrated into the deployment pipelineReduced application deployment times to hybrid cloud targets A uniform experience for both development and operations teamsAs with existing on-premises services, Istio can provide runtime metrics, operational insight and service dependency graphs.Getting started with the Cisco-Google hybrid cloudThe joint Cisco-Google Cloud solution will include a number of components (hardware, software and cloud services) that can be tailored to the needs of each customer, purchased together or separately.Cisco software components will be licensed on an annual subscription basis including one-, three- and five-year terms. The infrastructure components will be sold on a perpetual basis. Cisco Capital can provide flexible pricing options that fit into any buyer’s specific requirements.For Google Cloud services, you can purchase them directly through Google or via authorized resellers. We offer a number of pay-as-you-go models for cloud services, with pricing models described on the Google Cloud pricing page and the Apigee pricing page.Configurations targeted to specific business needs and developer kits will be available. Cisco’s Technical Assistance Center (TAC) will provide customers with a single source of support. The solution will be available to a limited number of customers during the first part of 2018, with general availability during the second half of the year.To learn more about joint Google Cloud/Cisco offerings, connect with us here or reach out to your Cisco or Google Cloud representative.    ",
+  "author": {
+    "@type": "Person",
+    "name": "Nan Boden"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "85b4973f816e7f3e1b49bf585fc0242efd5c5542c9c9838ad0e5f4832d35af9d",
+  "word_count": 1084,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cisco-and-google-partner-open-hybrid-cloud",
+  "last_checked_at": "2026-11-16T11:21:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Developers will be able to create new applications in the cloud or on-premises consistently using the same tools, runtime and production environment."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:13+00:00",
+  "content_updated_at": "2026-11-16T11:21:13+00:00",
+  "path": "articles/google/2017/095e5616cb62ee3388d2",
+  "classification_input_hash": "b2b07c5f3f1db6632f61f9fd3886b3157c879456a5f6f3d87ad4385131f13265"
+}

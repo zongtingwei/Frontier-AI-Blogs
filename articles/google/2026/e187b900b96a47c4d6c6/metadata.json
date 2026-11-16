@@ -1,0 +1,49 @@
+{
+  "id": "e187b900b96a47c4d6c6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:51+00:00",
+  "title": "Ask a Scientist: How can researchers use AI to predict a flood?",
+  "published_at": "2026-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai",
+  "description": "A Google researcher explains how AI technology like Flood Hub and Groundsource can predict floods and help people around the world.",
+  "author": {
+    "@type": "Person",
+    "name": "Hannah Hunt"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "cefff56bc009e1417f1c8753e6890e7cb106940abfbaf79d3e6acea9aca7131a",
+  "word_count": 1007,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/flood-prediction-ai",
+  "last_checked_at": "2026-11-16T11:02:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "First, it used Gemini to read over 5 million news reports about flooding spanning a 20-year period, creating a massive, unique dataset of 2.6 million historical flood events in more than 150 countries.",
+    "productivity": "This enables National Meteorological and Hydrological Services (NMHSs) and other meteorological agencies to integrate their own data with the model, generate tailored forecasts, and use those forecasts for their specific needs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:58+00:00",
+  "content_updated_at": "2026-11-16T11:02:58+00:00",
+  "path": "articles/google/2026/e187b900b96a47c4d6c6",
+  "classification_input_hash": "3fb2cafece9ecf1ca1e700d03bd060bb6488c20e76a84f54eba912736feb28fd"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "33b1d81f81ab143d77d4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-flex-and-priority-inference",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:22+00:00",
+  "title": "New ways to balance cost and reliability in the Gemini API",
+  "published_at": "2026-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-flex-and-priority-inference",
+  "description": "Google is introducing two new inference tiers to the Gemini API, Flex and Priority,\nto balance cost and latency.",
+  "author": null,
+  "resources": [
+    "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Inference_tiers.ipynb"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemini/cookbook/blob/main/quickstarts/Inference_tiers.ipynb",
+      "label": "cookbook"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "bd55d115da4b6897ddc36e1df7776817dc66504ad1d1cafb0089c7ac1a726061",
+  "word_count": 526,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-flex-and-priority-inference",
+  "last_checked_at": "2026-11-16T11:05:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "If your traffic exceeds your Priority limits, overflow requests are automatically served at the Standard tier instead of failing.",
+    "productivity": "You can now route background jobs to Flex and interactive jobs to Priority, both using standard synchronous endpoints."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:29+00:00",
+  "content_updated_at": "2026-11-16T11:05:29+00:00",
+  "path": "articles/google/2026/33b1d81f81ab143d77d4",
+  "classification_input_hash": "a1b44f168813f4c62b88e0c0f86b91943e37945844d4eebf0151d78412502d3e"
+}

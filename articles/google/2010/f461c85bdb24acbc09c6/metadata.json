@@ -1,0 +1,47 @@
+{
+  "id": "f461c85bdb24acbc09c6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/02/message-security-for-google-apps.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Message Security for Google Apps launches Message Log Search",
+  "published_at": "2010-02-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8240555827615423349",
+  "aliases": [],
+  "feed_published_at": "2010-02-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/02/message-security-for-google-apps.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-02-05",
+  "content_hash": "a5dc72dc084f8ffa6e8b008c2298d1d47f87fc75309a60354ef93e1b7f87e0aa",
+  "word_count": 177,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/02/message-security-for-google-apps.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Run searches on message log data using a variety of criteria and queries."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/f461c85bdb24acbc09c6",
+  "classification_input_hash": "21414c660931627a8f86c5f16cff2e68d9e4b7785cad39d4795a48f047c9ba6a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0fe6d33f6a7dd2cf4df7",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/devices-services/gemini-wear-os",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:27+00:00",
+  "title": "Gemini 正式登陸 Wear OS 智慧手錶",
+  "published_at": "2025-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-10",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/devices-services/gemini-wear-os",
+  "description": "從今天開始，Google 的個人 AI 助理 [0e25cb]將正式支援搭載 Wear OS 的智慧手錶。無論你是使用 Pixel、Samsung、OPPO、OnePlus 或小米等品牌的智慧手錶裝置，都能體驗 Gemini 帶來的便利。Gemini 智慧手錶版使用與手機版相同的強大 AI 模型，讓你在手腕上就能享受到同樣流暢、聰明的智慧助理體驗。你不需要掏出手機，就可以用更自然、更智慧、更有效率的方式來管理日常事務和獲得所需的資訊。你可以透過語音指令「OK Google」、長按手錶側邊的按鈕，或是輕觸手錶螢幕上的 Gemini 圖示，就能喚醒 Gemini。來看看如何在你的手錶上透過 Gemini 幫你處理生活大小事：",
+  "author": {
+    "@type": "Person",
+    "name": "Jaime Williams"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "b05c17613399a6412827377fb07e1e75af877c322dcac2a54a6c440866aa0b72",
+  "word_count": 604,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/devices-services/gemini-wear-os",
+  "last_checked_at": "2026-11-16T11:19:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "透過快速語音指令像是：「幫我摘要上一封 Emily 寄給我的郵件內容」"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:38+00:00",
+  "content_updated_at": "2026-11-16T11:19:38+00:00",
+  "path": "articles/google/2025/0fe6d33f6a7dd2cf4df7",
+  "classification_input_hash": "fe91703991d0fb4ff4b6627741fd20260183c3c54f31e82b010b1762a93d650e"
+}

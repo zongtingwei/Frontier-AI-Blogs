@@ -1,0 +1,43 @@
+{
+  "id": "26962360e105c3421fac",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/our-first-trust-safety-research-awards-grantees",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-01-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "title": "Our first Trust & Safety Research Awards grantees",
+  "published_at": "2024-01-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-01-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/our-first-trust-safety-research-awards-grantees",
+  "description": "Google’s Trust & Safety Research Awards support academics working to create positive societal impact with technology. Meet our 2023 recipients.",
+  "author": {
+    "@type": "Person",
+    "name": "Amanda Storey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3092f6669c620764611f57e4434ac0e1b700b0913153d493bf4384c35f410fb4",
+  "word_count": 603,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/our-first-trust-safety-research-awards-grantees",
+  "last_checked_at": "2026-11-16T11:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:30+00:00",
+  "content_updated_at": "2026-11-16T11:10:30+00:00",
+  "path": "articles/google/2024/26962360e105c3421fac",
+  "classification_input_hash": "76b61a26e65953a2600f30c486f80b075b9d493744657e99335c94c354e712b2"
+}

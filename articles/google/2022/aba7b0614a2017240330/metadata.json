@@ -1,0 +1,54 @@
+{
+  "id": "aba7b0614a2017240330",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/reducing-gender-based-harms-in-ai-with-sunipa-dev",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:33+00:00",
+  "title": "Reducing gender-based harms in AI with Sunipa Dev",
+  "published_at": "2022-06-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/reducing-gender-based-harms-in-ai-with-sunipa-dev",
+  "description": "Natural language processing (NLP) is a form of artificial intelligence that teaches computer programs how to take in, interpret, and produce language from large data sets. For example, grammar checkers use NLP to come up with grammar suggestions that help people write grammatically correct phrases. But as Google’s AI Principles note, it’s sometimes necessary to have human intervention to identify risks of unfair bias.",
+  "author": {
+    "@type": "Person",
+    "name": "Stephanie Catahan"
+  },
+  "resources": [
+    "https://aclanthology.org/2021.emnlp-main.150.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://aclanthology.org/2021.emnlp-main.150.pdf",
+      "label": "work"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "1f4fd284ca46dfb0b56e6a25b63f71a2a55e650ae40bd758f0ea003d18253dc5",
+  "word_count": 757,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/reducing-gender-based-harms-in-ai-with-sunipa-dev",
+  "last_checked_at": "2026-11-16T11:07:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Written text and training data for language technologies can lack representation or misrepresent different gender identities; this can reflect social biases."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:40+00:00",
+  "content_updated_at": "2026-11-16T11:07:40+00:00",
+  "path": "articles/google/2022/aba7b0614a2017240330",
+  "classification_input_hash": "88aa3317d4f654786df5e95030b5ef26b2400ebea96d2e7f4ca99282d7c008d7"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "0a2cc14007e3d1f7c6a3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/io-2022-100-things",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-05-12",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:02+00:00",
+  "title": "100 things we announced at I/O",
+  "published_at": "2022-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-05-12",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/io-2022-100-things",
+  "description": "The updates were flying during the I/O 2022 keynote. If you missed one or two or more, catch up with thist list of 100 things we announced.",
+  "author": {
+    "@type": "Person",
+    "name": "Molly McHugh-Johnson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1be51fa86780601e0e3f1bd382da73dff88fb17757eec308f9b45377b3c8f626",
+  "word_count": 2656,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/io-2022-100-things",
+  "last_checked_at": "2026-11-16T11:11:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "These are the first languages we’ve added using Zero-resource Machine Translation, where a machine learning model only sees monolingual text — meaning, it learns to translate into another language without ever seeing an example.",
+    "productivity": "Later this year, we're bringing automated transcriptions of Google Meet meetings to Google Workspace, so people can catch up quickly on meetings they couldn't attend."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:10+00:00",
+  "content_updated_at": "2026-11-16T11:11:10+00:00",
+  "path": "articles/google/2022/0a2cc14007e3d1f7c6a3",
+  "classification_input_hash": "65a67659ce68cba061c844dd87926f2f326efb04264d07ac6602fbef251b7044"
+}

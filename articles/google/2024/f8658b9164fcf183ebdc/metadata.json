@@ -1,0 +1,47 @@
+{
+  "id": "f8658b9164fcf183ebdc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/06/request-to-join-spaces-in-google-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Request to join spaces in Google Chat",
+  "published_at": "2024-06-05",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1966136082813637410",
+  "aliases": [],
+  "feed_published_at": "2024-06-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/06/request-to-join-spaces-in-google-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-06-05",
+  "content_hash": "94b8f31f062343222852b9e3daab05e37a575bea31f69c20b6fcbf9cda4f49d3",
+  "word_count": 267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/06/request-to-join-spaces-in-google-chat.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Space managers receive requests via a private message from the Google Chat App and have the option to approve or deny the request."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/f8658b9164fcf183ebdc",
+  "classification_input_hash": "c0c65daa6002d5ce372020d3ed962b875e553fce4674f85e661eb9d7fb418e69"
+}

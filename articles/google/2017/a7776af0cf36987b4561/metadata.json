@@ -1,0 +1,52 @@
+{
+  "id": "a7776af0cf36987b4561",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Cognitive Psychology for Deep Neural Networks: A Shape Bias Case Study",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1706.08606",
+  "canonical_url": "https://arxiv.org/pdf/1706.08606",
+  "final_url": "https://arxiv.org/pdf/1706.08606",
+  "aliases": [
+    "https://arxiv.org/pdf/1706.08606"
+  ],
+  "published_at": "2017-06-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/a7776af0cf36987b4561",
+  "content_hash": "e747c7ba52863d82685fce710b86855a8d9d677d2fdb22fdd6d381fabd9603bf",
+  "file_hash": "43d3a0ef9735e17cc25882de0ddba46d1d941d263f53dd07c47d52b9b760a8da",
+  "file_path": "files/43d3a0ef9735e17cc25882de0ddba46d1d941d263f53dd07c47d52b9b760a8da.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "43d3a0ef9735e17cc25882de0ddba46d1d941d263f53dd07c47d52b9b760a8da",
+      "content_hash": "e747c7ba52863d82685fce710b86855a8d9d677d2fdb22fdd6d381fabd9603bf",
+      "path": "files/43d3a0ef9735e17cc25882de0ddba46d1d941d263f53dd07c47d52b9b760a8da.pdf",
+      "archived_at": "2026-11-16T15:27:14+00:00"
+    }
+  ],
+  "word_count": 7080,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:27:14+00:00",
+  "last_checked_at": "2026-11-16T15:27:14+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three",
+    "https://deepmind.google/blog/interpreting-deep-neural-networks-using-cognitive-psychology"
+  ],
+  "content_updated_at": "2026-11-16T15:27:14+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:27:14+00:00"
+}

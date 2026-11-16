@@ -1,0 +1,62 @@
+{
+  "id": "4d5060b764b0f889a63a",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:29+00:00",
+  "title": "AlphaDev discovers faster sorting algorithms",
+  "published_at": "2023-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms",
+  "description": "In our paper published today in Nature, we introduce AlphaDev, an artificial intelligence (AI) system that uses reinforcement learning to discover enhanced computer science algorithms – surpassing th…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Daniel Mankowitz",
+      "alternateName": "Daniel J. Mankowitz"
+    },
+    {
+      "@type": "Person",
+      "name": "Andrea Michi"
+    }
+  ],
+  "resources": [
+    "https://github.com/abseil/abseil-cpp/commit/74eee2aff683cc7dcd2dbaa69b2c654596d8024e",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/abseil/abseil-cpp/commit/74eee2aff683cc7dcd2dbaa69b2c654596d8024e",
+      "label": "Abseil library"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "6bc271f345727accfba00a075869af3343a368680b5f9d64237ad47c92ce3826",
+  "word_count": 1831,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms",
+  "last_checked_at": "2026-11-16T11:03:36+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:36+00:00",
+  "content_updated_at": "2026-11-16T11:03:36+00:00",
+  "path": "articles/google/2023/4d5060b764b0f889a63a",
+  "classification_input_hash": "a24d669901ba74cc7bc0180b2561a164d62fbed098e58468449ec27c9cd76748"
+}

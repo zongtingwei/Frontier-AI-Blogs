@@ -1,0 +1,71 @@
+{
+  "id": "aaba164317379213e632",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:14+00:00",
+  "title": "A generalist AI agent for 3D virtual environments",
+  "published_at": "2024-03-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments",
+  "description": "Introducing SIMA, a Scalable Instructable Multiworld Agent",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "SIMA team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2404.10179",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2404.10179",
+      "label": "technical report"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.10179",
+      "label": "Read our technical report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "b39a6c1a9575f187bbf96d1682835503787f8c57f2d30ebd85bca3e43de60e9f",
+  "word_count": 1344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/sima-generalist-ai-agent-for-3d-virtual-environments",
+  "last_checked_at": "2026-11-16T11:03:21+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It comprises a model designed for precise image-language mapping and a video model that predicts what will happen next on-screen."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:21+00:00",
+  "content_updated_at": "2026-11-16T11:03:21+00:00",
+  "path": "articles/google/2024/aaba164317379213e632",
+  "classification_input_hash": "b850c81fef31cba1261d1e162de1a052125f58a2b382fe5005fea0d3ee40d203"
+}

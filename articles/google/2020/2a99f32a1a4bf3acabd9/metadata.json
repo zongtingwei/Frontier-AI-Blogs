@@ -1,0 +1,47 @@
+{
+  "id": "2a99f32a1a4bf3acabd9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/09/dark-theme-editors-ios.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Dark theme now available for Docs, Sheets, and Slides on iOS ",
+  "published_at": "2020-09-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2626895225472746753",
+  "aliases": [],
+  "feed_published_at": "2020-09-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/09/dark-theme-editors-ios.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-09-28",
+  "content_hash": "7649912d5d452aa8c14adca062e6cd237d61bfff1c6196f097abdd784f2f7a90",
+  "word_count": 189,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/09/dark-theme-editors-ios.html",
+  "last_checked_at": "2026-11-16T11:11:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now use Dark theme with Google Docs, Sheets, and Slides on iOS devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:44+00:00",
+  "content_updated_at": "2026-11-16T11:11:44+00:00",
+  "path": "articles/google/2020/2a99f32a1a4bf3acabd9",
+  "classification_input_hash": "5842e13c8a0f1338e1e9aa0fba797a7bd71e4c3b908ec5b524aa392d74a9fdf3"
+}

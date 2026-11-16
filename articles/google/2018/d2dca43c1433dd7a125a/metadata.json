@@ -1,0 +1,47 @@
+{
+  "id": "d2dca43c1433dd7a125a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/10/automatic-real-time-captions-google-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Add automatic real-time captions when you present in Google Slides",
+  "published_at": "2018-10-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6975325758921081298",
+  "aliases": [],
+  "feed_published_at": "2018-10-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:30+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/10/automatic-real-time-captions-google-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-10-08",
+  "content_hash": "adbfe51a6f09e0a773004a9456da440d7ac1f0f584875e93f5ba8511a00a21e7",
+  "word_count": 323,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/10/automatic-real-time-captions-google-slides.html",
+  "last_checked_at": "2026-11-16T11:12:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "transcribes what you say as captions on the slides you’re presenting"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:30+00:00",
+  "content_updated_at": "2026-11-16T11:12:30+00:00",
+  "path": "articles/google/2018/d2dca43c1433dd7a125a",
+  "classification_input_hash": "5f82697d172dde1601a6cca6d373f65123748f87879b2f495ef3ef6773c1dcb7"
+}

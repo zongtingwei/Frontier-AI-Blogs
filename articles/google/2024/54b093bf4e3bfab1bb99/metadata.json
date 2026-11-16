@@ -1,0 +1,47 @@
+{
+  "id": "54b093bf4e3bfab1bb99",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/import-and-export-markdown-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Import and export Markdown in Google Docs",
+  "published_at": "2024-07-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2926971773904701781",
+  "aliases": [],
+  "feed_published_at": "2024-07-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/import-and-export-markdown-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-16",
+  "content_hash": "734181b0075f5fbdb0ae210bd412ea32bd8faac2d92fe0fe1a417fc8035acd86",
+  "word_count": 258,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/import-and-export-markdown-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "developers can collaborate on software documentation in Docs and then export it as Markdown for use in other Markdown supporting tools"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2024/54b093bf4e3bfab1bb99",
+  "classification_input_hash": "05711efa93a6095fa5cd0413d808698ff6c849d222b1526a5441b2f89c4e354b"
+}

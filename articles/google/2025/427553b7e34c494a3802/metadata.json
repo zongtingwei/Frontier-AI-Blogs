@@ -1,0 +1,47 @@
+{
+  "id": "427553b7e34c494a3802",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/google-keep-reminders-now-saved-to-tasks.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Google Keep reminders now saved to Tasks",
+  "published_at": "2025-10-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9124492767795717282",
+  "aliases": [],
+  "feed_published_at": "2025-10-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/google-keep-reminders-now-saved-to-tasks.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-14",
+  "content_hash": "170d7f281773019c98ee5fe64e260ce4f98177cd35005c8e0fc52a317c6ac6e6",
+  "word_count": 221,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/google-keep-reminders-now-saved-to-tasks.html",
+  "last_checked_at": "2026-11-16T11:09:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new capability will make Google Tasks the single solution for managing your to-dos across Workspace."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:32+00:00",
+  "content_updated_at": "2026-11-16T11:09:32+00:00",
+  "path": "articles/google/2025/427553b7e34c494a3802",
+  "classification_input_hash": "14aa204f30655307f7e9e64603594edc6a83fcf1c88208e69889f35615739c12"
+}

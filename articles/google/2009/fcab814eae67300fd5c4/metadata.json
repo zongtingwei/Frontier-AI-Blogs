@@ -1,0 +1,47 @@
+{
+  "id": "fcab814eae67300fd5c4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/11/add-attachments-when-using-offline.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Add attachments when using Offline Gmail",
+  "published_at": "2009-11-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6240361657345530905",
+  "aliases": [],
+  "feed_published_at": "2009-11-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/11/add-attachments-when-using-offline.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-11-24",
+  "content_hash": "2b55a3bf88d84844acc1a0514202d99b0c97550394cf7c8ea8b264516951e654",
+  "word_count": 135,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/11/add-attachments-when-using-offline.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When using Offline Gmail, you can now include attachments when composing new messages offline."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/fcab814eae67300fd5c4",
+  "classification_input_hash": "4a8210551366fe6128d9cd9dbeb9b60fe10069c80389bce34ca08226b532aaa7"
+}

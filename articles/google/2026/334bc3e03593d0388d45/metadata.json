@@ -1,0 +1,44 @@
+{
+  "id": "334bc3e03593d0388d45",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-help-avoid-jetlag",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-06-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:55+00:00",
+  "title": "Here's how Gemini can help you avoid jetlag.",
+  "published_at": "2026-06-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-06-26",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-help-avoid-jetlag",
+  "description": "If you’ve got a faraway trip coming up, the Gemini app can help you avoid jetlag so you can make the most of your visit.Once you’ve given Gemini permission to access you…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5c9af72c479b32eeb5c837a82d11cf8130c42479e8532280c25eee1fbfd94e37",
+  "word_count": 97,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-help-avoid-jetlag",
+  "last_checked_at": "2026-11-16T11:04:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "it can find your flight information, create a jetlag-proof schedule and even add that itinerary to your calendar for you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:57+00:00",
+  "content_updated_at": "2026-11-16T11:04:57+00:00",
+  "path": "articles/google/2026/334bc3e03593d0388d45",
+  "classification_input_hash": "d39d0d7cd2073886cbcc6ea9a151f934dd1fd60961e81bc722805c1c11ff1e82"
+}

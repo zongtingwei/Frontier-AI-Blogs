@@ -1,0 +1,47 @@
+{
+  "id": "42887b72fa1531a8c86c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/third-party-smart-chips-in-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Pull rich data from apps directly into Google Docs with third-party smart chips",
+  "published_at": "2023-06-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1770634072742010423",
+  "aliases": [],
+  "feed_published_at": "2023-06-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/third-party-smart-chips-in-google-docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-16",
+  "content_hash": "b4a2b5d0c2bc1cf6d287c312c9a736463d644f636e9a3d9fe97e1e02158e8663",
+  "word_count": 352,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/third-party-smart-chips-in-google-docs.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "lets you add, view, and engage with critical information from third party apps directly in Google Docs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/42887b72fa1531a8c86c",
+  "classification_input_hash": "ab1fbf8a7fdf9762721838ed7fdb1186d9ff00b85e61e7217a83a016107bde9a"
+}

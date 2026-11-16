@@ -1,0 +1,49 @@
+{
+  "id": "1fa07d6fb3502de0d5a4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/hlth-building-our-commitments-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:19+00:00",
+  "title": "HLTH: Building on our commitments in health",
+  "published_at": "2021-10-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/hlth-building-our-commitments-health",
+  "description": "At HLTH, Google Health  leaders will talk about the work we are doing, and the partnerships needed across the healthcare industry to improve health outcomes.",
+  "author": {
+    "@type": "Person",
+    "name": "Dr. Karen DeSalvo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7d4481869c0c8643bc6decfc30e092ce44ae8663a0db4bd178de71becb784293",
+  "word_count": 801,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/hlth-building-our-commitments-health",
+  "last_checked_at": "2026-11-16T11:11:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "Care Studio, for example, helps clinicians at the point of care by bringing together patient information from different EHR systems into an integrated view.",
+    "life-sciences": "soon clinicians in the pilot will have access to the Care Studio Mobile app so they can quickly access the critical patient information they need, wherever they are"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:26+00:00",
+  "content_updated_at": "2026-11-16T11:11:26+00:00",
+  "path": "articles/google/2021/1fa07d6fb3502de0d5a4",
+  "classification_input_hash": "625a90fe00113b8ecc89ed4ec3f05314254800c9deae21d05dbedbe3b716b610"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "dd8ff4760cc43f70cac0",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/active-offline-policy-selection",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:04+00:00",
+  "title": "Active offline policy selection",
+  "published_at": "2022-05-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-08",
+  "canonical_url": "https://deepmind.google/blog/active-offline-policy-selection",
+  "description": "To make RL more applicable to real-world applications like robotics, we propose using an intelligent evaluation procedure to select the policy for deployment, called active offline policy selection (…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/deepmind/active_ops",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/deepmind/active_ops",
+      "label": "available on GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0cbbabddb9e0dd6df8d257d52da5f9c3276bf9629c39ebdd95ed717675d99bca",
+  "word_count": 555,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/active-offline-policy-selection",
+  "last_checked_at": "2026-11-16T11:03:06+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:06+00:00",
+  "content_updated_at": "2026-11-16T11:03:06+00:00",
+  "path": "articles/google/2022/dd8ff4760cc43f70cac0",
+  "classification_input_hash": "65dfa389f255795d570dfda137622d6db66362c6d2413528dc9e3f8067d14f2c"
+}

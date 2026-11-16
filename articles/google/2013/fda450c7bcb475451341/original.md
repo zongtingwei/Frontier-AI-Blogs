@@ -1,0 +1,17 @@
+# Think Insights: Marketer data, information and inspiration just got a new address
+
+Source: https://blog.google/innovation-and-ai/technology/ads/think-insights-marketer-data
+
+# Think Insights: Marketer data, information and inspiration just got a new address
+
+Today marks the debut of the new [Think Insights](http://www.google.com/think/index.html#utm_campaign=launch&utm_source=official-blog&utm_medium=blog&utm_content=homepage), Google’s hub for marketing insights and inspiration for advertisers and agencies. On [google.com/think](http://www.google.com/think/index.html#utm_campaign=launch&utm_source=official-blog&utm_medium=blog&utm_content=homepage), you can learn about the latest research in digital marketing, be inspired by creative brand campaigns, and find useful products and tools. You’ll also find industry-leading case studies and Google’s latest research, strategic perspectives, interviews with innovators and experts and more—all to help you make the most of the web.
+
+Every week, we’ll feature content that spans industries and interests. Here’s a snapshot of our top stories:
+
+- In [Understanding the Full Value of Mobile](http://www.google.com/think/case-studies/adidas-and-iprospect-explore-in-store-conversions.html#utm_campaign=launch&utm_source=official-blog&utm_medium=blog&utm_content=adidas-fvom), learn how sporting goods industry leader adidas worked with digital performance agency iProspect to understand how mobile drives value beyond mobile commerce, particularly in-store sales. The campaign proved that mobile brought a 680% incremental increase in ROI.
+- The [Hyundai Elantra: Driveway Decision Maker](http://www.google.com/think/campaigns/hyundai-elantra-driveway-decision-maker.html#utm_campaign=launch&utm_source=official-blog&utm_medium=blog&utm_content=hyundai-elantra) campaign lets you watch your favorite Hyundai model drive right to your driveway, using a combination of Google Maps Street View, projection mapping and real-time 3D animation.
+- [YouTube Ads Leaderboard](http://www.google.com/think/articles/youtube-leaderboard-feb13.html#utm_campaign=launch&utm_source=official-blog&utm_medium=blog&utm_content=youtube-feb-leaderboards) shows which YouTube ads most moved audiences this month, through a winning combination of savvy promotion and smart creative strategy; a new list is featured each month.
+
+In our Perspectives section, we tap our own experts—as well as heads of industry, digital visionaries and Wharton professors—to lend their insights and analyses on the topics that matter most to marketers. The Product & Tools section contains information about our products and advertising platforms, as well as Planning Tools like the popular [Real-Time Insights finder](http://www.google.com/think/tools/real-time-insights.html#utm_campaign=launch&utm_source=official-blog&utm_medium=blog&utm_content=real-time-insights-finder).
+
+We built [google.com/think](http://www.google.com/think/index.html#utm_campaign=launch&utm_source=official-blog&utm_medium=blog&utm_content=homepage) to help you do it all—stay up-to-date on the latest in digital marketing, arm yourself with data to support your business cases and create inspiring campaigns. Explore the site now, and if you like what you discover, don't forget to subscribe to our [Think Letter](https://services.google.com/fb/forms/thinknewsletter/) for a monthly round-up of our most popular content.

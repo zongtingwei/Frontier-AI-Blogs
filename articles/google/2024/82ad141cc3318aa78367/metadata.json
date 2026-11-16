@@ -1,0 +1,47 @@
+{
+  "id": "82ad141cc3318aa78367",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/world-chess-championships-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:53+00:00",
+  "title": "5 ways to explore chess during the 2024 World Chess Championship",
+  "published_at": "2024-11-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/world-chess-championships-2024",
+  "description": "Chess, the classic game of strategy, has long been a proving ground for artificial intelligence. At Google, we&#x27;ve achieved breakthroughs in AI with programs like AlphaZero — a single system that taught itself, from scratch, how to master chess — demonstrating AI&#x27;s ability to find creative solutions in complex scenarios.The methods we’ve developed and refined through games like chess have also led to real-world results. For example, we&#x27;ve applied similar techniques to predict protein structures with AlphaFold, accelerate mathematical research with AlphaProof and even discover entirely new algorithms with AlphaDev. This ongoing exchange between chess and AI fuels our passion for the game and its enduring impact on the field.Now, with Google as the title sponsor of the World Chess Championship, we’re celebrating this timeless game with a range of new experiences worldwide.1. Take chess beyond the board with a historical deep dive",
+  "author": {
+    "@type": "Person",
+    "name": "Google"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "33b2e542353b41ccebfba42e6e865af53407fbfe5dff0d2585bb28a564ab7780",
+  "word_count": 899,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/world-chess-championships-2024",
+  "last_checked_at": "2026-11-16T11:06:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Test your talent against a language model in a game of chess. Explore different openings, banter with Gemini and see if you can beat it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:00+00:00",
+  "content_updated_at": "2026-11-16T11:06:00+00:00",
+  "path": "articles/google/2024/82ad141cc3318aa78367",
+  "classification_input_hash": "3a36bcc88c09d2dd34d8b119e7f2c6a63e38044e2e00ba1736d7f9aab2bfcd67"
+}

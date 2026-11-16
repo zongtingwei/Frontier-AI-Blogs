@@ -1,0 +1,52 @@
+{
+  "id": "c2b069a146d10d3e4362",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "DeepSearchQA: Bridging the Comprehensiveness Gap for Deep Research Agents",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepSearchQA/DeepSearchQA_benchmark_paper.pdf"
+  ],
+  "published_at": "2025-12-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/c2b069a146d10d3e4362",
+  "content_hash": "6a8b0b340bf273af4a6c2d8eb744c8f22e60b763e1b965fbfc9b81d518cd114e",
+  "file_hash": "46d7f2668c09444ac8a0cf756a8a2b95d7396c699d9f35d735fcb2dc12b27e5e",
+  "file_path": "files/46d7f2668c09444ac8a0cf756a8a2b95d7396c699d9f35d735fcb2dc12b27e5e.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "46d7f2668c09444ac8a0cf756a8a2b95d7396c699d9f35d735fcb2dc12b27e5e",
+      "content_hash": "6a8b0b340bf273af4a6c2d8eb744c8f22e60b763e1b965fbfc9b81d518cd114e",
+      "path": "files/46d7f2668c09444ac8a0cf756a8a2b95d7396c699d9f35d735fcb2dc12b27e5e.pdf",
+      "archived_at": "2026-11-16T15:21:02+00:00"
+    }
+  ],
+  "word_count": 7560,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:02+00:00",
+  "last_checked_at": "2026-11-16T15:21:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/deep-research-agent-gemini-api",
+    "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering"
+  ],
+  "content_updated_at": "2026-11-16T15:21:02+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:02+00:00"
+}

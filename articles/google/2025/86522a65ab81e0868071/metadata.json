@@ -1,0 +1,44 @@
+{
+  "id": "86522a65ab81e0868071",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/workspace-feature-drop-ai-sheets",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:56+00:00",
+  "title": "Get Gemini’s help in Google Sheets with one simple step.",
+  "published_at": "2025-09-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/workspace-feature-drop-ai-sheets",
+  "description": "Learn how to get AI insights in one easy step in Google Sheets.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ced942b167dca7b020d3e8b3291e849fe0a58a0f69f0e3ada946f363ae7cc3bd",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/workspace-feature-drop-ai-sheets",
+  "last_checked_at": "2026-11-16T11:35:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "use the AI function to categorize user feedback, summarize product reviews or write personalized copy"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:07+00:00",
+  "content_updated_at": "2026-11-16T11:35:07+00:00",
+  "path": "articles/google/2025/86522a65ab81e0868071",
+  "classification_input_hash": "faaa98ae0adbc5117bb4484ef029eb9faf52a0223676bff95d59beed3a15a424"
+}

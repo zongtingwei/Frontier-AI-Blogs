@@ -1,0 +1,47 @@
+{
+  "id": "a2a7a1ab9bc56e73617e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/09/Save-time-with-smart-scheduling-in-calendar.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Save time with smart scheduling in Google Calendar",
+  "published_at": "2016-09-29",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7005732449030332800",
+  "aliases": [],
+  "feed_published_at": "2016-09-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/09/Save-time-with-smart-scheduling-in-calendar.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-09-29",
+  "content_hash": "9357a974cd06f9e741a57de9dffda5eb8b5601fee21288a577a809e1e852f1db",
+  "word_count": 315,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/09/Save-time-with-smart-scheduling-in-calendar.html",
+  "last_checked_at": "2026-11-16T11:12:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "“Find a time” suggests meeting times and available rooms based on your preferences, which saves you lots of time and gets everyone together faster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:58+00:00",
+  "content_updated_at": "2026-11-16T11:12:58+00:00",
+  "path": "articles/google/2016/a2a7a1ab9bc56e73617e",
+  "classification_input_hash": "343bc66435a3dbb8026fb14b205f7663ce9f950d25179979622a3c839516f8c5"
+}

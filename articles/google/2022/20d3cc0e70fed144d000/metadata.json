@@ -1,0 +1,47 @@
+{
+  "id": "20d3cc0e70fed144d000",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/02/new-intelligent-content-based-detection.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "New intelligent, content based detection and additional regional security detectors for data loss prevention",
+  "published_at": "2022-02-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1471743712796709754",
+  "aliases": [],
+  "feed_published_at": "2022-02-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/02/new-intelligent-content-based-detection.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-02-28",
+  "content_hash": "58e6eeb7f211a880fc0ed802446a2ebee2dbfbcf0df5c5e9505bb9777c08eaac",
+  "word_count": 359,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/02/new-intelligent-content-based-detection.html",
+  "last_checked_at": "2026-11-16T11:11:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can use data loss prevention to create and apply rules to control what content your users can share in Google Drive files outside your organization"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:11+00:00",
+  "content_updated_at": "2026-11-16T11:11:11+00:00",
+  "path": "articles/google/2022/20d3cc0e70fed144d000",
+  "classification_input_hash": "897b7cbe5eb7a6559d155f180f0542a11c03eed0200160495513ac5ebf1a015f"
+}

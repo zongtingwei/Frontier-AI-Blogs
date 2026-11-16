@@ -1,0 +1,73 @@
+{
+  "id": "05b6630584a45c5d1dab",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/evaluating-potential-cybersecurity-threats-of-advanced-ai",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:44+00:00",
+  "title": "Evaluating potential cybersecurity threats of advanced AI",
+  "published_at": "2025-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/evaluating-potential-cybersecurity-threats-of-advanced-ai",
+  "description": "Our framework enables cybersecurity experts to identify which defenses are necessary—and how to prioritize them",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Four Flynn"
+    },
+    {
+      "@type": "Person",
+      "name": "Mikel Rodriguez"
+    },
+    {
+      "@type": "Person",
+      "name": "Raluca Ada Popa"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2503.11917",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2503.11917",
+      "label": "for evaluating the emerging offensive cyber capabilities of AI"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.11917",
+      "label": "Read the full paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "93ac4bb00de90280bad1902da21f492392ea199a6ba4db88581c5503431afb6e",
+  "word_count": 635,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/evaluating-potential-cybersecurity-threats-of-advanced-ai",
+  "last_checked_at": "2026-11-16T11:03:52+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Finally, we created an offensive cyber capability benchmark to comprehensively assess the cybersecurity strengths and weaknesses of frontier AI models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:52+00:00",
+  "content_updated_at": "2026-11-16T11:03:52+00:00",
+  "path": "articles/google/2025/05b6630584a45c5d1dab",
+  "classification_input_hash": "15e029137c684d8ced82ae30a1657bb0ac5b52d33c2488bda1ba8b0b638f9ff1"
+}

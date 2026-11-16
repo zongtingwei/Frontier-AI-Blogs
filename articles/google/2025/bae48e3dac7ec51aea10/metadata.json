@@ -1,0 +1,47 @@
+{
+  "id": "bae48e3dac7ec51aea10",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/06/exporting-grades-importing-data-STLink-SIS-google-classroom.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Classroom now supports exporting grades and importing data with STLink SIS",
+  "published_at": "2025-06-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1040081712671933451",
+  "aliases": [],
+  "feed_published_at": "2025-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/06/exporting-grades-importing-data-STLink-SIS-google-classroom.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-23",
+  "content_hash": "c94e80e646554c919514f8805f527065d99006d11ae71cf545dffa8f77bff996",
+  "word_count": 285,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/06/exporting-grades-importing-data-STLink-SIS-google-classroom.html",
+  "last_checked_at": "2026-11-16T11:09:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Once an admin establishes a connection between STLink and Classroom, teachers will be able to export grades from Classroom to STLink."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:42+00:00",
+  "content_updated_at": "2026-11-16T11:09:42+00:00",
+  "path": "articles/google/2025/bae48e3dac7ec51aea10",
+  "classification_input_hash": "ba03a247bf97037542166be91002741b672776f6cc3363a591fb6e229966316b"
+}

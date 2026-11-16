@@ -1,0 +1,47 @@
+{
+  "id": "937131428ca701c0512f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:20+00:00",
+  "title": "Gemini 3 Deep Think is now available in the Gemini app.",
+  "published_at": "2025-12-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-04",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think",
+  "description": "Today, we’re rolling out Gemini 3 Deep Think mode to Google AI Ultra subscribers in the Gemini app. This new mode delivers a meaningful improvement in reasoning capabili…",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7d20aee023a4dfc10b6f1044aa505e44588de6571a8966a752f1fd59fa76166e",
+  "word_count": 160,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-3-deep-think",
+  "last_checked_at": "2026-11-16T11:09:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This is because it uses advanced parallel reasoning to explore multiple hypotheses simultaneously"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:28+00:00",
+  "content_updated_at": "2026-11-16T11:09:28+00:00",
+  "path": "articles/google/2025/937131428ca701c0512f",
+  "classification_input_hash": "6a3a36a0dd7a75f5efbb3155b770e5fc25d381a8e0abd7e00ad388778a99f749"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "d97ad5f2b905000cd401",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Sequential Neural Models with Stochastic Layers",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1605.07571",
+  "canonical_url": "https://arxiv.org/pdf/1605.07571",
+  "final_url": "https://arxiv.org/pdf/1605.07571",
+  "aliases": [
+    "https://arxiv.org/pdf/1605.07571"
+  ],
+  "published_at": "2016-11-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/d97ad5f2b905000cd401",
+  "content_hash": "33a212a1fda2a530c10cf7daa269b8152cfa7031166f01a2a834c4b65dbd8487",
+  "file_hash": "d7c6543a737333bd1c9ac9cba13d46bddf8b6bb3d1d01fa173ab113c11b1fee6",
+  "file_path": "files/d7c6543a737333bd1c9ac9cba13d46bddf8b6bb3d1d01fa173ab113c11b1fee6.pdf",
+  "pages": 10,
+  "extraction_quality": {
+    "pages": 10,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d7c6543a737333bd1c9ac9cba13d46bddf8b6bb3d1d01fa173ab113c11b1fee6",
+      "content_hash": "33a212a1fda2a530c10cf7daa269b8152cfa7031166f01a2a834c4b65dbd8487",
+      "path": "files/d7c6543a737333bd1c9ac9cba13d46bddf8b6bb3d1d01fa173ab113c11b1fee6.pdf",
+      "archived_at": "2026-11-16T15:24:21+00:00"
+    }
+  ],
+  "word_count": 6564,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:21+00:00",
+  "last_checked_at": "2026-11-16T15:24:21+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-2"
+  ],
+  "content_updated_at": "2026-11-16T15:24:21+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:21+00:00"
+}

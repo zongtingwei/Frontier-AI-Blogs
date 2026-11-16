@@ -1,0 +1,43 @@
+{
+  "id": "c7037ffda1e91f70ea1e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/journey-bottom-internet",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-12-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:25+00:00",
+  "title": "A journey to the bottom of the internet",
+  "published_at": "2016-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-12-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/journey-bottom-internet",
+  "description": "How hundreds of cables, thousands of miles long, sitting at the bottom of the ocean, make the internet work on a global scale.",
+  "author": {
+    "@type": "Person",
+    "name": "Natalie Dennis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "560ed4a8a283dbfdbae03c4abf641418fe5020f173196cb9fa889123338cc7da",
+  "word_count": 488,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/journey-bottom-internet",
+  "last_checked_at": "2026-11-16T11:21:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:35+00:00",
+  "content_updated_at": "2026-11-16T11:21:35+00:00",
+  "path": "articles/google/2016/c7037ffda1e91f70ea1e",
+  "classification_input_hash": "6b2b140ba67abd1331ba726d2c71426930d29a2403f197819605334a09e6a42e"
+}

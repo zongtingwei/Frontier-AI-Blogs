@@ -1,0 +1,62 @@
+{
+  "id": "de1a91fe6feaf6e01df0",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/ofasys",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:ofasys",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/ofasys"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "OFASys: Enabling Multitask Learning with One Line of Code! ",
+  "published_at": "2022-12-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-12-28",
+  "canonical_url": "https://qwenlm.github.io/blog/ofasys",
+  "description": "Intro Generalist Models are hot! We all see an opportunity towards a real generalist model by multimodal multitask learning. We previously release an opensourced unified multimodal pretrained model OFA for this goal. However, we actually met a lot of difficulties in our implementation. For example, it is hard to set up multiple tasks concerning multiple modalities, and it is hard to organize multitask learning, e.g., how to batchify your data and how to make your training stable.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.04408",
+    "https://github.com/OFA-Sys/OFASys"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2212.04408",
+      "label": "Paper"
+    },
+    {
+      "url": "https://github.com/OFA-Sys/OFASys",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "bc93266b81d1af61a18f8455f8fb9d43110e2d9bdb029f9e03caca2394cd2a27",
+  "word_count": 1125,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/ofasys",
+  "last_checked_at": "2026-11-16T11:13:42+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-71ea\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Therefore, we propose OFASys, an AI framework targeting multimodal multitask learning."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:42+00:00",
+  "content_updated_at": "2026-11-16T11:13:42+00:00",
+  "path": "articles/qwen/2022/de1a91fe6feaf6e01df0",
+  "classification_input_hash": "d9627b84da8e1bdc04a0081fbd9f8a67e9bd9d8d6dfe98bcb510e274039ad177"
+}

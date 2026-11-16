@@ -1,0 +1,47 @@
+{
+  "id": "50db332c1cc4b0a28410",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/google-sheets-now-integrated-with-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Sheets now integrated with mail merge in Gmail ",
+  "published_at": "2023-06-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3671768644299406043",
+  "aliases": [],
+  "feed_published_at": "2023-06-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/google-sheets-now-integrated-with-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-27",
+  "content_hash": "76ee23b329871a0d659eae4d338e4d91ece6c2881e05b5ac37348c5b6f96fb3c",
+  "word_count": 589,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/google-sheets-now-integrated-with-gmail.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This integration will allow you to link a Sheet with up to 1,500 recipients and use any data column from your Sheet as a mail merge tag."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/50db332c1cc4b0a28410",
+  "classification_input_hash": "91c7baa7a716fcecbcfbd552cce0af6019e53cb3e59fe7fde4ebd5ec5313f635"
+}

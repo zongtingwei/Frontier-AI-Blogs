@@ -1,0 +1,52 @@
+{
+  "id": "540568cf448a6729c40b",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Towards Conceptual Compression",
+  "description": null,
+  "url": "https://papers.nips.cc/paper/6542-towards-conceptual-compression.pdf",
+  "canonical_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/4abe17a1c80cbdd2aa241b70840879de-Paper.pdf",
+  "final_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/4abe17a1c80cbdd2aa241b70840879de-Paper.pdf",
+  "aliases": [
+    "https://papers.nips.cc/paper/6542-towards-conceptual-compression.pdf",
+    "https://proceedings.neurips.cc/paper_files/paper/2016/file/4abe17a1c80cbdd2aa241b70840879de-Paper.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/540568cf448a6729c40b",
+  "content_hash": "fa7e76afcda8e8f839b1747f4df021db0954381add0ba10c3343ee16826e9ce2",
+  "file_hash": "230bd306b40fcaa6a2af628698eed35d3bd5b8407ac58e6606c8f44ef59c33d3",
+  "file_path": "files/230bd306b40fcaa6a2af628698eed35d3bd5b8407ac58e6606c8f44ef59c33d3.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "230bd306b40fcaa6a2af628698eed35d3bd5b8407ac58e6606c8f44ef59c33d3",
+      "content_hash": "fa7e76afcda8e8f839b1747f4df021db0954381add0ba10c3343ee16826e9ce2",
+      "path": "files/230bd306b40fcaa6a2af628698eed35d3bd5b8407ac58e6606c8f44ef59c33d3.pdf",
+      "archived_at": "2026-11-16T15:24:30+00:00"
+    }
+  ],
+  "word_count": 5135,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:30+00:00",
+  "last_checked_at": "2026-11-16T15:24:30+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-2"
+  ],
+  "content_updated_at": "2026-11-16T15:24:30+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:30+00:00"
+}

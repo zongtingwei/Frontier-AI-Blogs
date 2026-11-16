@@ -1,0 +1,43 @@
+{
+  "id": "1e75d1a764f8a6404756",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/i-make-apps/imakeapps-rosa-mei-movement-meditation-apps",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-12-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:26+00:00",
+  "title": "Bringing the art of movement to the world",
+  "published_at": "2019-12-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-12-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/i-make-apps/imakeapps-rosa-mei-movement-meditation-apps",
+  "description": "Rosa Mei is a professional dancer and martial artist who also creates apps for Google Play that teach busy people how to move and meditate.",
+  "author": {
+    "@type": "Person",
+    "name": "Patricia Correa"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "aa318f106f68be2e5e91ea694ec69e9b27e01abc68380e891f6e44110f2f0a94",
+  "word_count": 417,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/i-make-apps/imakeapps-rosa-mei-movement-meditation-apps",
+  "last_checked_at": "2026-11-16T11:20:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:37+00:00",
+  "content_updated_at": "2026-11-16T11:20:37+00:00",
+  "path": "articles/google/2019/1e75d1a764f8a6404756",
+  "classification_input_hash": "cda67529636772fd4d79264df1d16082df263b8990eb5d322ea10e55fb4bc2fd"
+}

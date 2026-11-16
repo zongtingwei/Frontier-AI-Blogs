@@ -1,0 +1,49 @@
+{
+  "id": "6597c274863285e0a235",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/machine-learning-gives-environmentalists-something-tweet-about",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:18+00:00",
+  "title": "Machine learning gives environmentalists something to tweet about",
+  "published_at": "2017-11-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/machine-learning-gives-environmentalists-something-tweet-about",
+  "description": "A researcher in New Zealand used machine learning to identify different birdsongs, part of an effort to better understand the movement and numbers of threatened species.",
+  "author": {
+    "@type": "Person",
+    "name": "Derryn Webster"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a6d9a12f5d99662eafd6af2bc02d3ef426f4243d1e0a702dd01fcd8cc902b05e",
+  "word_count": 563,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/machine-learning-gives-environmentalists-something-tweet-about",
+  "last_checked_at": "2026-11-16T11:08:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "In one of the quirkier applications of machine learning, they trained a Google TensorFlow-based system to recognize specific bird calls and measure bird activity.",
+    "life-sciences": "These segments were compiled to create a fuller picture about the presence and movement of the birds."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:25+00:00",
+  "content_updated_at": "2026-11-16T11:08:25+00:00",
+  "path": "articles/google/2017/6597c274863285e0a235",
+  "classification_input_hash": "d929c664d9b9585bc66885a0d187c451685e884e092fe5b58f9b0abe2ffe1563"
+}

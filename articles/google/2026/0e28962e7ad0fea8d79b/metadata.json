@@ -1,0 +1,47 @@
+{
+  "id": "0e28962e7ad0fea8d79b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/teacher-led-gemini-notebook-in-google-Classroom-now-offers-insight-summaries-for-educators-and-updated-sharing-settings-for-admins-including-trusted-domains.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Teacher-led Gemini Notebook in Google Classroom now offers insight summaries for educators and updated sharing settings for admins, including trusted domains",
+  "published_at": "2026-10-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8882611478343891000",
+  "aliases": [],
+  "feed_published_at": "2026-10-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/teacher-led-gemini-notebook-in-google-Classroom-now-offers-insight-summaries-for-educators-and-updated-sharing-settings-for-admins-including-trusted-domains.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-19",
+  "content_hash": "412ebd71e63fb3f83296702c44ff1b471b1b614bf9c9b7499ee2b8053d4013f3",
+  "word_count": 493,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/teacher-led-gemini-notebook-in-google-Classroom-now-offers-insight-summaries-for-educators-and-updated-sharing-settings-for-admins-including-trusted-domains.html",
+  "last_checked_at": "2026-11-16T11:02:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This update provides teachers with greater visibility into how students interact with assigned notebooks, helping gauge instructional value and inform lesson planning."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:26+00:00",
+  "content_updated_at": "2026-11-16T11:02:26+00:00",
+  "path": "articles/google/2026/0e28962e7ad0fea8d79b",
+  "classification_input_hash": "60132f59cfdfa4bbf7c538fc5122b12d3a97620793425f02216b873a292be890"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "3e2050c2e6510574dfcc",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/04/google-docs-app-for-android.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Google Docs app for Android",
+  "published_at": "2011-04-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8188940600123492896",
+  "aliases": [],
+  "feed_published_at": "2011-04-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/04/google-docs-app-for-android.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-04-27",
+  "content_hash": "df3fd93fccbf6aa4a2fbe6264f4aaf8e694eebe55247551d6e024f92142b5a9d",
+  "word_count": 117,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/04/google-docs-app-for-android.html",
+  "last_checked_at": "2026-11-16T11:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now find and edit your documents via a native Google Docs app for Android."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:33+00:00",
+  "content_updated_at": "2026-11-16T11:13:33+00:00",
+  "path": "articles/google/2011/3e2050c2e6510574dfcc",
+  "classification_input_hash": "dff3799ad78cdc4aa45b81bf97fc3183af00b0dd5926a2e641a8efefdf9a517e"
+}

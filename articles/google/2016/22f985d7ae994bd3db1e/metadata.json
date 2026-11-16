@@ -1,0 +1,47 @@
+{
+  "id": "22f985d7ae994bd3db1e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/05/opening-google-docs-sheets-and-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Opening Google Docs, Sheets, and Slides files on mobile now easier when you’re offline",
+  "published_at": "2016-05-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6903789846641534682",
+  "aliases": [],
+  "feed_published_at": "2016-05-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/05/opening-google-docs-sheets-and-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-05-18",
+  "content_hash": "3e02423489bdcb687746bd1a522b00cc6db64513a2e85ce888c2729fbc590ae4",
+  "word_count": 248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/05/opening-google-docs-sheets-and-slides.html",
+  "last_checked_at": "2026-11-16T11:13:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "any Docs, Sheets, or Slides files you’ve recently worked on will be automatically synced to your mobile device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:03+00:00",
+  "content_updated_at": "2026-11-16T11:13:03+00:00",
+  "path": "articles/google/2016/22f985d7ae994bd3db1e",
+  "classification_input_hash": "5132f5212dcd4f79c68b409d6db2d8e0120d0ab406cb7347b846f679229a4a0e"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c4b8d850e1aedb0bdfd5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/learning-by-playing",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:58+00:00",
+  "title": "Learning by playing",
+  "published_at": "2018-02-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/learning-by-playing",
+  "description": "Getting children (and adults) to tidy up after themselves can be a challenge, but we face an even greater challenge trying to get our AI agents to do the same. Success depends on the mastery of sever…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Martin Riedmiller"
+    },
+    {
+      "@type": "Person",
+      "name": "Roland Hafner"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1802.10567",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1802.10567",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.10567",
+      "label": "here"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "162976a05d370338f2590d7aa479132b9d85ac5e16c248f7228c9c6e83cc1268",
+  "word_count": 950,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/learning-by-playing",
+  "last_checked_at": "2026-11-16T11:04:05+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:05+00:00",
+  "content_updated_at": "2026-11-16T11:04:05+00:00",
+  "path": "articles/google/2018/c4b8d850e1aedb0bdfd5",
+  "classification_input_hash": "14822891658c0cd9d071a982ccf0082860c8742314189656052e9dcf991790c0"
+}

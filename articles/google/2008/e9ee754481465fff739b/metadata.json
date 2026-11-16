@@ -1,0 +1,47 @@
+{
+  "id": "e9ee754481465fff739b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2008/08/gmail-supports-easier-access-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Gmail supports easier access to contacts when composing a message",
+  "published_at": "2008-08-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6930322732923591970",
+  "aliases": [],
+  "feed_published_at": "2008-08-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2008/08/gmail-supports-easier-access-to.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2008-08-13",
+  "content_hash": "11cd82c6cac16faa65895c5861cfe4a15a543391f412034774a9d3724e408619",
+  "word_count": 121,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2008/08/gmail-supports-easier-access-to.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "When composing a message in Gmail, users can now just click the 'To:' link to access Gmail's contact list"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2008/e9ee754481465fff739b",
+  "classification_input_hash": "c16feeeda8347a998f09727ac9f0e975d78abfaa8455962c8d5e2fcab7da2b7b"
+}

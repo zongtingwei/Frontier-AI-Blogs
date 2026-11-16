@@ -1,0 +1,47 @@
+{
+  "id": "f6763949d43eb8c66f0d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-project-starline-hp-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:31+00:00",
+  "title": "Bringing Project Starline out of the lab",
+  "published_at": "2024-05-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-project-starline-hp-partnership",
+  "description": "We’re partnering with HP to bring Starline, our breakthrough communication technology, out of the lab and into the market.",
+  "author": {
+    "@type": "Person",
+    "name": "Andrew Nartker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "e8f5c8898af8408189f536c95b4fa8db6a49ed0d22bafb0033e99528cb5f162d",
+  "word_count": 344,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-project-starline-hp-partnership",
+  "last_checked_at": "2026-11-16T11:05:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This leads to better attentiveness, memory recall and an overall sense of presence."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:38+00:00",
+  "content_updated_at": "2026-11-16T11:05:38+00:00",
+  "path": "articles/google/2024/f6763949d43eb8c66f0d",
+  "classification_input_hash": "a05283afeb1c5b40c00443a81b1042410c725b4a8a57064a3346846979684cc5"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "bb2c9dde2262613780ce",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2025-sundar-pichai-keynote",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-04-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:37+00:00",
+  "title": "Google Cloud Next 25: New AI capabilities to transform your business",
+  "published_at": "2025-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-04-09",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2025-sundar-pichai-keynote",
+  "description": "This week at Google Cloud Next, we’re sharing how AI can help advance your mission.",
+  "author": {
+    "@type": "Person",
+    "name": "Sundar Pichai"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d6df946c306eea106d245d6f727b76ef2c658a4a8b083a1c047d95e7a386fe7f",
+  "word_count": 1037,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2025-sundar-pichai-keynote",
+  "last_checked_at": "2026-11-16T11:19:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini 2.5, which is a thinking model that can reason through its thoughts before responding.",
+    "productivity": "NotebookLM is one example, used by 100,000 businesses. It uses long context, multimodality and our latest thinking models to show information in powerful ways."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:44+00:00",
+  "content_updated_at": "2026-11-16T11:19:44+00:00",
+  "path": "articles/google/2025/bb2c9dde2262613780ce",
+  "classification_input_hash": "9df05bed1a97f0e286022590d1ecc497137917102e7e9b45eda35858a0b44c63"
+}

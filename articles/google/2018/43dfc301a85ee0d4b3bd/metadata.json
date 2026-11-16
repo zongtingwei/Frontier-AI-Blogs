@@ -1,0 +1,51 @@
+{
+  "id": "43dfc301a85ee0d4b3bd",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning by Playing – Solving Sparse Reward Tasks from Scratch",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1802.10567",
+  "canonical_url": "https://arxiv.org/pdf/1802.10567",
+  "final_url": "https://arxiv.org/pdf/1802.10567",
+  "aliases": [
+    "https://arxiv.org/pdf/1802.10567"
+  ],
+  "published_at": "2018-02-28",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/43dfc301a85ee0d4b3bd",
+  "content_hash": "24d7d836a676ec00e1d7bc978adbe2f2a8724031168f6e4813e804e10b008408",
+  "file_hash": "85fe58835bb06bc67c12ae29890b05870d37e91b073c8ffaf0e2fbe94833348d",
+  "file_path": "files/85fe58835bb06bc67c12ae29890b05870d37e91b073c8ffaf0e2fbe94833348d.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "85fe58835bb06bc67c12ae29890b05870d37e91b073c8ffaf0e2fbe94833348d",
+      "content_hash": "24d7d836a676ec00e1d7bc978adbe2f2a8724031168f6e4813e804e10b008408",
+      "path": "files/85fe58835bb06bc67c12ae29890b05870d37e91b073c8ffaf0e2fbe94833348d.pdf",
+      "archived_at": "2026-11-16T15:25:53+00:00"
+    }
+  ],
+  "word_count": 12349,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:53+00:00",
+  "last_checked_at": "2026-11-16T15:25:53+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/learning-by-playing"
+  ],
+  "content_updated_at": "2026-11-16T15:25:53+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:53+00:00"
+}

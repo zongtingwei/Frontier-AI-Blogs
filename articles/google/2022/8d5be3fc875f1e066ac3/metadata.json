@@ -1,0 +1,47 @@
+{
+  "id": "8d5be3fc875f1e066ac3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/03/attach-files-to-calendar-events-from-3p-services.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Develop Google Workspace add-ons to attach files to Calendar events from third-party services",
+  "published_at": "2022-03-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1765079207490242537",
+  "aliases": [],
+  "feed_published_at": "2022-03-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/03/attach-files-to-calendar-events-from-3p-services.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-03-23",
+  "content_hash": "3aa449fecfb68063b81dd4b4d463772f1a3f98a3ce304e419348370a8b6f5d90",
+  "word_count": 260,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/03/attach-files-to-calendar-events-from-3p-services.html",
+  "last_checked_at": "2026-11-16T11:11:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "attach files to a Google Calendar event from any third-party service"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:08+00:00",
+  "content_updated_at": "2026-11-16T11:11:08+00:00",
+  "path": "articles/google/2022/8d5be3fc875f1e066ac3",
+  "classification_input_hash": "2606a1e9160cfe07eb4d8d69b4a9129c2ad3e0723c64e93e49be58523a077326"
+}

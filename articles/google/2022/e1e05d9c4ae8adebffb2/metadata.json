@@ -1,0 +1,122 @@
+{
+  "id": "e1e05d9c4ae8adebffb2",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/perceiver-ar-general-purpose-long-context-autoregressive-generation",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:52+00:00",
+  "title": "Perceiver AR: general-purpose, long-context autoregressive generation",
+  "published_at": "2022-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/perceiver-ar-general-purpose-long-context-autoregressive-generation",
+  "description": "We develop Perceiver AR, an autoregressive, modality-agnostic architecture which uses cross-attention to map long-range inputs to a small number of latents while also maintaining end-to-end causal ma…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Curtis Hawthorne"
+    },
+    {
+      "@type": "Person",
+      "name": "Drew Jaegle"
+    },
+    {
+      "@type": "Person",
+      "name": "Cătălina Cangea"
+    },
+    {
+      "@type": "Person",
+      "name": "Sebastian Borgeaud"
+    },
+    {
+      "@type": "Person",
+      "name": "Charlie Nash"
+    },
+    {
+      "@type": "Person",
+      "name": "Mateusz Malinowski"
+    },
+    {
+      "@type": "Person",
+      "name": "Sander Dieleman"
+    },
+    {
+      "@type": "Person",
+      "name": "Oriol Vinyals"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Botvinick"
+    },
+    {
+      "@type": "Person",
+      "name": "Ian Simon"
+    },
+    {
+      "@type": "Person",
+      "name": "Hannah Sheahan"
+    },
+    {
+      "@type": "Person",
+      "name": "Neil Zeghidour"
+    },
+    {
+      "@type": "Person",
+      "name": "Jean-Baptiste Alayrac"
+    },
+    {
+      "@type": "Person",
+      "name": "João Carreira"
+    },
+    {
+      "@type": "Person",
+      "name": "Jesse Engel"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2202.07765",
+    "https://github.com/google-deepmind",
+    "https://github.com/google-research/perceiver-ar"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-research/perceiver-ar",
+      "label": "on Github"
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.07765",
+      "label": "arXiv"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3967815090fb5c0cac04a8a3a7114ada79cf09231713a6b7d70c94f60571d9ec",
+  "word_count": 688,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/perceiver-ar-general-purpose-long-context-autoregressive-generation",
+  "last_checked_at": "2026-11-16T11:03:59+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Perceiver AR can be trained for end-to-end autoregressive generation, all while making use of very long input sequences."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:59+00:00",
+  "content_updated_at": "2026-11-16T11:03:59+00:00",
+  "path": "articles/google/2022/e1e05d9c4ae8adebffb2",
+  "classification_input_hash": "cd08648733aeaebf59739fcd8260b5976bfabfbbba1f10b9479682ba8a868996"
+}

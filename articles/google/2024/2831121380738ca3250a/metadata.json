@@ -1,0 +1,47 @@
+{
+  "id": "2831121380738ca3250a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/tackling-cybersecurity-vulnerabilities-through-secure-by-design",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-03-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:21+00:00",
+  "title": "Tackling cybersecurity vulnerabilities through Secure by Design",
+  "published_at": "2024-03-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-03-04",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/tackling-cybersecurity-vulnerabilities-through-secure-by-design",
+  "description": "Our new report — Secure by Design at Google — outlines our principles and approaches for strengthening security through design.",
+  "author": {
+    "@type": "Person",
+    "name": "Royal Hansen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c11b71d4a7835cbed4dc68770771cdb8271fcbb93d9c60f09c0d4d1b869f9aa6",
+  "word_count": 682,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/tackling-cybersecurity-vulnerabilities-through-secure-by-design",
+  "last_checked_at": "2026-11-16T11:10:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We offer four principles for Secure by Design for software design, development and deployment:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:28+00:00",
+  "content_updated_at": "2026-11-16T11:10:28+00:00",
+  "path": "articles/google/2024/2831121380738ca3250a",
+  "classification_input_hash": "cc1f4788c059d70d9ae174984a9081118b9765b0e804dad16e7a15cf23d32674"
+}

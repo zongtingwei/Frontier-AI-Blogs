@@ -1,0 +1,43 @@
+{
+  "id": "226aee5c0c31ea698c9c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/anvato-googles-complete-ott-video-platform-now-google-cloud-platform",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-02-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:18+00:00",
+  "title": "Anvato, Google’s complete OTT video platform, now on Google Cloud Platform",
+  "published_at": "2017-02-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-02-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/anvato-googles-complete-ott-video-platform-now-google-cloud-platform",
+  "description": "With the migration of Anvato's services into Google Cloud Platform infrastructure, GCP now offers a fully managed end-to-end video processing and management platform.",
+  "author": {
+    "@type": "Person",
+    "name": "Daniel Bales"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2a8efea65c7ee530bcc53ff2c18c41daa20b23e8333f49536433339ccc2c5f2b",
+  "word_count": 332,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/anvato-googles-complete-ott-video-platform-now-google-cloud-platform",
+  "last_checked_at": "2026-11-16T11:21:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:28+00:00",
+  "content_updated_at": "2026-11-16T11:21:28+00:00",
+  "path": "articles/google/2017/226aee5c0c31ea698c9c",
+  "classification_input_hash": "37986d002d20bd70e3eae4f57e4548f632111e9d9b74030c32dc39485331e691"
+}

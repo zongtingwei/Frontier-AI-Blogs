@@ -1,0 +1,43 @@
+{
+  "id": "7e82d96e33ee031cc6e6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-keynotes-google-cloud-next-17",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-01-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:24+00:00",
+  "title": "Join Diane Greene, Sundar Pichai and Eric Schmidt at Google Cloud Next '17",
+  "published_at": "2017-01-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-01-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-keynotes-google-cloud-next-17",
+  "description": "We're eight weeks out from the most influential cloud conference of the year, and today we're excited to announce new keynote speakers.",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bb4d635b3a4ae53b81822ed0c556c0f197d47104c247cf1c1fb4f6b570c6b9e0",
+  "word_count": 453,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-keynotes-google-cloud-next-17",
+  "last_checked_at": "2026-11-16T11:21:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:35+00:00",
+  "content_updated_at": "2026-11-16T11:21:35+00:00",
+  "path": "articles/google/2017/7e82d96e33ee031cc6e6",
+  "classification_input_hash": "ec6c1fc44209584aaa9472b05e6120d582494ca188fcf0c4a415d79cea418c3e"
+}

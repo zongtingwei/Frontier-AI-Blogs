@@ -1,0 +1,43 @@
+{
+  "id": "1c94268107b01091945c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/online-safety-tips-cybersecurity-mistakes",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-02-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "title": "6 cybersecurity mistakes people make — and what to do instead",
+  "published_at": "2024-02-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-02-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/online-safety-tips-cybersecurity-mistakes",
+  "description": "Google's experts walk through the all-too-common cybersecurity mistakes people make online, and what to do instead. Read on to learn more about which habits you should drop for good, and how to create a safer, more secure online life.",
+  "author": {
+    "@type": "Person",
+    "name": "Ladan Mohamed"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b323aa4ad29dc2cadd888fa3bb9e567750858cf0e9b1f0a23a95a30077ffe37f",
+  "word_count": 1250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/online-safety-tips-cybersecurity-mistakes",
+  "last_checked_at": "2026-11-16T11:10:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:30+00:00",
+  "content_updated_at": "2026-11-16T11:10:30+00:00",
+  "path": "articles/google/2024/1c94268107b01091945c",
+  "classification_input_hash": "a735113bfcc37b44e49d7a6edfafea3abd1f180bf1d808f89f7410761b4623a6"
+}

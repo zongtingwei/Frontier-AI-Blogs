@@ -1,0 +1,47 @@
+{
+  "id": "04874eca2463bd40cea7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/07/google-drive-shared-folders-are-now.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+  ],
+  "title": "Google Drive shared folders are now easier for recipients to use",
+  "published_at": "2016-07-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5115903292107379555",
+  "aliases": [],
+  "feed_published_at": "2016-07-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/07/google-drive-shared-folders-are-now.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-07-25",
+  "content_hash": "ea5c14ec2eba51ed2e0cf4f4176d6057cba013c6d68bad7ad2d31ea0855c2916",
+  "word_count": 227,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/07/google-drive-shared-folders-are-now.html",
+  "last_checked_at": "2026-11-16T11:13:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "use Drive shared folders to collaborate on projects, keep historical records, or complete tasks with their team"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:02+00:00",
+  "content_updated_at": "2026-11-16T11:13:02+00:00",
+  "path": "articles/google/2016/04874eca2463bd40cea7",
+  "classification_input_hash": "fd0f16bcf75154397df68ef3fdf0330f5739db464b82ffcf10884f3c6c5af19d"
+}

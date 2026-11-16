@@ -1,0 +1,44 @@
+{
+  "id": "3d436d2db49625f8836e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-gen-ai-vertex-ai-updates",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:29+00:00",
+  "title": "New video, image, speech and music generative AI tools are coming to Vertex AI.",
+  "published_at": "2025-04-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-gen-ai-vertex-ai-updates",
+  "description": "Today at Google Cloud Next, we announced four big updates for generative media within Vertex AI, Google Cloud’s fully-managed, unified AI development platform:Lyria, Goo…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "770b0701748df578188a6bb1c538fab4acd7625c0c44e7f36e8153bd07a45c56",
+  "word_count": 342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-gen-ai-vertex-ai-updates",
+  "last_checked_at": "2026-11-16T11:18:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "These updates make Vertex AI the only platform with generative media models across video, image, speech and music."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:39+00:00",
+  "content_updated_at": "2026-11-16T11:18:39+00:00",
+  "path": "articles/google/2025/3d436d2db49625f8836e",
+  "classification_input_hash": "ffc48b9852fa819bf3b71ce13cf534e1df5d561cef33a54b98aa44bee903b5c3"
+}

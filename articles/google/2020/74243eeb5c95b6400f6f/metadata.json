@@ -1,0 +1,47 @@
+{
+  "id": "74243eeb5c95b6400f6f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/05/use-new-google-chat-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Use the new Google Chat app for fast and reliable communication",
+  "published_at": "2020-05-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-572640807616427",
+  "aliases": [],
+  "feed_published_at": "2020-05-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/05/use-new-google-chat-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-05-27",
+  "content_hash": "01f92b04472fdb4aafc8e603a4aed404b7e788bf7658fb735da90ad94844dd7e",
+  "word_count": 396,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/05/use-new-google-chat-app.html",
+  "last_checked_at": "2026-11-16T11:11:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Chat PWA offers a simple and powerful way to communicate through Chat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:54+00:00",
+  "content_updated_at": "2026-11-16T11:11:54+00:00",
+  "path": "articles/google/2020/74243eeb5c95b6400f6f",
+  "classification_input_hash": "ed67bda0a05c6308bedc4a973b855abe8895b2a9b302feaf67a6a18ace51246e"
+}

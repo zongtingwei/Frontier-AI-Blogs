@@ -1,0 +1,47 @@
+{
+  "id": "f4be7661f57b5a0590ae",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:45+00:00",
+  "title": "Inside Kaggle's AI Agents intensive course with Google",
+  "published_at": "2025-12-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap",
+  "description": "Kaggle’s AI Agents Intensive with Google brought learners together in a no-cost course to build and deploy the next frontier of AI.",
+  "author": {
+    "@type": "Person",
+    "name": "Brenda Flynn"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "08fa71e5654e3d88bc73555653348258940720d35b5c60fd55e5c8c3da70964f",
+  "word_count": 509,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/ai-agents-intensive-recap",
+  "last_checked_at": "2026-11-16T11:06:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Sessions emphasized real-world applications, architectural decisions and emerging best practices — equipping participants with skills they could immediately put to use."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:52+00:00",
+  "content_updated_at": "2026-11-16T11:06:52+00:00",
+  "path": "articles/google/2025/f4be7661f57b5a0590ae",
+  "classification_input_hash": "277bccb3a25829a0224107297ebaa143fdc9047b3e9a03802fbf6b3f61af0fd0"
+}

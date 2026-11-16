@@ -1,0 +1,47 @@
+{
+  "id": "fa3eaa7555e6c05cef75",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/05/new-gmail-features-quick-access-to.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New Gmail features: Quick access to contact details, improved autocomplete and Google+ circle integrations",
+  "published_at": "2012-05-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7914690525805400035",
+  "aliases": [],
+  "feed_published_at": "2012-05-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/05/new-gmail-features-quick-access-to.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2012-05-21",
+  "content_hash": "85b707cfc003cb4d08d55a3e15263aa5314eede7c201472ffe21344cf5fbacae",
+  "word_count": 163,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/05/new-gmail-features-quick-access-to.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Improved autocomplete predictions based on the content in your email."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/fa3eaa7555e6c05cef75",
+  "classification_input_hash": "b7f34cec392729d4f94486e50c40553885cb3eeaae2e6612c633997b5ff840b9"
+}

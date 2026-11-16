@@ -1,0 +1,47 @@
+{
+  "id": "269e546f5508c9414dc3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/video-overviews-nano-banana",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:45+00:00",
+  "title": "Video Overviews on NotebookLM get a major upgrade with Nano Banana",
+  "published_at": "2025-10-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/video-overviews-nano-banana",
+  "description": "NotebookLM's Video Overviews get an upgrade with visuals powered by Nano Banana and a new \"Brief\" format for quick summaries.",
+  "author": {
+    "@type": "Person",
+    "name": "Eugene Lo"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ba7e3a372babf0b71980514fbf93ad5a532825b0d86ce0268e0236e3e62caa6a",
+  "word_count": 407,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/video-overviews-nano-banana",
+  "last_checked_at": "2026-11-16T11:18:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "NotebookLM helps you understand any sources you upload and today, that process becomes better — and more fun, too."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:55+00:00",
+  "content_updated_at": "2026-11-16T11:18:55+00:00",
+  "path": "articles/google/2025/269e546f5508c9414dc3",
+  "classification_input_hash": "a06ea1c5884261f3aae5d28adeb7f88dafbe04a30d234ca53af3e979de27f66e"
+}

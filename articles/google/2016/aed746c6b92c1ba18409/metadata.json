@@ -1,0 +1,43 @@
+{
+  "id": "aed746c6b92c1ba18409",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/introducing-data-center-mural-project",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-08-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:32+00:00",
+  "title": "Introducing The Data Center Mural Project",
+  "published_at": "2016-05-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-08-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/introducing-data-center-mural-project",
+  "description": "Data centers typically aren’t much to look at. The Data Center Mural Project brings a bit of the magic from the inside of our data centers to the outside.",
+  "author": {
+    "@type": "Person",
+    "name": "Joe Kava"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "029cf3f633bcc02669508300be9f218c13d896fb9431aaff0c8219d0c0380ac9",
+  "word_count": 272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/introducing-data-center-mural-project",
+  "last_checked_at": "2026-11-16T11:21:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:44+00:00",
+  "content_updated_at": "2026-11-16T11:21:44+00:00",
+  "path": "articles/google/2016/aed746c6b92c1ba18409",
+  "classification_input_hash": "a0c2435e5dda6a194ead3afe62aed1f5e0471efc4a842e404888f867dd9a3908"
+}

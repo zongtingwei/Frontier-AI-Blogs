@@ -1,0 +1,47 @@
+{
+  "id": "295c916ba828f22ea4c1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/mini-apps-opal-gemini-app-experiment",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:12+00:00",
+  "title": "Build interactive mini apps with Opal in the Gemini app.",
+  "published_at": "2025-12-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/mini-apps-opal-gemini-app-experiment",
+  "description": "Opal — our tool for building AI-powered mini apps — is now directly available in the Gemini web app as a way to create experimental Gems. You can find it in your Gems ma…",
+  "author": {
+    "@type": "Person",
+    "name": "Megan Li"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a268e2d8aa7f6b7119fc749788cb177a308ba3285fc1eee3a5150e38ec84451",
+  "word_count": 175,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/mini-apps-opal-gemini-app-experiment",
+  "last_checked_at": "2026-11-16T11:19:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "start creating reusable mini apps to unlock even more customized Gemini experiences"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:24+00:00",
+  "content_updated_at": "2026-11-16T11:19:24+00:00",
+  "path": "articles/google/2025/295c916ba828f22ea4c1",
+  "classification_input_hash": "d574b34503b1e836192e87794d503ce913044573dff3116d722c2f9763f3d98d"
+}

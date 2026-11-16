@@ -1,0 +1,51 @@
+{
+  "id": "1c0d9f0411f7d0a774ea",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/business-leaders-building-with-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:09+00:00",
+  "title": "9 business leaders on what's possible with Google AI",
+  "published_at": "2025-04-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/business-leaders-building-with-ai",
+  "description": "At Google Cloud Next 25, L’Oréal, Reddit, Deutsche Bank and more share how generative AI is creating exciting opportunities across industries.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt Renner"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7a450ed2019c8e3f7e49bb6947504a7b52de06fa5d5399bb477204b4c6d0076a",
+  "word_count": 1868,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/business-leaders-building-with-ai",
+  "last_checked_at": "2026-11-16T11:19:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Reddit Answers is a new conversation platform that’s using generative AI built with Gemini and Vertex AI that’s grounded in the vast repository of information on Reddit.",
+    "productivity": "DB Lumina, an AI-powered research tool that accelerates the time it takes financial analysts to create research reports and notes.",
+    "life-sciences": "Pathway Assistant can rapidly synthesize information from CSWs — including text, images and the latest medical literature — to help healthcare providers quickly make informed, accurate and effective decisions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:19+00:00",
+  "content_updated_at": "2026-11-16T11:19:19+00:00",
+  "path": "articles/google/2025/1c0d9f0411f7d0a774ea",
+  "classification_input_hash": "77640bba20dae525201254c6b0830547e3d1162f91f8568b07c48bc15054a0d3"
+}

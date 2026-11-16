@@ -1,0 +1,47 @@
+{
+  "id": "46fd2a487618da875d64",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/06/new-gmail-timeline.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Timeline for moving to the new Gmail",
+  "published_at": "2018-06-04",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3822127845504341942",
+  "aliases": [],
+  "feed_published_at": "2018-06-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/06/new-gmail-timeline.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-06-04",
+  "content_hash": "5dd50690096f37979ee69515aa98fbb2074d2e6ad5621d453cf8b0124033e1ba",
+  "word_count": 445,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/06/new-gmail-timeline.html",
+  "last_checked_at": "2026-11-16T11:12:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "providing additional details on the rollout schedule below"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:42+00:00",
+  "content_updated_at": "2026-11-16T11:12:42+00:00",
+  "path": "articles/google/2018/46fd2a487618da875d64",
+  "classification_input_hash": "78c90202e91716f5d757c53f9e38319799addbd9c4c86c63ada1276d800fdf08"
+}

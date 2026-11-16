@@ -1,0 +1,47 @@
+{
+  "id": "6b2926555e433827aa70",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2016/08/collaborate-and-communicate-more.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Collaborate and communicate more effectively with the new Google+",
+  "published_at": "2016-08-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5160061793752820686",
+  "aliases": [],
+  "feed_published_at": "2016-08-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2016/08/collaborate-and-communicate-more.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2016-08-30",
+  "content_hash": "4856c519b359335d669e8e81ba4b770b02cc7c823c6e3d42f44c25057843ac5e",
+  "word_count": 284,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2016/08/collaborate-and-communicate-more.html",
+  "last_checked_at": "2026-11-16T11:13:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "businesses are using Google+ to collaborate and communicate more effectively"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:00+00:00",
+  "content_updated_at": "2026-11-16T11:13:00+00:00",
+  "path": "articles/google/2016/6b2926555e433827aa70",
+  "classification_input_hash": "fb567302bcdb1d7bd70f073f8c48221944a15ba8f7bef1966cf6b3fdc4478be2"
+}

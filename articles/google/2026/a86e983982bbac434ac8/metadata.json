@@ -1,0 +1,47 @@
+{
+  "id": "a86e983982bbac434ac8",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/security/google-workspaces-continuous-approach-to-mitigating-indirect-prompt-injections",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:37+00:00",
+  "title": "Google Workspace’s continuous approach to mitigating indirect prompt injections",
+  "published_at": "2026-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-28",
+  "canonical_url": "https://blog.google/security/google-workspaces-continuous-approach-to-mitigating-indirect-prompt-injections",
+  "description": "Indirect prompt injection (IPI) is an evolving threat vector targeting users of complex AI applications with multiple data sources, such as Workspace with Gemini. This technique enables the attacker to influence the behavior of an LLM by injecting malicious instructions into the data or tools used by the LLM as it completes the user’s query. This may even be possible without any input directly from the user.IPI is not the kind of technical problem you “solve” and move on. Sophisticated LLMs with increasing use of agentic automation combined with a wide range of content create an ultra-dynamic and evolving playground for adversarial attacks. That’s why Google takes a sophisticated and comprehensive approach to these attacks. We’re continuously improving LLM resistance to IPI attacks and launching AI application capabilities with ever-improving defenses. Staying ahead of the latest indirect prompt injection attacks is critical to our mission of securing Workspace with Gemini. In our previous blog “Mitigating prompt injection attacks with a layered defense strategy”, we reviewed the layered architecture of our IPI defenses. In this blog, we’ll share more detail on the continuous approach we take to improve these defenses and to solve for new attacks.New attack discoveryBy proactively discovering and cataloging new attack vectors through internal and external programs, we can identify vulnerabilities and deploy robust defenses ahead of adversarial activity. Human Red-TeamingHuman Red-Teaming uses adversarial simulations to uncover security and safety vulnerabilities. Specialized teams execute attacks based on realistic user profiles to exploit weaknesses, coordinating with product teams to resolve identified issues.Automated Red-TeamingAutomated Red-Teaming is done via dynamic, machine-learning-driven frameworks to stress-test environments. By algorithmically generating and iterating on attack payloads, we can mimic the behavior of sophisticated threats at scale. This allows us to map complex attack paths and validate the effectiveness of our security controls across a much wider range of edge cases than manual testing could achieve on its own.Google AI Vulnerability Rewards Program (VRP)The Google AI Vulnerability Rewards Program (VRP) is a critical tool for enabling collaboration between Google and external security researchers who discover new attacks leveraging IPI. Through this VRP, we recognize and reward contributors for their research.  We also host regular, live hacking events where we provide invited researchers access to pre-release features, proactively uncovering novel vulnerabilities. These partnerships enable Google to quickly validate, reproduce, and resolve externally-discovered issues.Publicly disclosed AI attacks Google utilizes open-source intelligence feeds to stay on top of the latest publicly disclosed IPI attacks, across social media, press releases, blogs, and more. From there, new AI vulnerabilities are sourced, reproduced, and catalogued internally to ensure our products are not impacted. Vulnerability catalog All newly discovered vulnerabilities go through a comprehensive analysis process performed by the Google Trust, Security, &amp; Safety teams. Each new vulnerability is reproduced, checked for duplications, mapped into attack technique / impact category, and assigned to relevant owners. The combination of new attack discovery sources and vulnerability catalog process helps Google stay on top of the latest attacks in an actionable manner. ",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Gavish"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "93213352cbb3e6006b261419ace49853bdc34b7bb2102af07b58090927c06296",
+  "word_count": 1634,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/security/google-workspaces-continuous-approach-to-mitigating-indirect-prompt-injections",
+  "last_checked_at": "2026-11-16T11:34:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This process leverages the newly generated synthetic attack data described on this blog, to create a robust, end-to-end evaluation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:48+00:00",
+  "content_updated_at": "2026-11-16T11:34:48+00:00",
+  "path": "articles/google/2026/a86e983982bbac434ac8",
+  "classification_input_hash": "6f161c5f312fdde845c40b7255014165e15619dff5355bfc66d074dcfb5532f5"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0fa64655c5612db8e652",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/11/now-your-activity-dashboard-is-one_13.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Now your Activity Dashboard is one click away in Google Docs, Sheets, Slides, and Drawings",
+  "published_at": "2018-11-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3758277845509284718",
+  "aliases": [],
+  "feed_published_at": "2018-11-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/11/now-your-activity-dashboard-is-one_13.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-11-13",
+  "content_hash": "4afe84814f6268b9db60e1251a870a3d89d2af0f2dfb64149031fda3d84f357d",
+  "word_count": 192,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/11/now-your-activity-dashboard-is-one_13.html",
+  "last_checked_at": "2026-11-16T11:12:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Clicking on the icon opens the dashboard, where you can analyze time statistics and adjust privacy and document settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:28+00:00",
+  "content_updated_at": "2026-11-16T11:12:28+00:00",
+  "path": "articles/google/2018/0fa64655c5612db8e652",
+  "classification_input_hash": "dd9134d547c4b6030af50519c1868cfaece89ed1235a3cca728bec94d53c6e89"
+}

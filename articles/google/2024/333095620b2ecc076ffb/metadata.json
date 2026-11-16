@@ -1,0 +1,47 @@
+{
+  "id": "333095620b2ecc076ffb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/07/rollout-update-admin-setting-for-default-framing-option-google-meet-hardware-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Rollout Update: setting the default camera framing option for Google Meet hardware devices",
+  "published_at": "2024-07-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5529714409369829520",
+  "aliases": [],
+  "feed_published_at": "2024-07-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/07/rollout-update-admin-setting-for-default-framing-option-google-meet-hardware-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-07-10",
+  "content_hash": "2a5685cd14d5b4ccac457e37724c0fdba6f7950f32e7c786087b6ac3108d9984",
+  "word_count": 213,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/07/rollout-update-admin-setting-for-default-framing-option-google-meet-hardware-devices.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the ability for admins to configure the default camera framing option for their hardware devices"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/333095620b2ecc076ffb",
+  "classification_input_hash": "bf5b9be53717e091a7a891110a6de9c890eead7b7ec4063501ecbe31170da8e1"
+}

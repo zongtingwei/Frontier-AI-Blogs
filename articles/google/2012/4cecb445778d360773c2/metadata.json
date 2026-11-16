@@ -1,0 +1,47 @@
+{
+  "id": "4cecb445778d360773c2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2012/04/new-google-apps-control-panel-dashboard.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3751"
+  ],
+  "title": "New Google Apps Control Panel Dashboard UI",
+  "published_at": "2012-04-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3359261217529969871",
+  "aliases": [],
+  "feed_published_at": "2012-04-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2012/04/new-google-apps-control-panel-dashboard.html",
+  "language": "en",
+  "page_published_at": "2012-04-30",
+  "content_hash": "50182f84fbc1c213469f0bfa4f8d43ea97d722b2fdd4923ea96d9db2c1b1e223",
+  "word_count": 93,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2012/04/new-google-apps-control-panel-dashboard.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new design simplifies the Dashboard layout and brings commonly used actions and setup tasks to the main page."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2012/4cecb445778d360773c2",
+  "classification_input_hash": "598de6355c580173fa2403c5f459153aa30982137c695ea1788f0091172db7a9"
+}

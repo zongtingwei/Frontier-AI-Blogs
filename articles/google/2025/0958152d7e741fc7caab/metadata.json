@@ -1,0 +1,64 @@
+{
+  "id": "0958152d7e741fc7caab",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:10+00:00",
+  "title": "Gemini 2.5: Our most intelligent models are getting even better",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025",
+  "description": "At I/O 2025, we shared updates to our Gemini 2.5 model series and Deep Think, an experimental enhanced reasoning mode for 2.5 Pro.",
+  "author": {
+    "@type": "Person",
+    "name": "Tulsee Doshi"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf",
+    "https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf",
+    "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro-preview.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/model-cards/documents/gemini-2.5-pro-preview.pdf",
+      "label": "Gemini 2.5 Pro model card"
+    },
+    {
+      "url": "https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf",
+      "label": "Gemini 2.5 Flash model card"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/Security%20and%20Privacy/Gemini_Security_Paper.pdf",
+      "label": "new security approach"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e00ebd35d60ff5a245d789f6c3c59e510bcb6017bff7497c9ee432a169956b0a",
+  "word_count": 1861,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025",
+  "last_checked_at": "2026-11-16T11:19:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an experimental, enhanced reasoning mode for highly-complex math and coding"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:22+00:00",
+  "content_updated_at": "2026-11-16T11:19:22+00:00",
+  "path": "articles/google/2025/0958152d7e741fc7caab",
+  "classification_input_hash": "3d1d3180f171168b19372d9b177fb0b6439f510ad6999542a6e5ec0b396626cb"
+}

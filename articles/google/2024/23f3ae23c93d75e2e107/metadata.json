@@ -1,0 +1,47 @@
+{
+  "id": "23f3ae23c93d75e2e107",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/3-things-parents-and-students-told-us-about-how-generative-ai-can-support-learning",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:53+00:00",
+  "title": "3 things parents and students told us about how generative AI can support learning",
+  "published_at": "2024-07-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/3-things-parents-and-students-told-us-about-how-generative-ai-can-support-learning",
+  "description": "Google research teams spoke with high school students, parents and teachers to understand how AI can help support learning.",
+  "author": {
+    "@type": "Person",
+    "name": "Marta McAlister"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a2b7435f6d7b93f1049cb44dcad5d2d85cf86dcfed2e475fa76538426777e130",
+  "word_count": 490,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/3-things-parents-and-students-told-us-about-how-generative-ai-can-support-learning",
+  "last_checked_at": "2026-11-16T11:09:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Generative AI can supplement classroom instruction to help students go deeper and gain additional context around subjects that are new to them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:00+00:00",
+  "content_updated_at": "2026-11-16T11:09:00+00:00",
+  "path": "articles/google/2024/23f3ae23c93d75e2e107",
+  "classification_input_hash": "94e534a8915a9c7c81993ef295c8b05d061d9b1dbf54fc65fc66d0a333d308f6"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "aa34f0f8191dbc0ced8e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-17-daily-programs-announced-day-passes-now-available",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-02-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:18+00:00",
+  "title": "Google Cloud Next ‘17 daily programs announced - day passes now available",
+  "published_at": "2017-02-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-02-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-17-daily-programs-announced-day-passes-now-available",
+  "description": "Today, we’re excited to share more information on the major themes for each day of Google Cloud Next '17 as well as more speakers and new ticketing options.",
+  "author": {
+    "@type": "Person",
+    "name": "Sam Ramji"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "828c73caf80db29f9a790347bd2d800beac540e5da858a0e9af4e456df9b591e",
+  "word_count": 601,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-17-daily-programs-announced-day-passes-now-available",
+  "last_checked_at": "2026-11-16T11:21:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:29+00:00",
+  "content_updated_at": "2026-11-16T11:21:29+00:00",
+  "path": "articles/google/2017/aa34f0f8191dbc0ced8e",
+  "classification_input_hash": "4d2e51dca8e11b03c20130345d903329984a5a9a4d25b98ca8f88df79a7b7a7b"
+}

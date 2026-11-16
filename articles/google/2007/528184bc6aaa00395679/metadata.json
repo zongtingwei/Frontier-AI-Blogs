@@ -1,0 +1,47 @@
+{
+  "id": "528184bc6aaa00395679",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2007/11/gmail-in-browser-chat-supports-group.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4351"
+  ],
+  "title": "Gmail in-browser chat supports group chats, emoticons and in-line media previews",
+  "published_at": "2007-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4675683088363809739",
+  "aliases": [],
+  "feed_published_at": "2007-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2007/11/gmail-in-browser-chat-supports-group.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2007-11-19",
+  "content_hash": "5419244b56cf0d24e0610c5e74ba47b5a113e62b32d9a8d82bba4a39c90105c6",
+  "word_count": 86,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2007/11/gmail-in-browser-chat-supports-group.html",
+  "last_checked_at": "2026-11-16T11:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "they can now have multi-user chats, add emoticons to their messages, and view media"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:37+00:00",
+  "content_updated_at": "2026-11-16T11:13:37+00:00",
+  "path": "articles/google/2007/528184bc6aaa00395679",
+  "classification_input_hash": "bdb186abd9899f0d26a920877e1a74e476137d2c5547290f4f2257941cf557ac"
+}

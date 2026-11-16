@@ -1,0 +1,56 @@
+{
+  "id": "7008d93cbb1262ebf5a6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-june-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-06-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:42+00:00",
+  "title": "Gemini Code Assist adds Gemini 2.5, personalization and context management",
+  "published_at": "2025-06-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-06-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-june-2025",
+  "description": "Providing developers with Gemini 2.5 models, personalization capabilities and enhancements to chat.",
+  "author": {
+    "@type": "Person",
+    "name": "Damith Karunaratne"
+  },
+  "resources": [
+    "https://github.com/apps/gemini-code-assist"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/apps/gemini-code-assist",
+      "label": "Gemini Code Assist for GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "31f3fb9531488eb3755cd21704cb90c1d86be790d6e274ba8d5957d02909aee1",
+  "word_count": 902,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-june-2025",
+  "last_checked_at": "2026-11-16T11:09:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "You now have the option to include entire folders, including your whole workspace, in your prompt, backed by a 1M token context window.",
+    "productivity": "You can now create your own shortcuts for repetitive tasks. For example, set up a custom command to scaffold a new component or generate a test case that follows your specific patterns."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:49+00:00",
+  "content_updated_at": "2026-11-16T11:09:49+00:00",
+  "path": "articles/google/2025/7008d93cbb1262ebf5a6",
+  "classification_input_hash": "692141b4062bdbe460611c93d0abf8cf2eefdc83ac05753bfcfa33d2416a2ff2"
+}

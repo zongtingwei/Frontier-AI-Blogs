@@ -1,0 +1,53 @@
+{
+  "id": "8c20caf6eb257dd3b7bf",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Frontier Safety Framework, Version 1.0",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/introducing-the-frontier-safety-framework/fsf-technical-report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/8c20caf6eb257dd3b7bf",
+  "content_hash": "e214bf8e470aee6ab91b23dc43584291efe3db7ff979ecc1e2a8225376a8c9dd",
+  "file_hash": "3c073cd5c7a0dd03a07d0cc826fd9d5c76801f57441ac37ef6b2163e9261543d",
+  "file_path": "files/3c073cd5c7a0dd03a07d0cc826fd9d5c76801f57441ac37ef6b2163e9261543d.pdf",
+  "pages": 7,
+  "extraction_quality": {
+    "pages": 7,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3c073cd5c7a0dd03a07d0cc826fd9d5c76801f57441ac37ef6b2163e9261543d",
+      "content_hash": "e214bf8e470aee6ab91b23dc43584291efe3db7ff979ecc1e2a8225376a8c9dd",
+      "path": "files/3c073cd5c7a0dd03a07d0cc826fd9d5c76801f57441ac37ef6b2163e9261543d.pdf",
+      "archived_at": "2026-11-16T15:21:01+00:00"
+    }
+  ],
+  "word_count": 2886,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:01+00:00",
+  "last_checked_at": "2026-11-16T15:21:01+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://alignment.anthropic.com/2025/cheap-monitors",
+    "https://deepmind.google/blog/introducing-the-frontier-safety-framework",
+    "https://www.anthropic.com/news/responsible-scaling-policy-v3"
+  ],
+  "content_updated_at": "2026-11-16T15:21:01+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:01+00:00"
+}

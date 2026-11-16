@@ -1,0 +1,50 @@
+{
+  "id": "83f535c0ed509ef19ff6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/we-analyzed-80-million-ransomware-samples-heres-what-we-learned",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:19+00:00",
+  "title": "We analyzed 80 million ransomware samples – here’s what we learned",
+  "published_at": "2021-10-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/we-analyzed-80-million-ransomware-samples-heres-what-we-learned",
+  "description": "Leaders at organizations across the globe are witnessing the alarming rise of ransomware threats, leaving them with the sobering thought that an attack on their business may be not a matter of if, but when.The stakes are becoming higher. Hackers aren’t just demanding money, they’re threatening to reveal sensitive or valuable information if companies don’t pay up or if they contact law enforcement authorities. For example, if you run a healthcare organization, the impact can be even more dire - as evidenced by this new report on ransomware attacks that finds attacks against hospitals have resulted in delays in tests and procedures, patients being kept longer, and even death.One of the main challenges to stopping ransomware attacks is the lack of comprehensive visibility into how these attacks spread and evolve. Leaders are often left with bits and pieces of information that don’t add up.VirusTotal’s first Ransomware Activity Report provides a holistic view of ransomware attacks by combining more than 80 million potential ransomware-related samples submitted over the last year and a half. This report is designed to help researchers, security practitioners and the general public understand the nature of ransomware attacks while enabling cyber professionals to better analyze suspicious files, URLs, domains and IP addresses. Sharing insights behind how attacks develop is essential to anticipating their evolution and detecting cybersecurity threats across the globe.Of the 140 countries that submitted ransomware samples, Israel was far and away an outlier, with the highest number of submissions and nearly a 600 percent increase in the number of submissions compared to its baseline. Israel was followed by South Korea, Vietnam, China, Singapore, India, Kazakhstan, Philippines, Iran and the UK as the most affected territories based on the number of submissions to VirusTotal.",
+  "author": {
+    "@type": "Person",
+    "name": "Vicente Diaz"
+  },
+  "resources": [
+    "https://storage.googleapis.com/vtpublic/vt-ransomware-report-2021.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/vtpublic/vt-ransomware-report-2021.pdf",
+      "label": "Ransomware Activity Report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "836e415ce8985c721491a948c6dbb4017e90cd9e8978dfbb0468b4c9e24c3168",
+  "word_count": 872,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/we-analyzed-80-million-ransomware-samples-heres-what-we-learned",
+  "last_checked_at": "2026-11-16T11:11:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:26+00:00",
+  "content_updated_at": "2026-11-16T11:11:26+00:00",
+  "path": "articles/google/2021/83f535c0ed509ef19ff6",
+  "classification_input_hash": "6c47eeea988bc55147b02c101c0c39be28c5a28869c13c2dd803d1630bc47204"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "15c5e6bbe0e99a074014",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/10/dial-into-hangouts-meet-video-call-business-and-basic.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Dial into a Hangouts Meet video call with an international phone number for G Suite Business and Basic",
+  "published_at": "2019-10-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-919526358310206094",
+  "aliases": [],
+  "feed_published_at": "2019-10-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:06+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/10/dial-into-hangouts-meet-video-call-business-and-basic.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-10-22",
+  "content_hash": "d9536291b5dabaf89881c69d45042d7d69b8939db741698897e8f1cf645ad313",
+  "word_count": 148,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/10/dial-into-hangouts-meet-video-call-business-and-basic.html",
+  "last_checked_at": "2026-11-16T11:12:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "We’re now extending this functionality to new meetings organized by G Suite Business, G Suite Enterprise for Education and G Suite Basic domains."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:06+00:00",
+  "content_updated_at": "2026-11-16T11:12:06+00:00",
+  "path": "articles/google/2019/15c5e6bbe0e99a074014",
+  "classification_input_hash": "1edb24e41bd23dd9f33678e0a05d8e4a5235813629e028eee57b236d41b5a5b2"
+}

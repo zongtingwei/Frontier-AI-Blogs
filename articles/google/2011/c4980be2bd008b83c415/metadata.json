@@ -1,0 +1,47 @@
+{
+  "id": "c4980be2bd008b83c415",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/02/visible-bcc-in-gmail-and-tasks-for-more.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Visible Bcc in Gmail and Tasks for more languages",
+  "published_at": "2011-02-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5579750650443401108",
+  "aliases": [],
+  "feed_published_at": "2011-02-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/02/visible-bcc-in-gmail-and-tasks-for-more.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2011-02-14",
+  "content_hash": "a545aec1da1a75da1eb63da5e27b106a46e2645e686018256baa6aeedf6ae7ac",
+  "word_count": 125,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/02/visible-bcc-in-gmail-and-tasks-for-more.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gmail will now provide email recipients an indicator when they are added via Bcc on an email."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2011/c4980be2bd008b83c415",
+  "classification_input_hash": "60a9aba6f6ab2ff14a129b1bab726672c723da880025b93b9adda808e2ae2d96"
+}

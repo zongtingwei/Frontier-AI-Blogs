@@ -1,0 +1,43 @@
+{
+  "id": "2628776e6158c94bbd56",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/improving-our-privacy-controls-new-google-dashboard",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-09-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:52+00:00",
+  "title": "Improving our privacy controls with a new Google Dashboard",
+  "published_at": "2017-09-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-09-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/improving-our-privacy-controls-new-google-dashboard",
+  "description": "We're refreshing the Google Dashboard, one of the first places people visit to see the products they use and the data associated with them. We also have some updates on the trends we’re seeing across our existing privacy tools and controls.",
+  "author": {
+    "@type": "Person",
+    "name": "Greg Fair"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d79b46decbf60dfe5a472029327e412090e441778066e276e34507e2e246dfea",
+  "word_count": 737,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/improving-our-privacy-controls-new-google-dashboard",
+  "last_checked_at": "2026-11-16T11:12:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:59+00:00",
+  "content_updated_at": "2026-11-16T11:12:59+00:00",
+  "path": "articles/google/2017/2628776e6158c94bbd56",
+  "classification_input_hash": "7e725a1a09496b8b62411fcb14cee941d6ba6f86edd6d0391cef4773bc8c714d"
+}

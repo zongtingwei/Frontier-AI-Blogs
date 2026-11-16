@@ -1,0 +1,47 @@
+{
+  "id": "afdd8d23670d3c6b8a92",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/10/enhancements-to-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Enhancements to Google Sites",
+  "published_at": "2009-10-10",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1960912607798232430",
+  "aliases": [],
+  "feed_published_at": "2009-10-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/10/enhancements-to-google-sites.html",
+  "language": "en",
+  "page_published_at": "2009-10-10",
+  "content_hash": "899b3e0ae3b1889b3f451dd45d60c0a6f7f55ba3e938a7717ab4bbf193e9895f",
+  "word_count": 178,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/10/enhancements-to-google-sites.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Page Templates: Lets you define default content as well as settings, like layout, that other collaborators can use when they create a new page."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/afdd8d23670d3c6b8a92",
+  "classification_input_hash": "e2d468a539f7e8b8931d9aee673132097b966230157e6b4d75b89247debbc27b"
+}

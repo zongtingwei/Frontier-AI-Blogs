@@ -1,0 +1,49 @@
+{
+  "id": "b0f9d8b43f48debbd613",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/aloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-11",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:10+00:00",
+  "title": "Overcoming the language barrier in videos with Aloud",
+  "published_at": "2022-03-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/aloud",
+  "description": "Announcing Aloud, an easy and cost effective video dubbing solution that brings us one step closer towards overcoming the language barrier.",
+  "author": {
+    "@type": "Person",
+    "name": "Buddhika Kottahachchi"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "06ae2d1bb8cbf25c471ff1e7817849cba1ece7e34da4ab7786c417b263c19078",
+  "word_count": 771,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/aloud",
+  "last_checked_at": "2026-11-16T11:11:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We use advances in audio separation, machine translation and speech synthesis to reduce time-consuming and costly steps like translation, video editing and audio production.",
+    "productivity": "To dub with Aloud, all you need to do is provide the video and subtitles in the original language. If subtitles are not available, you can also quickly review the text transcript that we generate."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:17+00:00",
+  "content_updated_at": "2026-11-16T11:11:17+00:00",
+  "path": "articles/google/2022/b0f9d8b43f48debbd613",
+  "classification_input_hash": "209108f3a35f428fdcf099c323cb310ffeb1fe9cb6649c6d17e87e41e150897d"
+}

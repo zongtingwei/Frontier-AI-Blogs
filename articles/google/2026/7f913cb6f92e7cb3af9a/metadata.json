@@ -1,0 +1,51 @@
+{
+  "id": "7f913cb6f92e7cb3af9a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "TranslateGemma Technical Report",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2601.09012",
+  "canonical_url": "https://arxiv.org/pdf/2601.09012",
+  "final_url": "https://arxiv.org/pdf/2601.09012",
+  "aliases": [
+    "https://arxiv.org/pdf/2601.09012"
+  ],
+  "published_at": "2026-01-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/7f913cb6f92e7cb3af9a",
+  "content_hash": "a2fba11ee7b03053e4b895d614dbcad596aa44e9019a097fbd4f11f16dbe4b9b",
+  "file_hash": "ef250166bd0b2249b43b4438aea93fa135e2d19a30c22d37e5a382d5d12e969b",
+  "file_path": "files/ef250166bd0b2249b43b4438aea93fa135e2d19a30c22d37e5a382d5d12e969b.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ef250166bd0b2249b43b4438aea93fa135e2d19a30c22d37e5a382d5d12e969b",
+      "content_hash": "a2fba11ee7b03053e4b895d614dbcad596aa44e9019a097fbd4f11f16dbe4b9b",
+      "path": "files/ef250166bd0b2249b43b4438aea93fa135e2d19a30c22d37e5a382d5d12e969b.pdf",
+      "archived_at": "2026-11-16T15:33:45+00:00"
+    }
+  ],
+  "word_count": 5579,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:33:45+00:00",
+  "last_checked_at": "2026-11-16T15:33:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/translategemma"
+  ],
+  "content_updated_at": "2026-11-16T15:33:45+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:33:45+00:00"
+}

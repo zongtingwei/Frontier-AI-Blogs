@@ -1,0 +1,47 @@
+{
+  "id": "592ab892da26f33cf265",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/07/new-version-of-google-apps-migration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "New version of Google Apps Migration for Lotus Notes tool available for download",
+  "published_at": "2010-07-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4230382273425124023",
+  "aliases": [],
+  "feed_published_at": "2010-07-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/07/new-version-of-google-apps-migration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-07-14",
+  "content_hash": "1d49d040a70085ed4d4b44fd82d982c962c7beb5dd2ad9387ec5c1d12ba440f6",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/07/new-version-of-google-apps-migration.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "gather user statistics prior to migration for selected users"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/592ab892da26f33cf265",
+  "classification_input_hash": "0e1095fb863f98eb7c27a58cbf51155f6d9f108ec6e08f86d24bbe37e4cc5075"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "d650de04ac5e1f237564",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/high-fidelity-speech-synthesis-with-wavenet",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:54+00:00",
+  "title": "High-fidelity speech synthesis with WaveNet",
+  "published_at": "2017-11-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/high-fidelity-speech-synthesis-with-wavenet",
+  "description": "In October we announced that our state-of-the-art speech synthesis model WaveNet was being used to generate realistic-sounding voices for the Google Assistant globally in Japanese and the US English.…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Aäron van den Oord"
+    },
+    {
+      "@type": "Person",
+      "name": "Yazhe Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Igor Babuschkin"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1508.06576",
+    "https://arxiv.org/abs/1711.10433",
+    "https://arxiv.org/pdf/1609.03499.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1711.10433",
+      "label": "latest paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1508.06576",
+      "label": "perceptual loss"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.10433",
+      "label": "new paper"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1609.03499.pdf",
+      "label": "WaveNet paper."
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "69f3f49ffe3675719a70e80df252e028656f595b67c0f7499cca658b717e5dcd",
+  "word_count": 790,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/high-fidelity-speech-synthesis-with-wavenet",
+  "last_checked_at": "2026-11-16T11:04:02+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our solution is called probability density distillation, where we used a fully-trained WaveNet model to teach a second, “student” network that is both smaller and more parallel and therefore better suited to modern computational hardware."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:02+00:00",
+  "content_updated_at": "2026-11-16T11:04:02+00:00",
+  "path": "articles/google/2017/d650de04ac5e1f237564",
+  "classification_input_hash": "51fd7aa0356503abf24306aaceaa7030bc03657d93ab99b7523aecc47ee5b57b"
+}

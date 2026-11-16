@@ -1,0 +1,43 @@
+{
+  "id": "49f6e9c1f3dfb4806979",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ncaa-teams-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-12-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:56+00:00",
+  "title": "NCAA teams up with Google Cloud",
+  "published_at": "2017-12-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-12-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ncaa-teams-google-cloud",
+  "description": "Sports have the power to bring friends and family together, unite communities and inspire future generations. That’s why we’re so excited to be partnering with the NCAA® to make Google Cloud its official public cloud provider.As part of its journey to the cloud, the NCAA is migrating 80+ years of historical and play-by-play data, from 90 championships and 24 sports, to Google Cloud Platform (GCP). To start, the NCAA will tap into decades of historical basketball data using BigQuery, Cloud Spanner, Datalab, Cloud Machine Learning and Cloud Dataflow, to power the analysis of team and player performance. In partnership with Turner Sports, our team will build a data-driven bracketology competition using historic NCAA data that will be integrated with public datasets, and data captured from live broadcasts. Fans and NCAA members will be able to search, compare and analyze team and player performance, as well as receive near real-time simulations for tournament analysis and forecasting. This will all kick off ahead of March Madness in 2018.The NCAA also plans to use this data to create analysis workflows to build descriptive, predictive and diagnostic outputs that will help objectively determine and analyze the selection and seeding process across men’s and women’s sports. As part of this collaboration, we’ve also become the official NCAA Cloud Partner, in partnership with Turner Sports and CBS Sports, starting with the 2017-18 NCAA Division I men’s and women’s basketball seasons.The mission of the NCAA has long been about serving the needs of schools, their teams and students. We’re proud to support that mission by helping the NCAA use data and machine learning to better engage with its millions of fans, nearly half-million college athletes and more than 19,000 teams. Game on!",
+  "author": {
+    "@type": "Person",
+    "name": "Tariq Shaukat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "20fbe49bf7bee2fc0330e81329d6d7f71ff68881833009dd581bed69f64dcf47",
+  "word_count": 360,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ncaa-teams-google-cloud",
+  "last_checked_at": "2026-11-16T11:21:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:07+00:00",
+  "content_updated_at": "2026-11-16T11:21:07+00:00",
+  "path": "articles/google/2017/49f6e9c1f3dfb4806979",
+  "classification_input_hash": "c00bfacc0e35369fdf3db5ad6c12dbe7927c263be76bdfede4292507d93f5245"
+}

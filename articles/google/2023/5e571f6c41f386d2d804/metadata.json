@@ -1,0 +1,67 @@
+{
+  "id": "5e571f6c41f386d2d804",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [
+    "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
+  ],
+  "last_attempt_at": "2026-11-16T11:08:22+00:00",
+  "title": "What’s ahead for Bard: More global, more visual, more integrated",
+  "published_at": "2023-05-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
+  "description": "We’re ending the waitlist for Bard, adding support for more regions, introducing images and connecting with partner apps.",
+  "author": {
+    "@type": "Person",
+    "name": "Sissie Hsiao"
+  },
+  "resources": [
+    "https://ai.google/static/documents/google-about-bard.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://ai.google/static/documents/google-about-bard.pdf",
+      "label": "we’ve said"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "901daeb2ce575d4e7049c0c2aa9d9221c07f3a26787fef5f167606e395b3d786",
+  "word_count": 1073,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
+  "last_checked_at": "2026-11-16T11:08:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Using Google Lens, Bard will analyze the photo, detect the dogs’ breeds, and draft a few creative captions — all within seconds.",
+    "productivity": "today we’re launching two more Export Actions, making it easy to move Bard’s responses right into Gmail and Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:30+00:00",
+  "content_updated_at": "2026-11-16T11:08:30+00:00",
+  "path": "articles/google/2023/5e571f6c41f386d2d804",
+  "classification_input_hash": "06d7b6789c387f3e10f46593b4c5ca59fe99e785a4af0b3d8ca30b28f074a20d",
+  "language_versions": [
+    {
+      "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023",
+      "language": "zh-tw",
+      "content_hash": "5b0597ccc644858e40374a23d05399dfc17faf1645054b478bf6654cabbf7f7a",
+      "file": "original.zh-2411c18746ed45302781.md"
+    }
+  ]
+}

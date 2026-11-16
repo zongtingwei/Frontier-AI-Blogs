@@ -8,7 +8,8 @@
   "title": "Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
   "published_at": "2025-12-19",
   "discovered_via": [
-    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US",
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=zh-CN"
   ],
   "feed_published_at": "2025-12-19",
   "date_source": "official_feed",
@@ -40,5 +41,8 @@
   "first_archived_at": "2026-11-16T08:39:11+00:00",
   "content_updated_at": "2026-11-16T08:39:11+00:00",
   "path": "articles/qwen/2025/324598de202cc4f25d51",
-  "classification_input_hash": "73a1d9d477825054688484351c7fa4089c5bbc53bf9d076e705e76160cc6f814"
+  "classification_input_hash": "73a1d9d477825054688484351c7fa4089c5bbc53bf9d076e705e76160cc6f814",
+  "aliases": [],
+  "source_identity": "qwen:qwen-image-layered",
+  "source_language": "en-US"
 }

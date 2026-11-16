@@ -8,6 +8,9 @@
   "title": "Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning",
   "published_at": "2025-07-24",
   "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true",
     "https://seed.bytedance.com/en/blog_list/audio"
   ],
   "feed_published_at": "2025-07-24",
@@ -47,5 +50,10 @@
   "first_archived_at": "2026-11-16T08:39:16+00:00",
   "content_updated_at": "2026-11-16T08:39:16+00:00",
   "path": "articles/bytedance/2025/d360ec57435cd2eade9b",
-  "classification_input_hash": "e1ef39aac6893567c0ffd34ae39fda5ef75cdac08c9a7a4c5bd568802dfbf831"
+  "classification_input_hash": "e1ef39aac6893567c0ffd34ae39fda5ef75cdac08c9a7a4c5bd568802dfbf831",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/seed-端到端同声传译大模型发布-准确率接近真人-3s-延迟-实时声音复刻"
+  ],
+  "source_identity": "seed:1788419581050",
+  "source_language": "en"
 }

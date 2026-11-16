@@ -1,0 +1,55 @@
+{
+  "id": "99590495a8825ca20ddd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/helping-passwords-better-protect-you",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:14+00:00",
+  "title": "Helping passwords better protect you",
+  "published_at": "2013-05-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-03-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/helping-passwords-better-protect-you",
+  "description": "Your online safety and privacy is important to you, and it’s important to us, too.",
+  "author": {
+    "@type": "Person",
+    "name": "Diana Smetters"
+  },
+  "resources": [
+    "http://cups.cs.cmu.edu/soups/2006/proceedings/p44_gaw.pdf",
+    "http://www.cl.cam.ac.uk/~jcb82/doc/B12-IEEESP-analyzing_70M_anonymized_passwords.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://www.cl.cam.ac.uk/~jcb82/doc/B12-IEEESP-analyzing_70M_anonymized_passwords.pdf",
+      "label": "analysis showed"
+    },
+    {
+      "url": "http://cups.cs.cmu.edu/soups/2006/proceedings/p44_gaw.pdf",
+      "label": "Research shows"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "9cce66ba6cb5d472704e4923471ac930ac4e57c6b31c3a01dd7f5725a18c8931",
+  "word_count": 850,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/helping-passwords-better-protect-you",
+  "last_checked_at": "2026-11-16T11:13:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:22+00:00",
+  "content_updated_at": "2026-11-16T11:13:22+00:00",
+  "path": "articles/google/2013/99590495a8825ca20ddd",
+  "classification_input_hash": "5f83910edb12f4d4d37a6ca0c655c75fce2fe86a5e43d4d2c1ef5579248be6f7"
+}

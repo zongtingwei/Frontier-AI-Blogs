@@ -1,0 +1,43 @@
+{
+  "id": "c5769a8ba6022d64097a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/series-2-apps-games-insights-podcast",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-10-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:42+00:00",
+  "title": "What to expect in Series 2 of the Apps, Games & Insights podcast",
+  "published_at": "2020-10-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-10-27",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/series-2-apps-games-insights-podcast",
+  "description": "The new series brings stories and insights from leading businesses in the app and game industry, with discussion from Google experts.",
+  "author": {
+    "@type": "Person",
+    "name": "Lily Sheringham"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2a470ff29ec4722de600f0e083997aa0f4e409a2f5d05eadfebeea7db3d3d479",
+  "word_count": 852,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/series-2-apps-games-insights-podcast",
+  "last_checked_at": "2026-11-16T11:11:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:49+00:00",
+  "content_updated_at": "2026-11-16T11:11:49+00:00",
+  "path": "articles/google/2020/c5769a8ba6022d64097a",
+  "classification_input_hash": "64ef57402cae238a0b2f354b70598d8eff6087450e78b771405e6d8255504333"
+}

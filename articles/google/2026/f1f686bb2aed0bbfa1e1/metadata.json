@@ -1,0 +1,47 @@
+{
+  "id": "f1f686bb2aed0bbfa1e1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/04/weekly-recap-04-17-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - April 17, 2026",
+  "published_at": "2026-04-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7120274143406731088",
+  "aliases": [],
+  "feed_published_at": "2026-04-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/04/weekly-recap-04-17-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-17",
+  "content_hash": "0a02f436f3de629823723b561e3f4654f02a0b881718c76230cdb484ce55dd39",
+  "word_count": 603,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/04/weekly-recap-04-17-2026.html",
+  "last_checked_at": "2026-11-16T11:05:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Managing generative AI tools that can access your Google Workspace data will be easier than before with dedicated controls to manage Gemini Enterprise access in the Workspace Admin console."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:13+00:00",
+  "content_updated_at": "2026-11-16T11:05:13+00:00",
+  "path": "articles/google/2026/f1f686bb2aed0bbfa1e1",
+  "classification_input_hash": "47cee66c7ba4f931073c3cbbe7d3b58a8cc8a22918f427572a2c941daba1a2f5"
+}

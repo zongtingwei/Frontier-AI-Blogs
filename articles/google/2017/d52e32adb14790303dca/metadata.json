@@ -1,0 +1,75 @@
+{
+  "id": "d52e32adb14790303dca",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/producing-flexible-behaviours-in-simulated-environments",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:55+00:00",
+  "title": "Producing flexible behaviours in simulated environments",
+  "published_at": "2017-07-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/producing-flexible-behaviours-in-simulated-environments",
+  "description": "The agility and flexibility of a monkey swinging through the trees or a football player dodging opponents and scoring a goal can be breathtaking. Mastering this kind of sophisticated motor control is…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Nicolas Heess"
+    },
+    {
+      "@type": "Person",
+      "name": "Josh Merel"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziyu Wang"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1707.02201",
+    "https://arxiv.org/abs/1707.02286",
+    "https://arxiv.org/abs/1707.02747",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1707.02286",
+      "label": "Emergence of locomotion behaviours in rich environments"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.02201",
+      "label": "Learning human behaviours from motion capture by adversarial imitation"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.02747",
+      "label": "Robust imitation of diverse behaviours"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "4b923d7c486e212b02a6ec46e973bfab84a74a7494d756a769423c33e078c103",
+  "word_count": 777,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/producing-flexible-behaviours-in-simulated-environments",
+  "last_checked_at": "2026-11-16T11:04:02+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:02+00:00",
+  "content_updated_at": "2026-11-16T11:04:02+00:00",
+  "path": "articles/google/2017/d52e32adb14790303dca",
+  "classification_input_hash": "40449a87545f5bbced02f5b6f9b7379bc65c67fccc4ab2d96182b1d1d006adf6"
+}

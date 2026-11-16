@@ -1,0 +1,47 @@
+{
+  "id": "4147a378df175439f7a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/02/improved-discoverability-for-connect-device-feature-google-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Improving accessibility of the “connect device” feature on Google Meet hardware devices",
+  "published_at": "2023-02-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2981034799345860397",
+  "aliases": [],
+  "feed_published_at": "2023-02-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/02/improved-discoverability-for-connect-device-feature-google-meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-02-14",
+  "content_hash": "24e8ff26077c87b85c6ac1464eeaf05d807927111d8f804e8ccb76d25945179b",
+  "word_count": 159,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/02/improved-discoverability-for-connect-device-feature-google-meet.html",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "use it as a primary monitor by connecting it to your laptop"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/4147a378df175439f7a6",
+  "classification_input_hash": "114bd372f2c8dba22c5485816c2490bf74ef994b51138dd3f80b54485e0db68f"
+}

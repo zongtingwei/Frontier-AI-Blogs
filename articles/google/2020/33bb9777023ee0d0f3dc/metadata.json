@@ -1,0 +1,54 @@
+{
+  "id": "33bb9777023ee0d0f3dc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/anxiety-self-assessment-search",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-05-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:54+00:00",
+  "title": "Learn more about anxiety with a self-assessment on Search",
+  "published_at": "2020-05-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-05-28",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/anxiety-self-assessment-search",
+  "description": "Starting today when people in the U.S. search on Google for information about anxiety, we’ll provide access to a clinically-validated questionnaire.",
+  "author": {
+    "@type": "Person",
+    "name": "Daniel H. Gillison, Jr."
+  },
+  "resources": [
+    "https://www.integration.samhsa.gov/clinical-practice/GAD708.19.08Cartwright.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.integration.samhsa.gov/clinical-practice/GAD708.19.08Cartwright.pdf",
+      "label": "GAD-7"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "c35a84e3b5585d0846d958135c0582480dec76550482e8ab782fb73428b52f50",
+  "word_count": 395,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/anxiety-self-assessment-search",
+  "last_checked_at": "2026-11-16T11:12:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The GAD-7 helps people understand how their self-reported anxiety symptoms map to anxiety levels of people who completed the same questionnaire."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:01+00:00",
+  "content_updated_at": "2026-11-16T11:12:01+00:00",
+  "path": "articles/google/2020/33bb9777023ee0d0f3dc",
+  "classification_input_hash": "2e2ecf528ebdca5b191d1ece214ff027810f2ca909625052edb560dd4d56b62d"
+}

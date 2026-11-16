@@ -1,0 +1,47 @@
+{
+  "id": "7c1b37727e1e2750bd3b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/01/break-out-single-value-within-pie-chart.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Break out a single value within a pie chart in Google Sheets",
+  "published_at": "2020-01-08",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2513671894895525301",
+  "aliases": [],
+  "feed_published_at": "2020-01-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:02+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/01/break-out-single-value-within-pie-chart.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-01-08",
+  "content_hash": "f04fd77c41313f0e07081dee84aa79ed9b32f2940a2e47420349f33c893247e4",
+  "word_count": 113,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/01/break-out-single-value-within-pie-chart.html",
+  "last_checked_at": "2026-11-16T11:12:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature gives you more ways to control the look of your charts and better display the most important data in Sheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:02+00:00",
+  "content_updated_at": "2026-11-16T11:12:02+00:00",
+  "path": "articles/google/2020/7c1b37727e1e2750bd3b",
+  "classification_input_hash": "50a2f69b523460c61b2ca0b1e6772f793e1829a318cabe8716c0274ce1815527"
+}

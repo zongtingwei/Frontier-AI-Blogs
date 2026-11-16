@@ -1,0 +1,49 @@
+{
+  "id": "ecda44a79d6b631e38c2",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:08+00:00",
+  "title": "Expanding Managed Agents in Gemini API:  background tasks, remote MCP and more",
+  "published_at": "2026-07-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api",
+  "description": "We’re announcing new capabilities in Managed Agents in Gemini API so developers can build reliable, production-ready agents.",
+  "author": {
+    "@type": "Person",
+    "name": "Philipp Schmid"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "4e81454fda3031a06bd56eaa93a07a89ca196e16f4ed5b4d1b4ae022fde8279f",
+  "word_count": 917,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api",
+  "last_checked_at": "2026-11-16T11:03:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Built-in tools will run automatically on the server, while custom functions transition the interaction to `requires_action` so your client executes local business logic.",
+    "productivity": "These updates turn managed agents into asynchronous workers that operate inside real development environments without blocking your application."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:09+00:00",
+  "content_updated_at": "2026-11-16T11:03:09+00:00",
+  "path": "articles/google/2026/ecda44a79d6b631e38c2",
+  "classification_input_hash": "0f67f6f0cb64a6a1682f658426ea080e8180782ad962d618dab451295f9e27e0"
+}

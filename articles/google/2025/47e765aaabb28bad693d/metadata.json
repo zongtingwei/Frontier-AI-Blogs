@@ -1,0 +1,49 @@
+{
+  "id": "47e765aaabb28bad693d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/03/introducing-canvas-for-the-gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Try Canvas, a new way to collaborate with the Gemini app",
+  "published_at": "2025-03-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4305164958457016505",
+  "aliases": [],
+  "feed_published_at": "2025-03-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/03/introducing-canvas-for-the-gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-03-18",
+  "content_hash": "d621f6ca41cc3ad33b74a12e51947f28cea819493ffeeb7ecff7e8206ff4cbcf",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/03/introducing-canvas-for-the-gemini-app.html",
+  "last_checked_at": "2026-11-16T11:09:52+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Ask Gemini to generate & preview React or HTML code directly in Canvas in a familiar code editor, and review Gemini's changes on each turn.",
+    "productivity": "Update specific sections or the whole draft, and use the quick editor tools to change the tone, length, or formatting."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:52+00:00",
+  "content_updated_at": "2026-11-16T11:09:52+00:00",
+  "path": "articles/google/2025/47e765aaabb28bad693d",
+  "classification_input_hash": "29f4b32c6c71b5bdb5da57e17164a9e171a7e4f4d8f63e98ebc6567377e3bb3a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "f3f1af3b032b812ff235",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-data-centers-ai-skills-investments",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-01-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:42+00:00",
+  "title": "Our newest investments in infrastructure and AI skills",
+  "published_at": "2024-04-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-01-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-data-centers-ai-skills-investments",
+  "description": "Announcing new investments to our data centers and AI upskilling in the US",
+  "author": {
+    "@type": "Person",
+    "name": "Ruth Porat"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0018411746b8abc98ffef38602b6579494aa71ae119dc3ae9414393cfe2d02c2",
+  "word_count": 705,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/google-data-centers-ai-skills-investments",
+  "last_checked_at": "2026-11-16T11:19:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The course will help teach foundational skills to workers and allow participants to gain essential AI skills to apply in their daily life."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:50+00:00",
+  "content_updated_at": "2026-11-16T11:19:50+00:00",
+  "path": "articles/google/2024/f3f1af3b032b812ff235",
+  "classification_input_hash": "2c3434e9a02062bf94c2945d71b245fb7596d36f0bb99924d044a1729a595156"
+}

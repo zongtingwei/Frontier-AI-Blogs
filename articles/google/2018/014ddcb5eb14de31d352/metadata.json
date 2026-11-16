@@ -1,0 +1,47 @@
+{
+  "id": "014ddcb5eb14de31d352",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/new-york-times-using-ai-host-better-conversations",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:10+00:00",
+  "title": "New York Times: Using AI to host better conversations",
+  "published_at": "2018-05-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/new-york-times-using-ai-host-better-conversations",
+  "description": "When commentary on The New York Times website became too much for human moderators to handle, they turned to machine learning to help.",
+  "author": {
+    "@type": "Person",
+    "name": "CJ Adams"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "077b59558a35209462af78cad397d9e9900b7bcf40da0b212e31e86a1fc54b2e",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/new-york-times-using-ai-host-better-conversations",
+  "last_checked_at": "2026-11-16T11:09:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Publishers can use that information to give real-time feedback to commenters and help human moderators sort comments more quickly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:17+00:00",
+  "content_updated_at": "2026-11-16T11:09:17+00:00",
+  "path": "articles/google/2018/014ddcb5eb14de31d352",
+  "classification_input_hash": "834b000f38a867e2275eac9e39fdda2ad90363c66f67c28dd648f01eec68de72"
+}

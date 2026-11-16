@@ -1,0 +1,47 @@
+{
+  "id": "21d628c9a2bd2f213adb",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/area-120/stack",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-03-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:29+00:00",
+  "title": "Organize your documents effortlessly with Stack",
+  "published_at": "2021-03-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-03-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/area-120/stack",
+  "description": "Today, we’re launching Stack, our experimental app for Android.",
+  "author": {
+    "@type": "Person",
+    "name": "Christopher Pedregal"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "31fcf3bbb0e8eecef40261dbb5dedb34fa7b17e92c33807f36e3649248422ad3",
+  "word_count": 545,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/area-120/stack",
+  "last_checked_at": "2026-11-16T11:11:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Stack will identify important information in your documents (such as “due date” or “total amount due”) and pull it out to make it easier to find and access."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:36+00:00",
+  "content_updated_at": "2026-11-16T11:11:36+00:00",
+  "path": "articles/google/2021/21d628c9a2bd2f213adb",
+  "classification_input_hash": "5bd3638d45bab93e2617601bc570662783c25420fa5bf2969673667fa529a7ca"
+}

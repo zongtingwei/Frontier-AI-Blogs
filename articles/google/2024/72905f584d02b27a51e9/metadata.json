@@ -1,0 +1,47 @@
+{
+  "id": "72905f584d02b27a51e9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/08/consolidating-emails-for-meeting-artifacts.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Google Meet provides consolidated email for all meeting artifacts",
+  "published_at": "2024-08-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2533268124674588286",
+  "aliases": [],
+  "feed_published_at": "2024-08-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/08/consolidating-emails-for-meeting-artifacts.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-08-28",
+  "content_hash": "2fcabc5c67631d10523937ab6dd633cc5b07c5741e9ceba81a9fb972140c5f42",
+  "word_count": 156,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/08/consolidating-emails-for-meeting-artifacts.html",
+  "last_checked_at": "2026-11-16T11:10:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Going forward, you’ll receive one email consolidating these artifacts. This not only helps reduce inbox clutter, but it will help you navigate to your meeting artifacts faster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:11+00:00",
+  "content_updated_at": "2026-11-16T11:10:11+00:00",
+  "path": "articles/google/2024/72905f584d02b27a51e9",
+  "classification_input_hash": "431a34e616661660e3fe7280650b57fa2df2a871fe179db8bee053da9a0d6f06"
+}

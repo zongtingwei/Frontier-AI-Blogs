@@ -1,0 +1,54 @@
+{
+  "id": "2df6d610f2c3cf569f7e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-airlines-contrails-climate-change",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:49+00:00",
+  "title": "How AI is helping airlines mitigate the climate impact of contrails",
+  "published_at": "2023-08-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/ai-airlines-contrails-climate-change",
+  "description": "We used AI to help airlines choose routes that are less likely to cause contrails, minimizing the environmental impact of flights.",
+  "author": {
+    "@type": "Person",
+    "name": "Carl Elkin"
+  },
+  "resources": [
+    "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter10.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Chapter10.pdf",
+      "label": "IPCC report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "82e78cafb8f6a780de9c12d049f74919601e2206da2557429d706f6cd60ca185",
+  "word_count": 524,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/ai-airlines-contrails-climate-change",
+  "last_checked_at": "2026-11-16T11:08:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "using Google’s AI-based predictions, cross-referenced with Breakthrough Energy’s [open-source contrail models](https://py.contrails.org/), to avoid altitudes that are likely to create contrails."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:56+00:00",
+  "content_updated_at": "2026-11-16T11:08:56+00:00",
+  "path": "articles/google/2023/2df6d610f2c3cf569f7e",
+  "classification_input_hash": "f935c29ebc372ee68abfc505805b211487507f4c6e6e0b4a22a551bbc0854f24"
+}

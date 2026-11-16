@@ -1,0 +1,50 @@
+{
+  "id": "fab910e4cea8facac6cc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/spanish-data-protection-authority-aepd-confirms-compliance-google-cloud-commitments-international-data-flows",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-09-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:04+00:00",
+  "title": "The Spanish Data Protection Authority (AEPD) confirms compliance of Google Cloud commitments for international data flows",
+  "published_at": "2017-09-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-09-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/spanish-data-protection-authority-aepd-confirms-compliance-google-cloud-commitments-international-data-flows",
+  "description": "Millions of organizations use Google Cloud services every day, relying on Google to provide world-class privacy and security protections. Data protection is central to our mission, and we're always looking at ways to facilitate our customers’ compliance journey.Today we’re pleased to announce that the Spanish Data Protection Agency (“Agencia Española de Protección de Datos” or “AEPD”) has issued a decision confirming that the guarantees established by the contractual commitments provided by Google for the international transfers of data to U.S. connected to its G Suite and Google Cloud Platform (GCP) services are adequate. Therefore, the international transfers to U.S. under such contractual commitments are deemed authorized by the AEPD provided the conditions established by the AEPD’s decision are met.This authorization benefits all of our G Suite and GCP customers in Spain, who don’t need to pursue it individually. Rather, customers need to opt in to the relevant model contract clauses (via the online processes described on our Help Centers for G Suite and GCP services, respectively) and notify their relevant transfer to the AEPD’s registry. For more details, please see the AEPD’s decision.The EU’s Data Protection Authorities had already confirmed earlier this year that Google Cloud services’ contractual commitments fully meet the requirements to legally frame transfers of data from the EU to the rest of the world in accordance with the EU Data Protection Directive 95/46/EC.  This authorization is an important milestone for Google and its Spanish customers, as it reaffirms that the legal protections underpinning G Suite and GCP international data flows meet European and Spanish regulatory requirements. Furthermore, our customers can count on the fact that Google is committed to comply with the General Data Protection Regulation (GDPR) across G Suite and GCP services.",
+  "author": {
+    "@type": "Person",
+    "name": "Marc Crandall"
+  },
+  "resources": [
+    "http://www.agpd.es/portalwebAGPD/resoluciones/autorizacion_transf/auto_transf_2017/common/pdfs/TI-00153-2017_Resolucion-de-fecha-22-06-2017_de-GOOGLE-INC-c--GOOGLE-INC_a-Estados-Unidos.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "http://www.agpd.es/portalwebAGPD/resoluciones/autorizacion_transf/auto_transf_2017/common/pdfs/TI-00153-2017_Resolucion-de-fecha-22-06-2017_de-GOOGLE-INC-c--GOOGLE-INC_a-Estados-Unidos.pdf",
+      "label": "decision"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d34c75e002c556a95b81eb507e33f298105c93a85e0e01f9635d61f3cbfb06c2",
+  "word_count": 373,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/spanish-data-protection-authority-aepd-confirms-compliance-google-cloud-commitments-international-data-flows",
+  "last_checked_at": "2026-11-16T11:21:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:15+00:00",
+  "content_updated_at": "2026-11-16T11:21:15+00:00",
+  "path": "articles/google/2017/fab910e4cea8facac6cc",
+  "classification_input_hash": "b0f40e83bba5d5410a8a7f682b0b9be3dd002e781d07dc6e98f8c3080f6ada86"
+}

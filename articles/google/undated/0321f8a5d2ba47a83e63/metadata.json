@@ -1,0 +1,51 @@
+{
+  "id": "0321f8a5d2ba47a83e63",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Attend, Infer, Repeat: Fast Scene Understanding with Generative Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1603.08575",
+  "canonical_url": "https://arxiv.org/pdf/1603.08575",
+  "final_url": "https://arxiv.org/pdf/1603.08575",
+  "aliases": [
+    "https://arxiv.org/pdf/1603.08575"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/0321f8a5d2ba47a83e63",
+  "content_hash": "ad7dc750d6c652c7142de6958b339d3c4f29197a19d997488dd22124a35a2b3d",
+  "file_hash": "86c6bb64591845dfad089bc58b7413f60872d9e2adb69aa861626ef7b37e1945",
+  "file_path": "files/86c6bb64591845dfad089bc58b7413f60872d9e2adb69aa861626ef7b37e1945.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "86c6bb64591845dfad089bc58b7413f60872d9e2adb69aa861626ef7b37e1945",
+      "content_hash": "ad7dc750d6c652c7142de6958b339d3c4f29197a19d997488dd22124a35a2b3d",
+      "path": "files/86c6bb64591845dfad089bc58b7413f60872d9e2adb69aa861626ef7b37e1945.pdf",
+      "archived_at": "2026-11-16T15:23:54+00:00"
+    }
+  ],
+  "word_count": 9283,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:54+00:00",
+  "last_checked_at": "2026-11-16T15:23:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-3"
+  ],
+  "content_updated_at": "2026-11-16T15:23:54+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:54+00:00"
+}

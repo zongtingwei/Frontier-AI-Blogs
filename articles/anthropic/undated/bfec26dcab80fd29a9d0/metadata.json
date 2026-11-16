@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
-  "final_url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
+  "final_url": "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
   "aliases": [
+    "https://assets.claude.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf",
     "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:33+00:00",
-  "last_checked_at": "2026-11-13T15:06:29+00:00",
+  "last_checked_at": "2026-11-16T15:19:30+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2025/automated-auditing",

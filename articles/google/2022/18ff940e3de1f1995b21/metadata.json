@@ -1,0 +1,54 @@
+{
+  "id": "18ff940e3de1f1995b21",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/how-ai-creates-photorealistic-images-from-text",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:57+00:00",
+  "title": "How AI creates photorealistic images from text",
+  "published_at": "2022-06-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/how-ai-creates-photorealistic-images-from-text",
+  "description": "Within Google Research, our scientists have been exploring text-to-image generation using a variety of AI techniques for a number of years.",
+  "author": {
+    "@type": "Person",
+    "name": "Yonghui Wu"
+  },
+  "resources": [
+    "https://arxiv.org/pdf/2205.11487.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2205.11487.pdf",
+      "label": "Imagen"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "47f30402cb444e6bd377e218251ab0f2462d40852d7b34edf21eae4eddea8671",
+  "word_count": 774,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/how-ai-creates-photorealistic-images-from-text",
+  "last_checked_at": "2026-11-16T11:09:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Imagen is a Diffusion model, which learns to convert a pattern of random dots to images."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:04+00:00",
+  "content_updated_at": "2026-11-16T11:09:04+00:00",
+  "path": "articles/google/2022/18ff940e3de1f1995b21",
+  "classification_input_hash": "5713304951d6a9467f974d080a90a2e2b9e1985e4bf744584443e14f96664913"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ee732be8c96d052fa7ba",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/answering-your-questions-about-meltdown-and-spectre",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-01-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:55+00:00",
+  "title": "Answering your questions about “Meltdown” and “Spectre”",
+  "published_at": "2018-01-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-01-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/answering-your-questions-about-meltdown-and-spectre",
+  "description": "This week, security vulnerabilities dubbed “Spectre” and “Meltdown” made news headlines. On Wednesday, we explained what these vulnerabilities are and how we're protecting you against them.Since then, there's been considerable discussion about what this means for Google Cloud and the industry at large. Today, we’d like to clear up some confusion and highlight several key considerations for our customers.What are “Spectre” and “Meltdown”?Last year, Google’s Project Zero team discovered serious security flaws caused by “speculative execution,” a technique used by most modern processors (CPUs) to optimize performance.Independent researchers separately discovered and named these vulnerabilities “Spectre” and “Meltdown.” Project Zero described three variants of this new class of speculative execution attack. Variant 1 and Variant 2 have been referred to as “Spectre.” Variant 3 has been referred to as “Meltdown.” Most vendors are referring to them by Common Vulnerabilities and Exposures aka “CVE” labels, which are an industry standard way of identifying vulnerabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Matt Linton"
+  },
+  "resources": [
+    "https://cloud.google.com/security/security-design/resources/google_infrastructure_whitepaper_fa.pdf?utm_medium=et&utm_source=google.com%2Fcloud&utm_campaign=multilayered_security&utm_content=download_the_whitepaper"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cloud.google.com/security/security-design/resources/google_infrastructure_whitepaper_fa.pdf?utm_medium=et&utm_source=google.com%2Fcloud&utm_campaign=multilayered_security&utm_content=download_the_whitepaper",
+      "label": "whitepaper"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "809d189d81239f90ca8feb54d3cf2b261bee75823d8583f4d496669d734b4b17",
+  "word_count": 1543,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/answering-your-questions-about-meltdown-and-spectre",
+  "last_checked_at": "2026-11-16T11:21:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:06+00:00",
+  "content_updated_at": "2026-11-16T11:21:06+00:00",
+  "path": "articles/google/2018/ee732be8c96d052fa7ba",
+  "classification_input_hash": "3bbd3a6f8f0c911bf7a7a3c1b19486598042cf55713610fa69513ad154e9902f"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "949594c03646bf9aa024",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphafold-transforms-biology-for-millions-around-the-world",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:19+00:00",
+  "title": "AlphaFold transforms biology for millions around the world",
+  "published_at": "2022-07-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphafold-transforms-biology-for-millions-around-the-world",
+  "description": "Big data in biology leads to discoveries that can benefit humankind. That’s the core belief at  EMBL’s European Bioinformatics Institute (EMBL-EBI), and what its scientists have proven to be true eve…",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "425a5b26e1bdc8e1a8eef041d0e42af308f6a8436c7c5b59a4c0071f68b278f4",
+  "word_count": 221,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphafold-transforms-biology-for-millions-around-the-world",
+  "last_checked_at": "2026-11-16T11:03:26+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "providing free access to protein structure predictions to scientists globally."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:26+00:00",
+  "content_updated_at": "2026-11-16T11:03:26+00:00",
+  "path": "articles/google/2022/949594c03646bf9aa024",
+  "classification_input_hash": "ec79d6a4a3feed72361c02f93758cbea48ae2fe95bc181dc72639920fd128af2"
+}

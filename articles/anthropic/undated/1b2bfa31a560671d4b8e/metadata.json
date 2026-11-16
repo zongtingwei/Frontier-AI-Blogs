@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
-  "final_url": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf",
+  "final_url": "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf",
   "aliases": [
+    "https://assets.claude.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627.pdf",
     "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:52+00:00",
-  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-16T15:18:26+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",

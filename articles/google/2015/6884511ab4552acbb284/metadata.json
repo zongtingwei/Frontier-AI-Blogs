@@ -1,0 +1,47 @@
+{
+  "id": "6884511ab4552acbb284",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2015/09/multi-select-files-for-offline-use.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
+  ],
+  "title": "Multi-select files for offline use, quick sharing and more with the latest version of the Google Drive iOS app",
+  "published_at": "2015-09-03",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8758709453498292669",
+  "aliases": [],
+  "feed_published_at": "2015-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:23+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2015/09/multi-select-files-for-offline-use.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2015-09-03",
+  "content_hash": "441d3c3884572962fc75fba5f25f3e5b3c9d5aecc8edfd187a42a9695c24dfe6",
+  "word_count": 129,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2015/09/multi-select-files-for-offline-use.html",
+  "last_checked_at": "2026-11-16T11:13:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ability to select multiple files to keep offline, star, or organize"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:23+00:00",
+  "content_updated_at": "2026-11-16T11:13:23+00:00",
+  "path": "articles/google/2015/6884511ab4552acbb284",
+  "classification_input_hash": "5941a98ff405e64094d2fefb52aee535260b73ccb78f4d9d7a880103aa1f9098"
+}

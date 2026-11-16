@@ -1,0 +1,47 @@
+{
+  "id": "e63734b12e524e1d57ea",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/08/assignments-available-google-education-LMS.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "Assignments now generally available for G Suite for Education customers",
+  "published_at": "2020-08-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4530209528724604728",
+  "aliases": [],
+  "feed_published_at": "2020-08-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/08/assignments-available-google-education-LMS.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-08-11",
+  "content_hash": "b72e16df02ccf2137ee932e4e86fde6e9931e1de6ffc458aa522e9e722c6723e",
+  "word_count": 275,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/08/assignments-available-google-education-LMS.html",
+  "last_checked_at": "2026-11-16T11:11:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Assignments is an add-on for your school’s learning management system (LMS), which simplifies the process of creating and grading coursework with flexible, collaborative, and easy-to-use tools."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:47+00:00",
+  "content_updated_at": "2026-11-16T11:11:47+00:00",
+  "path": "articles/google/2020/e63734b12e524e1d57ea",
+  "classification_input_hash": "c9b6d88e1379d1ae26979625eaa60b2665a8ea202ef7cf7a1a86fb8aeefb8432"
+}

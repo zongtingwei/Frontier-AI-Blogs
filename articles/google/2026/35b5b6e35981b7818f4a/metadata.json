@@ -1,0 +1,54 @@
+{
+  "id": "35b5b6e35981b7818f4a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/measuring-agi-cognitive-framework",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:18:33+00:00",
+  "title": "Measuring progress toward AGI: A cognitive framework",
+  "published_at": "2026-03-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/measuring-agi-cognitive-framework",
+  "description": "Google DeepMind proposes a cognitive framework to evaluate AGI and launches a Kaggle hackathon to build capability benchmarks",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan Burnell"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/measuring-progress-toward-agi/measuring-progress-toward-agi-a-cognitive-framework.pdf",
+      "label": "Measuring Progress Toward AGI: A Cognitive Taxonomy"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "d6d7bc85df86d026d4b07617be778554b21d6142799e773018c4eb9e428a748c",
+  "word_count": 624,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/measuring-agi-cognitive-framework",
+  "last_checked_at": "2026-11-16T11:18:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we propose a three-stage evaluation protocol that benchmarks system performance in relation to human capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:44+00:00",
+  "content_updated_at": "2026-11-16T11:18:44+00:00",
+  "path": "articles/google/2026/35b5b6e35981b7818f4a",
+  "classification_input_hash": "b5b5955c1e65c78bccd263e9cad53fd6f2ac0d574583b9d8a39bacb4e582006b"
+}

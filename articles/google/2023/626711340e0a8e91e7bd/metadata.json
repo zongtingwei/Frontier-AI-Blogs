@@ -1,0 +1,47 @@
+{
+  "id": "626711340e0a8e91e7bd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/11/google-meet-api-developer-program.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+  ],
+  "title": "Google Meet API now available in Developer Preview",
+  "published_at": "2023-11-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5695126839038245035",
+  "aliases": [],
+  "feed_published_at": "2023-11-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/11/google-meet-api-developer-program.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-11-07",
+  "content_hash": "e9b8d280ba8988da2d6b8649b857d6a255a4d5db5ae6b0994ad664e15694e7ea",
+  "word_count": 343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/11/google-meet-api-developer-program.html",
+  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "streamlines workflows and provides your product with Meet information that easily enhances your product offering"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:25+00:00",
+  "content_updated_at": "2026-11-16T11:10:25+00:00",
+  "path": "articles/google/2023/626711340e0a8e91e7bd",
+  "classification_input_hash": "053d3ab85e97393053f171cc1090aface6d1b24974d6f7c75d727af4806e1135"
+}

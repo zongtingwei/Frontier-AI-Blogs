@@ -1,0 +1,64 @@
+{
+  "id": "45b66faad922efd28827",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen3-coder",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen3-coder",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen3-coder"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:45+00:00",
+  "title": "Qwen3-Coder: Agentic Coding in the World",
+  "published_at": "2025-07-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-22",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen3-coder",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DISCORD\nToday, we’re announcing Qwen3-Coder, our most agentic code model to date. Qwen3-Coder is available in multiple sizes, but we’re excited to introduce its most powerful variant first: Qwen3-Coder-480B-A35B-Instruct — a 480B-parameter Mixture-of-Experts model with 35B active parameters which supports the context length of 256K tokens natively and 1M tokens with extrapolation methods, offering exceptional performance in both coding and agentic tasks. Qwen3-Coder-480B-A35B-Instruct sets new state-of-the-art results among open models on Agentic Coding, Agentic Browser-Use, and Agentic Tool-Use, comparable to Claude Sonnet 4.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen3-Coder",
+    "https://huggingface.co/Qwen"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen3-Coder",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "0e2fdfa4d651e1f1de7d2c3aaac4bfb460bcf313963a147e85e6803aebfff216",
+  "word_count": 901,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen3-coder",
+  "last_checked_at": "2026-11-16T11:13:52+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-98e4\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "480B-parameter Mixture-of-Experts model with 35B active parameters which supports the context length of 256K tokens natively",
+    "productivity": "In real-world software engineering tasks like SWE-Bench, Qwen3-Coder must engage in multi-turn interaction with the environment"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:52+00:00",
+  "content_updated_at": "2026-11-16T11:13:52+00:00",
+  "path": "articles/qwen/2025/45b66faad922efd28827",
+  "classification_input_hash": "6981f0093ba0bf708aecdc7b6cbb8f2aa377477be747ab15a02edd7a98c702e7"
+}

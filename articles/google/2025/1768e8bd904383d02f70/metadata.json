@@ -1,0 +1,47 @@
+{
+  "id": "1768e8bd904383d02f70",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/google-beam-2025-moments",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:07+00:00",
+  "title": "4 highlights from Google Beam in 2025",
+  "published_at": "2025-12-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/google-beam-2025-moments",
+  "description": "Google Beam, our first true-to-life 3D video communication platform, made great progress in 2025.",
+  "author": {
+    "@type": "Person",
+    "name": "Aaron Luber"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ca996161bed9e2c58aaafa91b170e362736351be519257ba4db26fa0b1926ecc",
+  "word_count": 568,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/google-beam-2025-moments",
+  "last_checked_at": "2026-11-16T11:06:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Through testing, we’ve identified five key use cases where Beam truly shines: job interviews and recruiting; mentoring and talent development; productivity and collaboration; critical conversations and connecting distributed teams."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:14+00:00",
+  "content_updated_at": "2026-11-16T11:06:14+00:00",
+  "path": "articles/google/2025/1768e8bd904383d02f70",
+  "classification_input_hash": "1c811babb2029077131a050d21080650d5d61f8e7b951cae0b93738b46d24500"
+}

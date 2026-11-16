@@ -1,0 +1,51 @@
+{
+  "id": "4ec0a580ec710b4a1f91",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Filtering Variational Objectives",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1705.09279",
+  "canonical_url": "https://arxiv.org/pdf/1705.09279",
+  "final_url": "https://arxiv.org/pdf/1705.09279",
+  "aliases": [
+    "https://arxiv.org/pdf/1705.09279"
+  ],
+  "published_at": "2017-11-12",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/4ec0a580ec710b4a1f91",
+  "content_hash": "12053f5c275134ee96be20396ae816e84c738f4c37c3315b3db45353f8f17fb5",
+  "file_hash": "7295302c6a2209a047ab0164aaa11d8fb71cb21c5dd948d460da4d439d0f889c",
+  "file_path": "files/7295302c6a2209a047ab0164aaa11d8fb71cb21c5dd948d460da4d439d0f889c.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7295302c6a2209a047ab0164aaa11d8fb71cb21c5dd948d460da4d439d0f889c",
+      "content_hash": "12053f5c275134ee96be20396ae816e84c738f4c37c3315b3db45353f8f17fb5",
+      "path": "files/7295302c6a2209a047ab0164aaa11d8fb71cb21c5dd948d460da4d439d0f889c.pdf",
+      "archived_at": "2026-11-16T15:26:26+00:00"
+    }
+  ],
+  "word_count": 10860,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:26:26+00:00",
+  "last_checked_at": "2026-11-16T15:26:26+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
+  ],
+  "content_updated_at": "2026-11-16T15:26:26+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:26:26+00:00"
+}

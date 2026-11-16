@@ -1,0 +1,47 @@
+{
+  "id": "04f56c31101bf99104eb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/07/workspace-for-education-plus-now-syncs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Workspace for Education Plus now syncs Google Classroom courses and rosters with Student Information Systems",
+  "published_at": "2021-07-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2066355649952245740",
+  "aliases": [],
+  "feed_published_at": "2021-07-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:22+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/07/workspace-for-education-plus-now-syncs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-07-26",
+  "content_hash": "818e39c8700bceb3e942d3a2c44496789d248eaffd5e9ec3dbef5d7ed3f5e05c",
+  "word_count": 256,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/07/workspace-for-education-plus-now-syncs.html",
+  "last_checked_at": "2026-11-16T11:11:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "It saves teachers time with class setup and keeps Classroom classes and SIS rosters in sync with less manual and duplicative work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:22+00:00",
+  "content_updated_at": "2026-11-16T11:11:22+00:00",
+  "path": "articles/google/2021/04f56c31101bf99104eb",
+  "classification_input_hash": "1b73a572439f9190313da986859477a678b5d376f94adea0ef2184cda27cae10"
+}

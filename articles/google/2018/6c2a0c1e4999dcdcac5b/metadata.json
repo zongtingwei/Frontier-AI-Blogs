@@ -1,0 +1,47 @@
+{
+  "id": "6c2a0c1e4999dcdcac5b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/12/share-files-more-easily-with-non-google_17.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2551"
+  ],
+  "title": "Share files more easily with non-Google accounts in Drive Beta",
+  "published_at": "2018-12-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7043190341490659601",
+  "aliases": [],
+  "feed_published_at": "2018-12-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:26+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/12/share-files-more-easily-with-non-google_17.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-12-17",
+  "content_hash": "e04b6c9bda72679a76af050559f98aa0b13b82a7ec2f5b7e8bb2b0baab64d672",
+  "word_count": 232,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/12/share-files-more-easily-with-non-google_17.html",
+  "last_checked_at": "2026-11-16T11:12:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "it is a significant barrier for collaboration"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:26+00:00",
+  "content_updated_at": "2026-11-16T11:12:26+00:00",
+  "path": "articles/google/2018/6c2a0c1e4999dcdcac5b",
+  "classification_input_hash": "1c22ebbe8313f25e1c4ff4ec54fd66ca7f47a2d69b887b8862590f7b8cffe459"
+}

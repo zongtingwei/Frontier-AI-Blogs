@@ -1,0 +1,47 @@
+{
+  "id": "69ccf357d1c800e46a4b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-02-2025.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - May 2, 2025",
+  "published_at": "2025-05-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2377527495560747820",
+  "aliases": [],
+  "feed_published_at": "2025-05-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-02-2025.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-05-02",
+  "content_hash": "5569b8ee816341dd31158618100daa38a0e32baa1d637ac2d35e72eb31c26212",
+  "word_count": 915,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/05/release-notes-05-02-2025.html",
+  "last_checked_at": "2026-11-16T11:09:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, users will be able to take basic actions to create and modify tables via the Sheets API."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:46+00:00",
+  "content_updated_at": "2026-11-16T11:09:46+00:00",
+  "path": "articles/google/2025/69ccf357d1c800e46a4b",
+  "classification_input_hash": "d5e9762d5006444fc928a9fd93d37d81aecb00ce4463129f3e1b0581640e2f8f"
+}

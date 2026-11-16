@@ -1,0 +1,47 @@
+{
+  "id": "b6f43d839d33461c05b6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/08/directly-open-office-editing-from.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1801"
+  ],
+  "title": "Directly open Office editing from shared links ",
+  "published_at": "2021-08-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4954103207670998353",
+  "aliases": [],
+  "feed_published_at": "2021-08-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:21+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/08/directly-open-office-editing-from.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-08-02",
+  "content_hash": "c573ea56cef667d9e3f19e70ac983fb88d684aa53b9b23679f49ba92727baf23",
+  "word_count": 155,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/08/directly-open-office-editing-from.html",
+  "last_checked_at": "2026-11-16T11:11:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "this streamlined experience allows you to begin editing and collaborating on these files faster"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:21+00:00",
+  "content_updated_at": "2026-11-16T11:11:21+00:00",
+  "path": "articles/google/2021/b6f43d839d33461c05b6",
+  "classification_input_hash": "6dfa11a20385c46d7a33c8d82619722c0efe88a4ec9592099befc91cd1c1f783"
+}

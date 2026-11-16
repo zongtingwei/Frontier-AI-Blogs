@@ -1,0 +1,47 @@
+{
+  "id": "898f155c4597997d89d2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/12/google-chat-search-chips.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Quickly refine search results in Google Chat with search chips",
+  "published_at": "2022-12-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-368560892778203665",
+  "aliases": [],
+  "feed_published_at": "2022-12-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/12/google-chat-search-chips.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-12-21",
+  "content_hash": "d6c490ff5c71929ed847e40401d25193700d92e55d12d6dc169b77c2d0e786e5",
+  "word_count": 266,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/12/google-chat-search-chips.html",
+  "last_checked_at": "2026-11-16T11:10:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The filters available to help you find messages are:"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:42+00:00",
+  "content_updated_at": "2026-11-16T11:10:42+00:00",
+  "path": "articles/google/2022/898f155c4597997d89d2",
+  "classification_input_hash": "1e3f87c49305c4ce4b43ca2bafc3d9a65a216c1d3a696fb52c422e9844894be1"
+}

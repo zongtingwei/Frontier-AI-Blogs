@@ -1,0 +1,52 @@
+{
+  "id": "a98afd0c6d4c29e35aea",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/deepmind-expands-to-canada-with-new-research-office-in-edmonton-alberta",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:15+00:00",
+  "title": "DeepMind expands to Canada with new research office in Edmonton, Alberta",
+  "published_at": "2017-07-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/deepmind-expands-to-canada-with-new-research-office-in-edmonton-alberta",
+  "description": "DeepMind has always been a unique hybrid of startup culture and academia, and we’ve been lucky to collaborate with many of the best researchers from around the world. Today we’re thrilled to announce…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "38984e3292a6921e45e40af60b0c57a31f57ff1071718578df3ea3a12554bf79",
+  "word_count": 914,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/deepmind-expands-to-canada-with-new-research-office-in-edmonton-alberta",
+  "last_checked_at": "2026-11-16T11:03:22+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:22+00:00",
+  "content_updated_at": "2026-11-16T11:03:22+00:00",
+  "path": "articles/google/2017/a98afd0c6d4c29e35aea",
+  "classification_input_hash": "02ff3d28ec9e956a298636a2048adf4f114ee22da92d356201ed25a1062bdba7"
+}

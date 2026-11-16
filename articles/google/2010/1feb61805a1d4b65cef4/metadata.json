@@ -1,0 +1,47 @@
+{
+  "id": "1feb61805a1d4b65cef4",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/01/thumbnail-view-spelling-correction-and.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Thumbnail view, Spelling correction and new Maximum File Size in Google Docs",
+  "published_at": "2010-01-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3604003183928923130",
+  "aliases": [],
+  "feed_published_at": "2010-01-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/01/thumbnail-view-spelling-correction-and.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-01-26",
+  "content_hash": "f753644004ee41f3b5e5dff18c72fdde5a5cf73201abc8a7445208ca0aa752c6",
+  "word_count": 152,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/01/thumbnail-view-spelling-correction-and.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Thumbnail view in the Docs List which allows you to preview your Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/1feb61805a1d4b65cef4",
+  "classification_input_hash": "a0f45a94525c4f1becfb737a6a96271d47af1a5cb8c59186adbeba9807e2beb8"
+}

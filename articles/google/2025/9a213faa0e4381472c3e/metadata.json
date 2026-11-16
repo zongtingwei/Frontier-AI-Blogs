@@ -1,0 +1,49 @@
+{
+  "id": "9a213faa0e4381472c3e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/gemini-in-google-sheets-analyze-data.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Gemini in Google Sheets can now analyze data across multiple tables",
+  "published_at": "2025-10-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-81122055070471368",
+  "aliases": [],
+  "feed_published_at": "2025-10-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/gemini-in-google-sheets-analyze-data.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-20",
+  "content_hash": "854901065ee6609384370ce2b3215f3b29f5aed4d83f3bae8ede481170ae6291",
+  "word_count": 529,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/gemini-in-google-sheets-analyze-data.html",
+  "last_checked_at": "2026-11-16T11:09:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Starting today, Gemini in Sheets can understand and analyze multiple tables within a single tab of a spreadsheet.",
+    "productivity": "Generate complex formulas that reference and perform calculations across several tables in one go."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:32+00:00",
+  "content_updated_at": "2026-11-16T11:09:32+00:00",
+  "path": "articles/google/2025/9a213faa0e4381472c3e",
+  "classification_input_hash": "f881be7ea0a3edaae59870b3d44491d76fff08dbcb8c73aafe2282f5431d05e2"
+}

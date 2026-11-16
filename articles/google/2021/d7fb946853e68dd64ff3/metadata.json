@@ -1,0 +1,47 @@
+{
+  "id": "d7fb946853e68dd64ff3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2021/05/optical-character-recognition-support-for-pdfs-cloud-search.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1951"
+  ],
+  "title": "Enhance Cloud Search results for PDFs containing images with Optical Character Recognition support",
+  "published_at": "2021-05-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1527758772627893742",
+  "aliases": [],
+  "feed_published_at": "2021-05-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2021/05/optical-character-recognition-support-for-pdfs-cloud-search.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2021-05-24",
+  "content_hash": "a2b4a6c848b901010e29844b33d0d48c3772f3489634a99e048d9a3e613da4f2",
+  "word_count": 251,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2021/05/optical-character-recognition-support-for-pdfs-cloud-search.html",
+  "last_checked_at": "2026-11-16T11:11:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With OCR support, admins can now easily index these documents for Cloud Search, making it easier for users to quickly find relevant scanned documents."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:25+00:00",
+  "content_updated_at": "2026-11-16T11:11:25+00:00",
+  "path": "articles/google/2021/d7fb946853e68dd64ff3",
+  "classification_input_hash": "d4d27ac5f11248b41cda77532d4c20d985e328521a3763cdc44f0a87b025ede8"
+}

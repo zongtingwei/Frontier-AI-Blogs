@@ -1,0 +1,43 @@
+{
+  "id": "863fc53cf03f2806e537",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-chennai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-04-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:05+00:00",
+  "title": "Women Techmakers educate India's next generation",
+  "published_at": "2022-04-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-04-13",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-chennai",
+  "description": "WTM Chennai Ambassador Dhivya Krishna launches a program to educate  underprivileged girls in Chennai about technology.",
+  "author": {
+    "@type": "Person",
+    "name": "Caitlin Morrissey"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ef1b02832b91b472ef3faf54d014ddd2ea21a5a9a6106780903ecbeff68b5383",
+  "word_count": 410,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/women-techmakers-chennai",
+  "last_checked_at": "2026-11-16T11:11:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:13+00:00",
+  "content_updated_at": "2026-11-16T11:11:13+00:00",
+  "path": "articles/google/2022/863fc53cf03f2806e537",
+  "classification_input_hash": "c1c3c9fac6007b91a8422f4a3bd0f8331e9d6691e9c028e22a4dcc95f504cfc5"
+}

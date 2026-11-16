@@ -1,0 +1,47 @@
+{
+  "id": "73e967818c600b442f26",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/01/google-meet-digital-signage-comeen-stratosmedia.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "More options now available to customize digital signage on your Google Meet hardware ",
+  "published_at": "2025-01-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9164352519868902882",
+  "aliases": [],
+  "feed_published_at": "2025-01-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:55+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/01/google-meet-digital-signage-comeen-stratosmedia.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-30",
+  "content_hash": "05b3e3a49a405a64eb84ff9418fd4ad531ba729d7f8aeafd2699017ce557245e",
+  "word_count": 258,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/01/google-meet-digital-signage-comeen-stratosmedia.html",
+  "last_checked_at": "2026-11-16T11:09:55+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Custom screen savers are opt-in and managed at the OU-level and apply to all devices in that organizational unit (OU)."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:55+00:00",
+  "content_updated_at": "2026-11-16T11:09:55+00:00",
+  "path": "articles/google/2025/73e967818c600b442f26",
+  "classification_input_hash": "059dd8e123dc6e2a66449e8119fb84d9fa4abbcedd352a368d7c41a29b90d90c"
+}

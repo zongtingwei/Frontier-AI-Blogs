@@ -1,0 +1,44 @@
+{
+  "id": "d0cb8897142476046f06",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:48+00:00",
+  "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control.",
+  "published_at": "2026-07-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5",
+  "description": "Our newest music generation model, Lyria 3.5, delivers significant advancements across musicality, lyrics, and vocal quality, empowering you to craft richer tracks. We’r…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5da11ba0d57973b710ed28b38934851913870eec6e5beb384332defb1be3aee2",
+  "word_count": 139,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5",
+  "last_checked_at": "2026-11-16T11:17:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our newest music generation model, Lyria 3.5, delivers significant advancements across musicality, lyrics, and vocal quality"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:58+00:00",
+  "content_updated_at": "2026-11-16T11:17:58+00:00",
+  "path": "articles/google/2026/d0cb8897142476046f06",
+  "classification_input_hash": "004f0740329896556bc196a0c433e5c39a2039cc750c1ee3c94d89ae07c7fd5c"
+}

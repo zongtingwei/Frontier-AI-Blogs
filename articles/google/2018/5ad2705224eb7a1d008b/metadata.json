@@ -1,0 +1,43 @@
+{
+  "id": "5ad2705224eb7a1d008b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/making-it-easier-control-your-data-directly-google-products",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-10-24",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:29+00:00",
+  "title": "Making it easier to control your data, directly in Google products",
+  "published_at": "2018-10-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-10-24",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/making-it-easier-control-your-data-directly-google-products",
+  "description": "Today, we’re making it easier to make decisions about your data directly within the Google products you use every day, starting with Search.",
+  "author": {
+    "@type": "Person",
+    "name": "Eric Miraglia"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "1fe85610ab70d5337ed015d78f5628d488d78f359b050efc96584b09cc6123b6",
+  "word_count": 450,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/making-it-easier-control-your-data-directly-google-products",
+  "last_checked_at": "2026-11-16T11:12:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:36+00:00",
+  "content_updated_at": "2026-11-16T11:12:36+00:00",
+  "path": "articles/google/2018/5ad2705224eb7a1d008b",
+  "classification_input_hash": "95da3878b0ada729594f7de31319e0714c92fe96ca827355f899d4c65ec7c046"
+}

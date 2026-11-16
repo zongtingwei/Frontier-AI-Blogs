@@ -1,0 +1,47 @@
+{
+  "id": "114c323ea242532f58bb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/09/line-spacing-docs-slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Better line spacing support for branding in Google Docs and Slides",
+  "published_at": "2019-09-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2424036556319056414",
+  "aliases": [],
+  "feed_published_at": "2019-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:07+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/09/line-spacing-docs-slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-09-18",
+  "content_hash": "873cba8095a829abc2e15d9a1e392d9bf3129bd4b908f76190897122e8aacb1c",
+  "word_count": 151,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/09/line-spacing-docs-slides.html",
+  "last_checked_at": "2026-11-16T11:12:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This allows for more detailed control of line spacing so you can better control the appearance of your fonts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:07+00:00",
+  "content_updated_at": "2026-11-16T11:12:07+00:00",
+  "path": "articles/google/2019/114c323ea242532f58bb",
+  "classification_input_hash": "98fd9a71c3f807932c7d184b571891b286ff2bd9f912f9889ef371ca60dff41c"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "5aa19f8881b41dcc8e84",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/safe-browsingprotecting-web-users-for",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:08+00:00",
+  "title": "Safe Browsing—protecting web users for five years and counting",
+  "published_at": "2012-06-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/safe-browsingprotecting-web-users-for",
+  "description": "We've collected some highlights from the past five years of our Safe Browsing efforts, aimed at keeping people safe online.",
+  "author": {
+    "@type": "Person",
+    "name": "Niels Provos"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "3bcd18572332bfbf6041f9fc8aa52b8bd27c37c7ea6fdfa871c2b231839a1d99",
+  "word_count": 731,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/safe-browsingprotecting-web-users-for",
+  "last_checked_at": "2026-11-16T11:13:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:16+00:00",
+  "content_updated_at": "2026-11-16T11:13:16+00:00",
+  "path": "articles/google/2012/5aa19f8881b41dcc8e84",
+  "classification_input_hash": "81744391ee3b501bf756e7d3772a770777228b835e448a89ee5e2339b97bc97b"
+}

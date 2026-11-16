@@ -1,0 +1,47 @@
+{
+  "id": "b5c71cb23878477ca8a3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/04/enhanced-security-windows-10-google-login.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Enhanced security for Windows 10 devices now generally available",
+  "published_at": "2020-04-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-563450629901228954",
+  "aliases": [],
+  "feed_published_at": "2020-04-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:56+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/04/enhanced-security-windows-10-google-login.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-04-27",
+  "content_hash": "5388bbc603c47d35b9039835b4fcff47e8467d34c9637209c3abd9d773526db4",
+  "word_count": 426,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/04/enhanced-security-windows-10-google-login.html",
+  "last_checked_at": "2026-11-16T11:11:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Perform admin actions, such as wiping a device and pushing device configuration updates, to Windows 10 devices from the cloud without connecting to corp network."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:56+00:00",
+  "content_updated_at": "2026-11-16T11:11:56+00:00",
+  "path": "articles/google/2020/b5c71cb23878477ca8a3",
+  "classification_input_hash": "dae9114c8713454ae4bfe061fd6e909550e62de0612d6014d6c03fc09b54c2da"
+}

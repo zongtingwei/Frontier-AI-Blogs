@@ -1,0 +1,68 @@
+{
+  "id": "12edec0a1719f2b34aed",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-free",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-03-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:54+00:00",
+  "title": "Get coding help from Gemini Code Assist — now for free",
+  "published_at": "2025-02-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-free",
+  "description": "Announcing a free version of Gemini Code Assist, powered by Gemini 2.0, and Gemini Code Review in GitHub.",
+  "author": {
+    "@type": "Person",
+    "name": "Ryan J. Salva"
+  },
+  "resources": [
+    "http://github.com/apps/gemini-code-assist"
+  ],
+  "resource_links": [
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "Gemini Code Assist for GitHub"
+    },
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "Gemini Code Assist for GitHub"
+    },
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "GitHub app"
+    },
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "72a7ab95b794c112b80eceade93a9ed0f63764ea907ee80e4da974a7afe73b36",
+  "word_count": 1090,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-free",
+  "last_checked_at": "2026-11-16T11:10:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We fine-tuned the Gemini 2.0 model for developers by analyzing and validating a large number of real-world coding use cases.",
+    "productivity": "Now anyone can more conveniently learn, create code snippets, debug and modify their existing applications"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:01+00:00",
+  "content_updated_at": "2026-11-16T11:10:01+00:00",
+  "path": "articles/google/2025/12edec0a1719f2b34aed",
+  "classification_input_hash": "05c551c45f20b7881a6df808be64c23bb63eb78929b4d03fdd6457ead79c6024"
+}

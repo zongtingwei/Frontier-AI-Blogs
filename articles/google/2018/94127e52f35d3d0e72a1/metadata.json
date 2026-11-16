@@ -1,0 +1,63 @@
+{
+  "id": "94127e52f35d3d0e72a1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/now-kids-can-learn-be-internet-awesome-en-espanol",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-06-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:41+00:00",
+  "title": "Now kids can learn to Be Internet Awesome en Español",
+  "published_at": "2018-06-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-06-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/now-kids-can-learn-be-internet-awesome-en-espanol",
+  "description": "Be Internet Awesome, which helps kids be safe, confident explorers of the online world, is now available in Spanish as Sé genial en Internet.",
+  "author": {
+    "@type": "Person",
+    "name": "Araceli Gomez"
+  },
+  "resources": [
+    "https://storage.googleapis.com/gweb-interland.appspot.com/en-us/hub/pdfs/Google_BeInternetAwesome_DigitalCitizenshipSafety_Curriculum_.pdf",
+    "https://storage.googleapis.com/gweb-interland.appspot.com/es-419-all/hub/pdfs/Google_SeGenialEnInternet_ElPlanDeEstudios.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/gweb-interland.appspot.com/en-us/hub/pdfs/Google_BeInternetAwesome_DigitalCitizenshipSafety_Curriculum_.pdf",
+      "label": "curriculum expansions"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-interland.appspot.com/es-419-all/hub/pdfs/Google_SeGenialEnInternet_ElPlanDeEstudios.pdf",
+      "label": "Be Internet Awesome curriculum"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-interland.appspot.com/en-us/hub/pdfs/Google_BeInternetAwesome_DigitalCitizenshipSafety_Curriculum_.pdf",
+      "label": "expansiones de planes de estudio"
+    },
+    {
+      "url": "https://storage.googleapis.com/gweb-interland.appspot.com/es-419-all/hub/pdfs/Google_SeGenialEnInternet_ElPlanDeEstudios.pdf",
+      "label": "plan de estudios “Be Internet Awesome\""
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "8b4f199ecd5e6925c9c5255ecc3b093a2d0f5edcd23871a2dff38fd3e97a5c68",
+  "word_count": 1071,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/now-kids-can-learn-be-internet-awesome-en-espanol",
+  "last_checked_at": "2026-11-16T11:12:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:48+00:00",
+  "content_updated_at": "2026-11-16T11:12:48+00:00",
+  "path": "articles/google/2018/94127e52f35d3d0e72a1",
+  "classification_input_hash": "447b118f97e104044ba5fbda5afac471a4eaf9e56046ef51b42bf5dfaa8ab050"
+}

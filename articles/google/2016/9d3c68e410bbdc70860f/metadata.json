@@ -1,0 +1,43 @@
+{
+  "id": "9d3c68e410bbdc70860f",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/environment/deepmind-ai-reduces-energy-used-for",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:28+00:00",
+  "title": "DeepMind AI reduces energy used for cooling Google data centers by 40%",
+  "published_at": "2016-07-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-17",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/environment/deepmind-ai-reduces-energy-used-for",
+  "description": "In any large scale energy-consuming environment, this would be a huge improvement. Given how sophisticated Google’s data centers are already, it’s a phenomenal step forward.",
+  "author": {
+    "@type": "Person",
+    "name": "Rich Evans"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "359a4cbb154b851abbf59e5411516d540c8138c5440069a4d458be45f9ba542c",
+  "word_count": 1064,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/environment/deepmind-ai-reduces-energy-used-for",
+  "last_checked_at": "2026-11-16T11:34:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:41+00:00",
+  "content_updated_at": "2026-11-16T11:34:41+00:00",
+  "path": "articles/google/2016/9d3c68e410bbdc70860f",
+  "classification_input_hash": "6c7184d5352f392e16052e2c8ee4b0186d3322d7956dd17f390298106a2c6a61"
+}

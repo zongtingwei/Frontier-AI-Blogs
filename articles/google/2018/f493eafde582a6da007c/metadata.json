@@ -1,0 +1,47 @@
+{
+  "id": "f493eafde582a6da007c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/04/new-gmail-eap.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Additional details on the new Gmail Early Adopter Program",
+  "published_at": "2018-04-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1039490338478310446",
+  "aliases": [],
+  "feed_published_at": "2018-04-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:44+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/04/new-gmail-eap.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-04-25",
+  "content_hash": "2235a0e086d1640df2a349c9de6ab14d67e187af2d65c6054b158641bd372d88",
+  "word_count": 568,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/04/new-gmail-eap.html",
+  "last_checked_at": "2026-11-16T11:12:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new Gmail will include a number of enterprise-friendly features"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:44+00:00",
+  "content_updated_at": "2026-11-16T11:12:44+00:00",
+  "path": "articles/google/2018/f493eafde582a6da007c",
+  "classification_input_hash": "b6625021016878c2ee4bb0cfd997e170add54621131eaac6c0a2aec1e03078b2"
+}

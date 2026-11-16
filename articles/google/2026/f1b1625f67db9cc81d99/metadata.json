@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T07:13:05+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "Dive into new topics with immersive explorations in the Gemini app.",
   "published_at": "2026-10-28",
   "feed_published_at": "2026-10-28",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:29+00:00",
+  "last_attempt_at": "2026-11-16T11:13:55+00:00",
   "modified_at": "2026-10-31",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub",
   "description": "Today, we are rolling out immersive explorations in the new Gemini student hub.",
@@ -26,7 +27,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub",
-  "last_checked_at": "2026-11-16T07:13:32+00:00",
+  "last_checked_at": "2026-11-16T11:13:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +41,7 @@
   "first_archived_at": "2026-11-16T07:13:32+00:00",
   "content_updated_at": "2026-11-16T07:13:32+00:00",
   "path": "articles/google/2026/f1b1625f67db9cc81d99",
-  "classification_input_hash": "e9f76d638ddb18967560d8896dc5305a92d21f2c9460444d9296ef95aedc6aae"
+  "classification_input_hash": "e9f76d638ddb18967560d8896dc5305a92d21f2c9460444d9296ef95aedc6aae",
+  "aliases": [],
+  "sitemap_lastmod": "2026-10-31"
 }

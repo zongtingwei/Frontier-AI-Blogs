@@ -1,0 +1,43 @@
+{
+  "id": "c25aaf062ab1a9bee5db",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/quick-draw-one-billion-drawings-around-world",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:20+00:00",
+  "title": "A look at one billion drawings from around the world",
+  "published_at": "2017-12-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/quick-draw-one-billion-drawings-around-world",
+  "description": "Since November 2016, people have drawn one billion doodles in Quick, Draw!, a web game where a neural network tries to recognize your drawings.",
+  "author": {
+    "@type": "Person",
+    "name": "Jonas Jongejan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "81af8e39f2222b8545e611c6eccd3d13ce8c3baadc5928852bc22710ec1bf6e0",
+  "word_count": 421,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/quick-draw-one-billion-drawings-around-world",
+  "last_checked_at": "2026-11-16T11:07:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:27+00:00",
+  "content_updated_at": "2026-11-16T11:07:27+00:00",
+  "path": "articles/google/2017/c25aaf062ab1a9bee5db",
+  "classification_input_hash": "a9ce40d1b1b5fe296095e614b43f1dc746430b2cfe6228ce1ba0e81a87aa5ecd"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "b95394d8d9db3cac35ac",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/02/five-new-features-added-to-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "Five new features added to Google Calendar",
+  "published_at": "2009-02-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7989923589645841836",
+  "aliases": [],
+  "feed_published_at": "2009-02-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/02/five-new-features-added-to-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-02-06",
+  "content_hash": "e69a38c6fd5939f8caba006a961c863b1adf6852dbc43b188b37d45106853ded",
+  "word_count": 187,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/02/five-new-features-added-to-google.html",
+  "last_checked_at": "2026-11-16T11:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ability to add Google Docs files to events"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:36+00:00",
+  "content_updated_at": "2026-11-16T11:13:36+00:00",
+  "path": "articles/google/2009/b95394d8d9db3cac35ac",
+  "classification_input_hash": "05bb5d5a96b941c421ce1f320f1a5e0a5952f15e2af8540db8575e5c7a732fb6"
+}

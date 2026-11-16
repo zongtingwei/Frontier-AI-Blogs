@@ -1,0 +1,47 @@
+{
+  "id": "b6c66068636e704d84b3",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/06/manage-google-chat-and-classic-hangouts-chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2251"
+  ],
+  "title": "Coming soon: manage Google Chat and classic Hangouts chat settings from one place in the Admin console",
+  "published_at": "2020-06-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-615684410037269433",
+  "aliases": [],
+  "feed_published_at": "2020-06-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/06/manage-google-chat-and-classic-hangouts-chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-06-24",
+  "content_hash": "3d3472fb012bbd096dfe1b700d75f7c611717a801b7101a3146bd4a35edc82b6",
+  "word_count": 533,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/06/manage-google-chat-and-classic-hangouts-chat.html",
+  "last_checked_at": "2026-11-16T11:11:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With all your chat settings in one place, including on / off controls for different chat services, you can now view your organization's chat configuration holistically and more easily tailor it to your needs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:50+00:00",
+  "content_updated_at": "2026-11-16T11:11:50+00:00",
+  "path": "articles/google/2020/b6c66068636e704d84b3",
+  "classification_input_hash": "fc6df7651c2b91a77792957de4b4f191c03d8f6bd6d91deb180e9084712ce420"
+}

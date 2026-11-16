@@ -1,0 +1,47 @@
+{
+  "id": "521b9b6fff856be0e4f9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/01/control-speech-translation-in-meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Control Speech Translation in Google Meet for your users",
+  "published_at": "2026-01-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6672510990256482299",
+  "aliases": [],
+  "feed_published_at": "2026-01-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:08:29+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/01/control-speech-translation-in-meet.html",
+  "language": "en",
+  "page_published_at": "2026-01-07",
+  "content_hash": "841866632234ab084eb9e801be4adeb22d1068c3992b45d976358061683810cf",
+  "word_count": 346,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/01/control-speech-translation-in-meet.html",
+  "last_checked_at": "2026-11-16T11:08:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Starting today, admins will see a setting to control this feature in the Admin console under Meet service settings &gt; Gemini settings."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:29+00:00",
+  "content_updated_at": "2026-11-16T11:08:29+00:00",
+  "path": "articles/google/2026/521b9b6fff856be0e4f9",
+  "classification_input_hash": "00969740651b0b4b2157286f73be4801e937c7f529687dafd2e274416d66d1cc"
+}

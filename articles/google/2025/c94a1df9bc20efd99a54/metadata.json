@@ -1,0 +1,47 @@
+{
+  "id": "c94a1df9bc20efd99a54",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:10+00:00",
+  "title": "Gemini for Home: Your household’s new, more helpful assistant",
+  "published_at": "2025-08-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-20",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home",
+  "description": "Learn more about Gemini for Home, coming to Google Home products like Nest speakers this fall.",
+  "author": {
+    "@type": "Person",
+    "name": "Anish Kattukaran"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d9ecca6c9b4c89fd5cf0c37047f2845017d4725e3d89126d64440385dd26ed78",
+  "word_count": 906,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home",
+  "last_checked_at": "2026-11-16T11:35:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini for Home uses the advanced reasoning, inference and search capabilities of our most capable models"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:21+00:00",
+  "content_updated_at": "2026-11-16T11:35:21+00:00",
+  "path": "articles/google/2025/c94a1df9bc20efd99a54",
+  "classification_input_hash": "d51582c6428080b9139c1d8a6f4e264093e6481e9ea72690ff1e14dddde8318c"
+}

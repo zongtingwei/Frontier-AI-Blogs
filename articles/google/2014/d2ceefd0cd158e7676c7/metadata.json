@@ -1,0 +1,50 @@
+{
+  "id": "d2ceefd0cd158e7676c7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/shedding-some-light-on-foreign",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-03-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:18+00:00",
+  "title": "Shedding some light on Foreign Intelligence Surveillance Act (FISA) requests",
+  "published_at": "2014-02-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-03-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/shedding-some-light-on-foreign",
+  "description": "Today, for the first time, our report on government requests for user information encompasses all of the requests we receive.",
+  "author": {
+    "@type": "Person",
+    "name": "Richard Salgado"
+  },
+  "resources": [
+    "https://www.cdt.org/files/pdfs/weneedtoknow-transparency-bills-support-letter.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.cdt.org/files/pdfs/weneedtoknow-transparency-bills-support-letter.pdf",
+      "label": "legislation"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "f9abbcf7861537240cccc2d9696ba955c607fde6a3dfa1fdad2a52d3c32053a9",
+  "word_count": 379,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/shedding-some-light-on-foreign",
+  "last_checked_at": "2026-11-16T11:13:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:27+00:00",
+  "content_updated_at": "2026-11-16T11:13:27+00:00",
+  "path": "articles/google/2014/d2ceefd0cd158e7676c7",
+  "classification_input_hash": "7a4caa7ebdedff17012adff4d25791f2637d298a52a00b910c9f147efe6ec630"
+}

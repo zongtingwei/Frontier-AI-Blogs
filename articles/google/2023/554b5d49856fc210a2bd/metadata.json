@@ -1,0 +1,58 @@
+{
+  "id": "554b5d49856fc210a2bd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/ai-llm-medpalm-research-thecheckup",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:28+00:00",
+  "title": "Our latest health AI research updates",
+  "published_at": "2023-03-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/ai-llm-medpalm-research-thecheckup",
+  "description": "At The Check Up, we shared updates on our medical LLM research, partnerships and new ways AI can help with disease detection.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2212.13138"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2212.13138",
+      "label": "Med-PaLM"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "4491c14718a45cc5fefaa4c8e8b347be1165263b9aaedaada3ffb6d3580ffac1",
+  "word_count": 962,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/ai-llm-medpalm-research-thecheckup",
+  "last_checked_at": "2026-11-16T11:08:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Recently, our next iteration, Med-PaLM 2, consistently performed at an “expert” doctor level on medical exam questions, scoring 85%.",
+    "productivity": "The most labor-intensive step in the planning process is a technique called “contouring”, where clinicians draw lines on CT scans to separate areas of cancer from nearby healthy tissues that can be damaged by radiation during treatment.",
+    "life-sciences": "With CGMH, we’re exploring whether our AI models can help with early detection of breast cancer using ultrasound."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:35+00:00",
+  "content_updated_at": "2026-11-16T11:08:35+00:00",
+  "path": "articles/google/2023/554b5d49856fc210a2bd",
+  "classification_input_hash": "d6a16045597d65bf8e18db779b7d0986f9ef704191d9b782a5376cd55d6f54fb"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "5c23ded82a4a97b2b1a4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Veo 3.1 Lite Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/veo-3-1-lite",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-1-Lite-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-1-Lite-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/veo-3-1-lite",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Veo-3-1-Lite-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 8 April 2026",
+  "date_source": null,
+  "path": "articles/google/undated/5c23ded82a4a97b2b1a4",
+  "content_hash": "9733c2cfa0e2665358034217264b9b849b8fd67a82a59260874f948e239b6297",
+  "file_hash": "f30b285064f2a5f1fd7c4e6cb063d87e6a265c35f5b05712dd3df6eb739866f3",
+  "file_path": "files/f30b285064f2a5f1fd7c4e6cb063d87e6a265c35f5b05712dd3df6eb739866f3.pdf",
+  "pages": 4,
+  "extraction_quality": {
+    "pages": 4,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f30b285064f2a5f1fd7c4e6cb063d87e6a265c35f5b05712dd3df6eb739866f3",
+      "content_hash": "9733c2cfa0e2665358034217264b9b849b8fd67a82a59260874f948e239b6297",
+      "path": "files/f30b285064f2a5f1fd7c4e6cb063d87e6a265c35f5b05712dd3df6eb739866f3.pdf",
+      "archived_at": "2026-11-16T15:20:45+00:00"
+    }
+  ],
+  "word_count": 527,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:45+00:00",
+  "last_checked_at": "2026-11-16T15:20:45+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:45+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:45+00:00"
+}

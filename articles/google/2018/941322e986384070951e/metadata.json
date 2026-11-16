@@ -1,0 +1,51 @@
+{
+  "id": "941322e986384070951e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Meta-Gradient Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1805.09801",
+  "canonical_url": "https://arxiv.org/pdf/1805.09801",
+  "final_url": "https://arxiv.org/pdf/1805.09801",
+  "aliases": [
+    "https://arxiv.org/pdf/1805.09801"
+  ],
+  "published_at": "2018-05-24",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/941322e986384070951e",
+  "content_hash": "5c534d3306ab561826e81969044f3a36a0e4a0042628ab651c65ea8986c50b25",
+  "file_hash": "634df5ff36bf63c0eae6b2ac1d13bcc152d966a17fd93ff4044ab2c33b423af2",
+  "file_path": "files/634df5ff36bf63c0eae6b2ac1d13bcc152d966a17fd93ff4044ab2c33b423af2.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "634df5ff36bf63c0eae6b2ac1d13bcc152d966a17fd93ff4044ab2c33b423af2",
+      "content_hash": "5c534d3306ab561826e81969044f3a36a0e4a0042628ab651c65ea8986c50b25",
+      "path": "files/634df5ff36bf63c0eae6b2ac1d13bcc152d966a17fd93ff4044ab2c33b423af2.pdf",
+      "archived_at": "2026-11-16T15:28:32+00:00"
+    }
+  ],
+  "word_count": 11925,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:32+00:00",
+  "last_checked_at": "2026-11-16T15:28:32+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/traffic-prediction-with-advanced-graph-neural-networks"
+  ],
+  "content_updated_at": "2026-11-16T15:28:32+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:32+00:00"
+}

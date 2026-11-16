@@ -1,0 +1,49 @@
+{
+  "id": "d1465bb254e65755adbd",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/google-france-ai-healthcare-hackathon",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:06+00:00",
+  "title": "Google France hosted a hackathon to tackle healthcare's biggest challenges",
+  "published_at": "2025-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/google-france-ai-healthcare-hackathon",
+  "description": "Physicians, developers, and researchers gathered in Paris to prototype novel medical solutions using Google’s open AI models.",
+  "author": {
+    "@type": "Person",
+    "name": "Joelle Barral"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "bc8b37bd220b847c7a7da3800e6789bd7635982668b4c6b862c80c6482802c1d",
+  "word_count": 419,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/google-france-ai-healthcare-hackathon",
+  "last_checked_at": "2026-11-16T11:07:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "a voice-controlled solution using MedGemma that allows surgeons to manipulate medical images during procedures.",
+    "life-sciences": "an AI assistant that provides instant, objective triage insights for hospital emergency staff."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:13+00:00",
+  "content_updated_at": "2026-11-16T11:07:13+00:00",
+  "path": "articles/google/2025/d1465bb254e65755adbd",
+  "classification_input_hash": "a79240b23a80ba35db21ca3ffb6770c46674ac53ec8d6886a806047f8d43ea5c"
+}

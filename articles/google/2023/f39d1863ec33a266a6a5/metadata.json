@@ -1,0 +1,43 @@
+{
+  "id": "f39d1863ec33a266a6a5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/updating-our-inactive-account-policies",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2023-05-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "title": "Updating our inactive account policies",
+  "published_at": "2023-05-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-05-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/updating-our-inactive-account-policies",
+  "description": "Starting later this year, we are updating our inactivity policy for Google Accounts to 2 years across our products.",
+  "author": {
+    "@type": "Person",
+    "name": "Ruth Kricheli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5c78be92761c3ff0123f8baef0bbaf7531db9d68c70a6d1fd0bbd796a120c544",
+  "word_count": 749,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/updating-our-inactive-account-policies",
+  "last_checked_at": "2026-11-16T11:10:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:39+00:00",
+  "content_updated_at": "2026-11-16T11:10:39+00:00",
+  "path": "articles/google/2023/f39d1863ec33a266a6a5",
+  "classification_input_hash": "3efb16aeb96a544a6eda5442dfbc5a8e9ea6ed77e2bd4dd13d53ce8e455640f7"
+}

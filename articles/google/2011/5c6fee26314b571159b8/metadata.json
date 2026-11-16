@@ -1,0 +1,47 @@
+{
+  "id": "5c6fee26314b571159b8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2011/08/gmail-for-mobile-now-smoother-with.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3901"
+  ],
+  "title": "Gmail for Mobile: Now smoother with a sharper look",
+  "published_at": "2011-08-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2939642151495948529",
+  "aliases": [],
+  "feed_published_at": "2011-08-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:32+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2011/08/gmail-for-mobile-now-smoother-with.html",
+  "language": "en",
+  "page_published_at": "2011-08-09",
+  "content_hash": "762ceb4117ef31d60acf503260de026bad8417dd6ff96a1ea7a4499db421a60f",
+  "word_count": 183,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2011/08/gmail-for-mobile-now-smoother-with.html",
+  "last_checked_at": "2026-11-16T11:13:32+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now pull down to refresh your message list and conversation on all iOS and Playbook devices."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:32+00:00",
+  "content_updated_at": "2026-11-16T11:13:32+00:00",
+  "path": "articles/google/2011/5c6fee26314b571159b8",
+  "classification_input_hash": "d3f57dd25e2209f7dd7f783aa986ec76a9f5d06af1c26aeb4dc6134fb5a1605b"
+}

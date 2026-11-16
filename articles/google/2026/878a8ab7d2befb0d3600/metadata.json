@@ -1,0 +1,47 @@
+{
+  "id": "878a8ab7d2befb0d3600",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/google-takeout-transfer-now-supports.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Google Takeout Transfer now supports Google Photos for Education users ",
+  "published_at": "2026-05-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3486976388556789492",
+  "aliases": [],
+  "feed_published_at": "2026-05-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:09+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/google-takeout-transfer-now-supports.html",
+  "language": "en",
+  "page_published_at": "2026-05-01",
+  "content_hash": "def5421deda4e1f7982620179a0ef4f776cea0eb1705553c53d48c64b92cd333",
+  "word_count": 435,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/google-takeout-transfer-now-supports.html",
+  "last_checked_at": "2026-11-16T11:05:09+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "These tools will provide better visibility into which users have migrated their data and allow you to proactively manage Photos content to help your institution free up critical pooled Drive storage."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:09+00:00",
+  "content_updated_at": "2026-11-16T11:05:09+00:00",
+  "path": "articles/google/2026/878a8ab7d2befb0d3600",
+  "classification_input_hash": "098cf505c4bfe81027837fa9cc769e07fb1bfe0bb8ebc1be4cf42ae68ba2f413"
+}

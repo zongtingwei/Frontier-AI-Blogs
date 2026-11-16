@@ -1,0 +1,49 @@
+{
+  "id": "6619a58b1891fc53eda7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-may-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-08-13",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:36+00:00",
+  "title": "Get more done with Gemini: Try 1.5 Pro and more intelligent features",
+  "published_at": "2024-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-08-13",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-may-2024",
+  "description": "Gemini Advanced subscribers will get access to Gemini 1.5 Pro, a 1 million token context window and more personalized features.",
+  "author": {
+    "@type": "Person",
+    "name": "Sissie Hsiao"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7db4e3fedb508e5a7fb00c61d67bcfea9d48501cbec74a7a00754c0af795699e",
+  "word_count": 1087,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-may-2024",
+  "last_checked_at": "2026-11-16T11:09:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini is natively multimodal, and 1.5 Pro brings big improvements to image understanding.",
+    "productivity": "And soon, Gemini Advanced will act as a data analyst, uncovering insights and building custom visualizations and charts on the fly from uploaded data files like spreadsheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:43+00:00",
+  "content_updated_at": "2026-11-16T11:09:43+00:00",
+  "path": "articles/google/2024/6619a58b1891fc53eda7",
+  "classification_input_hash": "00a8597c64caa6d5b9929d2c573b471f441fb8bd4b0520d37939a19ba7fc23e9"
+}

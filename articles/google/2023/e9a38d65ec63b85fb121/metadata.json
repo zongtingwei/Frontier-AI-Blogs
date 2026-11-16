@@ -1,0 +1,47 @@
+{
+  "id": "e9a38d65ec63b85fb121",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/04/new-collaboration-flexibility-features-google-sites.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Introducing new collaboration and flexibility features for Google Sites",
+  "published_at": "2023-04-11",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3637650792939174395",
+  "aliases": [],
+  "feed_published_at": "2023-04-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/04/new-collaboration-flexibility-features-google-sites.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-04-11",
+  "content_hash": "56a330acbbadc05aeacb32a1a378b9dde650564f694a8afb0a4c8abeab4c71ed",
+  "word_count": 406,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/04/new-collaboration-flexibility-features-google-sites.html",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "New collaborators’ cursors will appear when Site editors are typing within a text tile."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/e9a38d65ec63b85fb121",
+  "classification_input_hash": "59305437ae727d43efd780edb22286e67cb9f7a448564a972c1eba976c146ed0"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "fb1b78cb5ca8b4a37c37",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-bard-new-features-update-july-2023",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:05+00:00",
+  "title": "Bard’s latest update: more features, languages and countries",
+  "published_at": "2023-07-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-new-features-update-july-2023",
+  "description": "Today we're expanding Bard to new languages and countries, and launching new features to help you get creative and boost your productivity.",
+  "author": {
+    "@type": "Person",
+    "name": "Jack Krawczyk"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b9ea462412c0e071ca119e830cbb20eef95733c9eac2d672f5eb59d9e30dbfec",
+  "word_count": 796,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-new-features-update-july-2023",
+  "last_checked_at": "2026-11-16T11:10:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "you can now upload images with prompts and Bard will analyze the photo to help.",
+    "productivity": "So today we’re adding a new feature that allows you to export Python code to Replit, in addition to Google Colab."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:12+00:00",
+  "content_updated_at": "2026-11-16T11:10:12+00:00",
+  "path": "articles/google/2023/fb1b78cb5ca8b4a37c37",
+  "classification_input_hash": "17dee68c14517e71f7631f7bd682fee6fa7e8b0ceea6983dc6b3eca0871b6ee2"
+}

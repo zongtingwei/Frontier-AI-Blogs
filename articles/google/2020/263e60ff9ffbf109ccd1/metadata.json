@@ -1,0 +1,121 @@
+{
+  "id": "263e60ff9ffbf109ccd1",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/rl-unplugged-benchmarks-for-offline-reinforcement-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:11+00:00",
+  "title": "RL Unplugged: Benchmarks for Offline Reinforcement Learning",
+  "published_at": "2020-06-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-18",
+  "canonical_url": "https://deepmind.google/blog/rl-unplugged-benchmarks-for-offline-reinforcement-learning",
+  "description": "We propose a benchmark called RL Unplugged to evaluate and compare offline RL methods. RL Unplugged includes data from a diverse range of domains including games (e.g., Atari benchmark) and simulated…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Caglar Gülçehre"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziyu Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Alexander Novikov"
+    },
+    {
+      "@type": "Person",
+      "name": "Tom Le Paine"
+    },
+    {
+      "@type": "Person",
+      "name": "Sergio Gómez Colmenarejo"
+    },
+    {
+      "@type": "Person",
+      "name": "Konrad Żołna"
+    },
+    {
+      "@type": "Person",
+      "name": "Rishabh Agarwal"
+    },
+    {
+      "@type": "Person",
+      "name": "Josh Merel"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniel Mankowitz",
+      "alternateName": "Daniel J. Mankowitz"
+    },
+    {
+      "@type": "Person",
+      "name": "Cosmin Paduraru"
+    },
+    {
+      "@type": "Person",
+      "name": "Gabriel Dulac-Arnold"
+    },
+    {
+      "@type": "Person",
+      "name": "Jerry Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Mohammad Norouzi"
+    },
+    {
+      "@type": "Person",
+      "name": "Matt Hoffman"
+    },
+    {
+      "@type": "Person",
+      "name": "Ofir Nachum"
+    },
+    {
+      "@type": "Person",
+      "name": "George Tucker"
+    },
+    {
+      "@type": "Person",
+      "name": "Nicolas Heess"
+    },
+    {
+      "@type": "Person",
+      "name": "Nando de Freitas"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "8361bdfd6498d98017eac25fc6ba0391d4e61296d240c3e88c8a8624000ce644",
+  "word_count": 435,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/rl-unplugged-benchmarks-for-offline-reinforcement-learning",
+  "last_checked_at": "2026-11-16T11:06:13+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:13+00:00",
+  "content_updated_at": "2026-11-16T11:06:13+00:00",
+  "path": "articles/google/2020/263e60ff9ffbf109ccd1",
+  "classification_input_hash": "90097c34bc1a323a6a5fe3a9ffa40cedb16e05dcc70fab8188e74c5d5f18cf3c"
+}

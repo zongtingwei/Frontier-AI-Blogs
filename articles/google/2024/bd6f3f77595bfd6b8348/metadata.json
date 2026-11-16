@@ -1,0 +1,54 @@
+{
+  "id": "bd6f3f77595bfd6b8348",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/12/release-notes-12-13-202.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=751"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - December 13, 2024",
+  "published_at": "2024-12-13",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1713901179961742982",
+  "aliases": [],
+  "feed_published_at": "2024-12-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/12/release-notes-12-13-202.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/",
+      "label": "GitHub"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2024-12-13",
+  "content_hash": "95a2f138d66e2eb4ce78f367bfe21b70fa696a9ec31398b970d61d1a34b19b0c",
+  "word_count": 1153,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/12/release-notes-12-13-202.html",
+  "last_checked_at": "2026-11-16T11:09:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Now, with the help of auto enhancement, Drive’s document scanner will digitize paper documents into higher quality images much faster."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:57+00:00",
+  "content_updated_at": "2026-11-16T11:09:57+00:00",
+  "path": "articles/google/2024/bd6f3f77595bfd6b8348",
+  "classification_input_hash": "0cac50b49f1e5bf9dedc928d56f77c93ea379bb19ae122484d9b9a3e12935b2b"
+}

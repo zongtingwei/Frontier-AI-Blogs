@@ -1,0 +1,43 @@
+{
+  "id": "659f51f0d083c74b551a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/arkansas-partnerships",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "Partnering to strengthen the grid and support local communities in Arkansas",
+  "published_at": "2026-10-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/arkansas-partnerships",
+  "description": "Google is distributing $1.25M in grants to 10 West Memphis nonprofits to boost clean energy and job training. See how we are supporting the community.",
+  "author": {
+    "@type": "Person",
+    "name": "News from Google Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "30739395211149b7a9883975158462a586667926c52f0b5e26a2ccb067e59f88",
+  "word_count": 589,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/arkansas-partnerships",
+  "last_checked_at": "2026-11-16T11:17:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:35+00:00",
+  "content_updated_at": "2026-11-16T11:17:35+00:00",
+  "path": "articles/google/2026/659f51f0d083c74b551a",
+  "classification_input_hash": "6eafa3e5cd4c5678e023c60ece7dbb60927017f06b581f41e7b7554e2344cbeb"
+}

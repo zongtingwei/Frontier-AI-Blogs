@@ -1,0 +1,49 @@
+{
+  "id": "39364b0d3b08ed99f018",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-august-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-11-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:16+00:00",
+  "title": "Cloud Covered: What was new with Google Cloud in August",
+  "published_at": "2019-09-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-11-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-august-19",
+  "description": "In Google Cloud news this month: Google Maps Platform lets you climb a German mountain virtually, new hardware chips speed things up, and Macy’s goes with cloud",
+  "author": {
+    "@type": "Person",
+    "name": "Christine Cignoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d096e1f839e89e18a660631d5c49bd0af35a262ba2d8d990dcefe904d5ae68a6",
+  "word_count": 545,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-covered-what-was-new-with-google-cloud-in-august-19",
+  "last_checked_at": "2026-11-16T11:20:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Cloud Covered: What was new with Google Cloud in August",
+    "productivity": "Cloud Covered: What was new with Google Cloud in August"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:28+00:00",
+  "content_updated_at": "2026-11-16T11:20:28+00:00",
+  "path": "articles/google/2019/39364b0d3b08ed99f018",
+  "classification_input_hash": "0a317139b77f645a801a3cd529ae6341a446e44b1833fdd5b02ee8f9b587ad34"
+}

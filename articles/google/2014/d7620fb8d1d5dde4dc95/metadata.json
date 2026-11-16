@@ -1,0 +1,47 @@
+{
+  "id": "d7620fb8d1d5dde4dc95",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/10/adjust-image-color-and-filters-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Adjust image color and filters in Google Slides",
+  "published_at": "2014-10-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5712008302504956468",
+  "aliases": [],
+  "feed_published_at": "2014-10-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:29+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/10/adjust-image-color-and-filters-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-10-06",
+  "content_hash": "508b9f48d7b98491ab0e9fcd2ea2daf2c2e36672882c3fc6a6b445fe4f12b770",
+  "word_count": 158,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/10/adjust-image-color-and-filters-in.html",
+  "last_checked_at": "2026-11-16T11:13:29+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "People working with images in Google Slides on the web will now have the ability to adjust their color, transparency, brightness, and contrast."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:29+00:00",
+  "content_updated_at": "2026-11-16T11:13:29+00:00",
+  "path": "articles/google/2014/d7620fb8d1d5dde4dc95",
+  "classification_input_hash": "28559d787430c4b22dc02161076e900fe8c6a56512e5ff52360b21155527a30d"
+}

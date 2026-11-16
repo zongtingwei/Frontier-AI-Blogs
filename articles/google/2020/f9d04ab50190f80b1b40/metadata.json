@@ -1,0 +1,47 @@
+{
+  "id": "f9d04ab50190f80b1b40",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/10/new-groups-will-become-only-user.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2101"
+  ],
+  "title": "New Groups will become the only user experience beginning November 10, 2020",
+  "published_at": "2020-10-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8831185894621460230",
+  "aliases": [],
+  "feed_published_at": "2020-10-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/10/new-groups-will-become-only-user.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2020-10-12",
+  "content_hash": "487f6c4ecc467b92ae3e03bf8ec1b11e5c17696516dd2a1cac93ff6898df3403",
+  "word_count": 315,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/10/new-groups-will-become-only-user.html",
+  "last_checked_at": "2026-11-16T11:11:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "classic Groups will be turned off completely."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:43+00:00",
+  "content_updated_at": "2026-11-16T11:11:43+00:00",
+  "path": "articles/google/2020/f9d04ab50190f80b1b40",
+  "classification_input_hash": "23e8e563c03e99a9b109c8c8c561e98f8b7ae9f7db25a31af7982781a32ddfda"
+}

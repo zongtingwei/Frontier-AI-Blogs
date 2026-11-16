@@ -1,0 +1,58 @@
+{
+  "id": "f5640645c6c48c306d2e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/how-tech-can-make-health-science-accessible-everyone",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-09-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:08+00:00",
+  "title": "How tech can make health science accessible to everyone",
+  "published_at": "2019-09-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-09-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/how-tech-can-make-health-science-accessible-everyone",
+  "description": "If we can better share existing scientific knowledge with everyone, then we can help people live longer and healthier lives. As the medical lead for Google Fit, I help bring science-backed information to people in ways that can affect their day-to-day actions and, ultimately, improve their health.",
+  "author": {
+    "@type": "Person",
+    "name": "Kapil Parakh"
+  },
+  "resources": [
+    "https://health.gov/paguidelines/second-edition/report/pdf/PAG_Advisory_Committee_Report.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://health.gov/paguidelines/second-edition/report/pdf/PAG_Advisory_Committee_Report.pdf",
+      "label": "studies"
+    },
+    {
+      "url": "https://health.gov/paguidelines/second-edition/report/pdf/PAG_Advisory_Committee_Report.pdf",
+      "label": "The scientific report from the World Health Organization (WHO) and American Heart Association (AHA)"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "e2b38b10790b7703db57a06ebffb99ab65bdc4ee5bccab2f10ba97f6ff6c61c5",
+  "word_count": 634,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/how-tech-can-make-health-science-accessible-everyone",
+  "last_checked_at": "2026-11-16T11:12:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "The Google Fit team realized the need to convert the highly technical scientific guidelines for physical activity into actionable information that people can understand and incorporate into their lives."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:15+00:00",
+  "content_updated_at": "2026-11-16T11:12:15+00:00",
+  "path": "articles/google/2019/f5640645c6c48c306d2e",
+  "classification_input_hash": "75662c32291d8d8a7ed186e9184456683bf2914c09e87b6cbcb017ed8283f024"
+}

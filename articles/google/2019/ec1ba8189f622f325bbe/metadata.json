@@ -1,0 +1,79 @@
+{
+  "id": "ec1ba8189f622f325bbe",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/causal-bayesian-networks-a-flexible-tool-to-enable-fairer-machine-learning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:08+00:00",
+  "title": "Causal Bayesian Networks: A flexible tool to enable fairer machine learning",
+  "published_at": "2019-10-03",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/causal-bayesian-networks-a-flexible-tool-to-enable-fairer-machine-learning",
+  "description": "Decisions based on machine learning (ML) are potentially advantageous over human decisions, as they do not suffer from the same subjectivity, and can be more accurate and easier to analyse. At the sa…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Silvia Chiappa"
+    },
+    {
+      "@type": "Person",
+      "name": "William Isaac"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1802.08139",
+    "https://arxiv.org/abs/1907.06430",
+    "https://github.com/google-deepmind",
+    "https://pdfs.semanticscholar.org/c4bc/ad0bb58091ecf9204ddb5db7dce749b0d461.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://pdfs.semanticscholar.org/c4bc/ad0bb58091ecf9204ddb5db7dce749b0d461.pdf",
+      "label": "Bayesian"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.06430",
+      "label": "our first paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.08139",
+      "label": "second paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.06430",
+      "label": "A Causal Bayesian Networks Viewpoint on Fairness"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.08139",
+      "label": "Path-Specific Counterfactual Fairness"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "69d1286adeee75f15b7cbc3ba42986e0a00e256849f2a5187bec371ad6df08c4",
+  "word_count": 2339,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/causal-bayesian-networks-a-flexible-tool-to-enable-fairer-machine-learning",
+  "last_checked_at": "2026-11-16T11:03:14+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:14+00:00",
+  "content_updated_at": "2026-11-16T11:03:14+00:00",
+  "path": "articles/google/2019/ec1ba8189f622f325bbe",
+  "classification_input_hash": "e5a2163e1ea054fdfb7ada7724a3be2e0ac517c31b9d7c3644c62c855840e215"
+}

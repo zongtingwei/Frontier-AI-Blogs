@@ -1,0 +1,43 @@
+{
+  "id": "a1428b14a041af87a935",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-making-web-safer",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-03-29",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:16+00:00",
+  "title": "Transparency Report: Making the web a safer place",
+  "published_at": "2013-06-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-03-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-making-web-safer",
+  "description": "We're launching a new section on our report that will shed more light on the sources of malware and phishing attacks.",
+  "author": {
+    "@type": "Person",
+    "name": "Lucas Ballard"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a3433cf112f432e50ade4dae5028a82ce7ee82a727021d3361532a171d160940",
+  "word_count": 250,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-report-making-web-safer",
+  "last_checked_at": "2026-11-16T11:13:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:25+00:00",
+  "content_updated_at": "2026-11-16T11:13:25+00:00",
+  "path": "articles/google/2013/a1428b14a041af87a935",
+  "classification_input_hash": "25bfe3ba5925fe1ec1312400e6d7b1ff2d6f146f79a0e1d384c3bcfefa1e5e51"
+}

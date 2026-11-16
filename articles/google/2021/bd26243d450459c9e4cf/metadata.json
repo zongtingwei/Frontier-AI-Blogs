@@ -1,0 +1,43 @@
+{
+  "id": "bd26243d450459c9e4cf",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/delivering-10000-security-keys-high-risk-users",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-10-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:11:20+00:00",
+  "title": "Delivering 10,000 security keys to high risk users",
+  "published_at": "2021-10-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-10-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/delivering-10000-security-keys-high-risk-users",
+  "description": "Google’s Advanced Protection Program (APP) improves account security for highly visible at-risk groups, such as elected officials, political campaigns, human rights activists and journalists.",
+  "author": {
+    "@type": "Person",
+    "name": "Grace Hoyt"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9e7f982c5c2d66f8c3a8a74f5fe93de031addcf97a2e6b86a548bddc59b574bc",
+  "word_count": 753,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/delivering-10000-security-keys-high-risk-users",
+  "last_checked_at": "2026-11-16T11:11:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:27+00:00",
+  "content_updated_at": "2026-11-16T11:11:27+00:00",
+  "path": "articles/google/2021/bd26243d450459c9e4cf",
+  "classification_input_hash": "f3f8b6ba997d668e30c0e36f31a346865b1153f6065d29de7e2ec7ab3093d7ca"
+}

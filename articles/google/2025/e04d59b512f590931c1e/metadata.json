@@ -1,0 +1,43 @@
+{
+  "id": "e04d59b512f590931c1e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/families/google-approach-online-age-verification",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:23+00:00",
+  "title": "A conversation on smarter and safer age assurance for Europe",
+  "published_at": "2025-11-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/families/google-approach-online-age-verification",
+  "description": "Google outlines a risk-based approach to age verification that protects teens online without sacrificing privacy or access for everyone.",
+  "author": {
+    "@type": "Person",
+    "name": "Annette Kroeber-Riel"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "2aa000b09db25fe33a2a95d193acba174bdaf7539cd08394bdcd211332ef164c",
+  "word_count": 639,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/families/google-approach-online-age-verification",
+  "last_checked_at": "2026-11-16T11:09:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:28+00:00",
+  "content_updated_at": "2026-11-16T11:09:28+00:00",
+  "path": "articles/google/2025/e04d59b512f590931c1e",
+  "classification_input_hash": "e536a8f3b05c1fbd212c7b946ad6fd74676447d6947b9bc74ae28db7f957168e"
+}

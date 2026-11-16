@@ -1,0 +1,43 @@
+{
+  "id": "8a6ecf2de9220f6b948c",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-shopping",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-09",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "用 Gemini 讓購物變得更簡單",
+  "published_at": "2026-11-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-09",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-shopping",
+  "description": "台灣 Gemini 應用程式推出中文版全新購物功能，結合 Google 購物圖譜，透過日常對話就能獲得商品輪播推薦、跨網價格與規格比較表。",
+  "author": {
+    "@type": "Person",
+    "name": "Google Gemini 團隊"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "7eee8a3ed47b9187e137091a988e1a459d190ba0456a30d8cf1e04cbb2c85ee8",
+  "word_count": 473,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-shopping",
+  "last_checked_at": "2026-11-16T11:17:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:30+00:00",
+  "content_updated_at": "2026-11-16T11:17:30+00:00",
+  "path": "articles/google/2026/8a6ecf2de9220f6b948c",
+  "classification_input_hash": "fea65142e64af2d099b5623010234d142234e3bca4f34f02dd68856362be873b"
+}

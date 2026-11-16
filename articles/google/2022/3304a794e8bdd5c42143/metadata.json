@@ -1,0 +1,51 @@
+{
+  "id": "3304a794e8bdd5c42143",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Progressive Neural Networks",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.04671",
+  "canonical_url": "https://arxiv.org/pdf/1606.04671",
+  "final_url": "https://arxiv.org/pdf/1606.04671",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.04671"
+  ],
+  "published_at": "2022-10-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/3304a794e8bdd5c42143",
+  "content_hash": "c74fb50fca2d571c36366ebc576cdccde5e97b311e183ddac6b580e3b9d17e18",
+  "file_hash": "d7f4f1c7175529862ceefb3add4767a83350f089592a68f0a088a383cc8d38b6",
+  "file_path": "files/d7f4f1c7175529862ceefb3add4767a83350f089592a68f0a088a383cc8d38b6.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d7f4f1c7175529862ceefb3add4767a83350f089592a68f0a088a383cc8d38b6",
+      "content_hash": "c74fb50fca2d571c36366ebc576cdccde5e97b311e183ddac6b580e3b9d17e18",
+      "path": "files/d7f4f1c7175529862ceefb3add4767a83350f089592a68f0a088a383cc8d38b6.pdf",
+      "archived_at": "2026-11-16T15:28:42+00:00"
+    }
+  ],
+  "word_count": 7067,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:28:42+00:00",
+  "last_checked_at": "2026-11-16T15:28:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/ai-and-neuroscience-a-virtuous-circle"
+  ],
+  "content_updated_at": "2026-11-16T15:28:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:28:42+00:00"
+}

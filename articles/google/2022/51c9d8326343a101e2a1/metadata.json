@@ -1,0 +1,54 @@
+{
+  "id": "51c9d8326343a101e2a1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/health/dr-von-nguyens-temperature-check-on-public-health",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-08-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:56+00:00",
+  "title": "Dr. Von Nguyen’s temperature check on public health",
+  "published_at": "2022-08-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-08-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/health/dr-von-nguyens-temperature-check-on-public-health",
+  "description": "Google's Dr. Von Nguyen on climate change and public health",
+  "author": {
+    "@type": "Person",
+    "name": "Lauren Winer"
+  },
+  "resources": [
+    "https://github.com/GoogleCloudPlatform/covid-19-open-data/blob/main/docs/table-vaccination-access.md"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/GoogleCloudPlatform/covid-19-open-data/blob/main/docs/table-vaccination-access.md",
+      "label": "Access to Vaccines dataset"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "15e409f8ed652e026e3e90708c06ec0aeb810eef67c44c4d08ace97bff9984ca",
+  "word_count": 894,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/health/dr-von-nguyens-temperature-check-on-public-health",
+  "last_checked_at": "2026-11-16T11:11:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "My team and I are thinking a lot about the health implications of climate change, and how we can contribute to research and interventions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:03+00:00",
+  "content_updated_at": "2026-11-16T11:11:03+00:00",
+  "path": "articles/google/2022/51c9d8326343a101e2a1",
+  "classification_input_hash": "4e1f48d2e98ddc08c75a7d91357c6659cb295a620cd10ca93aa3b8df25929dcb"
+}

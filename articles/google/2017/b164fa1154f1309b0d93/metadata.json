@@ -1,0 +1,80 @@
+{
+  "id": "b164fa1154f1309b0d93",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/a-neural-approach-to-relational-reasoning",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-12-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:21+00:00",
+  "title": "A neural approach to relational reasoning",
+  "published_at": "2017-06-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-12-03",
+  "canonical_url": "https://deepmind.google/blog/a-neural-approach-to-relational-reasoning",
+  "description": "Consider the reader who pieces together the evidence in an Agatha Christie novel to predict the culprit of the crime, a child who runs ahead of her ball to prevent it rolling into a stream or even a …",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/1706.01427",
+    "https://arxiv.org/abs/1706.01433",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1706.01427",
+      "label": "A simple neural network module for relational reasoning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01433",
+      "label": "Visual Interaction Networks"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01427",
+      "label": "in the paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01433",
+      "label": "in our paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01427",
+      "label": "A simple neural network module for relational reasoning"
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.01433",
+      "label": "Visual Interaction Networks"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "588b860a16a938b8174c956fd8a388ca14f0b6e466f634f31528c8c46eef1edb",
+  "word_count": 1301,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/a-neural-approach-to-relational-reasoning",
+  "last_checked_at": "2026-11-16T11:09:23+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The RN-augmented network scored more than 95% on 18 of the 20 bAbI tasks, similar to existing state-of-the-art models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:23+00:00",
+  "content_updated_at": "2026-11-16T11:09:23+00:00",
+  "path": "articles/google/2017/b164fa1154f1309b0d93",
+  "classification_input_hash": "136915dfed5bcfb2390b29385036684c720a76a1928eef6185666b82c818f24f"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "9bb01a080bbc888cf2e7",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Gemini Robotics 1.5 Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-1-5-Tech-Report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 25 September 2025",
+  "date_source": null,
+  "path": "articles/google/undated/9bb01a080bbc888cf2e7",
+  "content_hash": "92c828fb4898ba8aabddf5acb0a105f2be6be48d0e17a54f7808aa84b8e61b4e",
+  "file_hash": "b41a2f732f4755c7564b973bcc6ff8aebf3bb9a9f163328437e89533d372b2f4",
+  "file_path": "files/b41a2f732f4755c7564b973bcc6ff8aebf3bb9a9f163328437e89533d372b2f4.pdf",
+  "pages": 62,
+  "extraction_quality": {
+    "pages": 62,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b41a2f732f4755c7564b973bcc6ff8aebf3bb9a9f163328437e89533d372b2f4",
+      "content_hash": "92c828fb4898ba8aabddf5acb0a105f2be6be48d0e17a54f7808aa84b8e61b4e",
+      "path": "files/b41a2f732f4755c7564b973bcc6ff8aebf3bb9a9f163328437e89533d372b2f4.pdf",
+      "archived_at": "2026-11-16T15:20:52+00:00"
+    }
+  ],
+  "word_count": 26666,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:52+00:00",
+  "last_checked_at": "2026-11-16T15:20:52+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world",
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:52+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:52+00:00"
+}

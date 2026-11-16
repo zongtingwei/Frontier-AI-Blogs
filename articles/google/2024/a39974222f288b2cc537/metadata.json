@@ -1,0 +1,47 @@
+{
+  "id": "a39974222f288b2cc537",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/05/generally-available-edit-client-side-encrypted-excel-files-with-google-sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Now generally available: Edit client-side encrypted Excel files in Google Sheets",
+  "published_at": "2024-05-28",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-899287119044708496",
+  "aliases": [],
+  "feed_published_at": "2024-05-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/05/generally-available-edit-client-side-encrypted-excel-files-with-google-sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-05-28",
+  "content_hash": "f8376bb2d304f7bb100b6d84e046234133d820f83aee2c0521753341a3c78025",
+  "word_count": 265,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/05/generally-available-edit-client-side-encrypted-excel-files-with-google-sheets.html",
+  "last_checked_at": "2026-11-16T11:10:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "the ability to view and edit client-side encrypted Excel files with Google Sheets"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:13+00:00",
+  "content_updated_at": "2026-11-16T11:10:13+00:00",
+  "path": "articles/google/2024/a39974222f288b2cc537",
+  "classification_input_hash": "be074d03782cdde5c8ef92445c4baea4e2d935699286273f3197904c462761e0"
+}

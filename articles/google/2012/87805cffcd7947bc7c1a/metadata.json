@@ -1,0 +1,43 @@
+{
+  "id": "87805cffcd7947bc7c1a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-for-copyright-removals-in",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-04-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:06+00:00",
+  "title": "Transparency for copyright removals in search",
+  "published_at": "2012-05-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-04-25",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-for-copyright-removals-in",
+  "description": "Today we’re expanding the Transparency Report with a new section on copyright.",
+  "author": {
+    "@type": "Person",
+    "name": "Fred von Lohmann"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d4fda555ae12ba3681b5e3ba5d2a3028863e31aab066d64eaf4718d0b05a893a",
+  "word_count": 806,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/transparency-for-copyright-removals-in",
+  "last_checked_at": "2026-11-16T11:13:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:13+00:00",
+  "content_updated_at": "2026-11-16T11:13:13+00:00",
+  "path": "articles/google/2012/87805cffcd7947bc7c1a",
+  "classification_input_hash": "817ccbbea1ebd02383b0b772692c7634e59422b958411387b6a152e202dfe68b"
+}

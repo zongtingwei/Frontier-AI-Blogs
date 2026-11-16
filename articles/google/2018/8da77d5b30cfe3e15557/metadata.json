@@ -1,0 +1,78 @@
+{
+  "id": "8da77d5b30cfe3e15557",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:20+00:00",
+  "title": "AlphaZero: Shedding new light on chess, shogi, and Go",
+  "published_at": "2018-12-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go",
+  "description": "In late 2017 we introduced AlphaZero, a single system that taught itself from scratch how to master the games of chess, shogi (Japanese chess), and Go, beating a world-champion program in each case. …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "David Silver"
+    },
+    {
+      "@type": "Person",
+      "name": "Thomas Hubert"
+    },
+    {
+      "@type": "Person",
+      "name": "Julian Schrittwieser"
+    },
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/1712.01815",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/1712.01815",
+      "label": "introduced AlphaZero"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf",
+      "label": "Open Access version here"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphazero-shedding-new-light-on-chess-shogi-and-go/alphazero_preprint.pdf",
+      "label": "Open Access version of the paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "63063d4807154e18eabc388c4fcbbdcb58b6d9d8c77ffae2753c82417f04d6fb",
+  "word_count": 1752,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphazero-shedding-new-light-on-chess-shogi-and-go",
+  "last_checked_at": "2026-11-16T11:03:27+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:27+00:00",
+  "content_updated_at": "2026-11-16T11:03:27+00:00",
+  "path": "articles/google/2018/8da77d5b30cfe3e15557",
+  "classification_input_hash": "87c2e8cf8d68c25cab846d90a4ee253e88fc5951abf821658834a2b6f11628c5"
+}

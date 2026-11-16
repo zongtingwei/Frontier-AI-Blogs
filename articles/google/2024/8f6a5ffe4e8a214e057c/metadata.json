@@ -1,0 +1,47 @@
+{
+  "id": "8f6a5ffe4e8a214e057c",
+  "source": "google-chinese",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:24+00:00",
+  "url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-app-extension-expansion",
+  "discovered_via": [
+    "https://blog.google/intl/zh-tw/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-12-04",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:48+00:00",
+  "title": "Gemini 應用程式與擴充功能正式支援繁體中文",
+  "published_at": "2024-05-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-12-04",
+  "canonical_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-app-extension-expansion",
+  "description": "Google Gemini 擴大支援繁體中文，讓更多使用者能使用 Gemini 的 AI 功能。現在，你可以透過 Gemini 應用程式或網頁瀏覽器，用自然語言與 Gemini 互動，獲得更個人化的協助。",
+  "author": {
+    "@type": "Person",
+    "name": "Jules Walter"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "zh-tw",
+  "content_hash": "fd1cd3ad00ec9c54400627450405d5fc42c55e7d282527cf4c44a0e6a80dd704",
+  "word_count": 546,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-app-extension-expansion",
+  "last_checked_at": "2026-11-16T11:19:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "請 Gemini 從 Gmail 中尋找大家都能配合的時間、依據合適時間跟旅行地點查詢航班與住宿資訊"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:59+00:00",
+  "content_updated_at": "2026-11-16T11:19:59+00:00",
+  "path": "articles/google/2024/8f6a5ffe4e8a214e057c",
+  "classification_input_hash": "c2c0575f245e252927e4bd169bef5c2deccff1447912c59f68e9f3bc5aaffd46"
+}

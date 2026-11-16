@@ -1,0 +1,43 @@
+{
+  "id": "11bac33a337f44731ac5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/keeping-our-network-infrastructure-strong-amid-covid-19",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2020-04-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:21+00:00",
+  "title": "Keeping our network infrastructure strong amid COVID-19",
+  "published_at": "2020-03-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2020-04-20",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/keeping-our-network-infrastructure-strong-amid-covid-19",
+  "description": "To help during the covid-19 outbreak, we continue to operate the global Google network infrastructure so you can stay informed and connected.",
+  "author": {
+    "@type": "Person",
+    "name": "Urs Hölzle"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c04d0d8f864e5c268411091e429bda5b05c0b2f9fe5a1602e3d10474cf1f26ad",
+  "word_count": 469,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/keeping-our-network-infrastructure-strong-amid-covid-19",
+  "last_checked_at": "2026-11-16T11:20:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:33+00:00",
+  "content_updated_at": "2026-11-16T11:20:33+00:00",
+  "path": "articles/google/2020/11bac33a337f44731ac5",
+  "classification_input_hash": "bdd613b44a504c0a9c0b1f3308ab77d80fe798bc7783528310a29f953c37ae4a"
+}

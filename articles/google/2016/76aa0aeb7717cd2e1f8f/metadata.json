@@ -1,0 +1,52 @@
+{
+  "id": "76aa0aeb7717cd2e1f8f",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Learning to learn by gradient descent by gradient descent",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.04474",
+  "canonical_url": "https://arxiv.org/pdf/1606.04474",
+  "final_url": "https://arxiv.org/pdf/1606.04474",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.04474"
+  ],
+  "published_at": "2016-11-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/76aa0aeb7717cd2e1f8f",
+  "content_hash": "40d7400c96ad597d7d0adfa279c9fa8bec987548e330f4938a51659a569de669",
+  "file_hash": "ebeda654574bb69a345ab953e0f163e06f077b70892e2b79444580fae86270ba",
+  "file_path": "files/ebeda654574bb69a345ab953e0f163e06f077b70892e2b79444580fae86270ba.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ebeda654574bb69a345ab953e0f163e06f077b70892e2b79444580fae86270ba",
+      "content_hash": "40d7400c96ad597d7d0adfa279c9fa8bec987548e330f4938a51659a569de669",
+      "path": "files/ebeda654574bb69a345ab953e0f163e06f077b70892e2b79444580fae86270ba.pdf",
+      "archived_at": "2026-11-16T15:24:22+00:00"
+    }
+  ],
+  "word_count": 7066,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:24:22+00:00",
+  "last_checked_at": "2026-11-16T15:24:22+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-2",
+    "https://deepmind.google/blog/open-sourcing-sonnet-a-new-library-for-constructing-neural-networks"
+  ],
+  "content_updated_at": "2026-11-16T15:24:22+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:24:22+00:00"
+}

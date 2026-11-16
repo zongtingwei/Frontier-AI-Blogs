@@ -1,0 +1,47 @@
+{
+  "id": "e33fdfc4788f854777ae",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/05/keyboard-shortcut-improvements-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Cut, copy and paste files using keyboard shortcuts in Google Drive Web",
+  "published_at": "2022-05-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3998493243889067011",
+  "aliases": [],
+  "feed_published_at": "2022-05-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/05/keyboard-shortcut-improvements-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-05-26",
+  "content_hash": "bbf481f3716d3bb2dddc80b1d4d785c61a2b20234b1b64d1dc0dfe2bdb755801",
+  "word_count": 245,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/05/keyboard-shortcut-improvements-google-drive.html",
+  "last_checked_at": "2026-11-16T11:11:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This saves you time by allowing you to copy one or more files and move them to new locations in Drive, and across multiple tabs, with fewer clicks."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:01+00:00",
+  "content_updated_at": "2026-11-16T11:11:01+00:00",
+  "path": "articles/google/2022/e33fdfc4788f854777ae",
+  "classification_input_hash": "eaa7861553b49c86f3831df0a767675d180b95983b5ac079969cb80b8b7c37a1"
+}

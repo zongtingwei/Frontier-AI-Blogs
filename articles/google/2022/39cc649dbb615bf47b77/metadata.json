@@ -1,0 +1,78 @@
+{
+  "id": "39cc649dbb615bf47b77",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/building-interactive-agents-in-video-game-worlds",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:34+00:00",
+  "title": "Building interactive agents in video game worlds",
+  "published_at": "2022-11-23",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/building-interactive-agents-in-video-game-worlds",
+  "description": "Most artificial intelligence (AI) researchers now believe that writing computer code which can capture the nuances of situated interactions is impossible. Alternatively, modern machine learning (ML) …",
+  "author": {
+    "@type": "Person",
+    "name": ""
+  },
+  "resources": [
+    "https://arxiv.org/abs/2012.05672",
+    "https://arxiv.org/abs/2112.03763",
+    "https://arxiv.org/abs/2204.05862",
+    "https://arxiv.org/abs/2211.11602",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2211.11602",
+      "label": "publishing a paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.05672",
+      "label": "Imitating Interactive Intelligence"
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.03763",
+      "label": "Creating Multimodal Interactive Agents with Imitation and Self-Supervised Learning"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.05862",
+      "label": "training assistants with RL from human feedback"
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.11602",
+      "label": "our latest paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "71f8338ab7e93b4460520af0f0a6d42c4334e26a766a9a843c1db0095ec13934",
+  "word_count": 1830,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/building-interactive-agents-in-video-game-worlds",
+  "last_checked_at": "2026-11-16T11:03:41+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "As they acted and spoke in the environment, our trained reward model scored their behaviour, and we used an RL algorithm to optimise agent performance."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:41+00:00",
+  "content_updated_at": "2026-11-16T11:03:41+00:00",
+  "path": "articles/google/2022/39cc649dbb615bf47b77",
+  "classification_input_hash": "1df05fcc509d534b6ff548d1b89085ff70d59f745370d4158e42e535c83c6782"
+}

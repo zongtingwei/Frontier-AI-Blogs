@@ -1,0 +1,47 @@
+{
+  "id": "f6ecab9b7e906e30aab7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/09/gemini-in-google-chrome-admin-settings-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Gemini in Chrome will soon be generally available, pre-configure access for end users in advance",
+  "published_at": "2025-09-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8927374708309111844",
+  "aliases": [],
+  "feed_published_at": "2025-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/09/gemini-in-google-chrome-admin-settings-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-18",
+  "content_hash": "77817e9de47244658928107b9ec99134ab89833aca5be84b7fd322c8977c0f0b",
+  "word_count": 707,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/09/gemini-in-google-chrome-admin-settings-available.html",
+  "last_checked_at": "2026-11-16T11:09:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature will be ON by default unless you have already disabled the Gemini app service. It can be turned on/off at the domain, OU, or group level."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:34+00:00",
+  "content_updated_at": "2026-11-16T11:09:34+00:00",
+  "path": "articles/google/2025/f6ecab9b7e906e30aab7",
+  "classification_input_hash": "8b9aecbb9c47477dc30c51e43a72b86c6230cea31d1df89dfc65ec9ce3b71030"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "1cc17074eb332bd3f6fa",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/replay-in-biological-and-artificial-neural-networks",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-06",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:04:32+00:00",
+  "title": "Replay in biological and artificial neural networks",
+  "published_at": "2019-09-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/replay-in-biological-and-artificial-neural-networks",
+  "description": "Our waking and sleeping lives are punctuated by fragments of recalled memories: a sudden connection in the shower between seemingly disparate thoughts, or an ill-fated choice decades ago that haunts …",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zeb Kurth-Nelson"
+    },
+    {
+      "@type": "Person",
+      "name": "Will Dabney"
+    }
+  ],
+  "resources": [
+    "http://www.incompleteideas.net/lin-92.pdf",
+    "http://www.talfanevans.co.uk/Neurips_2019/coordinated_hippocampal_entorhinal_replay_as_structural_inference.pdf",
+    "https://arxiv.org/abs/1511.05952",
+    "https://arxiv.org/abs/1707.01495",
+    "https://arxiv.org/abs/1802.01561",
+    "https://arxiv.org/pdf/1705.08690.pdf",
+    "https://arxiv.org/pdf/1809.10635.pdf",
+    "https://github.com/google-deepmind",
+    "https://papers.nips.cc/paper/1409-generalized-prioritized-sweeping.pdf",
+    "https://www.aaai.org/Papers/AAAI/1991/AAAI91-122.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.aaai.org/Papers/AAAI/1991/AAAI91-122.pdf",
+      "label": "experience replay"
+    },
+    {
+      "url": "https://www.aaai.org/Papers/AAAI/1991/AAAI91-122.pdf",
+      "label": "experience"
+    },
+    {
+      "url": "http://www.incompleteideas.net/lin-92.pdf",
+      "label": "replay"
+    },
+    {
+      "url": "https://papers.nips.cc/paper/1409-generalized-prioritized-sweeping.pdf",
+      "label": "replaying"
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.05952",
+      "label": "the"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.01561",
+      "label": "combining experiences"
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.01495",
+      "label": "different behaviours"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1809.10635.pdf",
+      "label": "generated"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1705.08690.pdf",
+      "label": "learned"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1705.08690.pdf",
+      "label": "model"
+    },
+    {
+      "url": "http://www.talfanevans.co.uk/Neurips_2019/coordinated_hippocampal_entorhinal_replay_as_structural_inference.pdf",
+      "label": "built"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "33dd48261a8d1740efbdc449bf1bd504379ede9d4b67eb2abc517c6819b0c3b2",
+  "word_count": 2081,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/replay-in-biological-and-artificial-neural-networks",
+  "last_checked_at": "2026-11-16T11:04:40+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "Neural replay sequences were originally discovered by studying the hippocampus in rats."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:04:40+00:00",
+  "content_updated_at": "2026-11-16T11:04:40+00:00",
+  "path": "articles/google/2019/1cc17074eb332bd3f6fa",
+  "classification_input_hash": "126a05e760262a50dfd7a233a8a251d549bff6e6a7b62df7ff385b379622d32a"
+}

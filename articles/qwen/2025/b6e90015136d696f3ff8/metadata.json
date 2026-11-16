@@ -1,0 +1,62 @@
+{
+  "id": "b6e90015136d696f3ff8",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qvq-max-preview",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qvq-max-preview",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qvq-max-preview"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:37+00:00",
+  "title": "QVQ-Max: Think with Evidence",
+  "published_at": "2025-03-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-03-28",
+  "canonical_url": "https://qwenlm.github.io/blog/qvq-max-preview",
+  "description": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD\nIntroduction Last December, we launched QVQ-72B-Preview as an exploratory model, but it had many issues. Today, we are officially releasing the first version of QVQ-Max, our visual reasoning model. This model can not only “understand” the content in images and videos but also analyze and reason with this information to provide solutions. From math problems to everyday questions, from programming code to artistic creation, QVQ-Max has demonstrated impressive capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/QwenLM/Qwen2.5-VL",
+    "https://huggingface.co/collections/Qwen/qwen25-vl-6795ffac22b334a837c0f9a5"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2.5-VL",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/collections/Qwen/qwen25-vl-6795ffac22b334a837c0f9a5",
+      "label": "HUGGING FACE"
+    }
+  ],
+  "language": "en",
+  "content_hash": "5b91496da486fa86592499597a93ab9efde131e4872d3911fbea6a51eaf99ac3",
+  "word_count": 810,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qvq-max-preview",
+  "last_checked_at": "2026-11-16T11:13:44+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-6c28\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This model can not only “understand” the content in images and videos but also analyze and reason with this information to provide solutions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:44+00:00",
+  "content_updated_at": "2026-11-16T11:13:44+00:00",
+  "path": "articles/qwen/2025/b6e90015136d696f3ff8",
+  "classification_input_hash": "d6fb41bbab6e264b2ccc7ae5f07d336f3d75f215404cf80038c943f49b4b34a2"
+}

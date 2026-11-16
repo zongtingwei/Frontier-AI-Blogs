@@ -1,0 +1,49 @@
+{
+  "id": "9b123d6e9438bc8b4e91",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/03/use-help-me-schedule-in-gmail-to-easily-set-up-a-meeting-time-with-multiple-guests.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=301"
+  ],
+  "title": "Use Help me schedule in Gmail to easily set up a meeting time with multiple guests",
+  "published_at": "2026-03-12",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-367339519590552867",
+  "aliases": [],
+  "feed_published_at": "2026-03-12",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:06:14+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/03/use-help-me-schedule-in-gmail-to-easily-set-up-a-meeting-time-with-multiple-guests.html",
+  "language": "en",
+  "page_published_at": "2026-03-12",
+  "content_hash": "03a887f232616fffb98ef801a9f7ebc51205d729cd587abd527fa402e88854ad",
+  "word_count": 404,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/03/use-help-me-schedule-in-gmail-to-easily-set-up-a-meeting-time-with-multiple-guests.html",
+  "last_checked_at": "2026-11-16T11:06:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Gemini in Gmail detects when you are trying to coordinate a time within an email and will surface a Help me schedule button in the toolbar.",
+    "productivity": "Once a recipient selects a time, a Calendar invite is automatically sent to all guests."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:14+00:00",
+  "content_updated_at": "2026-11-16T11:06:14+00:00",
+  "path": "articles/google/2026/9b123d6e9438bc8b4e91",
+  "classification_input_hash": "fd64b28fb4628d3a2a59b1ba82fab6c2b3b0f8755ae241bb7098144191a69b2b"
+}

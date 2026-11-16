@@ -1,0 +1,51 @@
+{
+  "id": "5001a8693fd08c68ca75",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Reconstructing Training Data with Informed Adversaries",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2201.04845",
+  "canonical_url": "https://arxiv.org/pdf/2201.04845",
+  "final_url": "https://arxiv.org/pdf/2201.04845",
+  "aliases": [
+    "https://arxiv.org/pdf/2201.04845"
+  ],
+  "published_at": "2022-04-25",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/5001a8693fd08c68ca75",
+  "content_hash": "adbc8202552453dcd7ded0f90e1fdea731987f1a73750062b064d4c6f67e8093",
+  "file_hash": "275e1350e9fba1ce24fb4584339c54e1d865d98e1a83f6b0954b6dbfc09c7407",
+  "file_path": "files/275e1350e9fba1ce24fb4584339c54e1d865d98e1a83f6b0954b6dbfc09c7407.pdf",
+  "pages": 25,
+  "extraction_quality": {
+    "pages": 25,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "275e1350e9fba1ce24fb4584339c54e1d865d98e1a83f6b0954b6dbfc09c7407",
+      "content_hash": "adbc8202552453dcd7ded0f90e1fdea731987f1a73750062b064d4c6f67e8093",
+      "path": "files/275e1350e9fba1ce24fb4584339c54e1d865d98e1a83f6b0954b6dbfc09c7407.pdf",
+      "archived_at": "2026-11-16T15:30:42+00:00"
+    }
+  ],
+  "word_count": 20143,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:30:42+00:00",
+  "last_checked_at": "2026-11-16T15:30:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/unlocking-high-accuracy-differentially-private-image-classification-through-scale"
+  ],
+  "content_updated_at": "2026-11-16T15:30:42+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:30:42+00:00"
+}

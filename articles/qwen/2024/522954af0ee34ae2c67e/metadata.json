@@ -1,0 +1,216 @@
+{
+  "id": "522954af0ee34ae2c67e",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen2",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen2",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen2"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:45+00:00",
+  "title": "Hello Qwen2",
+  "published_at": "2024-06-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-07-16",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen2",
+  "description": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD\nIntroduction After months of efforts, we are pleased to announce the evolution from Qwen1.5 to Qwen2. This time, we bring to you:\nPretrained and instruction-tuned models of 5 sizes, including Qwen2-0.5B, Qwen2-1.5B, Qwen2-7B, Qwen2-57B-A14B, and Qwen2-72B; Having been trained on data in 27 additional languages besides English and Chinese; State-of-the-art performance in a large number of benchmark evaluations; Significantly improved performance in coding and mathematics; Extended context length support up to 128K tokens with Qwen2-7B-Instruct and Qwen2-72B-Instruct.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2210.03057",
+    "https://arxiv.org/abs/2309.00071",
+    "https://arxiv.org/abs/2402.17463",
+    "https://arxiv.org/pdf/2308.01825",
+    "https://arxiv.org/pdf/2401.12474",
+    "https://arxiv.org/pdf/2405.17931",
+    "https://github.com/AutoGPTQ/AutoGPTQ",
+    "https://github.com/InternLM/xtuner",
+    "https://github.com/NVIDIA/TensorRT-LLM",
+    "https://github.com/OpenAccess-AI-Collective/axolotl",
+    "https://github.com/OpenBuddy/OpenBuddy",
+    "https://github.com/OpenDevin/OpenDevin/",
+    "https://github.com/QwenLM/Qwen2",
+    "https://github.com/casper-hansen/AutoAWQ",
+    "https://github.com/ggerganov/llama.cpp",
+    "https://github.com/gkamradt/LLMTest_NeedleInAHaystack",
+    "https://github.com/hiyouga/LLaMA-Factory",
+    "https://github.com/huggingface/text-generation-inference",
+    "https://github.com/intel/neural-compressor",
+    "https://github.com/ml-explore/mlx",
+    "https://github.com/modelscope/swift",
+    "https://github.com/nlp-uoregon/mlmm-evaluation",
+    "https://github.com/openvinotoolkit/openvino",
+    "https://github.com/sgl-project/sglang",
+    "https://github.com/skypilot-org/skypilot",
+    "https://github.com/verazuo/jailbreak_llms/tree/main",
+    "https://github.com/vllm-project/vllm",
+    "https://github.com/yangjianxin1/Firefly",
+    "https://huggingface.co/Qwen",
+    "https://huggingface.co/cognitivecomputations",
+    "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard",
+    "https://huggingface.co/spaces/Qwen/Qwen2-72B-Instruct"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen2",
+      "label": "GITHUB"
+    },
+    {
+      "url": "https://huggingface.co/Qwen",
+      "label": "HUGGING FACE"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen2-72B-Instruct",
+      "label": "DEMO"
+    },
+    {
+      "url": "https://github.com/gkamradt/LLMTest_NeedleInAHaystack",
+      "label": "Needle in a Haystack"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2308.01825",
+      "label": "rejection sampling"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2401.12474",
+      "label": "scalable oversight"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.17931",
+      "label": "Online Merging Optimizer"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.00071",
+      "label": "YARN"
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.17463",
+      "label": "Dual Chunk Attention"
+    },
+    {
+      "url": "https://github.com/gkamradt/LLMTest_NeedleInAHaystack",
+      "label": "Needle in a Haystack"
+    },
+    {
+      "url": "https://github.com/verazuo/jailbreak_llms/tree/main",
+      "label": "Jailbreak"
+    },
+    {
+      "url": "https://github.com/OpenAccess-AI-Collective/axolotl",
+      "label": "Axolotl"
+    },
+    {
+      "url": "https://github.com/hiyouga/LLaMA-Factory",
+      "label": "Llama-Factory"
+    },
+    {
+      "url": "https://github.com/yangjianxin1/Firefly",
+      "label": "Firefly"
+    },
+    {
+      "url": "https://github.com/modelscope/swift",
+      "label": "Swift"
+    },
+    {
+      "url": "https://github.com/InternLM/xtuner",
+      "label": "XTuner"
+    },
+    {
+      "url": "https://github.com/AutoGPTQ/AutoGPTQ",
+      "label": "AutoGPTQ"
+    },
+    {
+      "url": "https://github.com/casper-hansen/AutoAWQ",
+      "label": "AutoAWQ"
+    },
+    {
+      "url": "https://github.com/intel/neural-compressor",
+      "label": "Neural Compressor"
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm",
+      "label": "vLLM"
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang",
+      "label": "SGL"
+    },
+    {
+      "url": "https://github.com/skypilot-org/skypilot",
+      "label": "SkyPilot"
+    },
+    {
+      "url": "https://github.com/NVIDIA/TensorRT-LLM",
+      "label": "TensorRT-LLM"
+    },
+    {
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "label": "OpenVino"
+    },
+    {
+      "url": "https://github.com/huggingface/text-generation-inference",
+      "label": "TGI"
+    },
+    {
+      "url": "https://github.com/ml-explore/mlx",
+      "label": "MLX"
+    },
+    {
+      "url": "https://github.com/ggerganov/llama.cpp",
+      "label": "Llama.cpp"
+    },
+    {
+      "url": "https://github.com/OpenDevin/OpenDevin/",
+      "label": "OpenDevin"
+    },
+    {
+      "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard",
+      "label": "Open LLM Leaderboard"
+    },
+    {
+      "url": "https://huggingface.co/cognitivecomputations",
+      "label": "Dolphin"
+    },
+    {
+      "url": "https://github.com/OpenBuddy/OpenBuddy",
+      "label": "Openbuddy"
+    },
+    {
+      "url": "https://github.com/nlp-uoregon/mlmm-evaluation",
+      "label": "M-MMLU"
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.03057",
+      "label": "MGSM"
+    }
+  ],
+  "language": "en",
+  "content_hash": "72db5bf1814644b4a01715c39a9d1763783d5317a573af56829c10dc8fcbe77e",
+  "word_count": 4745,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen2",
+  "last_checked_at": "2026-11-16T11:13:52+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-1b736\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The Qwen2 series include base and instruction-tuned models of 5 sizes, including Qwen2-0.5B, Qwen2-1.5B, Qwen2-7B, Qwen2-57B-A14B, Qwen2-72B."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:52+00:00",
+  "content_updated_at": "2026-11-16T11:13:52+00:00",
+  "path": "articles/qwen/2024/522954af0ee34ae2c67e",
+  "classification_input_hash": "0d4c1775e4095db148f075047f1368508ae5529d94e2cc586cefae8d5db01adb"
+}

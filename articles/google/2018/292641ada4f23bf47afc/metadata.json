@@ -1,0 +1,43 @@
+{
+  "id": "292641ada4f23bf47afc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/fighting-fire-machine-learning-two-students-use-tensorflow-predict-wildfires",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:50+00:00",
+  "title": "Fighting fire with machine learning: two students use TensorFlow to predict wildfires",
+  "published_at": "2018-06-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/fighting-fire-machine-learning-two-students-use-tensorflow-predict-wildfires",
+  "description": "Aditya Shah and Sanjana Shah, two high school students from Cupertino, CA, used TensorFlow to build a device that can help predict where wildfires are most likely to occur.",
+  "author": {
+    "@type": "Person",
+    "name": "Aditya Shah"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b5578f44d1df69ffed81caabce3ebc42b45378f78012155faeb8473423441829",
+  "word_count": 619,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/fighting-fire-machine-learning-two-students-use-tensorflow-predict-wildfires",
+  "last_checked_at": "2026-11-16T11:08:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:57+00:00",
+  "content_updated_at": "2026-11-16T11:08:57+00:00",
+  "path": "articles/google/2018/292641ada4f23bf47afc",
+  "classification_input_hash": "ec56cef1cf36080ff5568e07ab306a878549a04fb32903fa56fc6c4471a88670"
+}

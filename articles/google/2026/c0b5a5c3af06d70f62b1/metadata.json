@@ -1,0 +1,47 @@
+{
+  "id": "c0b5a5c3af06d70f62b1",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/point-in-time-editing-now-available-in-Google-Vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Point-in-time editing now available in Google Vids",
+  "published_at": "2026-10-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9015080935302194828",
+  "aliases": [],
+  "feed_published_at": "2026-10-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/point-in-time-editing-now-available-in-Google-Vids.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-10-06",
+  "content_hash": "8b94d8ae33fd3684d69b10a873651398839934f69c2032746dce73f9da35819e",
+  "word_count": 375,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/point-in-time-editing-now-available-in-Google-Vids.html",
+  "last_checked_at": "2026-11-16T11:02:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users no longer need to split scenes into smaller segments simply to manage multiple timed objects, making it easier to build multi-layered content like captions, lower thirds, and media overlays."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:33+00:00",
+  "content_updated_at": "2026-11-16T11:02:33+00:00",
+  "path": "articles/google/2026/c0b5a5c3af06d70f62b1",
+  "classification_input_hash": "231eb200762deab19c01044c6f8b9a51b2907494c0a15271bbc4402182e33a66"
+}

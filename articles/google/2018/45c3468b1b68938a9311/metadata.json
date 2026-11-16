@@ -1,0 +1,51 @@
+{
+  "id": "45c3468b1b68938a9311",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Many Paths to Equilibrium: GANs Do Not Need to Decrease a Divergence at Every Step",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1710.08446",
+  "canonical_url": "https://arxiv.org/pdf/1710.08446",
+  "final_url": "https://arxiv.org/pdf/1710.08446",
+  "aliases": [
+    "https://arxiv.org/pdf/1710.08446"
+  ],
+  "published_at": "2018-02-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/45c3468b1b68938a9311",
+  "content_hash": "ea46850db69794a59e0b762c3a8be3752940cdde811147e1286f021ebbce8c86",
+  "file_hash": "0bd58d03d4e8f56ead1ca9469ebdaed288f081f2aedfe940ca103ea36dc2cbb4",
+  "file_path": "files/0bd58d03d4e8f56ead1ca9469ebdaed288f081f2aedfe940ca103ea36dc2cbb4.pdf",
+  "pages": 21,
+  "extraction_quality": {
+    "pages": 21,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "0bd58d03d4e8f56ead1ca9469ebdaed288f081f2aedfe940ca103ea36dc2cbb4",
+      "content_hash": "ea46850db69794a59e0b762c3a8be3752940cdde811147e1286f021ebbce8c86",
+      "path": "files/0bd58d03d4e8f56ead1ca9469ebdaed288f081f2aedfe940ca103ea36dc2cbb4.pdf",
+      "archived_at": "2026-11-16T15:25:44+00:00"
+    }
+  ],
+  "word_count": 7764,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:25:44+00:00",
+  "last_checked_at": "2026-11-16T15:25:44+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
+  ],
+  "content_updated_at": "2026-11-16T15:25:44+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:25:44+00:00"
+}

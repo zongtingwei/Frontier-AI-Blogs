@@ -1,0 +1,49 @@
+{
+  "id": "e84a66d88ddaa42ed521",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/07/work-reimagined-gsuite.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Work reimagined: new ways to collaborate safer, smarter and simpler with G Suite",
+  "published_at": "2018-07-24",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5800830010420926524",
+  "aliases": [],
+  "feed_published_at": "2018-07-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/07/work-reimagined-gsuite.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-07-24",
+  "content_hash": "7f76338da21a7da654c2c45238245612113800d99cc984920ab4c2438b6f7d75",
+  "word_count": 1608,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/07/work-reimagined-gsuite.html",
+  "last_checked_at": "2026-11-16T11:12:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It processes hundreds of millions of messages daily and already drives more than 10 percent of email replies.",
+    "productivity": "Smart Compose intelligently autocompletes your emails; it can fill in greetings, sign offs and common phrases"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:36+00:00",
+  "content_updated_at": "2026-11-16T11:12:36+00:00",
+  "path": "articles/google/2018/e84a66d88ddaa42ed521",
+  "classification_input_hash": "dc5381da87515cb13359dcceb3240dbd14f9a9cd729d0688388edf984c48a90a"
+}

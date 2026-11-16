@@ -1,0 +1,47 @@
+{
+  "id": "061b1b3ad158461d7cc0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-workplace-examples",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:05+00:00",
+  "title": "14 ways Googlers use AI to work smarter",
+  "published_at": "2025-08-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-workplace-examples",
+  "description": "14 examples of how Googlers are using tools like Gemini and Imagen to save time, spark new ideas and build more helpful products.",
+  "author": {
+    "@type": "Person",
+    "name": "Jen Fitzpatrick"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "369a74c7d82840d02624bd1f86a0e8378786f53614dd694c9caaddf2d3d439ad",
+  "word_count": 863,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-workplace-examples",
+  "last_checked_at": "2026-11-16T11:09:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Beyond just writing code, AI helps engineers throughout the entire development lifecycle, including code reviews, testing and migrations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:12+00:00",
+  "content_updated_at": "2026-11-16T11:09:12+00:00",
+  "path": "articles/google/2025/061b1b3ad158461d7cc0",
+  "classification_input_hash": "e7d124b6331637269bb55957efa531c1703f1519bea331ff66564d41b4ee905b"
+}

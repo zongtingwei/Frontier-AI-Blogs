@@ -1,0 +1,49 @@
+{
+  "id": "4ca5042e690d6cce0202",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-for-disease-management-in-nature",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:49+00:00",
+  "title": "New research shows how AMIE, our medical AI, could help manage health conditions.",
+  "published_at": "2026-06-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-22",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-for-disease-management-in-nature",
+  "description": "Research in “Nature” shows our conversational AI system matches primary care physicians in complex disease management.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Schaekermann"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "00bb03e040bb8b56459b17c19ddc8c50ea90f2651f96d1834671975404be156b",
+  "word_count": 289,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-for-disease-management-in-nature",
+  "last_checked_at": "2026-11-16T11:18:00+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Using the long-context capabilities of Gemini models, AMIE for disease management features an empathetic dialogue agent for real-time patient conversations and a deep-thinking management reasoning agent",
+    "life-sciences": "In this blinded study with patient actors, specialist physicians compared AMIE with 21 primary care doctors."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:00+00:00",
+  "content_updated_at": "2026-11-16T11:18:00+00:00",
+  "path": "articles/google/2026/4ca5042e690d6cce0202",
+  "classification_input_hash": "e515993eabe4bc6cb0ca6dfc253cb89938e71691bdbb47b0b03741b9f81031f7"
+}

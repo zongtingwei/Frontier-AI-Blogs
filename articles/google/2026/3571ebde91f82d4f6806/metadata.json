@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T08:38:31+00:00",
   "url": "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
   ],
   "title": "Create, preview, and edit files directly in the Gemini app",
   "published_at": "2026-10-29",
@@ -41,5 +42,8 @@
   "first_archived_at": "2026-11-16T08:38:54+00:00",
   "content_updated_at": "2026-11-16T08:38:54+00:00",
   "path": "articles/google/2026/3571ebde91f82d4f6806",
-  "classification_input_hash": "5b7f0180d9f55448ea0e472ca9792f62b5ae0b831719574edbec47347f7f7e95"
+  "classification_input_hash": "5b7f0180d9f55448ea0e472ca9792f62b5ae0b831719574edbec47347f7f7e95",
+  "aliases": [],
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6482268474424484052",
+  "source_language": "en"
 }

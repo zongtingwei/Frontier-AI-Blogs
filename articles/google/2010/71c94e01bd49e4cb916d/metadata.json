@@ -1,0 +1,47 @@
+{
+  "id": "71c94e01bd49e4cb916d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/11/optional-attendees-now-in-google.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Optional attendees now in Google Calendar",
+  "published_at": "2010-11-30",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7347384394225072362",
+  "aliases": [],
+  "feed_published_at": "2010-11-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/11/optional-attendees-now-in-google.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-11-30",
+  "content_hash": "0529b017ade6d48dd5a6a0ba2c760aeb1cee42bbed0296690f8a6b5203fe0452",
+  "word_count": 226,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/11/optional-attendees-now-in-google.html",
+  "last_checked_at": "2026-11-16T11:13:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you now have the ability to communicate the importance of a meeting for each attendee"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:34+00:00",
+  "content_updated_at": "2026-11-16T11:13:34+00:00",
+  "path": "articles/google/2010/71c94e01bd49e4cb916d",
+  "classification_input_hash": "09b68e22bfae4d5346828281d891fea63742b6923143ebc0cf467d0a4ddf0f93"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "5324df9bfb82a2b3271c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2014/12/conversion-support-for-additional.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3451"
+  ],
+  "title": "Conversion support for additional Microsoft® Office formats",
+  "published_at": "2014-12-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5015886006676120872",
+  "aliases": [],
+  "feed_published_at": "2014-12-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:28+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2014/12/conversion-support-for-additional.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2014-12-02",
+  "content_hash": "9c3d4f24f64eefe74eef7084d27bd78019ac60b06f2b6d74ec2842029a2ffff7",
+  "word_count": 179,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2014/12/conversion-support-for-additional.html",
+  "last_checked_at": "2026-11-16T11:13:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "After the conversion, you can edit, collaborate on, and share your file online."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:28+00:00",
+  "content_updated_at": "2026-11-16T11:13:28+00:00",
+  "path": "articles/google/2014/5324df9bfb82a2b3271c",
+  "classification_input_hash": "527eebd1a34e30b09be9afbcb192281332f69b00947a88c32d4d1d8837a182a0"
+}

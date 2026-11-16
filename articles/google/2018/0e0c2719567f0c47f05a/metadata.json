@@ -1,0 +1,43 @@
+{
+  "id": "0e0c2719567f0c47f05a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/expediting-changes-google-plus",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-12-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:27+00:00",
+  "title": "Expediting changes to Google+",
+  "published_at": "2018-12-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-12-10",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/expediting-changes-google-plus",
+  "description": "In October, we announced that we’d be sunsetting the consumer version of Google+ and its APIs because of the significant challenges involved in maintaining a successful product that meets consumers’ expectations, as well as the platform’s low usage.We’ve recently determined that some users were impacted by a software update introduced in November that contained a bug affecting a Google+ API. We discovered this bug as part of our standard and ongoing testing procedures and fixed it within a week of it being introduced. No third party compromised our systems, and we have no evidence that the app developers that inadvertently had this access for six days were aware of it or misused it in any way.With the discovery of this new bug, we have decided to expedite the shut-down of all Google+ APIs; this will occur within the next 90 days. In addition, we have also decided to accelerate the sunsetting of consumer Google+ from August 2019 to April 2019. While we recognize there are implications for developers, we want to ensure the protection of our users.Details about the bug and our investigationOur testing revealed that a Google+ API was not operating as intended. We fixed the bug promptly and began an investigation into the issue.Our investigation into the impact of the bug is ongoing, but here is what we have learned so far:We have confirmed that the bug impacted approximately 52.5 million users in connection with a Google+ API.With respect to this API, apps that requested permission to view profile information that a user had added to their Google+ profile—like their name, email address, occupation, age (full list here)—were granted permission to view profile information about that user even when set to not-public.In addition, apps with access to a user's Google+ profile data also had access to the profile data that had been shared with the consenting user by another Google+ user but that was not shared publicly.The bug did not give developers access to information such as financial data, national identification numbers, passwords, or similar data typically used for fraud or identity theft.No third party compromised our systems, and we have no evidence that the developers who inadvertently had this access for six days were aware of it or misused it in any way. We have begun the process of notifying consumer users and enterprise customers that were impacted by this bug. Our investigation is ongoing as to any potential impact to other Google+ APIs.Next steps for Consumer Google+We will sunset all Google+ APIs in the next 90 days.  Developers can expect to hear more from us on this topic in the coming days, and can stay informed by continuing to check the Google+ developer page.We have also decided to accelerate sunsetting consumer Google+, bringing it forward from August 2019 to April 2019.  We want to give users ample opportunity to transition off of consumer Google+,  and over the coming months, we will continue to provide users with additional information, including ways they can safely and securely download and migrate their data.A note for our enterprise customersWe are in the process of notifying any enterprise customers that were impacted by this bug. A list of impacted users in those domains is being sent to system administrators, and we will reach out again if any additional impacted users or issues are discovered.G Suite administrators are always in control of their users’ apps. This ensures that G Suite users can give access only to apps that have been vetted and are trusted by their organization. In addition, we want to reiterate that we will continue to invest in Google+ for enterprise. More details were announced in October.We understand that our ability to build reliable products that protect your data drives user trust. We have always taken this seriously, and we continue to invest in our privacy programs to refine internal privacy review processes, create powerful data controls, and engage with users, researchers, and policymakers to get their feedback and improve our programs. We will never stop our work to build privacy protections that work for everyone.",
+  "author": {
+    "@type": "Person",
+    "name": "David Thacker"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "752d5c2ea1bbe37cb33ec2ae69003380bbba38d7cff819ef9e9da8550edcb448",
+  "word_count": 706,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/expediting-changes-google-plus",
+  "last_checked_at": "2026-11-16T11:12:34+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:34+00:00",
+  "content_updated_at": "2026-11-16T11:12:34+00:00",
+  "path": "articles/google/2018/0e0c2719567f0c47f05a",
+  "classification_input_hash": "f13f4b837f943df7a333e1eeb9f6730ab578090470a895cdc522517cd208a5e8"
+}

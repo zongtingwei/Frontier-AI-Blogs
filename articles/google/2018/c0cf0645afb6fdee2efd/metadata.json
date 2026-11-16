@@ -1,0 +1,47 @@
+{
+  "id": "c0cf0645afb6fdee2efd",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2018/05/important-additional-information-about.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2701"
+  ],
+  "title": "Important additional information about the legacy Google Drive desktop sync client shutdown on May 12",
+  "published_at": "2018-05-07",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-30670104559494089",
+  "aliases": [],
+  "feed_published_at": "2018-05-07",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:43+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2018/05/important-additional-information-about.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2018-05-07",
+  "content_hash": "6f16a131195efe7d649fc2cf631bdb640602a38742d126f538edeba4250524e4",
+  "word_count": 614,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2018/05/important-additional-information-about.html",
+  "last_checked_at": "2026-11-16T11:12:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "G Suite organizations still using Drive for Mac/PC should transition to Drive File Stream"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:43+00:00",
+  "content_updated_at": "2026-11-16T11:12:43+00:00",
+  "path": "articles/google/2018/c0cf0645afb6fdee2efd",
+  "classification_input_hash": "55cc856d6173fcef239290145ebbcd7ac50ad7962ebd74980ce84d2d3569f3aa"
+}

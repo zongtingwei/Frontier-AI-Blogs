@@ -1,0 +1,51 @@
+{
+  "id": "1ebf6d98bd5d3f102bc2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Translated Wikipedia Biographies Data Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/gresearch/translate-gender-challenge-sets/Data%20Card.pdf",
+  "canonical_url": "https://storage.googleapis.com/gresearch/translate-gender-challenge-sets/Data%20Card.pdf",
+  "final_url": "https://storage.googleapis.com/gresearch/translate-gender-challenge-sets/Data%20Card.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/gresearch/translate-gender-challenge-sets/Data%20Card.pdf"
+  ],
+  "published_at": "2021-06-01",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/1ebf6d98bd5d3f102bc2",
+  "content_hash": "7339d545edb9102ff1a16d18ce5fb7aacac23cb62a8a35d57112e0609ca482ee",
+  "file_hash": "b3d86069ac53a0bd517dcd24da3d8f92de706f271e98164ffe6110647c110055",
+  "file_path": "files/b3d86069ac53a0bd517dcd24da3d8f92de706f271e98164ffe6110647c110055.pdf",
+  "pages": 8,
+  "extraction_quality": {
+    "pages": 8,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b3d86069ac53a0bd517dcd24da3d8f92de706f271e98164ffe6110647c110055",
+      "content_hash": "7339d545edb9102ff1a16d18ce5fb7aacac23cb62a8a35d57112e0609ca482ee",
+      "path": "files/b3d86069ac53a0bd517dcd24da3d8f92de706f271e98164ffe6110647c110055.pdf",
+      "archived_at": "2026-11-16T15:32:46+00:00"
+    }
+  ],
+  "word_count": 1510,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:32:46+00:00",
+  "last_checked_at": "2026-11-16T15:32:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/lift-as-you-lead-meet-2-women-defining-responsible-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:32:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:32:46+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "050d9dea1da6c0aca810",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcome-google-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-09-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:04+00:00",
+  "title": "Welcome Bitium to Google Cloud",
+  "published_at": "2017-09-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-09-26",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcome-google-cloud",
+  "description": "The acquisition of Bitium helps us deliver a broad portfolio of app integrations for provisioning and SSO that complements Google Cloud's enterprise device management capabilities.",
+  "author": {
+    "@type": "Person",
+    "name": "Karthik Lakshminarayanan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5d5dafe34fd6656feefa2efd2843ed84f99812281fa9899edb4582782193534d",
+  "word_count": 236,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/welcome-google-cloud",
+  "last_checked_at": "2026-11-16T11:21:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:15+00:00",
+  "content_updated_at": "2026-11-16T11:21:15+00:00",
+  "path": "articles/google/2017/050d9dea1da6c0aca810",
+  "classification_input_hash": "8df349d07db9f7303c9764a5f7c2c7b9d7c145f11dcdab0ffc7323d69413461d"
+}

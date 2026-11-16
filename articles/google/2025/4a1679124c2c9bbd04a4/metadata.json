@@ -1,0 +1,61 @@
+{
+  "id": "4a1679124c2c9bbd04a4",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-google-io-2025",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-07-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:41+00:00",
+  "title": "Coding with Gemini just got easier",
+  "published_at": "2025-05-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-google-io-2025",
+  "description": "Gemini Code Assist for individuals and for GitHub are now generally available and powered by Gemini 2.5.",
+  "author": {
+    "@type": "Person",
+    "name": "Damith Karunaratne"
+  },
+  "resources": [
+    "http://github.com/apps/gemini-code-assist",
+    "https://github.com/apps/gemini-code-assist"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/apps/gemini-code-assist",
+      "label": "Gemini Code Assist for GitHub"
+    },
+    {
+      "url": "http://github.com/apps/gemini-code-assist",
+      "label": "GitHub app"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "b7558538d85615a264265fcbd66d430bc8f7fc9e5a56c7a436a4b57988dbe46c",
+  "word_count": 459,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-code-assist-updates-google-io-2025",
+  "last_checked_at": "2026-11-16T11:09:48+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "This expanded context window will help developers with complex tasks at large scale, like bug tracing, code transformations, and generating comprehensive onboarding guides for people new to a vast codebase.",
+    "productivity": "Save time by choosing to review and accept chat code suggestions in parts, across files, or accept all together."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:48+00:00",
+  "content_updated_at": "2026-11-16T11:09:48+00:00",
+  "path": "articles/google/2025/4a1679124c2c9bbd04a4",
+  "classification_input_hash": "6b4e05e08bfb1b75e1e5f1d65a8ad6494291d78162da2d4c6b13e97d43f51517"
+}

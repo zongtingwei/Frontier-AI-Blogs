@@ -1,0 +1,43 @@
+{
+  "id": "1975236529d9c5d10864",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/xr-ar/android-xr-sphere-ces-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:09:10+00:00",
+  "title": "Android XR lights up Sphere in Las Vegas for CES.",
+  "published_at": "2026-01-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/xr-ar/android-xr-sphere-ces-2026",
+  "description": "During CES 2026, Sphere in Las Vegas is lit up with an Android XR animation.",
+  "author": {
+    "@type": "Person",
+    "name": "Menaka Shroff (MK)"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "44b902f6d2b991094ae1668025efb17836faea4865ac1700ee1b7136f0417535",
+  "word_count": 162,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/xr-ar/android-xr-sphere-ces-2026",
+  "last_checked_at": "2026-11-16T11:09:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:18+00:00",
+  "content_updated_at": "2026-11-16T11:09:18+00:00",
+  "path": "articles/google/2026/1975236529d9c5d10864",
+  "classification_input_hash": "cbc0ba1f7932022bbec1bb61722ef9a1f85b8e7441ef64fd5223fc064c87dcfc"
+}

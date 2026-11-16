@@ -1,0 +1,43 @@
+{
+  "id": "fd1baec08311b505543d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-09-14",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:43+00:00",
+  "title": "DevFest is back",
+  "published_at": "2026-09-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-14",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026",
+  "description": "DevFest 2026 is back and here’s how you can connect with one of the more than 800 global events to build, secure, and scale in the agentic AI era.",
+  "author": {
+    "@type": "Person",
+    "name": "Justyna Politanska-Pyszko"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0260ae775cc0f352558dbe2ab2cb7f1e4f11e273a57d60021e18224e480d9619",
+  "word_count": 324,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026",
+  "last_checked_at": "2026-11-16T11:02:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:50+00:00",
+  "content_updated_at": "2026-11-16T11:02:50+00:00",
+  "path": "articles/google/2026/fd1baec08311b505543d",
+  "classification_input_hash": "ca680cbd8aeac8599cac378c848ad8a444791e45a2f7bdd49c844cfc69e899ee"
+}

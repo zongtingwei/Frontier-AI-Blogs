@@ -1,0 +1,74 @@
+{
+  "id": "16e13c52f7cd02d4ace3",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/our-approach-to-bioresilience",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:59+00:00",
+  "title": "Our approach to bioresilience",
+  "published_at": "2026-07-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-23",
+  "canonical_url": "https://deepmind.google/blog/our-approach-to-bioresilience",
+  "description": "Google DeepMind and Isomorphic Labs approach to bioresilience, using AI models to support prevention, detection and response.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/about",
+      "@id": "https://deepmind.google/about/"
+    },
+    {
+      "@type": "Organization",
+      "name": "Isomorphic Labs",
+      "url": "https://www.isomorphiclabs.com/"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/our-approach-to-bioresilience/isomorphic-labs-our-approach-to-bioresilience.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/our-approach-to-bioresilience/isomorphic-labs-our-approach-to-bioresilience.pdf",
+      "label": "joint approach to bioresilience"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/our-approach-to-bioresilience/isomorphic-labs-our-approach-to-bioresilience.pdf",
+      "label": "full update"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "0a10db0296420800679265bccfc3f89303d420c498cc822de60131919ba6255a",
+  "word_count": 654,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/our-approach-to-bioresilience",
+  "last_checked_at": "2026-11-16T11:03:01+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "To ensure our models, like Gemini, are safe and useful to experts, we follow a four-step safety process: threat modeling, evaluations, mitigations and monitoring.",
+    "life-sciences": "We are helping make pathogen surveillance more cost-effective."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:01+00:00",
+  "content_updated_at": "2026-11-16T11:03:01+00:00",
+  "path": "articles/google/2026/16e13c52f7cd02d4ace3",
+  "classification_input_hash": "3ac3b6c379df7ab13fae7f937859a86f45ec0919baee7d45e529644fa3a40764"
+}

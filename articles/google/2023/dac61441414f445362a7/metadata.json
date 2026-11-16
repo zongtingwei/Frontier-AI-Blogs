@@ -1,0 +1,47 @@
+{
+  "id": "dac61441414f445362a7",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/03/release-notes-03-31-2023.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "Google Workspace Updates Weekly Recap - March 31, 2023",
+  "published_at": "2023-03-31",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8113852347779552515",
+  "aliases": [],
+  "feed_published_at": "2023-03-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/03/release-notes-03-31-2023.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-03-31",
+  "content_hash": "6f9b2beb4e23263b48363306e0d8b2a331051d4f319af910a70d75fa55acfc66",
+  "word_count": 669,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/03/release-notes-03-31-2023.html",
+  "last_checked_at": "2026-11-16T11:10:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Having two windows open side-by-side enables better insight into your notes and gives you more ways to work with, display, and organize your content across Google Workspace."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:37+00:00",
+  "content_updated_at": "2026-11-16T11:10:37+00:00",
+  "path": "articles/google/2023/dac61441414f445362a7",
+  "classification_input_hash": "e8c2ef159b03e90c66bf14986e898f3f048761b28117ca47bb96f8db63189229"
+}

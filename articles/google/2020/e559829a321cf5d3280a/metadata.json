@@ -1,0 +1,47 @@
+{
+  "id": "e559829a321cf5d3280a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/introducing-google-workspace-help-you-get-more-done",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-03-23",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:32+00:00",
+  "title": "Introducing Google Workspace to help you get more done",
+  "published_at": "2020-10-06",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-03-23",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/introducing-google-workspace-help-you-get-more-done",
+  "description": "Google Workspace includes all the productivity apps you use at home, work, or the classroom—Gmail, Calendar, Drive, Docs, Sheets, Slides, Meet, Chat and more.",
+  "author": {
+    "@type": "Person",
+    "name": "Kelly Waldher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "49a45cffdf0f8114459d096f201fca85ce9c7f9ac56aa21a98fd41900f6cd11d",
+  "word_count": 318,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/introducing-google-workspace-help-you-get-more-done",
+  "last_checked_at": "2026-11-16T11:35:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Workspace includes all of the productivity apps you know and use at home, at work, or in the classroom—Gmail, Calendar, Drive, Docs, Sheets, Slides, Meet, Chat and more"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:47+00:00",
+  "content_updated_at": "2026-11-16T11:35:47+00:00",
+  "path": "articles/google/2020/e559829a321cf5d3280a",
+  "classification_input_hash": "9bb73098cc4fe059848ff624f918f65bd4870f5a6f5ce2e22076c4b249d699d2"
+}

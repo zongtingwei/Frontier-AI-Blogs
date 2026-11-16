@@ -1,0 +1,47 @@
+{
+  "id": "ca0150ce74793c17197e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/06/google-apps-updates-greatest-hits-from.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "Google Apps updates: greatest hits from the last 6 months",
+  "published_at": "2010-06-21",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-1765658167643868518",
+  "aliases": [],
+  "feed_published_at": "2010-06-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/06/google-apps-updates-greatest-hits-from.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-06-21",
+  "content_hash": "cae06b142e6ae19076b67bfc388f0a9d56f7c9f27406600e891b09c8f8996815",
+  "word_count": 387,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/06/google-apps-updates-greatest-hits-from.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The new Google Apps Migration for Microsoft Exchange tool simplifies migration of email, calendar and contacts"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/ca0150ce74793c17197e",
+  "classification_input_hash": "fb561ee6380d782e4000e07a08564e61bb80793dbaeb5d5d417d39eefe3a747e"
+}

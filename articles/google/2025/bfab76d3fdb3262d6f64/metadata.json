@@ -1,0 +1,49 @@
+{
+  "id": "bfab76d3fdb3262d6f64",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/security/google-launches-sec-gemini-v1-new",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-04-28",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:36+00:00",
+  "title": "Google announces Sec-Gemini v1, a new experimental cybersecurity model",
+  "published_at": "2025-04-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-04-28",
+  "canonical_url": "https://blog.google/security/google-launches-sec-gemini-v1-new",
+  "description": "Today, we’re announcing Sec-Gemini v1, a new experimental AI model focused on advancing cybersecurity AI frontiers. As outlined a year ago, defenders face the daunting task of securing against all cyber threats, while attackers need to successfully find and exploit only a single vulnerability. This fundamental asymmetry has made securing systems extremely difficult, time consuming and error prone. AI-powered cybersecurity workflows have the potential to help shift the balance back to the defenders by force multiplying cybersecurity professionals like never before.Effectively powering SecOps workflows requires state-of-the-art reasoning capabilities and extensive current cybersecurity knowledge. Sec-Gemini v1 achieves this by combining Gemini’s advanced capabilities with near real-time cybersecurity knowledge and tooling. This combination allows it to achieve superior performance on key cybersecurity workflows, including incident root cause analysis, threat analysis, and vulnerability impact understanding.We firmly believe that successfully pushing AI cybersecurity frontiers to decisively tilt the balance in favor of the defenders requires a strong collaboration across the cybersecurity community. This is why we are making Sec-Gemini v1 freely available to select organizations, institutions, professionals, and NGOs for research purposes.Sec-Gemini v1 outperforms other models on key cybersecurity benchmarks as a result of its advanced integration of Google Threat Intelligence (GTI), OSV, and other key data sources. Sec-Gemini v1 outperforms other models on CTI-MCQ, a leading threat intelligence benchmark, by at least 11% (See Figure 1). It also outperforms other models by at least 10.5% on the CTI-Root Cause Mapping benchmark (See Figure 2):",
+  "author": {
+    "@type": "Person",
+    "name": "Elie Burzstein"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7527d2e3ac85e637ae57f133e3d88d03d85a2226521bdd3c7e4b105078d2799c",
+  "word_count": 724,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/security/google-launches-sec-gemini-v1-new",
+  "last_checked_at": "2026-11-16T11:34:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Sec-Gemini v1 outperforms other models on key cybersecurity benchmarks",
+    "productivity": "key cybersecurity workflows, including incident root cause analysis, threat analysis, and vulnerability impact understanding."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:34:49+00:00",
+  "content_updated_at": "2026-11-16T11:34:49+00:00",
+  "path": "articles/google/2025/bfab76d3fdb3262d6f64",
+  "classification_input_hash": "b693e23c762fbe245816ccb52c2ca9da12cf5c9a9ee95511a342f1faa59d026b"
+}

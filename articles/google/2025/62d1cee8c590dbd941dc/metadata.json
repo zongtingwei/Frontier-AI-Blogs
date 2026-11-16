@@ -1,0 +1,47 @@
+{
+  "id": "62d1cee8c590dbd941dc",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2025-puzzle-ai",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:19+00:00",
+  "title": "How Gemini added a new dimension to our I/O 2025 save the date puzzle",
+  "published_at": "2025-02-12",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2025-puzzle-ai",
+  "description": "Here’s how Google built the I/O 2025 puzzle save the date, including a Gemini integration.",
+  "author": {
+    "@type": "Person",
+    "name": "Ari Marini"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "d45f6f82e138f47c2686d5521531bfb03a5f2f39e0c60adf088ee4e5c4d186ec",
+  "word_count": 583,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2025-puzzle-ai",
+  "last_checked_at": "2026-11-16T11:08:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We programmatically generated the prompts for Gemini 1.5 Flash, using code, and then let it get creative in how it crafted the riddles."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:26+00:00",
+  "content_updated_at": "2026-11-16T11:08:26+00:00",
+  "path": "articles/google/2025/62d1cee8c590dbd941dc",
+  "classification_input_hash": "5eaa2ae2be3afbbb932bb917a4278dae1b30508e914bcf3b128dd2d7eb4a16b1"
+}

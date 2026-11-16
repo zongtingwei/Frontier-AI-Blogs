@@ -1,0 +1,51 @@
+{
+  "id": "04c9079e2b5a2592bddb",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2611.13941",
+  "canonical_url": "https://arxiv.org/pdf/2611.13941",
+  "final_url": "https://arxiv.org/pdf/2611.13941",
+  "aliases": [
+    "https://arxiv.org/pdf/2611.13941"
+  ],
+  "published_at": "2026-11-11",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/04c9079e2b5a2592bddb",
+  "content_hash": "4116009789d9ed1faf87985f836a322f68fd692944fd20cb93dd4e500f4f91fa",
+  "file_hash": "414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc",
+  "file_path": "files/414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc.pdf",
+  "pages": 58,
+  "extraction_quality": {
+    "pages": 58,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc",
+      "content_hash": "4116009789d9ed1faf87985f836a322f68fd692944fd20cb93dd4e500f4f91fa",
+      "path": "files/414396b681ff8f466672d332875d7ce64e3f9bfb3da929f9f68c5d2be36b36fc.pdf",
+      "archived_at": "2026-11-16T15:21:18+00:00"
+    }
+  ],
+  "word_count": 24446,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:21:18+00:00",
+  "last_checked_at": "2026-11-16T15:21:18+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
+  ],
+  "content_updated_at": "2026-11-16T15:21:18+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:21:18+00:00"
+}

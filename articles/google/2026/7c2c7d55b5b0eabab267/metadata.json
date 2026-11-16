@@ -1,0 +1,43 @@
+{
+  "id": "7c2c7d55b5b0eabab267",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:24+00:00",
+  "title": "How we're helping the world prepare for natural disasters",
+  "published_at": "2026-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper",
+  "description": "Today is International ShakeOut Day, when millions practice earthquake drills. Our Android Earthquake Alerts System turns smartphones into a global network that can warn people before shaking arrives, and it's expanding to more countries and regions.When a natural disaster strikes, early warnings and trusted information help people prepare, respond, and stay safe. Earthquakes are only one part of our crisis resilience efforts at Google. Our AI models also help people prepare for other natural disasters:Floods: Our flood forecasting technology provides up to seven days' notice for riverine floods for more than two billion people in 150 countries and up to 24 hours' notice for urban flash floods.Cyclones: WeatherNext can predict cyclones up to 15 days out.Wildfires: Near-real-time fire boundary maps are live in 34 countries, and FireSat, a global satellite constellation, is designed to detect and track fires as small as a classroom within 20 minutes once completed.In 2025 alone, Google helped connect people with crisis information more than 10 million times per day, on average.Our north star is simple yet ambitious: No one should be surprised by a natural disaster.Learn more about our progress on crisis resilience and how we are working with partners and communities around the world to better prepare for natural disasters in our new Crisis Resilience white paper.",
+  "author": {
+    "@type": "Person",
+    "name": "Yossi Matias"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "fba045781cb5c2914ad10ff4c383764dbeda13a27ef2b9764c2d2e11532c68fa",
+  "word_count": 310,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper",
+  "last_checked_at": "2026-11-16T11:17:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:17:35+00:00",
+  "content_updated_at": "2026-11-16T11:17:35+00:00",
+  "path": "articles/google/2026/7c2c7d55b5b0eabab267",
+  "classification_input_hash": "aac549c6bcdda5ebb350955552c2ac17e10780f4237d79d36c218e1f24a64a17"
+}

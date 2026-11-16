@@ -1,0 +1,78 @@
+{
+  "id": "0bfd1e7b0e2a300e6b76",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:17:09+00:00",
+  "url": "https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025",
+  "discovered_via": [
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=24&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=12&page_token=36&order_desc=true",
+    "https://seed.bytedance.com/api/get_article_list_v2?article_type=2&count=20&page_token=40&order_desc=true"
+  ],
+  "title": "ByteDance Seed Prover Achieves Silver Medal Score in IMO 2025",
+  "published_at": "2025-07-23",
+  "source_language": "en",
+  "source_identity": "seed:298",
+  "aliases": [
+    "https://seed.bytedance.com/zh/blog/字节跳动-seed-prover-取得-imo-2025-银牌分数"
+  ],
+  "feed_published_at": "2025-07-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:19:25+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025",
+  "description": "ByteDance Seed Prover Achieves Silver Medal Score in IMO 2025",
+  "author": null,
+  "resources": [
+    "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p1.lean",
+    "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p2_proof.pdf",
+    "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p3.lean",
+    "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p4.lean",
+    "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p5.lean"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p1.lean",
+      "label": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p1.lean"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p2_proof.pdf",
+      "label": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p2_proof.pdf"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p3.lean",
+      "label": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p3.lean"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p4.lean",
+      "label": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p4.lean"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p5.lean",
+      "label": "https://github.com/ByteDance-Seed/Seed-Prover/blob/main/SeedProver/imo2025/p5.lean"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-07-23",
+  "content_hash": "595ed852ddde8c7eceb878d36104d1975de53827bfb16973e31f67b9c1ddf65e",
+  "word_count": 1050,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/bytedance-seed-prover-achieves-silver-medal-score-in-imo-2025",
+  "last_checked_at": "2026-11-16T11:19:27+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed Prover is constructed upon the Lean proof assistant and trained using multi-stage reinforcement learning."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:27+00:00",
+  "content_updated_at": "2026-11-16T11:19:27+00:00",
+  "path": "articles/bytedance/2025/0bfd1e7b0e2a300e6b76",
+  "classification_input_hash": "c1f6cab72b861309462194634db652c68349c85f445f5bfe807626ca522560c0"
+}

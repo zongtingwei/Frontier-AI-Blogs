@@ -1,0 +1,47 @@
+{
+  "id": "83ae0c03a15762a78c13",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2020/04/google-meet-hardware-application-load-failure-notifications.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051"
+  ],
+  "title": "Get notified about application load failures for your Google Meet Hardware devices",
+  "published_at": "2024-04-26",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5268573809599603951",
+  "aliases": [],
+  "feed_published_at": "2024-04-26",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2020/04/google-meet-hardware-application-load-failure-notifications.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-04-26",
+  "content_hash": "a0cd7a8b4d03a7d92f046c8af8e53be04fd4ca4be28a8c7479b469869e485fed",
+  "word_count": 157,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2020/04/google-meet-hardware-application-load-failure-notifications.html",
+  "last_checked_at": "2026-11-16T11:10:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Subscribing to alerts can help you stay on-top of what’s happening across your hardware fleet and quickly take action to resolve these issues."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:15+00:00",
+  "content_updated_at": "2026-11-16T11:10:15+00:00",
+  "path": "articles/google/2024/83ae0c03a15762a78c13",
+  "classification_input_hash": "7e14ad9e71ce326087e4791b918cc73bbed5484babec4d38543318b61d0b7047"
+}

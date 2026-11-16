@@ -1,0 +1,47 @@
+{
+  "id": "4b45546b9cbb5d76d224",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/07/google-introduces-hire-new-recruiting.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Google introduces Hire, a new recruiting app that integrates with G Suite",
+  "published_at": "2017-07-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-9162271092271361826",
+  "aliases": [],
+  "feed_published_at": "2017-07-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/07/google-introduces-hire-new-recruiting.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-07-18",
+  "content_hash": "05a1e60ae1dc8184da86c215d76cb15ca24cea74b81c13904bb28e8446975ded",
+  "word_count": 697,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/07/google-introduces-hire-new-recruiting.html",
+  "last_checked_at": "2026-11-16T11:12:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Hire makes it easy for you to identify talent, build strong candidate relationships and efficiently manage the interview process end-to-end."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:54+00:00",
+  "content_updated_at": "2026-11-16T11:12:54+00:00",
+  "path": "articles/google/2017/4b45546b9cbb5d76d224",
+  "classification_input_hash": "cfe333ac7979c42ab519c6ca8f13c4946ad4d50888daba037ad07a042e7ed4a3"
+}

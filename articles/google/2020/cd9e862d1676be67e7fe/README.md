@@ -1,0 +1,17 @@
+# 新版 Google Groups 将成为所有用户默认界面
+
+[Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2020.md) · [原文存档](original.md) · [English summary](README.en.md)
+
+发布日期：2020-09-11
+
+自 2020 年 9 月 15 日起，新版 Google Groups 将对所有用户默认启用，管理员关闭新版的 Admin console 设置会被移除。仍使用经典版的用户会切换到新版，但个人用户可通过设置返回经典版；官方当时计划未来彻底迁移并停止经典版。
+
+### 用途
+
+管理员可据此准备界面迁移、培训和功能盘点；用户仍可暂时返回经典版。新版界面旨在简化群组创建和管理，原文还提到部分经典版功能当时尚未提供。
+
+### 证据与限制
+
+这是 2020 年的迁移公告；原文未在此处列出已补充功能的完整清单，也未给出最终停止经典版的日期。适用于所有 G Suite 客户。
+
+[原文](https://workspaceupdates.googleblog.com/2020/09/new-google-groups-default.html)

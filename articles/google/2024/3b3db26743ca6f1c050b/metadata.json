@@ -1,0 +1,43 @@
+{
+  "id": "3b3db26743ca6f1c050b",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/google-ai-podcast-dialogues",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:03+00:00",
+  "title": "6 new conversations with global leaders on AI and society",
+  "published_at": "2024-04-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/google-ai-podcast-dialogues",
+  "description": "In order to harness AI’s development for the benefit of everyone, everywhere, it’s necessary to intentionally engage with people across industries, disciplines and geographies who hold different perspectives on AI and what it means for our world.That’s why, over the past year, we’ve convened conversations with leading thinkers from around the world to explore some of the biggest questions on AI, and have shared some of these discussions on YouTube through our Dialogues on Technology and Society series, and in a special publication created in partnership with The Atlantic.Today we’re releasing six new conversations with global experts that thoughtfully consider AI’s impact on economic, societal and scientific transformation.",
+  "author": {
+    "@type": "Person",
+    "name": "James Manyika"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ae707ef0384dd4c985967095a95e4e23d1f194fe69e492fc8b4c0073429b1bbe",
+  "word_count": 500,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/google-ai-podcast-dialogues",
+  "last_checked_at": "2026-11-16T11:06:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:11+00:00",
+  "content_updated_at": "2026-11-16T11:06:11+00:00",
+  "path": "articles/google/2024/3b3db26743ca6f1c050b",
+  "classification_input_hash": "b4aca1a862f1beafcb1a125c1b5b79e3ae33e77b490a0562cc210f6827acbf30"
+}

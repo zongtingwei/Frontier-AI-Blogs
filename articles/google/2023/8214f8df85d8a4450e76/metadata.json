@@ -1,0 +1,47 @@
+{
+  "id": "8214f8df85d8a4450e76",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2023/06/see-top-search-results-first-in-gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
+  ],
+  "title": "See the top search results first in Gmail on mobile",
+  "published_at": "2023-06-02",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-701533285018170025",
+  "aliases": [],
+  "feed_published_at": "2023-06-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2023/06/see-top-search-results-first-in-gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2023-06-02",
+  "content_hash": "ae01e7c1cf5411df701516ac9d2eb9e9fa2ab64146f2f110fbadcac5aebfb584",
+  "word_count": 223,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2023/06/see-top-search-results-first-in-gmail.html",
+  "last_checked_at": "2026-11-16T11:10:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This highly requested feature gives you the most relevant information first, allowing you to easily find specific emails."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:33+00:00",
+  "content_updated_at": "2026-11-16T11:10:33+00:00",
+  "path": "articles/google/2023/8214f8df85d8a4450e76",
+  "classification_input_hash": "2a970e4aacd066e65e0492a3d13932377dce97dd185cd527d928cb0ad39768c8"
+}

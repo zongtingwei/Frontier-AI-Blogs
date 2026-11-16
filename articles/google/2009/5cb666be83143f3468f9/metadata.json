@@ -1,0 +1,47 @@
+{
+  "id": "5cb666be83143f3468f9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-migration.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "New version of Google Apps Migration for Lotus Notes tool",
+  "published_at": "2009-11-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7785108292745735992",
+  "aliases": [],
+  "feed_published_at": "2009-11-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-migration.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2009-11-27",
+  "content_hash": "1211ff5ca5c09f7a53852c2a6b32020af9ea0cdfae0b44b2c391456a0ffa3ab6",
+  "word_count": 119,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/11/new-version-of-google-apps-migration.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Calendars are now migrated using administrator credentials, removing the need to capture user passwords"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/5cb666be83143f3468f9",
+  "classification_input_hash": "02f3aa00f3f0998f3019c027fd9fc4b238f8d3a97196ac3051717b98fea4f533"
+}

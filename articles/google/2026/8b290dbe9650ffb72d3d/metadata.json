@@ -1,0 +1,47 @@
+{
+  "id": "8b290dbe9650ffb72d3d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/products/education/oxford-gemini-notebooklm",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:53+00:00",
+  "title": "Google and Oxford University are collaborating to provide students and faculty with AI tools for higher education",
+  "published_at": "2026-01-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-21",
+  "canonical_url": "https://blog.google/products-and-platforms/products/education/oxford-gemini-notebooklm",
+  "description": "Google is collaborating with the University of Oxford to provide students and faculty members with our most advanced AI tools and models, including Gemini for Education and NotebookLM, helping them to learn, create, teach and collaborate in more powerful and effective ways.Following a successful pilot programme, in which 85% of survey respondents reported increased productivity and nearly 75% said Google’s AI tools helped them work more effectively, university faculty, administrators and students will now be able to obtain Pro licences through their departments or colleges, to use within Oxford’s Google for Education workspace. The university has also made Gemini for Education and NotebookLM available to all staff and students through its secure Google workspace.Gemini for Education includes Guided Learning, a personal learning companion designed to foster deep understanding through probing questions and tailored, step-by-step guidance rather than simply providing an answer.Oxford’s colleges and academic departments now have secure access to Gemini 3, Google’s latest model which is grounded in learning science and built in partnership with education experts.The university’s Gemini Pro licenses include access to Deep Research, an AI-powered academic assistant that can formulate multi-step research plans, browse hundreds of relevant web sources, reason through the findings, and synthesise them into a comprehensive, multi-page report with citations.These cutting-edge tools will enable Oxford’s community to enrich its research and unlock more effective and personalized pathways to learning while fostering crucial AI literacy and skill-building. Oxford University is pioneering the provision of secure AI tools in higher education, to support students, accelerate research breakthroughs, and create efficiencies for administrative staff and faculty members.Alwyn Collinson, Head of the AI Competency Centre at the University of Oxford, said: ‘Many of our staff and students are already experimenting with AI. The Gemini for Education and NotebookLM tools we’re making available through our partnership with Google will provide secure access to leading AI models, supported by training and guidance to ensure they are used safely and responsibly for work and study. They will help to ensure that our researchers and academics can harness AI’s potential to accelerate high-impact research, facilitate breakthroughs, and drive innovation which could help us to address key global challenges.’Oxford’s pilot programme identified key use cases such as accelerating research and supporting grant proposals, and improving productivity using Gemini and NotebookLM — critical functions for a world-leading research institution.Through this collaboration, Oxford University and Google share a commitment to advancing critical AI literacy and skill-building, supporting the next generation as they prepare to embark on a future in which AI tools will be used in multiple ways.  By empowering its community with a choice of best-in-class AI solutions, Oxford is reinforcing its position as a global leader in education and research. It’s ensuring that students can leverage the tools and skills they need to become the creators, collaborators, and problem-solvers of tomorrow, while demonstrating how universities can strategically use AI to help their students, staff, and faculty members succeed. ",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Gomes"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "516b4fd55b6f7d17169375a8f1ed6de87e4ae23b40d72a82c3d5e5e186c45bc9",
+  "word_count": 634,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/education/oxford-gemini-notebooklm",
+  "last_checked_at": "2026-11-16T11:35:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "identified key use cases such as accelerating research and supporting grant proposals, and improving productivity using Gemini and NotebookLM"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:04+00:00",
+  "content_updated_at": "2026-11-16T11:35:04+00:00",
+  "path": "articles/google/2026/8b290dbe9650ffb72d3d",
+  "classification_input_hash": "4e731e07968ec97663503442cd3df45021ab5a4e1cdd244afe4512b17b52ceb1"
+}

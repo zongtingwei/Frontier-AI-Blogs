@@ -1,0 +1,43 @@
+{
+  "id": "c7c78c0813f7fa04283c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/update-project-strobe-new-policies-chrome-and-drive",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-05-30",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:14+00:00",
+  "title": "Update on Project Strobe: New policies for Chrome and Drive",
+  "published_at": "2019-05-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-05-30",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/update-project-strobe-new-policies-chrome-and-drive",
+  "description": "As part of Project Strobe, a review of third-party developer access to your Google account, we’re introducing new policies for Chrome extensions and the Drive API.",
+  "author": {
+    "@type": "Person",
+    "name": "Ben Smith"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ff0d94a418d30aa5353b32074f3fed9deef400160b8dcc4fdedb62faa031a406",
+  "word_count": 640,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/update-project-strobe-new-policies-chrome-and-drive",
+  "last_checked_at": "2026-11-16T11:12:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:21+00:00",
+  "content_updated_at": "2026-11-16T11:12:21+00:00",
+  "path": "articles/google/2019/c7c78c0813f7fa04283c",
+  "classification_input_hash": "1a966a967e8c759e5ca05371b7e340fc58be3a74a08e98084b7ca77a13fe06bd"
+}

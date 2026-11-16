@@ -1,0 +1,47 @@
+{
+  "id": "44cd0b60e317d13b0d20",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/01/add-page-break-before-paragraphs-in.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1651"
+  ],
+  "title": "Add a page break before paragraphs in Google Docs in mobile",
+  "published_at": "2022-01-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-790798483626817142",
+  "aliases": [],
+  "feed_published_at": "2022-01-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:11:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/01/add-page-break-before-paragraphs-in.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-01-20",
+  "content_hash": "20b520ca95830f7aabef48f8434ccb560919beaf8c3f6bcb7655e62276517737",
+  "word_count": 204,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/01/add-page-break-before-paragraphs-in.html",
+  "last_checked_at": "2026-11-16T11:11:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can mark a paragraph to always begin on a new page with the new “Add page break before” option in Google Docs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:11:14+00:00",
+  "content_updated_at": "2026-11-16T11:11:14+00:00",
+  "path": "articles/google/2022/44cd0b60e317d13b0d20",
+  "classification_input_hash": "b576d78f26fb6542d547feb294c2d63a7dc593ce739c676066f31775a858fd9c"
+}

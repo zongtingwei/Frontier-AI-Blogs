@@ -1,0 +1,49 @@
+{
+  "id": "6ce95d364e1ef17c770c",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-kaggle-genai-intensive",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:11+00:00",
+  "title": "Why over 140,000 developers took our five-day generative AI course",
+  "published_at": "2024-12-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-kaggle-genai-intensive",
+  "description": "Google and Kaggle recently launched a five-day intensive course about generative AI.",
+  "author": {
+    "@type": "Person",
+    "name": "D. Sculley"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "36e72132d56b34b9eafe2f5457b1efd5ed8c8af0d250cdc0880f6ff53cb885fd",
+  "word_count": 357,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-kaggle-genai-intensive",
+  "last_checked_at": "2026-11-16T11:08:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "from the basics of large language models (LLMs) to actually using gen AI with tools in production.",
+    "productivity": "There were hands-on code labs on Kaggle where participants could experiment with different gen AI techniques and tools"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:19+00:00",
+  "content_updated_at": "2026-11-16T11:08:19+00:00",
+  "path": "articles/google/2024/6ce95d364e1ef17c770c",
+  "classification_input_hash": "6be0fc4c92d607e2810e48979adde19b1df338079109f196c3393413d089c811"
+}

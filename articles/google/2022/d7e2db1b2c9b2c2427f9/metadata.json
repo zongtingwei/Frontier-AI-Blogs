@@ -1,0 +1,47 @@
+{
+  "id": "d7e2db1b2c9b2c2427f9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/11/sharing-suggestions-google-drive.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Sharing suggestions in Google Drive make collaborating easier ",
+  "published_at": "2022-11-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8141171473981705929",
+  "aliases": [],
+  "feed_published_at": "2022-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:47+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/11/sharing-suggestions-google-drive.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-11-16",
+  "content_hash": "45e5a25e5e053c397d1080fed88aa26c7d938f53b2ad4beb76019bb1fafddbd9",
+  "word_count": 167,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/11/sharing-suggestions-google-drive.html",
+  "last_checked_at": "2026-11-16T11:10:47+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "suggested recipients will appear in the sharing dialog to speed up collaboration across your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:47+00:00",
+  "content_updated_at": "2026-11-16T11:10:47+00:00",
+  "path": "articles/google/2022/d7e2db1b2c9b2c2427f9",
+  "classification_input_hash": "2c306b1162cd1ab85a11127c46aa5c499b4bd42ed75b47871131a7424a744b59"
+}

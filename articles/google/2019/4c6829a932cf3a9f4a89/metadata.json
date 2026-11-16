@@ -1,0 +1,43 @@
+{
+  "id": "4c6829a932cf3a9f4a89",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/automatically-delete-data",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-05-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:17+00:00",
+  "title": "Introducing auto-delete controls for your Location History and activity data",
+  "published_at": "2019-05-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-05-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/safety-security/automatically-delete-data",
+  "description": "New auto-delete controls to manage your account data.",
+  "author": {
+    "@type": "Person",
+    "name": "David Monsees"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "0f161d69636a3b13b3418c2d8810ee23bd4dc2ff3b9412483cc103ce466e8adf",
+  "word_count": 257,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/safety-security/automatically-delete-data",
+  "last_checked_at": "2026-11-16T11:12:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:24+00:00",
+  "content_updated_at": "2026-11-16T11:12:24+00:00",
+  "path": "articles/google/2019/4c6829a932cf3a9f4a89",
+  "classification_input_hash": "68e08019e2500c0508bb06737d83827ed5e5c82dae35b6987235816cc5754122"
+}

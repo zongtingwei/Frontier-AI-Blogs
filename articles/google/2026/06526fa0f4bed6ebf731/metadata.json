@@ -1,0 +1,47 @@
+{
+  "id": "06526fa0f4bed6ebf731",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/05/more-options-for-forms-headers.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=151"
+  ],
+  "title": "Expanded options for header images in Google Forms",
+  "published_at": "2026-05-14",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2742692766491768224",
+  "aliases": [],
+  "feed_published_at": "2026-05-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:05:05+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/05/more-options-for-forms-headers.html",
+  "language": "en",
+  "page_published_at": "2026-05-14",
+  "content_hash": "50f2f9833bb070fa5b5dd713a196604175d7cf6506cf60a80fd4102fa066e59c",
+  "word_count": 211,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/05/more-options-for-forms-headers.html",
+  "last_checked_at": "2026-11-16T11:05:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "In addition to these options, they can now choose an image from Google Drive or Google Images or use a URL."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:05+00:00",
+  "content_updated_at": "2026-11-16T11:05:05+00:00",
+  "path": "articles/google/2026/06526fa0f4bed6ebf731",
+  "classification_input_hash": "6a18568c25027b223552d14a321b283a82dc809e1bbeda22689ce3fd63cebf95"
+}

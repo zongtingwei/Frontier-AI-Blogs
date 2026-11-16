@@ -1,0 +1,129 @@
+{
+  "id": "04549386e189060e5c4c",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/alphaevolve-impact",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-10",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:03:03+00:00",
+  "title": "AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields",
+  "published_at": "2026-05-07",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-10",
+  "canonical_url": "https://deepmind.google/blog/alphaevolve-impact",
+  "description": "Discover how AlphaEvolve optimizes algorithms for genomics, quantum physics, global infrastructure, and more to accelerate scientific progress and solve real-world challenges.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaEvolve team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2403.17660",
+    "https://arxiv.org/abs/2509.18057",
+    "https://arxiv.org/abs/2510.18318",
+    "https://arxiv.org/abs/2510.19550",
+    "https://arxiv.org/abs/2601.11516",
+    "https://arxiv.org/abs/2601.21096",
+    "https://arxiv.org/abs/2602.03545",
+    "https://arxiv.org/abs/2602.05688",
+    "https://arxiv.org/abs/2602.22425",
+    "https://arxiv.org/abs/2603.08679",
+    "https://arxiv.org/abs/2603.09172",
+    "https://arxiv.org/abs/2605.14718",
+    "https://github.com/google-deepmind",
+    "https://www.biorxiv.org/content/10.64898/2026.05.18.725921"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2403.17660",
+      "label": "AC Optimal Power Flow problem"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.18318",
+      "label": "the overall accuracy of predicting the risk of natural disaster"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.19550",
+      "label": "suggesting quantum circuits with 10x lower error"
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.18057",
+      "label": "Traveling Salesman Problem"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.09172",
+      "label": "Ramsey Numbers"
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.64898/2026.05.18.725921",
+      "label": "discovering interpretable neuroscience models"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.08679",
+      "label": "proving new market limits in microeconomics"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.05688",
+      "label": "neural network building blocks"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.14718",
+      "label": "cryptography for user privacy"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.03545",
+      "label": "synthetic data generation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.11516",
+      "label": "critical safety mitigations"
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.22425",
+      "label": "cache replacement policies"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.21096",
+      "label": "new compiler optimization strategies"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ca04c02a92d9aa2482b09364588717c32653703d1dd1fbd3bc89f6c07a4ffc71",
+  "word_count": 809,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphaevolve-impact",
+  "last_checked_at": "2026-11-16T11:03:04+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "used the system to optimize one of its largest transformer models — doubling its training speed whilst improving model quality.",
+    "productivity": "This optimization reduced 'write amplification'—the ratio of data written to storage versus the original request—by 20%."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:03:04+00:00",
+  "content_updated_at": "2026-11-16T11:03:04+00:00",
+  "path": "articles/google/2026/04549386e189060e5c4c",
+  "classification_input_hash": "fc4f4ae0fa96e4b54dc9dc92087a659476138757dd48fa4469e56f5aa608eb52"
+}

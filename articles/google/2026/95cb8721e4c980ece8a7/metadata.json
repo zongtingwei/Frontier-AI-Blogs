@@ -1,0 +1,60 @@
+{
+  "id": "95cb8721e4c980ece8a7",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-one-billion-downloads",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-08-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:50+00:00",
+  "title": "Inside the Gemmaverse: Celebrating one billion Gemma downloads",
+  "published_at": "2026-08-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-one-billion-downloads",
+  "description": "A look at the Gemmaverse as Gemma surpasses one billion downloads.",
+  "author": {
+    "@type": "Person",
+    "name": "Clement Farabet"
+  },
+  "resources": [
+    "https://github.com/google-gemma/awesome-gemma"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-gemma/awesome-gemma",
+      "label": "Awesome Gemma repository"
+    },
+    {
+      "url": "https://github.com/google-gemma/awesome-gemma",
+      "label": "Awesome Gemma repository"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "fc39008850826034be6184911ed5c364062388bf88193f669a3c01b6b1889b06",
+  "word_count": 627,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-one-billion-downloads",
+  "last_checked_at": "2026-11-16T11:02:56+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "By using Gemma 4 to process complex medical reports into standardized digital formats, the app helps citizens manage and securely share their health data across providers.",
+    "life-sciences": "Built on Gemma, C2S-Scale successfully discovered a novel cancer therapy pathway that was verified in living cells."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:56+00:00",
+  "content_updated_at": "2026-11-16T11:02:56+00:00",
+  "path": "articles/google/2026/95cb8721e4c980ece8a7",
+  "classification_input_hash": "1041bc6598a81bc4953aaee040bd4f14dfbeb1354a0186082add67e65b2adcd1"
+}

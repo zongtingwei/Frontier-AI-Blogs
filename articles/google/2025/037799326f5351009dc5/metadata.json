@@ -1,0 +1,47 @@
+{
+  "id": "037799326f5351009dc5",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/10/more-insight-chat-app-usage-logs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=451"
+  ],
+  "title": "Get more insight into how Chat apps are used within your organization",
+  "published_at": "2025-10-06",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5135062636092796385",
+  "aliases": [],
+  "feed_published_at": "2025-10-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/10/more-insight-chat-app-usage-logs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-06",
+  "content_hash": "3284741440dc2e458c18fb3b38054023299d5fc2b955834d6b078bc1bb5958c7",
+  "word_count": 267,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/10/more-insight-chat-app-usage-logs.html",
+  "last_checked_at": "2026-11-16T11:09:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Workspace admins can now get better insights into how Chat apps are being used within their organization via enhanced logging and display of log information."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:33+00:00",
+  "content_updated_at": "2026-11-16T11:09:33+00:00",
+  "path": "articles/google/2025/037799326f5351009dc5",
+  "classification_input_hash": "29bd80de8ad2036c9dfae1342ee950069613230a5e5d90770c09357f218f1811"
+}

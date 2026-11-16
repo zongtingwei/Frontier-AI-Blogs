@@ -1,0 +1,47 @@
+{
+  "id": "4d2f11cf8c1949a955a0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2019/04/automatically-provision-users-with-dialpad-emburse-fuze.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2401"
+  ],
+  "title": "Automatically provision users with three additional apps",
+  "published_at": "2019-04-01",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2725581827732382465",
+  "aliases": [],
+  "feed_published_at": "2019-04-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2019/04/automatically-provision-users-with-dialpad-emburse-fuze.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2019-04-01",
+  "content_hash": "196ac3b3c6d83025d935584089a1b053b40dd22bc738067320ca354ec8215033",
+  "word_count": 222,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2019/04/automatically-provision-users-with-dialpad-emburse-fuze.html",
+  "last_checked_at": "2026-11-16T11:12:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "any users created, modified, or deleted in G Suite are automatically added, edited, or deleted in the third-party application as well."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:19+00:00",
+  "content_updated_at": "2026-11-16T11:12:19+00:00",
+  "path": "articles/google/2019/4d2f11cf8c1949a955a0",
+  "classification_input_hash": "4f4df09a6b2865365537c382d51f959f91c321038b052e976e543412adbcf0e8"
+}

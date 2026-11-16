@@ -1,0 +1,47 @@
+{
+  "id": "3511b92afa46dc3b9c16",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/data-analyst-challenge-prepares-students-careers-cloud",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2021-01-15",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:08+00:00",
+  "title": "Data analyst challenge prepares students for careers in cloud",
+  "published_at": "2020-09-09",
+  "date_source": "structured_metadata",
+  "modified_at": "2021-01-15",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/data-analyst-challenge-prepares-students-careers-cloud",
+  "description": "The Google Cloud career readiness program helps students build the skills needed for a cloud-first workplace and expand career opportunities.",
+  "author": {
+    "@type": "Person",
+    "name": "Carrie D’Ascoli"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "036903416d16b950467d04692f938ff2862792bf81265a2127ce214c91f21bef",
+  "word_count": 411,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/data-analyst-challenge-prepares-students-careers-cloud",
+  "last_checked_at": "2026-11-16T11:20:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "students completed more than 40 hours of training and hands-on experience in data analytics, business intelligence, data engineering, and data science"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:18+00:00",
+  "content_updated_at": "2026-11-16T11:20:18+00:00",
+  "path": "articles/google/2020/3511b92afa46dc3b9c16",
+  "classification_input_hash": "0a0c900209c92161a6749b0557c8bd6894c8ad424ffece0393bf32aa0d37a082"
+}

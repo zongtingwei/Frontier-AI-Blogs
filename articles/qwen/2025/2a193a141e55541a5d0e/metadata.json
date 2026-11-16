@@ -1,0 +1,57 @@
+{
+  "id": "2a193a141e55541a5d0e",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen-mt",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen-mt",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen-mt"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:48+00:00",
+  "title": "Qwen-MT: Where Speed Meets Smart Translation",
+  "published_at": "2025-07-24",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-07-24",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen-mt",
+  "description": "DEMO API DISCORD\nIntroduction Here we introduce the latest update of Qwen-MT (qwen-mt-turbo) via Qwen API. This update builds upon the powerful Qwen3, leveraging trillions multilingual and translation tokens to comprehensively enhance the model’s multilingual understanding and translation capabilities. By integrating reinforcement learning techniques, the model achieves significant improvements in translation accuracy and linguistic fluency.\nKey Features:\nMultilingual Support for 92 Languages: Qwen-MT enables high-quality translation across 92 major official languages and prominent dialects, covering over 95% of the global population to meet diverse cross-lingual communication needs.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://huggingface.co/spaces/Qwen/Qwen3-MT-Demo"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen3-MT-Demo",
+      "label": "DEMO"
+    }
+  ],
+  "language": "en",
+  "content_hash": "9b54f0c19119be37328867e09d977dfb1ad5dc1bb71e65e5691b89f1e3d2a904",
+  "word_count": 1299,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen-mt",
+  "last_checked_at": "2026-11-16T11:13:56+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-d0f4\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This update builds upon the powerful Qwen3, leveraging trillions multilingual and translation tokens to comprehensively enhance the model’s multilingual understanding and translation capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:56+00:00",
+  "content_updated_at": "2026-11-16T11:13:56+00:00",
+  "path": "articles/qwen/2025/2a193a141e55541a5d0e",
+  "classification_input_hash": "e218addcde327de00db6869122670d3ef379b778a84f0f2f767c4ebb445aab55"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "6c70c13a6b7f69822924",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/research/geospatial-reasoning",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:08:12+00:00",
+  "title": "We’re introducing a new way to analyze geospatial data.",
+  "published_at": "2025-04-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/research/geospatial-reasoning",
+  "description": "Imagine being able to get complex insights about our planet — like the impacts of hurricanes or best locations for city infrastructure — simply by asking Gemini. Geospat…",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "c581ce65113c1752340581fa866316b109176028dbfd7d117050d718823c500d",
+  "word_count": 190,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/research/geospatial-reasoning",
+  "last_checked_at": "2026-11-16T11:08:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Google Research’s novel geospatial AI foundation models, including our latest remote sensing foundation models, are trained on vast amounts of satellite and aerial imagery.",
+    "productivity": "intelligently plan and orchestrate analysis across diverse geospatial data sources — including maps, socioeconomic data, satellite imagery and your own proprietary datasets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:08:19+00:00",
+  "content_updated_at": "2026-11-16T11:08:19+00:00",
+  "path": "articles/google/2025/6c70c13a6b7f69822924",
+  "classification_input_hash": "796bc3577f80a27dc13a617a51e22352f18c9b14a257ca76f55f223e8bbd9ade"
+}

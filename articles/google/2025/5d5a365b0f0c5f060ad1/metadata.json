@@ -1,0 +1,43 @@
+{
+  "id": "5d5a365b0f0c5f060ad1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home-things-to-try",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:07+00:00",
+  "title": "100 things to try with the new Gemini for Home voice assistant",
+  "published_at": "2025-10-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-03",
+  "canonical_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home-things-to-try",
+  "description": "Learn more about the new Gemini for Home voice assistant, now rolling out in early access.",
+  "author": {
+    "@type": "Person",
+    "name": "Mark Alexander"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b20a0f8b1ac4777568486671f43c75139f3c04d45ac0df33559255b43642bb6f",
+  "word_count": 2924,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/devices/google-nest/gemini-for-home-things-to-try",
+  "last_checked_at": "2026-11-16T11:35:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:21+00:00",
+  "content_updated_at": "2026-11-16T11:35:21+00:00",
+  "path": "articles/google/2025/5d5a365b0f0c5f060ad1",
+  "classification_input_hash": "9f903a4f9ae2312472ac9358249eb4dfabb7532b9dd071426d43b9205181623f"
+}

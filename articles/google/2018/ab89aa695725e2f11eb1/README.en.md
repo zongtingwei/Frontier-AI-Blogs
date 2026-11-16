@@ -1,0 +1,17 @@
+# Datally Introduces Four Mobile Data Management Features
+
+[Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2018.md) · [Chinese summary](README.md) · [Archived original](original.md)
+
+Published: 2018-06-18
+
+The blog introduces four features that were beginning to roll out in the Android app Datally: Guest Mode sets another person's data allowance before lending them a phone, while Daily Limit provides usage warnings and lets users choose whether to block data for the rest of the day or continue. Unused Apps identifies applications that consume data despite not being used and supports one-tap uninstallation; Wi-Fi Map displays nearby networks and allows users to rate them after connecting. Google reported average mobile data savings of 21% and stated that, for many people, 20% of mobile data was consumed in the background by apps they had not opened for over a month.
+
+## Practical use
+
+The article offers a reference for designing data allowances on shared phones, daily budget alerts, unused-app cleanup, and nearby Wi-Fi discovery, explaining how each feature helps users manage mobile data.
+
+## Evidence and limitations
+
+The 21% average savings figure and the 20% background data figure are official statements without sample details, measurement periods, or calculation methods. The former cannot be attributed to these four newly introduced features. Feature rollout information reflects only the situation when the blog was published.
+
+[Source](https://blog.google/innovation-and-ai/technology/next-billion-users/datally-four-new-ways-to-save)

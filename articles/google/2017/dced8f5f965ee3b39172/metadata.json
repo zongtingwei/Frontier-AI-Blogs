@@ -1,0 +1,43 @@
+{
+  "id": "dced8f5f965ee3b39172",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-winners-our-machine-learning-startup-competition",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2017-07-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:21:09+00:00",
+  "title": "Announcing the winners of our Machine Learning Startup Competition",
+  "published_at": "2017-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2017-07-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-winners-our-machine-learning-startup-competition",
+  "description": "Google Cloud hosted the finals of its Machine Learning Startup Competition in San Francisco, one of the many ways Google is doubling down on machine learning and startups.",
+  "author": {
+    "@type": "Person",
+    "name": "Alison Wagonfeld"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "74db70ba51cd23ba628676cbe79e693f9893446f259cf37850e7ad99b12a5fb7",
+  "word_count": 740,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/announcing-winners-our-machine-learning-startup-competition",
+  "last_checked_at": "2026-11-16T11:21:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:21:19+00:00",
+  "content_updated_at": "2026-11-16T11:21:19+00:00",
+  "path": "articles/google/2017/dced8f5f965ee3b39172",
+  "classification_input_hash": "d4cefc0a41f371136fc41ee09071a1b73709e0c1d79191c14359d676428909a1"
+}

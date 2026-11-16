@@ -1,0 +1,49 @@
+{
+  "id": "c59cbd3dcf25d3c89636",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/veo-updates-flow",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-07",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:07:16+00:00",
+  "title": "Introducing Veo 3.1 and advanced capabilities in Flow",
+  "published_at": "2025-10-15",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-07",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/veo-updates-flow",
+  "description": "Today, we’re introducing new and enhanced creative capabilities to edit your clips.",
+  "author": {
+    "@type": "Person",
+    "name": "Jess Gallegos"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "04bea4ba87918f827a9397c37129a1c4bcd3df1360338363ae00a80fbcd31170",
+  "word_count": 520,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/veo-updates-flow",
+  "last_checked_at": "2026-11-16T11:07:23+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’re also introducing Veo 3.1, which brings richer audio, more narrative control, and enhanced realism that captures true-to-life textures.",
+    "productivity": "Provide a starting and ending image with “Frames to Video,” and Flow will generate a seamless video that bridges the two, perfect for artful and epic transitions."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:07:23+00:00",
+  "content_updated_at": "2026-11-16T11:07:23+00:00",
+  "path": "articles/google/2025/c59cbd3dcf25d3c89636",
+  "classification_input_hash": "cb7d1e81d186d9e82ac6a79a066082f7b4c78b2cb31ddbf5952c8eb58a36548c"
+}

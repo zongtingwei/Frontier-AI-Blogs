@@ -1,0 +1,54 @@
+{
+  "id": "5e9b350b2711ddcb612c",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Lyria 3 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/lyria-3",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-3-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-3-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/lyria-3",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Lyria-3-Model-Card.pdf"
+  ],
+  "published_at": "2026-02-18",
+  "publication_label": "Updated 18 February 2026",
+  "date_source": "official_report",
+  "path": "articles/google/2026/5e9b350b2711ddcb612c",
+  "content_hash": "b7203d14c49932d6bc95a6729f6f46b0064ca3ffa2ac58b07b9fd4e7dbe36104",
+  "file_hash": "aaee77c7f6f1a01a49c272d3372ead8b4dba2009e472296863716be7044760d8",
+  "file_path": "files/aaee77c7f6f1a01a49c272d3372ead8b4dba2009e472296863716be7044760d8.pdf",
+  "pages": 5,
+  "extraction_quality": {
+    "pages": 5,
+    "low_text_pages": [
+      5
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "aaee77c7f6f1a01a49c272d3372ead8b4dba2009e472296863716be7044760d8",
+      "content_hash": "b7203d14c49932d6bc95a6729f6f46b0064ca3ffa2ac58b07b9fd4e7dbe36104",
+      "path": "files/aaee77c7f6f1a01a49c272d3372ead8b4dba2009e472296863716be7044760d8.pdf",
+      "archived_at": "2026-11-16T15:20:46+00:00"
+    }
+  ],
+  "word_count": 850,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:20:46+00:00",
+  "last_checked_at": "2026-11-16T15:20:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-16T15:20:46+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:20:46+00:00"
+}

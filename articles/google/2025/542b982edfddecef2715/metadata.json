@@ -1,0 +1,54 @@
+{
+  "id": "542b982edfddecef2715",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-for-math",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2025-11-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:19:19+00:00",
+  "title": "Accelerating discovery with the AI for Math Initiative",
+  "published_at": "2025-10-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2025-11-03",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-for-math",
+  "description": "The AI for Math Initiative brings together five of the world's most prestigious research institutions.",
+  "author": {
+    "@type": "Person",
+    "name": "Pushmeet Kohli"
+  },
+  "resources": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf",
+      "label": "mathematics and algorithm discovery"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "aafef7a6f28f347795d2914b0ffaecd25c75de965ef0cc413a536b813fd37cd4",
+  "word_count": 711,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-for-math",
+  "last_checked_at": "2026-11-16T11:19:28+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "our latest Gemini model, equipped with Deep Think, achieved a gold-medal level performance"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:19:28+00:00",
+  "content_updated_at": "2026-11-16T11:19:28+00:00",
+  "path": "articles/google/2025/542b982edfddecef2715",
+  "classification_input_hash": "46eb406bb6ed22a5a7133a8019078b5af71c07905a5d3f3365aa0deeef068dd9"
+}

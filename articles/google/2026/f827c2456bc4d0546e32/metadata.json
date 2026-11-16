@@ -1,0 +1,69 @@
+{
+  "id": "f827c2456bc4d0546e32",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:56+00:00",
+  "url": "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education",
+  "discovered_via": [
+    "https://deepmind.google/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-03-03",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:06:18+00:00",
+  "title": "Accelerating discovery in India through AI-powered science and education",
+  "published_at": "2026-02-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-03-03",
+  "canonical_url": "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education",
+  "description": "Google DeepMind announces new AI partnerships in India to advance scientific research, empower students with interactive Gemini-powered learning, and support national goals in agriculture and renewab…",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Demis Hassabis"
+    },
+    {
+      "@type": "Person",
+      "name": "Lila Ibrahim"
+    },
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/our_life_with_ai_2026.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://static.googleusercontent.com/media/publicpolicy.google/en//resources/our_life_with_ai_2026.pdf",
+      "label": "Our recent survey"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ea35c27b526af67e39e42a295686c999e59fb6ed19acf4a5c0af78b23e64139d",
+  "word_count": 1248,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education",
+  "last_checked_at": "2026-11-16T11:06:20+00:00",
+  "last_error": null,
+  "etag": "\"ZJIjEg\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Each book features a QR code that can be scanned by students to access a custom Gem (specialized versions of the Gemini AI model), that acts as an expert assistant on the subject, providing summaries and responses"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:06:20+00:00",
+  "content_updated_at": "2026-11-16T11:06:20+00:00",
+  "path": "articles/google/2026/f827c2456bc4d0546e32",
+  "classification_input_hash": "b2b486788fd215324e4933e237b6161cb0365149bc02fc681dccfe7ca43116a0"
+}

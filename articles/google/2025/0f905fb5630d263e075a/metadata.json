@@ -1,0 +1,51 @@
+{
+  "id": "0f905fb5630d263e075a",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "A Framework for Evaluating Emerging Cyberattack Capabilities of AI",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2503.11917",
+  "canonical_url": "https://arxiv.org/pdf/2503.11917",
+  "final_url": "https://arxiv.org/pdf/2503.11917",
+  "aliases": [
+    "https://arxiv.org/pdf/2503.11917"
+  ],
+  "published_at": "2025-04-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/0f905fb5630d263e075a",
+  "content_hash": "ab9c748a8aa3be171d2605b2d3e6b4eb30b8f7184d2d3d39fbda59c9fc04018a",
+  "file_hash": "c80382d320272d49a04d998ae11ce691e6f49be7cd20b52e8a52b8dd170d22d5",
+  "file_path": "files/c80382d320272d49a04d998ae11ce691e6f49be7cd20b52e8a52b8dd170d22d5.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c80382d320272d49a04d998ae11ce691e6f49be7cd20b52e8a52b8dd170d22d5",
+      "content_hash": "ab9c748a8aa3be171d2605b2d3e6b4eb30b8f7184d2d3d39fbda59c9fc04018a",
+      "path": "files/c80382d320272d49a04d998ae11ce691e6f49be7cd20b52e8a52b8dd170d22d5.pdf",
+      "archived_at": "2026-11-16T15:23:56+00:00"
+    }
+  ],
+  "word_count": 9055,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-16T15:23:56+00:00",
+  "last_checked_at": "2026-11-16T15:23:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/evaluating-potential-cybersecurity-threats-of-advanced-ai"
+  ],
+  "content_updated_at": "2026-11-16T15:23:56+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-16T15:23:56+00:00"
+}

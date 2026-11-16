@@ -1,0 +1,47 @@
+{
+  "id": "3eef8e6d1193558dbfd1",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/feed/notebooklm-is-now-available-to-younger-users",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-01-22",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:34:53+00:00",
+  "title": "NotebookLM is now available to younger users.",
+  "published_at": "2025-08-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-01-22",
+  "canonical_url": "https://blog.google/feed/notebooklm-is-now-available-to-younger-users",
+  "description": "NotebookLM is now available for younger users to help them learn, study and understand their class materials. They can now:Turn their notes into a podcast-like Audio Ove…",
+  "author": {
+    "@type": "Person",
+    "name": "Tin-Yun Ho"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b90055273ea78528afa0a4fe9bdfe00ce2ec00f990b6635f98f57d4668162868",
+  "word_count": 194,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/feed/notebooklm-is-now-available-to-younger-users",
+  "last_checked_at": "2026-11-16T11:35:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "NotebookLM is now available for younger users to help them learn, study and understand their class materials."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:07+00:00",
+  "content_updated_at": "2026-11-16T11:35:07+00:00",
+  "path": "articles/google/2025/3eef8e6d1193558dbfd1",
+  "classification_input_hash": "cb6731e626c785f2263648f80fd7a08a1a037b8382beb6f342097ebef5d61fab"
+}

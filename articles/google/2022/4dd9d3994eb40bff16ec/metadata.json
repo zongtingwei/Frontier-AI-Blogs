@@ -1,0 +1,47 @@
+{
+  "id": "4dd9d3994eb40bff16ec",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2022/10/appsheet-built-in-databases-public-preview.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1501"
+  ],
+  "title": "Create and manage AppSheet databases, available in public preview",
+  "published_at": "2022-10-25",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4965318871516569767",
+  "aliases": [],
+  "feed_published_at": "2022-10-25",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2022/10/appsheet-built-in-databases-public-preview.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2022-10-25",
+  "content_hash": "f2753195b30496fdccb9621f3785f6e8236087a6dd19d5acef0eeeffb5e3892a",
+  "word_count": 273,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2022/10/appsheet-built-in-databases-public-preview.html",
+  "last_checked_at": "2026-11-16T11:10:49+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AppSheet is Google’s platform for building and deploying end-to-end apps and automation without writing code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:49+00:00",
+  "content_updated_at": "2026-11-16T11:10:49+00:00",
+  "path": "articles/google/2022/4dd9d3994eb40bff16ec",
+  "classification_input_hash": "3f2dd0be21cb0535b03c930ca695357328eb95917b57661f1e077081fa1c2f36"
+}

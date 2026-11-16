@@ -1,0 +1,49 @@
+{
+  "id": "fe5e196c8a5b24ff9ae0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-offers-global-support-for-academic-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-02-05",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:35+00:00",
+  "title": "Google Cloud offers global support for academic research",
+  "published_at": "2019-02-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-02-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-offers-global-support-for-academic-research",
+  "description": "Google Cloud offers global support for academic research",
+  "author": {
+    "@type": "Person",
+    "name": "John Vamvakitis"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7c7ec5da4e3f6af6dac5422b3b19fd5155f4644c66ca58b6ccfd575d9979d80d",
+  "word_count": 783,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-offers-global-support-for-academic-research",
+  "last_checked_at": "2026-11-16T11:20:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "productivity": "investigate the benefits of large-scale computing for scientific workflows—such as leveraging faster processing speeds, machine learning, serverless applications, and real-time analytics",
+    "life-sciences": "a research team at Emory University’s School of Medicine built deep learning software to predict the onset of sepsis in hospitalized patients"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:45+00:00",
+  "content_updated_at": "2026-11-16T11:20:45+00:00",
+  "path": "articles/google/2019/fe5e196c8a5b24ff9ae0",
+  "classification_input_hash": "362085fb6fbee42a10092ba9edd1d6f85e036de4ade3a2d977ee7c21464187d1"
+}

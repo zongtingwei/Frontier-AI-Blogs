@@ -1,0 +1,47 @@
+{
+  "id": "81ff42b19b35676c9f88",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-10-26",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:02:23+00:00",
+  "title": "15 college students share their favorite Gemini features",
+  "published_at": "2026-10-26",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-26",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features",
+  "description": "15 students share how they use Google Gemini features like Study notebooks and Gemini Live to ace exams and organize coursework. See how they study.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "da6d900411d05fdb009fb5be34552205a89aaa776710512215a61408a520a5d3",
+  "word_count": 1188,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features",
+  "last_checked_at": "2026-11-16T11:02:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Students use study notebooks for everything from organizing daily coursework to finding themes within their notes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:30+00:00",
+  "content_updated_at": "2026-11-16T11:02:30+00:00",
+  "path": "articles/google/2026/81ff42b19b35676c9f88",
+  "classification_input_hash": "ad82e60d2eda8bb9c5279b77eb654f83d5b3227c09ab6d54365d68886e03b6a4"
+}

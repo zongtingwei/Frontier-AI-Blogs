@@ -1,0 +1,49 @@
+{
+  "id": "0897a8d806d5553c600a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-new-features-july-2024",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2024-09-27",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:10:09+00:00",
+  "title": "Gemini’s big upgrade: Faster responses with 1.5 Flash, expanded access and more",
+  "published_at": "2024-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-27",
+  "canonical_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-new-features-july-2024",
+  "description": "We’re bringing 1.5 Flash to Gemini, launching a new related content feature and expanding our Gemini for Teens experience.",
+  "author": {
+    "@type": "Person",
+    "name": "Amar Subramanya"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "77c879c7fa3f18cffd6cda07f390909f6c76e6d484c227257b619a89bcc7dd44",
+  "word_count": 906,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/gemini/google-gemini-new-features-july-2024",
+  "last_checked_at": "2026-11-16T11:10:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we’re quadrupling Gemini’s to 32K tokens.",
+    "productivity": "Gemini will also soon be able to analyze data files for you, allowing you to uncover insights and visualize them through charts and graphics."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:16+00:00",
+  "content_updated_at": "2026-11-16T11:10:16+00:00",
+  "path": "articles/google/2024/0897a8d806d5553c600a",
+  "classification_input_hash": "ec7ce9fa3678a279dffb3c9d0d5a45ce172afbb120d373af3934e7f6359eb818"
+}

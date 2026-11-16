@@ -1,0 +1,47 @@
+{
+  "id": "ba36f6f211c1fc970328",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2025/07/thumbnail-previews-show-video-progress-google-drive-videos.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=601"
+  ],
+  "title": "Thumbnail previews will now show on video progress bar in Google Drive",
+  "published_at": "2025-07-22",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2226456438123751403",
+  "aliases": [],
+  "feed_published_at": "2025-07-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:09:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2025/07/thumbnail-previews-show-video-progress-google-drive-videos.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-07-22",
+  "content_hash": "a182e38cfd0c4525fbe31d92991090f2066640355be73830f5af0f5f6e41872a",
+  "word_count": 228,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2025/07/thumbnail-previews-show-video-progress-google-drive-videos.html",
+  "last_checked_at": "2026-11-16T11:09:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Starting today, when hovering over a newly uploaded video’s progress bar in Google Drive, you’ll see a thumbnail preview that allows you to quickly view and navigate to specific parts of a video."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:09:39+00:00",
+  "content_updated_at": "2026-11-16T11:09:39+00:00",
+  "path": "articles/google/2025/ba36f6f211c1fc970328",
+  "classification_input_hash": "c542ea854c7fedd0c87e175079e204ca019889d99c60964c4bfa65bd8b135250"
+}

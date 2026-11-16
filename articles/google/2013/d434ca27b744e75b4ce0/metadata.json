@@ -1,0 +1,43 @@
+{
+  "id": "d434ca27b744e75b4ce0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/were-going-live-from-google-io",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2016-05-02",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:13:03+00:00",
+  "title": "We’re going live from Google I/O",
+  "published_at": "2013-05-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2016-05-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/were-going-live-from-google-io",
+  "description": "We look forward to bringing Google developers together year after year at Google I/O, our annual developer conference.",
+  "author": {
+    "@type": "Person",
+    "name": "Mike Winton"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "a34b963a2e976960a89f46cb61e3992cc7fad8982597d805174c3138682ce674",
+  "word_count": 340,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/were-going-live-from-google-io",
+  "last_checked_at": "2026-11-16T11:13:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:10+00:00",
+  "content_updated_at": "2026-11-16T11:13:10+00:00",
+  "path": "articles/google/2013/d434ca27b744e75b4ce0",
+  "classification_input_hash": "b5ea03014f30ad80c1e5477f5bdcbd76126acef43c1009eed5463e5b0b3b4231"
+}

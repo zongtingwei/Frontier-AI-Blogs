@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T08:38:28+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "The Gemini app is now available for Windows",
   "published_at": "2026-09-10",
   "feed_published_at": "2026-09-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:57+00:00",
+  "last_attempt_at": "2026-11-16T11:13:58+00:00",
   "modified_at": "2026-09-10",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows",
   "description": "We’re launching the Gemini app for Windows, the new desktop app built to work alongside your favorite tools and daily applications.",
@@ -29,7 +30,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-app-now-on-windows",
-  "last_checked_at": "2026-11-16T08:38:59+00:00",
+  "last_checked_at": "2026-11-16T11:14:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +44,7 @@
   "first_archived_at": "2026-11-16T08:38:59+00:00",
   "content_updated_at": "2026-11-16T08:38:59+00:00",
   "path": "articles/google/2026/ca11f5a155cee3a9b930",
-  "classification_input_hash": "26704514b15f781a391cbc600925e633c5c70b883f50422976e704c35f1bffb2"
+  "classification_input_hash": "26704514b15f781a391cbc600925e633c5c70b883f50422976e704c35f1bffb2",
+  "aliases": [],
+  "sitemap_lastmod": "2026-09-10"
 }

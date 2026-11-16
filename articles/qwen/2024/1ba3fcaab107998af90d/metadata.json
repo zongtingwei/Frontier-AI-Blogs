@@ -1,0 +1,61 @@
+{
+  "id": "1ba3fcaab107998af90d",
+  "source": "qwen-legacy",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:54+00:00",
+  "url": "https://qwenlm.github.io/blog/qwen-max-0428",
+  "discovered_via": [
+    "https://qwenlm.github.io/en/sitemap.xml",
+    "https://qwenlm.github.io/zh/sitemap.xml"
+  ],
+  "source_identity": "qwen:qwen-max-0428",
+  "aliases": [
+    "https://qwenlm.github.io/zh/blog/qwen-max-0428"
+  ],
+  "last_attempt_at": "2026-11-16T11:13:49+00:00",
+  "title": "Notes on Qwen-Max-0428",
+  "published_at": "2024-05-11",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-05-11",
+  "canonical_url": "https://qwenlm.github.io/blog/qwen-max-0428",
+  "description": "API DEMO DISCORD\nPreviously, we opensourced a series of Qwen1.5 model ranging from 0.5 to 110 billion parameters. Now, we release a larger model, Qwen-Max-0428. Qwen-Max-0428 is an instruction-tuned model for chat service. Very recently, it is available via Chatbot Arena and it has now become the top-10 in the leaderboard. Furthermore, our evaluation of MT-Bench also demonstrates that the new model outperforms our previous largest model Qwen1.5-110B-Chat.\nModels MT-Bench Arena Qwen1.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://huggingface.co/spaces/Qwen/Qwen-Max-0428"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen-Max-0428",
+      "label": "DEMO"
+    },
+    {
+      "url": "https://huggingface.co/spaces/Qwen/Qwen-Max-0428",
+      "label": "link"
+    }
+  ],
+  "language": "en",
+  "content_hash": "d45135d9ca179e1b80dbd92732d445e8989eb771d843d79a3511663b1c46a9af",
+  "word_count": 206,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwenlm.github.io/blog/qwen-max-0428",
+  "last_checked_at": "2026-11-16T11:13:56+00:00",
+  "last_error": null,
+  "etag": "W/\"6970c244-4a06\"",
+  "http_last_modified": "Wed, 21 Jan 2026 12:10:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen-Max-0428 is an instruction-tuned model for chat service. Very recently, it is available via Chatbot Arena and it has now become the top-10 in the leaderboard."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:56+00:00",
+  "content_updated_at": "2026-11-16T11:13:56+00:00",
+  "path": "articles/qwen/2024/1ba3fcaab107998af90d",
+  "classification_input_hash": "1cc3732a730bd32d984db8bd93f6d3ecb6e4ed6881247f369cfb9ca798a25950"
+}

@@ -6,13 +6,14 @@
   "first_seen_at": "2026-11-16T08:38:28+00:00",
   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini",
   "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
   ],
   "title": "A new wave of Connected Apps is rolling out to Gemini.",
   "published_at": "2026-09-23",
   "feed_published_at": "2026-09-23",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T08:38:56+00:00",
+  "last_attempt_at": "2026-11-16T11:13:57+00:00",
   "modified_at": "2026-09-23",
   "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini",
   "description": "Gemini is adding new Connected Apps, including Adobe, Airtable, Linear, Peloton and more to help you easily tackle your to-do list.",
@@ -29,7 +30,7 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini",
-  "last_checked_at": "2026-11-16T08:38:58+00:00",
+  "last_checked_at": "2026-11-16T11:14:00+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +44,7 @@
   "first_archived_at": "2026-11-16T08:38:58+00:00",
   "content_updated_at": "2026-11-16T08:38:58+00:00",
   "path": "articles/google/2026/b29526b4a6c66a1651e3",
-  "classification_input_hash": "e20ea9195f0c5c50e8dd27621719dbb45eede7a5529015934d38a0b45f6edd4a"
+  "classification_input_hash": "e20ea9195f0c5c50e8dd27621719dbb45eede7a5529015934d38a0b45f6edd4a",
+  "aliases": [],
+  "sitemap_lastmod": "2026-09-23"
 }

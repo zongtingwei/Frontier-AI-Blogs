@@ -1,0 +1,47 @@
+{
+  "id": "813816ffdf641db31d05",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/03/improving-video-file-attachments-in-gmail-with-cloud-platform.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3001"
+  ],
+  "title": "Improving video file attachments in Gmail with video streaming",
+  "published_at": "2017-03-16",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-76743189953161146",
+  "aliases": [],
+  "feed_published_at": "2017-03-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:57+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/03/improving-video-file-attachments-in-gmail-with-cloud-platform.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-03-16",
+  "content_hash": "b296158607f51926bc19151236b42af1d6edff2bc8c355b889b6a18fbd0f0ec5",
+  "word_count": 182,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/03/improving-video-file-attachments-in-gmail-with-cloud-platform.html",
+  "last_checked_at": "2026-11-16T11:12:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you will see a thumbnail of the video and have the ability to stream it, right from inside Gmail"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:57+00:00",
+  "content_updated_at": "2026-11-16T11:12:57+00:00",
+  "path": "articles/google/2017/813816ffdf641db31d05",
+  "classification_input_hash": "bda7c6524b359f527c5f929774ce51586249d3a9b89ca9cd2b93490d3c718e72"
+}

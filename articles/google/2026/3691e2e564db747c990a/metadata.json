@@ -1,0 +1,43 @@
+{
+  "id": "3691e2e564db747c990a",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/steel-river-arkansas",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-07-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:17:51+00:00",
+  "title": "Our largest solar and battery storage project ever",
+  "published_at": "2026-07-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/steel-river-arkansas",
+  "description": "Google will both invest in and purchase energy and storage from Steel River Energy Center in Mississippi County, Arkansas.",
+  "author": {
+    "@type": "Person",
+    "name": "Will Conkling"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "7d245c1aa73ac222c88a98870658cbeced758fc25ebe126b04e1d56142acd40b",
+  "word_count": 676,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/steel-river-arkansas",
+  "last_checked_at": "2026-11-16T11:18:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:18:02+00:00",
+  "content_updated_at": "2026-11-16T11:18:02+00:00",
+  "path": "articles/google/2026/3691e2e564db747c990a",
+  "classification_input_hash": "8a4dd1f82554d45538459992c5410b34b2d55bc23e4eea2d690df5e3d6c3de4c"
+}

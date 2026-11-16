@@ -1,0 +1,47 @@
+{
+  "id": "9cead7588e0ba2f89125",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2024/09/gemini-education-tab-in-google-classroom.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
+  ],
+  "title": "Kickstart ideas, brainstorm activities, and differentiate content with the help of Gemini in Google Classroom",
+  "published_at": "2024-09-23",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7715762575980708195",
+  "aliases": [],
+  "feed_published_at": "2024-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:10:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2024/09/gemini-education-tab-in-google-classroom.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2024-09-23",
+  "content_hash": "31453acc222fadf94989380b04ac75b47fd628577f1998585526df7bd28cbdd5",
+  "word_count": 446,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2024/09/gemini-education-tab-in-google-classroom.html",
+  "last_checked_at": "2026-11-16T11:10:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Use a scaffolded experience to generate lesson plan ideas based on what you’d like students to be able to demonstrate"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:10:10+00:00",
+  "content_updated_at": "2026-11-16T11:10:10+00:00",
+  "path": "articles/google/2024/9cead7588e0ba2f89125",
+  "classification_input_hash": "eb615fcc4112d0ddf4d52e5fdcfe8fb280495d67d9c7e9c7307d245354bc8b2b"
+}

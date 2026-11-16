@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
-  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+  "final_url": "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
   "aliases": [
+    "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
     "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf"
   ],
   "published_at": "2026-10-22",
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:49+00:00",
-  "last_checked_at": "2026-11-16T00:08:49+00:00",
+  "last_checked_at": "2026-11-16T15:19:53+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/formal-verification"

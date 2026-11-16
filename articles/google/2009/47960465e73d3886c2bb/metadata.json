@@ -1,0 +1,47 @@
+{
+  "id": "47960465e73d3886c2bb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2009/10/enhancements-to-google-docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4201"
+  ],
+  "title": "More interface consistency launched in Google Docs",
+  "published_at": "2009-10-27",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2227703857038557809",
+  "aliases": [],
+  "feed_published_at": "2009-10-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2009/10/enhancements-to-google-docs.html",
+  "language": "en",
+  "page_published_at": "2009-10-27",
+  "content_hash": "efd26ac1273c11e20eecbaa51de33583fb760a939d8ba2d43cbc3c0fcedb031f",
+  "word_count": 71,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2009/10/enhancements-to-google-docs.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The links, title area, menus, menu terminology, and toolbar are now nearly uniform across documents, spreadsheets and presentations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2009/47960465e73d3886c2bb",
+  "classification_input_hash": "1c8fa54fb6b7046511c0fdbc791183ad7e9f7027ce52e8dae3b2cb6ad46e64b0"
+}

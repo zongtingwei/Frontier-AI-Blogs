@@ -1,0 +1,91 @@
+{
+  "id": "41f7a052e87d839a229d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-05-08",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:05:06+00:00",
+  "title": "Gemma 4: Byte for byte, the most capable open models",
+  "published_at": "2026-04-02",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-05-08",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4",
+  "description": "Gemma 4: our most intelligent open models to date, purpose-built for advanced reasoning and agentic workflows.",
+  "author": {
+    "@type": "Person",
+    "name": "Clement Farabet"
+  },
+  "resources": [
+    "https://github.com/NVIDIA-NeMo/Automodel/tree/main/docs/guides/vlm/gemma4.md",
+    "https://huggingface.co/blog/gemma4",
+    "https://huggingface.co/collections/google/gemma-4",
+    "https://huggingface.co/collections/mlx-community/gemma-4",
+    "https://huggingface.co/gg-hf-gg/gemma-4-26B-A4B-it",
+    "https://huggingface.co/gg-hf-gg/gemma-4-31B-it",
+    "https://huggingface.co/gg-hf-gg/gemma-4-E2B-it",
+    "https://huggingface.co/gg-hf-gg/gemma-4-E4B-it"
+  ],
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/gg-hf-gg/gemma-4-E2B-it",
+      "label": "Effective 2B (E2B"
+    },
+    {
+      "url": "https://huggingface.co/gg-hf-gg/gemma-4-E4B-it",
+      "label": "Effective 4B (E4B)"
+    },
+    {
+      "url": "https://huggingface.co/gg-hf-gg/gemma-4-26B-A4B-it",
+      "label": "26B Mixture of Experts (MoE)"
+    },
+    {
+      "url": "https://huggingface.co/gg-hf-gg/gemma-4-31B-it",
+      "label": "31B Dense"
+    },
+    {
+      "url": "https://huggingface.co/blog/gemma4",
+      "label": "Hugging Face"
+    },
+    {
+      "url": "https://huggingface.co/collections/mlx-community/gemma-4",
+      "label": "MLX"
+    },
+    {
+      "url": "https://github.com/NVIDIA-NeMo/Automodel/tree/main/docs/guides/vlm/gemma4.md",
+      "label": "NeMo"
+    },
+    {
+      "url": "https://huggingface.co/collections/google/gemma-4",
+      "label": "Hugging Face"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "ade7e89e550b41256c9bdfcce727da5325520d0300c7beba7da8cae093a582ff",
+  "word_count": 1258,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4",
+  "last_checked_at": "2026-11-16T11:05:13+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our 26B Mixture of Experts (MoE) focus on latency, activating only 3.8 billion of its total parameters during inference",
+    "productivity": "For local setups, quantized versions run natively on consumer GPUs to power your IDEs, coding assistants and agentic workflows."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:05:13+00:00",
+  "content_updated_at": "2026-11-16T11:05:13+00:00",
+  "path": "articles/google/2026/41f7a052e87d839a229d",
+  "classification_input_hash": "370b985a6ebf8c95a4b98ae4032829457dd86f509b009c8982fc83cda655967e"
+}

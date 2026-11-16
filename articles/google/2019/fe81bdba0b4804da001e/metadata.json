@@ -1,0 +1,43 @@
+{
+  "id": "fe81bdba0b4804da001e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:15:16+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/why-virtualized-servers-are-like-apples-and-how-they-work",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2019-10-21",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:20:32+00:00",
+  "title": "Why virtualized servers are like apples, and how they work",
+  "published_at": "2019-10-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2019-10-21",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/why-virtualized-servers-are-like-apples-and-how-they-work",
+  "description": "Virtualized servers are sort of like sliced apples. Find out why, and how they work in the cloud.",
+  "author": {
+    "@type": "Person",
+    "name": "Tom Nikl"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "850d8092d7c44e6b6a044347707f9f620890782997c41d5436c97a27e0431f4f",
+  "word_count": 773,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/why-virtualized-servers-are-like-apples-and-how-they-work",
+  "last_checked_at": "2026-11-16T11:20:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:20:42+00:00",
+  "content_updated_at": "2026-11-16T11:20:42+00:00",
+  "path": "articles/google/2019/fe81bdba0b4804da001e",
+  "classification_input_hash": "1d6c77f7bcda6f2a980a3c8157c8eddc40e43db0d9698242e0e02a1b465c77ec"
+}

@@ -129,7 +129,7 @@ def write_english_pages(records, root):
                  f'[Home](../../../README.en.md) · [Chinese index](../../zh/{publisher}/README.md)', '',
                  f'**{len(selected):,} blog posts** · **{sum(bool(r["english_summary"]) for r in selected):,} English summaries**', '',
                  '**[All blog posts](all.md)** · [Browse by year](by-year/README.md)', '',
-                 '**[Technical reports & System/Model Cards](reports.md)**' if publisher in ('openai','anthropic') else '', '',
+                 '**[Technical reports & System/Model Cards](reports.md)**' if publisher in ('openai','anthropic','google') else '', '',
                  '## Browse by topic', '', '| Topic | Blog posts |', '| :--- | ---: |']
         lines += [f'| [{label}]({t}.md) | {sum(t in r["tags"] for r in selected):,} |' for t, label in TOPICS.items()]
         lines += ['', '## Browse by year', '', ' · '.join(
@@ -194,7 +194,7 @@ def write_download_page(rows, root):
                   f'[Download {label}](public/{key}.en.jsonl?raw=1)']
     lines += ['', '<a id="reports"></a>', '', '## Technical reports & model cards', '',
               'Fields: company, report type, title, date, topics, PDF path, and file checksum.', '',
-              '[Download report index](public/model-reports.jsonl?raw=1) · [OpenAI reports](en/openai/reports.md) · [Anthropic reports](en/anthropic/reports.md)']
+              '[Download report index](public/model-reports.jsonl?raw=1) · [OpenAI reports](en/openai/reports.md) · [Anthropic reports](en/anthropic/reports.md) · [Google reports](en/google/reports.md)']
     save(root / 'indexes/data.en.md', ['# Browse blogs', '', '[Browse by company](en/all.md) · [中文](zh/all.md)'])
 
 

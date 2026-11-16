@@ -1,0 +1,43 @@
+{
+  "id": "7d96ec7c9ee1f167eb84",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:00:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/pushing-limits-streaming-technology",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2018-10-01",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:12:31+00:00",
+  "title": "Pushing the limits of streaming technology",
+  "published_at": "2018-10-01",
+  "date_source": "structured_metadata",
+  "modified_at": "2018-10-01",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/pushing-limits-streaming-technology",
+  "description": "We’ve partnered with Ubisoft to stream their soon-to-be released Assassin’s Creed Odyssey™ to your Chrome browser on a laptop or desktop.",
+  "author": {
+    "@type": "Person",
+    "name": "Catherine Hsiao"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "ee1ab880eed70475842755ebe173cf139a99a33aa49d2d0fbbbbea26a68b2ba5",
+  "word_count": 407,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/pushing-limits-streaming-technology",
+  "last_checked_at": "2026-11-16T11:12:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:38+00:00",
+  "content_updated_at": "2026-11-16T11:12:38+00:00",
+  "path": "articles/google/2018/7d96ec7c9ee1f167eb84",
+  "classification_input_hash": "fda5abdfaaf70eb578c5e8d33c8e04c8b9108e9727e7f1c5036df213f16c0589"
+}

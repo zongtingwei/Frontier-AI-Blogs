@@ -1,0 +1,47 @@
+{
+  "id": "b7e6cf6f8513983f1d30",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:34:28+00:00",
+  "url": "https://blog.google/products-and-platforms/platforms/android/googleworkspaceapps-largerscreens",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2022-07-25",
+  "aliases": [],
+  "last_attempt_at": "2026-11-16T11:35:32+00:00",
+  "title": "New Google Workspace features for Android's larger screens",
+  "published_at": "2022-07-25",
+  "date_source": "structured_metadata",
+  "modified_at": "2022-07-25",
+  "canonical_url": "https://blog.google/products-and-platforms/platforms/android/googleworkspaceapps-largerscreens",
+  "description": "Introducing new features for Google Workspace apps on Android's larger screens.",
+  "author": {
+    "@type": "Person",
+    "name": "Scott Blanksteen"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b558564fa70f5eb9cd946a5ce75a0fcae9897306a6179de83fbdf08dcab5a5cd",
+  "word_count": 656,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/platforms/android/googleworkspaceapps-largerscreens",
+  "last_checked_at": "2026-11-16T11:35:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "new ways to use Google Workspace apps when you have two screens open on your large-screen device"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:35:41+00:00",
+  "content_updated_at": "2026-11-16T11:35:41+00:00",
+  "path": "articles/google/2022/b7e6cf6f8513983f1d30",
+  "classification_input_hash": "58a656c5991a706dc60d355ee0b150ddf2ad4ef446be45e725db0d3bcfcf909a"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "0308aee63de3bb218cf8",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2010/05/new-api-released-google-apps-audit-api.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=4051"
+  ],
+  "title": "New API released: Google Apps Email Audit API",
+  "published_at": "2010-05-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3482930318217165727",
+  "aliases": [],
+  "feed_published_at": "2010-05-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2010/05/new-api-released-google-apps-audit-api.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2010-05-19",
+  "content_hash": "fff7e6a03ffd01972f7b121f663c28c05e160309aeca31dde6f3456aa9e45ec0",
+  "word_count": 67,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://workspaceupdates.googleblog.com/2010/05/new-api-released-google-apps-audit-api.html",
+  "last_checked_at": "2026-11-16T11:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "The Google Apps Email Audit API allows Google Apps administrators to audit a user's email, email drafts, and archived chats."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:13:35+00:00",
+  "content_updated_at": "2026-11-16T11:13:35+00:00",
+  "path": "articles/google/2010/0308aee63de3bb218cf8",
+  "classification_input_hash": "e499c88486ba27f43bd78d07bf5553a2587196276de21dce2fc9c92842e3ecab"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "6fcd0d54e75dbc903bbe",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/09/automatic-room-check-in-for-google-meet-available-on-mobile-devices.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Automatic room check-in for Google Meet available on mobile devices",
+  "published_at": "2026-09-09",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-46271529044218265",
+  "aliases": [],
+  "feed_published_at": "2026-09-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:02:46+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/09/automatic-room-check-in-for-google-meet-available-on-mobile-devices.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-09",
+  "content_hash": "4c386149466edbd7db2df2d7c613d31a28296d564b540984beddd62e991645f0",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/09/automatic-room-check-in-for-google-meet-available-on-mobile-devices.html",
+  "last_checked_at": "2026-11-16T11:02:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This feature simplifies the process of joining meetings for those using companion mode on a phone or tablet within a conference room."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:02:46+00:00",
+  "content_updated_at": "2026-11-16T11:02:46+00:00",
+  "path": "articles/google/2026/6fcd0d54e75dbc903bbe",
+  "classification_input_hash": "08400e6b8653002fbf94d295275b2304a9e2513de04dceaf609b2d4248818ec0"
+}

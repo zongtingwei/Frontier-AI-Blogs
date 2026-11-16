@@ -1,0 +1,47 @@
+{
+  "id": "b5dc086d6306ef6df5d2",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T11:01:44+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2017/12/update-google-calendar-resources-using.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=2851"
+  ],
+  "title": "Update Google Calendar resources using the Calendar Resource APIs",
+  "published_at": "2017-12-15",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2863746899037503476",
+  "aliases": [],
+  "feed_published_at": "2017-12-15",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T11:12:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2017/12/update-google-calendar-resources-using.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2017-12-15",
+  "content_hash": "0c3bc1a265120947d309d0866143e7454beeb881d0f0b82ceb0f1d754b3d5a10",
+  "word_count": 212,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2017/12/update-google-calendar-resources-using.html",
+  "last_checked_at": "2026-11-16T11:12:50+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "G Suite admins can also use these APIs to keep resource and building information in Google Calendar up to date and in sync with other systems used for facility management."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T11:12:50+00:00",
+  "content_updated_at": "2026-11-16T11:12:50+00:00",
+  "path": "articles/google/2017/b5dc086d6306ef6df5d2",
+  "classification_input_hash": "a8cf785877a7468c122938243a7e17b6374880a0d949ece149a49aa06da95093"
+}
