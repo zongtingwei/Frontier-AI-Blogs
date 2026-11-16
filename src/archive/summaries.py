@@ -169,7 +169,7 @@ def validate_summary(item, rec, text):
     if han_count(item['value']) < 8 or han_count(item['limitations']) < 8:
         errors.append('value or limitations missing')
     anchor = words(item['source_anchor'])
-    if len(anchor.split()) < 6 or len(item['source_anchor'].split()) > 25:
+    if ((len(anchor.split()) < 6 and han_count(anchor) < 12) or len(item['source_anchor'].split()) > 25 or han_count(anchor) > 120):
         errors.append('source anchor must be a short substantive excerpt')
     if anchor not in words(text):
         errors.append('source anchor not found verbatim in original')

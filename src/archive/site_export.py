@@ -55,11 +55,12 @@ def export(root=ROOT):
         items.append(item)
     items.sort(key=lambda x:(x['date'] or '',x['id']),reverse=True)
     publishers=[];source_states=read_json(root/'state/sources.json',{})
+    from archive.coverage import historical_ready
     for id,props in PUBLISHERS.items():
         rows=[r for r in items if r['publisher']==id];dates=[r['date'] for r in rows if r['date']]
         publishers.append(dict(id=id,**props,count=len(rows),blogs=sum(r['kind']=='blog' for r in rows),reports=sum(r['kind']=='report' for r in rows),
             earliest=min(dates) if dates else None,latest=max(dates) if dates else None,
-            coverage='historical' if id in ('openai','anthropic') else 'recent'))
+            coverage='historical' if historical_ready(id,records,items,source_states) else 'recent'))
     content_hash=hashlib.sha256(json.dumps(items,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
     return dict(schema=1,revision=content_hash,generated_at=datetime.now(timezone.utc).isoformat(timespec='seconds'),
         publishers=publishers,keywords=[dict(id=k,zh=z,en=e) for k,(z,e,_) in KEYWORDS.items()],items=items,

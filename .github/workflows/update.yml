@@ -7,7 +7,7 @@ on:
     inputs:
       limit:
         description: Maximum pages to fetch (0 means unlimited)
-        default: '600'
+        default: '0'
         required: false
 permissions:
   contents: write
@@ -16,4 +16,4 @@ jobs:
     uses: ./.github/workflows/archive.yml
     with:
       mode: daily
-      limit: ${{ fromJSON(inputs.limit || '600') }}
+      limit: ${{ fromJSON(inputs.limit || '0') }}

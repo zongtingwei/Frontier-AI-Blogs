@@ -82,12 +82,13 @@ def restore_completed(previous, work):
 
 
 def recent_blog_gaps(root, at=None):
-    """Do not report success while newly discovered blogs are absent from reading pages."""
+    """Include the entire four-publisher history, not only the last seven days."""
     at = at or datetime.now(timezone.utc)
     cutoff = (at - timedelta(days=7)).date().isoformat()
     records = read_json(root / 'state/catalog.json', {})
     return [r['id'] for r in records.values()
-            if r.get('kind') != 'model_report' and (r.get('published_at') or '') >= cutoff
+            if r.get('kind') != 'model_report' and ((r.get('published_at') or '') >= cutoff
+                or r.get('publisher') in ('google','qwen','tencent','bytedance'))
             and (r.get('status') != 'archived' or not en.current(r, root)
                  or not review.reviewed(r, root))]
 
@@ -200,7 +201,7 @@ def execute(args):
                         options += ['--credentials-docx', str(args.credentials_docx)]
                     if not getattr(args, 'reports_only', False):
                         if stale_archive(work):
-                            run_module(work, 'pipeline', '--mode', 'daily', '--limit', '600', '--workers', '6')
+                            run_module(work, 'pipeline', '--mode', 'daily', '--workers', str(args.workers))
                         # New URLs from a failed run do not exist in the remote
                         # catalog until discovery finishes; reuse their reviewed
                         # summaries now that matching originals are available.
@@ -218,7 +219,7 @@ def execute(args):
                                 raise RuntimeError('Blog discovery coverage lost: ' + ', '.join(failed_sources))
                             missing = recent_blog_gaps(work)
                             if missing:
-                                raise RuntimeError(f'{len(missing)} recent blogs still need archival or review')
+                                raise RuntimeError(f'{len(missing)} blogs still need archival or review, including historical backlog')
                             result = read_json(work / 'reports/bilingual-sync.json', {})
                             result.update(status='success', phase='blogs', worktree=str(work), commit=git(work,'rev-parse','HEAD').stdout.strip(),site_catalog=str(runtime / 'site-catalog.json'))
                             write_json(state_path, result)

@@ -67,7 +67,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 </table>
 <!-- company-cards:end -->
 
-Google includes Gemini, Workspace and DeepMind. Google, Qwen, Hunyuan and Seed prioritize recent posts while historical coverage is expanded.
+Google includes Gemini, Workspace and DeepMind. Qwen, Hunyuan and Seed include their official historical blogs; daily synchronization adds new releases by publication date.
 
 ## Browse by topic
 

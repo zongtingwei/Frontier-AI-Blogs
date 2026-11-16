@@ -109,11 +109,24 @@ def parallel(rows, function, workers):
 
 
 def complete(docx=None, workers=6, allow_pending_reports=False):
+    from archive.translations import complete as deduplicate_translations
+    deduplicate_translations(docx, workers, root=ROOT)
     records = read_json(ROOT / 'state/catalog.json', {})
     if allow_pending_reports:
         records = {rid: r for rid, r in records.items() if r.get('kind') != 'model_report'}
     queue_path = ROOT / '.cache/english-review/flagged.json'
     queue = read_json(queue_path, {})
+    # Large historical imports use paired generation and an independent full-source
+    # bilingual audit. The regular resumable passes below repair any remaining gaps.
+    backlog = [r for r in zh.eligible(records) if r.get('kind') != 'model_report' and r['publisher'] in ('google','qwen','tencent','bytedance')]
+    if len(backlog) >= 16:
+        from archive.history_enrich import process, PROVIDER
+        try:
+            key = en.credentials(docx, PROVIDER)
+            for result in parallel(zh.pack(backlog, max_articles=8, max_chars=85000), lambda batch: process(batch, key), workers):
+                print(json.dumps(dict(stage='historical_bilingual', saved=result)), flush=True)
+        except (OSError, ValueError):
+            pass
     for provider in MODELS:
         pending_zh = zh.eligible(records)
         pending_en = en.ordered_pending(records, ROOT)

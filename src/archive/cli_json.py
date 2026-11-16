@@ -5,6 +5,7 @@ Only the supplied public document and prompt are sent; no credential files are
 passed to the child. Invocation is limited to local enrichment, not CI ingestion.
 """
 import hashlib
+import os
 import json
 from pathlib import Path
 import shutil
@@ -15,7 +16,7 @@ import requests
 
 from archive.pipeline import ROOT, read_json, write_json
 
-LIMIT = threading.BoundedSemaphore(12)
+LIMIT = threading.BoundedSemaphore(max(1, min(32, int(os.environ.get('ARCHIVE_CLI_CONCURRENCY', '12')))))
 
 
 class ContentRestricted(ValueError):
@@ -73,6 +74,9 @@ def complete(prompt, payload, root=ROOT):
         output = folder / 'response.txt'
         command = ['codex','--no-daemon','exec','--ephemeral','--sandbox','read-only',
                    '--skip-git-repo-check','--json','--output-last-message',str(output),'-']
+        effort = os.environ.get('ARCHIVE_CLI_EFFORT')
+        if effort in ('low', 'medium', 'high'):
+            command[1:1] = ['-c', 'model_reasoning_effort="'+effort+'"']
         with (folder/'events.jsonl').open('w') as log, (folder/'stderr.log').open('w') as err:
             result = subprocess.run(command, input=text, text=True, stdout=log, stderr=err, cwd=work, timeout=900)
         events = (folder / 'events.jsonl').read_text(errors='replace')

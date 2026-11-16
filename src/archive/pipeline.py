@@ -153,6 +153,12 @@ class Client:
 
 
 def discover(source, client):
+    if source.get('adapter','').endswith('-history'):
+        from archive.history_sources import inventory
+        try:
+            return inventory(source, client)
+        except Exception as exc:
+            return {}, [{'url':source['host'],'error':str(exc)[:300]}]
     if source.get('adapter'):
         from archive.frontier_sources import discover as discover_public
         try:
@@ -210,6 +216,10 @@ def discover(source, client):
                 add(a['href'], url, a.get_text(' ', strip=True) or None)
         except Exception as exc:
             errors.append({'url': url, 'error': str(exc)[:300]})
+    if source.get('leaf_only'):
+        urls=list(found)
+        source['collection_urls']=[u for u in urls if any(v.startswith(u.rstrip('/')+'/') for v in urls if v!=u)]
+        found={u:r for u,r in found.items() if u not in source['collection_urls']}
     if not found:
         errors.append({'url': source['host'], 'error': 'empty inventory; source discovery may have changed'})
     return found, errors
@@ -301,11 +311,14 @@ def fetch_article(record, client, topics):
             headers['If-Modified-Since'] = rec['http_last_modified']
     rec['last_attempt_at'] = now()
     try:
-        if rec.get('source') in ('qwen', 'hunyuan'):
-            from archive.frontier_sources import fetch as fetch_public
+        if rec.get('source') in ('qwen', 'hunyuan', 'google-workspace'):
+            from archive.history_sources import fetch_cached
             from types import SimpleNamespace
-            data, response = fetch_public(rec, client)
-            r = SimpleNamespace(url=rec['url'], headers={})
+            data = fetch_cached(rec, client)
+            if data is None:
+                r = client.get(rec['url']); r.raise_for_status(); data = extract(r.text, r.url)
+            else:
+                r = SimpleNamespace(url=rec['url'], headers={})
         else:
             r = client.get(rec['url'], headers)
             if r.status_code == 304:
@@ -314,10 +327,20 @@ def fetch_article(record, client, topics):
             r.raise_for_status()
             if 'html' not in r.headers.get('Content-Type', ''):
                 raise ValueError('non-HTML response')
+            if rec.get('source') == 'tencent-news':
+                soup = BeautifulSoup(r.text, 'lxml')
+                english = next((canonical(urljoin(r.url, a['href'])) for a in soup.select('a[hreflang="en"][href], link[hreflang="en"][href]')
+                                if urlsplit(urljoin(r.url, a['href'])).netloc == 'www.tencent.com'
+                                and len(urlsplit(urljoin(r.url, a['href'])).path.strip('/')) > 10), None)
+                if english and english != canonical(r.url):
+                    rec['aliases'] = sorted(set(rec.get('aliases', []) + [rec['url'], english]))
+                    r = client.get(english); r.raise_for_status()
             data = extract(r.text, r.url)
         body = data.pop('body')
-        reference_page = 10 <= len(body.split()) < 30 and bool(data['resources'])
-        if not data['title'] or (len(body.split()) < 30 and not reference_page) or data['title'].lower().strip() in ('just a moment...', 'access denied', '403 forbidden'):
+        reading_words = len(re.findall(r'[A-Za-z0-9]+', body)) + len(re.findall(r'[\u3400-\u9fff]', body)) // 2
+        reference_page = 10 <= reading_words < 30 and (bool(data['resources']) or
+                         (rec.get('source') == 'google-workspace' and bool(data.get('published_at'))))
+        if not data['title'] or (reading_words < 30 and not reference_page) or data['title'].lower().strip() in ('just a moment...', 'access denied', '403 forbidden'):
             raise ValueError(f'incomplete extraction: {len(body.split())} words')
         if urlsplit(data['canonical_url']).netloc not in OFFICIAL_HOSTS:
             raise ValueError('canonical target outside configured official sources')
@@ -330,9 +353,9 @@ def fetch_article(record, client, topics):
             data['date_source'] = rec.get('date_source') if data['published_at'] else None
         content_hash = hashlib.sha256(body.encode()).hexdigest()
         event = 'new' if not rec.get('content_hash') else ('updated' if rec['content_hash'] != content_hash else 'unchanged')
-        rec.update(data, content_hash=content_hash, word_count=len(body.split()),
+        rec.update(data, content_hash=content_hash, word_count=reading_words,
                    extractor_version=2,
-                   content_quality='reference_page' if reference_page else ('short_page' if len(body.split()) < 150 else 'extracted'),
+                   content_quality='reference_page' if reference_page else ('short_page' if reading_words < 150 else 'extracted'),
                    status='archived',
                    final_url=canonical(r.url), last_checked_at=now(), last_error=None,
                    etag=r.headers.get('ETag'), http_last_modified=r.headers.get('Last-Modified'))
@@ -519,6 +542,8 @@ def main():
     args = parser.parse_args()
     started = now()
     sources = yaml.safe_load((ROOT / 'config/sources.yaml').read_text())['sources']
+    if args.source:
+        args.source = sorted(set(args.source) | {s['id'] for s in sources if s.get('discovery_owner') in args.source})
     topics = yaml.safe_load((ROOT / 'config/topics.yaml').read_text())
     client = Client()
     records = read_json(ROOT / 'state/catalog.json', {})
@@ -541,15 +566,31 @@ def main():
             records.pop(rid)
     write_json(ROOT / 'state/excluded.json', excluded)
     for source in sources:
+        if source.get('discovery_owner'):
+            continue
         if args.source and source['id'] not in args.source:
             continue
         if args.skip_discovery:
             continue
         found, errors = discover(source, client)
+        for rid, rec in list(records.items()):
+            if rec['url'] in source.get('collection_urls', []) or rec['url'] in source.get('non_blog_urls', {}):
+                excluded[rid] = dict(rec, exclusion_reason=source.get('non_blog_urls', {}).get(rec['url'], 'Official sitemap category with child pages, not an individual blog'))
+                if rec.get('path') and (ROOT / rec['path']).exists():
+                    dest = ROOT / '.cache/excluded' / rid
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    if not dest.exists(): shutil.move(str(ROOT / rec['path']), str(dest))
+                records.pop(rid)
+        write_json(ROOT / 'state/excluded.json', excluded)
         aliases = {canonical(u): r['id'] for r in records.values() for u in [r['url'], r.get('canonical_url', r['url'])] + r.get('aliases', [])}
         for url, item in found.items():
-            rid = aliases.get(url, article_id(url))
+            rid = aliases.get(url) or next((aliases[canonical(u)] for u in item.get('aliases',[]) if canonical(u) in aliases), article_id(url))
             rec = records.setdefault(rid, dict(id=rid, source=source['id'], publisher=source['publisher'], status='pending', first_seen_at=now(), **item))
+            rec['aliases'] = sorted(set(rec.get('aliases', []) + item.get('aliases', [])))
+            for alias in [url] + rec['aliases']: aliases[canonical(alias)] = rid
+            if item.get('source_identity'): rec['source_identity'] = item['source_identity']
+            if item.get('source_language'): rec['source_language'] = item['source_language']
+            if urlsplit(rec['url']).netloc == 'qwenlm.github.io': rec['source'] = 'qwen-legacy'
             rec['discovered_via'] = sorted(set(rec.get('discovered_via', []) + item['discovered_via']))
             if item.get('sitemap_lastmod') != rec.get('sitemap_lastmod') and item.get('sitemap_lastmod'):
                 rec['needs_recheck'] = True
@@ -605,7 +646,7 @@ def main():
                 previous_hash = target.get('content_hash')
                 protected = {'id', 'url', 'source', 'publisher', 'path', 'first_seen_at', 'first_archived_at', 'aliases', 'discovered_via'}
                 target.update({k: v for k, v in rec.items() if k not in protected})
-                target['aliases'] = sorted(set(target.get('aliases', []) + [rec['url']]))
+                target['aliases'] = sorted(set(target.get('aliases', []) + rec.get('aliases', []) + [rec['url']]))
                 target['discovered_via'] = sorted(set(target.get('discovered_via', []) + rec.get('discovered_via', [])))
                 records.pop(rec['id'], None)
                 if rec.get('path') and (ROOT / rec['path']).exists():

@@ -1,75 +1,158 @@
 sources:
-  - id: openai
-    publisher: openai
-    host: openai.com
-    sitemaps: [https://openai.com/sitemap.xml]
-    feeds: [https://openai.com/news/rss.xml]
-    listings: [https://openai.com/news/]
-    paths: ['^/index/.+', '^/blog/[^/]+/?$', '^/global-affairs/[^/]+/?$', '^/business/(customer-stories|guides-and-resources|learn)/[^/]+/?$', '^/ads/customers/[^/]+/?$', '^/signals/research/[^/]+/?$', '^/academy/.+', '^/openai-o1-contributions/?$']
-  - id: openai-developers
-    publisher: openai
-    host: developers.openai.com
-    sitemaps: [https://developers.openai.com/sitemap-index.xml]
-    listings: [https://developers.openai.com/blog/]
-    paths: ['^/blog/[^/]+/?$']
-  - id: anthropic
-    publisher: anthropic
-    host: www.anthropic.com
-    sitemaps: [https://www.anthropic.com/sitemap.xml]
-    listings: [https://www.anthropic.com/news, https://www.anthropic.com/research, https://www.anthropic.com/engineering, https://www.anthropic.com/institute]
-    paths: ['^/(news|research|engineering|institute)/[^/]+/?$', '^/claude-(fable-and-mythos|haiku|opus|sonnet)-[0-9][^/]*$', '^/(glasswing|path-to-hope|policy-on-the-ai-exponential|threat-intelligence-report-[^/]+)$']
-    exclude: ['^/research/(team|alignment|economics|interpretability|science|frontier-red-team|engineering)/?$', '^/news/(product|company)/?$']
-  - id: claude
-    publisher: anthropic
-    host: claude.com
-    sitemaps: [https://claude.com/sitemap.xml]
-    listings: [https://claude.com/resources/articles]
-    paths: ['^/resources/(articles|guides)/[^/]+/?$', '^/customers/[^/]+/?$', '^/blog/[^/]+/?$']
-  - id: claude-developers
-    publisher: anthropic
-    host: claude.dev
-    sitemaps: [https://claude.dev/sitemap.xml]
-    listings: [https://claude.dev/]
-    paths: ['^/blog/[^/]+/?$']
-  - id: alignment
-    publisher: anthropic
-    host: alignment.anthropic.com
-    listings: [https://alignment.anthropic.com/]
-    paths: ['^/20[0-9]{2}/[^/]+/?$']
-  - id: transformer-circuits
-    publisher: anthropic
-    host: transformer-circuits.pub
-    listings: [https://transformer-circuits.pub/]
-    feeds: [https://transformer-circuits.pub/feed.xml]
-    paths: ['^/20[0-9]{2}/[^/]+/(index\.html)?$', '^/20[0-9]{2}/[^/]+\.html$']
-  - id: google-deepmind
-    publisher: google
-    host: deepmind.google
-    listings: [https://deepmind.google/blog/]
-    paths: ['^/blog/[^/]+/?$']
-  - id: google-gemini
-    publisher: google
-    host: blog.google
-    feeds: [https://blog.google/innovation-and-ai/products/gemini-app/rss/]
-    paths: ['^/innovation-and-ai/[^/]+/.+']
-  - id: google-workspace
-    publisher: google
-    host: workspaceupdates.googleblog.com
-    feeds: [https://workspaceupdates.googleblog.com/feeds/posts/default]
-    paths: ['^/20[0-9]{2}/[0-9]{2}/.+\.html$']
-  - id: qwen
-    publisher: qwen
-    host: qwen.ai
-    adapter: qwen
-    paths: ['^/blog/?$']
-  - id: hunyuan
-    publisher: tencent
-    host: hunyuan.tencent.com
-    adapter: hunyuan
-    paths: ['^/[^/]+/?$', '^/(blog|research)/[^/]+/?$']
-  - id: bytedance-seed
-    adapter: seed
-    publisher: bytedance
-    host: seed.bytedance.com
-    listings: [https://seed.bytedance.com/en/research, https://seed.bytedance.com/en/blog_list/foundation, https://seed.bytedance.com/en/blog_list/visual, https://seed.bytedance.com/en/blog_list/audio, https://seed.bytedance.com/en/blog_list/frontier-research]
-    paths: ['^/en/blog/[^/]+/?$']
+- id: openai
+  publisher: openai
+  host: openai.com
+  sitemaps:
+  - https://openai.com/sitemap.xml
+  feeds:
+  - https://openai.com/news/rss.xml
+  listings:
+  - https://openai.com/news/
+  paths:
+  - ^/index/.+
+  - ^/blog/[^/]+/?$
+  - ^/global-affairs/[^/]+/?$
+  - ^/business/(customer-stories|guides-and-resources|learn)/[^/]+/?$
+  - ^/ads/customers/[^/]+/?$
+  - ^/signals/research/[^/]+/?$
+  - ^/academy/.+
+  - ^/openai-o1-contributions/?$
+- id: openai-developers
+  publisher: openai
+  host: developers.openai.com
+  sitemaps:
+  - https://developers.openai.com/sitemap-index.xml
+  listings:
+  - https://developers.openai.com/blog/
+  paths:
+  - ^/blog/[^/]+/?$
+- id: anthropic
+  publisher: anthropic
+  host: www.anthropic.com
+  sitemaps:
+  - https://www.anthropic.com/sitemap.xml
+  listings:
+  - https://www.anthropic.com/news
+  - https://www.anthropic.com/research
+  - https://www.anthropic.com/engineering
+  - https://www.anthropic.com/institute
+  paths:
+  - ^/(news|research|engineering|institute)/[^/]+/?$
+  - ^/claude-(fable-and-mythos|haiku|opus|sonnet)-[0-9][^/]*$
+  - ^/(glasswing|path-to-hope|policy-on-the-ai-exponential|threat-intelligence-report-[^/]+)$
+  exclude:
+  - ^/research/(team|alignment|economics|interpretability|science|frontier-red-team|engineering)/?$
+  - ^/news/(product|company)/?$
+- id: claude
+  publisher: anthropic
+  host: claude.com
+  sitemaps:
+  - https://claude.com/sitemap.xml
+  listings:
+  - https://claude.com/resources/articles
+  paths:
+  - ^/resources/(articles|guides)/[^/]+/?$
+  - ^/customers/[^/]+/?$
+  - ^/blog/[^/]+/?$
+- id: claude-developers
+  publisher: anthropic
+  host: claude.dev
+  sitemaps:
+  - https://claude.dev/sitemap.xml
+  listings:
+  - https://claude.dev/
+  paths:
+  - ^/blog/[^/]+/?$
+- id: alignment
+  publisher: anthropic
+  host: alignment.anthropic.com
+  listings:
+  - https://alignment.anthropic.com/
+  paths:
+  - ^/20[0-9]{2}/[^/]+/?$
+- id: transformer-circuits
+  publisher: anthropic
+  host: transformer-circuits.pub
+  listings:
+  - https://transformer-circuits.pub/
+  feeds:
+  - https://transformer-circuits.pub/feed.xml
+  paths:
+  - ^/20[0-9]{2}/[^/]+/(index\.html)?$
+  - ^/20[0-9]{2}/[^/]+\.html$
+- id: google-deepmind
+  publisher: google
+  host: deepmind.google
+  listings:
+  - https://deepmind.google/blog/
+  paths:
+  - ^/blog/[^/]+/?$
+  sitemaps:
+  - https://deepmind.google/sitemap.xml
+- id: google-gemini
+  publisher: google
+  host: blog.google
+  feeds:
+  - https://blog.google/innovation-and-ai/products/gemini-app/rss/
+  paths:
+  - ^/innovation-and-ai/[^/]+/.+
+  - ^/(?:products-and-platforms/)?products/(?:gemini|bard|google-workspace)/[^/]+/?$
+  - (?i)^/(?:[^/]+/)*[^/]*(?:gemini|bard|workspace|deepmind|gemma|notebooklm|duet-ai)[^/]*/?$
+  sitemaps:
+  - https://blog.google/en-us/sitemap.xml
+  leaf_only: true
+- id: google-workspace
+  publisher: google
+  host: workspaceupdates.googleblog.com
+  feeds:
+  - https://workspaceupdates.googleblog.com/feeds/posts/default
+  paths:
+  - ^/20[0-9]{2}/[0-9]{2}/.+\.html$
+  adapter: workspace-history
+- id: qwen
+  publisher: qwen
+  host: qwen.ai
+  adapter: qwen-history
+  paths:
+  - ^/blog/?$
+- id: hunyuan
+  publisher: tencent
+  host: hunyuan.tencent.com
+  adapter: hunyuan-history
+  paths:
+  - ^/[^/]+/?$
+  - ^/(blog|research)/[^/]+/?$
+- id: bytedance-seed
+  adapter: seed-history
+  publisher: bytedance
+  host: seed.bytedance.com
+  listings:
+  - https://seed.bytedance.com/en/research
+  - https://seed.bytedance.com/en/blog_list/foundation
+  - https://seed.bytedance.com/en/blog_list/visual
+  - https://seed.bytedance.com/en/blog_list/audio
+  - https://seed.bytedance.com/en/blog_list/frontier-research
+  paths:
+  - ^/(en|zh)/blog/[^/]+/?$
+- id: qwen-legacy
+  publisher: qwen
+  host: qwenlm.github.io
+  paths:
+  - ^/(?:zh/)?blog/[^/]+/?$
+  discovery_owner: qwen
+- id: tencent-news
+  publisher: tencent
+  host: www.tencent.com
+  sitemaps:
+  - https://www.tencent.com/post-sitemap.xml
+  - https://www.tencent.com/post-sitemap2.xml
+  paths:
+  - (?i)^/[^/]*hunyu[a]?n[^/]*/?$
+  - (?i)^/zh-cn/[^/]*hunyu[a]?n[^/]*/?$
+- id: google-chinese
+  publisher: google
+  host: blog.google
+  sitemaps:
+  - https://blog.google/intl/zh-tw/sitemap.xml
+  paths:
+  - (?i)^/intl/zh-tw/(?:[^/]+/)*[^/]*(?:gemini|bard|workspace|deepmind|gemma)[^/]*/?$

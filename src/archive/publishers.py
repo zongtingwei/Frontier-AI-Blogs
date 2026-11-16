@@ -9,4 +9,4 @@ PUBLISHERS = {
 }
 LABELS = {key: value['name'] for key,value in PUBLISHERS.items()}
 EN_LABELS = {key: value.get('name_en',value['name']) for key,value in PUBLISHERS.items()}
-OFFICIAL_HOSTS = {'openai.com','developers.openai.com','learn.chatgpt.com','www.anthropic.com','claude.com','claude.dev','alignment.anthropic.com','transformer-circuits.pub','blog.google','deepmind.google','workspaceupdates.googleblog.com','qwen.ai','qwenlm.github.io','hunyuan.tencent.com', 'api.hunyuan.tencent.com','www.tencent.com','seed.bytedance.com'}
+OFFICIAL_HOSTS = {'openai.com','developers.openai.com','learn.chatgpt.com','www.anthropic.com','claude.com','claude.dev','alignment.anthropic.com','transformer-circuits.pub','blog.google','cloud.google.com','deepmind.google','workspaceupdates.googleblog.com','qwen.ai','qwenlm.github.io','hunyuan.tencent.com', 'api.hunyuan.tencent.com','www.tencent.com','seed.bytedance.com'}

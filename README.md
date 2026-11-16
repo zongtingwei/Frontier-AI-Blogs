@@ -67,7 +67,7 @@
 </table>
 <!-- company-cards:end -->
 
-Google 包含 Gemini、Workspace 与 DeepMind。Google、Qwen、混元和豆包优先补录近期博客，历史内容持续补充。
+Google 包含 Gemini、Workspace 与 DeepMind；Qwen、混元和豆包包含各自官方历史博客。目录按发布日期维护，新增博客由每日同步任务补录。
 
 ## 按专题浏览
 
