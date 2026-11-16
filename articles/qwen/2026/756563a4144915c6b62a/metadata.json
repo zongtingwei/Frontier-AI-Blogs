@@ -1,0 +1,48 @@
+{
+  "id": "756563a4144915c6b62a",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:12+00:00",
+  "url": "https://qwen.ai/blog?id=qwen4-max",
+  "title": "Qwen4-Max: Your New Teammate Has Arrived",
+  "published_at": "2026-11-16",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen4-max",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-16",
+  "content_hash": "075a619f24a23fea5e36241da829a5add7ce4435249019dfe4d1ac0e093437f1",
+  "word_count": 3438,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen4-max",
+  "last_checked_at": "2026-11-16T07:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Four parallel residual branches use dynamic read and write gates to strengthen information flow across layers and improve training stability.",
+    "productivity": "It uses Blender to carry out geometry modeling, scene assembly, material setup, lighting, and rendering, progressively turning creative ideas into detailed 3D works with a distinct visual style.",
+    "life-sciences": "It then conducts multiple rounds of structural design, property prediction, and molecular docking, using evaluation feedback to refine its optimization strategy."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:33+00:00",
+  "content_updated_at": "2026-11-16T07:13:33+00:00",
+  "path": "articles/qwen/2026/756563a4144915c6b62a",
+  "classification_input_hash": "b06cc78603ae2b5ceda62792c7cb882e30b1ada444b151015df46d8ecaec7902"
+}

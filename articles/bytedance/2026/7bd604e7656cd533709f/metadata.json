@@ -1,0 +1,44 @@
+{
+  "id": "7bd604e7656cd533709f",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:35+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability",
+  "title": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
+  "published_at": "2026-04-23",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2026-04-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability",
+  "description": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-23",
+  "content_hash": "3f61a30b319a1ce07764b03baafab9df37c2a6c3194d738ecc74df04504c2e07",
+  "word_count": 1775,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability",
+  "last_checked_at": "2026-11-16T07:24:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we are officially releasing Seed3D 2.0, our next-generation 3D generative model with even higher precision"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:42+00:00",
+  "content_updated_at": "2026-11-16T07:24:42+00:00",
+  "path": "articles/bytedance/2026/7bd604e7656cd533709f",
+  "classification_input_hash": "b8a83731941cc47c13db3fb9832883854c4b5548fe516d8a96cc48d2cb52e061"
+}

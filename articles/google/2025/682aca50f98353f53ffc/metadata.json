@@ -1,0 +1,76 @@
+{
+  "id": "682aca50f98353f53ffc",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:03+00:00",
+  "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms",
+  "last_attempt_at": "2026-11-16T07:13:25+00:00",
+  "published_at": "2025-05-14",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-07",
+  "canonical_url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+  "description": "New AI agent evolves algorithms for math and practical applications in computing by combining the creativity of large language models with automated evaluators",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaEvolve team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://arxiv.org/abs/2205.14135",
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "label": "AlphaEvolve"
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.14135",
+      "label": "FlashAttention"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+      "label": "Read more details in our white paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "668c7840f2312361b2791cb0024f3776a342b7b0d909d3698ddb855800d8ddef",
+  "word_count": 1453,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+  "last_checked_at": "2026-11-16T07:13:28+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "AlphaEvolve pairs the creative problem-solving capabilities of our Gemini models with automated evaluators that verify answers",
+    "productivity": "AlphaEvolve significantly reduces the engineering time required for kernel optimization, from weeks of expert effort to days of automated experiments"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:28+00:00",
+  "content_updated_at": "2026-11-16T07:13:28+00:00",
+  "path": "articles/google/2025/682aca50f98353f53ffc",
+  "classification_input_hash": "772857b185280d8dbea2e2cdd1f74f666c2e23debaa73c59b96d2cb603496ca1"
+}

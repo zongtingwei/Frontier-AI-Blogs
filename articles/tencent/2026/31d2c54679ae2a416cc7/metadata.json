@@ -1,0 +1,44 @@
+{
+  "id": "31d2c54679ae2a416cc7",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/blog/100116",
+  "title": "When Do Larger Batches Help Scale LLM Reinforcement Learning?",
+  "published_at": "2026-09-22",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-09-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/blog/100116",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-21",
+  "content_hash": "80a1891a091d068d29a1b2f462f06238491e8c800b70fef9b007ec2550932db8",
+  "word_count": 4272,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/blog/100116",
+  "last_checked_at": "2026-11-16T07:13:38+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Learning-rate retuning approximately preserves learning per response over a bounded batch range in our GRPO and PPO experiments."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:38+00:00",
+  "content_updated_at": "2026-11-16T07:13:38+00:00",
+  "path": "articles/tencent/2026/31d2c54679ae2a416cc7",
+  "classification_input_hash": "236a09c7d3400761f6bb0491f45f91579f8f2e77bf6033b0a742dd3e35ea6a35"
+}

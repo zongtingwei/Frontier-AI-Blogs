@@ -1,0 +1,46 @@
+{
+  "id": "13ef434401cf612b69bb",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:12+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+  "title": "Qwen3.8-Omni-Flash: Omni Senses. Agentic Delivery.",
+  "published_at": "2026-09-18",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-18",
+  "content_hash": "b407af5993cb321d65e569a0cb8a60eec03979db6e5f3a91a30784b2ac5caef4",
+  "word_count": 6567,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Agentic Omni Understanding enables the model to start from the question, plan its approach, call tools, and progressively locate and verify evidence.",
+    "productivity": "Automated review and iterative correction further condense hours of video into clear, readable documents that are easy to revisit."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:35+00:00",
+  "content_updated_at": "2026-11-16T07:13:35+00:00",
+  "path": "articles/qwen/2026/13ef434401cf612b69bb",
+  "classification_input_hash": "525c5f2f9049e6c6683d0809e9085bd57ca276822779637110bb6106976a6f86"
+}

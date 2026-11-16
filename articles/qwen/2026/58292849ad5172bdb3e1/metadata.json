@@ -1,0 +1,46 @@
+{
+  "id": "58292849ad5172bdb3e1",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:12+00:00",
+  "url": "https://qwen.ai/blog?id=qwen-image-2.1",
+  "title": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation",
+  "published_at": "2026-09-20",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-09-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen-image-2.1",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-20",
+  "content_hash": "f3c8ec221d2b2b8bce5274cb01b0d31d49daf82ca56fec99460976f7a6bccc51",
+  "word_count": 1460,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen-image-2.1",
+  "last_checked_at": "2026-11-16T07:13:33+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Text, including the system prefix and editing instructions, uses a token-level causal mask, while image generation uses a chunk-level mask.",
+    "productivity": "Given an RGB image, the model can extract the desired subject as an RGBA layer with transparency, making it easier to reuse elements in subsequent design and composition work."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:33+00:00",
+  "content_updated_at": "2026-11-16T07:13:33+00:00",
+  "path": "articles/qwen/2026/58292849ad5172bdb3e1",
+  "classification_input_hash": "b70b5496e18c3fdee375f136eb8f8592ac5898bf0accf4db06f63ea97b33b01c"
+}

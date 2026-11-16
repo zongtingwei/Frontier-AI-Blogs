@@ -1,14 +1,180 @@
 {
-  "checked_at": "2026-11-16T06:48:20+00:00",
-  "scope": "all",
-  "total": 3071,
-  "reviewed": 3071,
+  "checked_at": "2026-11-16T07:31:16+00:00",
+  "scope": "blogs",
+  "total": 2790,
+  "reviewed": 2790,
   "pending": 0,
-  "changed": 0,
+  "changed": 20,
   "topics": {
-    "llm": 1910,
-    "productivity": 1418,
-    "life-sciences": 165
+    "llm": 1659,
+    "productivity": 1370,
+    "life-sciences": 147
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "59623d61a7aaaf734c51",
+      "title": "Speeding up planning decisions with AI",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "e960e8891f7d7ad86d1b",
+      "title": "Genie 4: A new generation of world simulation",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3b88e631408680364ea9",
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "before": [],
+      "after": [
+        "productivity",
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "b76b11a1199f73b7027f",
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "08aa8115cb5d9c892099",
+      "title": "Introducing SynthID Bio",
+      "before": [],
+      "after": [
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "1043d9fe80283e6f409b",
+      "title": "Advancing Private AI Compute with secure, server-side memory",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "825546b9e9e150a70467",
+      "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+      "before": [],
+      "after": [
+        "life-sciences"
+      ]
+    },
+    {
+      "article_id": "59bb9b4aa175664ad69a",
+      "title": "Real life is where context gets hard",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "335ebbfbac3dfd4165fb",
+      "title": "Hy3 preview: The First Step in Rebuilding the Hy model",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "863f170e439ca2398414",
+      "title": "Stabilizing RLVR via Token-level Gradient Diagnosis and Layerwise Clipping",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "82ca6dae38ccc6244e06",
+      "title": "Learning from context is harder than we thought",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fbaad63d3a07d36c29f5",
+      "title": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3dca707bb39947f4b312",
+      "title": "Seed2.1 Officially Released: Advancing AI Productivity",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7bd604e7656cd533709f",
+      "title": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "11ae318b71577c393946",
+      "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "90620ce33a88f5190c8a",
+      "title": "Seed 2.0 Official Launch",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "38a46264aa70693fb5e3",
+      "title": "Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "724cb3e9025c287db24b",
+      "title": "Seedance 2.0 Official Launch",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f066aa8a1b240b40e6bc",
+      "title": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "7a407cfc116fabba7dbc",
+      "title": "Official Release of Seed1.8: A Generalized Agentic Model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    }
+  ]
 }

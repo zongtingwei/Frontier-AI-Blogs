@@ -6,3 +6,7 @@
 | :--- | ---: |
 | [OpenAI](openai/README.md) | 1,491 |
 | [Anthropic](anthropic/README.md) | 1,231 |
+| [Google](google/README.md) | 32 |
+| [Alibaba Qwen](qwen/README.md) | 8 |
+| [Tencent Hunyuan](tencent/README.md) | 12 |
+| [ByteDance Seed](bytedance/README.md) | 16 |

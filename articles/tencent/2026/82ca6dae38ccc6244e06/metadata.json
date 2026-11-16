@@ -1,0 +1,44 @@
+{
+  "id": "82ca6dae38ccc6244e06",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:27+00:00",
+  "url": "https://hunyuan.tencent.com/blog/100025",
+  "title": "Learning from context is harder than we thought",
+  "published_at": "2026-02-03",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-02-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/blog/100025",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-02-03",
+  "content_hash": "692b2b5b01e841a5f6ba78b89965523617c7ae738bf20b27a5c5168876ad381e",
+  "word_count": 1858,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/blog/100025",
+  "last_checked_at": "2026-11-16T07:24:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluate ten state-of-the-art LMs on CL-bench, and results show that context learning remains a significant challenge"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:41+00:00",
+  "content_updated_at": "2026-11-16T07:24:41+00:00",
+  "path": "articles/tencent/2026/82ca6dae38ccc6244e06",
+  "classification_input_hash": "927b40cd943429af5b7aac30fb00fcb81a966fbfc3376384c67e5d95b8dfd7a5"
+}

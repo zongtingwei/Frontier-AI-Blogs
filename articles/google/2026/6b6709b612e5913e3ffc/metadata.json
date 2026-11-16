@@ -1,0 +1,60 @@
+{
+  "id": "6b6709b612e5913e3ffc",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:03+00:00",
+  "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+  "last_attempt_at": "2026-11-16T07:13:25+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-10",
+  "canonical_url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+  "description": "Introducing Gemini Robotics 2.5, our most capable vision-language-action model enhancing dexterity, reliability, and safety for real-world environments.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Carolina Parada"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://huggingface.co/datasets/google/asimov_agentic",
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=200"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=200",
+      "label": "agentic robotics evaluations"
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/asimov_agentic",
+      "label": "ASIMOV-Jailbreak"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "b85d76f3fcca81d222c42c65e062d364fd186075121df389240fb5d0f14bf627",
+  "word_count": 1178,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+  "last_checked_at": "2026-11-16T07:13:29+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:29+00:00",
+  "content_updated_at": "2026-11-16T07:13:29+00:00",
+  "path": "articles/google/2026/6b6709b612e5913e3ffc",
+  "classification_input_hash": "04d60ef848de9889775d481715c7bbba3be60e3fcef39580253ad1b2abc841f0"
+}

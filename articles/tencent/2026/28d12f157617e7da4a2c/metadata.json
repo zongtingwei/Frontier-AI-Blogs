@@ -1,0 +1,46 @@
+{
+  "id": "28d12f157617e7da4a2c",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/hy3",
+  "title": "Introducing Hy3",
+  "published_at": "2026-07-08",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-07-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hy3",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-07",
+  "content_hash": "6a971971689424bf4fec94ef4768834144c79a6e78a0e51ffb87a09cedba6832",
+  "word_count": 1306,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hy3",
+  "last_checked_at": "2026-11-16T07:13:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Building on Hy3 preview, we further improved the quality and diversity of post-training data while scaling up RL training.",
+    "productivity": "Task: Data Analysis - Given sales data for 101 SKUs, produce an Excel modeling analysis and a 30-page presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:40+00:00",
+  "content_updated_at": "2026-11-16T07:13:40+00:00",
+  "path": "articles/tencent/2026/28d12f157617e7da4a2c",
+  "classification_input_hash": "bfef998f42d5403179c6d20ae32ee163756ec8491391edfe71594da9dbf05f11"
+}

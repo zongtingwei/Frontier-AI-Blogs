@@ -1,0 +1,46 @@
+{
+  "id": "29578a85932db50f83bd",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:12+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3.8",
+  "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
+  "published_at": "2026-08-03",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-08-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3.8",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-03",
+  "content_hash": "524abf1bab91a33b7572568bc1665d135d1f596460df93bb4b1c2ec0247055fc",
+  "word_count": 7355,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3.8",
+  "last_checked_at": "2026-11-16T07:13:36+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Built upon the architectural foundation of Qwen 3.5, Qwen 3.8-Max scales to **2.4 trillion** parameters",
+    "productivity": "requirements are normalized into issues, automatically claimed and executed by agents, and continuously iterated through code, tests, previews, and logs."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:36+00:00",
+  "content_updated_at": "2026-11-16T07:13:36+00:00",
+  "path": "articles/qwen/2026/29578a85932db50f83bd",
+  "classification_input_hash": "4d551188c463f3eb613fec3d9b6c47f3977021baaa06951e5f971c5874cb60c8"
+}

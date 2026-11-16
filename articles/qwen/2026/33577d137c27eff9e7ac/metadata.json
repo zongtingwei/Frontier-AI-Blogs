@@ -1,0 +1,44 @@
+{
+  "id": "33577d137c27eff9e7ac",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:12+00:00",
+  "url": "https://qwen.ai/blog?id=e-commerce-bench",
+  "title": "E-Commerce Bench: Long-Horizon Operations, Multi-Dimensional Evaluation",
+  "published_at": "2026-09-03",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=e-commerce-bench",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-03",
+  "content_hash": "c67493f0de91eb7cea759db09b0bf2e52477d22c8a1a3d4bd10e11098ec24078",
+  "word_count": 2414,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=e-commerce-bench",
+  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We ran five complete episodes for each of 18 models. From the same ¥100,000 start, the outcomes come out orders of magnitude apart."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:35+00:00",
+  "content_updated_at": "2026-11-16T07:13:35+00:00",
+  "path": "articles/qwen/2026/33577d137c27eff9e7ac",
+  "classification_input_hash": "86be14127d9a8db9454dd6bb61f122f330f48b54379c9c8916d4b070908f404b"
+}

@@ -36,5 +36,3 @@
 | 2026&#8209;11&#8209;12 | [Holiday Extras 借助 Codex 重新思考软件开发的可能性](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) |
 | 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
-
-[数据下载](../../data.md#openai)

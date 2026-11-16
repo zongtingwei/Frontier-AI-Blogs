@@ -145216,5 +145216,3428 @@
     "first_archived_at": "2026-11-16T06:28:49+00:00",
     "content_updated_at": "2026-11-16T06:28:49+00:00",
     "classification_input_hash": "5ee79ea08eda19c0e86dc663f6583eab4c528636eea712946c994823fe9621b0"
+  },
+  "3058cf74e84fa35cb523": {
+    "id": "3058cf74e84fa35cb523",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2025-11-13",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-07-06",
+    "canonical_url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
+    "description": "Introducing SIMA 2, the next milestone in our research creating general and helpful AI agents. By integrating the advanced capabilities of our Gemini models, SIMA is evolving from an instruction-foll…",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "SIMA team",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/about",
+          "@id": "https://deepmind.google/about/"
+        }
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind",
+      "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf",
+        "label": "SIMA Technical Report"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "313933c86400cf449f99796af1751afd918889e31eabe08364931a941782f4c7",
+    "word_count": 1788,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
+    "last_checked_at": "2026-11-16T07:13:27+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "By embedding a Gemini model as the agent's core, SIMA 2 can do more than just respond to instructions, it can think and reason about them."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:27+00:00",
+    "content_updated_at": "2026-11-16T07:13:27+00:00",
+    "path": "articles/google/2025/3058cf74e84fa35cb523",
+    "classification_input_hash": "fdd3bdcdc68262eb195da779d74478d181e2b2ef2096160381ec7f8207f232d9"
+  },
+  "35fa779508ee87b8b25d": {
+    "id": "35fa779508ee87b8b25d",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "AlphaEarth Foundations helps map our planet in unprecedented detail",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2025-07-30",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-07-07",
+    "canonical_url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail",
+    "description": "New AI model integrates petabytes of Earth observation data to generate a unified data representation that revolutionizes global mapping and monitoring",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "AlphaEarth Foundations team",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/about",
+          "@id": "https://deepmind.google/about/"
+        }
+      }
+    ],
+    "resources": [
+      "https://arxiv.org/pdf/2507.22291",
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://arxiv.org/pdf/2507.22291",
+        "label": "paper"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2507.22291",
+        "label": "Read our paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "3e5cec7ec950796246d431cf73b58686e4fd08fbaeb2270ad4ead05b9e45c8ea",
+    "word_count": 1055,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail",
+    "last_checked_at": "2026-11-16T07:13:28+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:28+00:00",
+    "content_updated_at": "2026-11-16T07:13:28+00:00",
+    "path": "articles/google/2025/35fa779508ee87b8b25d",
+    "classification_input_hash": "58ad3c4b80173a9c2c39593974221a3558e566c47e65fe74d5a658bf67a48636"
+  },
+  "682aca50f98353f53ffc": {
+    "id": "682aca50f98353f53ffc",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2025-05-14",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-07-07",
+    "canonical_url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+    "description": "New AI agent evolves algorithms for math and practical applications in computing by combining the creativity of large language models with automated evaluators",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "AlphaEvolve team",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/about",
+          "@id": "https://deepmind.google/about/"
+        }
+      }
+    ],
+    "resources": [
+      "https://arxiv.org/abs/2205.14135",
+      "https://github.com/google-deepmind",
+      "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+    ],
+    "resource_links": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "label": "AlphaEvolve"
+      },
+      {
+        "url": "https://arxiv.org/abs/2205.14135",
+        "label": "FlashAttention"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/AlphaEvolve.pdf?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=",
+        "label": "Read more details in our white paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "668c7840f2312361b2791cb0024f3776a342b7b0d909d3698ddb855800d8ddef",
+    "word_count": 1453,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+    "last_checked_at": "2026-11-16T07:13:28+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "AlphaEvolve pairs the creative problem-solving capabilities of our Gemini models with automated evaluators that verify answers",
+      "productivity": "AlphaEvolve significantly reduces the engineering time required for kernel optimization, from weeks of expert effort to days of automated experiments"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:28+00:00",
+    "content_updated_at": "2026-11-16T07:13:28+00:00",
+    "path": "articles/google/2025/682aca50f98353f53ffc",
+    "classification_input_hash": "772857b185280d8dbea2e2cdd1f74f666c2e23debaa73c59b96d2cb603496ca1"
+  },
+  "1972a6107d7cc016e042": {
+    "id": "1972a6107d7cc016e042",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Opening the datasets behind our AI weather models",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2026-11-13",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-13",
+    "canonical_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
+    "description": "Google DeepMind introduces PARDIG and SatWeave: open, multi-decade foundational datasets enabling global precipitation mapping and geostationary satellite mosaics.",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "WeatherNext team"
+      }
+    ],
+    "resources": [
+      "https://arxiv.org/abs/2611.13941",
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://arxiv.org/abs/2611.13941",
+        "label": "Read the PARDIG research paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "241fd75728994229be92f3f43a5bb50229890bd1b14aef594ae41ab9c44696ec",
+    "word_count": 845,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
+    "last_checked_at": "2026-11-16T07:13:28+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:28+00:00",
+    "content_updated_at": "2026-11-16T07:13:28+00:00",
+    "path": "articles/google/2026/1972a6107d7cc016e042",
+    "classification_input_hash": "73921d72938ba6f7a3c573ea1a463f004aeda0d70d93e927953ea60d589d4827"
+  },
+  "ba0fcf4e325b4115c73c": {
+    "id": "ba0fcf4e325b4115c73c",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2026-11-11",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-16",
+    "canonical_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+    "description": "AlphaGenome 2 is our next-generation DNA sequence model that bridges single-cell biology and human genetics, predicting how variants affect human cell types.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Adam Gayoso"
+      },
+      {
+        "@type": "Person",
+        "name": "Natasha Latysheva"
+      },
+      {
+        "@type": "Person",
+        "name": "Pushmeet Kohli"
+      },
+      {
+        "@type": "Person",
+        "name": "Žiga Avsec"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind",
+      "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+        "label": "Read the paper"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+        "label": "AlphaGenome 2"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+        "label": "Read the paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "29c36f463151cc6bcc4fcb0fe015ab762a387234fc5e6c007e38c54759735a2c",
+    "word_count": 1936,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+    "last_checked_at": "2026-11-16T07:13:28+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "life-sciences": "our next-generation model that predicts how DNA sequences and their variations impact specific human cell types"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:28+00:00",
+    "content_updated_at": "2026-11-16T07:13:28+00:00",
+    "path": "articles/google/2026/ba0fcf4e325b4115c73c",
+    "classification_input_hash": "9b238d484cd00362cc620f8a066a01469e85fce103f7ece35694a97b66a49836"
+  },
+  "6b6709b612e5913e3ffc": {
+    "id": "6b6709b612e5913e3ffc",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2026-11-10",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-10",
+    "canonical_url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+    "description": "Introducing Gemini Robotics 2.5, our most capable vision-language-action model enhancing dexterity, reliability, and safety for real-world environments.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Carolina Parada"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind",
+      "https://huggingface.co/datasets/google/asimov_agentic",
+      "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=200"
+    ],
+    "resource_links": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf#page=200",
+        "label": "agentic robotics evaluations"
+      },
+      {
+        "url": "https://huggingface.co/datasets/google/asimov_agentic",
+        "label": "ASIMOV-Jailbreak"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "b85d76f3fcca81d222c42c65e062d364fd186075121df389240fb5d0f14bf627",
+    "word_count": 1178,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+    "last_checked_at": "2026-11-16T07:13:29+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:29+00:00",
+    "content_updated_at": "2026-11-16T07:13:29+00:00",
+    "path": "articles/google/2026/6b6709b612e5913e3ffc",
+    "classification_input_hash": "04d60ef848de9889775d481715c7bbba3be60e3fcef39580253ad1b2abc841f0"
+  },
+  "0e9fb0eb84f13acffdc5": {
+    "id": "0e9fb0eb84f13acffdc5",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/introducing-alphaproof-code",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2026-11-10",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-12",
+    "canonical_url": "https://deepmind.google/blog/introducing-alphaproof-code",
+    "description": "AlphaProof Code agents wrote over three million lines of machine-checked proof in Lean to verify the core cryptographic protections in Signal down to machine instructions.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Pushmeet Kohli"
+      },
+      {
+        "@type": "Person",
+        "name": "Swarat Chaudhuri"
+      }
+    ],
+    "resources": [
+      "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+        "label": "Read the technical paper"
+      },
+      {
+        "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+        "label": "Read the technical paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "96989ed54113c27953edaea9d694c4562dea43493f581ac14dc7abfdac43393c",
+    "word_count": 864,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/introducing-alphaproof-code",
+    "last_checked_at": "2026-11-16T07:13:30+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "AlphaProof Code is a multi-LLM agentic framework that splits the work of formal verification the way a research team would: human experts work with AI to decide *what* to prove, and a group of AI agents does it."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:30+00:00",
+    "content_updated_at": "2026-11-16T07:13:30+00:00",
+    "path": "articles/google/2026/0e9fb0eb84f13acffdc5",
+    "classification_input_hash": "9cbdcaf6106ab23e31babedd865d326dd982c853b0dae668b82db876eb6d629c"
+  },
+  "23c4f130369cb97228de": {
+    "id": "23c4f130369cb97228de",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:03+00:00",
+    "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Agentic cheminformatics with Google Antigravity",
+    "last_attempt_at": "2026-11-16T07:13:25+00:00",
+    "published_at": "2026-11-03",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-04",
+    "canonical_url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity",
+    "description": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Zoi Tsangalidou"
+      },
+      {
+        "@type": "Person",
+        "name": "Ruijie (Kelly) Zhang"
+      },
+      {
+        "@type": "Person",
+        "name": "Sukhdeep Singh"
+      },
+      {
+        "@type": "Person",
+        "name": "Michael V. LeVine"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "65d770979c5f960c780fbf03bf7b1d739e796905b3d8ac6afb971ffcd01a0e82",
+    "word_count": 1425,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity",
+    "last_checked_at": "2026-11-16T07:13:30+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "the underlying language model handles workflow orchestration, database navigation and scientific reasoning, while deterministic chemistry tools execute molecular calculations",
+      "life-sciences": "we highlight a classic medicinal chemistry technique to improve drug potency: rigidification."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:30+00:00",
+    "content_updated_at": "2026-11-16T07:13:30+00:00",
+    "path": "articles/google/2026/23c4f130369cb97228de",
+    "classification_input_hash": "417c88d45cda9a3e0721d4e09ceacd0ff3f0a2832a3a8b70e39f59dd0fdef8f2"
+  },
+  "d2a87e2f3ff3ae0e50e6": {
+    "id": "d2a87e2f3ff3ae0e50e6",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "Connect Google Wallet to Gemini for personal finance insights",
+    "published_at": "2026-11-13",
+    "feed_published_at": "2026-11-13",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:27+00:00",
+    "modified_at": "2026-11-13",
+    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app",
+    "description": "Get personalized finance insights by connecting Google Wallet to Gemini. Track spending, manage budgets, and find subscriptions. See how it works.",
+    "author": {
+      "@type": "Person",
+      "name": "News from Google Team"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-11-13",
+    "content_hash": "4118a2199b409eb81cacbbd1e0b657a75b183f4ebd07c317681a3dc207d3d839",
+    "word_count": 446,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app",
+    "last_checked_at": "2026-11-16T07:13:29+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Gemini will look at your transactions from the last year and suggest a budget tailored to you."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:29+00:00",
+    "content_updated_at": "2026-11-16T07:13:29+00:00",
+    "path": "articles/google/2026/d2a87e2f3ff3ae0e50e6",
+    "classification_input_hash": "8770aec421e41022c59b7bdb8192bf8e7f17f0ab5e5e820ef664e0239212dbe0"
+  },
+  "948927f31dd46df37176": {
+    "id": "948927f31dd46df37176",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "Get quick answers from Gemini on any website.",
+    "published_at": "2026-11-12",
+    "feed_published_at": "2026-11-12",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:28+00:00",
+    "modified_at": "2026-11-12",
+    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome",
+    "description": "Get quick answers with Gemini in Chrome. Summarize articles, compare products, and explain complex topics directly in your side panel. Try it now.",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-11-12",
+    "content_hash": "44fa49e6c364daef0fbfc59812c7dd41d74dbc5752ab0a09beba726d6ecaf101",
+    "word_count": 68,
+    "extractor_version": 2,
+    "content_quality": "short_page",
+    "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome",
+    "last_checked_at": "2026-11-16T07:13:29+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Ask Gemini to summarize a dense report, compare product details, or explain complicated topics in plain language"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:29+00:00",
+    "content_updated_at": "2026-11-16T07:13:29+00:00",
+    "path": "articles/google/2026/948927f31dd46df37176",
+    "classification_input_hash": "d2bd99a144b6f5e48b086114c639826e09e74e6ec0667fb24b5600c2e2ec6794"
+  },
+  "b675b12cfc53ea49f00e": {
+    "id": "b675b12cfc53ea49f00e",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "Talk it through with Gemini, now on Apple CarPlay",
+    "published_at": "2026-11-11",
+    "feed_published_at": "2026-11-11",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:28+00:00",
+    "modified_at": "2026-11-11",
+    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay",
+    "description": "Gemini is now available on Apple CarPlay. Use Gemini Live for hands-free brainstorming, inbox catch-ups, and daily briefings. Get the details.",
+    "author": {
+      "@type": "Person",
+      "name": "Karan Daryanani"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-11-11",
+    "content_hash": "323b97b078df5170672643f08f9898adf5d0cb7970823bcf5dbb84fba09f2bae",
+    "word_count": 637,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay",
+    "last_checked_at": "2026-11-16T07:13:30+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "catch up on unread emails, get quick summaries of long email threads, and talk through a quick reply using just your voice"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:30+00:00",
+    "content_updated_at": "2026-11-16T07:13:30+00:00",
+    "path": "articles/google/2026/b675b12cfc53ea49f00e",
+    "classification_input_hash": "bb2f407692a772d5e870b8bfa6f966cf5155332ca9113699b546786cf6292192"
+  },
+  "502c395cb72e52281f58": {
+    "id": "502c395cb72e52281f58",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "Transform a quick drawing into a live app with Gemini.",
+    "published_at": "2026-11-05",
+    "feed_published_at": "2026-11-05",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:28+00:00",
+    "modified_at": "2026-11-05",
+    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini",
+    "description": "Turn your sketches into functional apps using Gemini. Upload your drawings to the Canvas tool to generate and refine code instantly. Try it now.",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-11-05",
+    "content_hash": "139ade1618e35e9456f625cbd89ea19d4e2f274412e7db4c7e5b4ae3df35ff4b",
+    "word_count": 94,
+    "extractor_version": 2,
+    "content_quality": "short_page",
+    "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini",
+    "last_checked_at": "2026-11-16T07:13:30+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Select the Canvas tool and ask Gemini: \"Can you code this app?\" Gemini reads your visual and writes the code."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:30+00:00",
+    "content_updated_at": "2026-11-16T07:13:30+00:00",
+    "path": "articles/google/2026/502c395cb72e52281f58",
+    "classification_input_hash": "92ff5a576867cf2e66d52709a4125a07abc2bef792a031dbc92abf0af10b55dd"
+  },
+  "996c88dfa31d64c0a9d6": {
+    "id": "996c88dfa31d64c0a9d6",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "The latest AI news we announced in October 2026",
+    "published_at": "2026-11-02",
+    "feed_published_at": "2026-11-02",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:28+00:00",
+    "modified_at": "2026-11-02",
+    "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+    "description": "This October 2026 update covers Google’s latest AI breakthroughs, including Gemini 4 Argon, Carbon, and Genie 4. Get the details on our new releases.",
+    "author": {
+      "@type": "Person",
+      "name": "Blog Team"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-11-02",
+    "content_hash": "b3480998b0a6be0ce0d69725ec217dae456eaf99aef599c71e142e4c8cea9cd5",
+    "word_count": 1321,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+    "last_checked_at": "2026-11-16T07:13:31+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "we announced Gemini 4 Carbon, our strongest model yet for long-horizon engineering and cybersecurity defense",
+      "productivity": "study smarter with Gemini Notebook using interactive learning overviews and custom quizzes",
+      "life-sciences": "evaluated our AMIE conversational medical AI system during real-world primary care clinic visits"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:31+00:00",
+    "content_updated_at": "2026-11-16T07:13:31+00:00",
+    "path": "articles/google/2026/996c88dfa31d64c0a9d6",
+    "classification_input_hash": "2a1c054915d703730494509b4848e6cabbc0a2e2c215ed64f66f59d449d144ed"
+  },
+  "7ff097b88dbb7fb2e75d": {
+    "id": "7ff097b88dbb7fb2e75d",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "You can now generate, preview, and edit documents, PDFs, presentations, spreadsheets, and more directly in Gemini.",
+    "published_at": "2026-10-29",
+    "feed_published_at": "2026-10-29",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:29+00:00",
+    "modified_at": "2026-10-29",
+    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly",
+    "description": "Generate, edit, and preview PDFs or Docs directly in Gemini. Use the new full-screen editor to refine your files today. See what's new in Gemini.",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-10-29",
+    "content_hash": "dc71a1617af09b1477c365541d05f5414ad95ddcf5983796b1542a6a73d2b1b6",
+    "word_count": 165,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly",
+    "last_checked_at": "2026-11-16T07:13:31+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "ask Gemini to create a PDF study guide from your uploaded handwritten lecture notes"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:31+00:00",
+    "content_updated_at": "2026-11-16T07:13:31+00:00",
+    "path": "articles/google/2026/7ff097b88dbb7fb2e75d",
+    "classification_input_hash": "8e29b5bf5a208fd890f51802499c4f6dd608a2378a8bd6b1f2aed4a2f9fcdc45"
+  },
+  "e8b654ca9543c3054765": {
+    "id": "e8b654ca9543c3054765",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "How to use Gemini to update your resume",
+    "published_at": "2026-10-29",
+    "feed_published_at": "2026-10-29",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:29+00:00",
+    "modified_at": "2026-10-29",
+    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini",
+    "description": "Turn raw notes into high-impact, ATS-friendly resume bullets using Gemini. Follow these four steps to polish your professional profile. Get the details.",
+    "author": {
+      "@type": "Person",
+      "name": "Kimberly Fusaro"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-10-29",
+    "content_hash": "05fea170461e4ecf23d5b9e905744d5667c898e55c1e07e185bbd9f89af6cbcd",
+    "word_count": 93,
+    "extractor_version": 2,
+    "content_quality": "short_page",
+    "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini",
+    "last_checked_at": "2026-11-16T07:13:31+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:31+00:00",
+    "content_updated_at": "2026-11-16T07:13:31+00:00",
+    "path": "articles/google/2026/e8b654ca9543c3054765",
+    "classification_input_hash": "1978357616cddb61c07fe08db01554a19827a51b81c6f52349cd27439f5ccdff"
+  },
+  "f1b1625f67db9cc81d99": {
+    "id": "f1b1625f67db9cc81d99",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:05+00:00",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+    ],
+    "title": "Dive into new topics with immersive explorations in the Gemini app.",
+    "published_at": "2026-10-28",
+    "feed_published_at": "2026-10-28",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:29+00:00",
+    "modified_at": "2026-10-31",
+    "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub",
+    "description": "Today, we are rolling out immersive explorations in the new Gemini student hub.",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en-us",
+    "page_published_at": "2026-10-28",
+    "content_hash": "dcec46b01736ca7fc30c1c14419c7423066a98eadc1a2e7f97507c315c0fb79d",
+    "word_count": 167,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub",
+    "last_checked_at": "2026-11-16T07:13:32+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "You can access this library in the Gemini student hub"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:32+00:00",
+    "content_updated_at": "2026-11-16T07:13:32+00:00",
+    "path": "articles/google/2026/f1b1625f67db9cc81d99",
+    "classification_input_hash": "e9f76d638ddb18967560d8896dc5305a92d21f2c9460444d9296ef95aedc6aae"
+  },
+  "da149e77e347d1d932a2": {
+    "id": "da149e77e347d1d932a2",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Google Workspace Weekly Recap - November 13, 2026",
+    "published_at": "2026-11-13",
+    "feed_updated_at": "2026-11-13T10:25:53.540-08:00",
+    "feed_published_at": "2026-11-13",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:30+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "5613ac8ca5fc2942f0d3cec9a47787fc785bc1f565f3c749da852c15420d7fd4",
+    "word_count": 507,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html",
+    "last_checked_at": "2026-11-16T07:13:31+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "reusable, custom instructions that guide Gemini to apply your team’s rules, templates, and reference files"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:31+00:00",
+    "content_updated_at": "2026-11-16T07:13:31+00:00",
+    "path": "articles/google/2026/da149e77e347d1d932a2",
+    "classification_input_hash": "655e7ea154381cfac07480d5156e3dc4688e82c5d22cd508f983a053c15f9674"
+  },
+  "d58ce595eaae05b58831": {
+    "id": "d58ce595eaae05b58831",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Publish a Sheets canvas as a standalone link",
+    "published_at": "2026-11-11",
+    "feed_updated_at": "2026-11-11T13:58:56.336-08:00",
+    "feed_published_at": "2026-11-11",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:30+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "a2021945c4e9ed1b46103796dc0dfa410cf190581f6631984ea7eae1607d2df5",
+    "word_count": 539,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
+    "last_checked_at": "2026-11-16T07:13:31+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "uses Gemini to turn spreadsheet data into interactive mini-apps like dashboards, kanban boards, and calendars"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:31+00:00",
+    "content_updated_at": "2026-11-16T07:13:31+00:00",
+    "path": "articles/google/2026/d58ce595eaae05b58831",
+    "classification_input_hash": "cce1b0fa875006f703954dd78d53567b25b92b20174de72894bbde7fb50bceed"
+  },
+  "306142d7c7a272a23dae": {
+    "id": "306142d7c7a272a23dae",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Organize and communicate complex information with numbered and nested lists in Google Chat",
+    "published_at": "2026-11-11",
+    "feed_updated_at": "2026-11-11T13:18:23.229-08:00",
+    "feed_published_at": "2026-11-11",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:30+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "9ceb09a4e33e19db45e49207b1f710bb71367b31287d445302711bb644c8d8a2",
+    "word_count": 259,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
+    "last_checked_at": "2026-11-16T07:13:31+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status updates."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:31+00:00",
+    "content_updated_at": "2026-11-16T07:13:31+00:00",
+    "path": "articles/google/2026/306142d7c7a272a23dae",
+    "classification_input_hash": "2b75780dba4bd87e47d1df4b114a13c66f61ea1d6f5b6245888d08fb811f9fc8"
+  },
+  "3c0619d441f7939574c4": {
+    "id": "3c0619d441f7939574c4",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Expanding Gemini in Gmail to more Google Workspace users",
+    "published_at": "2026-11-10",
+    "feed_updated_at": "2026-11-10T13:45:00.317-08:00",
+    "feed_published_at": "2026-11-10",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:30+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "865ea6a4801a24fc69868fe0feea8b6b44f62755277cea8bb7daacdfa0567ccf",
+    "word_count": 346,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html",
+    "last_checked_at": "2026-11-16T07:13:32+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "AI Overview at the top of long email threads synthesize key points and replies in the conversation."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:32+00:00",
+    "content_updated_at": "2026-11-16T07:13:32+00:00",
+    "path": "articles/google/2026/3c0619d441f7939574c4",
+    "classification_input_hash": "d9d1880c179fbaf4d995b5409cd41dd1b7a14fc324800eec60d47b997830913f"
+  },
+  "db0753ae6e65ed2c64ef": {
+    "id": "db0753ae6e65ed2c64ef",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Schedule meetings in a single click from conversations in Google Chat",
+    "published_at": "2026-11-10",
+    "feed_updated_at": "2026-11-10T08:32:49.471-08:00",
+    "feed_published_at": "2026-11-10",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:31+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "c64b0a6455f245ec5b85df2ca5bfe51bd57cbb3d3f51d498799b97db553e19dc",
+    "word_count": 520,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html",
+    "last_checked_at": "2026-11-16T07:13:32+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Simply select a time and and click **Schedule** to create the meeting in a single click."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:32+00:00",
+    "content_updated_at": "2026-11-16T07:13:32+00:00",
+    "path": "articles/google/2026/db0753ae6e65ed2c64ef",
+    "classification_input_hash": "d3eb18112b52657c36d56558913b518c47bc20b2538dd04f8313346e31eca03a"
+  },
+  "5fa4783d27351b91a513": {
+    "id": "5fa4783d27351b91a513",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Pause and schedule automated workflows with the new “Wait until” step in Workspace Studio",
+    "published_at": "2026-11-09",
+    "feed_updated_at": "2026-11-09T19:06:17.862-08:00",
+    "feed_published_at": "2026-11-09",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:31+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "286b3f96b828e792e30bd86be9622284d853c25c5703396308c4cb0e156cd40e",
+    "word_count": 411,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/pause-and-schedule-automated-workflows-with-the-new-Wait-until-step-in-Workspace-Studio.html",
+    "last_checked_at": "2026-11-16T07:13:33+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "The Wait until step lets you build and manage these end-to-end sequences within a single flow without writing code."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:33+00:00",
+    "content_updated_at": "2026-11-16T07:13:33+00:00",
+    "path": "articles/google/2026/5fa4783d27351b91a513",
+    "classification_input_hash": "dd4eca084c1da4795f68e9d7532572bb7b1a0ad691e14884b6a1063187f64707"
+  },
+  "8633c1064be4e4bf4d2a": {
+    "id": "8633c1064be4e4bf4d2a",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Scale customized AI across your team with skills in Google Workspace and Workspace Studio",
+    "published_at": "2026-11-09",
+    "feed_updated_at": "2026-11-09T16:03:58.642-08:00",
+    "feed_published_at": "2026-11-09",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:31+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html",
+    "description": null,
+    "author": null,
+    "resources": [
+      "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf",
+        "label": "Gemini Gems and Skills Transition"
+      }
+    ],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "9ce9d03ba24f94f0538f3b8527aabf2d38159e51aa79597eee14b21687d8c6f4",
+    "word_count": 1121,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html",
+    "last_checked_at": "2026-11-16T07:13:33+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "reusable, custom instructions that guide Gemini to apply your team’s rules, templates, and reference files",
+      "productivity": "A finance or legal specialist can standardize recurring contract, proposal, or invoice reviews against reference guidelines stored in Google Drive."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:33+00:00",
+    "content_updated_at": "2026-11-16T07:13:33+00:00",
+    "path": "articles/google/2026/8633c1064be4e4bf4d2a",
+    "classification_input_hash": "137640eb1e2f02aeba57b6bc81c2bb20122c6a580c47f00002f23568766f64b3"
+  },
+  "5ed1623ec80a43c5308d": {
+    "id": "5ed1623ec80a43c5308d",
+    "source": "google-workspace",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:08+00:00",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html",
+    "discovered_via": [
+      "https://workspaceupdates.googleblog.com/feeds/posts/default"
+    ],
+    "title": "Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides",
+    "published_at": "2026-11-09",
+    "feed_updated_at": "2026-11-09T13:44:48.650-08:00",
+    "feed_published_at": "2026-11-09",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:31+00:00",
+    "modified_at": null,
+    "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "und",
+    "page_published_at": null,
+    "content_hash": "5014bd696b33c25f50555244c6f14d9ea49ccb37f2282674712e262422150d5c",
+    "word_count": 431,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html",
+    "last_checked_at": "2026-11-16T07:13:34+00:00",
+    "last_error": null,
+    "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+    "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Eliminating extra steps removes friction for users, making it easier to confirm automated classifications and maintain accurate label metadata across your organization."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:34+00:00",
+    "content_updated_at": "2026-11-16T07:13:34+00:00",
+    "path": "articles/google/2026/5ed1623ec80a43c5308d",
+    "classification_input_hash": "877cd2e16d3e4a2eb97a65698a0c9e99252aacd536d1e74d92daa32e12d90c9b"
+  },
+  "756563a4144915c6b62a": {
+    "id": "756563a4144915c6b62a",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=qwen4-max",
+    "title": "Qwen4-Max: Your New Teammate Has Arrived",
+    "published_at": "2026-11-16",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-11-16",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:31+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen4-max",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-11-16",
+    "content_hash": "075a619f24a23fea5e36241da829a5add7ce4435249019dfe4d1ac0e093437f1",
+    "word_count": 3438,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen4-max",
+    "last_checked_at": "2026-11-16T07:13:33+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "Four parallel residual branches use dynamic read and write gates to strengthen information flow across layers and improve training stability.",
+      "productivity": "It uses Blender to carry out geometry modeling, scene assembly, material setup, lighting, and rendering, progressively turning creative ideas into detailed 3D works with a distinct visual style.",
+      "life-sciences": "It then conducts multiple rounds of structural design, property prediction, and molecular docking, using evaluation feedback to refine its optimization strategy."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:33+00:00",
+    "content_updated_at": "2026-11-16T07:13:33+00:00",
+    "path": "articles/qwen/2026/756563a4144915c6b62a",
+    "classification_input_hash": "b06cc78603ae2b5ceda62792c7cb882e30b1ada444b151015df46d8ecaec7902"
+  },
+  "58292849ad5172bdb3e1": {
+    "id": "58292849ad5172bdb3e1",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=qwen-image-2.1",
+    "title": "Qwen-Image-2.1: Compact, Efficient, and Unified Image Creation",
+    "published_at": "2026-09-20",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-09-20",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:31+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen-image-2.1",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-09-20",
+    "content_hash": "f3c8ec221d2b2b8bce5274cb01b0d31d49daf82ca56fec99460976f7a6bccc51",
+    "word_count": 1460,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen-image-2.1",
+    "last_checked_at": "2026-11-16T07:13:33+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Text, including the system prefix and editing instructions, uses a token-level causal mask, while image generation uses a chunk-level mask.",
+      "productivity": "Given an RGB image, the model can extract the desired subject as an RGBA layer with transparency, making it easier to reuse elements in subsequent design and composition work."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:33+00:00",
+    "content_updated_at": "2026-11-16T07:13:33+00:00",
+    "path": "articles/qwen/2026/58292849ad5172bdb3e1",
+    "classification_input_hash": "b70b5496e18c3fdee375f136eb8f8592ac5898bf0accf4db06f63ea97b33b01c"
+  },
+  "13ef434401cf612b69bb": {
+    "id": "13ef434401cf612b69bb",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+    "title": "Qwen3.8-Omni-Flash: Omni Senses. Agentic Delivery.",
+    "published_at": "2026-09-18",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-09-18",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:32+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-09-18",
+    "content_hash": "b407af5993cb321d65e569a0cb8a60eec03979db6e5f3a91a30784b2ac5caef4",
+    "word_count": 6567,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+    "last_checked_at": "2026-11-16T07:13:35+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Agentic Omni Understanding enables the model to start from the question, plan its approach, call tools, and progressively locate and verify evidence.",
+      "productivity": "Automated review and iterative correction further condense hours of video into clear, readable documents that are easy to revisit."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:35+00:00",
+    "content_updated_at": "2026-11-16T07:13:35+00:00",
+    "path": "articles/qwen/2026/13ef434401cf612b69bb",
+    "classification_input_hash": "525c5f2f9049e6c6683d0809e9085bd57ca276822779637110bb6106976a6f86"
+  },
+  "f85b577ab6aee0260a32": {
+    "id": "f85b577ab6aee0260a32",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
+    "title": "Qwen3.8-LiveTranslate: Names the speaker. Carries the meaning.",
+    "published_at": "2026-09-18",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-09-18",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:32+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-09-18",
+    "content_hash": "94bd34fccdbc99d2b870746f9a73de46468a52a7f43e170372850fa3c92874bd",
+    "word_count": 2197,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
+    "last_checked_at": "2026-11-16T07:13:35+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Qwen3.8-LiveTranslate adopts a Hybrid-MoE-based Thinker–Talker two-module design, connecting streaming understanding, text output, and speech generation through interleaving.",
+      "productivity": "Below is a complete real-time interpretation client example: it captures microphone audio, streams it to the server, and receives and plays back the translation."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:35+00:00",
+    "content_updated_at": "2026-11-16T07:13:35+00:00",
+    "path": "articles/qwen/2026/f85b577ab6aee0260a32",
+    "classification_input_hash": "62be2ff140abdca3c1b92bf3b1592ad3ee275ee6ae2237f8026cd1bc54dfe6f9"
+  },
+  "7b407445d69b4fc897ac": {
+    "id": "7b407445d69b4fc897ac",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=qwen-drive-1.0",
+    "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
+    "published_at": "2026-09-03",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-09-03",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:32+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen-drive-1.0",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-09-03",
+    "content_hash": "a04469722953884c8a8971fcfea271fae2b25b756b3b07dfe95205bbffdfbe65",
+    "word_count": 1518,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen-drive-1.0",
+    "last_checked_at": "2026-11-16T07:13:35+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "A shared vision encoder and VLM process single-view and multi-view driving images, temporal image sequences, and general images."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:35+00:00",
+    "content_updated_at": "2026-11-16T07:13:35+00:00",
+    "path": "articles/qwen/2026/7b407445d69b4fc897ac",
+    "classification_input_hash": "68e05c24ca2ffb3a305f7871ab891d26d6b497778b9f5105f01cf7b1a97c429e"
+  },
+  "33577d137c27eff9e7ac": {
+    "id": "33577d137c27eff9e7ac",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=e-commerce-bench",
+    "title": "E-Commerce Bench: Long-Horizon Operations, Multi-Dimensional Evaluation",
+    "published_at": "2026-09-03",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-09-03",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:33+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=e-commerce-bench",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-09-03",
+    "content_hash": "c67493f0de91eb7cea759db09b0bf2e52477d22c8a1a3d4bd10e11098ec24078",
+    "word_count": 2414,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=e-commerce-bench",
+    "last_checked_at": "2026-11-16T07:13:35+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We ran five complete episodes for each of 18 models. From the same ¥100,000 start, the outcomes come out orders of magnitude apart."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:35+00:00",
+    "content_updated_at": "2026-11-16T07:13:35+00:00",
+    "path": "articles/qwen/2026/33577d137c27eff9e7ac",
+    "classification_input_hash": "86be14127d9a8db9454dd6bb61f122f330f48b54379c9c8916d4b070908f404b"
+  },
+  "b90ce025dc5cb9815d0d": {
+    "id": "b90ce025dc5cb9815d0d",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
+    "title": "Qwen3.8-Flash-Next: A New Architecture, Towards Ultimate Cost-Efficiency",
+    "published_at": "2026-08-26",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-08-26",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:33+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
+    "description": null,
+    "author": null,
+    "resources": [
+      "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf"
+    ],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-08-26",
+    "content_hash": "da9f0ce01e899d0996b908fa17e68ef3a76c17a724b69334aee9c747de3a041b",
+    "word_count": 3598,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
+    "last_checked_at": "2026-11-16T07:13:36+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Qwen3.8-Flash-Next upgrades the model systematically along four aspects — **attention, residual, embedding and optimization**",
+      "productivity": "In the following, you can explore how to call the QwenCloud API and integrate Qwen3.8-Flash-Next into agentic systems and coding assistants."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:36+00:00",
+    "content_updated_at": "2026-11-16T07:13:36+00:00",
+    "path": "articles/qwen/2026/b90ce025dc5cb9815d0d",
+    "classification_input_hash": "741b76533d4f4740203ed3de4bd59486d99ab9c604f7a72308fd29781260e474"
+  },
+  "29578a85932db50f83bd": {
+    "id": "29578a85932db50f83bd",
+    "source": "qwen",
+    "publisher": "qwen",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:12+00:00",
+    "url": "https://qwen.ai/blog?id=qwen3.8",
+    "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
+    "published_at": "2026-08-03",
+    "discovered_via": [
+      "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+    ],
+    "feed_published_at": "2026-08-03",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:33+00:00",
+    "modified_at": null,
+    "canonical_url": "https://qwen.ai/blog?id=qwen3.8",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-08-03",
+    "content_hash": "524abf1bab91a33b7572568bc1665d135d1f596460df93bb4b1c2ec0247055fc",
+    "word_count": 7355,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://qwen.ai/blog?id=qwen3.8",
+    "last_checked_at": "2026-11-16T07:13:36+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Built upon the architectural foundation of Qwen 3.5, Qwen 3.8-Max scales to **2.4 trillion** parameters",
+      "productivity": "requirements are normalized into issues, automatically claimed and executed by agents, and continuously iterated through code, tests, previews, and logs."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:36+00:00",
+    "content_updated_at": "2026-11-16T07:13:36+00:00",
+    "path": "articles/qwen/2026/29578a85932db50f83bd",
+    "classification_input_hash": "4d551188c463f3eb613fec3d9b6c47f3977021baaa06951e5f971c5874cb60c8"
+  },
+  "b2aefc7235edebc9491a": {
+    "id": "b2aefc7235edebc9491a",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/hy4-flash",
+    "title": "Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity",
+    "published_at": "2026-11-16",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-11-16",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:33+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/hy4-flash",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-11-15",
+    "content_hash": "5c2fec271db6de25ed1104e47fc9997e7cf6703f4bc04204542b990b1c85e8f5",
+    "word_count": 1107,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/hy4-flash",
+    "last_checked_at": "2026-11-16T07:13:39+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture",
+      "productivity": "Across enterprise search, data analysis, and document management, it autonomously plans tool calls and delivers end-to-end results."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:39+00:00",
+    "content_updated_at": "2026-11-16T07:13:39+00:00",
+    "path": "articles/tencent/2026/b2aefc7235edebc9491a",
+    "classification_input_hash": "7714a74dc9a35bd03ce3ec288eb505958561c2e8368c613715ee2707d337c738"
+  },
+  "28ee44f671f2b5ae5145": {
+    "id": "28ee44f671f2b5ae5145",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/hy4",
+    "title": "Introducing Hy4",
+    "published_at": "2026-11-04",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-11-04",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:34+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/hy4",
+    "description": null,
+    "author": null,
+    "resources": [
+      "https://github.com/frenzymath/SimisMonomial',url:'https://github.com/frenzymath/SimisMonomial'}]"
+    ],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-11-03",
+    "content_hash": "dc3660b3ee21c757764dccb3a69a06d4ffc8f5aba2b83cbe1d5df4b7a4d9528c",
+    "word_count": 7918,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/hy4",
+    "last_checked_at": "2026-11-16T07:13:40+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Compared with Hy4 preview, Hy4 substantially scales up both pre-training and post-training.",
+      "productivity": "We also improved Hy4’s ability to co-edit Word, Excel, and PowerPoint files with people in real time."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:40+00:00",
+    "content_updated_at": "2026-11-16T07:13:40+00:00",
+    "path": "articles/tencent/2026/28ee44f671f2b5ae5145",
+    "classification_input_hash": "b1fc75c633b01c2c225b85f214e3d377c0b44a02a2ca64c0ce448b1289c8b847"
+  },
+  "236bac21cf22ca03adfe": {
+    "id": "236bac21cf22ca03adfe",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/hyra2",
+    "title": "Hyra 2.0: The Next Step for Auto Research",
+    "published_at": "2026-11-02",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-11-02",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:35+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/hyra2",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-11-01",
+    "content_hash": "c2b63087dd3d4c99e2d5b08127e7646c0631cfaecd8a00a27517b61cc7550b85",
+    "word_count": 4229,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/hyra2",
+    "last_checked_at": "2026-11-16T07:13:37+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "Different Workers can use different models to offer distinct analyses and review perspectives.",
+      "productivity": "Workers can independently read code, run experiments, analyze failures, propose new ideas, and challenge the Mission.",
+      "life-sciences": "HyInv addresses the inverse folding problem in protein design: given a target backbone, find protein sequences that can fold into that structure."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:37+00:00",
+    "content_updated_at": "2026-11-16T07:13:37+00:00",
+    "path": "articles/tencent/2026/236bac21cf22ca03adfe",
+    "classification_input_hash": "50e88107580be08a85e6b897ff7b43d99102ab241cdc4cdbafaa32e598e443ce"
+  },
+  "31d2c54679ae2a416cc7": {
+    "id": "31d2c54679ae2a416cc7",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/blog/100116",
+    "title": "When Do Larger Batches Help Scale LLM Reinforcement Learning?",
+    "published_at": "2026-09-22",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-09-22",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:35+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/blog/100116",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-09-21",
+    "content_hash": "80a1891a091d068d29a1b2f462f06238491e8c800b70fef9b007ec2550932db8",
+    "word_count": 4272,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/blog/100116",
+    "last_checked_at": "2026-11-16T07:13:38+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Learning-rate retuning approximately preserves learning per response over a bounded batch range in our GRPO and PPO experiments."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:38+00:00",
+    "content_updated_at": "2026-11-16T07:13:38+00:00",
+    "path": "articles/tencent/2026/31d2c54679ae2a416cc7",
+    "classification_input_hash": "236a09c7d3400761f6bb0491f45f91579f8f2e77bf6033b0a742dd3e35ea6a35"
+  },
+  "3dc327a2f01772d1795c": {
+    "id": "3dc327a2f01772d1795c",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/hy4-preview",
+    "title": "Introducing Hy4 preview",
+    "published_at": "2026-08-28",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-08-28",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:35+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/hy4-preview",
+    "description": null,
+    "author": null,
+    "resources": [
+      "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/3d_blaschke_lebesgue/3d_Blaschke_Lebesgue.pdf"
+    ],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-08-27",
+    "content_hash": "e3553756a34c60716660473afd297ea6cd04b63764f8e0cc1c04ad00c769b259",
+    "word_count": 1336,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/hy4-preview",
+    "last_checked_at": "2026-11-16T07:13:42+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "It's a 770B-parameter model with 49B active parameters and a 1M-token context window",
+      "productivity": "Takes messy context spread across many files and converts it into shareable artifacts — documents, spreadsheets, and presentations — handling data analysis, equations, and financial models with greater precision."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:42+00:00",
+    "content_updated_at": "2026-11-16T07:13:42+00:00",
+    "path": "articles/tencent/2026/3dc327a2f01772d1795c",
+    "classification_input_hash": "1ac1059de36bf9f7c6df650c9147656793f512d794ebbae34abbc7476b3344a3"
+  },
+  "bc4b4daa002645135c3a": {
+    "id": "bc4b4daa002645135c3a",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/elr",
+    "title": "From LR to ELR: A Better Heuristic for Pretraining Dynamics",
+    "published_at": "2026-08-06",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-08-06",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:35+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/elr",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-08-05",
+    "content_hash": "d256c2dd9a9cf3ffc6e077a8d54614372c0eac211132f8feb8451318ecde6952",
+    "word_count": 4613,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/elr",
+    "last_checked_at": "2026-11-16T07:13:39+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "In this post, we focus on directly controlling the AUS during LLM training."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:39+00:00",
+    "content_updated_at": "2026-11-16T07:13:39+00:00",
+    "path": "articles/tencent/2026/bc4b4daa002645135c3a",
+    "classification_input_hash": "a5e486272fee281aa510b56623c312b3b9ba4a7cdb971768ffb584a8768933f4"
+  },
+  "e4d523b48fb0769f3912": {
+    "id": "e4d523b48fb0769f3912",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/hyra",
+    "title": "Hyra: A simple yet effective scaffold for general discovery",
+    "published_at": "2026-07-21",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-07-21",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:36+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/hyra",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-07-21",
+    "content_hash": "c3b552fb04c5ff3745ea89a1b3472af733934e67510488f23d1b9b5829d21d08",
+    "word_count": 2694,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/hyra",
+    "last_checked_at": "2026-11-16T07:13:41+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The Context Agent continuously prepares inspiration contexts and fills the task queue. Proposal Agents drain the queue, submit completed solutions for sandboxed execution and evaluation, and return the results to the EB.",
+      "productivity": "Hyra jointly optimized 235 kernels for real workloads and currently achieves a Mean SOL of **0.771**."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:41+00:00",
+    "content_updated_at": "2026-11-16T07:13:41+00:00",
+    "path": "articles/tencent/2026/e4d523b48fb0769f3912",
+    "classification_input_hash": "f5d17a9f787e6ce9f32b6472fd3d2890e8bd60c0a5df67c10c0d47a287fa7f00"
+  },
+  "28d12f157617e7da4a2c": {
+    "id": "28d12f157617e7da4a2c",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:17+00:00",
+    "url": "https://hunyuan.tencent.com/hy3",
+    "title": "Introducing Hy3",
+    "published_at": "2026-07-08",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-07-08",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:13:36+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/hy3",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-07-07",
+    "content_hash": "6a971971689424bf4fec94ef4768834144c79a6e78a0e51ffb87a09cedba6832",
+    "word_count": 1306,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/hy3",
+    "last_checked_at": "2026-11-16T07:13:40+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Building on Hy3 preview, we further improved the quality and diversity of post-training data while scaling up RL training.",
+      "productivity": "Task: Data Analysis - Given sales data for 101 SKUs, produce an Excel modeling analysis and a 30-page presentation."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:40+00:00",
+    "content_updated_at": "2026-11-16T07:13:40+00:00",
+    "path": "articles/tencent/2026/28d12f157617e7da4a2c",
+    "classification_input_hash": "bfef998f42d5403179c6d20ae32ee163756ec8491391edfe71594da9dbf05f11"
+  },
+  "3d7aaab50d1518401308": {
+    "id": "3d7aaab50d1518401308",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:25+00:00",
+    "url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/research"
+    ],
+    "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+    "last_attempt_at": "2026-11-16T07:13:37+00:00",
+    "published_at": "2026-11-09",
+    "date_source": "official_feed",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+    "description": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "content_hash": "4119f00d65e49ef46ae34d50416af9ae89cc30b6f6b73ab3dc8d02034a1f196c",
+    "word_count": 1602,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+    "last_checked_at": "2026-11-16T07:13:39+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "To address this, Seedream 5.5 uses targeted training to preserve unedited regions at the pixel level, enabling creative teams to keep refining an image through successive edits.",
+      "productivity": "Assets with transparent backgrounds can also be reused across projects to make production more efficient."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:39+00:00",
+    "content_updated_at": "2026-11-16T07:13:39+00:00",
+    "path": "articles/bytedance/2026/3d7aaab50d1518401308",
+    "classification_input_hash": "281103462f244f17ad0038aa1900c326cf2ee6f62c61f191b83a848b6512c21e",
+    "feed_published_at": "2026-11-09"
+  },
+  "224e4317fdc621e9f6a5": {
+    "id": "224e4317fdc621e9f6a5",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:25+00:00",
+    "url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/research"
+    ],
+    "title": "SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction",
+    "last_attempt_at": "2026-11-16T07:13:38+00:00",
+    "published_at": "2026-08-05",
+    "date_source": "official_feed",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+    "description": "SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "content_hash": "243d35372e679dc14eda67a11d1af780bd87a53985dc957d78bc55527341f5df",
+    "word_count": 1807,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+    "last_checked_at": "2026-11-16T07:13:39+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "SeedRealtime's core breakthrough is unifying sound, vision, timing, and expression within a single end-to-end model."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:39+00:00",
+    "content_updated_at": "2026-11-16T07:13:39+00:00",
+    "path": "articles/bytedance/2026/224e4317fdc621e9f6a5",
+    "classification_input_hash": "ab487e1c9eff2e489fdee6b9680b316ea98b2e2c8450036a2d9dd4db802b17f8",
+    "feed_published_at": "2026-08-05"
+  },
+  "78d1ddb7f4572678bec5": {
+    "id": "78d1ddb7f4572678bec5",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:25+00:00",
+    "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/research"
+    ],
+    "title": "One-take Creation, Flexible Referencing: Introducing Seedance 2.5",
+    "last_attempt_at": "2026-11-16T07:13:39+00:00",
+    "published_at": "2026-07-31",
+    "date_source": "official_feed",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+    "description": "One-take Creation, Flexible Referencing: Introducing Seedance 2.5",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "content_hash": "37ba7e54df250b1c85dc3bc9c5c6a2afcf53e208533178828ba09d4c7c94d5ee",
+    "word_count": 2639,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+    "last_checked_at": "2026-11-16T07:13:40+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Seedance 2.5 can generate high-quality, 30-second audio-video clips in a single pass and supports multiple rounds of extension.",
+      "productivity": "After generation, users can make targeted modifications to characters, actions, or plot elements within specific clips, all while maintaining continuity and realism before and after the edits."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:40+00:00",
+    "content_updated_at": "2026-11-16T07:13:40+00:00",
+    "path": "articles/bytedance/2026/78d1ddb7f4572678bec5",
+    "classification_input_hash": "59b43ca3f5e00ff1a22daac93ea8dc42993f7b665e04727fab32257d7c9bbcb6",
+    "feed_published_at": "2026-07-31"
+  },
+  "f2216746044e84e66614": {
+    "id": "f2216746044e84e66614",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:25+00:00",
+    "url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/research"
+    ],
+    "title": "From Speech to Audio Creation | Introducing the Seed Audio 1.0 Audio Creation Model",
+    "last_attempt_at": "2026-11-16T07:13:39+00:00",
+    "published_at": "2026-07-20",
+    "date_source": "official_feed",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+    "description": "From Speech to Audio Creation | Introducing the Seed Audio 1.0 Audio Creation Model",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "content_hash": "b42055f9899faf79c2dca23f6f1232174750d533cbb7d109e2e88410ab274d11",
+    "word_count": 1325,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+    "last_checked_at": "2026-11-16T07:13:40+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "A language model helps structure the creative intent into scene-level controls, while a diffusion-based acoustic generator produces the final audio in a high-fidelity latent space.",
+      "productivity": "A team can start from one creative concept or character voice and extend it across markets more efficiently, without rebuilding the entire audio production pipeline for every language."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:40+00:00",
+    "content_updated_at": "2026-11-16T07:13:40+00:00",
+    "path": "articles/bytedance/2026/f2216746044e84e66614",
+    "classification_input_hash": "674815b4e41e7c013e5484a5cfe45cf2185e4f2e0dbc222dfcfb66085e1ac3a4",
+    "feed_published_at": "2026-07-20"
+  },
+  "b5a78c513b9beb66239a": {
+    "id": "b5a78c513b9beb66239a",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:13:25+00:00",
+    "url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/research"
+    ],
+    "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
+    "last_attempt_at": "2026-11-16T07:13:39+00:00",
+    "published_at": "2026-07-07",
+    "date_source": "official_feed",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+    "description": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
+    "author": null,
+    "resources": [
+      "https://edge-bench.org/paper.pdf",
+      "https://github.com/ByteDance-Seed/EdgeBench",
+      "https://huggingface.co/datasets/ByteDance-Seed/EdgeBench"
+    ],
+    "resource_links": [
+      {
+        "url": "https://edge-bench.org/paper.pdf",
+        "label": "https://edge-bench.org/paper.pdf"
+      },
+      {
+        "url": "https://github.com/ByteDance-Seed/EdgeBench",
+        "label": "https://github.com/ByteDance-Seed/EdgeBench"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ByteDance-Seed/EdgeBench",
+        "label": "https://huggingface.co/datasets/ByteDance-Seed/EdgeBench"
+      }
+    ],
+    "language": "en",
+    "content_hash": "6ca04256a29affe9231eef68bf47370d6d0b00e6b0c723db340b93948b6c1751",
+    "word_count": 1242,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+    "last_checked_at": "2026-11-16T07:13:41+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Take a 12-hour run on the gravitational-wave task as an example: GPT-5.5 improved its score from 42.8 to 67.0 over 247 scored attempts."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:13:41+00:00",
+    "content_updated_at": "2026-11-16T07:13:41+00:00",
+    "path": "articles/bytedance/2026/b5a78c513b9beb66239a",
+    "classification_input_hash": "1e77eff3634c4ed32637b63418a10cda6601f6090693b526e0aa769482191887",
+    "feed_published_at": "2026-07-07"
+  },
+  "59623d61a7aaaf734c51": {
+    "id": "59623d61a7aaaf734c51",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Speeding up planning decisions with AI",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-10-31",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-02",
+    "canonical_url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
+    "description": "PlanAssist, developed with the UK government, handles routine planning checks to reduce householder assessment times by up to 58% across local authorities.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Owen Larter"
+      },
+      {
+        "@type": "Person",
+        "name": "David Thacker",
+        "jobTitle": "VP Product"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "a39abcb84d984a2da03b84af0fa7670a3edbdbf2e3586fb66c81ea9331498758",
+    "word_count": 585,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
+    "last_checked_at": "2026-11-16T07:24:37+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "PlanAssist streamlines this work, giving planning officers automated support with processing applications and drafting assessment recommendations."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:37+00:00",
+    "content_updated_at": "2026-11-16T07:24:37+00:00",
+    "path": "articles/google/2026/59623d61a7aaaf734c51",
+    "classification_input_hash": "7295a9c6b8b5a9bfd967b037d3579bdb835f0d7cfb2b82e182a2cd6a46af18e3"
+  },
+  "e960e8891f7d7ad86d1b": {
+    "id": "e960e8891f7d7ad86d1b",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Genie 4: A new generation of world simulation",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-10-27",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-05",
+    "canonical_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
+    "description": "Genie 4 introduces real-time interactive world simulation with native audio, advanced physics, natural human motion, and steering powered by Gemini models.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Raia Hadsell"
+      },
+      {
+        "@type": "Person",
+        "name": "Diego Rivas"
+      },
+      {
+        "@type": "Person",
+        "name": "Hang Qi"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "3c8b073deffc38005cb95875d94cd51f460b36419b31b5a8fc131fa9c2669afc",
+    "word_count": 1843,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
+    "last_checked_at": "2026-11-16T07:24:37+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Genie 4 is natively multimodal, enabling audio-like music, ambient noises, and interactive dialogue to be simultaneously generated with the world."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:37+00:00",
+    "content_updated_at": "2026-11-16T07:24:37+00:00",
+    "path": "articles/google/2026/e960e8891f7d7ad86d1b",
+    "classification_input_hash": "bb38a9cdb6b95ae899c2a66511f4cab72d9e8a4430ec2cf898960f71d49f21db"
+  },
+  "8f93170faf71fda6558b": {
+    "id": "8f93170faf71fda6558b",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Beyond tree cover: mapping the world’s forest types",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-10-22",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-10-22",
+    "canonical_url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+    "description": "Explore Forest Typology (ForTy) 2020: a global 10-meter map categorizing Earth's land into six distinct forest and land-use types, plus an annual time series.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Maxim Neumann",
+        "jobTitle": "Research Engineer, Google DeepMind"
+      },
+      {
+        "@type": "Person",
+        "name": "Charlotte Stanton",
+        "jobTitle": "Senior Program Manager, Google Research"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "316eb8a46439625194aafb6604200ead89cafae1a7f3f606d8c5d824838314e0",
+    "word_count": 1351,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+    "last_checked_at": "2026-11-16T07:24:38+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:38+00:00",
+    "content_updated_at": "2026-11-16T07:24:38+00:00",
+    "path": "articles/google/2026/8f93170faf71fda6558b",
+    "classification_input_hash": "d9a7291da216867d75309a92a573f312e0441376b78461d4a98e64d0912ff79d"
+  },
+  "3b88e631408680364ea9": {
+    "id": "3b88e631408680364ea9",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-10-15",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-10-16",
+    "canonical_url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
+    "description": "Learn how Google Antigravity provides an agentic science workbench to discover, structurally evaluate, and prioritize novel antimicrobial peptides in hours.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Pengfei Tian"
+      },
+      {
+        "@type": "Person",
+        "name": "Maxwell L. Bileschi"
+      },
+      {
+        "@type": "Person",
+        "name": "Zoi Tsangalidou"
+      },
+      {
+        "@type": "Person",
+        "name": "Sukhdeep Singh"
+      },
+      {
+        "@type": "Person",
+        "name": "Lucy J. Colwell"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "67d65673b406ef932d7e49a1544260d3eaa5907e7eab766cd167884bf328a16b",
+    "word_count": 981,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
+    "last_checked_at": "2026-11-16T07:24:39+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "productivity": "compressing what used to be a fragmented search over multiple databases into a single session",
+      "life-sciences": "uncover a novel antimicrobial peptide candidate which has predicted activity against the pathogens involved in respiratory tract infections"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:39+00:00",
+    "content_updated_at": "2026-11-16T07:24:39+00:00",
+    "path": "articles/google/2026/3b88e631408680364ea9",
+    "classification_input_hash": "bd03268acd3bd0dc08dfdf69dd34dbb9006d3378bb204007cf87b32f06edc2f1"
+  },
+  "b76b11a1199f73b7027f": {
+    "id": "b76b11a1199f73b7027f",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-10-14",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-05",
+    "canonical_url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi",
+    "description": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "JJ Geewax"
+      },
+      {
+        "@type": "Person",
+        "name": "Miguel de Andrés"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "2ead60e5272ca9a1dc720cb9a72bd5ea6daae36cb49d1a06a8fc63344b84a5db",
+    "word_count": 738,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi",
+    "last_checked_at": "2026-11-16T07:24:39+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Google’s lightweight Gemma model was fine-tuned on local scam conversations"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:39+00:00",
+    "content_updated_at": "2026-11-16T07:24:39+00:00",
+    "path": "articles/google/2026/b76b11a1199f73b7027f",
+    "classification_input_hash": "5cc6dcb6018a6cc5c84eca49d1c50ebc7d7c4dfc81ced9d6f0bc6b5f73b29291"
+  },
+  "08aa8115cb5d9c892099": {
+    "id": "08aa8115cb5d9c892099",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/introducing-synthid-bio",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Introducing SynthID Bio",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-09-30",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-09-30",
+    "canonical_url": "https://deepmind.google/blog/introducing-synthid-bio",
+    "description": "SynthID Bio is a family of watermarking methods developed specifically for synthetic biology to strengthen biosecurity and scientific integrity.",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Pushmeet Kohli"
+      },
+      {
+        "@type": "Person",
+        "name": "David Stutz"
+      },
+      {
+        "@type": "Person",
+        "name": "Ali Cowen-Rivers"
+      },
+      {
+        "@type": "Person",
+        "name": "Jeremy Ratcliff"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "ec729ca402c8ce7c9bb09f3f7c424cc1e411ae716154d7f8e4cbe05f64c30675",
+    "word_count": 1343,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/introducing-synthid-bio",
+    "last_checked_at": "2026-11-16T07:24:39+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "life-sciences": "In wet-lab testing across three target proteins (VEGF-A, the SARS-CoV-2 spike protein RBD, and PD-L1), our watermarked designs matched the hit rate, binding affinity, and natural sequence diversity"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:39+00:00",
+    "content_updated_at": "2026-11-16T07:24:39+00:00",
+    "path": "articles/google/2026/08aa8115cb5d9c892099",
+    "classification_input_hash": "9daaa375e4d1b7c62960850545433bf1aae0006d842bd8f5349ab8f1cb248b3d"
+  },
+  "1043d9fe80283e6f409b": {
+    "id": "1043d9fe80283e6f409b",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "Advancing Private AI Compute with secure, server-side memory",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-09-23",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-09-23",
+    "canonical_url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
+    "description": "We're bringing on-device privacy to cloud-scale memory. Learn how Private AI Compute's new persistent memory layer protects your data across devices.",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "Google Private AI Compute Team"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind",
+      "https://services.google.com/fh/files/misc/private_ai_compute_technical_brief.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://services.google.com/fh/files/misc/private_ai_compute_technical_brief.pdf",
+        "label": "Private AI Compute Technical Brief"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "f8594d3d3b1c02b722779d2460b5aee34c5a0fff40b83412021757c12c50444d",
+    "word_count": 686,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
+    "last_checked_at": "2026-11-16T07:24:40+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "When an AI model needs to access information to assist you, an authenticated, end-to-end encrypted channel connects your device to a protected, isolated environment in the cloud."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:40+00:00",
+    "content_updated_at": "2026-11-16T07:24:40+00:00",
+    "path": "articles/google/2026/1043d9fe80283e6f409b",
+    "classification_input_hash": "0e7cb279571a1261e72e507f4e78aa1a1fac6a317ce5ed41d73f9596c811a412"
+  },
+  "825546b9e9e150a70467": {
+    "id": "825546b9e9e150a70467",
+    "source": "google-deepmind",
+    "publisher": "google",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:21+00:00",
+    "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+    "discovered_via": [
+      "https://deepmind.google/blog/"
+    ],
+    "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "published_at": "2026-09-08",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-09-15",
+    "canonical_url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+    "description": "Explore AlphaGenome Atlas, a catalogue predicting the molecular effects and AVI scores for 9 billion single-nucleotide variants across the human genome.",
+    "author": [
+      {
+        "@type": "Organization",
+        "name": "AlphaGenome Atlas team"
+      }
+    ],
+    "resources": [
+      "https://github.com/google-deepmind",
+      "https://github.com/google-deepmind/alphagenome",
+      "https://github.com/google-deepmind/alphagenome_research",
+      "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+        "label": "detailed in our paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind/alphagenome",
+        "label": "AlphaGenome API,"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+        "label": "Read our paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind/alphagenome_research",
+        "label": "GitHub"
+      },
+      {
+        "url": "https://github.com/google-deepmind/alphagenome",
+        "label": "AlphaGenome API"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+        "label": "Read our paper"
+      },
+      {
+        "url": "https://github.com/google-deepmind",
+        "label": ""
+      }
+    ],
+    "language": "en",
+    "content_hash": "2dcbb826666819e6be118781ae8608f327c2ec692d0a26aeabaecab6df017452",
+    "word_count": 1919,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+    "last_checked_at": "2026-11-16T07:24:40+00:00",
+    "last_error": null,
+    "etag": "\"0ol1RA\"",
+    "http_last_modified": null,
+    "tags": [
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "life-sciences": "predictions for the effects of 9 billion single-nucleotide variants — every single-letter change possible — in the human genome"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:40+00:00",
+    "content_updated_at": "2026-11-16T07:24:40+00:00",
+    "path": "articles/google/2026/825546b9e9e150a70467",
+    "classification_input_hash": "330d91db7909fd9eba95b3ce4909994b31200e140c27a2b5ea2152bd8d976cea"
+  },
+  "59bb9b4aa175664ad69a": {
+    "id": "59bb9b4aa175664ad69a",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:27+00:00",
+    "url": "https://hunyuan.tencent.com/blog/100039",
+    "title": "Real life is where context gets hard",
+    "published_at": "2026-04-30",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-04-30",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:37+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/blog/100039",
+    "description": null,
+    "author": null,
+    "resources": [
+      "https://github.com/Tencent-Hunyuan/CL-bench/blob/main/clbench-life-paper.pdf"
+    ],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-04-30",
+    "content_hash": "a0d849e3494099d9dd16a2bf2ad5a4b85e958a1e1259459da2a143b1d6ff0479",
+    "word_count": 1909,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/blog/100039",
+    "last_checked_at": "2026-11-16T07:24:41+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Solving these tasks requires models to reason over messy and fragmented real-life context, rather than relying only on pre-trained world knowledge."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:41+00:00",
+    "content_updated_at": "2026-11-16T07:24:41+00:00",
+    "path": "articles/tencent/2026/59bb9b4aa175664ad69a",
+    "classification_input_hash": "589821cdb3cc8bc668775fcc8b03cb5bd027b771578725d98bbdf24823b17ef0"
+  },
+  "335ebbfbac3dfd4165fb": {
+    "id": "335ebbfbac3dfd4165fb",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:27+00:00",
+    "url": "https://hunyuan.tencent.com/hy3-preview",
+    "title": "Hy3 preview: The First Step in Rebuilding the Hy model",
+    "published_at": "2026-04-23",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-04-23",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:37+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/hy3-preview",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-04-23",
+    "content_hash": "f09e3a40d76ef6d18a320fa996030111acb6ee9a2c679b91fe49b30a1f61e11b",
+    "word_count": 3708,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/hy3-preview",
+    "last_checked_at": "2026-11-16T07:24:40+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "It is a 295B-parameter Mixture-of-Experts (MoE) model, with 21B active parameters, supporting three reasoning modes for latency/depth tradeoffs",
+      "productivity": "reads meeting notes to find implied start dates, workday rules, PTO, and overtime requirements, then pulls these scattered details into a correct schedule"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:40+00:00",
+    "content_updated_at": "2026-11-16T07:24:40+00:00",
+    "path": "articles/tencent/2026/335ebbfbac3dfd4165fb",
+    "classification_input_hash": "6881c5d37be50984ec4f1ffe040448a9f3229c66505c751a0767ab1a3d6217e7"
+  },
+  "863f170e439ca2398414": {
+    "id": "863f170e439ca2398414",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:27+00:00",
+    "url": "https://hunyuan.tencent.com/blog/100015",
+    "title": "Stabilizing RLVR via Token-level Gradient Diagnosis and Layerwise Clipping",
+    "published_at": "2026-02-13",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-02-13",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:38+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/blog/100015",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-02-13",
+    "content_hash": "cbacf9f9cfcd9acebb884505d7b06d8877a8226027885dd80e532e74ebee8569",
+    "word_count": 5218,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/blog/100015",
+    "last_checked_at": "2026-11-16T07:24:42+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "The scalability of RLVR in large language models is hindered by frequent training collapse with gradient spikes."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:42+00:00",
+    "content_updated_at": "2026-11-16T07:24:42+00:00",
+    "path": "articles/tencent/2026/863f170e439ca2398414",
+    "classification_input_hash": "bee031ce7eb6d993006a68778c5cb78f9d1355b94bdfcf33c75770aee1a02241"
+  },
+  "82ca6dae38ccc6244e06": {
+    "id": "82ca6dae38ccc6244e06",
+    "source": "hunyuan",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:27+00:00",
+    "url": "https://hunyuan.tencent.com/blog/100025",
+    "title": "Learning from context is harder than we thought",
+    "published_at": "2026-02-03",
+    "discovered_via": [
+      "https://api.hunyuan.tencent.com/api/blog/publicList"
+    ],
+    "feed_published_at": "2026-02-03",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:39+00:00",
+    "modified_at": null,
+    "canonical_url": "https://hunyuan.tencent.com/blog/100025",
+    "description": null,
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-02-03",
+    "content_hash": "692b2b5b01e841a5f6ba78b89965523617c7ae738bf20b27a5c5168876ad381e",
+    "word_count": 1858,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://hunyuan.tencent.com/blog/100025",
+    "last_checked_at": "2026-11-16T07:24:41+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We evaluate ten state-of-the-art LMs on CL-bench, and results show that context learning remains a significant challenge"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:41+00:00",
+    "content_updated_at": "2026-11-16T07:24:41+00:00",
+    "path": "articles/tencent/2026/82ca6dae38ccc6244e06",
+    "classification_input_hash": "927b40cd943429af5b7aac30fb00fcb81a966fbfc3376384c67e5d95b8dfd7a5"
+  },
+  "fbaad63d3a07d36c29f5": {
+    "id": "fbaad63d3a07d36c29f5",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
+    "title": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
+    "published_at": "2026-07-08",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/visual"
+    ],
+    "feed_published_at": "2026-07-08",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:39+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
+    "description": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-07-08",
+    "content_hash": "71a8498778583b7dfb20be8e5343e34024e401f2f4ab2dbf8f24c0f933f81a4c",
+    "word_count": 2315,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
+    "last_checked_at": "2026-11-16T07:24:41+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Today, we are officially launching our multimodal image creation model, Seedream 5.0 Pro.",
+      "productivity": "These advances not only enable precise generation of complex infographics, but also bring flexible localized editing and controllable editing capabilities, effectively boosting professional productivity."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:41+00:00",
+    "content_updated_at": "2026-11-16T07:24:41+00:00",
+    "path": "articles/bytedance/2026/fbaad63d3a07d36c29f5",
+    "classification_input_hash": "ff1e4417e40a32fdbe39100690a205608c6655352c23ec3bb20f6e159c90d598"
+  },
+  "3dca707bb39947f4b312": {
+    "id": "3dca707bb39947f4b312",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+    "title": "Seed2.1 Officially Released: Advancing AI Productivity",
+    "published_at": "2026-06-23",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/foundation"
+    ],
+    "feed_published_at": "2026-06-23",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:39+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+    "description": "Seed2.1 Officially Released: Advancing AI Productivity",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-06-23",
+    "content_hash": "f34d3a06d8fecb01cff15106526d3e1371ebfde444157c0727b3e8d21586a174",
+    "word_count": 2092,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+    "last_checked_at": "2026-11-16T07:24:41+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "we are pleased to introduce the Seed2.1 model family — a new generation of agent-capable models built for real-world productivity.",
+      "productivity": "For high-value office tasks and complex personal life queries, it reliably executes multi-step workflows including project planning, document processing, and tool use to deliver actionable outcomes."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:41+00:00",
+    "content_updated_at": "2026-11-16T07:24:41+00:00",
+    "path": "articles/bytedance/2026/3dca707bb39947f4b312",
+    "classification_input_hash": "fcd4b7dde95961019e5dc9abd70c385e76e49a1dfa8f24ad555de94c370697bf"
+  },
+  "5ffe0a09cf13ea1a6bf7": {
+    "id": "5ffe0a09cf13ea1a6bf7",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena",
+    "title": "Seed-2.1-Preview Model Release on Arena",
+    "published_at": "2026-06-19",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/foundation"
+    ],
+    "feed_published_at": "2026-06-19",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:40+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena",
+    "description": "Seed-2.1-Preview Model Release on Arena",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-06-19",
+    "content_hash": "b375e1913a39ac5d2b369d418100c86ec7d73bb4600c7848b0cf7d15d87ecee5",
+    "word_count": 62,
+    "extractor_version": 2,
+    "content_quality": "short_page",
+    "final_url": "https://seed.bytedance.com/en/blog/seed-2-1-preview-model-release-on-arena",
+    "last_checked_at": "2026-11-16T07:24:42+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:42+00:00",
+    "content_updated_at": "2026-11-16T07:24:42+00:00",
+    "path": "articles/bytedance/2026/5ffe0a09cf13ea1a6bf7",
+    "classification_input_hash": "056958710373ca816aeaf3c775cabed7d0f7e98d97a989d98dcfaaa78335f753"
+  },
+  "7bd604e7656cd533709f": {
+    "id": "7bd604e7656cd533709f",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability",
+    "title": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
+    "published_at": "2026-04-23",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/visual"
+    ],
+    "feed_published_at": "2026-04-23",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:40+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability",
+    "description": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-04-23",
+    "content_hash": "3f61a30b319a1ce07764b03baafab9df37c2a6c3194d738ecc74df04504c2e07",
+    "word_count": 1775,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/seed3d-2-0-released-higher-precision-and-greater-usability",
+    "last_checked_at": "2026-11-16T07:24:42+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we are officially releasing Seed3D 2.0, our next-generation 3D generative model with even higher precision"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:42+00:00",
+    "content_updated_at": "2026-11-16T07:24:42+00:00",
+    "path": "articles/bytedance/2026/7bd604e7656cd533709f",
+    "classification_input_hash": "b8a83731941cc47c13db3fb9832883854c4b5548fe516d8a96cc48d2cb52e061"
+  },
+  "11ae318b71577c393946": {
+    "id": "11ae318b71577c393946",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+    "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+    "published_at": "2026-04-09",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/audio"
+    ],
+    "feed_published_at": "2026-04-09",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:40+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+    "description": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-04-09",
+    "content_hash": "72e6d90338bfcd2caec2aa4d4b85aee8400f791e31572578ade36f97998af3c9",
+    "word_count": 1977,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+    "last_checked_at": "2026-11-16T07:24:43+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Seeduplex is built on a proprietary large language model (LLM) foundation and pioneers a real-time full-duplex voice interaction framework with speech data pre-training"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:43+00:00",
+    "content_updated_at": "2026-11-16T07:24:43+00:00",
+    "path": "articles/bytedance/2026/11ae318b71577c393946",
+    "classification_input_hash": "59aa4e599b996a09dfcc3e11b46e0b77cba50aa880a213c2709b05a882a0365e"
+  },
+  "f848729f229f19b9462d": {
+    "id": "f848729f229f19b9462d",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena",
+    "title": "Dola-Seed-2.0-Preview Model Release on Arena",
+    "published_at": "2026-02-16",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/foundation"
+    ],
+    "feed_published_at": "2026-02-16",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:41+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena",
+    "description": "Dola-Seed-2.0-Preview Model Release on Arena",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-02-16",
+    "content_hash": "69659f0833e989dc9d9af1566a336a0471d8edefe20497790c6697aea5766e4a",
+    "word_count": 68,
+    "extractor_version": 2,
+    "content_quality": "short_page",
+    "final_url": "https://seed.bytedance.com/en/blog/dola-seed-2-0-preview-model-release-on-arena",
+    "last_checked_at": "2026-11-16T07:24:43+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:43+00:00",
+    "content_updated_at": "2026-11-16T07:24:43+00:00",
+    "path": "articles/bytedance/2026/f848729f229f19b9462d",
+    "classification_input_hash": "e0e18a95eeb240fc65a2b385ff54fec05c3dfad9b350fd422610e78ad942ec78"
+  },
+  "90620ce33a88f5190c8a": {
+    "id": "90620ce33a88f5190c8a",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/seed-2-0-official-launch",
+    "title": "Seed 2.0 Official Launch",
+    "published_at": "2026-02-14",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/foundation"
+    ],
+    "feed_published_at": "2026-02-14",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:41+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/seed-2-0-official-launch",
+    "description": "Seed 2.0 Official Launch",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-02-14",
+    "content_hash": "0a3428f03d0cc9e294a5fdc12081695a18819a7850b3e55af2593b5e27bdd4fc",
+    "word_count": 1690,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/seed-2-0-official-launch",
+    "last_checked_at": "2026-11-16T07:24:44+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Seed2.0 delivers a comprehensive upgrade to multimodal capabilities, reaching industry-leading performance across a wide range of visual understanding tasks."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:44+00:00",
+    "content_updated_at": "2026-11-16T07:24:44+00:00",
+    "path": "articles/bytedance/2026/90620ce33a88f5190c8a",
+    "classification_input_hash": "0d2c0122a3cb2f191521accfa6d1a5f4ed45c22d06c823f92e97ddb46a2ef5a4"
+  },
+  "38a46264aa70693fb5e3": {
+    "id": "38a46264aa70693fb5e3",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+    "title": "Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite",
+    "published_at": "2026-02-13",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/visual"
+    ],
+    "feed_published_at": "2026-02-13",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:41+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+    "description": "Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-02-13",
+    "content_hash": "5e31397fc36bc04b9a119ea4ac3ed87cd3b35cd3ec5ceb7dccc36509e66bf9d0",
+    "word_count": 1730,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+    "last_checked_at": "2026-11-16T07:24:44+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The model uses a unified multimodal architecture that further enhances cross-modal understanding and reasoning.",
+      "productivity": "suitable for productivity scenarios such as office work, education, and research"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:44+00:00",
+    "content_updated_at": "2026-11-16T07:24:44+00:00",
+    "path": "articles/bytedance/2026/38a46264aa70693fb5e3",
+    "classification_input_hash": "32d1fbaac1adea919bb7806bfbeabf0c3e169f1ac4731f57455ca055f2c3bc1a"
+  },
+  "724cb3e9025c287db24b": {
+    "id": "724cb3e9025c287db24b",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch",
+    "title": "Seedance 2.0 Official Launch",
+    "published_at": "2026-02-12",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/visual"
+    ],
+    "feed_published_at": "2026-02-12",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:41+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch",
+    "description": "Seedance 2.0 Official Launch",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2026-02-12",
+    "content_hash": "fe49d073b0b08dad4e3327965f388dc56ddc1c51f1c18b93428567136009324d",
+    "word_count": 2247,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/seedance-2-0-official-launch",
+    "last_checked_at": "2026-11-16T07:24:45+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Built with a unified multimodal audio-video joint generation architecture, Seedance 2.0 supports four input modalities: text, image, audio, and video."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:45+00:00",
+    "content_updated_at": "2026-11-16T07:24:45+00:00",
+    "path": "articles/bytedance/2026/724cb3e9025c287db24b",
+    "classification_input_hash": "ae54f64ab827e268f593724651ff7316367b46a6750c815021bc8fed33d755bd"
+  },
+  "f066aa8a1b240b40e6bc": {
+    "id": "f066aa8a1b240b40e6bc",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture",
+    "title": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+    "published_at": "2025-12-24",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/foundation"
+    ],
+    "feed_published_at": "2025-12-24",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:42+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture",
+    "description": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2025-12-24",
+    "content_hash": "6a656356b00a0ad1df24712782569bcc64184ee0f12d567c4c26ddcf8ef2cd3b",
+    "word_count": 551,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture",
+    "last_checked_at": "2026-11-16T07:24:45+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Through large-scale Agentic Reinforcement Learning (RL) training, its reasoning capability and efficiency have advanced significantly."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:45+00:00",
+    "content_updated_at": "2026-11-16T07:24:45+00:00",
+    "path": "articles/bytedance/2025/f066aa8a1b240b40e6bc",
+    "classification_input_hash": "a3b81ba99b882ac6c2e96836991082f078024d21de5c7f97ebdc9af8a0d1248b"
+  },
+  "7a407cfc116fabba7dbc": {
+    "id": "7a407cfc116fabba7dbc",
+    "source": "bytedance-seed",
+    "publisher": "bytedance",
+    "status": "archived",
+    "first_seen_at": "2026-11-16T07:24:35+00:00",
+    "url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+    "title": "Official Release of Seed1.8: A Generalized Agentic Model",
+    "published_at": "2025-12-18",
+    "discovered_via": [
+      "https://seed.bytedance.com/en/blog_list/foundation"
+    ],
+    "feed_published_at": "2025-12-18",
+    "date_source": "official_feed",
+    "last_attempt_at": "2026-11-16T07:24:42+00:00",
+    "modified_at": null,
+    "canonical_url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+    "description": "Official Release of Seed1.8: A Generalized Agentic Model",
+    "author": null,
+    "resources": [],
+    "resource_links": [],
+    "language": "en",
+    "page_published_at": "2025-12-18",
+    "content_hash": "e57935a369d06b11a45e8f549eec6b34f57688a627e955708f64c6549823c2f8",
+    "word_count": 599,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+    "last_checked_at": "2026-11-16T07:24:46+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Seed1.8 integrates search, code, and GUI Agent capabilities, and its native foundational vision capabilities enable it to \"see\" and directly interact with interfaces."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T07:24:46+00:00",
+    "content_updated_at": "2026-11-16T07:24:46+00:00",
+    "path": "articles/bytedance/2025/7a407cfc116fabba7dbc",
+    "classification_input_hash": "c6dfc8f580c2584848eab6625a8278fb7f943c0926094e028ffaf9264c07441d"
   }
 }

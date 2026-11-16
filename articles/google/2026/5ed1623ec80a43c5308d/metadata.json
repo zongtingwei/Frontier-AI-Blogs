@@ -1,0 +1,45 @@
+{
+  "id": "5ed1623ec80a43c5308d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:08+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides",
+  "published_at": "2026-11-09",
+  "feed_updated_at": "2026-11-09T13:44:48.650-08:00",
+  "feed_published_at": "2026-11-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "5014bd696b33c25f50555244c6f14d9ea49ccb37f2282674712e262422150d5c",
+  "word_count": 431,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html",
+  "last_checked_at": "2026-11-16T07:13:34+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Eliminating extra steps removes friction for users, making it easier to confirm automated classifications and maintain accurate label metadata across your organization."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:34+00:00",
+  "content_updated_at": "2026-11-16T07:13:34+00:00",
+  "path": "articles/google/2026/5ed1623ec80a43c5308d",
+  "classification_input_hash": "877cd2e16d3e4a2eb97a65698a0c9e99252aacd536d1e74d92daa32e12d90c9b"
+}

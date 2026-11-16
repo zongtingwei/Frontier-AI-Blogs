@@ -1,0 +1,48 @@
+{
+  "id": "236bac21cf22ca03adfe",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/hyra2",
+  "title": "Hyra 2.0: The Next Step for Auto Research",
+  "published_at": "2026-11-02",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-11-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hyra2",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-01",
+  "content_hash": "c2b63087dd3d4c99e2d5b08127e7646c0631cfaecd8a00a27517b61cc7550b85",
+  "word_count": 4229,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hyra2",
+  "last_checked_at": "2026-11-16T07:13:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Different Workers can use different models to offer distinct analyses and review perspectives.",
+    "productivity": "Workers can independently read code, run experiments, analyze failures, propose new ideas, and challenge the Mission.",
+    "life-sciences": "HyInv addresses the inverse folding problem in protein design: given a target backbone, find protein sequences that can fold into that structure."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:37+00:00",
+  "content_updated_at": "2026-11-16T07:13:37+00:00",
+  "path": "articles/tencent/2026/236bac21cf22ca03adfe",
+  "classification_input_hash": "50e88107580be08a85e6b897ff7b43d99102ab241cdc4cdbafaa32e598e443ce"
+}

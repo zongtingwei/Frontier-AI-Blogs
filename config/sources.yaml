@@ -42,3 +42,34 @@ sources:
     listings: [https://transformer-circuits.pub/]
     feeds: [https://transformer-circuits.pub/feed.xml]
     paths: ['^/20[0-9]{2}/[^/]+/(index\.html)?$', '^/20[0-9]{2}/[^/]+\.html$']
+  - id: google-deepmind
+    publisher: google
+    host: deepmind.google
+    listings: [https://deepmind.google/blog/]
+    paths: ['^/blog/[^/]+/?$']
+  - id: google-gemini
+    publisher: google
+    host: blog.google
+    feeds: [https://blog.google/innovation-and-ai/products/gemini-app/rss/]
+    paths: ['^/innovation-and-ai/[^/]+/.+']
+  - id: google-workspace
+    publisher: google
+    host: workspaceupdates.googleblog.com
+    feeds: [https://workspaceupdates.googleblog.com/feeds/posts/default]
+    paths: ['^/20[0-9]{2}/[0-9]{2}/.+\.html$']
+  - id: qwen
+    publisher: qwen
+    host: qwen.ai
+    adapter: qwen
+    paths: ['^/blog/?$']
+  - id: hunyuan
+    publisher: tencent
+    host: hunyuan.tencent.com
+    adapter: hunyuan
+    paths: ['^/[^/]+/?$', '^/(blog|research)/[^/]+/?$']
+  - id: bytedance-seed
+    adapter: seed
+    publisher: bytedance
+    host: seed.bytedance.com
+    listings: [https://seed.bytedance.com/en/research, https://seed.bytedance.com/en/blog_list/foundation, https://seed.bytedance.com/en/blog_list/visual, https://seed.bytedance.com/en/blog_list/audio, https://seed.bytedance.com/en/blog_list/frontier-research]
+    paths: ['^/en/blog/[^/]+/?$']

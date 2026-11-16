@@ -1,0 +1,46 @@
+{
+  "id": "b2aefc7235edebc9491a",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/hy4-flash",
+  "title": "Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity",
+  "published_at": "2026-11-16",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:33+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hy4-flash",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-15",
+  "content_hash": "5c2fec271db6de25ed1104e47fc9997e7cf6703f4bc04204542b990b1c85e8f5",
+  "word_count": 1107,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hy4-flash",
+  "last_checked_at": "2026-11-16T07:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture",
+    "productivity": "Across enterprise search, data analysis, and document management, it autonomously plans tool calls and delivers end-to-end results."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:39+00:00",
+  "content_updated_at": "2026-11-16T07:13:39+00:00",
+  "path": "articles/tencent/2026/b2aefc7235edebc9491a",
+  "classification_input_hash": "7714a74dc9a35bd03ce3ec288eb505958561c2e8368c613715ee2707d337c738"
+}

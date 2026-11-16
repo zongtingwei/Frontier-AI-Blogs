@@ -25,7 +25,7 @@ from archive.reader import table, folded_months
 CACHE = ROOT / '.cache/summary-backfill'
 FIELDS = ('article_id', 'title_zh', 'summary', 'value', 'limitations', 'source_anchor')
 FOCUS = ('life-sciences', 'llm', 'productivity')
-PUBLISHER_LABELS = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
+from archive.publishers import LABELS as PUBLISHER_LABELS
 TOPIC_LABELS = {'llm': '大模型技术与能力', 'productivity': '办公与生产力',
                 'life-sciences': '生物医药与生命科学', 'all': '全部博客'}
 
@@ -104,6 +104,9 @@ def write_reading_indexes(rows):
         for row in selected:
             year = (row.get('published_at') or '')[:4] or 'undated'
             years.setdefault(year, []).append(row)
+        for old in (folder / 'by-year').glob('*.md'):
+            if old.stem != 'README' and old.stem not in years:
+                old.write_text(f'# {label} · 按年份浏览\n\n[查看年份目录](README.md)\n')
         for year, articles in years.items():
             year_label = '未标注日期' if year == 'undated' else year
             write_year_index(folder / 'by-year' / (year+'.md'), f'{label} · {year_label}', articles,
@@ -127,7 +130,7 @@ def write_reading_indexes(rows):
             for year, articles in years.items()), '', '## 最近发布', '']
         dated = [r for r in selected if r.get('published_at')]
         lines += table(dated[:12], page, ROOT)
-        lines += ['', f'[数据下载](../../data.md#{publisher})', '']
+        lines += ['']
         page.write_text('\n'.join(lines))
     # Existing shared URLs remain useful as source selectors, without mixed feeds.
     for topic in FOCUS + ('all',):
@@ -361,7 +364,7 @@ def report():
                    priority_pending=sum(bool(set(x['tags']) & set(FOCUS)) for x in pending),
                    publishers={publisher:dict(total=sum(r['publisher']==publisher and r['status']=='archived' for r in records.values()),
                                               summarized=sum(r['publisher']==publisher for r in rows))
-                               for publisher in ('openai', 'anthropic')},
+                               for publisher in PUBLISHER_LABELS},
                    topics={t:dict(total=sum(t in r.get('tags', []) and r['status']=='archived' for r in records.values()),
                                   summarized=sum(t in r['tags'] for r in rows)) for t in FOCUS})
     write_json(ROOT / 'reports/summaries.json', summary)
@@ -429,7 +432,7 @@ def write_downloads(records, rows):
     lines += ['', '<a id="reports"></a>', '', '## 技术报告与模型卡', '',
               '字段：公司、报告类型、标题、日期、专题、PDF 路径与文件校验值。', '',
               '[下载报告索引](public/model-reports.jsonl?raw=1) · [OpenAI 报告](zh/openai/reports.md) · [Anthropic 报告](zh/anthropic/reports.md)']
-    (ROOT / 'indexes/data.md').write_text('\n'.join(lines) + '\n')
+    (ROOT / 'indexes/data.md').write_text('# 浏览博客\n\n[按公司浏览](zh/all.md) · [English](en/all.md)\n')
 
 
 def read_summary(path):

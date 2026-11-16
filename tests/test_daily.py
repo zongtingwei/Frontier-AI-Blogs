@@ -203,9 +203,12 @@ def test_readme_counts_refresh_without_losing_design(tmp_path):
         text = (tmp_path / name).read_text()
         if 'BLOGS-' in Path(name).read_text():
             assert 'BLOGS-1-' in text and 'alt="1 archived blog posts"' in text
-        assert '<img src="assets/header.svg"' in text
-        assert '<p><strong>0 ' in text and '<p><strong>1 ' in text
-        assert '[0 →](indexes/' in text and '[163 →]' not in text
+        assert '<img src="assets/logos/openai.svg"' in text
+        assert '<strong data-company="openai">1 ' in text
+        assert '<strong data-company="qwen">0 ' in text
+        assert 'Learn from Frontier AI Blogs' in text
+        assert text.count('data-company=') == 6
+        assert 'life-sciences.md' in text and 'productivity.md' in text
 
 
 def test_freshness_missing_old_and_current(tmp_path):
@@ -294,6 +297,11 @@ def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tm
     monkeypatch.setattr(daily, 'ROOT', repo); monkeypatch.setattr(daily, 'CODE_ROOT', repo)
     runs = []
     def run_module(work, module, *args):
+        if module == 'site_export':
+            daily.git(work, 'fetch', '--quiet', 'origin', 'main')
+            assert daily.git(work, 'show', 'origin/main:reports/bilingual-sync.json').returncode == 0
+            write_json(Path(args[1]), {'schema':1,'items':[]})
+            return
         if module == 'model_reports':
             # The public reading update must already be on the remote before
             # report extraction starts (which can be slow or fail).

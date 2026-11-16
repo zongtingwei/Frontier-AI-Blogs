@@ -1,0 +1,46 @@
+{
+  "id": "38a46264aa70693fb5e3",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:35+00:00",
+  "url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+  "title": "Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite",
+  "published_at": "2026-02-13",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2026-02-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:41+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+  "description": "Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-02-13",
+  "content_hash": "5e31397fc36bc04b9a119ea4ac3ed87cd3b35cd3ec5ceb7dccc36509e66bf9d0",
+  "word_count": 1730,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/deeper-thinking-more-accurate-generation-introducing-seedream-5-0-lite",
+  "last_checked_at": "2026-11-16T07:24:44+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The model uses a unified multimodal architecture that further enhances cross-modal understanding and reasoning.",
+    "productivity": "suitable for productivity scenarios such as office work, education, and research"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:44+00:00",
+  "content_updated_at": "2026-11-16T07:24:44+00:00",
+  "path": "articles/bytedance/2026/38a46264aa70693fb5e3",
+  "classification_input_hash": "32d1fbaac1adea919bb7806bfbeabf0c3e169f1ac4731f57455ca055f2c3bc1a"
+}

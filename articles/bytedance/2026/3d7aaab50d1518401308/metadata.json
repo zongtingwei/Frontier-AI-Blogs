@@ -1,0 +1,45 @@
+{
+  "id": "3d7aaab50d1518401308",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:25+00:00",
+  "url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/research"
+  ],
+  "title": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+  "last_attempt_at": "2026-11-16T07:13:37+00:00",
+  "published_at": "2026-11-09",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+  "description": "More Realistic Images, More Stable Editing Across 100 Rounds | Introducing Seedream 5.5",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "4119f00d65e49ef46ae34d50416af9ae89cc30b6f6b73ab3dc8d02034a1f196c",
+  "word_count": 1602,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5",
+  "last_checked_at": "2026-11-16T07:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To address this, Seedream 5.5 uses targeted training to preserve unedited regions at the pixel level, enabling creative teams to keep refining an image through successive edits.",
+    "productivity": "Assets with transparent backgrounds can also be reused across projects to make production more efficient."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:39+00:00",
+  "content_updated_at": "2026-11-16T07:13:39+00:00",
+  "path": "articles/bytedance/2026/3d7aaab50d1518401308",
+  "classification_input_hash": "281103462f244f17ad0038aa1900c326cf2ee6f62c61f191b83a848b6512c21e",
+  "feed_published_at": "2026-11-09"
+}

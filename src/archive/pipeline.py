@@ -13,7 +13,7 @@ import threading
 import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qs, urlencode
 from urllib.robotparser import RobotFileParser
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
@@ -24,6 +24,7 @@ from bs4 import BeautifulSoup
 import trafilatura
 import yaml
 from archive.reader import folded_months, reading_row
+from archive.publishers import LABELS, OFFICIAL_HOSTS
 
 ROOT = Path(os.environ.get('BLOG_ARCHIVE_ROOT', Path(__file__).resolve().parents[2])).resolve()
 UA = 'OpenAI-Anthropic-Blog-Archive/1.0 (+https://github.com/zongtingwei/OpenAI-Anthropic-blog-archive)'
@@ -38,7 +39,8 @@ def canonical(url):
     host = p.netloc.lower()
     if host == 'anthropic.com':
         host = 'www.anthropic.com'
-    return urlunsplit(('https', host, p.path.rstrip('/') or '/', '', ''))
+    query = urlencode({'id':parse_qs(p.query)['id'][0]}) if host == 'qwen.ai' and p.path.rstrip('/') == '/blog' and parse_qs(p.query).get('id') else ''
+    return urlunsplit(('https', host, p.path.rstrip('/') or '/', query, ''))
 
 
 def article_id(url):
@@ -104,7 +106,7 @@ class Client:
         self.last = {}
         self.robots = {}
 
-    def get(self, url, conditional=None, check_robots=True):
+    def get(self, url, conditional=None, check_robots=True, method='GET', json_body=None, language=None):
         host = urlsplit(url).netloc
         if check_robots:
             if host not in self.robots:
@@ -124,7 +126,10 @@ class Client:
                 self.last[host] = time.monotonic() + delay
             time.sleep(delay)
             try:
-                response = requests.get(url, headers={'User-Agent': UA, **(conditional or {})}, timeout=(15, 55))
+                request = requests.post if method == 'POST' else requests.get
+                response = request(url, **({'json':json_body} if method == 'POST' else {}), headers={'User-Agent': UA, **({'accept-language':language} if language else {}), **(conditional or {})}, timeout=(15, 55))
+                if response.encoding in (None, 'ISO-8859-1'):
+                    response.encoding = 'utf-8'
                 # Some public OpenAI pages reject the default Python TLS client.
                 # Retry the same official URL with a browser-compatible transport;
                 # robots checks and all extraction/validation gates still apply.
@@ -148,6 +153,12 @@ class Client:
 
 
 def discover(source, client):
+    if source.get('adapter'):
+        from archive.frontier_sources import discover as discover_public
+        try:
+            return discover_public(source, client)
+        except Exception as exc:
+            return {}, [{'url':source['host'],'error':str(exc)[:300]}]
     found, visited, errors = {}, set(), []
 
     def add(url, origin, title=None, published=None, modified=None, feed_updated=None):
@@ -239,7 +250,7 @@ def extract(html, url):
             date_source = 'time_element'
     if not published:
         scope = soup.select_one('.section-authors')
-        if urlsplit(url).netloc in ('openai.com', 'developers.openai.com'):
+        if urlsplit(url).netloc in ('openai.com', 'developers.openai.com', 'deepmind.google', 'seed.bytedance.com'):
             scope = soup.find('main')
         if scope:
             text = scope.get_text(' ', strip=True)[:1400]
@@ -252,6 +263,11 @@ def extract(html, url):
                 month = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].index(match[1][:3].lower()) + 1
                 published = date_value(f'{match[3]}-{month:02d}-{int(match[2]):02d}')
                 date_source = 'visible_article_header'
+    if not published and urlsplit(url).netloc == 'seed.bytedance.com':
+        # The visible detail header explicitly labels its ISO publication date.
+        match = re.search(r'\bDate\s+(20\d{2}-\d{2}-\d{2})\b', soup.get_text(' ', strip=True)[:1800])
+        if match:
+            published = date_value(match[1]); date_source = 'visible_article_header'
     # Deterministic extraction; never use an LLM to invent missing original text.
     body = trafilatura.extract(html, url=url, output_format='markdown', include_links=True,
                                include_images=True, include_tables=True, include_comments=False,
@@ -285,19 +301,25 @@ def fetch_article(record, client, topics):
             headers['If-Modified-Since'] = rec['http_last_modified']
     rec['last_attempt_at'] = now()
     try:
-        r = client.get(rec['url'], headers)
-        if r.status_code == 304:
-            rec.update(last_checked_at=now(), last_error=None)
-            return rec, None, 'unchanged'
-        r.raise_for_status()
-        if 'html' not in r.headers.get('Content-Type', ''):
-            raise ValueError('non-HTML response')
-        data = extract(r.text, r.url)
+        if rec.get('source') in ('qwen', 'hunyuan'):
+            from archive.frontier_sources import fetch as fetch_public
+            from types import SimpleNamespace
+            data, response = fetch_public(rec, client)
+            r = SimpleNamespace(url=rec['url'], headers={})
+        else:
+            r = client.get(rec['url'], headers)
+            if r.status_code == 304:
+                rec.update(last_checked_at=now(), last_error=None)
+                return rec, None, 'unchanged'
+            r.raise_for_status()
+            if 'html' not in r.headers.get('Content-Type', ''):
+                raise ValueError('non-HTML response')
+            data = extract(r.text, r.url)
         body = data.pop('body')
         reference_page = 10 <= len(body.split()) < 30 and bool(data['resources'])
         if not data['title'] or (len(body.split()) < 30 and not reference_page) or data['title'].lower().strip() in ('just a moment...', 'access denied', '403 forbidden'):
             raise ValueError(f'incomplete extraction: {len(body.split())} words')
-        if urlsplit(data['canonical_url']).netloc not in {'openai.com','developers.openai.com','learn.chatgpt.com','www.anthropic.com','claude.com','claude.dev','alignment.anthropic.com','transformer-circuits.pub'}:
+        if urlsplit(data['canonical_url']).netloc not in OFFICIAL_HOSTS:
             raise ValueError('canonical target outside configured official sources')
         if rec.get('feed_published_at'):
             data['page_published_at'] = data['published_at']
@@ -351,7 +373,7 @@ def write_article(rec, body):
 def write_coverage(records):
     """Render reader-facing coverage; diagnostics stay in state and run logs."""
     archived = [r for r in records.values() if r['status'] == 'archived' and r.get('kind') != 'model_report']
-    labels = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
+    labels = LABELS
     lines = ['# 收录概览', '', f'更新：{now()}', '',
              f'已收录 **{len(archived):,} 篇**官方博客，按公司浏览：', '',
              '| 公司 | 已收录博客 |', '|---|---:|']
@@ -359,9 +381,8 @@ def write_coverage(records):
         count = sum(r['publisher'] == sid for r in archived)
         if count:
             lines.append(f'| {labels.get(sid, sid)} | {count:,} |')
-    lines += ['', '## 博客索引', '',
-              '- [OpenAI 博客索引](../indexes/zh/openai/README.md)',
-              '- [Anthropic 博客索引](../indexes/zh/anthropic/README.md)',
+    lines += ['', '## 博客索引', ''] + [f'- [{label} 博客索引](../indexes/zh/{publisher}/README.md)' for publisher,label in LABELS.items()]
+    lines += [
               '- [OpenAI 技术报告与模型卡](../indexes/zh/openai/reports.md)',
               '- [Anthropic 技术报告与模型卡](../indexes/zh/anthropic/reports.md)',
               '- [更新记录](../digests/README.md)']
@@ -375,7 +396,7 @@ def write_digest(records, digest, data):
     lines = [f"# {data['date']} 收录更新", '', '[全部更新](../../README.md)', '',
              '按公司查看本次收录，博客日期为原文发布日期。', '',
              '| 公司 | 新增收录 | 正文修订 |', '| :--- | ---: | ---: |']
-    for publisher, company in [('openai', 'OpenAI'), ('anthropic', 'Anthropic')]:
+    for publisher, company in LABELS.items():
         company_page = digest.with_name(f'{digest.stem}-{publisher}.md')
         company_lines = [f'# {company} · {data["date"]} 收录更新', '',
                          f'[本次更新]({digest.stem}.md) · [全部更新](../../README.md)', '',
@@ -431,7 +452,7 @@ def write_year_directories(records):
         label = '未标注日期' if year == 'undated' else year
         lines = [f'# {label} · 按公司浏览', '', '[返回仓库首页](../../README.md)', '',
                  '选择公司，按专题和月份查看博客。', '', '| 公司 | 已归档博客 |', '| :--- | ---: |']
-        for publisher, company in [('openai', 'OpenAI'), ('anthropic', 'Anthropic')]:
+        for publisher, company in LABELS.items():
             count = sum(r['publisher'] == publisher and year_of(r) == year for r in rows)
             if count:
                 target = f'../zh/{publisher}/by-year/{year}.md'
@@ -457,7 +478,7 @@ def write_topic_directories():
         path = ROOT / 'indexes/by-topic' / f'{name}.md'
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(f'# {label}\n\n[返回仓库首页](../../README.md)\n\n'
-                        f'[OpenAI](../zh/openai/{name}.md) · [Anthropic](../zh/anthropic/{name}.md)\n')
+                        ' · '.join(f'[{company}](../zh/{publisher}/{name}.md)' for publisher,company in LABELS.items())+'\n')
 
 
 def publish(records, source_states, events, started, mode):
@@ -566,7 +587,7 @@ def main():
             return rec.get('last_checked_at', '') < old_cutoff
         return ((rec.get('published_at') or '') >= cutoff[:10] and rec.get('last_checked_at', '')[:10] < today) or rec.get('last_checked_at', '') < old_cutoff
     queue = [r for r in records.values() if (not args.source or r['source'] in args.source) and due(r)]
-    queue.sort(key=lambda r: (r['status'] != 'pending', r.get('last_checked_at', ''), r['id']))
+    queue.sort(key=lambda r: (r['status'] == 'pending', r.get('published_at') or r.get('sitemap_lastmod') or '', r['id']), reverse=True)
     if args.limit:
         queue = queue[:args.limit]
     print(f'fetch queue: {len(queue)}', flush=True)

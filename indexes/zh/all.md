@@ -6,3 +6,7 @@
 |---|---:|
 | [OpenAI](openai/README.md) | 1,491 篇 |
 | [Anthropic](anthropic/README.md) | 1,231 篇 |
+| [Google](google/README.md) | 32 篇 |
+| [阿里 Qwen](qwen/README.md) | 8 篇 |
+| [腾讯混元](tencent/README.md) | 12 篇 |
+| [字节豆包](bytedance/README.md) | 16 篇 |

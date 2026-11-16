@@ -1,0 +1,51 @@
+{
+  "id": "996c88dfa31d64c0a9d6",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:05+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "title": "The latest AI news we announced in October 2026",
+  "published_at": "2026-11-02",
+  "feed_published_at": "2026-11-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:28+00:00",
+  "modified_at": "2026-11-02",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+  "description": "This October 2026 update covers Google’s latest AI breakthroughs, including Gemini 4 Argon, Carbon, and Genie 4. Get the details on our new releases.",
+  "author": {
+    "@type": "Person",
+    "name": "Blog Team"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-11-02",
+  "content_hash": "b3480998b0a6be0ce0d69725ec217dae456eaf99aef599c71e142e4c8cea9cd5",
+  "word_count": 1321,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+  "last_checked_at": "2026-11-16T07:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "we announced Gemini 4 Carbon, our strongest model yet for long-horizon engineering and cybersecurity defense",
+    "productivity": "study smarter with Gemini Notebook using interactive learning overviews and custom quizzes",
+    "life-sciences": "evaluated our AMIE conversational medical AI system during real-world primary care clinic visits"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:31+00:00",
+  "content_updated_at": "2026-11-16T07:13:31+00:00",
+  "path": "articles/google/2026/996c88dfa31d64c0a9d6",
+  "classification_input_hash": "2a1c054915d703730494509b4848e6cabbc0a2e2c215ed64f66f59d449d144ed"
+}

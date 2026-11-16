@@ -1,0 +1,44 @@
+{
+  "id": "bc4b4daa002645135c3a",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/elr",
+  "title": "From LR to ELR: A Better Heuristic for Pretraining Dynamics",
+  "published_at": "2026-08-06",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-08-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/elr",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-05",
+  "content_hash": "d256c2dd9a9cf3ffc6e077a8d54614372c0eac211132f8feb8451318ecde6952",
+  "word_count": 4613,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/elr",
+  "last_checked_at": "2026-11-16T07:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In this post, we focus on directly controlling the AUS during LLM training."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:39+00:00",
+  "content_updated_at": "2026-11-16T07:13:39+00:00",
+  "path": "articles/tencent/2026/bc4b4daa002645135c3a",
+  "classification_input_hash": "a5e486272fee281aa510b56623c312b3b9ba4a7cdb971768ffb584a8768933f4"
+}

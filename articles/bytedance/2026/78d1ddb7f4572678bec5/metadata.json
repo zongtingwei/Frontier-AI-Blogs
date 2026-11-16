@@ -1,0 +1,45 @@
+{
+  "id": "78d1ddb7f4572678bec5",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:25+00:00",
+  "url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/research"
+  ],
+  "title": "One-take Creation, Flexible Referencing: Introducing Seedance 2.5",
+  "last_attempt_at": "2026-11-16T07:13:39+00:00",
+  "published_at": "2026-07-31",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+  "description": "One-take Creation, Flexible Referencing: Introducing Seedance 2.5",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "37ba7e54df250b1c85dc3bc9c5c6a2afcf53e208533178828ba09d4c7c94d5ee",
+  "word_count": 2639,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5",
+  "last_checked_at": "2026-11-16T07:13:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Seedance 2.5 can generate high-quality, 30-second audio-video clips in a single pass and supports multiple rounds of extension.",
+    "productivity": "After generation, users can make targeted modifications to characters, actions, or plot elements within specific clips, all while maintaining continuity and realism before and after the edits."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:40+00:00",
+  "content_updated_at": "2026-11-16T07:13:40+00:00",
+  "path": "articles/bytedance/2026/78d1ddb7f4572678bec5",
+  "classification_input_hash": "59b43ca3f5e00ff1a22daac93ea8dc42993f7b665e04727fab32257d7c9bbcb6",
+  "feed_published_at": "2026-07-31"
+}

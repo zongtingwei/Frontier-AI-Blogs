@@ -1,0 +1,44 @@
+{
+  "id": "f066aa8a1b240b40e6bc",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:35+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture",
+  "title": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+  "published_at": "2025-12-24",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/foundation"
+  ],
+  "feed_published_at": "2025-12-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture",
+  "description": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-24",
+  "content_hash": "6a656356b00a0ad1df24712782569bcc64184ee0f12d567c4c26ddcf8ef2cd3b",
+  "word_count": 551,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-prover-1-5-advanced-mathematical-reasoning-through-a-novel-agentic-architecture",
+  "last_checked_at": "2026-11-16T07:24:45+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Through large-scale Agentic Reinforcement Learning (RL) training, its reasoning capability and efficiency have advanced significantly."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:45+00:00",
+  "content_updated_at": "2026-11-16T07:24:45+00:00",
+  "path": "articles/bytedance/2025/f066aa8a1b240b40e6bc",
+  "classification_input_hash": "a3b81ba99b882ac6c2e96836991082f078024d21de5c7f97ebdc9af8a0d1248b"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "502c395cb72e52281f58",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:05+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini",
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "title": "Transform a quick drawing into a live app with Gemini.",
+  "published_at": "2026-11-05",
+  "feed_published_at": "2026-11-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:28+00:00",
+  "modified_at": "2026-11-05",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini",
+  "description": "Turn your sketches into functional apps using Gemini. Upload your drawings to the Canvas tool to generate and refine code instantly. Try it now.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-11-05",
+  "content_hash": "139ade1618e35e9456f625cbd89ea19d4e2f274412e7db4c7e5b4ae3df35ff4b",
+  "word_count": 94,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini",
+  "last_checked_at": "2026-11-16T07:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Select the Canvas tool and ask Gemini: \"Can you code this app?\" Gemini reads your visual and writes the code."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:30+00:00",
+  "content_updated_at": "2026-11-16T07:13:30+00:00",
+  "path": "articles/google/2026/502c395cb72e52281f58",
+  "classification_input_hash": "92ff5a576867cf2e66d52709a4125a07abc2bef792a031dbc92abf0af10b55dd"
+}

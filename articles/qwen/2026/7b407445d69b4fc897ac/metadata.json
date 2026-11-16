@@ -1,0 +1,44 @@
+{
+  "id": "7b407445d69b4fc897ac",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:12+00:00",
+  "url": "https://qwen.ai/blog?id=qwen-drive-1.0",
+  "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
+  "published_at": "2026-09-03",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-09-03",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen-drive-1.0",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-03",
+  "content_hash": "a04469722953884c8a8971fcfea271fae2b25b756b3b07dfe95205bbffdfbe65",
+  "word_count": 1518,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen-drive-1.0",
+  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "A shared vision encoder and VLM process single-view and multi-view driving images, temporal image sequences, and general images."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:35+00:00",
+  "content_updated_at": "2026-11-16T07:13:35+00:00",
+  "path": "articles/qwen/2026/7b407445d69b4fc897ac",
+  "classification_input_hash": "68e05c24ca2ffb3a305f7871ab891d26d6b497778b9f5105f01cf7b1a97c429e"
+}

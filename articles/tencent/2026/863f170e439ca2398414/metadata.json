@@ -1,0 +1,44 @@
+{
+  "id": "863f170e439ca2398414",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:27+00:00",
+  "url": "https://hunyuan.tencent.com/blog/100015",
+  "title": "Stabilizing RLVR via Token-level Gradient Diagnosis and Layerwise Clipping",
+  "published_at": "2026-02-13",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-02-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:38+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/blog/100015",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-02-13",
+  "content_hash": "cbacf9f9cfcd9acebb884505d7b06d8877a8226027885dd80e532e74ebee8569",
+  "word_count": 5218,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/blog/100015",
+  "last_checked_at": "2026-11-16T07:24:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The scalability of RLVR in large language models is hindered by frequent training collapse with gradient spikes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:42+00:00",
+  "content_updated_at": "2026-11-16T07:24:42+00:00",
+  "path": "articles/tencent/2026/863f170e439ca2398414",
+  "classification_input_hash": "bee031ce7eb6d993006a68778c5cb78f9d1355b94bdfcf33c75770aee1a02241"
+}

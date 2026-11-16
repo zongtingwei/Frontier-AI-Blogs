@@ -1,0 +1,44 @@
+{
+  "id": "11ae318b71577c393946",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:35+00:00",
+  "url": "https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+  "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+  "published_at": "2026-04-09",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/audio"
+  ],
+  "feed_published_at": "2026-04-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:40+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+  "description": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-09",
+  "content_hash": "72e6d90338bfcd2caec2aa4d4b85aee8400f791e31572578ade36f97998af3c9",
+  "word_count": 1977,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/introducing-seed-full-duplex-speech-llm-attentive-listening-robust-interference-suppression-enabling-more-natural-interaction",
+  "last_checked_at": "2026-11-16T07:24:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seeduplex is built on a proprietary large language model (LLM) foundation and pioneers a real-time full-duplex voice interaction framework with speech data pre-training"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:43+00:00",
+  "content_updated_at": "2026-11-16T07:24:43+00:00",
+  "path": "articles/bytedance/2026/11ae318b71577c393946",
+  "classification_input_hash": "59aa4e599b996a09dfcc3e11b46e0b77cba50aa880a213c2709b05a882a0365e"
+}

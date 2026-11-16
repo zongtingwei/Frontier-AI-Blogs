@@ -66,5 +66,47 @@
     "last_healthy_discovered_count": 51,
     "discovery_health": "healthy",
     "last_usable_discovery_at": "2026-11-16T02:52:04+00:00"
+  },
+  "google-deepmind": {
+    "last_attempt_at": "2026-11-16T07:24:21+00:00",
+    "last_success_at": "2026-11-16T07:24:21+00:00",
+    "discovered_this_run": 16,
+    "errors": [],
+    "discovery_health": "healthy"
+  },
+  "google-gemini": {
+    "last_attempt_at": "2026-11-16T07:13:05+00:00",
+    "last_success_at": "2026-11-16T07:13:05+00:00",
+    "discovered_this_run": 17,
+    "errors": [],
+    "discovery_health": "healthy"
+  },
+  "google-workspace": {
+    "last_attempt_at": "2026-11-16T07:13:08+00:00",
+    "last_success_at": "2026-11-16T07:13:08+00:00",
+    "discovered_this_run": 25,
+    "errors": [],
+    "discovery_health": "healthy"
+  },
+  "qwen": {
+    "last_attempt_at": "2026-11-16T07:13:12+00:00",
+    "last_success_at": "2026-11-16T07:13:12+00:00",
+    "discovered_this_run": 41,
+    "errors": [],
+    "discovery_health": "healthy"
+  },
+  "hunyuan": {
+    "last_attempt_at": "2026-11-16T07:24:27+00:00",
+    "last_success_at": "2026-11-16T07:24:27+00:00",
+    "discovered_this_run": 12,
+    "errors": [],
+    "discovery_health": "healthy"
+  },
+  "bytedance-seed": {
+    "last_attempt_at": "2026-11-16T07:24:35+00:00",
+    "last_success_at": "2026-11-16T07:24:35+00:00",
+    "discovered_this_run": 38,
+    "errors": [],
+    "discovery_health": "healthy"
   }
 }

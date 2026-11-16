@@ -1,0 +1,45 @@
+{
+  "id": "f2216746044e84e66614",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:25+00:00",
+  "url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/research"
+  ],
+  "title": "From Speech to Audio Creation | Introducing the Seed Audio 1.0 Audio Creation Model",
+  "last_attempt_at": "2026-11-16T07:13:39+00:00",
+  "published_at": "2026-07-20",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+  "description": "From Speech to Audio Creation | Introducing the Seed Audio 1.0 Audio Creation Model",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "b42055f9899faf79c2dca23f6f1232174750d533cbb7d109e2e88410ab274d11",
+  "word_count": 1325,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
+  "last_checked_at": "2026-11-16T07:13:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "A language model helps structure the creative intent into scene-level controls, while a diffusion-based acoustic generator produces the final audio in a high-fidelity latent space.",
+    "productivity": "A team can start from one creative concept or character voice and extend it across markets more efficiently, without rebuilding the entire audio production pipeline for every language."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:40+00:00",
+  "content_updated_at": "2026-11-16T07:13:40+00:00",
+  "path": "articles/bytedance/2026/f2216746044e84e66614",
+  "classification_input_hash": "674815b4e41e7c013e5484a5cfe45cf2185e4f2e0dbc222dfcfb66085e1ac3a4",
+  "feed_published_at": "2026-07-20"
+}

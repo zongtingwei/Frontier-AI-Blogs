@@ -1,0 +1,81 @@
+{
+  "id": "825546b9e9e150a70467",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:21+00:00",
+  "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "published_at": "2026-09-08",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-15",
+  "canonical_url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+  "description": "Explore AlphaGenome Atlas, a catalogue predicting the molecular effects and AVI scores for 9 billion single-nucleotide variants across the human genome.",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "AlphaGenome Atlas team"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://github.com/google-deepmind/alphagenome",
+    "https://github.com/google-deepmind/alphagenome_research",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+      "label": "detailed in our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome",
+      "label": "AlphaGenome API,"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome_research",
+      "label": "GitHub"
+    },
+    {
+      "url": "https://github.com/google-deepmind/alphagenome",
+      "label": "AlphaGenome API"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/alphagenome-atlas.pdf",
+      "label": "Read our paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "2dcbb826666819e6be118781ae8608f327c2ec692d0a26aeabaecab6df017452",
+  "word_count": 1919,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+  "last_checked_at": "2026-11-16T07:24:40+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "predictions for the effects of 9 billion single-nucleotide variants — every single-letter change possible — in the human genome"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:40+00:00",
+  "content_updated_at": "2026-11-16T07:24:40+00:00",
+  "path": "articles/google/2026/825546b9e9e150a70467",
+  "classification_input_hash": "330d91db7909fd9eba95b3ce4909994b31200e140c27a2b5ea2152bd8d976cea"
+}

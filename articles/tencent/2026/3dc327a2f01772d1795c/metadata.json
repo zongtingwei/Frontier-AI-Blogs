@@ -1,0 +1,48 @@
+{
+  "id": "3dc327a2f01772d1795c",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/hy4-preview",
+  "title": "Introducing Hy4 preview",
+  "published_at": "2026-08-28",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-08-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:35+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hy4-preview",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/3d_blaschke_lebesgue/3d_Blaschke_Lebesgue.pdf"
+  ],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-08-27",
+  "content_hash": "e3553756a34c60716660473afd297ea6cd04b63764f8e0cc1c04ad00c769b259",
+  "word_count": 1336,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hy4-preview",
+  "last_checked_at": "2026-11-16T07:13:42+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It's a 770B-parameter model with 49B active parameters and a 1M-token context window",
+    "productivity": "Takes messy context spread across many files and converts it into shareable artifacts — documents, spreadsheets, and presentations — handling data analysis, equations, and financial models with greater precision."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:42+00:00",
+  "content_updated_at": "2026-11-16T07:13:42+00:00",
+  "path": "articles/tencent/2026/3dc327a2f01772d1795c",
+  "classification_input_hash": "1ac1059de36bf9f7c6df650c9147656793f512d794ebbae34abbc7476b3344a3"
+}

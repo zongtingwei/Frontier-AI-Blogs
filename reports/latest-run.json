@@ -1,12 +1,12 @@
 {
-  "started_at": "2026-11-16T06:28:47+00:00",
-  "finished_at": "2026-11-16T06:46:50+00:00",
-  "mode": "recovery",
+  "started_at": "2026-11-16T07:24:19+00:00",
+  "finished_at": "2026-11-16T07:24:47+00:00",
+  "mode": "frontier-bootstrap",
   "status": "partial",
-  "discovered": 3073,
-  "archived": 3071,
+  "discovered": 3141,
+  "archived": 3139,
   "pending": 328,
-  "new": 4,
+  "new": 23,
   "updated": 0,
-  "failures": 2
+  "failures": 0
 }

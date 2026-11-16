@@ -1,0 +1,45 @@
+{
+  "id": "db0753ae6e65ed2c64ef",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:08+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Schedule meetings in a single click from conversations in Google Chat",
+  "published_at": "2026-11-10",
+  "feed_updated_at": "2026-11-10T08:32:49.471-08:00",
+  "feed_published_at": "2026-11-10",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "c64b0a6455f245ec5b85df2ca5bfe51bd57cbb3d3f51d498799b97db553e19dc",
+  "word_count": 520,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html",
+  "last_checked_at": "2026-11-16T07:13:32+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Simply select a time and and click **Schedule** to create the meeting in a single click."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:32+00:00",
+  "content_updated_at": "2026-11-16T07:13:32+00:00",
+  "path": "articles/google/2026/db0753ae6e65ed2c64ef",
+  "classification_input_hash": "d3eb18112b52657c36d56558913b518c47bc20b2538dd04f8313346e31eca03a"
+}

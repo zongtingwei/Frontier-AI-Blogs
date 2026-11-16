@@ -1,0 +1,67 @@
+{
+  "id": "0e9fb0eb84f13acffdc5",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:03+00:00",
+  "url": "https://deepmind.google/blog/introducing-alphaproof-code",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+  "last_attempt_at": "2026-11-16T07:13:25+00:00",
+  "published_at": "2026-11-10",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-12",
+  "canonical_url": "https://deepmind.google/blog/introducing-alphaproof-code",
+  "description": "AlphaProof Code agents wrote over three million lines of machine-checked proof in Lean to verify the core cryptographic protections in Signal down to machine instructions.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "Swarat Chaudhuri"
+    }
+  ],
+  "resources": [
+    "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "label": "Read the technical paper"
+    },
+    {
+      "url": "https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf",
+      "label": "Read the technical paper"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "96989ed54113c27953edaea9d694c4562dea43493f581ac14dc7abfdac43393c",
+  "word_count": 864,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/introducing-alphaproof-code",
+  "last_checked_at": "2026-11-16T07:13:30+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "AlphaProof Code is a multi-LLM agentic framework that splits the work of formal verification the way a research team would: human experts work with AI to decide *what* to prove, and a group of AI agents does it."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:30+00:00",
+  "content_updated_at": "2026-11-16T07:13:30+00:00",
+  "path": "articles/google/2026/0e9fb0eb84f13acffdc5",
+  "classification_input_hash": "9cbdcaf6106ab23e31babedd865d326dd982c853b0dae668b82db876eb6d629c"
+}

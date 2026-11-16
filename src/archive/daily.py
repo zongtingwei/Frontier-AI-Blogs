@@ -188,17 +188,27 @@ def execute(args):
             write_json(state_path, dict(status='running', worktree=str(work), started_at=now()))
             try:
                 if args.command == 'sync':
-                    if stale_archive(work):
-                        run_module(work, 'pipeline', '--mode', 'daily', '--limit', '600', '--workers', '6')
                     options = ['--workers', str(args.workers)]
                     if args.credentials_docx:
                         options += ['--credentials-docx', str(args.credentials_docx)]
-                    # Keep the latest verified blogs moving even if PDF discovery
-                    # is slow or a report cannot yet be extracted.
-                    run_module(work, 'enrich', *options, '--allow-pending-reports')
-                    if not publish(work, 'archive: refresh bilingual blog reading'):
-                        previous = work
-                        continue
+                    if not getattr(args, 'reports_only', False):
+                        if stale_archive(work):
+                            run_module(work, 'pipeline', '--mode', 'daily', '--limit', '600', '--workers', '6')
+                        run_module(work, 'enrich', *options, '--allow-pending-reports')
+                        if not publish(work, 'archive: refresh bilingual blog reading'):
+                            previous = work
+                            continue
+                        # Export after the verified blog commit, before potentially slow PDFs.
+                        run_module(work, 'site_export', '--output', str(runtime / 'site-catalog.json'))
+                        if getattr(args, 'blogs_only', False):
+                            missing = recent_blog_gaps(work)
+                            if missing:
+                                raise RuntimeError(f'{len(missing)} recent blogs still need archival or review')
+                            result = read_json(work / 'reports/bilingual-sync.json', {})
+                            result.update(status='success', phase='blogs', worktree=str(work), commit=git(work,'rev-parse','HEAD').stdout.strip(),site_catalog=str(runtime / 'site-catalog.json'))
+                            write_json(state_path, result)
+                            print(json.dumps(result, ensure_ascii=False), flush=True)
+                            return result
                     write_json(state_path, dict(status='running', phase='reports', worktree=str(work),
                         blog_commit=git(work, 'rev-parse', 'HEAD').stdout.strip(), updated_at=now()))
                     run_module(work, 'model_reports', *options)
@@ -233,6 +243,9 @@ def main():
     parser.add_argument('command', choices=['sync', 'record'])
     parser.add_argument('--credentials-docx', type=Path)
     parser.add_argument('--workers', type=int, default=6)
+    phases = parser.add_mutually_exclusive_group()
+    phases.add_argument('--blogs-only', action='store_true')
+    phases.add_argument('--reports-only', action='store_true')
     parser.add_argument('--remote', default=REMOTE)
     parser.add_argument('--input', type=Path)
     args = parser.parse_args()

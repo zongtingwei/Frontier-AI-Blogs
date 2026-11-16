@@ -1,0 +1,43 @@
+{
+  "id": "224e4317fdc621e9f6a5",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:25+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/research"
+  ],
+  "title": "SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction",
+  "last_attempt_at": "2026-11-16T07:13:38+00:00",
+  "published_at": "2026-08-05",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+  "description": "SeedRealtime Audio-Visual Full-Duplex LLM Released: Toward Omni-Modal Natural Interaction",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "243d35372e679dc14eda67a11d1af780bd87a53985dc957d78bc55527341f5df",
+  "word_count": 1807,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+  "last_checked_at": "2026-11-16T07:13:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "SeedRealtime's core breakthrough is unifying sound, vision, timing, and expression within a single end-to-end model."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:39+00:00",
+  "content_updated_at": "2026-11-16T07:13:39+00:00",
+  "path": "articles/bytedance/2026/224e4317fdc621e9f6a5",
+  "classification_input_hash": "ab487e1c9eff2e489fdee6b9680b316ea98b2e2c8450036a2d9dd4db802b17f8",
+  "feed_published_at": "2026-08-05"
+}

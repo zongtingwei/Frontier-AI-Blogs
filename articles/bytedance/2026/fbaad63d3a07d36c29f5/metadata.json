@@ -1,0 +1,46 @@
+{
+  "id": "fbaad63d3a07d36c29f5",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:35+00:00",
+  "url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
+  "title": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
+  "published_at": "2026-07-08",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2026-07-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
+  "description": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-08",
+  "content_hash": "71a8498778583b7dfb20be8e5343e34024e401f2f4ab2dbf8f24c0f933f81a4c",
+  "word_count": 2315,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
+  "last_checked_at": "2026-11-16T07:24:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today, we are officially launching our multimodal image creation model, Seedream 5.0 Pro.",
+    "productivity": "These advances not only enable precise generation of complex infographics, but also bring flexible localized editing and controllable editing capabilities, effectively boosting professional productivity."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:41+00:00",
+  "content_updated_at": "2026-11-16T07:24:41+00:00",
+  "path": "articles/bytedance/2026/fbaad63d3a07d36c29f5",
+  "classification_input_hash": "ff1e4417e40a32fdbe39100690a205608c6655352c23ec3bb20f6e159c90d598"
+}

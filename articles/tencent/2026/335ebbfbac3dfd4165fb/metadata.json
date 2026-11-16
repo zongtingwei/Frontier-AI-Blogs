@@ -1,0 +1,46 @@
+{
+  "id": "335ebbfbac3dfd4165fb",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:27+00:00",
+  "url": "https://hunyuan.tencent.com/hy3-preview",
+  "title": "Hy3 preview: The First Step in Rebuilding the Hy model",
+  "published_at": "2026-04-23",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-04-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hy3-preview",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-23",
+  "content_hash": "f09e3a40d76ef6d18a320fa996030111acb6ee9a2c679b91fe49b30a1f61e11b",
+  "word_count": 3708,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hy3-preview",
+  "last_checked_at": "2026-11-16T07:24:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "It is a 295B-parameter Mixture-of-Experts (MoE) model, with 21B active parameters, supporting three reasoning modes for latency/depth tradeoffs",
+    "productivity": "reads meeting notes to find implied start dates, workday rules, PTO, and overtime requirements, then pulls these scattered details into a correct schedule"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:40+00:00",
+  "content_updated_at": "2026-11-16T07:24:40+00:00",
+  "path": "articles/tencent/2026/335ebbfbac3dfd4165fb",
+  "classification_input_hash": "6881c5d37be50984ec4f1ffe040448a9f3229c66505c751a0767ab1a3d6217e7"
+}

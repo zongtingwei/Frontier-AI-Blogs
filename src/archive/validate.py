@@ -1,6 +1,7 @@
 """Validate persisted archive before publishing; failures may not erase good content."""
 import hashlib
 from archive.pipeline import ROOT, read_json
+from archive.publishers import PUBLISHERS
 
 
 def main():
@@ -10,7 +11,7 @@ def main():
     seen = set()
     for rid, rec in records.items():
         assert rid == rec['id']
-        assert rec['publisher'] in ('openai', 'anthropic')
+        assert rec['publisher'] in PUBLISHERS
         if rec['status'] != 'archived':
             continue
         target = rec['canonical_url']

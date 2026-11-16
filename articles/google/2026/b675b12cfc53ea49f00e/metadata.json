@@ -1,0 +1,47 @@
+{
+  "id": "b675b12cfc53ea49f00e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:05+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay",
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "title": "Talk it through with Gemini, now on Apple CarPlay",
+  "published_at": "2026-11-11",
+  "feed_published_at": "2026-11-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:28+00:00",
+  "modified_at": "2026-11-11",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay",
+  "description": "Gemini is now available on Apple CarPlay. Use Gemini Live for hands-free brainstorming, inbox catch-ups, and daily briefings. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Karan Daryanani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-11-11",
+  "content_hash": "323b97b078df5170672643f08f9898adf5d0cb7970823bcf5dbb84fba09f2bae",
+  "word_count": 637,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay",
+  "last_checked_at": "2026-11-16T07:13:30+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "catch up on unread emails, get quick summaries of long email threads, and talk through a quick reply using just your voice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:30+00:00",
+  "content_updated_at": "2026-11-16T07:13:30+00:00",
+  "path": "articles/google/2026/b675b12cfc53ea49f00e",
+  "classification_input_hash": "bb2f407692a772d5e870b8bfa6f966cf5155332ca9113699b546786cf6292192"
+}

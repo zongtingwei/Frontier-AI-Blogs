@@ -1,0 +1,54 @@
+{
+  "id": "8633c1064be4e4bf4d2a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:08+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Scale customized AI across your team with skills in Google Workspace and Workspace Studio",
+  "published_at": "2026-11-09",
+  "feed_updated_at": "2026-11-09T16:03:58.642-08:00",
+  "feed_published_at": "2026-11-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:31+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/gemini_gems_skills_transition_guide.pdf",
+      "label": "Gemini Gems and Skills Transition"
+    }
+  ],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "9ce9d03ba24f94f0538f3b8527aabf2d38159e51aa79597eee14b21687d8c6f4",
+  "word_count": 1121,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html",
+  "last_checked_at": "2026-11-16T07:13:33+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "reusable, custom instructions that guide Gemini to apply your team’s rules, templates, and reference files",
+    "productivity": "A finance or legal specialist can standardize recurring contract, proposal, or invoice reviews against reference guidelines stored in Google Drive."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:33+00:00",
+  "content_updated_at": "2026-11-16T07:13:33+00:00",
+  "path": "articles/google/2026/8633c1064be4e4bf4d2a",
+  "classification_input_hash": "137640eb1e2f02aeba57b6bc81c2bb20122c6a580c47f00002f23568766f64b3"
+}

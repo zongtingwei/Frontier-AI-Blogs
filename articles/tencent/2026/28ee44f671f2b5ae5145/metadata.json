@@ -1,0 +1,48 @@
+{
+  "id": "28ee44f671f2b5ae5145",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/hy4",
+  "title": "Introducing Hy4",
+  "published_at": "2026-11-04",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-11-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:34+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hy4",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/frenzymath/SimisMonomial',url:'https://github.com/frenzymath/SimisMonomial'}]"
+  ],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-03",
+  "content_hash": "dc3660b3ee21c757764dccb3a69a06d4ffc8f5aba2b83cbe1d5df4b7a4d9528c",
+  "word_count": 7918,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hy4",
+  "last_checked_at": "2026-11-16T07:13:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Compared with Hy4 preview, Hy4 substantially scales up both pre-training and post-training.",
+    "productivity": "We also improved Hy4’s ability to co-edit Word, Excel, and PowerPoint files with people in real time."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:40+00:00",
+  "content_updated_at": "2026-11-16T07:13:40+00:00",
+  "path": "articles/tencent/2026/28ee44f671f2b5ae5145",
+  "classification_input_hash": "b1fc75c633b01c2c225b85f214e3d377c0b44a02a2ca64c0ce448b1289c8b847"
+}

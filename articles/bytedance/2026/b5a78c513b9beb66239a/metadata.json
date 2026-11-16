@@ -1,0 +1,60 @@
+{
+  "id": "b5a78c513b9beb66239a",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:25+00:00",
+  "url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/research"
+  ],
+  "title": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
+  "last_attempt_at": "2026-11-16T07:13:39+00:00",
+  "published_at": "2026-07-07",
+  "date_source": "official_feed",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+  "description": "EdgeBench: Measuring Real-World Environment Learning and Discovering a New Scaling Law",
+  "author": null,
+  "resources": [
+    "https://edge-bench.org/paper.pdf",
+    "https://github.com/ByteDance-Seed/EdgeBench",
+    "https://huggingface.co/datasets/ByteDance-Seed/EdgeBench"
+  ],
+  "resource_links": [
+    {
+      "url": "https://edge-bench.org/paper.pdf",
+      "label": "https://edge-bench.org/paper.pdf"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/EdgeBench",
+      "label": "https://github.com/ByteDance-Seed/EdgeBench"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ByteDance-Seed/EdgeBench",
+      "label": "https://huggingface.co/datasets/ByteDance-Seed/EdgeBench"
+    }
+  ],
+  "language": "en",
+  "content_hash": "6ca04256a29affe9231eef68bf47370d6d0b00e6b0c723db340b93948b6c1751",
+  "word_count": 1242,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law",
+  "last_checked_at": "2026-11-16T07:13:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Take a 12-hour run on the gravitational-wave task as an example: GPT-5.5 improved its score from 42.8 to 67.0 over 247 scored attempts."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:41+00:00",
+  "content_updated_at": "2026-11-16T07:13:41+00:00",
+  "path": "articles/bytedance/2026/b5a78c513b9beb66239a",
+  "classification_input_hash": "1e77eff3634c4ed32637b63418a10cda6601f6090693b526e0aa769482191887",
+  "feed_published_at": "2026-07-07"
+}

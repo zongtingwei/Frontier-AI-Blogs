@@ -5,7 +5,7 @@ from pathlib import Path
 
 from archive.reader import table, folded_months
 
-COMPANIES = {'openai': 'OpenAI', 'anthropic': 'Anthropic'}
+from archive.publishers import EN_LABELS as COMPANIES
 TOPICS = {'llm': '🧠 LLM research & capabilities', 'productivity': '💼 Work & productivity',
           'life-sciences': '🧬 Biomedicine & life sciences'}
 
@@ -94,6 +94,9 @@ def write_english_pages(records, root):
                 lines += folded_months(group, page, root, language='en')
                 lines += ['</details>', '']
             save(page, lines)
+        for old in (folder / 'by-year').glob('*.md'):
+            if old.stem != 'README' and old.stem not in years:
+                save(old, [f'# {company} · Browse by year', '', '[View the year index](README.md)'])
         for year, items in years.items():
             page = folder / f'by-year/{year}.md'
             chinese = f'indexes/zh/{publisher}/by-year/{year}.md'
@@ -126,13 +129,13 @@ def write_english_pages(records, root):
                  f'[Home](../../../README.en.md) · [Chinese index](../../zh/{publisher}/README.md)', '',
                  f'**{len(selected):,} blog posts** · **{sum(bool(r["english_summary"]) for r in selected):,} English summaries**', '',
                  '**[All blog posts](all.md)** · [Browse by year](by-year/README.md)', '',
-                 '**[Technical reports & System/Model Cards](reports.md)**', '',
+                 '**[Technical reports & System/Model Cards](reports.md)**' if publisher in ('openai','anthropic') else '', '',
                  '## Browse by topic', '', '| Topic | Blog posts |', '| :--- | ---: |']
         lines += [f'| [{label}]({t}.md) | {sum(t in r["tags"] for r in selected):,} |' for t, label in TOPICS.items()]
         lines += ['', '## Browse by year', '', ' · '.join(
             f'[{year_label(y)} ({len(items)})](by-year/{y}.md)' for y, items in years.items()), '', '## Latest blog posts', '']
         lines += table([r for r in selected if r.get('published_at')][:12], page, root, language='en')
-        lines += ['', '[Download data](../../data.en.md)', '']
+        lines += ['']
         save(page, lines)
     save(index_root / 'all.md', ['# Browse by company', '', '[Home](../../README.en.md)', '',
          '| Company | Blog posts |', '| :--- | ---: |'] +
@@ -192,7 +195,7 @@ def write_download_page(rows, root):
     lines += ['', '<a id="reports"></a>', '', '## Technical reports & model cards', '',
               'Fields: company, report type, title, date, topics, PDF path, and file checksum.', '',
               '[Download report index](public/model-reports.jsonl?raw=1) · [OpenAI reports](en/openai/reports.md) · [Anthropic reports](en/anthropic/reports.md)']
-    save(root / 'indexes/data.en.md', lines)
+    save(root / 'indexes/data.en.md', ['# Browse blogs', '', '[Browse by company](en/all.md) · [中文](zh/all.md)'])
 
 
 def write_updates(rows, root):
@@ -228,7 +231,7 @@ def write_updates(rows, root):
         save(page, daily)
     lines += ['', '## Daily briefs (Chinese)', '',
               'Daily briefs are currently written in Chinese.', '', '| OpenAI | Anthropic |', '| :--- | :--- |']
-    groups = [sorted((root / 'digests/curated' / p).glob('*.md'), reverse=True) for p in COMPANIES]
+    groups = [sorted((root / 'digests/curated' / p).glob('*.md'), reverse=True) for p in ('openai', 'anthropic')]
     for i in range(max(map(len, groups), default=0)):
         cells = [f'[{group[i].stem.replace("-imported", "")} (Chinese)]({relative(group[i].relative_to(root).as_posix(), folder / "README.md", root)})'
                  if i < len(group) else '—' for group in groups]

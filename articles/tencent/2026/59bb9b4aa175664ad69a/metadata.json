@@ -1,0 +1,46 @@
+{
+  "id": "59bb9b4aa175664ad69a",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:27+00:00",
+  "url": "https://hunyuan.tencent.com/blog/100039",
+  "title": "Real life is where context gets hard",
+  "published_at": "2026-04-30",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-04-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/blog/100039",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/Tencent-Hunyuan/CL-bench/blob/main/clbench-life-paper.pdf"
+  ],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-30",
+  "content_hash": "a0d849e3494099d9dd16a2bf2ad5a4b85e958a1e1259459da2a143b1d6ff0479",
+  "word_count": 1909,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/blog/100039",
+  "last_checked_at": "2026-11-16T07:24:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Solving these tasks requires models to reason over messy and fragmented real-life context, rather than relying only on pre-trained world knowledge."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:41+00:00",
+  "content_updated_at": "2026-11-16T07:24:41+00:00",
+  "path": "articles/tencent/2026/59bb9b4aa175664ad69a",
+  "classification_input_hash": "589821cdb3cc8bc668775fcc8b03cb5bd027b771578725d98bbdf24823b17ef0"
+}

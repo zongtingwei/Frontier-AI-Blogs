@@ -1,0 +1,44 @@
+{
+  "id": "7a407cfc116fabba7dbc",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:35+00:00",
+  "url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+  "title": "Official Release of Seed1.8: A Generalized Agentic Model",
+  "published_at": "2025-12-18",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/foundation"
+  ],
+  "feed_published_at": "2025-12-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:24:42+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+  "description": "Official Release of Seed1.8: A Generalized Agentic Model",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-18",
+  "content_hash": "e57935a369d06b11a45e8f549eec6b34f57688a627e955708f64c6549823c2f8",
+  "word_count": 599,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/official-release-of-seed1-8-a-generalized-agentic-model",
+  "last_checked_at": "2026-11-16T07:24:46+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed1.8 integrates search, code, and GUI Agent capabilities, and its native foundational vision capabilities enable it to \"see\" and directly interact with interfaces."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:46+00:00",
+  "content_updated_at": "2026-11-16T07:24:46+00:00",
+  "path": "articles/bytedance/2025/7a407cfc116fabba7dbc",
+  "classification_input_hash": "c6dfc8f580c2584848eab6625a8278fb7f943c0926094e028ffaf9264c07441d"
+}

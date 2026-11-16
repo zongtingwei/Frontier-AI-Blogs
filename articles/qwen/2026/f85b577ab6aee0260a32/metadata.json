@@ -1,0 +1,46 @@
+{
+  "id": "f85b577ab6aee0260a32",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:12+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
+  "title": "Qwen3.8-LiveTranslate: Names the speaker. Carries the meaning.",
+  "published_at": "2026-09-18",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-09-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:32+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-09-18",
+  "content_hash": "94bd34fccdbc99d2b870746f9a73de46468a52a7f43e170372850fa3c92874bd",
+  "word_count": 2197,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3.8-livetranslate",
+  "last_checked_at": "2026-11-16T07:13:35+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen3.8-LiveTranslate adopts a Hybrid-MoE-based Thinker–Talker two-module design, connecting streaming understanding, text output, and speech generation through interleaving.",
+    "productivity": "Below is a complete real-time interpretation client example: it captures microphone audio, streams it to the server, and receives and plays back the translation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:35+00:00",
+  "content_updated_at": "2026-11-16T07:13:35+00:00",
+  "path": "articles/qwen/2026/f85b577ab6aee0260a32",
+  "classification_input_hash": "62be2ff140abdca3c1b92bf3b1592ad3ee275ee6ae2237f8026cd1bc54dfe6f9"
+}

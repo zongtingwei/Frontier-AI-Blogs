@@ -1,0 +1,65 @@
+{
+  "id": "3058cf74e84fa35cb523",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:03+00:00",
+  "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "SIMA 2: An Agent that Plays, Reasons, and Learns With You in Virtual 3D Worlds",
+  "last_attempt_at": "2026-11-16T07:13:25+00:00",
+  "published_at": "2025-11-13",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-07-06",
+  "canonical_url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
+  "description": "Introducing SIMA 2, the next milestone in our research creating general and helpful AI agents. By integrating the advanced capabilities of our Gemini models, SIMA is evolving from an instruction-foll…",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "SIMA team",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/about",
+        "@id": "https://deepmind.google/about/"
+      }
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind",
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/SIMA_Tech_Report_2025.pdf",
+      "label": "SIMA Technical Report"
+    },
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "313933c86400cf449f99796af1751afd918889e31eabe08364931a941782f4c7",
+  "word_count": 1788,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds",
+  "last_checked_at": "2026-11-16T07:13:27+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "By embedding a Gemini model as the agent's core, SIMA 2 can do more than just respond to instructions, it can think and reason about them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:27+00:00",
+  "content_updated_at": "2026-11-16T07:13:27+00:00",
+  "path": "articles/google/2025/3058cf74e84fa35cb523",
+  "classification_input_hash": "fdd3bdcdc68262eb195da779d74478d181e2b2ef2096160381ec7f8207f232d9"
+}

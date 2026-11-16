@@ -36,5 +36,3 @@
 | 2026&#8209;11&#8209;10 | [Diluting poisoned fine-tuning data can strengthen its effect](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.en.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) | [Chinese](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) |
 | 2026&#8209;11&#8209;10 | [Anthropic launches roadshow for proposed initial public offering](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md) | [↗](https://www.anthropic.com/news/roadshow-launch) | [Chinese](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) |
 | 2026&#8209;11&#8209;10 | [How Curative is building a national provider network with agents on Claude](../../../articles/anthropic/2026/6f42239c080ae4968575/README.en.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) | [Chinese](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) |
-
-[Download data](../../data.en.md)

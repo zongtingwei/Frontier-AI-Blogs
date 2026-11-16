@@ -1,0 +1,66 @@
+{
+  "id": "08aa8115cb5d9c892099",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:21+00:00",
+  "url": "https://deepmind.google/blog/introducing-synthid-bio",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "Introducing SynthID Bio",
+  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "published_at": "2026-09-30",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-09-30",
+  "canonical_url": "https://deepmind.google/blog/introducing-synthid-bio",
+  "description": "SynthID Bio is a family of watermarking methods developed specifically for synthetic biology to strengthen biosecurity and scientific integrity.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Pushmeet Kohli"
+    },
+    {
+      "@type": "Person",
+      "name": "David Stutz"
+    },
+    {
+      "@type": "Person",
+      "name": "Ali Cowen-Rivers"
+    },
+    {
+      "@type": "Person",
+      "name": "Jeremy Ratcliff"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "ec729ca402c8ce7c9bb09f3f7c424cc1e411ae716154d7f8e4cbe05f64c30675",
+  "word_count": 1343,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/introducing-synthid-bio",
+  "last_checked_at": "2026-11-16T07:24:39+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "In wet-lab testing across three target proteins (VEGF-A, the SARS-CoV-2 spike protein RBD, and PD-L1), our watermarked designs matched the hit rate, binding affinity, and natural sequence diversity"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:39+00:00",
+  "content_updated_at": "2026-11-16T07:24:39+00:00",
+  "path": "articles/google/2026/08aa8115cb5d9c892099",
+  "classification_input_hash": "9daaa375e4d1b7c62960850545433bf1aae0006d842bd8f5349ab8f1cb248b3d"
+}

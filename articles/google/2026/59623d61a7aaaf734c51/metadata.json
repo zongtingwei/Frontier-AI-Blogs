@@ -1,0 +1,59 @@
+{
+  "id": "59623d61a7aaaf734c51",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:21+00:00",
+  "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "Speeding up planning decisions with AI",
+  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "published_at": "2026-10-31",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-02",
+  "canonical_url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
+  "description": "PlanAssist, developed with the UK government, handles routine planning checks to reduce householder assessment times by up to 58% across local authorities.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Owen Larter"
+    },
+    {
+      "@type": "Person",
+      "name": "David Thacker",
+      "jobTitle": "VP Product"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "a39abcb84d984a2da03b84af0fa7670a3edbdbf2e3586fb66c81ea9331498758",
+  "word_count": 585,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
+  "last_checked_at": "2026-11-16T07:24:37+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "PlanAssist streamlines this work, giving planning officers automated support with processing applications and drafting assessment recommendations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:37+00:00",
+  "content_updated_at": "2026-11-16T07:24:37+00:00",
+  "path": "articles/google/2026/59623d61a7aaaf734c51",
+  "classification_input_hash": "7295a9c6b8b5a9bfd967b037d3579bdb835f0d7cfb2b82e182a2cd6a46af18e3"
+}

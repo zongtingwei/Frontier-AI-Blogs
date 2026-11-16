@@ -1,0 +1,44 @@
+{
+  "id": "7ff097b88dbb7fb2e75d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:05+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly",
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "title": "You can now generate, preview, and edit documents, PDFs, presentations, spreadsheets, and more directly in Gemini.",
+  "published_at": "2026-10-29",
+  "feed_published_at": "2026-10-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:29+00:00",
+  "modified_at": "2026-10-29",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly",
+  "description": "Generate, edit, and preview PDFs or Docs directly in Gemini. Use the new full-screen editor to refine your files today. See what's new in Gemini.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-10-29",
+  "content_hash": "dc71a1617af09b1477c365541d05f5414ad95ddcf5983796b1542a6a73d2b1b6",
+  "word_count": 165,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly",
+  "last_checked_at": "2026-11-16T07:13:31+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "ask Gemini to create a PDF study guide from your uploaded handwritten lecture notes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:31+00:00",
+  "content_updated_at": "2026-11-16T07:13:31+00:00",
+  "path": "articles/google/2026/7ff097b88dbb7fb2e75d",
+  "classification_input_hash": "8e29b5bf5a208fd890f51802499c4f6dd608a2378a8bd6b1f2aed4a2f9fcdc45"
+}

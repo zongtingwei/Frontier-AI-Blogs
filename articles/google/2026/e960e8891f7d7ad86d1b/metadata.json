@@ -1,0 +1,62 @@
+{
+  "id": "e960e8891f7d7ad86d1b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:21+00:00",
+  "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "Genie 4: A new generation of world simulation",
+  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "published_at": "2026-10-27",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-05",
+  "canonical_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
+  "description": "Genie 4 introduces real-time interactive world simulation with native audio, advanced physics, natural human motion, and steering powered by Gemini models.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Raia Hadsell"
+    },
+    {
+      "@type": "Person",
+      "name": "Diego Rivas"
+    },
+    {
+      "@type": "Person",
+      "name": "Hang Qi"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "3c8b073deffc38005cb95875d94cd51f460b36419b31b5a8fc131fa9c2669afc",
+  "word_count": 1843,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
+  "last_checked_at": "2026-11-16T07:24:37+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Genie 4 is natively multimodal, enabling audio-like music, ambient noises, and interactive dialogue to be simultaneously generated with the world."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:37+00:00",
+  "content_updated_at": "2026-11-16T07:24:37+00:00",
+  "path": "articles/google/2026/e960e8891f7d7ad86d1b",
+  "classification_input_hash": "bb38a9cdb6b95ae899c2a66511f4cab72d9e8a4430ec2cf898960f71d49f21db"
+}

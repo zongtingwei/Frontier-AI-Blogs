@@ -1,0 +1,46 @@
+{
+  "id": "e4d523b48fb0769f3912",
+  "source": "hunyuan",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:13:17+00:00",
+  "url": "https://hunyuan.tencent.com/hyra",
+  "title": "Hyra: A simple yet effective scaffold for general discovery",
+  "published_at": "2026-07-21",
+  "discovered_via": [
+    "https://api.hunyuan.tencent.com/api/blog/publicList"
+  ],
+  "feed_published_at": "2026-07-21",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T07:13:36+00:00",
+  "modified_at": null,
+  "canonical_url": "https://hunyuan.tencent.com/hyra",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-07-21",
+  "content_hash": "c3b552fb04c5ff3745ea89a1b3472af733934e67510488f23d1b9b5829d21d08",
+  "word_count": 2694,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://hunyuan.tencent.com/hyra",
+  "last_checked_at": "2026-11-16T07:13:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The Context Agent continuously prepares inspiration contexts and fills the task queue. Proposal Agents drain the queue, submit completed solutions for sandboxed execution and evaluation, and return the results to the EB.",
+    "productivity": "Hyra jointly optimized 235 kernels for real workloads and currently achieves a Mean SOL of **0.771**."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:13:41+00:00",
+  "content_updated_at": "2026-11-16T07:13:41+00:00",
+  "path": "articles/tencent/2026/e4d523b48fb0769f3912",
+  "classification_input_hash": "f5d17a9f787e6ce9f32b6472fd3d2890e8bd60c0a5df67c10c0d47a287fa7f00"
+}

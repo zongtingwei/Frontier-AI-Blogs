@@ -1,0 +1,56 @@
+{
+  "id": "8f93170faf71fda6558b",
+  "source": "google-deepmind",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T07:24:21+00:00",
+  "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+  "discovered_via": [
+    "https://deepmind.google/blog/"
+  ],
+  "title": "Beyond tree cover: mapping the world’s forest types",
+  "last_attempt_at": "2026-11-16T07:24:35+00:00",
+  "published_at": "2026-10-22",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-22",
+  "canonical_url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+  "description": "Explore Forest Typology (ForTy) 2020: a global 10-meter map categorizing Earth's land into six distinct forest and land-use types, plus an annual time series.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Maxim Neumann",
+      "jobTitle": "Research Engineer, Google DeepMind"
+    },
+    {
+      "@type": "Person",
+      "name": "Charlotte Stanton",
+      "jobTitle": "Senior Program Manager, Google Research"
+    }
+  ],
+  "resources": [
+    "https://github.com/google-deepmind"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/google-deepmind",
+      "label": ""
+    }
+  ],
+  "language": "en",
+  "content_hash": "316eb8a46439625194aafb6604200ead89cafae1a7f3f606d8c5d824838314e0",
+  "word_count": 1351,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+  "last_checked_at": "2026-11-16T07:24:38+00:00",
+  "last_error": null,
+  "etag": "\"0ol1RA\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T07:24:38+00:00",
+  "content_updated_at": "2026-11-16T07:24:38+00:00",
+  "path": "articles/google/2026/8f93170faf71fda6558b",
+  "classification_input_hash": "d9a7291da216867d75309a92a573f312e0441376b78461d4a98e64d0912ff79d"
+}
