@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:26.938Z",
+  "sitemap_lastmod": "2026-11-15T10:05:45.970Z",
   "title": "Preparing our next security sprint to harden OpenAI",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-11-15T02:49:33+00:00",
+  "last_attempt_at": "2026-11-16T00:06:17+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",

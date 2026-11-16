@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:57.596Z",
+  "sitemap_lastmod": "2026-11-15T10:06:02.426Z",
   "title": "Introducing the OpenAI Safety Bug Bounty program",
   "published_at": "2026-03-25",
-  "last_attempt_at": "2026-11-15T02:51:26+00:00",
+  "last_attempt_at": "2026-11-16T00:08:19+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/safety-bug-bounty",

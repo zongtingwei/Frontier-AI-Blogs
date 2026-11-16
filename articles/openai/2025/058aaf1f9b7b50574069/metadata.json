@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:39:03.894Z",
+  "sitemap_lastmod": "2026-11-15T10:06:05.135Z",
   "title": "Fighting the New York Times’ invasion of user privacy",
   "published_at": "2025-11-12",
-  "last_attempt_at": "2026-11-13T05:03:50+00:00",
+  "last_attempt_at": "2026-11-16T00:06:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/fighting-nyt-user-privacy-invasion",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/fighting-nyt-user-privacy-invasion",
   "last_checked_at": "2026-11-13T05:03:54+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/fighting-nyt-user-privacy-invasion",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:54+00:00",
   "content_updated_at": "2026-11-13T05:03:54+00:00",
   "path": "articles/openai/2025/058aaf1f9b7b50574069",
   "feed_published_at": "2025-11-12",
-  "classification_input_hash": "2bf3935ce5b118f0c9582814f98e5a09d49b7e1ba214553856515f30675fcb31"
+  "classification_input_hash": "2bf3935ce5b118f0c9582814f98e5a09d49b7e1ba214553856515f30675fcb31",
+  "needs_recheck": true
 }

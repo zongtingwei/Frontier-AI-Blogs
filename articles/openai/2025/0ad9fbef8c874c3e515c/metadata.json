@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-05T12:06:34.261Z",
+  "sitemap_lastmod": "2026-11-15T10:06:02.016Z",
   "title": "Continuously hardening ChatGPT Atlas against prompt injection attacks",
   "published_at": "2025-12-22",
-  "last_attempt_at": "2026-11-13T05:04:06+00:00",
+  "last_attempt_at": "2026-11-16T00:06:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
@@ -33,12 +33,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
   "last_checked_at": "2026-11-13T05:04:08+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/hardening-atlas-against-prompt-injection",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:08+00:00",
   "content_updated_at": "2026-11-13T05:04:08+00:00",
   "path": "articles/openai/2025/0ad9fbef8c874c3e515c",
   "feed_published_at": "2025-12-22",
-  "classification_input_hash": "6187c6008bf43e8d72f69cd30884212305b5e83fc3c5c864119006162f41189e"
+  "classification_input_hash": "6187c6008bf43e8d72f69cd30884212305b5e83fc3c5c864119006162f41189e",
+  "needs_recheck": true
 }

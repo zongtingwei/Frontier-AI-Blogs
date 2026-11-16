@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-05T05:11:22.933Z",
+  "sitemap_lastmod": "2026-11-15T10:05:53.995Z",
   "title": "Patch the Planet: a Daybreak initiative to support open source maintainers",
   "published_at": "2026-06-22",
-  "last_attempt_at": "2026-11-13T05:05:57+00:00",
+  "last_attempt_at": "2026-11-16T00:06:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/patch-the-planet",
@@ -36,12 +36,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/patch-the-planet",
   "last_checked_at": "2026-11-13T05:05:59+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/patch-the-planet",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:59+00:00",
   "content_updated_at": "2026-11-13T05:05:59+00:00",
   "path": "articles/openai/2026/3696e67c2c9e8aaad24a",
   "feed_published_at": "2026-06-22",
-  "classification_input_hash": "87fcda2bfac26c74a5448b56b6352739b053c96ba9c2ca6baada1f96447432ec"
+  "classification_input_hash": "87fcda2bfac26c74a5448b56b6352739b053c96ba9c2ca6baada1f96447432ec",
+  "needs_recheck": true
 }

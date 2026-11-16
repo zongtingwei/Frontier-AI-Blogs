@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-05T12:05:17.089Z",
+  "sitemap_lastmod": "2026-11-15T10:05:54.749Z",
   "title": "OpenAI Cybersecurity Grant Program",
   "published_at": "2023-06-01",
-  "last_attempt_at": "2026-11-13T05:07:31+00:00",
+  "last_attempt_at": "2026-11-16T00:07:00+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-cybersecurity-grant-program",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-cybersecurity-grant-program",
   "last_checked_at": "2026-11-13T05:07:34+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/openai-cybersecurity-grant-program",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:34+00:00",
   "content_updated_at": "2026-11-13T05:07:34+00:00",
   "path": "articles/openai/2023/5d09182746369af4085f",
   "feed_published_at": "2023-06-01",
-  "classification_input_hash": "4f8a5c140b1989fc987637f69af9a62b08ec2aa2fcfb2154d4cc785959751ff1"
+  "classification_input_hash": "4f8a5c140b1989fc987637f69af9a62b08ec2aa2fcfb2154d4cc785959751ff1",
+  "needs_recheck": true
 }

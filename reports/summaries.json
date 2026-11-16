@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-15T02:53:21+00:00",
-  "catalog_total": 2722,
+  "updated_at": "2026-11-16T00:09:30+00:00",
+  "catalog_total": 2724,
   "originals_available": 2718,
   "current_summaries": 2620,
   "pending_summaries": 98,
-  "missing_originals": 4,
+  "missing_originals": 6,
   "priority_pending": 0,
   "publishers": {
     "openai": {

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-05T12:05:13.840Z",
+  "sitemap_lastmod": "2026-11-15T10:05:51.880Z",
   "title": "Understanding prompt injections: a frontier security challenge",
   "published_at": "2025-11-07",
-  "last_attempt_at": "2026-11-13T05:09:25+00:00",
+  "last_attempt_at": "2026-11-16T00:07:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/prompt-injections",
@@ -34,12 +34,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/prompt-injections",
   "last_checked_at": "2026-11-13T05:09:27+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/prompt-injections",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:27+00:00",
   "content_updated_at": "2026-11-13T05:09:27+00:00",
   "path": "articles/openai/2025/8cd903898ffd3b7977c5",
   "feed_published_at": "2025-11-07",
-  "classification_input_hash": "4d3ec391622bd3ccf60ef4014eef220158371bc00570b69a5878ae7c9b6ab208"
+  "classification_input_hash": "4d3ec391622bd3ccf60ef4014eef220158371bc00570b69a5878ae7c9b6ab208",
+  "needs_recheck": true
 }

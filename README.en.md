@@ -50,7 +50,7 @@ Choose a company to read English summaries, with links to original blog posts an
 </tr>
 </table>
 
-<p align="right"><sub>As of November 15, 2026 · 2,718 archived blog posts</sub></p>
+<p align="right"><sub>As of November 16, 2026 · 2,718 archived blog posts</sub></p>
 
 <a id="topics"></a>
 ## 🧭 Browse by topic

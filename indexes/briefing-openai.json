@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-15T02:53:10+00:00",
+  "generated_at": "2026-11-16T00:09:22+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-15T02:48:56+00:00",
-    "finished_at": "2026-11-15T02:51:48+00:00",
-    "mode": "daily",
+    "started_at": "2026-11-16T00:05:37+00:00",
+    "finished_at": "2026-11-16T00:08:38+00:00",
+    "mode": "reconcile",
     "status": "partial",
-    "discovered": 3071,
+    "discovered": 3073,
     "archived": 3067,
-    "pending": 303,
+    "pending": 332,
     "new": 0,
     "updated": 0,
-    "failures": 303
+    "failures": 332
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -350,6 +350,31 @@
       "summary_en_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md"
     },
     {
+      "id": "d7c1da8cb7dc41da688b",
+      "source": "openai",
+      "title": "Supporting research on AI and children’s safety",
+      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+      "published_at": "2026-11-12",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-11-13T05:12:15+00:00",
+      "canonical_url": "https://openai.com/index/children-first-declaration",
+      "content_hash": "71f7bd3f2b062b1cdd5ce2ea84000a8a13182884ccbd761b00f8a1ec7808e05d",
+      "tags": [],
+      "path": "articles/openai/2026/d7c1da8cb7dc41da688b",
+      "word_count": 277,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.md",
+      "summary_en_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.en.md"
+    },
+    {
       "id": "81209450b91a7acb6d82",
       "source": "openai",
       "title": "How VistaPrint helps small businesses get the word out",
@@ -457,57 +482,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/02e9abf47eaf3fa01f98/README.md",
       "summary_en_path": "articles/openai/2026/02e9abf47eaf3fa01f98/README.en.md"
-    },
-    {
-      "id": "d7c1da8cb7dc41da688b",
-      "source": "openai",
-      "title": "Supporting research on AI and children’s safety",
-      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "published_at": "2026-11-12",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:12:15+00:00",
-      "canonical_url": "https://openai.com/index/children-first-declaration",
-      "content_hash": "71f7bd3f2b062b1cdd5ce2ea84000a8a13182884ccbd761b00f8a1ec7808e05d",
-      "tags": [],
-      "path": "articles/openai/2026/d7c1da8cb7dc41da688b",
-      "word_count": 277,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.md",
-      "summary_en_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.en.md"
-    },
-    {
-      "id": "caa9073cefb43725f1a5",
-      "source": "openai",
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "description": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:11:47+00:00",
-      "canonical_url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "content_hash": "964d6c9d0503b79e2c86fbc395e54618287f9fdf684db6d02ccfb28fccadb5ba",
-      "tags": [],
-      "path": "articles/openai/2026/caa9073cefb43725f1a5",
-      "word_count": 195,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/caa9073cefb43725f1a5/README.md",
-      "summary_en_path": "articles/openai/2026/caa9073cefb43725f1a5/README.en.md"
     },
     {
       "id": "fcd2fb82d694530d891b",
@@ -1114,6 +1088,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/d948735545c20cf30721/README.md",
       "summary_en_path": "articles/openai/2026/d948735545c20cf30721/README.en.md"
+    },
+    {
+      "id": "9349f418e7bc7ab45091",
+      "source": "openai",
+      "title": "An updated Model Spec for more capable and beneficial AI",
+      "description": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
+      "published_at": "2026-10-29",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-11-13T05:09:42+00:00",
+      "canonical_url": "https://openai.com/index/updated-model-spec",
+      "content_hash": "e266edf1d3c9df278fe4cca1ebaa42c503b36950a4b63a15f9dcbad3c682e74f",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9349f418e7bc7ab45091",
+      "word_count": 1189,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9349f418e7bc7ab45091/README.md",
+      "summary_en_path": "articles/openai/2026/9349f418e7bc7ab45091/README.en.md"
     }
   ],
   "report_candidates": [

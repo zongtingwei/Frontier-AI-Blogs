@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:24.480Z",
+  "sitemap_lastmod": "2026-11-15T10:06:04.301Z",
   "title": "Introducing OpenAI Privacy Filter",
   "published_at": "2026-04-22",
-  "last_attempt_at": "2026-11-13T05:06:18+00:00",
+  "last_attempt_at": "2026-11-16T00:06:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-openai-privacy-filter",
@@ -39,12 +39,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-openai-privacy-filter",
   "last_checked_at": "2026-11-13T05:06:19+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-openai-privacy-filter",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:19+00:00",
   "content_updated_at": "2026-11-13T05:06:19+00:00",
   "path": "articles/openai/2026/3efc4342b784ee3a0887",
   "feed_published_at": "2026-04-22",
-  "classification_input_hash": "0067a530ad0949425a883ee0d3c20d025eab3601f8c6f167ddd755d5fb220b75"
+  "classification_input_hash": "0067a530ad0949425a883ee0d3c20d025eab3601f8c6f167ddd755d5fb220b75",
+  "needs_recheck": true
 }

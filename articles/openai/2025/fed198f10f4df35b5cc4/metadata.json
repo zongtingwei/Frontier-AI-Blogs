@@ -12,10 +12,10 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:28.516Z",
+  "sitemap_lastmod": "2026-11-15T10:06:11.594Z",
   "title": "Introducing Aardvark: OpenAI’s agentic security researcher",
   "published_at": "2025-10-30",
-  "last_attempt_at": "2026-11-13T05:13:49+00:00",
+  "last_attempt_at": "2026-11-16T00:08:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-aardvark",
@@ -38,12 +38,13 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-aardvark",
   "last_checked_at": "2026-11-13T05:13:51+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-aardvark",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:51+00:00",
   "content_updated_at": "2026-11-13T05:13:51+00:00",
   "path": "articles/openai/2025/fed198f10f4df35b5cc4",
   "feed_published_at": "2025-10-30",
-  "classification_input_hash": "19084f603ca3e9777b6cfb9f68e1b2df3a86b9d7969686f3de20c4a2ace857c8"
+  "classification_input_hash": "19084f603ca3e9777b6cfb9f68e1b2df3a86b9d7969686f3de20c4a2ace857c8",
+  "needs_recheck": true
 }

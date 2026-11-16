@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:51.366Z",
+  "sitemap_lastmod": "2026-11-15T10:06:15.852Z",
   "title": "How we detect frontier model misalignment",
   "published_at": "2026-10-29",
-  "last_attempt_at": "2026-11-15T02:49:35+00:00",
+  "last_attempt_at": "2026-11-16T00:06:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",

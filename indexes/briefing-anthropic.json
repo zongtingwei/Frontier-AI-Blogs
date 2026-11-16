@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-15T02:53:10+00:00",
+  "generated_at": "2026-11-16T00:09:22+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-15T02:48:56+00:00",
-    "finished_at": "2026-11-15T02:51:48+00:00",
-    "mode": "daily",
+    "started_at": "2026-11-16T00:05:37+00:00",
+    "finished_at": "2026-11-16T00:08:38+00:00",
+    "mode": "reconcile",
     "status": "partial",
-    "discovered": 3071,
+    "discovered": 3073,
     "archived": 3067,
-    "pending": 303,
+    "pending": 332,
     "new": 0,
     "updated": 0,
-    "failures": 303
+    "failures": 332
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -96,6 +96,31 @@
       "summary_en_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.en.md"
     },
     {
+      "id": "84757a8b6e04ab0dc5be",
+      "source": "anthropic",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+      "published_at": "2026-11-10",
+      "first_seen_at": "2026-11-13T05:03:14+00:00",
+      "content_updated_at": "2026-11-13T05:09:04+00:00",
+      "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
+      "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
+      "tags": [],
+      "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
+      "word_count": 290,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md",
+      "summary_en_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md"
+    },
+    {
       "id": "efcd29611b5022c67331",
       "source": "claude",
       "title": "JPMorganChase expands Claude Code to more employees across the firm",
@@ -121,31 +146,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/efcd29611b5022c67331/README.md",
       "summary_en_path": "articles/anthropic/2026/efcd29611b5022c67331/README.en.md"
-    },
-    {
-      "id": "84757a8b6e04ab0dc5be",
-      "source": "anthropic",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:09:04+00:00",
-      "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
-      "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
-      "tags": [],
-      "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
-      "word_count": 290,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md",
-      "summary_en_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md"
     },
     {
       "id": "2480d0f34bf4850ed842",
