@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T22:13:11.940Z",
   "title": "Introducing ChatGPT Pulse",
   "published_at": "2025-09-25",
-  "last_attempt_at": "2026-11-16T02:52:13+00:00",
+  "last_attempt_at": "2026-11-16T08:41:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-pulse",
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-pulse",
-  "last_checked_at": "2026-11-13T05:04:10+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-chatgpt-pulse",
+  "last_checked_at": "2026-11-16T08:41:27+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:10+00:00",
@@ -41,5 +41,13 @@
   "path": "articles/openai/2025/0b992bc46863ad9fa5c1",
   "feed_published_at": "2025-09-25",
   "classification_input_hash": "e5b996aa27cd6f1e97efbd69c9225cbdc81ca0e9624d00a35d38bdeed8e61299",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-09-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

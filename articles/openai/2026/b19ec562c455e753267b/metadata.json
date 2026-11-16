@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:55.146Z",
   "title": "Testing ads in ChatGPT",
   "published_at": "2026-08-11",
-  "last_attempt_at": "2026-11-16T02:53:39+00:00",
+  "last_attempt_at": "2026-11-16T08:40:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/testing-ads-in-chatgpt",
@@ -29,8 +29,8 @@
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/testing-ads-in-chatgpt",
-  "last_checked_at": "2026-11-13T05:10:51+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/testing-ads-in-chatgpt",
+  "last_checked_at": "2026-11-16T08:40:20+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:51+00:00",
@@ -38,5 +38,13 @@
   "path": "articles/openai/2026/b19ec562c455e753267b",
   "feed_published_at": "2026-08-11",
   "classification_input_hash": "f9276431470efca09bc9d858831fe8dd4a4e2fdc40ad3b3d40f024d25962b597",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

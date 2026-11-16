@@ -1,0 +1,47 @@
+{
+  "id": "e8e0bfab56ba1a2c98e0",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:28+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live",
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "title": "Guided Vision in Gemini Live: built for accessibility",
+  "published_at": "2026-10-01",
+  "feed_published_at": "2026-10-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:56+00:00",
+  "modified_at": "2026-10-06",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live",
+  "description": "Get real-time visual assistance with Guided Vision in Google Gemini Live. Use your camera for audio descriptions and reframing cues. Try it on Android.",
+  "author": {
+    "@type": "Person",
+    "name": "Isha Sheth"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-10-01",
+  "content_hash": "b96a22745e513bc4ad55b0d84d46aff194bb97b69704b710d12f8746a26f0264",
+  "word_count": 686,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live",
+  "last_checked_at": "2026-11-16T08:38:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To train Gemini Live for conversational, real-world context, we partnered with Aira to visually interpret data for a total of tens of thousands of hours. More than 1,000 members of Aira’s Trusted Tester network helped stress-test and refine the model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:58+00:00",
+  "content_updated_at": "2026-11-16T08:38:58+00:00",
+  "path": "articles/google/2026/e8e0bfab56ba1a2c98e0",
+  "classification_input_hash": "b3bc22edc732564beca70d715d7e96acaefc50b417700e0689dbf421faa568ed"
+}

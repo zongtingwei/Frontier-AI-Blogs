@@ -1,0 +1,44 @@
+{
+  "id": "305f9f64dcb373584632",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=flashqla",
+  "title": "FlashQLA: CP-/Bwd-Friendly Fused Linear Attention Kernels for GDN",
+  "published_at": "2026-04-28",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-04-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=flashqla",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-28",
+  "content_hash": "bef8a2808275b87ff2b5254e67edebeb572a082213a60631dce550ec6efd8954",
+  "word_count": 2599,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=flashqla",
+  "last_checked_at": "2026-11-16T08:39:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a high-performance linear attention kernel library built on TileLang"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:04+00:00",
+  "content_updated_at": "2026-11-16T08:39:04+00:00",
+  "path": "articles/qwen/2026/305f9f64dcb373584632",
+  "classification_input_hash": "13b102c74c8e5698f7c309bc826fb2c7484aaf9ca36f8ff580a7eb08661b8d66"
+}

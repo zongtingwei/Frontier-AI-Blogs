@@ -11,7 +11,7 @@
 | [2026](#2026) | 332 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
-| [2023](#2023) | 46 |
+| [2023](#2023) | 47 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 16 |
 | [2020](#2020) | 14 |
@@ -19,7 +19,7 @@
 | [2018](#2018) | 12 |
 | [2017](#2017) | 10 |
 | [2016](#2016) | 13 |
-| [未标注日期](#未标注日期) | 11 |
+| [未标注日期](#未标注日期) | 10 |
 
 ## 2026
 
@@ -35,10 +35,10 @@
 | 2026&#8209;11&#8209;13 | [Shield 用 GPT-6 Astra 让 AI 代理接管老旧门户操作](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) | [↗](https://openai.com/business/customer-stories/shield) |
 | 2026&#8209;11&#8209;13 | [ChatGPT Wallet：通过支付令牌与逐笔授权支持智能体购物](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) |
 | 2026&#8209;11&#8209;12 | [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) |
-| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 将产品改进交付时间缩至一至两天](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
+| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
 | 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
-| 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 为企业构建网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
+| 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 模型构建企业网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
 | 2026&#8209;11&#8209;10 | [推进语音智能体：四个 GPT‑Live 应用的构建实践](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) |
 | 2026&#8209;11&#8209;09 | [Control Room：研究模型工作负载的集中停止系统](../../../articles/openai/2026/952d2516af2e905436ad/README.md) | [↗](https://openai.com/index/control-room) |
 | 2026&#8209;11&#8209;09 | [使用 Codex 与 ModRetro Chromatic 制作复古掌机游戏](../../../articles/openai/2026/69e94d3b69ad0a468545/README.md) | [↗](https://developers.openai.com/blog/build-a-game-with-modretro-chromatic) |
@@ -1023,7 +1023,7 @@
 ## 2023
 
 <details>
-<summary>查看 46 篇博客</summary>
+<summary>查看 47 篇博客</summary>
 
 <details>
 <summary><strong>2023-12</strong> · 3 篇</summary>
@@ -1098,13 +1098,14 @@
 </details>
 
 <details>
-<summary><strong>2023-06</strong> · 4 篇</summary>
+<summary><strong>2023-06</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2023&#8209;06&#8209;22 | [Sam Altman 向美国参议院提交的书面证词](../../../articles/openai/2023/8b34baa53d1175e6c35c/README.md) | [↗](https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate) |
 | 2023&#8209;06&#8209;22 | [Sam Altman 参议院听证会书面补充答复](../../../articles/openai/2023/4327627febfab24d4396/README.md) | [↗](https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record) |
 | 2023&#8209;06&#8209;13 | [函数调用及其他 API 更新](../../../articles/openai/2023/6b76b870b4ae29afc95d/README.md) | [↗](https://openai.com/index/function-calling-and-other-api-updates) |
+| 2023&#8209;06&#8209;12 | [OpenAI 对 NTIA 人工智能问责政策征询的意见](../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) |
 | 2023&#8209;06&#8209;01 | [OpenAI 网络安全资助计划](../../../articles/openai/2023/5d09182746369af4085f/README.md) | [↗](https://openai.com/index/openai-cybersecurity-grant-program) |
 
 </details>
@@ -1838,14 +1839,13 @@
 ## 未标注日期
 
 <details>
-<summary>查看 11 篇博客</summary>
+<summary>查看 10 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期</strong> · 11 篇</summary>
+<summary><strong>未标注日期</strong> · 10 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [OpenAI 对 NTIA 人工智能问责政策征询的意见](../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) |
 | — | [Zalando 以 GPT‑4o mini 升级购物助手体验](../../../articles/openai/undated/ea7e93607e815b640b53/README.md) | [↗](https://openai.com/index/zalando) |
 | — | [工作中的智能：网络安全](../../../articles/openai/undated/e8eb89e203e7581591d1/README.md) | [↗](https://openai.com/business/learn/intelligence-at-work-cyber) |
 | — | [GPT‑4o 系统卡外部测试者致谢](../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) |

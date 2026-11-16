@@ -1,0 +1,46 @@
+{
+  "id": "b8c552fd350a2b9141ee",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3asr",
+  "title": "Qwen3-ASR & Qwen3-ForcedAligner is Now Open Sourced: Robust, Streaming and Multilingual!",
+  "published_at": "2026-01-29",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-01-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:06+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3asr",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/QwenLM/Qwen3-ASR/blob/main/assets/Qwen3_ASR.pdf"
+  ],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-29",
+  "content_hash": "2dbf5ec98961eafa32d65a5df1bb9c777d454a1f24b6fa17ea828cc07946af41",
+  "word_count": 1880,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3asr",
+  "last_checked_at": "2026-11-16T08:39:08+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an LLM based NAR timestamp predictor that is able to align text-speech pairs in 11 languages"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:08+00:00",
+  "content_updated_at": "2026-11-16T08:39:08+00:00",
+  "path": "articles/qwen/2026/b8c552fd350a2b9141ee",
+  "classification_input_hash": "080b0737325437caadbc5051f472dec7e38023ee127e21e7c9d71306d93f9e28"
+}

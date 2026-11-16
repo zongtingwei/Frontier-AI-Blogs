@@ -1,0 +1,44 @@
+{
+  "id": "6a6d7de7830eed894be2",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination",
+  "title": "Seedream 4.0 Officially Released: Beyond Drawing, Into Imagination",
+  "published_at": "2025-09-09",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2025-09-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination",
+  "description": "Seedream 4.0 Officially Released: Beyond Drawing, Into Imagination",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-09-09",
+  "content_hash": "54628acb365a00f5fccb22c01424f3279be22ceb5251b9a31056c22892c64e21",
+  "word_count": 1610,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seedream-4-0-officially-released-beyond-drawing-into-imagination",
+  "last_checked_at": "2026-11-16T08:39:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seedream 4.0 features a unified architecture that enables both text-to-image generation and general-purpose editing, integrating commonsense knowledge and reasoning capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:15+00:00",
+  "content_updated_at": "2026-11-16T08:39:15+00:00",
+  "path": "articles/bytedance/2025/6a6d7de7830eed894be2",
+  "classification_input_hash": "94913408b1bd2f89ec01cd2524a80f8fe8e81df161129119336936c1b7f2e514"
+}

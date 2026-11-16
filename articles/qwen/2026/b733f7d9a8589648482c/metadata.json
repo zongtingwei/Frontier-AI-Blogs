@@ -1,0 +1,46 @@
+{
+  "id": "b733f7d9a8589648482c",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3.6",
+  "title": "Qwen3.6-Plus: Towards Real World Agents",
+  "published_at": "2026-04-02",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-04-02",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:03+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3.6",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-02",
+  "content_hash": "dfe66133e8ec0659a856489d7328e1df53bbd7a7d5c3c28a6ef42da3efa0a44f",
+  "word_count": 4971,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3.6",
+  "last_checked_at": "2026-11-16T08:39:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen3.6-Plus achieves comprehensive improvements in coding agents, general agents, and tool usage by deeply integrating reasoning, memory, and execution capabilities.",
+    "productivity": "You can seamlessly integrate the API with popular third-party coding assistants, including OpenClaw, Claude Code, Qwen Code, Kilo Code, Cline, and OpenCode, to streamline development workflows"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:07+00:00",
+  "content_updated_at": "2026-11-16T08:39:07+00:00",
+  "path": "articles/qwen/2026/b733f7d9a8589648482c",
+  "classification_input_hash": "abe02de695347cc5dbe74a47c55195789810e04765c0dd795c71f1fbc89d5041"
+}

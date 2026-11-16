@@ -1,0 +1,44 @@
+{
+  "id": "60396e444100aacec18e",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views",
+  "title": "Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views",
+  "published_at": "2025-11-27",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2025-11-27",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:11+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views",
+  "description": "Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-11-27",
+  "content_hash": "9fe2d8592425f81237e64ed646be21237a8db81184e36b7c27b2334f1e1cb94e",
+  "word_count": 378,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/depth-anything-3-a-single-transformer-architecture-for-space-reconstruction-from-any-views",
+  "last_checked_at": "2026-11-16T08:39:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Powered by just a single transformer—without any bespoke architecture, the model delivers strong visual pretraining capability."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:14+00:00",
+  "content_updated_at": "2026-11-16T08:39:14+00:00",
+  "path": "articles/bytedance/2025/60396e444100aacec18e",
+  "classification_input_hash": "eaa6855bdeca82e2a3fbee15429de357ad5b964ffe0cb6d5155a044fe88da0b1"
+}

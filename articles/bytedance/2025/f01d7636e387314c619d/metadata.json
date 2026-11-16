@@ -1,0 +1,61 @@
+{
+  "id": "f01d7636e387314c619d",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model",
+  "title": "Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!",
+  "published_at": "2025-05-28",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/frontier-research"
+  ],
+  "feed_published_at": "2025-05-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model",
+  "description": "Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2505.14683",
+    "https://github.com/bytedance-seed/BAGEL",
+    "https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/bytedance-seed/BAGEL",
+      "label": "https://github.com/bytedance-seed/BAGEL"
+    },
+    {
+      "url": "https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT",
+      "label": "https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2505.14683",
+      "label": "https://arxiv.org/pdf/2505.14683"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-05-28",
+  "content_hash": "e99c7e234c0975f800cadc4dd294438686bd78abf45b298695de79a41b4fdb46",
+  "word_count": 1265,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model",
+  "last_checked_at": "2026-11-16T08:39:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "BAGEL is a Unified Multimodal Model for both understanding and generation with 7B activated parameters (14B total parameters). It adopts the MoT (Mixture-of-Transformer-Experts) architecture"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:19+00:00",
+  "content_updated_at": "2026-11-16T08:39:19+00:00",
+  "path": "articles/bytedance/2025/f01d7636e387314c619d",
+  "classification_input_hash": "fcdfabed740d202d3eeb13e29b8184f5c7208be05141071d94c716ececd45c68"
+}

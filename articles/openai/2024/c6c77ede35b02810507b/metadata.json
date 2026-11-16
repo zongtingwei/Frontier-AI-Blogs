@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:46.665Z",
   "title": "Introducing ChatGPT Team",
   "published_at": "2024-01-10",
-  "last_attempt_at": "2026-11-16T02:53:50+00:00",
+  "last_attempt_at": "2026-11-16T08:41:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-team",
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-team",
-  "last_checked_at": "2026-11-13T05:11:39+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-chatgpt-team",
+  "last_checked_at": "2026-11-16T08:41:50+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:39+00:00",
@@ -41,5 +41,13 @@
   "path": "articles/openai/2024/c6c77ede35b02810507b",
   "feed_published_at": "2024-01-10",
   "classification_input_hash": "9ffc8b57376cdf4b89bd76f67f2fb63f0ce2caa5f0b8c923eab4e37e19ac5829",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-01-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

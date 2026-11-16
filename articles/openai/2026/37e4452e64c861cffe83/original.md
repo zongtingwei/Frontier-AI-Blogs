@@ -40,7 +40,7 @@ GPT‑6.1 Sol and GPT‑6 Astra provided the deep reasoning for investigation an
 
 Cogent reports that customers are using its Cyber Defense Factories to resolve vulnerabilities faster and expand investigation capacity. With Cogent, a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput.
 
-Trading platform MarketAxess says Cogent helps it decide which exposures to fix first: “Cogent sees our environment the way an attacker would. It traces the route from the internet to a vulnerable system and checks controls on the way. Our remediation work now focuses on the greatest risks and the paths an adversary could use to break in,” says Vijay Bala, Global CISO at MarketAxess.
+Global electronic trading platform MarketAxess leverages Cogent to help strengthen its risk-based approach to exposure management. “Cogent brings together vulnerability data, business context, security controls, and attack path analysis to help us validate real exposures and prioritize remediation where it matters most. What stands out is how quickly the Cogent team responds to emerging threats and turns our feedback into practical capabilities,” says Vijay Bala, CISO, MarketAxess.
 
 Cogent continuously evaluates closed-source and open-source alternatives and reports stronger reasoning on long-running security tasks, higher fidelity, fewer hallucinations on technical codebases, and more reliable execution with OpenAI models. The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.
 

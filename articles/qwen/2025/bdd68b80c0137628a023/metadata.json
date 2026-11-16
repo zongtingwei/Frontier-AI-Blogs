@@ -1,0 +1,44 @@
+{
+  "id": "bdd68b80c0137628a023",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen-image-2512",
+  "title": "Qwen-Image-2512: Finer Details, Greater Realism",
+  "published_at": "2025-12-31",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2025-12-31",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen-image-2512",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-31",
+  "content_hash": "7ed4cadc0eaa59e37c7f8d7638b2ab2be2f1a1c0162d5be513bc8a2d24de5ab9",
+  "word_count": 1305,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen-image-2512",
+  "last_checked_at": "2026-11-16T08:39:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the December update of Qwen-Image’s text-to-image foundational model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:10+00:00",
+  "content_updated_at": "2026-11-16T08:39:10+00:00",
+  "path": "articles/qwen/2025/bdd68b80c0137628a023",
+  "classification_input_hash": "dff1f06d0a452a094eceea30b4e3882fe5a1657e09e5893aa3f4953807bc0ff0"
+}

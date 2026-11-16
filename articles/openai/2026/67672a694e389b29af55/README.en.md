@@ -4,14 +4,14 @@
 
 Published: 2026-11-12
 
-The case describes how Amplitude's proactive product agent Wave combines usage data, session replays, customer feedback, and code to find opportunities, generates technical plans handed to coding agents for implementation, and then tracks results. The company estimates product improvements can ship in one to two days and reports that personalized homepage suggestion cards increased message sends 160% relative to control after one day in a single experiment; internal evaluations illustrate configuring different models per task to balance quality, cost, and latency.
+Amplitude's proactive product agent Wave is roughly 80% built on OpenAI models (GPT-6.1 Sol, GPT-6 Luna, and GPT-Image-2.5 Flare), analyzing session replays, data, and code to find improvement opportunities, generate technical plans, then hand off to coding agents like Codex and measure impact. In a homepage case study, Wave noticed users bypassing generic suggestion cards and personalized them based on recent activity, raising card sends 160% versus control within a day. Amplitude reports task-specific evaluations scoring GPT-6.1 Sol 4.06/5 on survey-style benchmarks and estimates release time shrinking from about a month to 1–2 days.
 
 ## Practical use
 
-Provides a workflow reference from behavioral data analysis to improvement plans, acceptance criteria, code implementation, and effect measurement, and shows the practice of evaluating models separately per task.
+Shows a multi-model agent workflow design (reasoning, low-cost scanning, image mockups) plus the full pipeline from opportunity discovery to coding-agent handoff with A/B validation, useful as a reference for product agent architecture and model selection evaluation.
 
 ## Evidence and limitations
 
-Delivery times are company estimates; the 160% figure refers to card-triggered message volume in a single homepage experiment and cannot be equated with overall user growth. Model results come from company internal evaluations, shipping-time statistics cover only shipped projects, and the curve shown is an interpolated illustration.
+Data comes from Amplitude's self-reported internal evaluations and a single homepage case; customer-side statistics are interpolated from milestones and labeled illustrative. Wave was in beta, so results like the 160% lift are not guaranteed to generalize.
 
 [Source](https://openai.com/business/customer-stories/amplitude)

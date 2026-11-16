@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T20:19:35.774Z",
   "title": "Enterprises power agentic workflows in Cloudflare Agent Cloud with OpenAI",
   "published_at": "2026-04-13",
-  "last_attempt_at": "2026-11-16T02:52:46+00:00",
+  "last_attempt_at": "2026-11-16T08:40:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/cloudflare-openai-agent-cloud",
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cloudflare-openai-agent-cloud",
-  "last_checked_at": "2026-11-13T05:06:36+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/cloudflare-openai-agent-cloud",
+  "last_checked_at": "2026-11-16T08:40:50+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:36+00:00",
@@ -43,5 +43,13 @@
   "path": "articles/openai/2026/4586c5f3db353f7d037e",
   "feed_published_at": "2026-04-13",
   "classification_input_hash": "76e8751083db8f6d968f3910b319434f1a4b57fe824368326e321a8790beba64",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

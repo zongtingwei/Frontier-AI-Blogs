@@ -1,0 +1,45 @@
+{
+  "id": "9e323c37109d16218f2c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Get actionable insights with Gemini in Google Forms",
+  "published_at": "2026-11-05",
+  "feed_updated_at": "2026-11-05T09:34:45.079-08:00",
+  "feed_published_at": "2026-11-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "dc4e11f3b61172858ece8006da5615c86937c40fb5321387c807b96385e708a7",
+  "word_count": 342,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/get-actionable-insights-with-gemini-in-Google-Forms.html",
+  "last_checked_at": "2026-11-16T08:38:50+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini analyzes your responses by writing and running Python code, so findings like counts, percentages, and comparisons are grounded in your actual response data."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:50+00:00",
+  "content_updated_at": "2026-11-16T08:38:50+00:00",
+  "path": "articles/google/2026/9e323c37109d16218f2c",
+  "classification_input_hash": "2d52bab6dcdca6f125fffc9b3ac30eb87184ec8f132d581fddf3bdcbf1257f74"
+}

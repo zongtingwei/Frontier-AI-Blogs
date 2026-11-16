@@ -1,0 +1,45 @@
+{
+  "id": "7383a87bb4983d60bf7f",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Apply compact form layout for pivot tables in Google Sheets",
+  "published_at": "2026-10-28",
+  "feed_updated_at": "2026-10-28T10:20:53.039-07:00",
+  "feed_published_at": "2026-10-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "616f18bed3d276f28724c1c62ddb85a9026bbf8267b1cb25b2dd3c2f627a4ebc",
+  "word_count": 261,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/apply-compact-form-layout-for-pivot-tables-in-Google-Sheets.html",
+  "last_checked_at": "2026-11-16T08:38:55+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Google Sheets now supports compact form layout for pivot tables, which keeps multi-level pivot tables readable while reducing excessive horizontal scrolling."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:55+00:00",
+  "content_updated_at": "2026-11-16T08:38:55+00:00",
+  "path": "articles/google/2026/7383a87bb4983d60bf7f",
+  "classification_input_hash": "8c603cca88cd0a71ca6196d57ade90c9464a80cd2fc125396ac39315eba083a8"
+}

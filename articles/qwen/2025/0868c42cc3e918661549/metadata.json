@@ -1,0 +1,44 @@
+{
+  "id": "0868c42cc3e918661549",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3-omni-flash-20251201",
+  "title": "Qwen3-Omni-Flash-2025-12-01：Hear You. See You. Follow Smarter!",
+  "published_at": "2025-12-09",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2025-12-09",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3-omni-flash-20251201",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-09",
+  "content_hash": "540a05909df2818917e1d450f32995989ca9fa754eeeba649a21603ce26df471",
+  "word_count": 528,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3-omni-flash-20251201",
+  "last_checked_at": "2026-11-16T08:39:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "next-generation native multimodal large model capable of seamlessly processing multiple input modalities—including text, images, audio, and video—and generating both text and natural-sounding speech outputs"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:12+00:00",
+  "content_updated_at": "2026-11-16T08:39:12+00:00",
+  "path": "articles/qwen/2025/0868c42cc3e918661549",
+  "classification_input_hash": "813dde8a130f147a59ac279981e16f0852c2efda45dd8094777db32480833581"
+}

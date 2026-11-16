@@ -1,84 +1,128 @@
 {
-  "checked_at": "2026-11-16T07:31:16+00:00",
+  "checked_at": "2026-11-16T08:51:28+00:00",
   "scope": "blogs",
-  "total": 2790,
-  "reviewed": 2790,
+  "total": 2871,
+  "reviewed": 2871,
   "pending": 0,
-  "changed": 20,
+  "changed": 76,
   "topics": {
-    "llm": 1659,
-    "productivity": 1370,
-    "life-sciences": 147
+    "llm": 1712,
+    "productivity": 1397,
+    "life-sciences": 148
   },
   "changes": [
     {
-      "article_id": "59623d61a7aaaf734c51",
-      "title": "Speeding up planning decisions with AI",
+      "article_id": "c38af6e5cae43e23a64c",
+      "title": "A model guide for the GPT‑6 family",
       "before": [],
       "after": [
+        "llm",
         "productivity"
       ]
     },
     {
-      "article_id": "e960e8891f7d7ad86d1b",
-      "title": "Genie 4: A new generation of world simulation",
+      "article_id": "37e4452e64c861cffe83",
+      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "67672a694e389b29af55",
+      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a128891378e42ce095b4",
+      "title": "Build and manage Connected Apps in one place",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "3b88e631408680364ea9",
-      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "article_id": "4fbdd2e8bf75634d9ab3",
+      "title": "New Gemini tools for small business owners",
       "before": [],
       "after": [
-        "productivity",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c69ca328a70433eddd10",
+      "title": "Gemini 4 Argon comes to the Gemini app.",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "aacb8ca8a4a96bc0cfec",
+      "title": "The latest AI news we announced in September 2026",
+      "before": [],
+      "after": [
+        "llm",
         "life-sciences"
       ]
     },
     {
-      "article_id": "b76b11a1199f73b7027f",
-      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "article_id": "e8e0bfab56ba1a2c98e0",
+      "title": "Guided Vision in Gemini Live: built for accessibility",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "08aa8115cb5d9c892099",
-      "title": "Introducing SynthID Bio",
+      "article_id": "b29526b4a6c66a1651e3",
+      "title": "A new wave of Connected Apps is rolling out to Gemini.",
       "before": [],
       "after": [
-        "life-sciences"
+        "productivity"
       ]
     },
     {
-      "article_id": "1043d9fe80283e6f409b",
-      "title": "Advancing Private AI Compute with secure, server-side memory",
+      "article_id": "72b56895324eb8ab7790",
+      "title": "4 ways to tackle household chores with Gemini",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ca11f5a155cee3a9b930",
+      "title": "The Gemini app is now available for Windows",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9ec50e5febe2af86d959",
+      "title": "Create your best tracks yet with Lyria 3.5 in Gemini.",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "825546b9e9e150a70467",
-      "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+      "article_id": "0ad0cdda433d9b3ba018",
+      "title": "Google Workspace Weekly Recap - November 6, 2026",
       "before": [],
       "after": [
-        "life-sciences"
+        "productivity"
       ]
     },
     {
-      "article_id": "59bb9b4aa175664ad69a",
-      "title": "Real life is where context gets hard",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "335ebbfbac3dfd4165fb",
-      "title": "Hy3 preview: The First Step in Rebuilding the Hy model",
+      "article_id": "6aa8935159471a507c5c",
+      "title": "Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality",
       "before": [],
       "after": [
         "llm",
@@ -86,24 +130,128 @@
       ]
     },
     {
-      "article_id": "863f170e439ca2398414",
-      "title": "Stabilizing RLVR via Token-level Gradient Diagnosis and Layerwise Clipping",
+      "article_id": "9e323c37109d16218f2c",
+      "title": "Get actionable insights with Gemini in Google Forms",
       "before": [],
       "after": [
-        "llm"
+        "productivity"
       ]
     },
     {
-      "article_id": "82ca6dae38ccc6244e06",
-      "title": "Learning from context is harder than we thought",
+      "article_id": "c56fa4766921b68d7290",
+      "title": "Now available in beta: Automatically apply client-side encryption (CSE) to confidential Docs, Sheets, Slides, and Drive files",
       "before": [],
       "after": [
-        "llm"
+        "productivity"
       ]
     },
     {
-      "article_id": "fbaad63d3a07d36c29f5",
-      "title": "Beyond Generation, It Understands Design | Introducing Seedream 5.0 Pro",
+      "article_id": "9390d5604c0a9593dc36",
+      "title": "Educators can now add Guided Learning to assignments in Google Classroom to help students get extra support",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "14e418fb528dc0154373",
+      "title": "Display Custom Policy in the Green Room before Google Meet Calls",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ef72bc6ebce38b904069",
+      "title": "Upload an image to create a custom avatar in Google Vids",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "039bb5c6ff614c4f1dbd",
+      "title": "Google Workspace Weekly Recap - October 30, 2026",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "a3988ff6e2f31db4ea67",
+      "title": "Edit entire presentations with Gemini in Google Slides",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "3571ebde91f82d4f6806",
+      "title": "Create, preview, and edit files directly in the Gemini app",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "9bba06d3fe80d8d017a6",
+      "title": "Immersive explorations now available in the Gemini app",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "7383a87bb4983d60bf7f",
+      "title": "Apply compact form layout for pivot tables in Google Sheets",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6fae977a081f18e26148",
+      "title": "Fill with Gemini now provides cell-level citations for web sources and supports larger requests",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ccc9c6e896b02ca704bb",
+      "title": "Google Workspace Weekly Recap - October 23, 2026",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "ec8d5622decca3bc0a95",
+      "title": "Take actions on your notebooks from Gemini Notebook directly in the Gemini app",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "969a7c2b77873a8f1c85",
+      "title": "Extract audio tracks in Google Vids",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "6023f76c84c69ab1d358",
+      "title": "Adjust video clip playback speed directly in Google Vids",
+      "before": [],
+      "after": [
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "55be72522c0f6fcbae11",
+      "title": "Qwen DeepResearch: When Inspiration Becomes Its Own Reason",
       "before": [],
       "after": [
         "llm",
@@ -111,8 +259,96 @@
       ]
     },
     {
-      "article_id": "3dca707bb39947f4b312",
-      "title": "Seed2.1 Officially Released: Advancing AI Productivity",
+      "article_id": "972b881527e9ac1670ae",
+      "title": "SAPO: A Stable and Performant Reinforcement Learning Method for Training Large Language Models",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "dc937b2b6085de309182",
+      "title": "Qwen-Image-Edit-2511: Improve Consistency",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "324598de202cc4f25d51",
+      "title": "Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f6b09a992e385e72e11f",
+      "title": "Qwen3-TTS Steps Up: Voice Cloning and Voice Design!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "ccb557a5988c76e2a324",
+      "title": "Qwen3-TTS Update! 49 Timbres + 10 Languages + 9 Dialects",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0868c42cc3e918661549",
+      "title": "Qwen3-Omni-Flash-2025-12-01：Hear You. See You. Follow Smarter!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3c28a2ca192e67796db8",
+      "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: For the Next Generation of Multimodal Retrieval",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "50bd4ddf12f9e1570ecf",
+      "title": "Qwen3-TTS Family is Now Open Sourced: Voice Design, Clone, and Generation!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bdd68b80c0137628a023",
+      "title": "Qwen-Image-2512: Finer Details, Greater Realism",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "b8c552fd350a2b9141ee",
+      "title": "Qwen3-ASR & Qwen3-ForcedAligner is Now Open Sourced: Robust, Streaming and Multilingual!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1d7badf5342ce1caa8f2",
+      "title": "Pushing Qwen3-Max-Thinking Beyond its Limits",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "652ef59c836640dae721",
+      "title": "Qwen3-Coder-Next: Pushing Small Hybrid Models on Agentic Coding",
       "before": [],
       "after": [
         "llm",
@@ -120,32 +356,24 @@
       ]
     },
     {
-      "article_id": "7bd604e7656cd533709f",
-      "title": "Seed3D 2.0 Released: Higher Precision and Greater Usability",
+      "article_id": "b2e8cac498d3c775d996",
+      "title": "Qwen3.5-Omni: Scaling Up, Toward Native Omni-Modal AGI",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "11ae318b71577c393946",
-      "title": "Introducing Seed Full-Duplex Speech LLM: Attentive Listening, Robust Interference Suppression, Enabling More Natural Interaction",
+      "article_id": "c41f396cf5407f29396f",
+      "title": "Qwen-Image-2.0: Professional infographics, exquisite photorealism",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "90620ce33a88f5190c8a",
-      "title": "Seed 2.0 Official Launch",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "38a46264aa70693fb5e3",
-      "title": "Deeper Thinking, More Accurate Generation | Introducing Seedream 5.0 Lite",
+      "article_id": "b733f7d9a8589648482c",
+      "title": "Qwen3.6-Plus: Towards Real World Agents",
       "before": [],
       "after": [
         "llm",
@@ -153,24 +381,250 @@
       ]
     },
     {
-      "article_id": "724cb3e9025c287db24b",
-      "title": "Seedance 2.0 Official Launch",
+      "article_id": "068eb427302c0a7c73a9",
+      "title": "Qwen3.6-Max-Preview: Smarter, Sharper, Still Evolving",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "f066aa8a1b240b40e6bc",
-      "title": "Seed Prover 1.5: Advanced Mathematical Reasoning through a Novel Agentic Architecture",
+      "article_id": "763fc5b73a10c4ae65ef",
+      "title": "Qwen3.6-35B-A3B: Agentic Coding Power, Now Open to All",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "7a407cfc116fabba7dbc",
-      "title": "Official Release of Seed1.8: A Generalized Agentic Model",
+      "article_id": "d15d82b7347c62a3623b",
+      "title": "Qwen3.6-27B: Flagship-Level Coding in a 27B Dense Model",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "305f9f64dcb373584632",
+      "title": "FlashQLA: CP-/Bwd-Friendly Fused Linear Attention Kernels for GDN",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "efe28af572709552f13e",
+      "title": "Qwen-Scope: Decoding Intelligence, Unleashing Potential",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1809664d20064a1ba891",
+      "title": "Qwen3.7-Plus: Multimodal Agent Intelligence",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f21a8cb9b9ce5abde972",
+      "title": "Qwen3.5-LiveTranslate: From Sound to Sight, From Word to Right",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "1c2f4e3b793a65d05a04",
+      "title": "Qwen3.7: The Agent Frontier",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "c95c66e90efeaf3c7cb1",
+      "title": "Qwen-AgentWorld: Language World Models for General Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "20f3adc106bb4630636a",
+      "title": "Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "17ee9f8ee43584f2a545",
+      "title": "Qwen3.5: Towards Native Multimodal Agents",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "3b62da45e2dc94f7a646",
+      "title": "Seed-OSS Open-Source Models Release",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "76fc92e539f26f5b10df",
+      "title": "Seed Research￨Seed Diffusion Preview Released: A Diffusion Language Model Delivering Breakthrough 2,146 Tokens/s Inference Speed",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "e1a4961f4943820d0267",
+      "title": "Built on Seed1.6-Flash, Seed-1.6-Embedding Launched",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "03abeb511b2560a4370a",
+      "title": "Introduction to Techniques Used in Seed1.6",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "467a71bde20b94afd467",
+      "title": "Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "28f10a2ec778051bfb1a",
+      "title": "First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "930c7c11ae0831ddfbc2",
+      "title": "Sound and Vision, All in One Take | The Official Release of Seedance 1.5 pro",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "60396e444100aacec18e",
+      "title": "Depth Anything 3: A Single-Transformer Architecture for Space Reconstruction from Any Views",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "0f108be293ea591bf0d9",
+      "title": "Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "6a6d7de7830eed894be2",
+      "title": "Seedream 4.0 Officially Released: Beyond Drawing, Into Imagination",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "fb8d15c1551ad250064d",
+      "title": "Tech Report of Seedance 1.0 Is Now Publicly Available",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "5e13d89f61cf93cbcc43",
+      "title": "ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "d360ec57435cd2eade9b",
+      "title": "Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "898fff17fd86521c01e5",
+      "title": "Doubao Realtime Voice Model Is Available Upon Release! High EQ and IQ",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "bd6a455634bb9563f62b",
+      "title": "Seed's Open-Source RL Recipe Makes 4B Model Rival 235B on Math Reasoning",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f01d7636e387314c619d",
+      "title": "Seed Research｜BAGEL: The Open-Source Unified Multimodal Model - An All-in-One Model!",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "f5e6b06d3ce755631ba3",
+      "title": "ByteDance Seed Agent Model UI-TARS-1.5 Open Source: Achieving SOTA Performance in Various Benchmarks",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "644947bc39658025497c",
+      "title": "Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "72482d63cf32ea56865c",
+      "title": "Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "9b3106bb3d0b94876c6d",
+      "title": "Seed Research | New SOTA in Formal Mathematical Reasoning! BFS-Prover Model Now Open Sourced",
       "before": [],
       "after": [
         "llm"

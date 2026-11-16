@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T22:14:12.641Z",
   "title": "Introducing MentalHealthBench",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-11-16T02:52:41+00:00",
+  "last_attempt_at": "2026-11-16T08:39:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-mentalhealthbench",
@@ -37,8 +37,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-mentalhealthbench",
-  "last_checked_at": "2026-11-13T05:06:16+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-mentalhealthbench",
+  "last_checked_at": "2026-11-16T08:40:02+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:16+00:00",
@@ -46,5 +46,29 @@
   "path": "articles/openai/2026/3d7b9aab56c8f4fe22c0",
   "feed_published_at": "2026-09-23",
   "classification_input_hash": "3257bafe89210a3e8c5d834342738a748821d254a9b508c85c326449be09748a",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/ctf-cdn/MentalHealthBench_A_Comprehensive_Benchmark_of_AI_Capabilities_in_Realistic_Mental_Health_Conversations.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/html/2604.27470v1",
+      "label": "HealthBench Professional ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/html/2604.27470v1",
+      "label": ", ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2605.04321",
+      "label": "Partnership on AI ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

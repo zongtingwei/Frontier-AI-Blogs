@@ -1,0 +1,46 @@
+{
+  "id": "efe28af572709552f13e",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen-scope",
+  "title": "Qwen-Scope: Decoding Intelligence, Unleashing Potential",
+  "published_at": "2026-04-30",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-04-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:01+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen-scope",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://qianwen-res.oss-accelerate.aliyuncs.com/qwen-scope/Qwen_Scope.pdf"
+  ],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-04-30",
+  "content_hash": "5b1d8c074f56b663c148b9fdc84581ad95d784465ead405bcf7a151d84be011a",
+  "word_count": 1200,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen-scope",
+  "last_checked_at": "2026-11-16T08:39:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we inserted and trained Sparse Autoencoders (SAEs) within Qwen's hidden layers"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:04+00:00",
+  "content_updated_at": "2026-11-16T08:39:04+00:00",
+  "path": "articles/qwen/2026/efe28af572709552f13e",
+  "classification_input_hash": "dd04246de608efc4c44aeedf72a74359fd47748ed4d1c590c2b8181b4eec3bf9"
+}

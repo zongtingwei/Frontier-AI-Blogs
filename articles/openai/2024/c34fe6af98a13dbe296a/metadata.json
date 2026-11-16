@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:38.870Z",
   "title": "Navigating the Challenges and Opportunities of Synthetic Voices",
   "published_at": "2024-03-29",
-  "last_attempt_at": "2026-11-16T02:53:48+00:00",
+  "last_attempt_at": "2026-11-16T08:41:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices",
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices",
-  "last_checked_at": "2026-11-13T05:11:32+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices",
+  "last_checked_at": "2026-11-16T08:41:49+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:32+00:00",
@@ -43,5 +43,13 @@
   "path": "articles/openai/2024/c34fe6af98a13dbe296a",
   "feed_published_at": "2024-03-29",
   "classification_input_hash": "0a842f6ee380f5707c138f279f709f6dbdb7f5dcbf9ba93e475f68244fb498f4",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-03-29",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

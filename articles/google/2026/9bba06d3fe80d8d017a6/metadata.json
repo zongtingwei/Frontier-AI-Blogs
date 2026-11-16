@@ -1,0 +1,45 @@
+{
+  "id": "9bba06d3fe80d8d017a6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Immersive explorations now available in the Gemini app",
+  "published_at": "2026-10-28",
+  "feed_updated_at": "2026-11-02T05:13:16.677-08:00",
+  "feed_published_at": "2026-10-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:52+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "aceacbbf3244435dec9def03ac299c9bfd1863dfc98948aebd63ff509e04c230",
+  "word_count": 324,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/immersive-explorations-now-available-in-the-Gemini-app.html",
+  "last_checked_at": "2026-11-16T08:38:54+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Users can access this library in the Gemini student hub by clicking on \"Try immersive explorations\""
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:54+00:00",
+  "content_updated_at": "2026-11-16T08:38:54+00:00",
+  "path": "articles/google/2026/9bba06d3fe80d8d017a6",
+  "classification_input_hash": "7eafd47e8f0497310f0814ee8184692ac447745fdbb069da6705d626ae4caac9"
+}

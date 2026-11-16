@@ -1,0 +1,44 @@
+{
+  "id": "898fff17fd86521c01e5",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/doubao-realtime-voice-model-is-available-upon-release-high-eq-and-iq",
+  "title": "Doubao Realtime Voice Model Is Available Upon Release! High EQ and IQ",
+  "published_at": "2025-01-20",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/audio"
+  ],
+  "feed_published_at": "2025-01-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/doubao-realtime-voice-model-is-available-upon-release-high-eq-and-iq",
+  "description": "Doubao Realtime Voice Model Is Available Upon Release! High EQ and IQ",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-01-20",
+  "content_hash": "bf315d2c023a612db7c1bcedc77fb9142757bd94b06597d3395deec26e28f145",
+  "word_count": 2238,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/doubao-realtime-voice-model-is-available-upon-release-high-eq-and-iq",
+  "last_checked_at": "2026-11-16T08:39:22+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "an integrated voice understanding and generation model that realizes end-to-end speech dialogues"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:22+00:00",
+  "content_updated_at": "2026-11-16T08:39:22+00:00",
+  "path": "articles/bytedance/2025/898fff17fd86521c01e5",
+  "classification_input_hash": "b615e09c6d27336ce6e8b16f46811143e5719bff1168313c32fce888b84406ab"
+}

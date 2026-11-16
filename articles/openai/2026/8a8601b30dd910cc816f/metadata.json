@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-15T10:06:13.594Z",
   "title": "Why Codex Security Doesn’t Include a SAST Report",
   "published_at": "2026-03-16",
-  "last_attempt_at": "2026-11-16T02:53:19+00:00",
+  "last_attempt_at": "2026-11-16T08:40:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
@@ -33,8 +33,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-codex-security-doesnt-include-sast",
-  "last_checked_at": "2026-11-13T05:09:22+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/why-codex-security-doesnt-include-sast",
+  "last_checked_at": "2026-11-16T08:40:54+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:22+00:00",
@@ -42,5 +42,13 @@
   "path": "articles/openai/2026/8a8601b30dd910cc816f",
   "feed_published_at": "2026-03-16",
   "classification_input_hash": "2090ff5539119bfa3d985391089049f2fba65352c218e9323fb7082780f57730",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-03-16",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:17.472Z",
   "title": "ChatGPT’s expanding world of work",
   "published_at": "2026-10-26",
-  "last_attempt_at": "2026-11-16T02:52:28+00:00",
+  "last_attempt_at": "2026-11-16T08:39:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-expanding-world-of-work",
@@ -33,8 +33,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-  "last_checked_at": "2026-11-13T05:05:17+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/chatgpt-expanding-world-of-work",
+  "last_checked_at": "2026-11-16T08:39:48+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:17+00:00",
@@ -42,5 +42,13 @@
   "path": "articles/openai/2026/27334100e818b98514ff",
   "feed_published_at": "2026-10-26",
   "classification_input_hash": "b537da2efc1115941ffad6fef352c8e12b50ab2b3b511c2a87519026d3bbd54d",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-26",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

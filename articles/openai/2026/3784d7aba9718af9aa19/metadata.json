@@ -14,7 +14,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:30.751Z",
   "title": "Research acceleration: The view inside OpenAI",
   "published_at": "2026-09-06",
-  "last_attempt_at": "2026-11-16T02:52:38+00:00",
+  "last_attempt_at": "2026-11-16T08:40:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/research-acceleration-view-inside-openai",
@@ -35,8 +35,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/research-acceleration-view-inside-openai",
-  "last_checked_at": "2026-11-13T05:06:01+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/research-acceleration-view-inside-openai",
+  "last_checked_at": "2026-11-16T08:40:13+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:01+00:00",
@@ -44,5 +44,17 @@
   "path": "articles/openai/2026/3784d7aba9718af9aa19",
   "feed_published_at": "2026-09-06",
   "classification_input_hash": "102f8a6ee21b95104dea5071d5d02314d8fc8de0fc3a738c9d3fa4c802573a80",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-06",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

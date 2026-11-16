@@ -2,18 +2,18 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/life-sciences.md)
 
-共 6 篇中文摘要。
+共 7 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 6 |
+| [2026](#2026) | 7 |
 
 ## 2026
 
 <details>
-<summary>查看 6 篇博客</summary>
+<summary>查看 7 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 篇</summary>
@@ -27,11 +27,12 @@
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 1 篇</summary>
+<summary><strong>2026-10</strong> · 2 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;10&#8209;15 | [Google Antigravity 加速抗菌肽搜索：技术流程演示](../../../articles/google/2026/3b88e631408680364ea9/README.md) | [↗](https://deepmind.google/blog/accelerating-antimicrobial-discovery) |
+| 2026&#8209;10&#8209;02 | [Google 2026年9月 AI 动态汇总：Gemini 4 Argon 等多项发布](../../../articles/google/2026/aacb8ca8a4a96bc0cfec/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026) |
 
 </details>
 
@@ -46,3 +47,4 @@
 </details>
 
 </details>
+

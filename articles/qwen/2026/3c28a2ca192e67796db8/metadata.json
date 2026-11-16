@@ -1,0 +1,44 @@
+{
+  "id": "3c28a2ca192e67796db8",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3-vl-embedding",
+  "title": "Qwen3-VL-Embedding and Qwen3-VL-Reranker: For the Next Generation of Multimodal Retrieval",
+  "published_at": "2026-01-08",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-01-08",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3-vl-embedding",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-01-08",
+  "content_hash": "d3734e0c60c059efb7dfbbafca99a5c803a6e47da0f2595189af5106b17387d2",
+  "word_count": 1670,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3-vl-embedding",
+  "last_checked_at": "2026-11-16T08:39:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built on the recently open-sourced and powerful Qwen3-VL foundation models, these models are specifically engineered for multimodal information retrieval and cross-modal understanding."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:10+00:00",
+  "content_updated_at": "2026-11-16T08:39:10+00:00",
+  "path": "articles/qwen/2026/3c28a2ca192e67796db8",
+  "classification_input_hash": "927e949aeac468d29c4f638dff14c896f255009a4577716c962eba81deecc29c"
+}

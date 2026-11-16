@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/qwen/README.md)
 
-**8 blog posts** · **8 English summaries**
+**41 blog posts** · **41 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,13 +12,13 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 8 |
-| [💼 Work & productivity](productivity.md) | 6 |
+| [🧠 LLM research & capabilities](llm.md) | 35 |
+| [💼 Work & productivity](productivity.md) | 11 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 1 |
 
 ## Browse by year
 
-[2026 (8)](by-year/2026.md)
+[2026 (33)](by-year/2026.md) · [2025 (8)](by-year/2025.md)
 
 ## Latest blog posts
 
@@ -32,3 +32,7 @@
 | 2026&#8209;09&#8209;03 | [E-Commerce Bench: Seven-Dimension Agent Evaluation of Long-Horizon E-Commerce Operations](../../../articles/qwen/2026/33577d137c27eff9e7ac/README.en.md) | [↗](https://qwen.ai/blog?id=e-commerce-bench) | [Chinese](../../../articles/qwen/2026/33577d137c27eff9e7ac/README.md) |
 | 2026&#8209;08&#8209;26 | [Qwen3.8-Flash-Next: A New Architecture, Towards Ultimate Cost-Efficiency](../../../articles/qwen/2026/b90ce025dc5cb9815d0d/README.en.md) | [↗](https://qwen.ai/blog?id=qwen3.8-flash-next) | [Chinese](../../../articles/qwen/2026/b90ce025dc5cb9815d0d/README.md) |
 | 2026&#8209;08&#8209;03 | [Qwen3.8-Max Released: Coding and Collaboration Demonstrations](../../../articles/qwen/2026/29578a85932db50f83bd/README.en.md) | [↗](https://qwen.ai/blog?id=qwen3.8) | [Chinese](../../../articles/qwen/2026/29578a85932db50f83bd/README.md) |
+| 2026&#8209;07&#8209;21 | [Qwen-Image-3.0: Rich Content, Authentic Details, Deep Knowledge](../../../articles/qwen/2026/20f3adc106bb4630636a/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-image-3.0) | [Chinese](../../../articles/qwen/2026/20f3adc106bb4630636a/README.md) |
+| 2026&#8209;06&#8209;23 | [Qwen-AgentWorld: Language World Models for General Agents](../../../articles/qwen/2026/c95c66e90efeaf3c7cb1/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-agentworld) | [Chinese](../../../articles/qwen/2026/c95c66e90efeaf3c7cb1/README.md) |
+| 2026&#8209;06&#8209;16 | [Qwen-Robot Suite: A Foundation Model Suite for Physical World Intelligence](../../../articles/qwen/2026/cd4aa99af2bc48545c52/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-robotsuite) | [Chinese](../../../articles/qwen/2026/cd4aa99af2bc48545c52/README.md) |
+| 2026&#8209;06&#8209;16 | [Qwen-RobotNav: A Scalable Navigation Model Designed for an Agentic Navigation System](../../../articles/qwen/2026/c7ead31637f05a18d146/README.en.md) | [↗](https://qwen.ai/blog?id=qwen-robotnav) | [Chinese](../../../articles/qwen/2026/c7ead31637f05a18d146/README.md) |

@@ -1,0 +1,44 @@
+{
+  "id": "324598de202cc4f25d51",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen-image-layered",
+  "title": "Qwen-Image-Layered: Layered Decomposition for Inherent Editablity",
+  "published_at": "2025-12-19",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2025-12-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:09+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen-image-layered",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-19",
+  "content_hash": "e68d29b4407995730015aceb20aaad9197c73bb81412365f190fc04987d92e75",
+  "word_count": 329,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen-image-layered",
+  "last_checked_at": "2026-11-16T08:39:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a model capable of decomposing an image into multiple RGBA layers. This layered representation unlocks inherent editability"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:11+00:00",
+  "content_updated_at": "2026-11-16T08:39:11+00:00",
+  "path": "articles/qwen/2025/324598de202cc4f25d51",
+  "classification_input_hash": "73a1d9d477825054688484351c7fa4089c5bbc53bf9d076e705e76160cc6f814"
+}

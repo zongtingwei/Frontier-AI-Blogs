@@ -4,14 +4,14 @@
 
 [OpenAI 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/openai/by-year/undated.md)
 
-**44 篇博客** · 中文摘要与原文链接
+**42 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
-| [🧠 大模型技术与能力](#llm) | 11 |
+| [🧠 大模型技术与能力](#llm) | 10 |
 | [💼 办公与生产力](#productivity) | 28 |
 | [🧬 生物医药与生命科学](#life-sciences) | 2 |
-| [📁 其他博客](#other) | 7 |
+| [📁 其他博客](#other) | 6 |
 
 点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
@@ -20,11 +20,10 @@
 ## 🧠 大模型技术与能力
 
 <details>
-<summary><strong>未标注日期</strong> · 11 篇</summary>
+<summary><strong>未标注日期</strong> · 10 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [OpenAI 对 NTIA 人工智能问责政策征询的意见](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) |
 | — | [Zalando 以 GPT‑4o mini 升级购物助手体验](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) | [↗](https://openai.com/index/zalando) |
 | — | [工作中的智能：网络安全](../../../../articles/openai/undated/e8eb89e203e7581591d1/README.md) | [↗](https://openai.com/business/learn/intelligence-at-work-cyber) |
 | — | [GPT‑4o 系统卡外部测试者致谢](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) |
@@ -117,7 +116,7 @@
 ## 📁 其他博客
 
 <details>
-<summary><strong>未标注日期</strong> · 7 篇</summary>
+<summary><strong>未标注日期</strong> · 6 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -125,7 +124,6 @@
 | — | [下载 Gartner 企业 AI 助手魔力象限报告](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) |
 | — | [Codex 获评 Gartner 企业 AI 编码智能体领导者](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |
 | — | [识别与阻断 AI 恶意使用](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
-| — | [OpenAI 对美国 AI 行动计划的政策建议](../../../../articles/openai/undated/5c738935151fe00f4928/README.md) | [↗](https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan) |
 | — | [下载董事会网络安全与 AI 指南](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
 | — | [OpenAI DevDay 2026 活动预告](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) | [↗](https://openai.com/index/devday-2026) |
 

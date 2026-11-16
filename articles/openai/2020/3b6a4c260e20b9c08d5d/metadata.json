@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:37.615Z",
   "title": "OpenAI API",
   "published_at": "2020-06-11",
-  "last_attempt_at": "2026-11-16T02:52:41+00:00",
+  "last_attempt_at": "2026-11-16T08:41:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-api",
@@ -35,8 +35,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-api",
-  "last_checked_at": "2026-11-13T05:06:11+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/openai-api",
+  "last_checked_at": "2026-11-16T08:41:52+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:11+00:00",
@@ -44,5 +44,29 @@
   "path": "articles/openai/2020/3b6a4c260e20b9c08d5d",
   "feed_published_at": "2020-06-11",
   "classification_input_hash": "9ebb4e45180014fe2d4a9d8f66684d9988df422b9728938aa8bf091eeb6b84e9",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "GPT‑3 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2009.11462",
+      "label": "University of Washington, and Allen Institute for AI ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "GPT‑3 paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/gpt-3/blob/master/model-card.md",
+      "label": "model card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2020-06-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

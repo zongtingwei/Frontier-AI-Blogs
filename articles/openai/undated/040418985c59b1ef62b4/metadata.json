@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/page/"
   ],
   "sitemap_lastmod": "2026-10-30T09:04:44.936Z",
-  "last_attempt_at": "2026-11-16T02:52:06+00:00",
+  "last_attempt_at": "2026-11-16T08:39:39+00:00",
   "title": "Detecting wildfires with ChatGPT",
   "published_at": null,
   "date_source": null,
@@ -31,13 +31,20 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/detecting-wildfires-early",
-  "last_checked_at": "2026-11-13T05:03:49+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/detecting-wildfires-early",
+  "last_checked_at": "2026-11-16T08:39:41+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:49+00:00",
   "content_updated_at": "2026-11-13T05:03:49+00:00",
   "path": "articles/openai/undated/040418985c59b1ef62b4",
-  "date_needs_recheck": true,
-  "classification_input_hash": "5c43c9d14878e8c30a969df0c5bd38b38be3e62ce3793a92c02cecb76b9111ea"
+  "classification_input_hash": "5c43c9d14878e8c30a969df0c5bd38b38be3e62ce3793a92c02cecb76b9111ea",
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

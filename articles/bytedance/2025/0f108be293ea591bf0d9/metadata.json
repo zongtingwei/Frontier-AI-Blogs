@@ -1,0 +1,44 @@
+{
+  "id": "0f108be293ea591bf0d9",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing",
+  "title": "Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing",
+  "published_at": "2025-10-23",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2025-10-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:12+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing",
+  "description": "Seed3D 1.0 Released: Generate High-Fidelity 3D Models from Single Images, Featuring SOTA Texturing",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-10-23",
+  "content_hash": "92d3cef50317f9003a5792fb4fc450651db6c7faf1450ba1ae09d4e03501adfc",
+  "word_count": 1679,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed3d-1-0-released-generate-high-fidelity-3d-models-from-single-images-featuring-sota-texturing",
+  "last_checked_at": "2026-11-16T08:39:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built on an innovative Diffusion Transformer (DiT) architecture and trained on large-scale datasets, Seed3D 1.0 can generate complete 3D models with detailed geometry, photorealistic textures"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:15+00:00",
+  "content_updated_at": "2026-11-16T08:39:15+00:00",
+  "path": "articles/bytedance/2025/0f108be293ea591bf0d9",
+  "classification_input_hash": "a68812048fd3d7c9dda77b504dd8fef20c51ab331aa3da214011f4b586451168"
+}

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:45.929Z",
   "title": "Introducing the Teen Safety Blueprint",
   "published_at": "2025-11-06",
-  "last_attempt_at": "2026-11-16T02:53:22+00:00",
+  "last_attempt_at": "2026-11-16T08:41:17+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
@@ -30,8 +30,8 @@
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-teen-safety-blueprint",
-  "last_checked_at": "2026-11-13T05:09:31+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-the-teen-safety-blueprint",
+  "last_checked_at": "2026-11-16T08:41:20+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:31+00:00",
@@ -39,5 +39,21 @@
   "path": "articles/openai/2025/8f309e2a6858057e2234",
   "feed_published_at": "2025-11-06",
   "classification_input_hash": "a63a0d79598b8d0b5ba7649139e20dd021f238c11c5656fbcaf83d594d1a0a7d",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/OAI%20Teen%20Safety%20Blueprint.pdf",
+      "label": "Read the blueprint (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/OAI%20Teen%20Safety%20Blueprint.pdf",
+      "label": "Teen Safety Blueprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-06",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

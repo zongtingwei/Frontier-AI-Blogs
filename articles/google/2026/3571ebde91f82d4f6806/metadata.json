@@ -1,0 +1,45 @@
+{
+  "id": "3571ebde91f82d4f6806",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Create, preview, and edit files directly in the Gemini app",
+  "published_at": "2026-10-29",
+  "feed_updated_at": "2026-10-29T11:43:11.754-07:00",
+  "feed_published_at": "2026-10-29",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:51+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "ff1d888ad0216cd8e38b3f3b7aa300626fe556a4cec8e7ff6311fad178ac863e",
+  "word_count": 361,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
+  "last_checked_at": "2026-11-16T08:38:54+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Generate structured trackers, tables, and data models from a prompt, preview them in Gemini, and open them directly in Google Sheets."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:54+00:00",
+  "content_updated_at": "2026-11-16T08:38:54+00:00",
+  "path": "articles/google/2026/3571ebde91f82d4f6806",
+  "classification_input_hash": "5b7f0180d9f55448ea0e472ca9792f62b5ae0b831719574edbec47347f7f7e95"
+}

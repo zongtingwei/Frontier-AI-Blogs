@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-16T07:31:48+00:00",
+  "generated_at": "2026-11-16T08:52:00+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-16T07:24:19+00:00",
-    "finished_at": "2026-11-16T07:24:47+00:00",
-    "mode": "frontier-bootstrap",
+    "started_at": "2026-11-16T08:37:17+00:00",
+    "finished_at": "2026-11-16T08:41:55+00:00",
+    "mode": "daily",
     "status": "partial",
-    "discovered": 3141,
-    "archived": 3139,
-    "pending": 328,
-    "new": 23,
-    "updated": 0,
-    "failures": 0
+    "discovered": 3222,
+    "archived": 3220,
+    "pending": 2,
+    "new": 81,
+    "updated": 3,
+    "failures": 2
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -35,6 +35,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://openai.com/news/",
         "https://openai.com/news/rss.xml",
         "https://openai.com/sitemap.xml/science/"
       ],
@@ -91,6 +92,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://openai.com/news/",
         "https://openai.com/news/rss.xml",
         "https://openai.com/sitemap.xml/product/"
       ],
@@ -159,15 +161,15 @@
       "description": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
       "published_at": "2026-11-12",
       "first_seen_at": "2026-11-13T05:14:35+00:00",
-      "content_updated_at": "2026-11-13T05:15:30+00:00",
+      "content_updated_at": "2026-11-16T08:39:26+00:00",
       "canonical_url": "https://openai.com/business/customer-stories/amplitude",
-      "content_hash": "26819057cba926ce5b900330a8867ed407ac48f9992c3ad67b1aa27ffcec65d4",
+      "content_hash": "b9193044dc27ad83b6ce3d2a53a458dda20f0122641cc6ee7aca812b5afdd7da",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/openai/2026/67672a694e389b29af55",
-      "word_count": 1061,
+      "word_count": 1065,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -353,15 +355,15 @@
       "description": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
       "published_at": "2026-11-10",
       "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:06:01+00:00",
+      "content_updated_at": "2026-11-16T08:39:30+00:00",
       "canonical_url": "https://openai.com/index/cogent-security",
-      "content_hash": "b0a7d7aeaee1933cef507507db9e49147ea1ec2a25d69e5cd5d3cabeca8f8b24",
+      "content_hash": "19bb11f82e6404eab5c9428502457da71ccb84d85d0a3a3c14508cb3f2143518",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/openai/2026/37e4452e64c861cffe83",
-      "word_count": 985,
+      "word_count": 987,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -450,6 +452,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://openai.com/news/",
         "https://openai.com/news/rss.xml",
         "https://openai.com/sitemap.xml/science/"
       ],

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T20:19:32.472Z",
   "title": "Intuit and OpenAI join forces on new AI-powered experiences",
   "published_at": "2025-11-18",
-  "last_attempt_at": "2026-11-16T02:53:06+00:00",
+  "last_attempt_at": "2026-11-16T08:41:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/intuit-partnership",
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/intuit-partnership",
-  "last_checked_at": "2026-11-13T05:08:21+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/intuit-partnership",
+  "last_checked_at": "2026-11-16T08:41:18+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:21+00:00",
@@ -41,5 +41,13 @@
   "path": "articles/openai/2025/7020586b596b14ca636b",
   "feed_published_at": "2025-11-18",
   "classification_input_hash": "4fdcf4f1441ea610e5fd7db9be1005cc9d67b18a826d0006e1845f701361ad68",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-18",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

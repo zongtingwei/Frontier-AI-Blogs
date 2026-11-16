@@ -12,8 +12,8 @@
   "sitemap_lastmod": "2026-11-14T12:44:26.870Z",
   "title": "Why teens deserve access to safe AI",
   "published_at": "2026-07-16",
-  "last_attempt_at": "2026-11-16T02:54:24+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/why-teens-deserve-access-safe-ai",
+  "last_attempt_at": "2026-11-16T08:40:25+00:00",
+  "last_error": null,
   "path": "articles/openai/2026/a907415b440a72c97ae1",
   "feed_published_at": "2026-07-16",
   "date_source": "official_feed",
@@ -41,11 +41,28 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
-  "last_checked_at": "2026-11-13T05:15:52+00:00",
+  "last_checked_at": "2026-11-16T08:40:28+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:52+00:00",
   "content_updated_at": "2026-11-13T05:15:52+00:00",
   "classification_input_hash": "4beeae0e9031ce05ca995f32c49973d1ce1ec49ee3b0e4ca3e2467b20b8d6c88",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/a-family-guide-to-help-teens-use-ai-responsibly.pdf",
+      "label": "A Family Guide to Help Teens Use AI Responsibly ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/tips-for-talking-to-your-teen-about-ai.pdf",
+      "label": "Tips for talking to your teen about AI ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/chatgpt-at-home.pdf",
+      "label": "Tips for parents using ChatGPT ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

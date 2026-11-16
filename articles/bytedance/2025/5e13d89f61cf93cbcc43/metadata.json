@@ -1,0 +1,51 @@
+{
+  "id": "5e13d89f61cf93cbcc43",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate",
+  "title": "ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate",
+  "published_at": "2025-06-06",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2025-06-06",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:16+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate",
+  "description": "ByteDance Released Image Editing Model SeedEdit 3.0: Enhanced Image Consistency and Usability Rate",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2506.05083"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2506.05083",
+      "label": "https://arxiv.org/pdf/2506.05083"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-06-06",
+  "content_hash": "885eefec3d1bcf6683fc49405efc6dad233e44eff387f28374a9122bf2e5c28f",
+  "word_count": 2218,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate",
+  "last_checked_at": "2026-11-16T08:39:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Built upon the text-to-image (T2I) model Seedream 3.0, SeedEdit 3.0 employs diverse data merging methods and a set of specialized reward models."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:19+00:00",
+  "content_updated_at": "2026-11-16T08:39:19+00:00",
+  "path": "articles/bytedance/2025/5e13d89f61cf93cbcc43",
+  "classification_input_hash": "4c2a2b340e5159448e3d2b186918bf8bc4414ce28baeb2eb12d15089c6c1475a"
+}

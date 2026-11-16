@@ -1,0 +1,56 @@
+{
+  "id": "28f10a2ec778051bfb1a",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game",
+  "title": "First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game",
+  "published_at": "2025-05-13",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/foundation"
+  ],
+  "feed_published_at": "2025-05-13",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game",
+  "description": "First Release of Seed VLM Tech Report: Comprehensive Solutions for Image, Video, GUI, and Game",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2505.07062",
+    "https://github.com/ByteDance-Seed/Seed1.5-VL"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2505.07062",
+      "label": "https://arxiv.org/abs/2505.07062"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed1.5-VL",
+      "label": "https://github.com/ByteDance-Seed/Seed1.5-VL"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-05-13",
+  "content_hash": "d6d86029f4b6da0932326ce367958958187e48042561b206e4182712b63ebe1d",
+  "word_count": 1509,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game",
+  "last_checked_at": "2026-11-16T08:39:20+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed1.5-VL is the latest visual-language multimodal large model released by ByteDance's Seed team."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:20+00:00",
+  "content_updated_at": "2026-11-16T08:39:20+00:00",
+  "path": "articles/bytedance/2025/28f10a2ec778051bfb1a",
+  "classification_input_hash": "a191af54be27b9572d4bb0d2d22beade85c154d5a8f04024e9323c29189824c3"
+}

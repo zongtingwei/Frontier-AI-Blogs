@@ -1,0 +1,45 @@
+{
+  "id": "969a7c2b77873a8f1c85",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Extract audio tracks in Google Vids",
+  "published_at": "2026-10-23",
+  "feed_updated_at": "2026-10-23T09:26:52.403-07:00",
+  "feed_published_at": "2026-10-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "8fed263fc570f548768812e5d676372060c70a802e0888e4e16b23ba17eab818",
+  "word_count": 245,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/extract-audio-tracks-in-google-vids.html",
+  "last_checked_at": "2026-11-16T08:38:56+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can extract a video's audio as a standalone clip that can play under other video tracks or span freely across multiple scenes on your timeline"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:56+00:00",
+  "content_updated_at": "2026-11-16T08:38:56+00:00",
+  "path": "articles/google/2026/969a7c2b77873a8f1c85",
+  "classification_input_hash": "336d3f42ad05676293d25c09a15283e3da12bd65e731ebf14a20e03565d8644f"
+}

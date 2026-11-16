@@ -9,9 +9,9 @@
 | 年份 | 博客数 |
 | :--- | ---: |
 | [2026](#2026) | 613 |
-| [2025](#2025) | 366 |
+| [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
-| [2023](#2023) | 69 |
+| [2023](#2023) | 70 |
 | [2022](#2022) | 37 |
 | [2021](#2021) | 20 |
 | [2020](#2020) | 15 |
@@ -20,7 +20,7 @@
 | [2017](#2017) | 44 |
 | [2016](#2016) | 25 |
 | [2015](#2015) | 1 |
-| [未标注日期](#未标注日期) | 44 |
+| [未标注日期](#未标注日期) | 42 |
 
 ## 2026
 
@@ -39,7 +39,7 @@
 | 2026&#8209;11&#8209;12 | [支持人工智能与儿童安全研究](../../../articles/openai/2026/d7c1da8cb7dc41da688b/README.md) | [↗](https://openai.com/index/children-first-declaration) |
 | 2026&#8209;11&#8209;12 | [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) |
 | 2026&#8209;11&#8209;12 | [Gondola 借助 Codex 扩大开发产出，营收同比翻倍](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) | [↗](https://openai.com/business/customer-stories/gondola) |
-| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 将产品改进交付时间缩至一至两天](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
+| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
 | 2026&#8209;11&#8209;12 | [Gilbert + Tobin 如何用 AI 重新思考律所业务](../../../articles/openai/2026/65b96c238445cdedc96b/README.md) | [↗](https://openai.com/index/gilbert-tobin-sam-nickless) |
 | 2026&#8209;11&#8209;12 | [Holiday Extras 借助 Codex 重新思考软件开发的可能性](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) |
 | 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |
@@ -48,7 +48,7 @@
 | 2026&#8209;11&#8209;10 | [推出 Businesses in ChatGPT 商家功能](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
 | 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
 | 2026&#8209;11&#8209;10 | [弥合教育中的 AI 使用指导缺口](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) |
-| 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 为企业构建网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
+| 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 模型构建企业网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
 | 2026&#8209;11&#8209;10 | [帮助照护者在日常生活中使用 AI](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) |
 | 2026&#8209;11&#8209;10 | [推进语音智能体：四个 GPT‑Live 应用的构建实践](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) |
 | 2026&#8209;11&#8209;09 | [ChatGPT Enterprise 上架 AWS Marketplace](../../../articles/openai/2026/caa9073cefb43725f1a5/README.md) | [↗](https://openai.com/index/chatgpt-enterprise-aws-marketplace) |
@@ -885,7 +885,7 @@
 ## 2025
 
 <details>
-<summary>查看 366 篇博客</summary>
+<summary>查看 367 篇博客</summary>
 
 <details>
 <summary><strong>2025-12（1–25 / 45）</strong> · 25 篇</summary>
@@ -1297,7 +1297,7 @@
 </details>
 
 <details>
-<summary><strong>2025-03</strong> · 21 篇</summary>
+<summary><strong>2025-03</strong> · 22 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1315,6 +1315,7 @@
 | 2025&#8209;03&#8209;18 | [ChatGPT 企业应用更新：2025年3月](../../../articles/openai/2025/84d16901341528e860b5/README.md) | [↗](https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025) |
 | 2025&#8209;03&#8209;18 | [EliseAI 如何用 AI 提升住房与医疗行业效率](../../../articles/openai/2025/1c657592b9ae9349bd8b/README.md) | [↗](https://openai.com/index/eliseai-minna-song) |
 | 2025&#8209;03&#8209;14 | [法院驳回马斯克最新请求：OpenAI 的回应](../../../articles/openai/2025/a14828a5864e54cbd365/README.md) | [↗](https://openai.com/index/court-rejects-elon) |
+| 2025&#8209;03&#8209;13 | [OpenAI 对美国 AI 行动计划的政策建议](../../../articles/openai/2025/5c738935151fe00f4928/README.md) | [↗](https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan) |
 | 2025&#8209;03&#8209;12 | [LY Corporation：将 OpenAI 融入用户服务与内部工作](../../../articles/openai/2025/ea9377b7c4790f055095/README.md) | [↗](https://openai.com/index/ly-corporation) |
 | 2025&#8209;03&#8209;11 | [构建智能体的新工具：Responses API与Agents SDK](../../../articles/openai/2025/bd68567228d606f30c64/README.md) | [↗](https://openai.com/index/new-tools-for-building-agents) |
 | 2025&#8209;03&#8209;10 | [通过思维链监控识别前沿推理模型的不当行为](../../../articles/openai/2025/62125fff56fe4d11f6b2/README.md) | [↗](https://openai.com/index/chain-of-thought-monitoring) |
@@ -1697,7 +1698,7 @@
 ## 2023
 
 <details>
-<summary>查看 69 篇博客</summary>
+<summary>查看 70 篇博客</summary>
 
 <details>
 <summary><strong>2023-12</strong> · 5 篇</summary>
@@ -1785,7 +1786,7 @@
 </details>
 
 <details>
-<summary><strong>2023-06</strong> · 6 篇</summary>
+<summary><strong>2023-06</strong> · 7 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -1794,6 +1795,7 @@
 | 2023&#8209;06&#8209;22 | [Sam Altman 向美国参议院提交的书面证词](../../../articles/openai/2023/8b34baa53d1175e6c35c/README.md) | [↗](https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate) |
 | 2023&#8209;06&#8209;22 | [Sam Altman 参议院听证会书面补充答复](../../../articles/openai/2023/4327627febfab24d4396/README.md) | [↗](https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record) |
 | 2023&#8209;06&#8209;13 | [函数调用及其他 API 更新](../../../articles/openai/2023/6b76b870b4ae29afc95d/README.md) | [↗](https://openai.com/index/function-calling-and-other-api-updates) |
+| 2023&#8209;06&#8209;12 | [OpenAI 对 NTIA 人工智能问责政策征询的意见](../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) |
 | 2023&#8209;06&#8209;01 | [OpenAI 网络安全资助计划](../../../articles/openai/2023/5d09182746369af4085f/README.md) | [↗](https://openai.com/index/openai-cybersecurity-grant-program) |
 
 </details>
@@ -2756,14 +2758,13 @@
 ## 未标注日期
 
 <details>
-<summary>查看 44 篇博客</summary>
+<summary>查看 42 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期（1–25 / 44）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 42）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [OpenAI 对 NTIA 人工智能问责政策征询的意见](../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) |
 | — | [Zalando 以 GPT‑4o mini 升级购物助手体验](../../../articles/openai/undated/ea7e93607e815b640b53/README.md) | [↗](https://openai.com/index/zalando) |
 | — | [工作中的智能：网络安全](../../../articles/openai/undated/e8eb89e203e7581591d1/README.md) | [↗](https://openai.com/business/learn/intelligence-at-work-cyber) |
 | — | [借助 Codex 探索新的黑洞模拟方法](../../../articles/openai/undated/d42f4c4a66c858344c52/README.md) | [↗](https://openai.com/index/creating-new-simulations-black-holes) |
@@ -2788,16 +2789,15 @@
 | — | [Codex 获评 Gartner 企业 AI 编码智能体领导者](../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |
 | — | [下载面向数据团队的 ChatGPT Work 指南](../../../articles/openai/undated/681b4eeb117e135e38de/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) |
 | — | [识别与阻断 AI 恶意使用](../../../articles/openai/undated/661b1216b480a70cab7f/README.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) |
+| — | [下载面向财务团队的 ChatGPT Work 指南](../../../articles/openai/undated/5f779041761db7b32844/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（26–44 / 44）</strong> · 19 篇</summary>
+<summary><strong>未标注日期（26–42 / 42）</strong> · 17 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| — | [下载面向财务团队的 ChatGPT Work 指南](../../../articles/openai/undated/5f779041761db7b32844/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) |
-| — | [OpenAI 对美国 AI 行动计划的政策建议](../../../articles/openai/undated/5c738935151fe00f4928/README.md) | [↗](https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan) |
 | — | [下载董事会网络安全与 AI 指南](../../../articles/openai/undated/4b7e171af05715ebe699/README.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) |
 | — | [DALL·E 2：从自然语言生成图像](../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) | [↗](https://openai.com/index/dall-e-2) |
 | — | [Sora：从文本生成视频](../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) | [↗](https://openai.com/index/sora) |

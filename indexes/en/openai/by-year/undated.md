@@ -4,14 +4,14 @@
 
 [OpenAI blogs](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/openai/by-year/undated.md)
 
-**44 blog posts** · English summaries and archived originals
+**42 blog posts** · English summaries and archived originals
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](#llm) | 11 |
+| [🧠 LLM research & capabilities](#llm) | 10 |
 | [💼 Work & productivity](#productivity) | 28 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 2 |
-| [📁 Other blog posts](#other) | 7 |
+| [📁 Other blog posts](#other) | 6 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -20,11 +20,10 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 🧠 LLM research & capabilities
 
 <details>
-<summary><strong>Undated</strong> · 11 blog posts</summary>
+<summary><strong>Undated</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| — | [Comment on NTIA AI Accountability Policy](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.en.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) | [Chinese](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) |
 | — | [Zalando boosts the customer experience with its Assistant, powered by GPT-4o mini](../../../../articles/openai/undated/ea7e93607e815b640b53/README.en.md) | [↗](https://openai.com/index/zalando) | [Chinese](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) |
 | — | [Intelligence at Work: Cyber](../../../../articles/openai/undated/e8eb89e203e7581591d1/README.en.md) | [↗](https://openai.com/business/learn/intelligence-at-work-cyber) | [Chinese](../../../../articles/openai/undated/e8eb89e203e7581591d1/README.md) |
 | — | [GPT-4o System Card External Testers Acknowledgements](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.en.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) | [Chinese](../../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) |
@@ -117,7 +116,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 7 blog posts</summary>
+<summary><strong>Undated</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -125,7 +124,6 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [Download the Gartner ® Magic Quadrant™ for Enterprise AI Assistants](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-enterprise-ai-assistants-leader) | [Chinese](../../../../articles/openai/undated/ae8c199b25ef4069d00e/README.md) |
 | — | [Get access to OpenAI on AWS](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) | [Chinese](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) |
 | — | [Disrupting malicious uses of AI](../../../../articles/openai/undated/661b1216b480a70cab7f/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) | [Chinese](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) |
-| — | [OpenAI&#x27;s proposals for the U.S. AI Action Plan](../../../../articles/openai/undated/5c738935151fe00f4928/README.en.md) | [↗](https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan) | [Chinese](../../../../articles/openai/undated/5c738935151fe00f4928/README.md) |
 | — | [Download the board guide to cybersecurity and AI](../../../../articles/openai/undated/4b7e171af05715ebe699/README.en.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) | [Chinese](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) |
 | — | [Announcing OpenAI DevDay 2026](../../../../articles/openai/undated/310a679aab34e351a6d5/README.en.md) | [↗](https://openai.com/index/devday-2026) | [Chinese](../../../../articles/openai/undated/310a679aab34e351a6d5/README.md) |
 

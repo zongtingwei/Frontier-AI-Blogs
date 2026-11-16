@@ -33,7 +33,7 @@
 <td width="33%" valign="top">
 <img src="assets/logos/google.jpeg" width="48" alt="Google" />
 <h3>Google</h3>
-<p><strong data-company="google">32 篇博客</strong></p>
+<p><strong data-company="google">58 篇博客</strong></p>
 <a href="indexes/zh/google/README.md">开始阅读 →</a> · <a href="indexes/zh/google/by-year/README.md">按年份</a>
 </td>
 </tr>
@@ -41,7 +41,7 @@
 <td width="33%" valign="top">
 <img src="assets/logos/qwen.png" width="28" height="28" alt="阿里 Qwen" />
 <h3>阿里 Qwen</h3>
-<p><strong data-company="qwen">8 篇博客</strong></p>
+<p><strong data-company="qwen">41 篇博客</strong></p>
 <a href="indexes/zh/qwen/README.md">开始阅读 →</a> · <a href="indexes/zh/qwen/by-year/README.md">按年份</a>
 </td>
 <td width="33%" valign="top">
@@ -53,7 +53,7 @@
 <td width="33%" valign="top">
 <img src="assets/logos/bytedance.png" width="44" alt="字节豆包" />
 <h3>字节豆包</h3>
-<p><strong data-company="bytedance">16 篇博客</strong></p>
+<p><strong data-company="bytedance">38 篇博客</strong></p>
 <a href="indexes/zh/bytedance/README.md">开始阅读 →</a> · <a href="indexes/zh/bytedance/by-year/README.md">按年份</a>
 </td>
 </tr>

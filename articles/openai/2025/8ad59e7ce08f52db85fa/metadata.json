@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:23.431Z",
   "title": "Operation “Wrong Number”: AI-assisted task scam",
   "published_at": "2025-06-01",
-  "last_attempt_at": "2026-11-16T02:53:19+00:00",
+  "last_attempt_at": "2026-11-16T08:41:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
-  "last_checked_at": "2026-11-13T05:09:23+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-malicious-uses-of-ai-wrong-number",
+  "last_checked_at": "2026-11-16T08:41:35+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:23+00:00",
@@ -43,5 +43,17 @@
   "path": "articles/openai/2025/8ad59e7ce08f52db85fa",
   "feed_published_at": "2025-06-01",
   "classification_input_hash": "a7a2639b937b9df8372ec08ccec84eef2c6f4fa0fe6370ce54cbb168704c0d7b",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/threat-intelligence-reports/5f73af09-a3a3-4a55-992e-069237681620/disrupting-malicious-uses-of-ai-june-2025.pdf",
+      "label": "June 2025 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-06-01",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

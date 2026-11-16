@@ -1,0 +1,49 @@
+# New Gemini tools for small business owners
+
+Source: https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners
+
+# New Gemini tools for small business owners
+
+!["Your brand, your tools, all in one place" banner featuring three feature highlights: "Create image styles for your brand," "Customize Gemini with apps and skills," and "Create content with templates."](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/October_Gemini_VSB_hero.width-200.format-webp.webp) 
+
+Tens of millions of small business owners are using Gemini today to brainstorm future products, manage customer feedback, and analyze business performance. Today, we’re announcing new tools designed to give these entrepreneurs their time back so they can focus on what started it all: their passion.
+
+## A central hub for small businesses owners, all in Gemini
+
+We’re introducing a new business landing page designed to help small business owners streamline their daily tasks. From this central hub, they can build their brand, analyze finances, understand customer insights, and more.
+
+We’re also making it easy to connect Gemini to Google tools like Google Business Profile, Google Ads, and Google Workspace, as well as third-party connected apps like Adobe, Canva, Dropbox, Shopify, Wix, Zoho, and Xero.
+
+## On-brand visuals
+
+Businesses can now define their brand style in Gemini by uploading their website, brand kit, fonts, or color palettes. When paired with the power of Nano Banana 2.1 (our latest image generation model), Gemini can now deliver end-to-end visual results for new product launches or ongoing marketing campaigns. Gemini retains this visual style, allowing owners to easily generate cohesive, on-brand assets without having to repeatedly upload their style guidelines.
+
+## Real-time financial insights
+
+Gemini can turn messy spreadsheets, receipts, and purchase records into clear financial graphics and interactive models in seconds. Instead of decoding numbers on their own, small business owners can receive financial insights in a more natural way.
+
+## Stories from small business owners around the world
+
+![A woman with long brown hair wearing a denim apron sits in a wicker chair in front of shelves filled with pottery.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Blue_Clementine.png) 
+
+In Bordeaux, France, ceramicist Morgane grows her company, [Bleu Clémentine](https://www.youtube.com/watch?v=S6ApN3dJQgM), with the support of Gemini. She uses it to write product descriptions, newsletters, and catchy hooks for social media, saving her two to three hours every day — time she reinvests directly into crafting her beautiful tableware and home decor.
+
+![A farmer in a white polo shirt](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Indian_Farmer_NEW.png) 
+
+In Maharashtra, India, farmer and creator [Santosh Jadhav](https://www.instagram.com/indianfarmer/?hl=en) transformed his traditional fields into a thriving ginger farm. With no formal training or local mentors, [he used Gemini](https://www.instagram.com/p/DZMP2GkjecL/) as his virtual agronomist to evaluate soil suitability, calculate precise seed requirements, and draft a comprehensive investment budget. He shares his tech-driven farming journey online, demystifying AI to show how easily it can elevate everyday agriculture and empower grassroots solopreneurs to integrate technology into their day-to-day businesses.
+
+![A woman with long brown hair smiles while sitting at a desk in a bright, modern room with a closet in the background.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Patricia_Morias.png) 
+
+In Goiânia, Brazil, personal organizer [Patricia Morais](https://www.instagram.com/pathymorais.organizer/) helps clients bring peace and harmony to their spaces, offering everything from full home organization to digital decluttering. After relocating to Goiânia, she built her local visibility with Google Business Profile and uses Gemini to streamline customer service and content creation — freeing up time to innovate with accessible solutions like clothing QR codes for people with visual impairments.
+
+![Four young men walking together outdoors, each holding a soccer ball, in front of a wall.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Barelz_Arena.png) 
+
+In Jakarta, Indonesia [Gumilang transformed a neglected space](https://www.youtube.com/watch?v=WED6ihn1MAA&list=PLCTG-qdfTxdQ&index=5) under train tracks into [Barelz Arena](https://www.instagram.com/barelz.arena/), a vibrant sports and entertainment hub. With no experience in branding or sports, he used Gemini as his strategic partner to create a unique ”Brazilian-street” visual style, design merchandise, and draft brand partnership proposals. Today, this high-energy space brings new life to the area while supporting local job creation and community welfare.
+
+![Two cheeseburgers with pickles sit on branded paper, accompanied by metal cups of fries and chicken nuggets.](https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Burger__Butcher.png) 
+
+In New Jersey, USA, Josh runs [Burger & Butcher](https://burgerandbutcher.com/), an independent restaurant and retail butcher shop specializing in grass-fed smash burgers, beef-tallow fries, and 100% seed-oil-free cooking. Operating a single location with no dedicated marketing team, Josh uses Gemini and a connected Google Business Profile between shifts to track local search and Maps performance, craft weekend updates tied to neighborhood events, and analyze regional flavor trends to shape a new breakfast program and take-home butcher counter offerings.
+
+The business landing page, marketing and finance skills, and new connected apps are beginning to roll out in the coming days globally for all Gemini app users.
+
+And for larger businesses looking to scale AI across teams with centralized administrative controls, advanced data governance, and enterprise-grade security, explore [Gemini for your business](https://cloud.google.com/gemini-enterprise?e=48754805).

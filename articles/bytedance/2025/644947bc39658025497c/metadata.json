@@ -1,0 +1,66 @@
+{
+  "id": "644947bc39658025497c",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source",
+  "title": "Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source",
+  "published_at": "2025-04-14",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/frontier-research"
+  ],
+  "feed_published_at": "2025-04-14",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:18+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source",
+  "description": "Multi-SWE-bench: First Multilingual Code Fix Benchmark Open Source",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/2504.02605",
+    "https://github.com/multi-swe-bench/multi-swe-bench",
+    "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-RL",
+    "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2504.02605",
+      "label": "https://arxiv.org/abs/2504.02605"
+    },
+    {
+      "url": "https://github.com/multi-swe-bench/multi-swe-bench",
+      "label": "https://github.com/multi-swe-bench/multi-swe-bench"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench",
+      "label": "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-bench"
+    },
+    {
+      "url": "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-RL",
+      "label": "https://huggingface.co/datasets/ByteDance-Seed/Multi-SWE-RL"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-04-14",
+  "content_hash": "085f4124cfac903742900ea60cce512e302db51ab3ccb805d1dccf3c4bf71b7a",
+  "word_count": 1848,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source",
+  "last_checked_at": "2026-11-16T08:39:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "can be used to evaluate and improve \"self-debugging\" capabilities of the large model"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:21+00:00",
+  "content_updated_at": "2026-11-16T08:39:21+00:00",
+  "path": "articles/bytedance/2025/644947bc39658025497c",
+  "classification_input_hash": "d2941bfc7d82b2e786010ad872af5ffb74d409627792da0d7494decb76c719e3"
+}
