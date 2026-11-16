@@ -16,48 +16,50 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 
 ## Browse by company
 
+<!-- company-cards:start -->
 <table>
 <tr>
-<td width="33%" valign="top">
-<img src="assets/logos/openai.svg" width="28" height="28" alt="OpenAI" />
-<h3>OpenAI</h3>
-<p><strong data-company="openai">1,491 blog posts</strong></p>
-<a href="indexes/en/openai/README.md">Browse →</a> · <a href="indexes/en/openai/by-year/README.md">By year</a>
+<td width="33%" align="center" valign="top">
+<p align="center"><img src="assets/logos/cards/openai.svg" width="56" height="56" alt="OpenAI" /></p>
+<h3 align="center">OpenAI</h3>
+<p align="center"><strong data-company="openai">1,491 blogs</strong></p>
+<p align="center"><a href="indexes/en/openai/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/openai/by-year/README.md">By&nbsp;year</a></p>
 </td>
-<td width="33%" valign="top">
-<img src="assets/logos/anthropic.svg" width="28" height="28" alt="Anthropic" />
-<h3>Anthropic</h3>
-<p><strong data-company="anthropic">1,231 blog posts</strong></p>
-<a href="indexes/en/anthropic/README.md">Browse →</a> · <a href="indexes/en/anthropic/by-year/README.md">By year</a>
+<td width="33%" align="center" valign="top">
+<p align="center"><img src="assets/logos/cards/anthropic.svg" width="56" height="56" alt="Anthropic" /></p>
+<h3 align="center">Anthropic</h3>
+<p align="center"><strong data-company="anthropic">1,231 blogs</strong></p>
+<p align="center"><a href="indexes/en/anthropic/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/anthropic/by-year/README.md">By&nbsp;year</a></p>
 </td>
-<td width="33%" valign="top">
-<img src="assets/logos/google.jpeg" width="48" alt="Google" />
-<h3>Google</h3>
-<p><strong data-company="google">58 blog posts</strong></p>
-<a href="indexes/en/google/README.md">Browse →</a> · <a href="indexes/en/google/by-year/README.md">By year</a>
+<td width="33%" align="center" valign="top">
+<p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
+<h3 align="center">Google</h3>
+<p align="center"><strong data-company="google">58 blogs</strong></p>
+<p align="center"><a href="indexes/en/google/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/google/by-year/README.md">By&nbsp;year</a></p>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<img src="assets/logos/qwen.png" width="28" height="28" alt="Alibaba Qwen" />
-<h3>Alibaba Qwen</h3>
-<p><strong data-company="qwen">41 blog posts</strong></p>
-<a href="indexes/en/qwen/README.md">Browse →</a> · <a href="indexes/en/qwen/by-year/README.md">By year</a>
+<td width="33%" align="center" valign="top">
+<p align="center"><img src="assets/logos/cards/qwen.svg" width="56" height="56" alt="Alibaba Qwen" /></p>
+<h3 align="center">Alibaba&nbsp;Qwen</h3>
+<p align="center"><strong data-company="qwen">41 blogs</strong></p>
+<p align="center"><a href="indexes/en/qwen/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/qwen/by-year/README.md">By&nbsp;year</a></p>
 </td>
-<td width="33%" valign="top">
-<img src="assets/logos/tencent.png" width="28" height="28" alt="Tencent Hunyuan" />
-<h3>Tencent Hunyuan</h3>
-<p><strong data-company="tencent">12 blog posts</strong></p>
-<a href="indexes/en/tencent/README.md">Browse →</a> · <a href="indexes/en/tencent/by-year/README.md">By year</a>
+<td width="33%" align="center" valign="top">
+<p align="center"><img src="assets/logos/cards/tencent.svg" width="56" height="56" alt="Tencent Hunyuan" /></p>
+<h3 align="center">Tencent&nbsp;Hunyuan</h3>
+<p align="center"><strong data-company="tencent">12 blogs</strong></p>
+<p align="center"><a href="indexes/en/tencent/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/tencent/by-year/README.md">By&nbsp;year</a></p>
 </td>
-<td width="33%" valign="top">
-<img src="assets/logos/bytedance.png" width="44" alt="ByteDance Seed" />
-<h3>ByteDance Seed</h3>
-<p><strong data-company="bytedance">38 blog posts</strong></p>
-<a href="indexes/en/bytedance/README.md">Browse →</a> · <a href="indexes/en/bytedance/by-year/README.md">By year</a>
+<td width="33%" align="center" valign="top">
+<p align="center"><img src="assets/logos/cards/bytedance.svg" width="56" height="56" alt="ByteDance Seed" /></p>
+<h3 align="center">ByteDance&nbsp;Seed</h3>
+<p align="center"><strong data-company="bytedance">38 blogs</strong></p>
+<p align="center"><a href="indexes/en/bytedance/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/bytedance/by-year/README.md">By&nbsp;year</a></p>
 </td>
 </tr>
 </table>
+<!-- company-cards:end -->
 
 Google includes Gemini, Workspace and DeepMind. Google, Qwen, Hunyuan and Seed prioritize recent posts while historical coverage is expanded.
 

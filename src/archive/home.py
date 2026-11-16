@@ -1,7 +1,29 @@
 """Refresh homepage counts without replacing the reader-facing design."""
 import re
+from html import escape
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from archive.publishers import LABELS, EN_LABELS
+
+
+def company_cards(counts, language):
+    """GitHub-safe cards: square logo assets and identical block structure."""
+    labels = LABELS if language == 'zh' else EN_LABELS
+    read, years, unit = ('开始阅读', '按年份', '篇博客') if language == 'zh' else ('Read blogs', 'By year', 'blogs')
+    lines = ['<!-- company-cards:start -->', '<table>']
+    for offset in (0, 3):
+        lines.append('<tr>')
+        for publisher in list(labels)[offset:offset + 3]:
+            name = escape(labels[publisher]).replace(' ', '&nbsp;')
+            root = f'indexes/{language}/{publisher}'
+            lines += ['<td width="33%" align="center" valign="top">',
+                f'<p align="center"><img src="assets/logos/cards/{publisher}.svg" width="56" height="56" alt="{escape(labels[publisher])}" /></p>',
+                f'<h3 align="center">{name}</h3>',
+                f'<p align="center"><strong data-company="{publisher}">{counts[publisher]:,} {unit}</strong></p>',
+                f'<p align="center"><a href="{root}/README.md">{read.replace(" ", "&nbsp;")}&nbsp;→</a>&nbsp;·&nbsp;<a href="{root}/by-year/README.md">{years.replace(" ", "&nbsp;")}</a></p>',
+                '</td>']
+        lines.append('</tr>')
+    return '\n'.join(lines + ['</table>', '<!-- company-cards:end -->'])
 
 
 def refresh(records, root):
@@ -14,6 +36,8 @@ def refresh(records, root):
         if not page.exists():
             continue
         text = page.read_text()
+        text = re.sub(r'<!-- company-cards:start -->.*?<!-- company-cards:end -->',
+                      lambda _: company_cards(counts, language), text, flags=re.S)
         text = re.sub(r'(?<=/badge/BLOGS-)[0-9%Cc,]+(?=-)', total.replace(',', '%2C'), text)
         text = re.sub(r'alt="[\d,]+ archived blog posts"', f'alt="{total} archived blog posts"', text)
         i = iter([f'{counts[p]:,}' for p in ('openai', 'anthropic')])

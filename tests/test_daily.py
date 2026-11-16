@@ -203,7 +203,7 @@ def test_readme_counts_refresh_without_losing_design(tmp_path):
         text = (tmp_path / name).read_text()
         if 'BLOGS-' in Path(name).read_text():
             assert 'BLOGS-1-' in text and 'alt="1 archived blog posts"' in text
-        assert '<img src="assets/logos/openai.svg"' in text
+        assert '<img src="assets/logos/cards/openai.svg"' in text
         assert '<strong data-company="openai">1 ' in text
         assert '<strong data-company="qwen">0 ' in text
         assert 'Learn from Frontier AI Blogs' in text
