@@ -12,7 +12,7 @@
 <a href="reports/summaries.en.md"><img src="https://img.shields.io/badge/SUMMARIES-EN%20%2B%20ZH-eeb08e?style=for-the-badge&amp;labelColor=15242e" alt="English and Chinese summaries" /></a>
 <a href="digests/en/README.md"><img src="https://img.shields.io/badge/UPDATES-DAILY-a6c9e5?style=for-the-badge&amp;labelColor=15242e" alt="Daily updates" /></a>
 
-### Learn from the Blog
+### Learn from Frontier AI Blogs
 
 Official blog posts, technical reports and model cards from OpenAI and Anthropic,<br />with English and Chinese summaries, archived originals, and topic indexes.
 

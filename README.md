@@ -6,7 +6,7 @@
 
 <strong>简体中文</strong> · <a href="README.en.md">English</a>
 
-### Learn from the Blog
+### Learn from Frontier AI Blogs
 
 收录 OpenAI 与 Anthropic 的官方博客、技术报告与模型卡。
 
