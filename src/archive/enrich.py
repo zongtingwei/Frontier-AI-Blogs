@@ -110,6 +110,8 @@ def parallel(rows, function, workers):
 
 def complete(docx=None, workers=6, allow_pending_reports=False):
     records = read_json(ROOT / 'state/catalog.json', {})
+    if allow_pending_reports:
+        records = {rid: r for rid, r in records.items() if r.get('kind') != 'model_report'}
     queue_path = ROOT / '.cache/english-review/flagged.json'
     queue = read_json(queue_path, {})
     for provider in MODELS:
@@ -150,19 +152,19 @@ def complete(docx=None, workers=6, allow_pending_reports=False):
         print(json.dumps(dict(provider=provider, chinese_pending=len(zh.eligible(records)),
                               english=en.verify(records, ROOT), review=review.status(records, ROOT))), flush=True)
     # Strict gates: an empty queue from a missing Chinese summary is not success.
-    zh.verify(require_complete=True)
+    zh.verify(require_complete=True, include_reports=not allow_pending_reports)
     english = en.verify(records, ROOT)
     audited = review.status(records, ROOT)
     if english['pending'] or english['errors'] or audited['remaining']:
         raise RuntimeError('Bilingual generation/review incomplete; saved work will resume next run')
     from archive.classification import complete as classify_all
-    classification = classify_all(docx, workers, root=ROOT)
+    classification = classify_all(docx, workers, root=ROOT, include_reports=not allow_pending_reports)
     zh.report()
     from archive.briefing import main as briefing
     from archive.validate import main as validate
     briefing()
     validate()
-    result = dict(finished_at=now(), articles=english['total'], chinese_pending=0,
+    result = dict(finished_at=now(), scope='blogs' if allow_pending_reports else 'all', articles=english['total'], chinese_pending=0,
                   english_pending=0, review_pending=0, classification_pending=classification['pending'])
     report_sync = read_json(ROOT / 'reports/model-report-sync.json', {})
     result.update(report_pending=report_sync.get('pending', 0), report_source_errors=report_sync.get('source_errors', 0))

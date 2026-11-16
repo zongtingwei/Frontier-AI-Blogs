@@ -199,9 +199,10 @@ def batches(rows, root, size):
     return result
 
 
-def complete(docx=None, workers=12, batch_size=6, root=ROOT):
+def complete(docx=None, workers=12, batch_size=6, root=ROOT, include_reports=True):
     records = read_json(root / 'state/catalog.json', {})
-    rows = [r for r in records.values() if r['status'] == 'archived']
+    rows = [r for r in records.values() if r['status'] == 'archived'
+            and (include_reports or r.get('kind') != 'model_report')]
     path = root / 'state/classifications.json'
     entries = read_json(path, {})
     for rec in rows:
@@ -248,7 +249,8 @@ def complete(docx=None, workers=12, batch_size=6, root=ROOT):
                             write_json(path, entries)
     # Never overwrite a source update that happened while model requests were running.
     records = read_json(root / 'state/catalog.json', {})
-    rows = [r for r in records.values() if r['status'] == 'archived']
+    rows = [r for r in records.values() if r['status'] == 'archived'
+            and (include_reports or r.get('kind') != 'model_report')]
     pending = [r['id'] for r in rows if not current(r, entries.get(r['id'], {}), root)]
     write_json(path, entries)
     if pending:
@@ -263,7 +265,7 @@ def complete(docx=None, workers=12, batch_size=6, root=ROOT):
                    classification_input_hash=entry['input_hash'])
         write_json(root / rec['path'] / 'metadata.json', rec)
     write_json(root / 'state/catalog.json', records)
-    result = dict(checked_at=now(), total=len(rows), reviewed=len(rows), pending=0, changed=len(changes),
+    result = dict(checked_at=now(), scope='all' if include_reports else 'blogs', total=len(rows), reviewed=len(rows), pending=0, changed=len(changes),
                   topics={t:sum(t in r['tags'] for r in rows) for t in TAGS}, changes=changes)
     write_json(root / 'reports/classification-audit.json', result)
     print(json.dumps({k:v for k,v in result.items() if k!='changes'}), flush=True)

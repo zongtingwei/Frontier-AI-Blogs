@@ -96,6 +96,29 @@ def test_recent_missing_blog_cannot_be_reported_as_success(tmp_path):
     assert daily.recent_blog_gaps(tmp_path, datetime(2026, 11, 16, tzinfo=timezone.utc)) == ['recent']
 
 
+def test_blog_phase_leaves_unfinished_report_enrichment_for_later(tmp_path, monkeypatch):
+    records = fixture_archive(tmp_path, monkeypatch)
+    rec = records['anthropic-test']
+    pdf = b'%PDF-test fixture bytes'
+    file_hash = hashlib.sha256(pdf).hexdigest()
+    rec.update(kind='model_report', source='model-reports', report_kind='system_card',
+               format='pdf', file_hash=file_hash, file_path='files/report.pdf', pages=1,
+               revisions=[dict(path='files/report.pdf', file_hash=file_hash)])
+    folder = tmp_path / rec['path']
+    (folder / 'files').mkdir(); (folder / 'files/report.pdf').write_bytes(pdf)
+    write_json(folder / 'metadata.json', rec)
+    write_json(tmp_path / 'state/catalog.json', records)
+    calls = []
+    monkeypatch.setenv('GLM_API_KEY', 'test-key')
+    monkeypatch.setattr(enrich.requests, 'post', fake_api(calls))
+    result = enrich.complete(workers=2, allow_pending_reports=True)
+    assert result['scope'] == 'blogs' and result['articles'] == 1
+    assert all(rid == 'openai-test' for _, rid in calls)
+    assert review.reviewed(records['openai-test'], tmp_path)
+    assert not (folder / 'summary.zh.md').exists()
+    assert read_json(tmp_path / 'state/catalog.json')['anthropic-test'] == rec
+
+
 def test_entire_backlog_new_year_both_languages_and_resume(tmp_path, monkeypatch):
     records = fixture_archive(tmp_path, monkeypatch)
     calls = []

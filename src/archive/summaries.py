@@ -447,11 +447,11 @@ def read_summary(path):
                         source_anchor=header['source_anchor'])
 
 
-def verify(require_complete=False):
+def verify(require_complete=False, include_reports=True):
     records = read_json(ROOT / 'state/catalog.json', {})
     errors, checked, assistant_checked, legacy, pending = {}, 0, 0, 0, 0
     for rec in records.values():
-        if rec['status'] != 'archived':
+        if rec['status'] != 'archived' or (not include_reports and rec.get('kind') == 'model_report'):
             continue
         if not summary_current(rec):
             pending += 1
