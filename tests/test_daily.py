@@ -346,6 +346,14 @@ with open(sys.argv[1], 'a') as handle:
         assert subprocess.run([sys.executable, '-c', code, str(path)]).returncode == 0
 
 
+def test_discovery_gate_distinguishes_lost_sources_from_optional_endpoint_errors(tmp_path):
+    write_json(tmp_path / 'state/sources.json', {
+        'openai': {'discovery_health': 'ok', 'errors': [{'url':'listing', 'error':'403'}]},
+        'google': {'discovery_health': 'failed', 'errors': []},
+    })
+    assert daily.failed_blog_sources(tmp_path) == ['google']
+
+
 def test_source_review_rejects_factual_error_before_any_summary_is_saved(tmp_path, monkeypatch):
     import threading
     records = fixture_archive(tmp_path, monkeypatch)

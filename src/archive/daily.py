@@ -92,6 +92,13 @@ def recent_blog_gaps(root, at=None):
                  or not review.reviewed(r, root))]
 
 
+def failed_blog_sources(root):
+    """A successful summary pass must not conceal lost discovery coverage."""
+    states = read_json(root / 'state/sources.json', {})
+    return [name for name, state in states.items()
+            if state.get('discovery_health') == 'failed']
+
+
 def record_briefing(root, payload):
     publisher = payload['publisher']
     if publisher not in ('openai', 'anthropic'):
@@ -201,6 +208,9 @@ def execute(args):
                         # Export after the verified blog commit, before potentially slow PDFs.
                         run_module(work, 'site_export', '--output', str(runtime / 'site-catalog.json'))
                         if getattr(args, 'blogs_only', False):
+                            failed_sources = failed_blog_sources(work)
+                            if failed_sources:
+                                raise RuntimeError('Blog discovery coverage lost: ' + ', '.join(failed_sources))
                             missing = recent_blog_gaps(work)
                             if missing:
                                 raise RuntimeError(f'{len(missing)} recent blogs still need archival or review')
@@ -223,6 +233,9 @@ def execute(args):
                     run_module(work, 'validate')
                 if publish(work, 'archive: synchronize bilingual reading and briefings'):
                     if args.command == 'sync':
+                        failed_sources = failed_blog_sources(work)
+                        if failed_sources:
+                            raise RuntimeError('Blog discovery coverage lost: ' + ', '.join(failed_sources))
                         missing = recent_blog_gaps(work)
                         if missing:
                             write_json(work / '.cache/recent-blog-gaps.json', missing)
