@@ -86,11 +86,11 @@ def pending():
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--credentials-docx',type=Path,required=True);p.add_argument('--workers',type=int,default=12);p.add_argument('--watch',action='store_true');args=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--credentials-docx',type=Path,required=True);p.add_argument('--workers',type=int,default=12);p.add_argument('--watch',action='store_true');p.add_argument('--shard-index',type=int,default=0);p.add_argument('--shard-count',type=int,default=1);args=p.parse_args()
     key=en.credentials(args.credentials_docx,PROVIDER);attempts={}
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         while True:
-            rows=[r for r in pending() if attempts.get(r['id'],0)<3]
+            rows=[r for r in pending() if attempts.get(r['id'],0)<3 and int(r['id'][-2:],16)%args.shard_count==args.shard_index]
             if not rows:
                 if args.watch and not (ROOT/'.cache/history-ingestion.done').exists():time.sleep(10);continue
                 break
