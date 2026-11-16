@@ -25,7 +25,7 @@
   "word_count": 1095,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/policy-on-the-ai-exponential",
   "last_checked_at": "2026-11-14T03:27:30+00:00",
   "last_error": null,
@@ -49,5 +49,6 @@
       "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
       "label": "You can read the full policy framework here"
     }
-  ]
+  ],
+  "classification_input_hash": "74527f4d6611702679fea72bf5c518a7f7cf6d6a58905893f240dbf06646e7df"
 }

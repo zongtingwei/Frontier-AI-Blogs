@@ -4,14 +4,14 @@
 
 Published: 2025-04-30
 
-Anthropic lays out its policy position on the US AI diffusion rule, arguing that export controls on advanced chips preserve America's compute and infrastructure advantage, and highlighting risks of chip smuggling and pre-rule stockpiling. Its recommendations include letting Tier 2 countries with strong security obtain more chips via government-to-government agreements, lowering the license-free procurement threshold for those countries, and increasing export enforcement funding.
+Responding to the US Commerce Department's January 2025 'AI Diffusion Framework' interim final rule, Anthropic argues for strengthening advanced semiconductor export controls to preserve America's compute advantage. The blog describes the rule's three-tier country classification system, cites cases such as DeepSeek needing 2-4x more power due to chip restrictions to argue the controls work, and identifies chip smuggling as the main threat. Its three core recommendations: let Tier 2 countries with robust data center security obtain more chips via government-to-government agreements including anti-smuggling and technology-control coordination requirements; lower the Tier 2 license-free threshold of 1,700 H100s; and increase funding for Bureau of Industry and Security export enforcement.
 
 ## Practical use
 
-Useful for understanding how Anthropic links compute competition, data center siting, and anti-smuggling requirements, and for its specific proposed changes to tiered export controls.
+Readers can learn the three-tier framework of US AI chip export controls at the time, Anthropic's policy reasoning and specific amendment suggestions, and context such as Chinese companies stockpiling chips before the May 15, 2025 implementation date.
 
 ## Evidence and limitations
 
-This is a corporate policy advocacy; judgments about control effectiveness and US–China competition represent the author's stance. The 2027 training-cost gap is a prediction, not an observed outcome, and the rule's status reflects only the time of writing.
+The content reflects Anthropic's policy position as an AI company; its forecasts, such as the 2027 training cost gap, are company estimates rather than neutral assessments or independently verified results. The blog is a policy opinion from a specific point in time and does not address the rule's subsequent trajectory.
 
 [Source](https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule)

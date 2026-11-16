@@ -28,10 +28,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Jane Street has watched model capability climb quickly on its internal evaluations, which grade an agent’s work on quality, accuracy, and trustworthiness against work its own engineers have already done.",
+    "productivity": "Researchers now supervise teams of agents that analyze code, monitor training runs, and process results."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-14T03:25:20+00:00",
   "content_updated_at": "2026-11-14T03:25:20+00:00",
-  "path": "articles/anthropic/undated/c888c9899bcce6f1bb8e"
+  "path": "articles/anthropic/undated/c888c9899bcce6f1bb8e",
+  "classification_input_hash": "91d15ae18816d55097713c42a2afff6310875c59d230ebbfacffb48898935f8d"
 }

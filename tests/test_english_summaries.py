@@ -74,6 +74,10 @@ def test_rejects_chinese_fields_and_placeholder_output(tmp_path):
     assert validate({**item, 'article_id':'other'}, rec)
     assert not validate({**item, 'title_en':'#Exploration: Count-based exploration'}, rec)
     assert not validate({**item, 'title_en':'ChatGPT'}, rec)
+    assert not validate({**item, 'limitations':
+        'The blog reflects Anthropic\'s position as an AI company, rather than an independent assessment.'}, rec)
+    assert validate({**item, 'limitations':
+        'As an AI assistant, I cannot translate this source.'}, rec)
 
 
 def test_alignment_review_is_bound_to_both_language_versions(tmp_path):

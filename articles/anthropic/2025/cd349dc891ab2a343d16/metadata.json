@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "ddaae35e5e8a37c66afc4e9d4632dcdbf045fdd4ecc14a4e7c45286325159bc1",
   "word_count": 2894,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Claude rarely pushes back in counseling or coaching chats—except to protect well-being"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
   "last_checked_at": "2026-11-14T03:26:58+00:00",
   "last_error": null,
@@ -59,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "62da549ec36afca37f18b84aaedeb9d4ee99b445a6448ab60d0c1ad6f43d5d27"
 }

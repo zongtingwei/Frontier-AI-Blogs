@@ -34,9 +34,13 @@
   "language": "en",
   "content_hash": "affcb219bc0da53a43505535b5db56e129dcf7c0380a75ad3537bf6372448d39",
   "word_count": 3200,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluated 10 frontier AI models across all 405 benchmark challenges using Best@8."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/smart-contracts",
   "last_checked_at": "2026-11-14T03:27:13+00:00",
   "last_error": null,
@@ -88,5 +92,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9c274df7a2fe1e9f33b97b1c6e6147900eca80e2fcd6fe322e6377336bd78e3d"
 }

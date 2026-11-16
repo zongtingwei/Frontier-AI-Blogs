@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "5087765b051c022121b1ad4f96aab69759ba1fb4aab9f37b683c276433479496",
   "word_count": 1774,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Using an “automated behavioral audit”, we ask one Claude model (the “auditor”) to play out a scenario of potential concern across dozens of exchanges with the model we’re testing.",
+    "life-sciences": "We’ve also introduced new features to identify when a user might require professional support, and to direct users to that support where that may be necessary—including a suicide and self-harm “classifier” on conversations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/protecting-well-being-of-users",
   "last_checked_at": "2026-11-14T03:25:44+00:00",
   "last_error": null,
@@ -55,5 +61,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9fe33fb7b5426c9c7c92dc19f4d6fac0a87403368510bba9987615fb4cdb0893"
 }

@@ -28,9 +28,15 @@
   "language": "en",
   "content_hash": "e106bfbe089229c0cd06fde29a92f1b1faaf878639df4101eae12f7f8f431712",
   "word_count": 2176,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "These classifier guards work by monitoring inputs and outputs in real time and blocking a narrow class of potentially harmful information.",
+    "life-sciences": "In 2024, we did a preliminary wet lab uplift trial with basic biology lab protocols, where some participants had access to a version of Claude, while others only had access to the internet."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/biorisk",
   "last_checked_at": "2026-11-14T03:26:50+00:00",
   "last_error": null,
@@ -50,5 +56,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1e9d6c4626cc15ed2f1c2eac45187b7c0877b515b725ca2684daa403356c85a5"
 }

@@ -4,14 +4,14 @@
 
 Published: 2025-07-21
 
-The article outlines Anthropic's US AI infrastructure policy recommendations, arguing for building both large model training facilities and the energy, transmission, and supply chain foundations needed for nationwide deployment. The company projects that US frontier model training power demand will reach 20–25GW by 2028, and that the AI industry will need at least 50GW including inference. Recommendations include opening federal land options, accelerating environmental review and grid interconnection, expanding transmission, permitting multiple energy types, and strengthening critical equipment stockpiles and workforce training.
+Anthropic outlines US AI infrastructure policy recommendations in two parts: building large model training facilities and supporting nationwide AI deployment. It advocates opening federal land, speeding environmental review and grid interconnection, expanding transmission, and supporting energy permitting, critical equipment stockpiles, and skilled workforce training. At the time, Anthropic projected US frontier AI training power demand of 20–25GW by 2028, and at least 50GW of capacity for the AI industry including inference, calling for expanded reliable power supply and fewer construction permitting obstacles.
 
 ## Practical use
 
-Useful for understanding the linked demands of frontier model development for stable power, permitting, grid interconnection, and equipment supply, and for surveying the infrastructure policy tools a company has proposed.
+Useful for mapping power supply, transmission, grid interconnection, equipment supply, and workforce bottlenecks in AI infrastructure planning, and for comparing policy tools aimed at centralized training facilities versus nationwide deployment.
 
 ## Evidence and limitations
 
-The capacity figures are Anthropic's forward-looking projections at the time, with no full methodology or uncertainty disclosed; the policy recommendations and their claimed economic and security benefits are advocacy and should not be treated as achieved construction scale or outcomes.
+The capacity figures are Anthropic's demand projections at the time, not built capacity or measured usage; the post does not explain the forecasting methodology or validate outcomes on construction speed, electricity prices, or industry benefits. It is a policy advocacy summary, not a substitute for a full report's argumentation.
 
 [Source](https://www.anthropic.com/news/build-ai-in-america)

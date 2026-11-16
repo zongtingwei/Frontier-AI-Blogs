@@ -33,9 +33,13 @@
   "language": "en",
   "content_hash": "bdaa8317e119ffbedb4bd0bcb4021d055e62aa089f02c78eb18b7fd16efacb7b",
   "word_count": 2156,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "language models must build exploit primitives out of the vulnerability in order to enable new capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/exploit-evals",
   "last_checked_at": "2026-11-14T03:25:28+00:00",
   "last_error": null,
@@ -75,5 +79,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2ac3c4214680434093f262ee0f0c91cf902314fe114609b0bcf939c70cb41918"
 }

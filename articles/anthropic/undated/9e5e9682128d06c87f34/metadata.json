@@ -31,9 +31,15 @@
   "language": "en",
   "content_hash": "9187d3ce14d9c66a317b315440e6eb805da1e1a2e431fd87212acc68aa552464",
   "word_count": 5719,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Claude-powered agents were given an open problem in AI safety—roughly, *can a weaker model reliably supervise a stronger one?*—and were left to solve it.",
+    "productivity": "Proposed changes to our codebase are now read by an automated Claude reviewer that looks for bugs, security flaws, and other defects before it can merge."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/recursive-self-improvement",
   "last_checked_at": "2026-11-14T03:27:31+00:00",
   "last_error": null,
@@ -77,5 +83,6 @@
       "url": "https://arxiv.org/pdf/2507.09089",
       "label": "recent research by METR"
     }
-  ]
+  ],
+  "classification_input_hash": "fc5c93df995317a9198000f983a4bfcc536defe7e5ac6d390047290378bd951c"
 }

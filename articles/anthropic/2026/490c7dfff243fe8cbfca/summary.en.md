@@ -1,29 +1,30 @@
 ---
 article_id: 490c7dfff243fe8cbfca
-source_content_hash: cb4ed680df604b195c74d2022e05531ad651086df606268f48819dad2a26b5e1
-source_summary_hash: 6b7b67cdb06975a3b43d931bd4b4449b4716517e9238540ce771e3db878f826e
-generated_at: '2026-11-13T10:45:48+00:00'
+source_content_hash: 0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b
+source_summary_hash: d2d56fc8f31614edfcc49d0147c92958bc764077c1b745dff8ae432a7711f724
+generated_at: '2026-11-16T06:35:47+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Success is Claude’s assessment of whether the conversation was successful
+source_anchor: This regression yields a slightly higher impact of high tenure, suggesting
+  a 4-percentage-point higher success rate
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:21+00:00'
-  input_hash: c41dd4a4efcade7e48a2f7ce90938fb6199bd38e6a9c072e82fd381293e99ad3
+  checked_at: '2026-11-16T06:37:54+00:00'
+  input_hash: 575e493f146a003ed838f240eeafbd3d88a31f7e368c59d009054a68c6c54db1
 ---
 
 # Anthropic Economic Index report: Learning curves
 
-Analyzing February 2026 samples of Claude.ai and first-party API traffic, the report finds web usage becoming more diverse, with the top ten tasks' share falling from 24% to 19%, while coding activity shifts more toward the API. Users active for at least six months more often collaborate on complex work; after controlling for task, model, use case, and country, their Claude-judged conversation success rate is about 4 percentage points higher, consistent with learning through use but not establishing causality.
+Anthropic's report analyzes a sample of Claude usage from February 5–12, 2026, finding that the top ten tasks on Claude.ai fell from 24% to 19% of usage, personal use increased, and some coding activity shifted to the API. Users more often choose Opus for tasks corresponding to high-paying occupations, a pattern even stronger in the API. Users registered for at least six months more often handle complex work through collaborative iteration; after controlling for task, model, use case, and country, their conversation success rate is about 4 percentage points higher, though this does not prove that experience drives improvement.
 
 ## Practical use
 
-Offers analytical dimensions for studying AI use skills—model choice, collaboration style, and user tenure—and suggests training evaluation should focus on task-completion quality, not just usage volume.
+Useful as a reference for selecting models by task, designing user training, and studying differences in AI adoption; the report offers an analytical framework covering task composition, registration tenure, and conversation success rates.
 
 ## Evidence and limitations
 
-Success rates are model-assessed and task value is proxied by occupational wages, not actual income or productivity; early-adopter differences and survivorship bias exist, and short samples plus controlled regressions cannot fully isolate learning effects.
+The sample covers only Claude platform usage in a specific period and does not represent the broader economy. Success is assessed by Claude, and task value is estimated using US wages of related occupations rather than measured productivity or income gains; self-selection and survivorship bias among early users are not ruled out, so a learning effect remains a possible explanation.
 
 [Source](https://www.anthropic.com/research/economic-index-march-2026-report)

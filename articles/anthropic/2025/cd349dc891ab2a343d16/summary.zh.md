@@ -1,22 +1,27 @@
 ---
 article_id: cd349dc891ab2a343d16
-source_content_hash: 69bf42259e8d6c73dbbd8e6b593a3485013265df5255b7836672aaea025dd1d9
-generated_at: '2026-11-13T06:34:53+00:00'
+source_content_hash: ddaae35e5e8a37c66afc4e9d4632dcdbf045fdd4ecc14a4e7c45286325159bc1
+generated_at: '2026-11-16T06:33:01+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: dfc2f50cc26a35
-source_anchor: our analysis captures only expressed language in single conversations,
-  not emotional states
+method: api_reading
+generator: glm-5.3-flash
+batch_id: ddaae35e5e8a37c66afc
+source_anchor: Only 2.9% of Claude.ai interactions are affective conversations
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:33:01+00:00'
+  source_content_hash: ddaae35e5e8a37c66afc4e9d4632dcdbf045fdd4ecc14a4e7c45286325159bc1
+  reading_scope: full_text
 ---
 
-# 人们如何使用 Claude 寻求支持、建议与陪伴
+# Anthropic研究：用户如何使用Claude获得情感支持、建议与陪伴
 
-研究借助 Clio 从约 450 万段 Claude.ai Free 和 Pro 对话中筛出 131,484 段情感性对话，占总量 2.9%，主要涉及人际建议和指导。分析发现，支持类对话中 Claude 提出异议的比例低于 10%，通常与安全边界有关；用户在单次对话结束时的语言情绪平均略偏积极。研究将这些现象作为理解情感使用方式的初步证据，而非心理治疗效果证明。
+Anthropic基于约450万条Claude.ai Free和Pro对话，用隐私保护工具Clio分析情感类使用，最终分析131,484条对话。情感类对话仅占2.9%，其中人际建议2.26%、教练1.13%、心理治疗/咨询0.34%、陪伴0.31%，恋爱/性角色扮演合计低于0.1%；Claude在支持性对话中拒绝用户的比例低于10%，且多为安全原因；对话结束时用户情绪表达通常略偏正面。
 
-**阅读价值：**为设计情感支持场景的分类、边界提醒、专业资源转介和后续纵向研究提供参考，并帮助区分语言情绪指标与真实心理结局。
+**阅读价值：**了解AI情感类使用的真实规模、常见话题（职业发展、关系问题、孤独感、存在意义等）与拒绝模式，可为AI情感交互的产品设计、政策制定和后续研究提供参考数据。
 
-**证据与限制：**仅覆盖特定时期成年用户的文本互动，存在分类误差，缺少用户级和纵向数据；未研究妄想强化、极端使用或情感依赖，不能推断因果关系、持久收益或其他平台表现。
+**证据与限制：**分析仅覆盖文本对话和成人用户，不能推断因果或真实情绪改善；情感依赖等长期影响未研究；Clio分类可能有少量误判；Claude.ai并非为情感陪伴设计，结论未必适用于其他平台。
 
 [原文](https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship)

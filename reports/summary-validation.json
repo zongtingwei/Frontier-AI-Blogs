@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-13T16:16:12+00:00",
-  "batch_summaries_checked": 2705,
-  "assistant_summaries_checked": 350,
-  "legacy_summaries_checked": 3,
+  "checked_at": "2026-11-16T06:45:57+00:00",
+  "batch_summaries_checked": 2617,
+  "assistant_summaries_checked": 103,
+  "legacy_summaries_checked": 2,
   "pending_summaries": 0,
   "errors": {},
   "checks": [

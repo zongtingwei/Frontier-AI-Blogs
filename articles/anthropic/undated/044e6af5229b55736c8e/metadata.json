@@ -26,9 +26,15 @@
   "language": "en",
   "content_hash": "e5986e4672d4ef2cfeb4e90f2d84de0e100c31dd79edea499a4ef77aae5acd9a",
   "word_count": 4002,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We’ve built a system that lets us oversee and intervene in actions AI agents take on Anthropic’s systems.",
+    "productivity": "A Claude research agent reviewed each sampled person’s week using Slack and internal documentation, and listed the tasks they worked on."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
   "last_checked_at": "2026-11-14T03:27:29+00:00",
   "last_error": null,
@@ -52,5 +58,6 @@
       "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
       "label": "evaluating whether a model can be safely deployed"
     }
-  ]
+  ],
+  "classification_input_hash": "60a078e2ca3681e438e5bff4becbbfcd1fe6d3ac70db0ba987be4f09f8aef691"
 }

@@ -33,9 +33,15 @@
   "language": "en",
   "content_hash": "0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b",
   "word_count": 4093,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The different Claude model classes (Haiku, Sonnet, and Opus) offer tradeoffs in terms of cost, speed, and performance.",
+    "productivity": "High tenure users are more likely to use Claude to iterate on their work, and much less likely to delegate greater responsibility through directive use patterns."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-march-2026-report",
   "last_checked_at": "2026-11-14T03:25:57+00:00",
   "last_error": null,
@@ -111,5 +117,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "83fd26502ac8e358d4d78a99b9c5810ebe7f04afd4b851513486dd56dd7c58cd"
 }

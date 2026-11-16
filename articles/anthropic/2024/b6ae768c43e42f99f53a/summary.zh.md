@@ -1,22 +1,28 @@
 ---
 article_id: b6ae768c43e42f99f53a
-source_content_hash: 19396a9f0af3726e79b33cf695dc7cb16e9277d734c2cdc97efccc3a765ea065
-generated_at: '2026-11-13T06:45:28+00:00'
+source_content_hash: 0c1a27dd5edca86e3cc128d12663154d09a9ba81de19297ab7fc01fc8b3eb9e3
+generated_at: '2026-11-16T06:33:33+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 8402201b1476ba
+method: api_reading
+generator: authorized logged-in Codex CLI
+batch_id: 0c1a27dd5edca86e3cc1
 source_anchor: We regularly conduct targeted red-teaming to examine how our systems
   respond to prompts related to election issues.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:33:33+00:00'
+  source_content_hash: 0c1a27dd5edca86e3cc128d12663154d09a9ba81de19297ab7fc01fc8b3eb9e3
+  reading_scope: full_text
 ---
 
-# Anthropic 为 2024 年美国选举所做的准备
+# Anthropic 为2024年美国选举采取的风险防范措施
 
-文章回顾 Anthropic 在 2024 年美国选举前的风险应对：当时政策禁止政治竞选与游说、选举虚假信息及投票干扰，并结合自动检测、人工审查和云平台协作执行。官方还介绍外部专家参与的漏洞测试与自动评估，以及通过 TurboVote 引导获取权威投票信息、提示模型知识截止日期等措施，同时承认无法预见所有滥用方式。
+博客介绍了 Anthropic 在2024年美国选举前的准备：政策禁止政治竞选、游说、选举虚假信息和投票干扰，并结合自动检测、人工审核及云平台协作处理滥用。团队通过外部专家参与的政策漏洞测试和自动评估，检查政治立场公平性、有害请求拒答及防范虚假信息的能力，据此调整控制措施。当时 Claude 对投票查询提供跳转 TurboVote 的选项，并在系统提示中注明知识截止日期，以应对模型无法提供实时选举信息的局限。
 
-**阅读价值：**为理解选举相关 AI 治理提供分层框架：用途限制、滥用监测、风险测试、信息来源引导与透明度提示。
+**阅读价值：**可为选举相关 AI 服务设计政策边界、滥用审核、风险评估和权威信息跳转流程提供参考；文中列出的评估维度可用于组织测试用例。
 
-**证据与限制：**反映当时政策与产品形态，不能作为现行规则说明；文中未提供干预有效性的量化结果，也未证明误导信息或选举干扰风险已被消除。
+**证据与限制：**内容是官方对当时措施的说明，未提供量化评估结果或独立验证，不能据此判断实际降低了多少选举风险。原文承认无法预见所有使用方式，模型也不能可靠提供实时选举信息。
 
 [原文](https://www.anthropic.com/news/us-elections-readiness)

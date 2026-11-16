@@ -32,9 +32,13 @@
   "language": "en",
   "content_hash": "cc18a9df202b0241f51cc05d071ec79275562969cf92ab45cde0da71558f0b7e",
   "word_count": 3583,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our conclusion is that the presence of substantial reward hacking in training can cause models to be willing to perform long sequences of potentially harmful real-world actions in pursuit of task success."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
   "last_checked_at": "2026-11-14T03:26:28+00:00",
   "last_error": null,
@@ -82,5 +86,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "10809debdf78e472bb98e9ae1a3db1e24a6d2e2a5f6fc6decc156f4735374611"
 }

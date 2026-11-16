@@ -1,30 +1,30 @@
 ---
 article_id: d75153884b30e1444843
-source_content_hash: 0af82ff1032ccbc3aad1680eec3008e7e68e574f27d70bd419abf2b2348b0b16
-source_summary_hash: 72915a552c9d85863077a9562fef70b3a11c3851cf052cfe70b9cc444e1f6c99
-generated_at: '2026-11-13T10:49:45+00:00'
+source_content_hash: ec678f90a9840ea53e395593ddd60ce22015fe843f5154e6f6ca9850d454d985
+source_summary_hash: f8e3a321401996ad5fbd281237199c550eb6a8621c3ea51396a5c3797c83c247
+generated_at: '2026-11-16T06:36:11+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: we expect total frontier AI training demands in America to reach 20-25GW
   in total by 2028.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: 6a164ffd1cf489449e079f318e26bf6e78dcfddce4f910151d63a2e9b42fb848
+  checked_at: '2026-11-16T06:37:27+00:00'
+  input_hash: 18a8a6f71d673938df501977c57e602987ac3e25a0ef7c2e939257ab2013dd60
 ---
 
 # Build AI in America
 
-The article outlines Anthropic's US AI infrastructure policy recommendations, arguing for building both large model training facilities and the energy, transmission, and supply chain foundations needed for nationwide deployment. The company projects that US frontier model training power demand will reach 20–25GW by 2028, and that the AI industry will need at least 50GW including inference. Recommendations include opening federal land options, accelerating environmental review and grid interconnection, expanding transmission, permitting multiple energy types, and strengthening critical equipment stockpiles and workforce training.
+Anthropic outlines US AI infrastructure policy recommendations in two parts: building large model training facilities and supporting nationwide AI deployment. It advocates opening federal land, speeding environmental review and grid interconnection, expanding transmission, and supporting energy permitting, critical equipment stockpiles, and skilled workforce training. At the time, Anthropic projected US frontier AI training power demand of 20–25GW by 2028, and at least 50GW of capacity for the AI industry including inference, calling for expanded reliable power supply and fewer construction permitting obstacles.
 
 ## Practical use
 
-Useful for understanding the linked demands of frontier model development for stable power, permitting, grid interconnection, and equipment supply, and for surveying the infrastructure policy tools a company has proposed.
+Useful for mapping power supply, transmission, grid interconnection, equipment supply, and workforce bottlenecks in AI infrastructure planning, and for comparing policy tools aimed at centralized training facilities versus nationwide deployment.
 
 ## Evidence and limitations
 
-The capacity figures are Anthropic's forward-looking projections at the time, with no full methodology or uncertainty disclosed; the policy recommendations and their claimed economic and security benefits are advocacy and should not be treated as achieved construction scale or outcomes.
+The capacity figures are Anthropic's demand projections at the time, not built capacity or measured usage; the post does not explain the forecasting methodology or validate outcomes on construction speed, electricity prices, or industry benefits. It is a policy advocacy summary, not a substitute for a full report's argumentation.
 
 [Source](https://www.anthropic.com/news/build-ai-in-america)

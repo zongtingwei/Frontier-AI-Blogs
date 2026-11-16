@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "194611d6a338606c46fcce357b3536d172c52bbd666210c613c32ec3879d1075",
   "word_count": 848,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In alignment evaluations, some Claude models have been motivated to take misaligned actions when faced with the possibility of replacement with an updated version"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/deprecation-commitments",
   "last_checked_at": "2026-11-14T03:25:39+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9bd08153604006de0e2c80325a4efb93eaaa24a8566215092d32576b6b1712ce"
 }

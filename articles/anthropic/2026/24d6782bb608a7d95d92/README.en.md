@@ -4,14 +4,14 @@
 
 Published: 2026-03-05
 
-The article proposes 'observed exposure,' combining occupational tasks, LLM theoretical capability, and actual Claude usage, aggregated by task time and weighting automation use in work contexts more heavily. Analysis of US survey data finds no significant relative rise in unemployment for high-exposure occupations since late 2022, but estimates a 14% decline in new employment of 22–25 year-olds entering those occupations, only barely reaching statistical significance. Official future employment growth projections for high-exposure occupations are also slightly lower, but projected correlations are not realized job losses.
+The blog proposes "observed exposure," which combines US occupational task data, theoretical LLM capabilities, and actual Claude usage—weighting automation uses more heavily—and aggregates task time up to the occupation level. The official report finds that actual coverage is far below theoretical capability, and occupations with higher exposure show slightly lower projected future employment growth. US survey data show no systematic rise in unemployment among highly exposed workers since late 2022; however, employment attainment for 22–25 year-olds entering highly exposed occupations has fallen about 14% since 2022, reaching only marginal statistical significance.
 
 ## Practical use
 
-Provides an updatable framework for ongoing monitoring of AI's employment effects, helping distinguish theoretical automatability, actual platform usage, unemployment changes, and hiring changes among young workers.
+It offers a method that separately measures theoretical capability, actual adoption, and employment outcomes, useful for monitoring occupational risk and studying youth hiring trends, and supports ongoing comparison as usage data and employment surveys are updated.
 
 ## Evidence and limitations
 
-Usage data comes from Claude and may not represent all AI deployment; theoretical capability indicators rely on earlier research, and hiring outcomes may be affected by job switching, further education, and survey error. The findings cannot establish that AI caused employment declines or that there is no employment effect.
+The actual usage evidence comes from the Claude platform, and the theoretical capability measures are based on early-2023 assessments, so they do not represent all AI use or current capabilities. The correlation between employment growth projections and exposure is not causal evidence, and youth hiring changes may also reflect retention, job switching, return to school, or survey measurement error; finding no unemployment differences does not rule out all employment effects.
 
 [Source](https://www.anthropic.com/research/labor-market-impacts)

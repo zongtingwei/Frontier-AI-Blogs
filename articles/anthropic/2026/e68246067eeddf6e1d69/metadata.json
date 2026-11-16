@@ -25,9 +25,13 @@
   "language": "en",
   "content_hash": "b868c175077e927c9baa096a38cd3362855c1ca8df509c84698d1d0356db5447",
   "word_count": 2203,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Instead of using an arbitrary random number generator to pick the next word, watermarking uses the key and a few words that come before to settle what word the model should pick."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-text-watermark",
   "last_checked_at": "2026-11-14T03:27:10+00:00",
   "last_error": null,
@@ -38,5 +42,6 @@
   "path": "articles/anthropic/2026/e68246067eeddf6e1d69",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "0a6adc33542cf1794134591543052a9e0241a91d7fe0fb8693abd7fb861a7df4"
 }

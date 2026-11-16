@@ -32,7 +32,7 @@
   "word_count": 1281,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan",
   "last_checked_at": "2026-11-14T03:25:51+00:00",
   "last_error": null,
@@ -68,5 +68,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "ac038a6d40e36f9642acc1c6507746866d725dfddf671c825aed9ff227c1e989"
 }

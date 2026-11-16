@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "78a9e6ed65f519bdff7e9e2c36fc05e0b2b68f1b6bf3c1d17647be8355331b78",
   "word_count": 1174,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Egress bandwidth controls restrict the flow of data out of secure computing environments where AI model weights reside."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/activating-asl3-protections",
   "last_checked_at": "2026-11-14T03:26:15+00:00",
   "last_error": null,
@@ -55,5 +59,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "cb245758e7294cc7e677b6b89e8b46e40d40c02539dd923347e298df25911161"
 }

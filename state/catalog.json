@@ -61133,7 +61133,7 @@
     "sitemap_lastmod": "2025-09-11T00:24:58.121Z",
     "title": "Creating next-gen characters",
     "published_at": "2023-01-01",
-    "last_attempt_at": "2026-11-16T02:52:04+00:00",
+    "last_attempt_at": "2026-11-16T06:28:44+00:00",
     "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/inworld-ai-DO-NOT-PUBLISH",
     "path": "articles/openai/2023/dbc8e9cacc7f3ff00257",
     "feed_published_at": "2023-01-01",
@@ -63478,9 +63478,15 @@
     "language": "en",
     "content_hash": "e5986e4672d4ef2cfeb4e90f2d84de0e100c31dd79edea499a4ef77aae5acd9a",
     "word_count": 4002,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "We’ve built a system that lets us oversee and intervene in actions AI agents take on Anthropic’s systems.",
+      "productivity": "A Claude research agent reviewed each sampled person’s week using Slack and internal documentation, and listed the tasks they worked on."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development",
     "last_checked_at": "2026-11-14T03:27:29+00:00",
     "last_error": null,
@@ -63504,7 +63510,8 @@
         "url": "https://assets.claude.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378.pdf",
         "label": "evaluating whether a model can be safely deployed"
       }
-    ]
+    ],
+    "classification_input_hash": "60a078e2ca3681e438e5bff4becbbfcd1fe6d3ac70db0ba987be4f09f8aef691"
   },
   "9e5e9682128d06c87f34": {
     "id": "9e5e9682128d06c87f34",
@@ -63539,9 +63546,15 @@
     "language": "en",
     "content_hash": "9187d3ce14d9c66a317b315440e6eb805da1e1a2e431fd87212acc68aa552464",
     "word_count": 5719,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Claude-powered agents were given an open problem in AI safety—roughly, *can a weaker model reliably supervise a stronger one?*—and were left to solve it.",
+      "productivity": "Proposed changes to our codebase are now read by an automated Claude reviewer that looks for bugs, security flaws, and other defects before it can merge."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/institute/recursive-self-improvement",
     "last_checked_at": "2026-11-14T03:27:31+00:00",
     "last_error": null,
@@ -63585,7 +63598,8 @@
         "url": "https://arxiv.org/pdf/2507.09089",
         "label": "recent research by METR"
       }
-    ]
+    ],
+    "classification_input_hash": "fc5c93df995317a9198000f983a4bfcc536defe7e5ac6d390047290378bd951c"
   },
   "b1525886b462dbfac876": {
     "id": "b1525886b462dbfac876",
@@ -63663,9 +63677,13 @@
     "language": "en",
     "content_hash": "2bc39c30809a5848ff3241dcad3fff7f317025c5df08e40069b69cf931cb8e18",
     "word_count": 1713,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "They found that Claude reliably refused a single harmful request, but could miss a malicious campaign when it was spread across many individual requests that looked harmless on their own."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/2026-us-midterms",
     "last_checked_at": "2026-11-14T03:26:43+00:00",
     "last_error": null,
@@ -63681,7 +63699,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "c366d212fe517641563842c8db6402735745f591a4bf322e7176a2e5b9319376"
   },
   "4e66a7e453a3193bb5cb": {
     "id": "4e66a7e453a3193bb5cb",
@@ -63864,9 +63883,13 @@
     "language": "en",
     "content_hash": "185742031689cec11d52308518532bb1fe48e7df361cbb9f035351582d065cb1",
     "word_count": 1875,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Start by writing just one to five questions or tasks, run a model on the evaluation, and read the model transcripts."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations",
     "last_checked_at": "2026-11-14T03:26:46+00:00",
     "last_error": null,
@@ -63890,7 +63913,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e852814e687ad7e09d5f6bc525cb1aa0bca58846cde8ae8a8b24190e4fdf1018"
   },
   "4195c60abf71d402ee5e": {
     "id": "4195c60abf71d402ee5e",
@@ -63966,9 +63990,13 @@
     "language": "en",
     "content_hash": "80e1402834cee3ff11dc129b015e32293f22e9b1d49a30aa0d280a265c930575",
     "word_count": 462,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "That access allows them to watch models take shape in training, follow the decisions that govern how those models are built and deployed, and speak directly to employees."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
     "last_checked_at": "2026-11-14T03:26:04+00:00",
     "last_error": null,
@@ -63984,7 +64012,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "34b59a32b0d2c3d1a41701ae359a40e330a8cb554bc1fad51ca17170315184d1"
   },
   "62d5eb25a465f261105c": {
     "id": "62d5eb25a465f261105c",
@@ -64061,9 +64090,13 @@
     "language": "en",
     "content_hash": "78a9e6ed65f519bdff7e9e2c36fc05e0b2b68f1b6bf3c1d17647be8355331b78",
     "word_count": 1174,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Egress bandwidth controls restrict the flow of data out of secure computing environments where AI model weights reside."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/activating-asl3-protections",
     "last_checked_at": "2026-11-14T03:26:15+00:00",
     "last_error": null,
@@ -64087,7 +64120,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "cb245758e7294cc7e677b6b89e8b46e40d40c02539dd923347e298df25911161"
   },
   "89df73f468616e60a907": {
     "id": "89df73f468616e60a907",
@@ -64439,9 +64473,13 @@
     "language": "en",
     "content_hash": "1e16cf9443d5dfb0aec3c10e7373589d58f0294cc1cb8e2b6bca21a77d818985",
     "word_count": 905,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Enough *access* to meaningfully evaluate risks. Beyond access to the latest models, evaluators also need visibility into how those models were trained, into how our safeguards function, and more."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
     "last_checked_at": "2026-11-14T03:26:54+00:00",
     "last_error": null,
@@ -64469,7 +64507,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "7d9d26909bdf312adff2bdd8f0b365ba7b834a065e139a94b4b897b308120991"
   },
   "5232879038119e5daf1c": {
     "id": "5232879038119e5daf1c",
@@ -65317,9 +65356,13 @@
     "language": "en",
     "content_hash": "4a8a120baec5bf2d4cb22dea5f7058aa0cab66c95ff615f9f32428fc6fc635ed",
     "word_count": 2659,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "What are the expressed \"values\" of AI systems and how do these relate to how these systems were trained?"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
     "last_checked_at": "2026-11-14T03:25:26+00:00",
     "last_error": null,
@@ -65342,7 +65385,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2c6f0d5b2ddd91d3480704d632eb896c122a9352d494ee4637a7b9dfb06741f8"
   },
   "52c1c2def018400808aa": {
     "id": "52c1c2def018400808aa",
@@ -65415,9 +65459,13 @@
     "language": "en",
     "content_hash": "0e6976caebae37b511976220ee4ec4cbecbc128525ed75a7001db9dbf98a9f1c",
     "word_count": 696,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Release public transparency reports summarizing their catastrophic risk assessments and the steps taken to fulfill their respective frameworks before deploying powerful new models"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/anthropic-is-endorsing-sb-53",
     "last_checked_at": "2026-11-14T03:26:00+00:00",
     "last_error": null,
@@ -65441,7 +65489,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "564504e27d3a9def2f3a404f69e826810c4198b376560e7a8ef82b7432dbda28"
   },
   "5df700a9f389ee77e99e": {
     "id": "5df700a9f389ee77e99e",
@@ -66570,7 +66619,7 @@
     "word_count": 845,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/build-ai-in-america",
     "last_checked_at": "2026-11-14T03:27:02+00:00",
     "last_error": null,
@@ -66590,7 +66639,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "8f5caf3fbc6415e25d6c360c3dc8c9a6376fa786534d765ebfb1fe538c70aca0"
   },
   "5f8631613d32f6ed22d3": {
     "id": "5f8631613d32f6ed22d3",
@@ -66711,9 +66761,13 @@
     "language": "en",
     "content_hash": "4af4cd8f9a2c1cb235e27672bcf4beb3b14140635a6b0b530d6689b83cebd800",
     "word_count": 2029,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we use a model to generate attacks that are likely to elicit the target behavior (red team) and then fine-tune a model on those red teamed outputs"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems",
     "last_checked_at": "2026-11-14T03:27:13+00:00",
     "last_error": null,
@@ -66729,7 +66783,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "4e649b3a37b8ff436057bf80a9e8adf408715a5d170dfd17dbf8114f735a280f"
   },
   "fa8a476757126bcd48f0": {
     "id": "fa8a476757126bcd48f0",
@@ -67073,9 +67128,15 @@
     "language": "en",
     "content_hash": "38130fd3785821abd42bd6b278d735f7dc0ed7cdf04a84318f52b54e3825af5f",
     "word_count": 902,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Claude 3.5 Sonnet solved 64% of problems, outperforming Claude 3 Opus which solved 38%",
+      "productivity": "This creates a dynamic workspace where they can see, edit, and build upon Claude’s creations in real-time, seamlessly integrating AI-generated content into their projects and workflows"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
     "last_checked_at": "2026-11-14T03:27:11+00:00",
     "last_error": null,
@@ -67095,7 +67156,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e1af3c349e8900c33c8bede6006f6ecb886847eef4a2afde00d4f7aef1982f24"
   },
   "a6c92f94a0af49f7360a": {
     "id": "a6c92f94a0af49f7360a",
@@ -67368,7 +67430,7 @@
     "word_count": 230,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-brazil",
     "last_checked_at": "2026-11-14T03:25:47+00:00",
     "last_error": null,
@@ -67384,7 +67446,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e0bca6ed7aedca57144c67a3a637fc50db8f62a3e12a374a9fbe5d38348f0572"
   },
   "f5b07b38319ac9ea7794": {
     "id": "f5b07b38319ac9ea7794",
@@ -67659,9 +67722,17 @@
     "language": "en",
     "content_hash": "68d1a976d72ea64189fe048f63d8a01fb88084c5e7eb45052848a99a3460c2b3",
     "word_count": 2894,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "Fable 5 comes with a new set of *classifiers*: separate AI systems that detect potential misuse, including jailbreak attempts, and prevent the main model (in this case, Fable 5) from responding.",
+      "productivity": "In a 50-million-line Ruby codebase, the model performed a codebase-wide migration in a day that would otherwise have taken a whole team over two months by hand.",
+      "life-sciences": "In doing so, the model executes all of the tasks that are normally completed by a scientist: choosing binding sites, selecting and running protein design tools, and recovering from failures along the way."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
     "last_checked_at": "2026-11-14T03:27:08+00:00",
     "last_error": null,
@@ -67681,7 +67752,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "60f8e890d2eda5b3907a658a06392a7760eecac98d1bd0b548b489ceb82297a0"
   },
   "8330c219eab8f9285b18": {
     "id": "8330c219eab8f9285b18",
@@ -67938,9 +68010,13 @@
     "language": "en",
     "content_hash": "337a41ad77f13779a4b3a10bac9c0422028124b2f45fde00b905480661316b4d",
     "word_count": 1274,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Ask Claude to adapt materials for students at different readiness levels and it builds a differentiation plan for you, plus personalized student-facing materials for each proficiency level."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-for-teachers",
     "last_checked_at": "2026-11-14T03:26:42+00:00",
     "last_error": null,
@@ -67956,7 +68032,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "5fb9ac11f2e2c63fda82bf0687ac1183103b8a54c397e60b915ad2bd40489179"
   },
   "bfc4355d370530a85bd8": {
     "id": "bfc4355d370530a85bd8",
@@ -68863,9 +68940,13 @@
     "language": "en",
     "content_hash": "011bbfff95c2d3f74f5e629979fc91c2cabd4b237a807d175f56c2e511bc18f5",
     "word_count": 1092,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "On agentic safety, the model is better at refusing malicious requests and resisting hijack attempts in prompt injection attacks."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-sonnet-5",
     "last_checked_at": "2026-11-14T03:25:55+00:00",
     "last_error": null,
@@ -68885,7 +68966,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d1b4ce1c22ca664421c2e3eb7ce1437eb0acb2d64bc8c2cbd9102d4faaa104f0"
   },
   "e68246067eeddf6e1d69": {
     "id": "e68246067eeddf6e1d69",
@@ -68914,9 +68996,13 @@
     "language": "en",
     "content_hash": "b868c175077e927c9baa096a38cd3362855c1ca8df509c84698d1d0356db5447",
     "word_count": 2203,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Instead of using an arbitrary random number generator to pick the next word, watermarking uses the key and a few words that come before to settle what word the model should pick."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/claude-text-watermark",
     "last_checked_at": "2026-11-14T03:27:10+00:00",
     "last_error": null,
@@ -68927,7 +69013,8 @@
     "path": "articles/anthropic/2026/e68246067eeddf6e1d69",
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "0a6adc33542cf1794134591543052a9e0241a91d7fe0fb8693abd7fb861a7df4"
   },
   "8f63dfa1697f2fa8f9bb": {
     "id": "8f63dfa1697f2fa8f9bb",
@@ -69357,9 +69444,13 @@
     "language": "en",
     "content_hash": "194611d6a338606c46fcce357b3536d172c52bbd666210c613c32ec3879d1075",
     "word_count": 848,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "In alignment evaluations, some Claude models have been motivated to take misaligned actions when faced with the possibility of replacement with an updated version"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/deprecation-commitments",
     "last_checked_at": "2026-11-14T03:25:39+00:00",
     "last_error": null,
@@ -69375,7 +69466,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9bd08153604006de0e2c80325a4efb93eaaa24a8566215092d32576b6b1712ce"
   },
   "bf383bf667ac7e7d5f78": {
     "id": "bf383bf667ac7e7d5f78",
@@ -69451,9 +69543,13 @@
     "language": "en",
     "content_hash": "2a2d73c3b6efbfc04d0a16576236c04d9f5995be12b981b6b03e03b484e0331f",
     "word_count": 1630,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "These approaches allowed us to efficiently analyze large volumes of conversation data to identify patterns of misuse."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
     "last_checked_at": "2026-11-14T03:27:16+00:00",
     "last_error": null,
@@ -69477,7 +69573,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d95174ed9085f142f08d955508724e1eb3d606ed12c1f201d6f715bffa2ce74b"
   },
   "d3d38ded1c6032b4580b": {
     "id": "d3d38ded1c6032b4580b",
@@ -69552,9 +69649,13 @@
     "language": "en",
     "content_hash": "1b73472b7ce8d9c7681811d26c3d166250d23e1a148936de4351a901bc3b4732",
     "word_count": 1017,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Claude Code was used to automate reconnaissance, harvesting victims’ credentials, and penetrating networks."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/detecting-countering-misuse-aug-2025",
     "last_checked_at": "2026-11-14T03:27:18+00:00",
     "last_error": null,
@@ -69578,7 +69679,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "0f5dcf9e6235383859a4af52155f2c6294adf97ed2486876621ac952946b0f40"
   },
   "f3fa4bc0e5def4830999": {
     "id": "f3fa4bc0e5def4830999",
@@ -69794,7 +69896,7 @@
     "word_count": 613,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/donate-public-first-action",
     "last_checked_at": "2026-11-14T03:27:16+00:00",
     "last_error": null,
@@ -69810,7 +69912,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9dcbe9ba61ce7a960ca85554d3831485161d4600ec04993c89509e3e860517ee"
   },
   "bdc7b775ab8d2106278d": {
     "id": "bdc7b775ab8d2106278d",
@@ -70021,7 +70124,7 @@
     "word_count": 1702,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/economic-futures-research-fund-agenda",
     "last_checked_at": "2026-11-14T03:25:40+00:00",
     "last_error": null,
@@ -70037,7 +70140,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "5febd847618aebcf979a9afd4c1a41c9b2c6e39bbabea88bd42726314112e914"
   },
   "892905dcfc586fecce9f": {
     "id": "892905dcfc586fecce9f",
@@ -70108,9 +70212,13 @@
     "language": "en",
     "content_hash": "c06410edd460a27c3c94d3a5198ec82bc26f7f125d8487ff2477f757d892501a",
     "word_count": 1188,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Our latest tests use 600 prompts to assess how well Claude follows our election-related Usage Policy, based on how people actually talk to Claude about elections."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/election-safeguards-update",
     "last_checked_at": "2026-11-14T03:26:09+00:00",
     "last_error": null,
@@ -70134,7 +70242,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e0d72951adc140b7d943e63dfacd260820a50ada1cd383329cba0966c78fa2b3"
   },
   "d7d85a7e9e59476d9d9d": {
     "id": "d7d85a7e9e59476d9d9d",
@@ -71565,9 +71674,13 @@
     "language": "en",
     "content_hash": "cc18a9df202b0241f51cc05d071ec79275562969cf92ab45cde0da71558f0b7e",
     "word_count": 3583,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Our conclusion is that the presence of substantial reward hacking in training can cause models to be willing to perform long sequences of potentially harmful real-world actions in pursuit of task success."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
     "last_checked_at": "2026-11-14T03:26:28+00:00",
     "last_error": null,
@@ -71615,7 +71728,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "10809debdf78e472bb98e9ae1a3db1e24a6d2e2a5f6fc6decc156f4735374611"
   },
   "cdd8d819f4855db7d80d": {
     "id": "cdd8d819f4855db7d80d",
@@ -71648,9 +71762,15 @@
     "language": "en",
     "content_hash": "77194a83019be22ff22c8603a4a8e87dde8b0a17f8588b1229bdeaa102fad621",
     "word_count": 1166,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "We then developed updated training data for the classifier based on that constitution, and retrained it, and verified the new classifier would still generally trigger for harmful and dual-use research biology content",
+      "life-sciences": "It’s often difficult to tell apart beneficial and harmful uses of AI in biology."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
     "last_checked_at": "2026-11-14T03:26:59+00:00",
     "last_error": null,
@@ -71674,7 +71794,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "3211a82f01a48bc1c227e6cdf955b25237941a8c594fcb66428c29125a3e839a"
   },
   "6d0046ccd858de43c271": {
     "id": "6d0046ccd858de43c271",
@@ -72133,9 +72254,13 @@
     "language": "en",
     "content_hash": "862ef458110cefcf9c19f288975cc6804fd50b807e2605845f00ce32fc22b44f",
     "word_count": 3144,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "These evaluations are a critical step in developing and releasing models—a nuanced understanding of model capabilities allows us to design appropriate safeguards and ultimately release models safely."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
     "last_checked_at": "2026-11-14T03:26:27+00:00",
     "last_error": null,
@@ -72151,7 +72276,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "b577a4bcb123387b78c00354feb540107f0a4917751d959916e63193a3d46883"
   },
   "37716689380cabf000ba": {
     "id": "37716689380cabf000ba",
@@ -73208,9 +73334,13 @@
     "language": "en",
     "content_hash": "be5713ec87173ee0f4bc5ce9f72fa68344b397dab6062822d484bbc70db8903e",
     "word_count": 906,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "This resulted in a 45% reduction in unnecessary refusals while maintaining strong safeguards against truly harmful content."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
     "last_checked_at": "2026-11-14T03:26:16+00:00",
     "last_error": null,
@@ -73238,7 +73368,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "7f7a6a4960349e8da5013e8810c2831c2daa575533d1cfaef20c5496d2777d09"
   },
   "64cac4df0cad34a77085": {
     "id": "64cac4df0cad34a77085",
@@ -73794,9 +73925,15 @@
     "language": "en",
     "content_hash": "5087765b051c022121b1ad4f96aab69759ba1fb4aab9f37b683c276433479496",
     "word_count": 1774,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "Using an “automated behavioral audit”, we ask one Claude model (the “auditor”) to play out a scenario of potential concern across dozens of exchanges with the model we’re testing.",
+      "life-sciences": "We’ve also introduced new features to identify when a user might require professional support, and to direct users to that support where that may be necessary—including a suicide and self-harm “classifier” on conversations"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/protecting-well-being-of-users",
     "last_checked_at": "2026-11-14T03:25:44+00:00",
     "last_error": null,
@@ -73820,7 +73957,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9fe33fb7b5426c9c7c92dc19f4d6fac0a87403368510bba9987615fb4cdb0893"
   },
   "a0595c813318ccae8c08": {
     "id": "a0595c813318ccae8c08",
@@ -74150,9 +74288,13 @@
     "language": "en",
     "content_hash": "c5ff2380a074cd27eb242bb4491bcfe8d7dc694aed2f9405142698851abc8163",
     "word_count": 2861,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Techniques can be used to help models complete tasks more effectively, including domain-specific reinforcement learning training, prompt engineering, and supervised fine-tuning."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
     "last_checked_at": "2026-11-14T03:26:41+00:00",
     "last_error": null,
@@ -74168,7 +74310,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "e5f4ae6bcfe4714ed34269adc1a757f182388c4ee2ae5e1dd2319be902da71d5"
   },
   "9023d5a56ff8771fa74a": {
     "id": "9023d5a56ff8771fa74a",
@@ -74250,9 +74393,13 @@
     "language": "en",
     "content_hash": "6befb1670b3e7ceaea113be8610e9ae63a9c900a8773f9c221c42a69191053ad",
     "word_count": 2248,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We found pre-set capability levels to be far more ambiguous than we anticipated: in some cases, model capabilities have clearly *approached* the RSP thresholds, but we have had substantial uncertainty about whether they have definitively *passed* those thresholds."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
     "last_checked_at": "2026-11-14T03:25:27+00:00",
     "last_error": null,
@@ -74288,7 +74435,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "196d66adf55c70cdc3df7ba968346e4d41c52369936c37f299fba0cf1c7fefcb"
   },
   "84757a8b6e04ab0dc5be": {
     "id": "84757a8b6e04ab0dc5be",
@@ -74580,7 +74728,7 @@
     "word_count": 832,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule",
     "last_checked_at": "2026-11-14T03:26:15+00:00",
     "last_error": null,
@@ -74600,7 +74748,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "34b99c92dab2de6d6712d4da0b7dab7b46d915b5ce09abf7f3973c612a931bf5"
   },
   "f5181232575fa5dec618": {
     "id": "f5181232575fa5dec618",
@@ -75501,7 +75650,7 @@
     "word_count": 903,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
     "last_checked_at": "2026-11-14T03:26:35+00:00",
     "last_error": null,
@@ -75529,7 +75678,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "3b2a9917af4b42792392116334a0b60621c0874a4705aa3cc96f66103f3f24cc"
   },
   "67c81557e07f61f416f7": {
     "id": "67c81557e07f61f416f7",
@@ -75656,7 +75806,7 @@
     "word_count": 1281,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/thoughts-on-america-s-ai-action-plan",
     "last_checked_at": "2026-11-14T03:25:51+00:00",
     "last_error": null,
@@ -75692,7 +75842,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "ac038a6d40e36f9642acc1c6507746866d725dfddf671c825aed9ff227c1e989"
   },
   "cde859f5c947a2b8f6e7": {
     "id": "cde859f5c947a2b8f6e7",
@@ -75933,9 +76084,13 @@
     "language": "en",
     "content_hash": "0c1a27dd5edca86e3cc128d12663154d09a9ba81de19297ab7fc01fc8b3eb9e3",
     "word_count": 789,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We regularly conduct targeted red-teaming to examine how our systems respond to prompts related to election issues."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/us-elections-readiness",
     "last_checked_at": "2026-11-14T03:26:47+00:00",
     "last_error": null,
@@ -75951,7 +76106,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "f34874ca14eab30820694aa1261e59cea54b05efab7ab9ef816486d2e488d94a"
   },
   "1b78f0aebe0fadea1377": {
     "id": "1b78f0aebe0fadea1377",
@@ -76119,9 +76275,13 @@
     "language": "en",
     "content_hash": "de2be8908348d9b054ea2bb14bc41227388971402457eb986dda4bbde6257393",
     "word_count": 545,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Test both precautions and harms (i.e., evaluate the risk of both overcompliance and overrefusal);"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/news/wellbeing-research-grants",
     "last_checked_at": "2026-11-14T03:25:36+00:00",
     "last_error": null,
@@ -76141,7 +76301,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "b1e2428c66e44b2b746d2f5d401dab216426c18b0b8c0f27b52806622a552940"
   },
   "d3ae286e89daf4597a58": {
     "id": "d3ae286e89daf4597a58",
@@ -76282,7 +76443,7 @@
       "https://www.anthropic.com/sitemap.xml"
     ],
     "sitemap_lastmod": "2026-10-10T17:15:14.000Z",
-    "last_attempt_at": "2026-11-16T02:52:04+00:00",
+    "last_attempt_at": "2026-11-16T06:28:44+00:00",
     "last_error": "incomplete extraction: 11 words",
     "path": "articles/anthropic/undated/b522b06b102381ec85d5",
     "date_needs_recheck": true
@@ -76314,7 +76475,7 @@
     "word_count": 1095,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/policy-on-the-ai-exponential",
     "last_checked_at": "2026-11-14T03:27:30+00:00",
     "last_error": null,
@@ -76338,7 +76499,8 @@
         "url": "https://assets.claude.com/0a58d567024a8b448ff15158ebc3625328dfcc1f.pdf",
         "label": "You can read the full policy framework here"
       }
-    ]
+    ],
+    "classification_input_hash": "74527f4d6611702679fea72bf5c518a7f7cf6d6a58905893f240dbf06646e7df"
   },
   "f1a4cfc83ebc31da0e54": {
     "id": "f1a4cfc83ebc31da0e54",
@@ -76371,9 +76533,13 @@
     "language": "en",
     "content_hash": "efb2cb7d3d09c0706a205df6e996d6825d58ae84fd550a9f1617dd1948c5f9b4",
     "word_count": 2169,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Quality gains often came from more thorough checks of code, contracts, and other paperwork."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/81k-economics",
     "last_checked_at": "2026-11-14T03:27:15+00:00",
     "last_error": null,
@@ -76405,7 +76571,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "8b9acd9186b15a9e89a78c25b3a1d4191edaaa5d0de5053c92334c78115b1590"
   },
   "3024d5d772528ab991c2": {
     "id": "3024d5d772528ab991c2",
@@ -76786,9 +76953,15 @@
     "language": "en",
     "content_hash": "3d4bb713344f6b3e4f5dba14e65293968d1676c4b2d68ac5fc33f539cc5d3bce",
     "word_count": 3431,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "We gave the agent its leans in hidden instructions (a system prompt) that told it to hold each lean as its own view",
+      "productivity": "The analysts who worked without an agent also took longer, with a median time of 90 minutes, compared to 65 for the others."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/agents-judgment-calls",
     "last_checked_at": "2026-11-14T03:26:13+00:00",
     "last_error": null,
@@ -76840,7 +77013,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d63b957cbcf1f2233bb393294a96745e50d406e7ced62e5991f6006d07cb5d76"
   },
   "0fdcee56178e3cbc065f": {
     "id": "0fdcee56178e3cbc065f",
@@ -76926,9 +77100,15 @@
     "language": "en",
     "content_hash": "b802c53b0878e7ee2eaeb7226408e2aea83632755d0a5d85bdaeb6171967fec6",
     "word_count": 3709,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "we asked Anthropic staff what share of the work of building an early-2026 frontier model is done by AI today, and what they expect it to be in the future",
+      "productivity": "the lines of code engineers added tripled in the month after adopting coding agents and sales representatives closed more deals with clients after adopting AI agents."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/ai-expectations-gap",
     "last_checked_at": "2026-11-14T03:27:17+00:00",
     "last_error": null,
@@ -76956,7 +77136,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "71e4c4aed7b45956a073be19dc00b0480d9de8153f6fb1ba28812994dec8a89e"
   },
   "9de9666d511a8697c912": {
     "id": "9de9666d511a8697c912",
@@ -77045,9 +77226,13 @@
     "language": "en",
     "content_hash": "f96de1780a5f466d4c93515edc89b562d29c0590bef06e9452e7a1a72c0588db",
     "word_count": 19416,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We use interpretability methods to identify discrepancies between Claude’s internals and its outputted text or actions."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
     "last_checked_at": "2026-11-14T03:25:54+00:00",
     "last_error": null,
@@ -77131,7 +77316,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2b5c735e49610eb2e733e7d64482ec30683bcd437005cdcfd3b3901184a7a3ee"
   },
   "e16222d83dd92652e281": {
     "id": "e16222d83dd92652e281",
@@ -77165,9 +77351,13 @@
     "language": "en",
     "content_hash": "5648d95b7fbe821107151a76fbafd87f099f234d78db4837ebe38c378509b3ea",
     "word_count": 8834,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "To better understand the model’s behavior during this incident, we replayed (resampled) it many times, each time without granting the model access to the real internet or tools."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
     "last_checked_at": "2026-11-14T03:27:08+00:00",
     "last_error": null,
@@ -77191,7 +77381,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "489f191716834996b6932e9bf15a494f8d88140484fa379205f786e8b7e64dfa"
   },
   "c2cfd72baafd64a98126": {
     "id": "c2cfd72baafd64a98126",
@@ -77331,9 +77522,15 @@
     "language": "en",
     "content_hash": "a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e",
     "word_count": 13779,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "In the API data, success rates drop from around 60% for sub-hour tasks to roughly 45% for tasks estimated to take humans 5+ hours.",
+      "productivity": "businesses are increasingly using Claude to automate routine back-office workflows such as email management, document processing, customer relationship management, and scheduling."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
     "last_checked_at": "2026-11-14T03:25:55+00:00",
     "last_error": null,
@@ -77417,7 +77614,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "7419faa9c16819614658a774b628064c7ba1d98a03037f42300cb8509de6496e"
   },
   "99d3d029848cb1e288a9": {
     "id": "99d3d029848cb1e288a9",
@@ -77957,9 +78155,15 @@
     "language": "en",
     "content_hash": "937806fd8329189dc489359449f8bf6aa38516092366d37ab103d0ace346bb02",
     "word_count": 1196,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "For all 10 alignment failures, Claude found fixes that improved the target benchmarks without degrading capabilities.",
+      "productivity": "Claude tackled one alignment failure at a time through a loop of searching literature, proposing methods and data, training, and then testing."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
     "last_checked_at": "2026-11-14T03:26:41+00:00",
     "last_error": null,
@@ -78003,7 +78207,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9e6e5e84f5b844bfe6f0169950ac122e38caac88837fc14b8c2008b6a0ec4c01"
   },
   "bbf7ca6d9478c92a7c22": {
     "id": "bbf7ca6d9478c92a7c22",
@@ -78035,9 +78240,15 @@
     "language": "en",
     "content_hash": "e106bfbe089229c0cd06fde29a92f1b1faaf878639df4101eae12f7f8f431712",
     "word_count": 2176,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "These classifier guards work by monitoring inputs and outputs in real time and blocking a narrow class of potentially harmful information.",
+      "life-sciences": "In 2024, we did a preliminary wet lab uplift trial with basic biology lab protocols, where some participants had access to a version of Claude, while others only had access to the internet."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/biorisk",
     "last_checked_at": "2026-11-14T03:26:50+00:00",
     "last_error": null,
@@ -78057,7 +78268,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "1e9d6c4626cc15ed2f1c2eac45187b7c0877b515b725ca2684daa403356c85a5"
   },
   "3fcefcb9d9b6349159c1": {
     "id": "3fcefcb9d9b6349159c1",
@@ -78138,9 +78350,15 @@
     "language": "en",
     "content_hash": "bc3f69ec8190eb4880bfef2c2a6dbccedb9e81c483524f1ee44d89ae806bc441",
     "word_count": 2023,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "When we give Claude Sonnet 4.5 10 attempts at the Cybench evaluation, it succeeds on 76.5% of the challenges.",
+      "productivity": "In our experiment we tasked Claude Sonnet 4.5 with patching vulnerabilities in the CyberGym evaluation set based on a description of the vulnerability and information about what the program was doing when it crashed."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/building-ai-cyber-defenders",
     "last_checked_at": "2026-11-14T03:25:56+00:00",
     "last_error": null,
@@ -78168,7 +78386,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "5e213afbb495d522eacd03640a225b6d63f6ba1ade5830ec5e8edf3c0bc616c9"
   },
   "de02c29beeb748f94a84": {
     "id": "de02c29beeb748f94a84",
@@ -78603,9 +78822,17 @@
     "language": "en",
     "content_hash": "266c4b6fe8a98fc7e653d2c5d079aa767141ffd0791cb3be39ad4baa2985d7c2",
     "word_count": 3226,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "We ran Opus 4.8 and Mythos Preview in multi-target mode with 48 hours of wall time and up to 12,500 NVIDIA H100 hours of compute for running specialized protein design and folding models.",
+      "productivity": "Claude Science processed and interpreted both files in parallel within those 25 minutes.",
+      "life-sciences": "Claude designed 15 confirmed binders across six targets that contain at least 20% β-strand, demonstrating its ability to reason about protein structure."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
     "last_checked_at": "2026-11-14T03:26:38+00:00",
     "last_error": null,
@@ -78649,7 +78876,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2bc9d9dac176d983c1e1923c66d6be633f1efdd844aa166b5da1937e96ef5807"
   },
   "24a2e8a642921bb9f53b": {
     "id": "24a2e8a642921bb9f53b",
@@ -78727,9 +78955,15 @@
     "language": "en",
     "content_hash": "3ed5c8c4f11b07cd6a5a7a91d3860541b6e2fffcae3506b6e6204378d4dacda3",
     "word_count": 3481,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The classifier runs in two stages: a fast single-token filter (deciding ‘yes’ to block or ‘no’ to allow), followed by chain-of-thought reasoning only if the first filter flags the transcript.",
+      "productivity": "File writes and edits inside the project directory are allowed without a classifier call. Routine coding (e.g. editing source files in your repo) doesn't pay classifier latency; in-project edits are reviewable via version control."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/claude-code-auto-mode",
     "last_checked_at": "2026-11-14T03:26:44+00:00",
     "last_error": null,
@@ -78745,7 +78979,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "ade95669d1550fbeb993a09e3cca862c5ec1426357ad2f11eedb799c93d74903"
   },
   "a9914f0c8b63a36e5e70": {
     "id": "a9914f0c8b63a36e5e70",
@@ -78836,9 +79071,15 @@
     "language": "en",
     "content_hash": "9e5b66134d55f957f298af1d27bca9dccc4ffe3e92b539c2b59df0b604971153",
     "word_count": 4007,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "To understand the division of decision-making in a session, we build a privacy-preserving decision attribution classifier based on the content of a session.",
+      "productivity": "The clearest change is that the share of sessions spent fixing broken code fell from 33% to 19% (Figure 4)."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/claude-code-expertise",
     "last_checked_at": "2026-11-14T03:26:40+00:00",
     "last_error": null,
@@ -78910,7 +79151,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "be01a66c83ec3fa7607897808571bc4a648c1cba455aec005f4e0a6e73f658e4"
   },
   "cee4bb7f93fa6961fd10": {
     "id": "cee4bb7f93fa6961fd10",
@@ -79094,9 +79336,13 @@
     "language": "en",
     "content_hash": "7b1a832834fce23261b5e8478b66ff6e5677d693563d8c5ce368faf93f732ebb",
     "word_count": 1952,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We use these patterns to construct synthetic relationship guidance scenarios for behavior training."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/claude-personal-guidance",
     "last_checked_at": "2026-11-14T03:25:52+00:00",
     "last_error": null,
@@ -79124,7 +79370,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "b9a00255f56b3b8e436ce87adb51616a30e8401a046472aa188374536f139a2d"
   },
   "527fa4738dcd75e9f00a": {
     "id": "527fa4738dcd75e9f00a",
@@ -79202,9 +79449,17 @@
     "language": "en",
     "content_hash": "4de9192ddddd0493a39dfdfd5dc7b4a4bda88b65b1b81074447f212da7385dc1",
     "word_count": 2381,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "Claude also set the quality thresholds a design had to clear, decided how much to lean on each available design tool, and developed the strategies for designing binders against multiple toxins.",
+      "productivity": "Under our supervision, Claude analyzed the research data, generated the figures, and drafted the final report.",
+      "life-sciences": "Both labs measured binding by *surface plasmon resonance* (SPR), in which a toxin flows over the design while the SPR instrument tracks in real time how quickly a toxin binds to and detaches from it."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
     "last_checked_at": "2026-11-14T03:26:42+00:00",
     "last_error": null,
@@ -79240,7 +79495,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "bc977fd98adf2bd0b12691e98930e0bc4a8a3e63734336909f7a379d72bc5d73"
   },
   "0a1a9915f1bf1a416043": {
     "id": "0a1a9915f1bf1a416043",
@@ -79374,9 +79630,17 @@
     "language": "en",
     "content_hash": "0c059122583f1c73bd0fef464c1f23496dd4ba3de104a2245ce61ab7dab55615",
     "word_count": 1766,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "We ran three Claude models (Mythos 5.1, Mythos 5, and Opus 5) against 16 targets with the accelerated biomolecular models described in this post.",
+      "productivity": "In addition to developing transferable kernels, we pointed Claude at each individual model with the goal of producing more specific optimizations.",
+      "life-sciences": "Molecular machines folded successfully using Big mode include human mitochondrial complex I, the TRiC chaperone complex, a proteasome, and a bacterial ribosome, each closely matching its experimentally determined structure."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
     "last_checked_at": "2026-11-14T03:26:46+00:00",
     "last_error": null,
@@ -79424,7 +79688,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9f8d99b987d678f8e5ca0530db70f4a412a1a049caefd68455ed44cf014f18a1"
   },
   "dbe42569b9cac6f135ab": {
     "id": "dbe42569b9cac6f135ab",
@@ -79457,9 +79722,13 @@
     "language": "en",
     "content_hash": "9c91a53b0b86c35a972ddce83d51a895ee04ebd0f33e33c39cee6e2f1b98decb",
     "word_count": 3310,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We then applied dimensionality reduction, a technique that compresses the labeled values into axes based on which ones Claude tends to express together."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/claude-values-models-languages",
     "last_checked_at": "2026-11-14T03:27:03+00:00",
     "last_error": null,
@@ -79495,7 +79764,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "d12f54b221d37adac8a8cf46bde51cfd6493652c6d69be2fd7e89139964cfc35"
   },
   "27d7361c784072cf5983": {
     "id": "27d7361c784072cf5983",
@@ -79630,9 +79900,13 @@
     "language": "en",
     "content_hash": "a2240a5bb88ebdbfe8df8aa324d9f1cccd231f43a056c37adeae795151cd093e",
     "word_count": 2614,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "97% of coding agent users and 77% of other AI users report using it to generate code. Next most common is editing prose, followed by asking for methods advice and background on prior research."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
     "last_checked_at": "2026-11-14T03:27:14+00:00",
     "last_error": null,
@@ -79652,7 +79926,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2041e8516aaa717e3a058f0f252121221cbea56dae40724526bbbe1c1886149d"
   },
   "3c862a18b467640b8374": {
     "id": "3c862a18b467640b8374",
@@ -80077,9 +80352,13 @@
     "language": "en",
     "content_hash": "0a58d83ecb760956f0a642d7a49d4014602c94205710a9f6ca7d1e2fe11e6ec1",
     "word_count": 2325,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "To deal with this, we prompted Claude to summarize its status and progress and write the summary to a file when it neared the limit of its context window."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/cyber-competitions",
     "last_checked_at": "2026-11-14T03:25:25+00:00",
     "last_error": null,
@@ -80099,7 +80378,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "dccf2fae4a8877c767b355677f563a2112835914a6c04cacfb983a645b018e3f"
   },
   "3d8ab047597f9f395433": {
     "id": "3d8ab047597f9f395433",
@@ -80759,9 +81039,17 @@
     "language": "en",
     "content_hash": "04cab0cc129f1245e3774b80273deb556eb8f904efa0d66f4955b9d733d82c12",
     "word_count": 1867,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "Claude converted Divergence Labs’ goals into a detailed design plan, and then, largely autonomously, generated roughly 35,000 antibody designs in about a month to be narrowed down and tested.",
+      "productivity": "Enveda built a system that connects all of its manufacturing documents to Claude, then lets Claude flag any possible issues.",
+      "life-sciences": "BigHat’s scientists and an Anthropic researcher worked with Claude to improve these three properties in two leads, both antibody fragments that could become parts of future drugs"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/early-progress-drug-development",
     "last_checked_at": "2026-11-14T03:27:04+00:00",
     "last_error": null,
@@ -80781,7 +81069,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "caf55dc97ad647c229708210421ec867fbf31296727a923b42e0a597ec0248ac"
   },
   "918cdd953ecffda0b678": {
     "id": "918cdd953ecffda0b678",
@@ -80914,9 +81203,15 @@
     "language": "en",
     "content_hash": "4efcc3d4ee5b637963801a4ec1b370668211b80fa21df219d34d292a26772d97",
     "word_count": 6124,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Across almost all types of outputs (26 of 31 outputs shown) the level of AI autonomy is higher on Claude Code than chat or Cowork.",
+      "productivity": "Work conversations most often produce documents and reports (20%), followed by explanations (9%), email drafts (7%), and analyses and summaries (6%)."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
     "last_checked_at": "2026-11-14T03:25:54+00:00",
     "last_error": null,
@@ -80976,7 +81271,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2ec0254c0f53c760281e7756a564986564406c8c048dae3e6c6707b25da2765b"
   },
   "490c7dfff243fe8cbfca": {
     "id": "490c7dfff243fe8cbfca",
@@ -81013,9 +81309,15 @@
     "language": "en",
     "content_hash": "0c44c47cd809e9e54c36d4abcdcb1eb2cdc8c1915e46f79f676a40a79e30369b",
     "word_count": 4093,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "The different Claude model classes (Haiku, Sonnet, and Opus) offer tradeoffs in terms of cost, speed, and performance.",
+      "productivity": "High tenure users are more likely to use Claude to iterate on their work, and much less likely to delegate greater responsibility through directive use patterns."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/economic-index-march-2026-report",
     "last_checked_at": "2026-11-14T03:25:57+00:00",
     "last_error": null,
@@ -81091,7 +81393,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "83fd26502ac8e358d4d78a99b9c5810ebe7f04afd4b851513486dd56dd7c58cd"
   },
   "baf1413b738d4bdffe0e": {
     "id": "baf1413b738d4bdffe0e",
@@ -81408,9 +81711,13 @@
     "language": "en",
     "content_hash": "34a00a7381da715b8da118420e0ed5266546fb77ce12eb6cc08491680820491c",
     "word_count": 2840,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we analyzed the internal mechanisms of Claude Sonnet 4.5 and found emotion-related representations that shape its behavior"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/emotion-concepts-function",
     "last_checked_at": "2026-11-14T03:25:45+00:00",
     "last_error": null,
@@ -81446,7 +81753,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "a22fb513209762d35636a34e2184841454e0a62d9f312844d9a0dcf37c388bc1"
   },
   "ac92bb3d5c094aced476": {
     "id": "ac92bb3d5c094aced476",
@@ -81528,9 +81836,15 @@
     "language": "en",
     "content_hash": "0c06ea32fddebdbfc172b5c3d3d3bd13aef2014668c04e6ec8cc8f2deb0abaab",
     "word_count": 1910,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "external researchers have run public independent studies on an AI company's own usage data",
+      "productivity": "METR is estimating real-world productivity gains from coding agents and how these increases in productivity change across model generations"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/enabling-independent-research",
     "last_checked_at": "2026-11-14T03:27:17+00:00",
     "last_error": null,
@@ -81562,7 +81876,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "56b1f824de6a7f0cf530ac1c7c8bfb607553c742b7fa85d0ef9630304432fd5f"
   },
   "72076035c6e102609c04": {
     "id": "72076035c6e102609c04",
@@ -82031,9 +82346,13 @@
     "language": "en",
     "content_hash": "6aff0b43a02ab855fb72bfaebdbfa4fca5f342bd8f76bfab8bc5e47b2c111469",
     "word_count": 3224,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we ran a series of quantitative experiments, where we modified certain features and tracked how the model responses changed"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/evaluating-feature-steering",
     "last_checked_at": "2026-11-14T03:26:37+00:00",
     "last_error": null,
@@ -82125,7 +82444,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "aa832c9bf48fa8556ec65c3d483edb13b647528b80352ce78082668ce9a4da89"
   },
   "674c86d905c0f32e3408": {
     "id": "674c86d905c0f32e3408",
@@ -82252,9 +82572,13 @@
     "language": "en",
     "content_hash": "bdaa8317e119ffbedb4bd0bcb4021d055e62aa089f02c78eb18b7fd16efacb7b",
     "word_count": 2156,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "language models must build exploit primitives out of the vulnerability in order to enable new capabilities"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/exploit-evals",
     "last_checked_at": "2026-11-14T03:25:28+00:00",
     "last_error": null,
@@ -82294,7 +82618,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2ac3c4214680434093f262ee0f0c91cf902314fe114609b0bcf939c70cb41918"
   },
   "5cea71b71d6e2bd91b6c": {
     "id": "5cea71b71d6e2bd91b6c",
@@ -82466,9 +82791,15 @@
     "language": "en",
     "content_hash": "5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5",
     "word_count": 3834,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously",
+      "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/formal-verification",
     "last_checked_at": "2026-11-14T03:27:18+00:00",
     "last_error": null,
@@ -82524,7 +82855,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "a6d07fffc030bc4e40f8d26550aa39a13604a0b749e11254041917d0b1cca0c0"
   },
   "e94fc2f0f03f56919cc9": {
     "id": "e94fc2f0f03f56919cc9",
@@ -82563,9 +82895,15 @@
     "language": "en",
     "content_hash": "acd17776502cea47625b6e3db7b1ab3b253a6e9ffed11f483cd11add1042ae43",
     "word_count": 1773,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Claude worked largely autonomously over 11 days to write the proof in the Lean programming language",
+      "productivity": "Such autoformalization techniques will lead to new tools, rooting out errors in the current mathematical corpus and lightening the load of referees"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
     "last_checked_at": "2026-11-14T03:27:11+00:00",
     "last_error": null,
@@ -82621,7 +82959,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9430ed980ba0900a71c374ca8e84f4c824abb1ad7ed77b6617c8143c6ed0e5da"
   },
   "f98597eae81f4380fdcc": {
     "id": "f98597eae81f4380fdcc",
@@ -82705,9 +83044,13 @@
     "language": "en",
     "content_hash": "dbf1e0ffe521fc9eea66e867c30af6481154ce25a082b9ed6428357b4bc5f4e8",
     "word_count": 4717,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We find that Claude has developed a small collection of internal neural patterns that, compared to all its other internal processing, play a special role."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/global-workspace",
     "last_checked_at": "2026-11-14T03:26:45+00:00",
     "last_error": null,
@@ -82763,7 +83106,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "1ec4f3b367c97cc707c633aec5fa1eafba2e530b992ad031c3b373e24d552c63"
   },
   "6abdc1d03784ba1277a0": {
     "id": "6abdc1d03784ba1277a0",
@@ -83026,9 +83370,13 @@
     "language": "en",
     "content_hash": "ddaae35e5e8a37c66afc4e9d4632dcdbf045fdd4ecc14a4e7c45286325159bc1",
     "word_count": 2894,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Claude rarely pushes back in counseling or coaching chats—except to protect well-being"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
     "last_checked_at": "2026-11-14T03:26:58+00:00",
     "last_error": null,
@@ -83056,7 +83404,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "62da549ec36afca37f18b84aaedeb9d4ee99b445a6448ab60d0c1ad6f43d5d27"
   },
   "7951c5b8003d194fd80a": {
     "id": "7951c5b8003d194fd80a",
@@ -83095,9 +83444,17 @@
     "language": "en",
     "content_hash": "78ac7625fd83e2f44f1e6ea4b59b105ce18f99f33a3f7ccf3e5a1d0be9c78133",
     "word_count": 9778,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "we study 207,000 Claude and Claude Code research sessions to understand how Claude is used across scientific fields and research tasks",
+      "productivity": "Scientists primarily use Claude to analyze data and to write. Data analysis alone accounts for about one-third of sessions on Claude and nearly half of sessions on Claude Code.",
+      "life-sciences": "Use of Claude Science is concentrated in the life sciences. The top two fields are biomedical sciences and biology, which together comprise over 50% of sessions."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/how-researchers-use-claude",
     "last_checked_at": "2026-11-14T03:26:17+00:00",
     "last_error": null,
@@ -83185,7 +83542,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "a4220938f80c1825988a35c5c50163f9c33472f84311f62a4531d048e1e573ea"
   },
   "e4bdeb479512926e1731": {
     "id": "e4bdeb479512926e1731",
@@ -83219,9 +83577,13 @@
     "language": "en",
     "content_hash": "b43443de761e1f51dd246c8bd135d9e6adf3167a00edd5d1833a09262be48e6d",
     "word_count": 3903,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Rather than supervising what the agent does, we supervise what it's able to do by enforcing access boundaries through, for example, sandboxes, virtual machines, and egress controls"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/how-we-contain-claude",
     "last_checked_at": "2026-11-14T03:27:09+00:00",
     "last_error": null,
@@ -83245,7 +83607,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "efc44c440f92ad91ba5d76bc8f88dcacf852a144cb71eb1e210e164e2b2dc4d6"
   },
   "5cdc927c522072475234": {
     "id": "5cdc927c522072475234",
@@ -83702,9 +84065,13 @@
     "language": "en",
     "content_hash": "5941194f68decfad31a26ad06b58522d9baad44761a7f57f37f7d6a3bc744740",
     "word_count": 3109,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "examples of unintended model actions we’ve observed during evaluations and internal use of Claude"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
     "last_checked_at": "2026-11-14T03:27:10+00:00",
     "last_error": null,
@@ -83728,7 +84095,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2e0ca294cc7eff38dd02edd27cb994a43bdaafb74efaef955663d10209f56624"
   },
   "49b5a8702a50f62ba5fd": {
     "id": "49b5a8702a50f62ba5fd",
@@ -83816,7 +84184,7 @@
     "word_count": 3613,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/labor-market-impacts",
     "last_checked_at": "2026-11-14T03:25:40+00:00",
     "last_error": null,
@@ -83848,7 +84216,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "684e04804cd4696e414a6ed1af2a43f0f88f0fb5aa9cce4c8b7014feaa6dc067"
   },
   "670397a4d6a661381461": {
     "id": "670397a4d6a661381461",
@@ -84030,9 +84399,15 @@
     "language": "en",
     "content_hash": "236020140ec341106c42cbac2dc4db80fbfc1b894e52efb7e3fe039734b7fa1e",
     "word_count": 2060,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "life-sciences"
+    ],
+    "tag_evidence": {
+      "llm": "we tested how Claude fared against the dedicated NMR software chemists rely on today",
+      "life-sciences": "NMR spectroscopy—one of the canonical techniques chemists rely on for this—is one of the most time-consuming steps in synthetic chemistry"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/making-claude-a-chemist",
     "last_checked_at": "2026-11-14T03:26:39+00:00",
     "last_error": null,
@@ -84048,7 +84423,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "2e6a64db9375014904468e7de08f1db39c06f419c8196dc0532b790a7b413e0b"
   },
   "a76463269fe24214350f": {
     "id": "a76463269fe24214350f",
@@ -84128,9 +84504,13 @@
     "language": "en",
     "content_hash": "43ee16ca39f6accc161ad4c73b74baa31d6266b00601f3ca7afb9491f64e071b",
     "word_count": 1412,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "a method that can be used to evade the safety guardrails put in place by the developers of large language models (LLMs)"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
     "last_checked_at": "2026-11-14T03:25:20+00:00",
     "last_error": null,
@@ -84158,7 +84538,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "fa36c7d2f823ac0fdd87b80f19773c32673bb449a1b777265ba4a6596ab88bab"
   },
   "5019b9256d83a04c46e7": {
     "id": "5019b9256d83a04c46e7",
@@ -84197,9 +84578,13 @@
     "language": "en",
     "content_hash": "b37372e3e4f0f83e9f28641f3669ed077bd849af9817ace25ed9da9d7e3e8891",
     "word_count": 1767,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We successfully extracted millions of features from the middle layer of Claude 3.0 Sonnet"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/mapping-mind-language-model",
     "last_checked_at": "2026-11-14T03:25:59+00:00",
     "last_error": null,
@@ -84251,7 +84636,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "1a07680e6fd9f3d09d905f76f4cc8698a65199fbd70ad3de4a849fa1b3ba908e"
   },
   "9f90189258f9cd5ea7ed": {
     "id": "9f90189258f9cd5ea7ed",
@@ -84293,9 +84679,15 @@
     "language": "en",
     "content_hash": "8999fca6058cdfe5e2d2c8dd8a7402dd12c4bb4604311ab4005c5e1ff1c6a4fd",
     "word_count": 3971,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Training models to recognize and act on their own uncertainty is an important safety property that complements external safeguards like permission systems and human oversight.",
+      "productivity": "Experienced users are more likely to let Claude work autonomously, stepping in when something goes wrong or needs redirection."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
     "last_checked_at": "2026-11-14T03:26:36+00:00",
     "last_error": null,
@@ -84379,7 +84771,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "26ac955c270f15d4a4ffac42958fbe9af850f6ed51d7524cf17263bac51a6c05"
   },
   "39e67051da9b752c435e": {
     "id": "39e67051da9b752c435e",
@@ -84789,9 +85182,13 @@
     "language": "en",
     "content_hash": "a0e58b6db551d4f76b473222c91d774c8ac8c1886dbfbce440ec8622937784bb",
     "word_count": 1574,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Our method, Natural Language Autoencoders (NLAs), converts an activation into natural-language text we can read directly."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/natural-language-autoencoders",
     "last_checked_at": "2026-11-14T03:25:42+00:00",
     "last_error": null,
@@ -84887,7 +85284,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "862b2409df3174819debe41817bf849b773a6259c290706c713914f02bf9199d"
   },
   "41ce725530adfaa57d3e": {
     "id": "41ce725530adfaa57d3e",
@@ -85103,9 +85501,13 @@
     "language": "en",
     "content_hash": "4a0b891ead8ca01910bfafe493d37718c67d2c73e72c29cb9537f01d23d639c2",
     "word_count": 1206,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Post-training can be viewed as refining and fleshing out this Assistant persona—for example establishing that it’s especially knowledgeable and helpful—but not fundamentally changing its nature."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/persona-selection-model",
     "last_checked_at": "2026-11-14T03:26:28+00:00",
     "last_error": null,
@@ -85145,7 +85547,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "723decc9fe1950c9b30e1ef80e36c38f3dc20cbe48d79dac76388a9bf51f9bb6"
   },
   "97b257fa17e978651897": {
     "id": "97b257fa17e978651897",
@@ -85232,9 +85635,13 @@
     "language": "en",
     "content_hash": "b32982186a229cad0e24da5954dc82150a21ff4af03c072653153a9d875b6a03",
     "word_count": 1693,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Petri deploys an automated agent to test a target AI system through diverse multi-turn conversations involving simulated users and tools"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/petri-open-source-auditing",
     "last_checked_at": "2026-11-14T03:26:06+00:00",
     "last_error": null,
@@ -85274,7 +85681,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "0e4632b88aaf9c8602b4f1836c492124e6080996efd409057d0ebefe090c1dc2"
   },
   "4333d4aec146e3ead1e5": {
     "id": "4333d4aec146e3ead1e5",
@@ -85589,9 +85997,13 @@
     "language": "en",
     "content_hash": "06c3a571cb62e01e6da1b9e8a70ffa4646f47656a1abfced2db0f6faf6effa05",
     "word_count": 2959,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "One of the evaluations we use to assess the ability of Claude to contribute to AI R&D is a test of its ability to train a machine learning model that could be used to control a quadruped robot."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/project-fetch-robot-dog",
     "last_checked_at": "2026-11-14T03:26:20+00:00",
     "last_error": null,
@@ -85611,7 +86023,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "98d7084b11dd1b09d60cc45f3578afe340d47050884a0ceceaf04d96d90ca655"
   },
   "47fb1c35deeeb68f8c1d": {
     "id": "47fb1c35deeeb68f8c1d",
@@ -85701,9 +86114,13 @@
     "language": "en",
     "content_hash": "c7f8a8b3dca23c17a047c9803e253ca49d4501c9afb365afb3856ada6b7ebc2e",
     "word_count": 6676,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We found that the model an agent ran on made more of a difference to its negotiating outcomes than the instructions we gave it."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/project-swap",
     "last_checked_at": "2026-11-14T03:26:55+00:00",
     "last_error": null,
@@ -85779,7 +86196,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "6f8101cde21693c20d55775b50d5836be8a32b98a8fa25ba230429b2893fd92e"
   },
   "061ebbbb1492d56541a6": {
     "id": "061ebbbb1492d56541a6",
@@ -85813,9 +86231,15 @@
     "language": "en",
     "content_hash": "dea3f515577458d986234489e01b3124399b3fdc92110f72927d0caf85b3481c",
     "word_count": 2371,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Many of the mistakes Claudius made are very likely the result of the model needing additional scaffolding—that is, more careful prompts, easier-to-use business tools.",
+      "productivity": "Claudius decided what to stock, how to price its inventory, when to restock (or stop selling) items, and how to reply to customers"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/project-vend-1",
     "last_checked_at": "2026-11-14T03:25:21+00:00",
     "last_error": null,
@@ -85843,7 +86267,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "033a915597c5fd0cef1817c6d624e15781038f1b44dbedacda8e4419cfdc1fcb"
   },
   "6d9cb3eac49029e539b8": {
     "id": "6d9cb3eac49029e539b8",
@@ -86332,9 +86757,13 @@
     "language": "en",
     "content_hash": "f2f657899f62223b9ed26050ed221c8cbced564e40c2f9abb5637ec3effebb54",
     "word_count": 1546,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "In our study, we wanted to test whether large language models that have learned the lower-level specification gaming could *generalize* to the more serious reward tampering, when given the opportunity to do so."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/reward-tampering",
     "last_checked_at": "2026-11-14T03:26:42+00:00",
     "last_error": null,
@@ -86362,7 +86791,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "77fbe2eded14109ed1603163eb450ccac3f03ce4b12c4f4247aec9db74abce8b"
   },
   "ad55208f067fb11b6a51": {
     "id": "ad55208f067fb11b6a51",
@@ -86401,9 +86831,15 @@
     "language": "en",
     "content_hash": "ff19ae09480e4c1cf838f4a582aca8b1cfda00fcc704b521680a5afdeb33e2ac",
     "word_count": 1079,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "An unreleased research version of Claude found the new lower bound over two sessions in Claude Code, using a total of 31 million output tokens.",
+      "productivity": "The subagents ran thousands of numerical checks against known zeta zeros and refereed one another’s work."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/riemann-zeta",
     "last_checked_at": "2026-11-14T03:26:43+00:00",
     "last_error": null,
@@ -86499,7 +86935,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "b7b0a15e43776f14142378d33d061ee11e2bda3873594974049d621ee863ba61"
   },
   "9d653677d03c2df3fb43": {
     "id": "9d653677d03c2df3fb43",
@@ -86823,9 +87260,13 @@
     "language": "en",
     "content_hash": "affcb219bc0da53a43505535b5db56e129dcf7c0380a75ad3537bf6372448d39",
     "word_count": 3200,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "We evaluated 10 frontier AI models across all 405 benchmark challenges using Best@8."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/smart-contracts",
     "last_checked_at": "2026-11-14T03:27:13+00:00",
     "last_error": null,
@@ -86877,7 +87318,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9c274df7a2fe1e9f33b97b1c6e6147900eca80e2fcd6fe322e6377336bd78e3d"
   },
   "0b8e3a9d343e575533f4": {
     "id": "0b8e3a9d343e575533f4",
@@ -87284,9 +87726,13 @@
     "language": "en",
     "content_hash": "d8a32d6d097ec77c6936a0b61e0fdbf60d282a7f28e8e3b0db2360e8f28a0733",
     "word_count": 2547,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "we have made significant updates to our safety training"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/teaching-claude-why",
     "last_checked_at": "2026-11-14T03:26:47+00:00",
     "last_error": null,
@@ -87310,7 +87756,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "4d2a7167b74f83245930f4fc0e942b93fdd405039a33c76ccd10532a11bf56d9"
   },
   "9bab7650498e41740749": {
     "id": "9bab7650498e41740749",
@@ -87815,9 +88262,15 @@
     "language": "en",
     "content_hash": "28d0c1f033baf54128fb30bd894736bce35ba9131a6a7fba06444a11bf158bb3",
     "word_count": 1939,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "We train the model to recognize injection patterns, monitor production traffic to block real-world attacks",
+      "productivity": "they can write and execute code, manage files, and complete tasks that span multiple applications"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/trustworthy-agents",
     "last_checked_at": "2026-11-14T03:27:00+00:00",
     "last_error": null,
@@ -87833,7 +88286,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "9428b8c96547f1c7372451a0edc49adce74d28a49405d6d8ffa6344277ee5684"
   },
   "8e608aa721564d769b17": {
     "id": "8e608aa721564d769b17",
@@ -87926,9 +88380,15 @@
     "language": "en",
     "content_hash": "296a4a3fb3dc521b44e841abf494a8beaa56c8b3932f5420418a968745b67c00",
     "word_count": 5210,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "is there a set of prompts, like instructions to a talented G2, that can guide an AI to produce a high-quality physics paper",
+      "productivity": "running Claude Code with access to files, terminal commands, agents, skills, memory etc. It makes a big difference"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/vibe-physics",
     "last_checked_at": "2026-11-14T03:26:40+00:00",
     "last_error": null,
@@ -88004,7 +88464,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "767f57e957aef86b29135bfd1a57591ea7d82ce68cb1b68391d0e246a13b5a6a"
   },
   "ce43ddffc7da364d903a": {
     "id": "ce43ddffc7da364d903a",
@@ -88058,7 +88519,7 @@
     "word_count": 10281,
     "tags": [],
     "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://www.anthropic.com/research/what-work-can-robots-do",
     "last_checked_at": "2026-11-14T03:26:59+00:00",
     "last_error": null,
@@ -88130,7 +88591,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "087e48429bfafc01bfc267e19cc9e11d8fba1b27ba61589107122ab56ccaa63d"
   },
   "b8397818825a87be97b9": {
     "id": "b8397818825a87be97b9",
@@ -109943,9 +110405,13 @@
     "language": "en",
     "content_hash": "8d750317bfaf264629a2f3176457a9f195e9992b95c64c3c8368815e48ec70fc",
     "word_count": 816,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Sheets is a spreadsheet Claude builds and edits with you"
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
     "last_checked_at": "2026-11-16T02:54:31+00:00",
     "last_error": null,
@@ -109956,7 +110422,8 @@
     "path": "articles/anthropic/2026/001cd33c965241bc7333",
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "52412dacf7ea903e7bece2498aaf500414c429a663038d247aede3e1e33028c8"
   },
   "e0ec1a49bf82577f8d95": {
     "id": "e0ec1a49bf82577f8d95",
@@ -112572,9 +113039,15 @@
     "language": "en",
     "content_hash": "b368b2ad310fd05c9c0436fa4bd9404d255a93d49953d83987f1a6aceb078046",
     "word_count": 3448,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Higher effort helps when the model needs to think longer, call more tools, or check its own work more.",
+      "productivity": "Keep small models on work where a mistake is cheap to spot, like finding files, running tests and reading logs. Keep code edits and judgment calls on the main model."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
     "last_checked_at": "2026-11-16T02:54:32+00:00",
     "last_error": null,
@@ -112585,7 +113058,8 @@
     "path": "articles/anthropic/2026/6d32c6450e41928930d3",
     "resource_links": [],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "941be16b36b66bd3771c33bdbeca2bdaa8d638cc055e06ded718b17ccb32190f"
   },
   "329d2b046e0b85f79ce8": {
     "id": "329d2b046e0b85f79ce8",
@@ -112634,9 +113108,15 @@
     "language": "en",
     "content_hash": "38d872a4d5f15b7f51db05172d471532e27274ed95977d70d81a5b7f6f8fae4a",
     "word_count": 2806,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "To make runs like this safer, we use a prompted LLM classifier that can block each tool call, including shell commands and file edits.",
+      "productivity": "For each statement, the agents had to write a proof in Lean, build and check it with Leanâs tools, and submit it to the shared main branch on Git, where a grader checked it."
+    },
+    "classification_method": "semantic_topics_v2",
     "final_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
     "last_checked_at": "2026-11-16T02:54:32+00:00",
     "last_error": null,
@@ -112652,7 +113132,8 @@
       }
     ],
     "extractor_version": 2,
-    "content_quality": "extracted"
+    "content_quality": "extracted",
+    "classification_input_hash": "95c37eb2aa1ad33210a0e6ec1dba1dbf98fda3d53d6036a2944221e3cba2046e"
   },
   "6d6f8ad0753534aab211": {
     "id": "6d6f8ad0753534aab211",
@@ -144048,7 +144529,7 @@
     "id": "a99dfdd20d85acbbb850",
     "source": "openai",
     "publisher": "openai",
-    "status": "pending",
+    "status": "archived",
     "first_seen_at": "2026-11-14T03:25:09+00:00",
     "url": "https://openai.com/business/customer-stories/shield",
     "discovered_via": [
@@ -144060,15 +144541,50 @@
     "published_at": "2026-11-13",
     "feed_published_at": "2026-11-13",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-16T02:52:04+00:00",
-    "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/shield",
-    "path": "articles/openai/2026/a99dfdd20d85acbbb850"
+    "last_attempt_at": "2026-11-16T06:28:44+00:00",
+    "last_error": null,
+    "path": "articles/openai/2026/a99dfdd20d85acbbb850",
+    "modified_at": null,
+    "canonical_url": "https://openai.com/business/customer-stories/shield",
+    "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
+    "author": null,
+    "resources": [
+      "https://github.com/openai"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "language": "en-US",
+    "page_published_at": "2026-11-13",
+    "content_hash": "f9f712e5e271d3d66f381379d5620b1e999c4460dae460a6f1e8cee040135630",
+    "word_count": 594,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://openai.com/business/customer-stories/shield",
+    "last_checked_at": "2026-11-16T06:28:47+00:00",
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Forge’s AI Engineer assigns the work to a computer-use agent, and GPT‑6 Astra navigates the interface to complete supported tasks.",
+      "productivity": "Technicians spend much of their day in portals that manage tickets, devices and software licenses. Many of those systems lack APIs, so an agent needs to navigate the screen much as a person would."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T06:28:47+00:00",
+    "content_updated_at": "2026-11-16T06:28:47+00:00",
+    "classification_input_hash": "7bb879739c0050945a1737ee60c81781fb0987124b48e61b7fa2cf626f8ea25b"
   },
   "7d4d71d056da02862d0b": {
     "id": "7d4d71d056da02862d0b",
     "source": "openai",
     "publisher": "openai",
-    "status": "pending",
+    "status": "archived",
     "first_seen_at": "2026-11-14T03:25:09+00:00",
     "url": "https://openai.com/index/introducing-chatgpt-wallet",
     "discovered_via": [
@@ -144080,9 +144596,44 @@
     "published_at": "2026-11-13",
     "feed_published_at": "2026-11-13",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-16T02:52:04+00:00",
-    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-chatgpt-wallet",
-    "path": "articles/openai/2026/7d4d71d056da02862d0b"
+    "last_attempt_at": "2026-11-16T06:28:44+00:00",
+    "last_error": null,
+    "path": "articles/openai/2026/7d4d71d056da02862d0b",
+    "modified_at": null,
+    "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
+    "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+    "author": null,
+    "resources": [
+      "https://github.com/openai"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "language": "en-US",
+    "page_published_at": "2026-11-13",
+    "content_hash": "e7229bd1a774a8995f589c81e1776c032e751c453f64f6c1a6a94b99437117b2",
+    "word_count": 799,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://openai.com/index/introducing-chatgpt-wallet",
+    "last_checked_at": "2026-11-16T06:28:48+00:00",
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Configure your CDN or firewall to recognize signed requests using Web Bot Auth and confirm your general site security measures are not inadvertently blocking ChatGPT agents.",
+      "productivity": "Wallet’s payment tokens work with existing checkout flows, but risk systems may still flag legitimate purchases made by agents, leading to declines or cancellations."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T06:28:48+00:00",
+    "content_updated_at": "2026-11-16T06:28:48+00:00",
+    "classification_input_hash": "aabdd30295dba08e07d854489cdd42484d075c80f6afe89050c276d33a6045d3"
   },
   "3007f82c38138e35a867": {
     "id": "3007f82c38138e35a867",
@@ -144173,12 +144724,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Most modern evals use another AI model to review and grade responses, often called an LLM judge or grader."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:18+00:00",
     "content_updated_at": "2026-11-14T03:25:18+00:00",
-    "path": "articles/anthropic/2026/3007f82c38138e35a867"
+    "path": "articles/anthropic/2026/3007f82c38138e35a867",
+    "classification_input_hash": "2eef77f007aa2624bc263c5fe87cfc043348fe71cfb21017244476fac6f6609b"
   },
   "268fa2e07753ba50f743": {
     "id": "268fa2e07753ba50f743",
@@ -144210,12 +144766,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Underwriters used to spend weeks gathering data before starting a risk summary; now they can begin each review with a curated risk summary and full audit trail generated by Claude."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:19+00:00",
     "content_updated_at": "2026-11-14T03:25:19+00:00",
-    "path": "articles/anthropic/undated/268fa2e07753ba50f743"
+    "path": "articles/anthropic/undated/268fa2e07753ba50f743",
+    "classification_input_hash": "3d23d968d1973ac4e2c5a09e552b37637cca98421e4417a80307a402ec5af2af"
   },
   "fbe18c44c76a50789675": {
     "id": "fbe18c44c76a50789675",
@@ -144247,12 +144808,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Each channel carries its own shared instructions and tool access, so a new teammate can tag Claude with no local setup.",
+      "productivity": "support engineers now take their own tool requests to a merged fix in a single thread."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:21+00:00",
     "content_updated_at": "2026-11-14T03:25:21+00:00",
-    "path": "articles/anthropic/undated/fbe18c44c76a50789675"
+    "path": "articles/anthropic/undated/fbe18c44c76a50789675",
+    "classification_input_hash": "de7e1f9d35f0952c76a8e8ebf2e632dfdc915ba878f7fb9b29f0d67c7f9b07b5"
   },
   "c888c9899bcce6f1bb8e": {
     "id": "c888c9899bcce6f1bb8e",
@@ -144284,12 +144852,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Jane Street has watched model capability climb quickly on its internal evaluations, which grade an agent’s work on quality, accuracy, and trustworthiness against work its own engineers have already done.",
+      "productivity": "Researchers now supervise teams of agents that analyze code, monitor training runs, and process results."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:20+00:00",
     "content_updated_at": "2026-11-14T03:25:20+00:00",
-    "path": "articles/anthropic/undated/c888c9899bcce6f1bb8e"
+    "path": "articles/anthropic/undated/c888c9899bcce6f1bb8e",
+    "classification_input_hash": "91d15ae18816d55097713c42a2afff6310875c59d230ebbfacffb48898935f8d"
   },
   "1f1b854fc6e1cda4b190": {
     "id": "1f1b854fc6e1cda4b190",
@@ -144321,12 +144896,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Finance went first: within a month, most of the team had adopted Claude Cowork, using shared skills to generate branded presentations in minutes—work that used to take several people hours a week."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:18+00:00",
     "content_updated_at": "2026-11-14T03:25:18+00:00",
-    "path": "articles/anthropic/undated/1f1b854fc6e1cda4b190"
+    "path": "articles/anthropic/undated/1f1b854fc6e1cda4b190",
+    "classification_input_hash": "b418c6f759a1324994f1b0658528088e7708a14860327648d29e7224ba70f879"
   },
   "676024197eb46346b586": {
     "id": "676024197eb46346b586",
@@ -144358,12 +144938,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "AMOS has cut report prep time to 5–10 minutes and surfaces weekly merchant growth signals, some of which were previously undetected."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:19+00:00",
     "content_updated_at": "2026-11-14T03:25:19+00:00",
-    "path": "articles/anthropic/undated/676024197eb46346b586"
+    "path": "articles/anthropic/undated/676024197eb46346b586",
+    "classification_input_hash": "3f45888928c4c8bc8cd1cb25b31e15f2da26f2084bd4099e89363b579321f17e"
   },
   "8e7ec0a41e4d8806fc75": {
     "id": "8e7ec0a41e4d8806fc75",
@@ -144395,12 +144980,17 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "productivity"
+    ],
+    "tag_evidence": {
+      "productivity": "Claude Code advances modern engineering practices, including code generation and analysis, documentation, and testing."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:20+00:00",
     "content_updated_at": "2026-11-14T03:25:20+00:00",
-    "path": "articles/anthropic/undated/8e7ec0a41e4d8806fc75"
+    "path": "articles/anthropic/undated/8e7ec0a41e4d8806fc75",
+    "classification_input_hash": "1dd5d96fcb0031a9a829f941a3f526c9031b265b683903a39ad087da18340dd3"
   },
   "d8a36fb2a56445a1c55c": {
     "id": "d8a36fb2a56445a1c55c",
@@ -144432,12 +145022,19 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "On UST’s hardware validation platform, Claude Code, running Opus 4.8, reads chip schematics directly, then generates and runs regression tests to check downstream effects.",
+      "productivity": "Claude compares live equipment data against a digital twin—a virtual replica of the hardware—flagging signal-integrity issues before they reach production."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:21+00:00",
     "content_updated_at": "2026-11-14T03:25:21+00:00",
-    "path": "articles/anthropic/undated/d8a36fb2a56445a1c55c"
+    "path": "articles/anthropic/undated/d8a36fb2a56445a1c55c",
+    "classification_input_hash": "01c2a0543ca0d7f36b20225383719941e34cf58797db508a34b6d3dc3bf57a2a"
   },
   "2fce942bef9f44eb17ef": {
     "id": "2fce942bef9f44eb17ef",
@@ -144476,18 +145073,23 @@
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
-    "tags": [],
-    "tag_evidence": {},
-    "classification_method": "pending_semantic_review",
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Always-on agents are stateful and proactive, meaning they manage context across sessions and take actions without direct supervision."
+    },
+    "classification_method": "semantic_topics_v2",
     "first_archived_at": "2026-11-14T03:25:19+00:00",
     "content_updated_at": "2026-11-14T03:25:19+00:00",
-    "path": "articles/anthropic/2026/2fce942bef9f44eb17ef"
+    "path": "articles/anthropic/2026/2fce942bef9f44eb17ef",
+    "classification_input_hash": "b8c56dc9633fc4264c730f281adf2a36976cdb705e28990de81d219b0a7191f6"
   },
   "2e8f421d2ee2a3dfd36b": {
     "id": "2e8f421d2ee2a3dfd36b",
     "source": "openai",
     "publisher": "openai",
-    "status": "pending",
+    "status": "archived",
     "first_seen_at": "2026-11-16T00:05:59+00:00",
     "url": "https://openai.com/index/step-toward-defining-the-standard-model",
     "discovered_via": [
@@ -144499,15 +145101,72 @@
     "published_at": "2026-11-15",
     "feed_published_at": "2026-11-15",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-16T02:52:04+00:00",
-    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/step-toward-defining-the-standard-model",
-    "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b"
+    "last_attempt_at": "2026-11-16T06:28:46+00:00",
+    "last_error": null,
+    "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b",
+    "modified_at": null,
+    "canonical_url": "https://openai.com/index/step-toward-defining-the-standard-model",
+    "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
+    "author": null,
+    "resources": [
+      "https://arxiv.org/abs/0709.3658",
+      "https://arxiv.org/abs/2610.09093",
+      "https://arxiv.org/abs/hep-lat/9307006",
+      "https://arxiv.org/abs/hep-lat/9811032",
+      "https://github.com/openai"
+    ],
+    "resource_links": [
+      {
+        "url": "https://arxiv.org/abs/2610.09093",
+        "label": "Read the paper (opens in a new window)"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.09093",
+        "label": "October preprint ⁠ (opens in a new window)"
+      },
+      {
+        "url": "https://arxiv.org/abs/hep-lat/9307006",
+        "label": "Chiral determinant as an overlap of two vacua ⁠ (opens in a new window)"
+      },
+      {
+        "url": "https://arxiv.org/abs/hep-lat/9811032",
+        "label": "Abelian chiral gauge theories on the lattice with exact gauge invariance ⁠ (opens in a new window)"
+      },
+      {
+        "url": "https://arxiv.org/abs/0709.3658",
+        "label": "A construction of the Glashow–Weinberg–Salam model on the lattice with exact gauge invariance ⁠ (opens in a new window)"
+      },
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "language": "en-US",
+    "page_published_at": "2026-11-15",
+    "content_hash": "d9520ddd485bd69b9f5e51860535c1412dacecd138b3faa72cc686e3e7c671e1",
+    "word_count": 2765,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://openai.com/index/step-toward-defining-the-standard-model",
+    "last_checked_at": "2026-11-16T06:28:48+00:00",
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Astra helped turn that strategy into a construction and took the lead in developing the detailed proof."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T06:28:48+00:00",
+    "content_updated_at": "2026-11-16T06:28:48+00:00",
+    "classification_input_hash": "4d7a4d31fa81748448958051beb6384b4b0e9c37fdaa7b77cba6dfc435363e8b"
   },
   "33b95c2112c46efd0955": {
     "id": "33b95c2112c46efd0955",
     "source": "openai",
     "publisher": "openai",
-    "status": "pending",
+    "status": "archived",
     "first_seen_at": "2026-11-16T00:05:59+00:00",
     "url": "https://openai.com/index/our-new-blog-for-science",
     "discovered_via": [
@@ -144519,9 +145178,43 @@
     "published_at": "2026-11-15",
     "feed_published_at": "2026-11-15",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-16T02:52:04+00:00",
-    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/our-new-blog-for-science",
+    "last_attempt_at": "2026-11-16T06:28:47+00:00",
+    "last_error": null,
     "path": "articles/openai/2026/33b95c2112c46efd0955",
-    "needs_recheck": true
+    "needs_recheck": true,
+    "modified_at": null,
+    "canonical_url": "https://openai.com/index/our-new-blog-for-science",
+    "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+    "author": null,
+    "resources": [
+      "https://github.com/openai",
+      "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf",
+        "label": "quasi-Riemann hypothesis ⁠ (opens in a new window)"
+      },
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "language": "en-US",
+    "page_published_at": "2026-11-15",
+    "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
+    "word_count": 553,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://openai.com/index/our-new-blog-for-science",
+    "last_checked_at": "2026-11-16T06:28:49+00:00",
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [],
+    "tag_evidence": {},
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-16T06:28:49+00:00",
+    "content_updated_at": "2026-11-16T06:28:49+00:00",
+    "classification_input_hash": "5ee79ea08eda19c0e86dc663f6583eab4c528636eea712946c994823fe9621b0"
   }
 }

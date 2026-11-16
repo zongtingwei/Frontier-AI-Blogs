@@ -40,9 +40,15 @@
   "language": "en",
   "content_hash": "a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e",
   "word_count": 13779,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "In the API data, success rates drop from around 60% for sub-hour tasks to roughly 45% for tasks estimated to take humans 5+ hours.",
+    "productivity": "businesses are increasingly using Claude to automate routine back-office workflows such as email management, document processing, customer relationship management, and scheduling."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
   "last_checked_at": "2026-11-14T03:25:55+00:00",
   "last_error": null,
@@ -126,5 +132,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7419faa9c16819614658a774b628064c7ba1d98a03037f42300cb8509de6496e"
 }

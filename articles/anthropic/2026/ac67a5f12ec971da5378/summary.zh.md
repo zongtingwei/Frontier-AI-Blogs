@@ -1,22 +1,28 @@
 ---
 article_id: ac67a5f12ec971da5378
-source_content_hash: de171444c38d03d8a682a8d774debc97d209a3d2f319e8426d5c8ab8e2542992
-generated_at: '2026-11-13T06:13:09+00:00'
+source_content_hash: 4de9192ddddd0493a39dfdfd5dc7b4a4bda88b65b1b81074447f212da7385dc1
+generated_at: '2026-11-16T06:29:41+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 9899eac93d5d7a
-source_anchor: Of the 211 designs our teams assessed, 17 met our criteria for a binder,
-  each against a single toxin.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 4de9192ddddd0493a39d
+source_anchor: Of these, 17 met our criteria. We’re releasing all 211 designs and
+  their data as a resource
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:29:41+00:00'
+  source_content_hash: 4de9192ddddd0493a39dfdfd5dc7b4a4bda88b65b1b81074447f212da7385dc1
+  reading_scope: full_text
 ---
 
-# Claude 如何设计针对蝎子神经毒素的蛋白质结合体
+# Claude 设计针对蝎神经毒素的蛋白结合剂
 
-官方报告称，一个内部研究模型在初始提示和四次后续引导下，用64小时生成318484个蛋白设计，并筛选候选供实验测试。两家实验机构检测了211个设计，其中17个满足严格结合标准，覆盖四种蝎子神经毒素；没有设计达到同时结合多种毒素的标准。两个最强 Cn2 结合体表现出个位数纳摩尔亲和力，但结果仅证明与重组毒素结合，尚未验证细胞中和作用或动物保护效果。
+Anthropic 让内部研究模型在 Claude Science 中以一个初始提示和四次跟进提示、约 64 小时内主要自主运行，针对来自四个地区蝎种的五种神经毒素（Cn2、Ts1、AaH I、AaH II、LqhIII）从头设计蛋白 minibinder。Claude 用 12 个设计工具生成 318,484 个设计并筛选出 180 个，团队补充 31 个；Adaptyv Bio 和 Twist Bioscience 用 SPR 实验测试全部 211 个设计，17 个（均针对单一毒素）达到结合剂标准，其中最强的 Cn2-B1 和 Cn2-B2 对 Cn2 的亲和力为个位数纳摩级，竞争实验提示它们结合与可中和 Cn2 的抗体 LR 相同或邻近的表位。全部 211 个设计及数据已在 Hugging Face 公开。
 
-**阅读价值：**公开的211个设计及实验数据可供研究者参考，用于研究计算筛选与双实验室结合验证的衔接，以及多毒素结合设计的困难。
+**阅读价值：**展示了 AI 在数天内并行设计多种难靶向毒素结合剂的可行性，公开的 211 个设计及结合数据可供研究者复用和改进；对被忽视的热带病（蝎蜇伤）治疗发现流程有参考价值，也说明了多毒素结合剂设计尚未成功这一边界。
 
-**证据与限制：**计算预测、SPR 结合测量及抗体竞争实验均不能替代毒素中和验证；研究未测试天然毒液来源毒素、细胞功能、动物疗效或临床结果，不能称为已制成抗毒剂。
+**证据与限制：**结合实验仅针对实验室重组毒素，未在细胞环境（in vitro）或活体动物（in vivo）中测试中和效果，因此官方明确不宣称已制成抗蝎毒血清；17 个结合剂均只针对单一毒素，没有任何多毒素设计通过标准；博客介绍时结合剂尚未验证是否与天然毒液纯化的毒素结合。
 
 [原文](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design)

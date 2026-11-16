@@ -1,22 +1,28 @@
 ---
 article_id: 6d32c6450e41928930d3
-source_content_hash: 0c089a4ba91c7b03536eceefb7598061499364d0266780eb77fe2a83d0a4ab0e
-generated_at: '2026-11-13T06:11:51+00:00'
+source_content_hash: b368b2ad310fd05c9c0436fa4bd9404d255a93d49953d83987f1a6aceb078046
+generated_at: '2026-11-16T06:29:32+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2cd452fd327a74
+method: api_reading
+generator: authorized logged-in Codex CLI
+batch_id: b368b2ad310fd05c9c04
 source_anchor: A higher price per token doesn't always mean a higher cost per task,
   or a better result.
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:29:32+00:00'
+  source_content_hash: b368b2ad310fd05c9c0436fa4bd9404d255a93d49953d83987f1a6aceb078046
+  reading_scope: full_text
 ---
 
-# 开发时该选哪款 Claude：Fable、Opus、Sonnet 还是 Haiku？
+# Claude 模型选型：如何搭配 Fable、Opus、Sonnet 与 Haiku
 
-文章给出当时 Claude 模型选型指南，建议多数编程与知识工作从 Opus 5.5 的 medium 推理强度起步，再按任务复杂度选择 Sonnet、Haiku 或 Fable。它强调先提供可自动验证的结果检查，再调整推理强度或升级模型，并结合单任务成本、延迟、缓存与上下文评估方案。文中还讨论子智能体分工、跨模型思考记录兼容及 API 迁移约束。
+博客建议多数编程与知识任务从 Opus 5.5 的 medium 努力级别起步，范围明确的任务选 Sonnet 5.5，简单高频任务选 Haiku 5.5，困难技术项目再评估 Fable 5.2。文章强调先提供自动验证，再调整努力级别或升级模型，并结合缓存、上下文和子代理分工计算每项完成任务的成本。官方报告在 FrontierCode 2.0 上，Fable 5.2 的 high 与 Opus 5.5 的 max 得分接近，前者每任务成本约为后者一半。
 
-**阅读价值：**提供可执行的选型评估流程：抽取真实任务、定义通过标准、比较多个模型和推理强度的完成成本，再以影子流量验证。
+**阅读价值：**可据此设计模型路由和选型实验：抽取真实任务、设定结果检查、比较多个努力级别的完成成本，并在切换前检查缓存重建、推理块兼容及 API 参数限制。
 
-**证据与限制：**价格、模型别名和接口规则均为文章当时状态；性能比较来自特定公开或内部评测，不能直接外推到所有任务，多模型与顾问模式也未必优于单模型。
+**证据与限制：**价格、模型可用性和接口行为均为博客当时的介绍。成本与得分来自官方特定基准或内部测试，不能直接推广到实际业务；顾问模型及多代理组合也未必优于单模型，需按自身任务验证。
 
 [原文](https://claude.dev/blog/which-claude-model-should-you-build-with)

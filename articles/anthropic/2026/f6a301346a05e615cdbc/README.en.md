@@ -4,14 +4,14 @@
 
 Published: 2026-10-22
 
-The article describes Anthropic and Theorem converting existing fuzz tests into RISC-V binary specifications, with Claude writing proofs checked by the Rocq proof checker. According to the official report, after fixing the issues found, the team proved that 239 entry points across 123 open-source libraries would not crash under the stated conditions with inputs under 64 MB, generating roughly 180 million lines of proofs; sharing existing proofs also reduced token consumption in small-scale experiments.
+Anthropic partnered with Theorem to use Claude to automatically convert Google OSS-Fuzz fuzz tests into formal specifications, proving at the RISC-V assembly level that programs never crash. Within weeks they produced proofs for 239 entry points across 123 open-source libraries, generating roughly 180 million lines of Rocq proofs, finding and fixing hundreds of bugs including large-input out-of-bounds writes hard for fuzzing to reach, long-latent logic bugs, and rediscovering CVE-2026-56132. The post also covers other cases such as proving zlib's specification and verifying a Rust version of a Python interpreter.
 
 ## Practical use
 
-It offers a reusable method for defining safety properties from fuzz test entry points, verifying existing software at the binary level, and locating bugs through failed proofs.
+Shows how to turn existing fuzz tests into provable specifications, the LLM-assisted formal verification workflow and costs (a shared workspace saved 17% of tokens), and an analysis of trust boundaries under 'proved does not mean bug-free'; proofs and semantic models are open-sourced and reusable for verifying your own projects.
 
 ## Evidence and limitations
 
-The proofs depend on correct specifications, machine semantics, and the checker, and apply only to single-threaded static RISC-V/Linux programs under a fixed memory budget. They do not cover all entry points or all memory errors, so they cannot show that entire libraries are defect-free or that real deployments are safe.
+Proofs rest on specific assumptions: single-threaded static RISC-V binaries, musl libc, inputs up to 64 MB, and a fixed Linux memory budget; not all entry points or dead code were covered, and ASan cannot detect all memory-safety issues, so bugs can still exist where specifications or machine semantics diverge from reality. The model efficiency comparison (Opus 5.5 using roughly 40% fewer tokens than Opus 5) is based on company-reported results from 36 small tasks.
 
 [Source](https://www.anthropic.com/research/formal-verification)

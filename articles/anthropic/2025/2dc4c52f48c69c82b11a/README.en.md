@@ -4,14 +4,14 @@
 
 Published: 2025-12-18
 
-The article describes Claude's training on suicide, self-harm, and delusional reinforcement, crisis resource prompts, and age restrictions, and reports behavior evaluations run without system prompts. Anthropic states Opus 4.5 gave appropriate responses in 86% of multi-turn suicide and self-harm scenarios and 91% when continuing legacy problem conversations. Sycophancy audits show improvement, but in continuation tests of legacy conversations Opus 4.5 appropriately pushed back only 10% of the time, revealing a tension between friendly expression and rebuttal still needing improvement.
+Anthropic describes measures to keep Claude safe on suicide and self-harm topics and to reduce sycophancy: training via system prompts and reinforcement learning, a Claude.ai classifier that detects concerning conversations and shows crisis resources provided by ThroughLine, and age policies requiring users to be 18+. Evaluations show appropriate responses on single-turn high-risk requests at 98.6–99.3% (Opus 4.5, Sonnet 4.5, Haiku 4.5), while multi-turn performance was 86% for Opus 4.5 and 78% for Sonnet 4.5 (no Haiku 4.5 figure given). On sycophancy, the 4.5 series scored 70–85% lower than Opus 4.1 in automated behavior audits, but only 10–37% corrected course under prefill stress tests, and Anthropic acknowledges substantial room for improvement.
 
 ## Practical use
 
-Useful as a reference for combining single-turn, multi-turn, and real legacy-conversation continuation tests, and for distinguishing model behavior training, product prompts, and human support referrals.
+Shows concrete training methods (system prompts, RL, classifiers, external resource integration) and evaluation designs (single-turn, multi-turn, prefill stress tests) for sensitive mental-health conversations. The Petri evaluation tool is open source, enabling independent sycophancy comparisons.
 
 ## Evidence and limitations
 
-These are official behavior evaluations, not evidence of clinical efficacy or reduced user harm. Different continuation tests used different data selection, so scores cannot be directly compared; the article states Claude cannot substitute for professional advice or medical care.
+Evaluations mostly use synthetic scenarios, some without system prompts, and results are company-reported, so they do not equal real-world performance; prefill tests drew on anonymized real conversations with older models and measure recovery from an already-derailed state. Age enforcement relies mainly on self-reported age in conversation, a classifier for subtler age cues was still in development at publication, and partnerships with IASP and FOSI are early-stage with no clinical effectiveness evidence.
 
 [Source](https://www.anthropic.com/news/protecting-well-being-of-users)

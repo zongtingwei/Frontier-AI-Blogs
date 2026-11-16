@@ -4,14 +4,14 @@
 
 Published: 2026-11-10
 
-The article introduces Claude Whiteboards, Sheets, and Data, letting teams organize plans in conversation, edit spreadsheets with formulas, and query and share data results around unified metrics. Whiteboards and Sheets were in beta at publication, and some Data collaboration features were also in beta.
+The blog introduces three new Claude collaboration features: Whiteboards (brainstorm with Claude on a shared whiteboard), Sheets (spreadsheets that Claude generates and co-edits), and Claude Data (renamed from Dashboards and officially released, adding data stories, authenticated queries, and live sharing). All three are available on all paid plans, with export to Excel and integrations with partner tools such as Lucid, Miro, Airtable, and Amplitude.
 
 ## Practical use
 
-It shows a way to connect project plans, experiment progress, budget sheets, and reporting materials. Sheets supports export, but the article states its spreadsheet features were still basic at the time.
+Shows the features' scope at launch, eligible plans, export and partner tool options, and the date Claude Data turns on by default for Enterprise plans (November 20, 2026), useful for deciding whether to enable and configure them for a team.
 
 ## Evidence and limitations
 
-This is an official product introduction, not an independent productivity evaluation. Actual availability depends on plans, organization settings, and connectors, and the admin default-enable timing described reflected the article's date and should be re-verified before use.
+Whiteboards and Sheets are in beta, and Sheets offered only basic spreadsheet functionality at the time; Claude Data requires data connectors (such as data warehouses or CRMs), and authenticated queries and live sharing were still in beta. Feature status reflects the official description at publication.
 
 [Source](https://claude.com/resources/articles/sheets-whiteboards-data)

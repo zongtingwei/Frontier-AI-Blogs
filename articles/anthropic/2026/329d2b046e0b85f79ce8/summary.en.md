@@ -1,29 +1,30 @@
 ---
 article_id: 329d2b046e0b85f79ce8
-source_content_hash: 94dd600ac4e349807c4428813143f2d1eaa813982b6edc0ba3591f4417f9d9bb
-source_summary_hash: abda3b03fa419b57746823bc36c52706cb299d01a6e2adc86bb3f0cf87409529
-generated_at: '2026-11-13T10:42:31+00:00'
+source_content_hash: 38d872a4d5f15b7f51db05172d471532e27274ed95977d70d81a5b7f6f8fae4a
+source_summary_hash: 79b2e44c49184b76894d1de2c5cc056acdb273b17ae9106d0e69a4868911a2a3
+generated_at: '2026-11-16T06:35:08+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: The team took 28.7 hours, used one-third as many output tokens
+model: authorized logged-in Codex CLI
+source_anchor: The team took 28.7 hours, used one-third as many output tokens, and
+  wrote a proof
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:12+00:00'
-  input_hash: f8f578bde9240cc688c68fa3a21448aa1640caa68acfecced622f3fa89666a1a
+  checked_at: '2026-11-16T06:38:09+00:00'
+  input_hash: c625a9534066ba006f1d449e5e0261d9bff865021e18782fb7b70d192eeab5bf
 ---
 
-# Safely scaling multi-agent teams with Claude Fable 5.2
+# Formal proof and safety-control experiment with a 1,000-agent Claude Fable 5.2 team
 
-Anthropic reports that in an exploratory experiment, 1,000 agents running an early Claude Fable 5.2 reproduced the formalized proof of Fermat's Last Theorem in 28.7 hours using Git, shared databases, and Lean tools. The agents self-organized task allocation and recursive decomposition, using about one-third as many output tokens and producing a proof about one-seventh as long as prior work; the run used isolated environments, real-time action checks, and offline monitoring.
+The official report states that 1,000 agents running an early version of Claude Fable 5.2 reproduced a formal proof of Fermat's Last Theorem in 28.7 hours, using one-third the output tokens and producing a proof one-seventh the length of the previous experiment's. The team coordinated work and submitted results through Git and a shared Postgres database, recursively dividing the hardest parts into 2,418 tasks; the final proof passed Lean verification. The experiment used a sandbox without network access, real-time action monitoring, and offline review, with none of more than one million tool calls reaching the blocking threshold.
 
 ## Practical use
 
-Provides design references for large-scale agent collaboration covering shared state management, dynamic task decomposition, isolated run environments, and layered monitoring.
+The experiment offers concrete design references for large-scale agent collaboration: database-based task claiming and progress sharing, recursive task trees for decomposing difficult problems, and isolated sandboxes, least-privilege access, and monitoring to constrain execution.
 
 ## Evidence and limitations
 
-The experiment was given 60 propositions, proof-route hints, and 47 proven lemmas up front rather than discovering the proof from scratch; the run used only action monitoring, with chain-of-thought monitoring added later, and a single constrained experiment cannot prove general collaborative capability or absolute safety.
+This was a single exploratory experiment reported by the company, supplied with 60 statements to prove, hints outlining a classical proof strategy, and 47 lemmas already proved in an earlier formalization; it does not demonstrate discovering a mathematical proof from scratch or validate general capabilities. The run used only real-time action monitoring, with chain-of-thought monitoring added afterward; the absence of blocked actions does not prove safety, and the efficiency gains cannot be attributed solely to model improvements.
 
 [Source](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2)

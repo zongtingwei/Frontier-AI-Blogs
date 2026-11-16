@@ -21,9 +21,13 @@
   "language": "en",
   "content_hash": "8d750317bfaf264629a2f3176457a9f195e9992b95c64c3c8368815e48ec70fc",
   "word_count": 816,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Sheets is a spreadsheet Claude builds and edits with you"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
   "last_checked_at": "2026-11-16T02:54:31+00:00",
   "last_error": null,
@@ -34,5 +38,6 @@
   "path": "articles/anthropic/2026/001cd33c965241bc7333",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "52412dacf7ea903e7bece2498aaf500414c429a663038d247aede3e1e33028c8"
 }

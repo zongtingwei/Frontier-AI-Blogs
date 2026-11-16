@@ -1,30 +1,30 @@
 ---
 article_id: 76bd0a5c7994a326bd5a
-source_content_hash: 55b212a35e1c673ad0fcb52de5f6112780819f2977865161631e2a4235251a0c
-source_summary_hash: 595c6d72de3649b4ca5f5fbd32940b76a61d50a4f92c8af84b4477a1195be9f2
-generated_at: '2026-11-13T10:49:58+00:00'
+source_content_hash: be5713ec87173ee0f4bc5ce9f72fa68344b397dab6062822d484bbc70db8903e
+source_summary_hash: 526a66454dc0bfbdd04a3683bb1c25dfb468686d84c687dbe8028e20ce44cd90
+generated_at: '2026-11-16T06:36:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: For each dimension, we consider factors like likelihood, scale, affected
-  populations, duration, causality
+source_anchor: understanding and addressing the full spectrum of potential impacts
+  becomes increasingly important
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: bbf7506917924f3fc5f3ef95047b3a5be62d713ee885f4c2e7ae427d1618cb9d
+  checked_at: '2026-11-16T06:37:39+00:00'
+  input_hash: dcb2e6f2f36430276e1c7c1baaa1b727958cbced1dd7824ae4d9aaae7f6a7246
 ---
 
 # Our approach to understanding and addressing AI harms
 
-Anthropic describes a harm-assessment framework complementing its catastrophic risk policies, evaluating harms across five dimensions (physical, psychological, economic, social, and personal autonomy) with factors like likelihood, scale, duration, causality, and mitigation feasibility. Using computer use and model response boundaries as examples, it shows how testing, monitoring, and enforcement combine into safeguards, and reports a 45% reduction in unnecessary refusals for Claude 3.7 Sonnet.
+Anthropic describes its framework for assessing and mitigating potential harms from its systems, covering catastrophic risks such as biological threats as well as child safety, misinformation, and fraud, complementing its catastrophe-focused Responsible Scaling Policy. The framework analyzes impacts along five dimensions—physical, psychological, economic, societal, and personal autonomy—considering factors like likelihood, scale, duration, causality, and mitigation feasibility. Examples include applying the framework to Computer Use and model response boundaries, where Claude 3.7 Sonnet reduced unnecessary refusals by 45% through improved handling of ambiguous requests.
 
 ## Practical use
 
-Offers a multi-dimensional checklist for product safety review, linking usage contexts, affected groups, and safeguards, while prompting scrutiny of over-refusal costs.
+Useful for understanding how an AI company systematically categorizes and evaluates model harms, and how harm assessment is translated into product features like Computer Use and training trade-offs.
 
 ## Evidence and limitations
 
-The framework is still evolving and provides no unified quantitative scoring method. The 45% figure is a company-reported evaluation result without sample or measurement details, and cannot be read as a drop in real-world harms.
+This is Anthropic's official self-described framework, still evolving, with no independent verification; the 45% refusal-rate reduction is a self-reported result, and evaluation methodology details are limited.
 
 [Source](https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms)

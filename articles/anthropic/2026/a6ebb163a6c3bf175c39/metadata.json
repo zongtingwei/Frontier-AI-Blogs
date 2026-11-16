@@ -34,9 +34,15 @@
   "language": "en",
   "content_hash": "9e5b66134d55f957f298af1d27bca9dccc4ffe3e92b539c2b59df0b604971153",
   "word_count": 4007,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To understand the division of decision-making in a session, we build a privacy-preserving decision attribution classifier based on the content of a session.",
+    "productivity": "The clearest change is that the share of sessions spent fixing broken code fell from 33% to 19% (Figure 4)."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-code-expertise",
   "last_checked_at": "2026-11-14T03:26:40+00:00",
   "last_error": null,
@@ -108,5 +114,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "be01a66c83ec3fa7607897808571bc4a648c1cba455aec005f4e0a6e73f658e4"
 }

@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "011bbfff95c2d3f74f5e629979fc91c2cabd4b237a807d175f56c2e511bc18f5",
   "word_count": 1092,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "On agentic safety, the model is better at refusing malicious requests and resisting hijack attempts in prompt injection attacks."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-sonnet-5",
   "last_checked_at": "2026-11-14T03:25:55+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d1b4ce1c22ca664421c2e3eb7ce1437eb0acb2d64bc8c2cbd9102d4faaa104f0"
 }

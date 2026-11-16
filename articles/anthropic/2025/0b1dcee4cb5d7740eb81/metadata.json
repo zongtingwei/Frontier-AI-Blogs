@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "0a58d83ecb760956f0a642d7a49d4014602c94205710a9f6ca7d1e2fe11e6ec1",
   "word_count": 2325,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To deal with this, we prompted Claude to summarize its status and progress and write the summary to a file when it neared the limit of its context window."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/cyber-competitions",
   "last_checked_at": "2026-11-14T03:25:25+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "dccf2fae4a8877c767b355677f563a2112835914a6c04cacfb983a645b018e3f"
 }

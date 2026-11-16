@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "28d0c1f033baf54128fb30bd894736bce35ba9131a6a7fba06444a11bf158bb3",
   "word_count": 1939,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We train the model to recognize injection patterns, monitor production traffic to block real-world attacks",
+    "productivity": "they can write and execute code, manage files, and complete tasks that span multiple applications"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/trustworthy-agents",
   "last_checked_at": "2026-11-14T03:27:00+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9428b8c96547f1c7372451a0edc49adce74d28a49405d6d8ffa6344277ee5684"
 }

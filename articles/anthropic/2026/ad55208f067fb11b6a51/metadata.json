@@ -35,9 +35,15 @@
   "language": "en",
   "content_hash": "ff19ae09480e4c1cf838f4a582aca8b1cfda00fcc704b521680a5afdeb33e2ac",
   "word_count": 1079,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "An unreleased research version of Claude found the new lower bound over two sessions in Claude Code, using a total of 31 million output tokens.",
+    "productivity": "The subagents ran thousands of numerical checks against known zeta zeros and refereed one another’s work."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/riemann-zeta",
   "last_checked_at": "2026-11-14T03:26:43+00:00",
   "last_error": null,
@@ -133,5 +139,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b7b0a15e43776f14142378d33d061ee11e2bda3873594974049d621ee863ba61"
 }

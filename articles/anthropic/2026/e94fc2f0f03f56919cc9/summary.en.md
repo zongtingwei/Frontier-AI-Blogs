@@ -1,30 +1,30 @@
 ---
 article_id: e94fc2f0f03f56919cc9
-source_content_hash: 930a79cdfeb4f202d41afca0605931a359ccd9030be7fec813dfbd1323bd2120
-source_summary_hash: 8b546e5471768b43eb217251f22009c84bc93515a7e98f8ca9d30b28d25cc5b7
-generated_at: '2026-11-13T10:46:19+00:00'
+source_content_hash: acd17776502cea47625b6e3db7b1ab3b253a6e9ffed11f483cd11add1042ae43
+source_summary_hash: 4bb3fc35bc45867586f6a85a80aa9eb853954cad7c0bd65fdb854dcad81fb445
+generated_at: '2026-11-16T06:35:30+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: The finished proof was checked by Lean; it uses just Lean’s three standard
-  axioms
+model: authorized logged-in Codex CLI
+source_anchor: In 11 days, working largely autonomously, Claude produced the first
+  end-to-end, computer-checked proof of FLT
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:19+00:00'
-  input_hash: a28ae1731610aefea2ae3465404c9af85a54eed4cd5da7db9bc65d4cae8f3b93
+  checked_at: '2026-11-16T06:37:57+00:00'
+  input_hash: 32acf13012bc2fd624bc5d4e168b4715a4b8af0f48d579309e035d6a7f448497
 ---
 
-# Formalizing Fermat's Last Theorem
+# Formalizing Fermat’s Last Theorem in Lean: Claude’s Multi-Agent System Produces the First Computer-Checked Proof in 11 Days
 
-Anthropic reports that Claude, with limited high-level human guidance, completed an end-to-end Lean formalization of Fermat's Last Theorem in 11 days, producing roughly 13 million lines of code with the final proof using 29,500 intermediate lemmas. The team used Prove2Me's theorem dependency graph, compilation optimization, and retrieval-based reuse to organize multi-agent collaboration; the result passed Lean checking with verified theorem statements. The work follows an existing proof route, with the main contribution being machine-checkable formalization rather than a new mathematical proof idea.
+The blog reports that a Claude multi-agent system worked largely autonomously for 11 days to produce the first end-to-end, computer-checked proof of Fermat’s Last Theorem, writing 13 million lines of Lean code and proving 30,300 theorems, of which 29,500 were used in the final proof. The proof follows Darmon, Diamond, and Taylor’s simplified version of Wiles’s proof, with human input limited to a few high-level instructions from Tianyi Peng; Kevin Buzzard reviewed it and confirmed that it used no assumptions beyond mathematical axioms. After early attempts failed, the team switched to the Prove2Me collaboration platform to maintain a theorem DAG, accelerate Lean compilation, and support retrieval and reuse, consuming approximately 6 billion output tokens from a general-purpose internal research model with capabilities roughly comparable to Claude Fable 5.1.
 
 ## Practical use
 
-An engineering reference for large-scale mathematical formalization, especially dependency-graph scheduling, parallel proving, and lemma reuse; it also shows a path for using formal checking to review AI mathematical outputs.
+The article describes engineering methods for AI-driven formalization of complex mathematical proofs, including multi-agent collaboration, DAG-based task management, and compilation optimization, and explores how formal verification could help review mathematical work and check AI-generated mathematics. The complete proof and a walkthrough are publicly available on GitHub.
 
 ## Evidence and limitations
 
-The result relied on Mathlib, a dedicated collaboration platform, and internal research models, consuming about 6 billion output tokens. Formal checking uses only Lean's standard axioms and cannot substitute for human-understandable exposition, nor does it imply equivalent capability under ordinary configurations.
+Lean automatically checks the proof’s correctness, but the article does not specify its formal peer-review status, and whether other models can reproduce the result remains unknown because an internal research model was used. Formalization does not replace a human-readable mathematical exposition.
 
 [Source](https://www.anthropic.com/research/formalizing-fermats-last-theorem)

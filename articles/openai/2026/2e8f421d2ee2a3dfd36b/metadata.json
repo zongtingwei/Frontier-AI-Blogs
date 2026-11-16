@@ -2,7 +2,7 @@
   "id": "2e8f421d2ee2a3dfd36b",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-16T00:05:59+00:00",
   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
   "discovered_via": [
@@ -14,7 +14,64 @@
   "published_at": "2026-11-15",
   "feed_published_at": "2026-11-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T02:52:04+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/step-toward-defining-the-standard-model",
-  "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b"
+  "last_attempt_at": "2026-11-16T06:28:46+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/step-toward-defining-the-standard-model",
+  "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/abs/0709.3658",
+    "https://arxiv.org/abs/2610.09093",
+    "https://arxiv.org/abs/hep-lat/9307006",
+    "https://arxiv.org/abs/hep-lat/9811032",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2610.09093",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.09093",
+      "label": "October preprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-lat/9307006",
+      "label": "Chiral determinant as an overlap of two vacua ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-lat/9811032",
+      "label": "Abelian chiral gauge theories on the lattice with exact gauge invariance ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/0709.3658",
+      "label": "A construction of the Glashow–Weinberg–Salam model on the lattice with exact gauge invariance ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-15",
+  "content_hash": "d9520ddd485bd69b9f5e51860535c1412dacecd138b3faa72cc686e3e7c671e1",
+  "word_count": 2765,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/step-toward-defining-the-standard-model",
+  "last_checked_at": "2026-11-16T06:28:48+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Astra helped turn that strategy into a construction and took the lead in developing the detailed proof."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T06:28:48+00:00",
+  "content_updated_at": "2026-11-16T06:28:48+00:00",
+  "classification_input_hash": "4d7a4d31fa81748448958051beb6384b4b0e9c37fdaa7b77cba6dfc435363e8b"
 }

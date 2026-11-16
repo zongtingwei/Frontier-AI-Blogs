@@ -29,9 +29,17 @@
   "language": "en",
   "content_hash": "4de9192ddddd0493a39dfdfd5dc7b4a4bda88b65b1b81074447f212da7385dc1",
   "word_count": 2381,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Claude also set the quality thresholds a design had to clear, decided how much to lean on each available design tool, and developed the strategies for designing binders against multiple toxins.",
+    "productivity": "Under our supervision, Claude analyzed the research data, generated the figures, and drafted the final report.",
+    "life-sciences": "Both labs measured binding by *surface plasmon resonance* (SPR), in which a toxin flows over the design while the SPR instrument tracks in real time how quickly a toxin binds to and detaches from it."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-scorpion-toxin-binder-design",
   "last_checked_at": "2026-11-14T03:26:42+00:00",
   "last_error": null,
@@ -67,5 +75,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "bc977fd98adf2bd0b12691e98930e0bc4a8a3e63734336909f7a379d72bc5d73"
 }

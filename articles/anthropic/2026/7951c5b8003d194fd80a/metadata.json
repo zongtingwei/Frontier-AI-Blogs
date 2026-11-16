@@ -35,9 +35,17 @@
   "language": "en",
   "content_hash": "78ac7625fd83e2f44f1e6ea4b59b105ce18f99f33a3f7ccf3e5a1d0be9c78133",
   "word_count": 9778,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "we study 207,000 Claude and Claude Code research sessions to understand how Claude is used across scientific fields and research tasks",
+    "productivity": "Scientists primarily use Claude to analyze data and to write. Data analysis alone accounts for about one-third of sessions on Claude and nearly half of sessions on Claude Code.",
+    "life-sciences": "Use of Claude Science is concentrated in the life sciences. The top two fields are biomedical sciences and biology, which together comprise over 50% of sessions."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-researchers-use-claude",
   "last_checked_at": "2026-11-14T03:26:17+00:00",
   "last_error": null,
@@ -125,5 +133,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a4220938f80c1825988a35c5c50163f9c33472f84311f62a4531d048e1e573ea"
 }

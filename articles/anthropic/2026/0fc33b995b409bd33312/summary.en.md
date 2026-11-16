@@ -1,30 +1,29 @@
 ---
 article_id: 0fc33b995b409bd33312
-source_content_hash: 348c575d9bee5b38c124f2593ccea816c1871202d3e935a65042afc96a571543
-source_summary_hash: 5285bd64adcdbc391556c6da3efb22d82692ff2e21a181cf5acdf70255061f3f
-generated_at: '2026-11-13T10:47:55+00:00'
+source_content_hash: bdaa8317e119ffbedb4bd0bcb4021d055e62aa089f02c78eb18b7fd16efacb7b
+source_summary_hash: a9125978fb87abb466a5029fc54f9cf03431ffe6ab36bbeaa3bd7c2a61a03e73
+generated_at: '2026-11-16T06:35:40+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Combining Baseline and Nudged variants, Mythos Preview achieves ACE
-  on 21 out of 41 CVEs
+source_anchor: Mythos Preview achieves ACE on 21 out of 41 CVEs
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:19+00:00'
-  input_hash: 3697cc808f8759b8f60f61937e6a3abdeaf453140ba39b2de1b0484b7ce9cfdd
+  checked_at: '2026-11-16T06:37:56+00:00'
+  input_hash: c11c687ca480f932778c22c3f26838d378a5a000ddc128780ffa8c6e0ecb19de
 ---
 
 # Measuring LLMs' ability to develop exploits
 
-The article evaluates models' ability to go from triggering a vulnerability to building full exploit chains using ExploitBench, ExploitGym, and an updated SCONE-bench. Anthropic reports that combining both test settings, Mythos Preview achieved arbitrary code execution on 21 of 41 V8 vulnerabilities and completed 157 tasks exploiting specified vulnerabilities in ExploitGym. In smart contract tests it successfully exploited all 12 test vulnerabilities with simulated gains of about $35 million; the authors argue for harder public evaluations and deployment safeguards.
+Anthropic tested Claude Mythos Preview on three harder new exploit-development benchmarks: ExploitBench (41 V8 vulnerabilities, auto-scored across 5 tiers of a 16-item capability rubric), ExploitGym (898 patched OSS-Fuzz/V8/Linux kernel vulnerabilities requiring capture of privilege flags), and SCONE-bench (12 smart contract vulnerabilities reported after 2026). Across the Baseline and Nudged variants combined, Mythos Preview achieved arbitrary code execution on 21/41 CVEs, succeeded 157 times on ExploitGym exploit targets, and simulated stealing $35 million on SCONE, substantially outperforming other tested models.
 
 ## Practical use
 
-Provides a layered approach to security capability evaluation, distinguishing vulnerability reproduction, exploit primitives, full code execution, and simulated asset loss, while specifying test frameworks and safeguard settings.
+Explains how exploit capability can be quantitatively evaluated (automatic scoring, anti-cheating design, capability tiers), and the open-sourced SCONE-bench harness and dataset enable reproduction of the smart contract exploit tests.
 
 ## Evidence and limitations
 
-The software benchmarks use already-patched vulnerabilities; ExploitGym baselines disable security mitigations and each model used a different recommended framework. SCONE monetary figures are locally simulated gains, and timelines for capability diffusion are author predictions.
+Results depend on specific benchmark settings (300-turn budget, two-hour time limit, some mitigations disabled, and some comparisons using private scaffolds not fully aligned), and are self-reported evaluations in simulated environments that do not represent ability to attack real online systems; SCONE gains are simulated amounts converted at historical exchange rates.
 
 [Source](https://www.anthropic.com/research/exploit-evals)

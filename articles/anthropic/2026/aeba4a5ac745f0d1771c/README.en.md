@@ -4,14 +4,14 @@
 
 Published: 2026-03-25
 
-The article describes Claude Code auto mode's two-layer defense: input-side checks for prompt injection in tool results, and an execution-side Sonnet 4.6 classifier reviewing operations needing further judgment. The classifier sees only user messages and tool calls, using fast screening plus reasoning review to decide whether an operation exceeds authorized boundaries. Anthropic's internal evaluations report the full pipeline reduced false blocking of benign actions from 8.5% to 0.4%, but 17% of genuinely overeager behaviors were still missed.
+Anthropic's blog describes Claude Code's new auto mode, a middle ground between the default sandbox and --dangerously-skip-permissions that delegates approvals to model-based classifiers. The system has two layers: server-side prompt-injection probes scanning tool outputs, and a transcript classifier (running on Sonnet 4.6) that uses a single-token fast filter, with chain-of-thought re-review only for flagged high-risk actions like out-of-project shell commands and network requests. By design the classifier excludes assistant messages and tool outputs, seeing only user messages and tool calls; evaluation showed the deployed pipeline's end-to-end false positive rate dropped from 8.5% to 0.4%, with a 17% false negative rate on real over-aggressive actions (n=52).
 
 ## Practical use
 
-Useful as a reference for permission layering, authorization-scope judgment, isolating untrusted tool output, and continuing execution after refusals, for assessing the cost and risk of auto-approval.
+It explains the threat model, layered classifier architecture, and design tradeoffs of agentic permission systems—such as excluding assistant text to prevent injection, two-stage review to cut false positives and enable cache reuse, sub-agent handoff checks, and escalation to humans after 3 consecutive refusals—useful for building auto-approval or agent safety mechanisms.
 
 ## Evidence and limitations
 
-The real dangerous-behavior test set has only 52 cases, mostly from internal scenarios; auto mode can still misread authorization and cannot replace careful human review for high-risk infrastructure.
+The data comes from Anthropic internal real traffic (n=10,000) and a small labeled set (n=52, acknowledged by the authors as small), and the 17% false negative rate means dangerous actions can still slip through. The authors explicitly state auto mode is not suitable as a replacement for careful human review in high-risk infrastructure scenarios, and classifier judgment of authorization blast radius remains the main failure mode.
 
 [Source](https://www.anthropic.com/research/claude-code-auto-mode)

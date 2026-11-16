@@ -4,14 +4,14 @@
 
 Published: 2026-10-15
 
-Anthropic announced it has begun providing six METR employees with hardware, office space, and system access approximating those of its internal risk-assessment team, to support independent risk analysis and public reporting. The article proposes that evaluators should have expertise, independence, sufficient access, and publication freedom, and describes a three-tier collaboration arrangement ranging from limited investigations to embedded evaluation. METR can publish without company approval, but Anthropic may request redactions for predefined sensitive categories, and other collaborating organizations had more limited access and publication rights at the time.
+Anthropic describes its mechanism for working with independent third-party evaluators. It has given six METR staff employee-like access, including company hardware, office space, and internal tools and systems similar to those of the internal risk-assessment team; METR can publish its risk assessments independently, with Anthropic unable to veto publication but able to request redactions of predefined categories of information. The post also lists partnerships with SecureBio, Accenture, and Faculty, and proposes a three-tier evaluation access system: tier 1 has narrow scope and requires approval to publish, tier 2 allows independent publication, and tier 3 is METR-style embedded access. The arrangements rest on enforceable agreements, and other METR staff are information-isolated from the embedded team.
 
 ## Practical use
 
-Provides concrete dimensions for scrutinizing third-party AI safety evaluation, especially the relationship between depth of access, independence, publication rights, and the right to require redactions.
+Shows the concrete institutional design a frontier AI lab uses to bring in third-party evaluators — the expertise, independence, access, and publication freedom evaluators need, plus implementation details of tiered access — a useful reference for discussing external oversight of AI safety.
 
 ## Evidence and limitations
 
-This is an announcement of the collaboration mechanism and does not report results from the embedded evaluation. Customer data, legally privileged information, and model architecture are excluded from general openness, and final determination of sensitive categories remains with Anthropic.
+This is Anthropic's unilateral policy statement; decisions on redactions at access levels remain with Anthropic. Early partnerships disclose limited information, and actual evaluation quality must be judged from reports published by the evaluators themselves (e.g., METR, SecureBio).
 
 [Source](https://www.anthropic.com/news/an-update-on-independent-evaluators)

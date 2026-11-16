@@ -4,14 +4,14 @@
 
 Published: 2026-03-24
 
-Analyzing February 2026 samples of Claude.ai and first-party API traffic, the report finds web usage becoming more diverse, with the top ten tasks' share falling from 24% to 19%, while coding activity shifts more toward the API. Users active for at least six months more often collaborate on complex work; after controlling for task, model, use case, and country, their Claude-judged conversation success rate is about 4 percentage points higher, consistent with learning through use but not establishing causality.
+Anthropic's report analyzes a sample of Claude usage from February 5–12, 2026, finding that the top ten tasks on Claude.ai fell from 24% to 19% of usage, personal use increased, and some coding activity shifted to the API. Users more often choose Opus for tasks corresponding to high-paying occupations, a pattern even stronger in the API. Users registered for at least six months more often handle complex work through collaborative iteration; after controlling for task, model, use case, and country, their conversation success rate is about 4 percentage points higher, though this does not prove that experience drives improvement.
 
 ## Practical use
 
-Offers analytical dimensions for studying AI use skills—model choice, collaboration style, and user tenure—and suggests training evaluation should focus on task-completion quality, not just usage volume.
+Useful as a reference for selecting models by task, designing user training, and studying differences in AI adoption; the report offers an analytical framework covering task composition, registration tenure, and conversation success rates.
 
 ## Evidence and limitations
 
-Success rates are model-assessed and task value is proxied by occupational wages, not actual income or productivity; early-adopter differences and survivorship bias exist, and short samples plus controlled regressions cannot fully isolate learning effects.
+The sample covers only Claude platform usage in a specific period and does not represent the broader economy. Success is assessed by Claude, and task value is estimated using US wages of related occupations rather than measured productivity or income gains; self-selection and survivorship bias among early users are not ruled out, so a learning effect remains a possible explanation.
 
 [Source](https://www.anthropic.com/research/economic-index-march-2026-report)

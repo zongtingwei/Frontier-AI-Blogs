@@ -1,30 +1,29 @@
 ---
 article_id: 7e61e3d8245b71ddb32c
-source_content_hash: 71807a0bdd2cfa082491c3e4125fcd7178275bcdc3ee26c27cfead2f0e2421f2
-source_summary_hash: fb9169115642064337ec10802955f97cdc5362be863ad94679b7dd011a3083dc
-generated_at: '2026-11-13T10:49:09+00:00'
+source_content_hash: 06c3a571cb62e01e6da1b9e8a70ffa4646f47656a1abfced2db0f6faf6effa05
+source_summary_hash: 8192ecc205a6ee52da1c49cf5a2344e1c5fa420564beac1a3cb861d3fdb70852
+generated_at: '2026-11-16T06:36:04+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Overall, Team Claude accomplished more tasks and completed them faster
-  on average.
+source_anchor: Team Claude accomplished more tasks and completed them faster on average
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:20+00:00'
-  input_hash: cc3387ee3e6483eb9437242c20a0d8ee6b1a144abbe3915155af952a9ea9f9b7
+  checked_at: '2026-11-16T06:38:05+00:00'
+  input_hash: 7ad75f6bc0f1e705a88971d9ebb568ee0a58c5761bc1385c999a61e25691021d
 ---
 
 # Project Fetch: Can Claude train a robot dog?
 
-Anthropic randomly split eight employees with limited robotics experience into two teams to compare robot-dog ball-fetching performance over one day, with or without Claude. It reports the Claude team completed more tasks and finished the tasks both teams completed in about half the average time, with advantages mainly in hardware wiring and sensor integration. That team achieved autonomous ball searching, approach, and pushing but not autonomous retrieval; the experiment also observed more code exploration, fewer in-team questions, some tangential development, and real-world control mistakes.
+Anthropic randomly split eight of its employees, none with extensive robotics experience, into two groups—one with access to Claude and one without—to complete a three-phase, one-day task of programming a quadruped robot dog to fetch beach balls. On tasks both groups completed, Team Claude took roughly half the time, and only that group made substantial progress toward fully autonomous ball fetching; Claude's biggest advantage was in connecting the robot with its sensors. The no-AI group expressed confusion twice as often and asked 44% more questions, but the difference in net sentiment (positive minus negative words) between the groups was not statistically significant.
 
 ## Practical use
 
-Provides a task-decomposition example for assessing AI's practical help to non-experts, and a reminder to watch completion speed, system quality, team communication, and physical-operation risks together.
+Shows how much AI can help non-experts on physical robotics tasks and at which specific stages, useful as a reference for designing AI-assisted hardware development experiments or team workflows.
 
 ## Evidence and limitations
 
-With only two teams, eight Claude-familiar employees, and a one-day experiment, it cannot broadly generalize to production efficiency. The study tests human-AI collaboration gains, not end-to-end autonomous robot capability, and the teams' net sentiment difference was not statistically significant.
+The sample was only two teams of eight Anthropic employees—a convenience sample whose members use Claude daily. The task was limited to one day and was somewhat playful, and the study did not test Claude doing robotics work end-to-end independently, so conclusions should be generalized cautiously.
 
 [Source](https://www.anthropic.com/research/project-fetch-robot-dog)

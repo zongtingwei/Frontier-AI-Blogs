@@ -4,14 +4,14 @@
 
 Published: 2026-06-05
 
-The article compares three Claude models with ChemDraw and MestReNova on 1D NMR prediction for 20 compounds: Opus 4.7 achieved a mean error of 0.079 ppm for hydrogen chemical shifts, produced carbon predictions close to MestReNova, and performed better on some peak-shape and coupling-distance tasks. In reverse structure elucidation, with up to three candidates proposed per run, all eight simpler targets recovered the correct structure across repeated runs, while the seven complex targets additionally received starting-material structure hints. Anthropic positions the results as preliminary evidence for assisting chemists' routine analysis.
+The blog compares three Claude models with ChemDraw and MestReNova on NMR prediction, using 20 compounds from preprints published after the models' training cutoff. Anthropic reports that Opus 4.7 achieved a mean error of 0.079 ppm for proton chemical shifts, carbon prediction errors close to MestReNova, and better matching of splitting patterns. On 15 reverse structure-elucidation problems with up to three candidate structures per attempt, it recovered the correct structure on every attempt for the 8 simpler problems, while the 7 harder ones required additional starting-material structures and some repeated attempts failed.
 
 ## Practical use
 
-A research reference for evaluating general-purpose models assisting NMR elucidation, covering per-peak matching error, repeated-run stability, and the extra information complex targets require, which can inform larger-scale validation.
+Provides a benchmark reference for using Claude to predict 1D NMR chemical shifts, splitting patterns, and coupling distances, and to generate candidate structures from molecular formulas; useful for designing human-review workflows and larger comparative tests against chemistry software.
 
 ## Evidence and limitations
 
-Forward prediction covered only 20 compounds across four scaffold types, and reverse elucidation only 15 problems; complex problems relied on starting-material hints, and the correct structure appearing among candidates is not the same as a top-ranked hit. 2D NMR, stereochemistry, complex natural products, and multiple solvents were not evaluated, and the results cannot replace experimental confirmation.
+This is an official small-sample model evaluation: only 20 compounds across four scaffold types for forward prediction and only 15 reverse problems—no new wet-lab validation or clinical outcomes. Complex reverse problems depended on starting-material hints, and success does not guarantee the correct structure ranked first; 2D NMR, stereochemistry, complex natural products, and solvents beyond DMSO-d6, CDCl3, and D2O were not assessed, so results may not generalize to other scaffolds or conditions.
 
 [Source](https://www.anthropic.com/research/making-claude-a-chemist)

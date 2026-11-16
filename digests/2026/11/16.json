@@ -1,6 +1,11 @@
 {
   "date": "2026-11-16",
-  "new": [],
+  "new": [
+    "a99dfdd20d85acbbb850",
+    "7d4d71d056da02862d0b",
+    "2e8f421d2ee2a3dfd36b",
+    "33b95c2112c46efd0955"
+  ],
   "updated": [],
   "runs": [
     {
@@ -26,6 +31,18 @@
       "new": 0,
       "updated": 0,
       "failures": 332
+    },
+    {
+      "started_at": "2026-11-16T06:28:47+00:00",
+      "finished_at": "2026-11-16T06:46:50+00:00",
+      "mode": "recovery",
+      "status": "partial",
+      "discovered": 3073,
+      "archived": 3071,
+      "pending": 328,
+      "new": 4,
+      "updated": 0,
+      "failures": 2
     }
   ]
 }

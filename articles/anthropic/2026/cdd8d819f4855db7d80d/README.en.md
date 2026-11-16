@@ -1,17 +1,17 @@
-# Improving Fable 5's biology safeguards
+# Fable 5 updates its biosafety classifier to reduce model downgrades
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-07
 
-The article describes an update to Fable 5's biology safety classifier: rewriting decision rules, consulting experts, and retraining to reduce benign health, education, and clinical questions from triggering fallback to Opus 5. Official testing put the reduction in biology-related fallbacks across product surfaces at roughly 85%; requests deemed dual-use in virology, toxicology, and molecular design still fall back, and at the time the model still could not be used for professional biological research or drug development.
+Anthropic says it rewrote the rules for Fable 5's biosafety classifier, clarified the boundaries of harmless uses, and updated its training data using internal and external expert feedback before retraining it. The company reports that the update reduced model downgrades triggered by biology-related requests by about 85% in its cross-product tests, with fewer downgrades expected for everyday health, education, and some clinical tasks. At the time, requests deemed dual-use in areas such as virology, toxicology, and molecular design were still routed to Opus 5, while specialized biological research and drug development remained restricted.
 
 ## Practical use
 
-The piece helps users understand how model fallback relates to safety classifiers and offers a reference for research access governance: refining the boundaries of benign tasks while building trusted access channels for exploring high-risk capabilities.
+The post helps users understand which scenarios are expected to see fewer downgrades and which requests remain restricted. It also offers a design reference for reducing safety-classifier false positives through more precise rules and retraining.
 
 ## Evidence and limitations
 
-The 85% figure measures the reduction in biology-related fallbacks, not an equivalent gain in accuracy or safety. The article gives no detailed test samples or false-negative metrics and acknowledges false positives will still occur.
+The roughly 85% reduction comes from company testing, and the supplied text does not detail the test methods, so it does not establish improved medical accuracy or clinical outcomes. The classifier still produces false positives, these scenarios are not guaranteed to avoid downgrades, and access pathways for trusted research remain a future development direction.
 
 [Source](https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards)

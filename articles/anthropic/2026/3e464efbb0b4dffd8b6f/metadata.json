@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "7b1a832834fce23261b5e8478b66ff6e5677d693563d8c5ce368faf93f732ebb",
   "word_count": 1952,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We use these patterns to construct synthetic relationship guidance scenarios for behavior training."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-personal-guidance",
   "last_checked_at": "2026-11-14T03:25:52+00:00",
   "last_error": null,
@@ -58,5 +62,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b9a00255f56b3b8e436ce87adb51616a30e8401a046472aa188374536f139a2d"
 }

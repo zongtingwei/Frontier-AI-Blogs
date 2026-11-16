@@ -1,30 +1,30 @@
 ---
 article_id: ed500889a8ff2381f73b
-source_content_hash: da8b1e085850fb18d5731a4450c3658b15ef25d8a4003d45bffc6628e99a24c0
-source_summary_hash: e1f967dad2e8d6bff723c90696f69a283e75e71bbbe9b1cdbb0aaf32a62e74bb
-generated_at: '2026-11-13T10:56:08+00:00'
+source_content_hash: 4af4cd8f9a2c1cb235e27672bcf4beb3b14140635a6b0b530d6689b83cebd800
+source_summary_hash: e82fec122414210a6ea484ae3504d3d653de1735ee99e08c2802d298f0857b10
+generated_at: '2026-11-16T06:36:45+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: This inconsistency makes it challenging to objectively compare the
-  relative safety of different AI systems.
+model: authorized logged-in Codex CLI
+source_anchor: we've begun to gather empirical data about the appropriate tool to
+  reach for in a given situation
 alignment_review:
-  model: glm-5.3-flash
+  model: authorized logged-in Codex CLI
   verdict: pass
-  checked_at: '2026-11-13T10:57:14+00:00'
-  input_hash: f3b464497e915c5f23b6cbe246e3547c408acf94204c8dbbd68d2ed7fd749c2e
+  checked_at: '2026-11-16T06:37:45+00:00'
+  input_hash: cdb1cdb5b1ad512aecdc9c22d929c1666c1cc3507cf1f822574ea8700d39f9c7
 ---
 
-# Challenges in Red Teaming AI Systems
+# Anthropic outlines AI red teaming methods and practical lessons
 
-The article surveys expert, multilingual and multicultural, automated, multimodal, crowdsourced, and community red teaming, stressing that methods should be chosen according to the threat model. Its core workflow has experts first explore risks and standardize attack inputs, then use language models to generate variants, producing a repeatable quantitative evaluation that is iterated alongside mitigations. It also recommends supporting technical standards, independent testing organizations, and professional service certification to address the difficulty of comparing safety assessments across different systems.
+Anthropic describes several approaches to red teaming AI systems: domain expert testing, including collaborations with Thorn and ISD on Policy Vulnerability Testing and frontier threats such as CBRN; multilingual and multicultural testing with Singapore’s IMDA across four languages; automated red-team/blue-team adversarial loops; multimodal testing of Claude 3; and crowdsourced and community testing, including the DEF CON AI Village GRT Challenge. It also explains how qualitative human testing can iteratively inform automated quantitative evaluations. The blog offers five policy recommendations, including funding NIST to develop standards, supporting third-party testing, and establishing certification for red teaming services.
 
 ## Practical use
 
-Provides a framework for organizations choosing red teaming methods, converting qualitative findings into continuous evaluations, and planning for external expert participation and third-party testing.
+AI safety practitioners can use the discussion to understand the applications, strengths, and limitations of different red teaming methods and the iterative process from qualitative expert testing to automated evaluation. Policymakers can draw on concrete options for developing the testing ecosystem.
 
 ## Evidence and limitations
 
-It is a compilation of practical experience and policy recommendations without a unified comparison of the effectiveness of each method; some pros and cons are shown only in images, so the text is insufficient to fully assess them, and red teaming is only one part of safety work.
+These methods and collaboration examples are reported by Anthropic, without quantitative comparisons of their effectiveness, and the effectiveness of automated red teaming remains under investigation. Results from some collaborations, such as multilingual red teaming, are left for partners to publish later; the blog itself provides no specific test data.
 
 [Source](https://www.anthropic.com/news/challenges-in-red-teaming-ai-systems)

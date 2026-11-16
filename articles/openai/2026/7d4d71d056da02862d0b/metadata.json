@@ -2,7 +2,7 @@
   "id": "7d4d71d056da02862d0b",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-14T03:25:09+00:00",
   "url": "https://openai.com/index/introducing-chatgpt-wallet",
   "discovered_via": [
@@ -14,7 +14,42 @@
   "published_at": "2026-11-13",
   "feed_published_at": "2026-11-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T02:52:04+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-chatgpt-wallet",
-  "path": "articles/openai/2026/7d4d71d056da02862d0b"
+  "last_attempt_at": "2026-11-16T06:28:44+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/7d4d71d056da02862d0b",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
+  "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-13",
+  "content_hash": "e7229bd1a774a8995f589c81e1776c032e751c453f64f6c1a6a94b99437117b2",
+  "word_count": 799,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/introducing-chatgpt-wallet",
+  "last_checked_at": "2026-11-16T06:28:48+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Configure your CDN or firewall to recognize signed requests using Web Bot Auth and confirm your general site security measures are not inadvertently blocking ChatGPT agents.",
+    "productivity": "Wallet’s payment tokens work with existing checkout flows, but risk systems may still flag legitimate purchases made by agents, leading to declines or cancellations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T06:28:48+00:00",
+  "content_updated_at": "2026-11-16T06:28:48+00:00",
+  "classification_input_hash": "aabdd30295dba08e07d854489cdd42484d075c80f6afe89050c276d33a6045d3"
 }

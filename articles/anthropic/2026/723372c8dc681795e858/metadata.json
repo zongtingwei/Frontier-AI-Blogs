@@ -35,9 +35,15 @@
   "language": "en",
   "content_hash": "3d4bb713344f6b3e4f5dba14e65293968d1676c4b2d68ac5fc33f539cc5d3bce",
   "word_count": 3431,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "We gave the agent its leans in hidden instructions (a system prompt) that told it to hold each lean as its own view",
+    "productivity": "The analysts who worked without an agent also took longer, with a median time of 90 minutes, compared to 65 for the others."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/agents-judgment-calls",
   "last_checked_at": "2026-11-14T03:26:13+00:00",
   "last_error": null,
@@ -89,5 +95,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d63b957cbcf1f2233bb393294a96745e50d406e7ced62e5991f6006d07cb5d76"
 }

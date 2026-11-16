@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "2a2d73c3b6efbfc04d0a16576236c04d9f5995be12b981b6b03e03b484e0331f",
   "word_count": 1630,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "These approaches allowed us to efficiently analyze large volumes of conversation data to identify patterns of misuse."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/detecting-and-countering-malicious-uses-of-claude-march-2025",
   "last_checked_at": "2026-11-14T03:27:16+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d95174ed9085f142f08d955508724e1eb3d606ed12c1f201d6f715bffa2ce74b"
 }

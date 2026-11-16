@@ -1,22 +1,28 @@
 ---
 article_id: 1e032b3767d6bbcd1e13
-source_content_hash: e4e9f2ef9bb138ad97e3815d6b107b575b6cd0b076f7f2a3180f29c36d0cf086
-generated_at: '2026-11-13T06:15:59+00:00'
+source_content_hash: de2be8908348d9b054ea2bb14bc41227388971402457eb986dda4bbde6257393
+generated_at: '2026-11-16T06:30:10+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: a0bb827ef9d01f
-source_anchor: Grantees will work fully independently, and will publish their work
-  as open-source projects
+method: api_reading
+generator: glm-5.3-flash
+batch_id: de2be8908348d9b054ea
+source_anchor: provide direct funding, access to our models, and technical support
+  to grantees
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:30:10+00:00'
+  source_content_hash: de2be8908348d9b054ea2bb14bc41227388971402457eb986dda4bbde6257393
+  reading_scope: full_text
 ---
 
-# 资助更好地评估 AI 对用户福祉的影响
+# Anthropic 推出500万美元资助计划研究AI对用户福祉的影响
 
-Anthropic 当时宣布设立五百万美元资助计划，为独立研究团队提供资金、模型访问和技术支持，开发可公开复用的用户福祉评测。文章强调，情绪支持与心理危机场景的风险常随多轮对话和个人背景变化，难以只凭单条回答判断。其倡议包括明确通过与失败标准、由临床及领域专家参与设计验证、同时测试过度顺从与过度拒绝，并用专家判断校验评分工具。
+博客介绍 Anthropic 启动一项500万美元资助计划，支持独立研究者构建开源评估工具，衡量AI模型对用户福祉的影响。文中说明福祉评估的难点：需要多轮对话的上下文，风险可能随对话推移才显现；同一回复在不同情境下可能合理或有害。博客还给出其 Safeguards 团队对严格评估的五项标准，如明确测量指标、引入临床专家、测试过度顺从与过度拒绝、模拟真实多轮对话场景、校验评分者。申请截止9月21日。
 
-**阅读价值：**为设计陪伴、支持与心理健康相关对话评测提供参考框架，尤其适合检查长对话中风险升级、背景变化及评分器可信度。
+**阅读价值：**为申请该资助计划提供时间节点与申请入口；其列出的评估设计标准可作为构建AI福祉评估和基准的参考清单。
 
-**证据与限制：**这是资助计划及评测建议，未报告已完成研究或用户健康改善结果；开源基准表现不能直接等同于临床安全性或干预效果。
+**证据与限制：**内容为 Anthropic 官方公告与自述标准，未包含已完成的评测结果或受资助研究结论；评估指南属于该公司观点，效果有待独立验证。
 
 [原文](https://www.anthropic.com/news/wellbeing-research-grants)

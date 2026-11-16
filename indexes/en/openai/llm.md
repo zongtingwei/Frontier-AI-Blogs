@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**801 blog posts** · English summaries and archived originals
+**804 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 329 |
+| [2026](#2026) | 332 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 46 |
@@ -24,13 +24,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 329 blog posts</summary>
+<summary>View 332 blog posts</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 21 blog posts</summary>
+<summary><strong>2026-11</strong> · 24 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;15 | [A step toward defining the Standard Model on a lattice](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) | [Chinese](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) |
+| 2026&#8209;11&#8209;13 | [Shield helps technicians hand off legacy portal work with OpenAI](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.en.md) | [↗](https://openai.com/business/customer-stories/shield) | [Chinese](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) |
+| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](../../../articles/openai/2026/7d4d71d056da02862d0b/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) | [Chinese](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) |
 | 2026&#8209;11&#8209;12 | [Securing persistent agents like OpenClaw at OpenAI](../../../articles/openai/2026/d7726fc963b246408ee1/README.en.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) | [Chinese](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) |
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../articles/openai/2026/67672a694e389b29af55/README.md) |
 | 2026&#8209;11&#8209;11 | [JioStar&#x27;s chief architect on AI discovery at 500M-user scale](../../../articles/openai/2026/55ff14dc4213127df72a/README.en.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) | [Chinese](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) |

@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "f2f657899f62223b9ed26050ed221c8cbced564e40c2f9abb5637ec3effebb54",
   "word_count": 1546,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "In our study, we wanted to test whether large language models that have learned the lower-level specification gaming could *generalize* to the more serious reward tampering, when given the opportunity to do so."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/reward-tampering",
   "last_checked_at": "2026-11-14T03:26:42+00:00",
   "last_error": null,
@@ -59,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "77fbe2eded14109ed1603163eb450ccac3f03ce4b12c4f4247aec9db74abce8b"
 }

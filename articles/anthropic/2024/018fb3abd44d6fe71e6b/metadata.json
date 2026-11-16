@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "43ee16ca39f6accc161ad4c73b74baa31d6266b00601f3ca7afb9491f64e071b",
   "word_count": 1412,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "a method that can be used to evade the safety guardrails put in place by the developers of large language models (LLMs)"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/many-shot-jailbreaking",
   "last_checked_at": "2026-11-14T03:25:20+00:00",
   "last_error": null,
@@ -59,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "fa36c7d2f823ac0fdd87b80f19773c32673bb449a1b777265ba4a6596ab88bab"
 }

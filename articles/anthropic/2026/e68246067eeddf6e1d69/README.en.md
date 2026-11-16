@@ -4,14 +4,14 @@
 
 Published: 2026-08-14
 
-The article explains Anthropic's planned text watermark for Claude, implemented with SynthID-Text: a key and prior context alter the source of randomness in word selection so text shows a statistically detectable pattern, without adding hidden characters or extra tokens. Officials say internal testing found no quality impact, the watermark contains no user identity information, and a private preview of a detection API is being offered to eligible organizations. Supporting files also record Claude's involvement via C2PA metadata.
+Future Claude models will embed watermarks in generated text to help judge the likelihood that Claude was involved in writing it, in line with the EU AI Act. The method builds on SynthID-Text, published by Google DeepMind in Nature in 2024, which changes the source of randomness only when multiple candidate tokens are equally plausible, producing a detectable pattern via a secret key. Anthropic states the watermark does not affect output quality or price and contains no user identity information, notes watermarks are sparser in code and factual passages, and is launching a private preview of a detection API for qualified organizations such as regulators, media, and researchers.
 
 ## Practical use
 
-Helps distinguish text watermarking from general AI text detection and file provenance credentials, and explains why a probabilistic provenance judgment is not proof of authorship or ownership.
+Helps readers understand how the watermark is embedded, which text types have sparse watermarks (factual statements, proofreading, code), who can access the detection API, and its limits (a full rewrite can remove it).
 
 ## Evidence and limitations
 
-It can only indicate that Claude may have been involved, not that text was human-written, and it cannot identify other models. Short texts, fact-dense content, and light editing are harder to detect, full rewording removes the watermark; quality conclusions come mainly from the company's tests and statements relayed in the article.
+This is Anthropic's own description, with effectiveness and quality impact based on its internal tests and the Google DeepMind paper. The watermark can only estimate the likelihood of Claude's involvement—it cannot confirm human writing or distinguish other AI, detection is unreliable on small samples, and the API is limited at launch to qualified organizations required by EU rules.
 
 [Source](https://www.anthropic.com/news/claude-text-watermark)

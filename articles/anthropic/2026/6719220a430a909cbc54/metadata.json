@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "c06410edd460a27c3c94d3a5198ec82bc26f7f125d8487ff2477f757d892501a",
   "word_count": 1188,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our latest tests use 600 prompts to assess how well Claude follows our election-related Usage Policy, based on how people actually talk to Claude about elections."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/election-safeguards-update",
   "last_checked_at": "2026-11-14T03:26:09+00:00",
   "last_error": null,
@@ -53,5 +57,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e0d72951adc140b7d943e63dfacd260820a50ada1cd383329cba0966c78fa2b3"
 }

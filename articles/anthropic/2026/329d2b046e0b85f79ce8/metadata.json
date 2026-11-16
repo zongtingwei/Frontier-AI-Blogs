@@ -45,9 +45,15 @@
   "language": "en",
   "content_hash": "38d872a4d5f15b7f51db05172d471532e27274ed95977d70d81a5b7f6f8fae4a",
   "word_count": 2806,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "To make runs like this safer, we use a prompted LLM classifier that can block each tool call, including shell commands and file edits.",
+    "productivity": "For each statement, the agents had to write a proof in Lean, build and check it with Leanâs tools, and submit it to the shared main branch on Git, where a grader checked it."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2",
   "last_checked_at": "2026-11-16T02:54:32+00:00",
   "last_error": null,
@@ -63,5 +69,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "95c37eb2aa1ad33210a0e6ec1dba1dbf98fda3d53d6036a2944221e3cba2046e"
 }

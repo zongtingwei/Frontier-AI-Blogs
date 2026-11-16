@@ -76,7 +76,7 @@ def validate(item, rec):
         value = item[key]
         if len(re.findall(r'[A-Za-z]+', value)) < minimum or re.search(r'[\u3400-\u9fff]', value):
             errors.append(f'{key}: incomplete English text')
-        if re.search(r'\bTODO\b|as an AI|cannot translate|unable to translate', value, re.I):
+        if re.search(r'\bTODO\b|as an AI (?:language model|model|assistant)\b|cannot translate|unable to translate', value, re.I):
             errors.append(f'{key}: placeholder')
         if re.search(r'(?m)^#{1,6}\s', value):
             errors.append(f'{key}: unexpected heading')

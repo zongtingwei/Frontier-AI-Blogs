@@ -1,30 +1,30 @@
 ---
 article_id: 1e032b3767d6bbcd1e13
-source_content_hash: e4e9f2ef9bb138ad97e3815d6b107b575b6cd0b076f7f2a3180f29c36d0cf086
-source_summary_hash: 0c45cfeb0e66e06659aafa728c1db1e4f99f3a2fa400463c8f0f1a9b05c5079f
-generated_at: '2026-11-13T10:41:09+00:00'
+source_content_hash: de2be8908348d9b054ea2bb14bc41227388971402457eb986dda4bbde6257393
+source_summary_hash: 67b8e3d831f1d234400b77e2c53c66cf4b72ea87dc2340b981f71eb13dc0a82d
+generated_at: '2026-11-16T06:35:32+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: Grantees will work fully independently, and will publish their work
-  as open-source projects
+model: authorized logged-in Codex CLI
+source_anchor: provide direct funding, access to our models, and technical support
+  to grantees
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:16+00:00'
-  input_hash: afa501b8e0d77be878030abf7bf8d9621b56a2da5214e83ff79347df427fc0cd
+  checked_at: '2026-11-16T06:37:44+00:00'
+  input_hash: 8a790dc34f3ac164d7666f19b780ec73afbb510407539f65504656e51a3616fa
 ---
 
-# Funding better evaluations of AI's impact on wellbeing
+# Anthropic launches $5 million grant program to study AI’s impact on user wellbeing
 
-Anthropic announced a $5 million grants program giving independent research teams funding, model access, and technical support to develop publicly reusable evaluations of user wellbeing. The article stresses that risks in emotional support and psychological crisis scenarios often shift across multi-turn conversations and personal context, so they cannot be judged from single responses. The initiative calls for explicit pass/fail criteria, design and validation with clinical and domain experts, testing both over-compliance and over-refusal, and validating scoring tools against expert judgment.
+Anthropic announced a $5 million grant program supporting independent researchers in building open-source evaluations of AI models’ impact on user wellbeing, with applications due September 21. The blog explains that wellbeing evaluations require context from multi-turn conversations: risks may emerge over time, and the same response may be appropriate or harmful depending on the situation. It also outlines five criteria from its Safeguards team for rigorous evaluations: clearly defined metrics, involvement of clinical experts, testing for excessive compliance and excessive refusal, realistic multi-turn conversation simulations, and validation of evaluators.
 
 ## Practical use
 
-Provides a reference framework for designing evaluations of companion, support, and mental-health conversations, especially for checking risk escalation and context shifts in long conversations and scorer reliability.
+The announcement provides the application deadline and a route to apply for funding. Its evaluation design criteria offer a reference checklist for developing AI wellbeing evaluations and benchmarks.
 
 ## Evidence and limitations
 
-This is a grants program and a set of evaluation recommendations; no completed research or user health outcomes are reported. Performance on open-source benchmarks cannot be equated directly with clinical safety or intervention effectiveness.
+This is an official Anthropic announcement presenting the company’s own criteria, without completed evaluation results or findings from funded research. The guidelines reflect the company’s views, and their effectiveness remains to be independently validated.
 
 [Source](https://www.anthropic.com/news/wellbeing-research-grants)

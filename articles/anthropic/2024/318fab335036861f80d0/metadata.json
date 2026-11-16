@@ -29,7 +29,7 @@
   "word_count": 230,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-brazil",
   "last_checked_at": "2026-11-14T03:25:47+00:00",
   "last_error": null,
@@ -45,5 +45,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e0bca6ed7aedca57144c67a3a637fc50db8f62a3e12a374a9fbe5d38348f0572"
 }

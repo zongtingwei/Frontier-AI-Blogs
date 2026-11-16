@@ -28,10 +28,17 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "On UST’s hardware validation platform, Claude Code, running Opus 4.8, reads chip schematics directly, then generates and runs regression tests to check downstream effects.",
+    "productivity": "Claude compares live equipment data against a digital twin—a virtual replica of the hardware—flagging signal-integrity issues before they reach production."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-14T03:25:21+00:00",
   "content_updated_at": "2026-11-14T03:25:21+00:00",
-  "path": "articles/anthropic/undated/d8a36fb2a56445a1c55c"
+  "path": "articles/anthropic/undated/d8a36fb2a56445a1c55c",
+  "classification_input_hash": "01c2a0543ca0d7f36b20225383719941e34cf58797db508a34b6d3dc3bf57a2a"
 }

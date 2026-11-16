@@ -30,7 +30,7 @@
   "word_count": 903,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/the-need-for-transparency-in-frontier-ai",
   "last_checked_at": "2026-11-14T03:26:35+00:00",
   "last_error": null,
@@ -58,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3b2a9917af4b42792392116334a0b60621c0874a4705aa3cc96f66103f3f24cc"
 }

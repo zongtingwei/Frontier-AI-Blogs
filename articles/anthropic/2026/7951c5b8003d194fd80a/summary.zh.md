@@ -1,22 +1,28 @@
 ---
 article_id: 7951c5b8003d194fd80a
-source_content_hash: 6b8331972da4c82f7d91c70da39a50085e71f022bdafc431504e9aca6b22f6a2
-generated_at: '2026-11-13T06:11:58+00:00'
+source_content_hash: 78ac7625fd83e2f44f1e6ea4b59b105ce18f99f33a3f7ccf3e5a1d0be9c78133
+generated_at: '2026-11-16T06:29:35+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1c6da7e66b0bd5
+method: api_reading
+generator: authorized logged-in Codex CLI
+batch_id: 78ac7625fd83e2f44f1e
 source_anchor: Data analysis accounts for 33.7% of sessions on Claude and 48.1% on
-  Claude Code
+  Claude Code,
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:29:35+00:00'
+  source_content_hash: 78ac7625fd83e2f44f1e6ea4b59b105ce18f99f33a3f7ccf3e5a1d0be9c78133
+  reading_scope: full_text
 ---
 
-# 用于科学发现的 AI：研究人员如何使用 Claude
+# 研究者如何使用 Claude：科研任务分布与加速情景分析
 
-Anthropic 分析约20.7万次科研会话，发现 Claude 的相对使用集中于形式科学和计算领域，数据分析与写作较多，数据采集与构思较少；Claude Science 则更常用于专业生命科学任务。研究还发现，使用强度与模型估计的理论任务能力相关。其经济模型推演称，广泛采用当时能力可能使部分领域产出约翻倍；若全部非物理步骤自动化，部分领域可达约15倍，而实验科学仍受物理步骤限制。
+官方报告以保护隐私的分类方法分析207,049次科研会话，发现按研究者人数校正后，形式科学使用更集中，健康与实验型学科使用较少。数据分析占 Claude 和 Claude Code 会话的33.7%与48.1%，构思和数据采集使用相对不足，任务使用率与模型估计的理论能力相关。经济模型推演显示，若全部非物理步骤自动化，计算机科学等领域产出可达约15倍，生物、化学等实验学科约3至4倍；这些是情景估算。
 
-**阅读价值：**为科研团队选择 AI 切入任务、评估数据采集瓶颈和规划工具接入提供参考，并帮助区分实际使用分布与假设条件下的产出潜力。
+**阅读价值：**可作为科研团队选择 AI 辅助任务的参考，并用于分析数据处理、构思与实体实验之间的流程瓶颈；报告还提供了按任务耗时比较使用比例的分析框架。
 
-**证据与限制：**主样本限于消费者方案科研会话，调查对象偏向积极使用 AI 的生命与健康科学研究者；任务能力和耗时含模型估计，加速倍数是依赖成本等假设的情景计算，并非实测增益或预测。
+**证据与限制：**主样本来自当时的消费者套餐；528人问卷主要覆盖积极使用 AI 的生命与健康科学研究者。任务分类、耗时及理论能力依赖模型估计，使用相关性不证明效率提升。加速倍数依赖自动化与成本假设，未计设备、实验投入及领域设施容量等约束，也未衡量想法质量，不是实测产出或未来预测。
 
 [原文](https://www.anthropic.com/research/how-researchers-use-claude)

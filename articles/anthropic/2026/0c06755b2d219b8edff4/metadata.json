@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "4a8a120baec5bf2d4cb22dea5f7058aa0cab66c95ff615f9f32428fc6fc635ed",
   "word_count": 2659,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "What are the expressed \"values\" of AI systems and how do these relate to how these systems were trained?"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
   "last_checked_at": "2026-11-14T03:25:26+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2c6f0d5b2ddd91d3480704d632eb896c122a9352d494ee4637a7b9dfb06741f8"
 }

@@ -32,9 +32,13 @@
   "language": "en",
   "content_hash": "6befb1670b3e7ceaea113be8610e9ae63a9c900a8773f9c221c42a69191053ad",
   "word_count": 2248,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We found pre-set capability levels to be far more ambiguous than we anticipated: in some cases, model capabilities have clearly *approached* the RSP thresholds, but we have had substantial uncertainty about whether they have definitively *passed* those thresholds."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
   "last_checked_at": "2026-11-14T03:25:27+00:00",
   "last_error": null,
@@ -70,5 +74,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "196d66adf55c70cdc3df7ba968346e4d41c52369936c37f299fba0cf1c7fefcb"
 }

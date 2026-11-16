@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "be5713ec87173ee0f4bc5ce9f72fa68344b397dab6062822d484bbc70db8903e",
   "word_count": 906,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This resulted in a 45% reduction in unnecessary refusals while maintaining strong safeguards against truly harmful content."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms",
   "last_checked_at": "2026-11-14T03:26:16+00:00",
   "last_error": null,
@@ -59,5 +63,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7f7a6a4960349e8da5013e8810c2831c2daa575533d1cfaef20c5496d2777d09"
 }

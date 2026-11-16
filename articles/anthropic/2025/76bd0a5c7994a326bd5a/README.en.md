@@ -4,14 +4,14 @@
 
 Published: 2025-04-21
 
-Anthropic describes a harm-assessment framework complementing its catastrophic risk policies, evaluating harms across five dimensions (physical, psychological, economic, social, and personal autonomy) with factors like likelihood, scale, duration, causality, and mitigation feasibility. Using computer use and model response boundaries as examples, it shows how testing, monitoring, and enforcement combine into safeguards, and reports a 45% reduction in unnecessary refusals for Claude 3.7 Sonnet.
+Anthropic describes its framework for assessing and mitigating potential harms from its systems, covering catastrophic risks such as biological threats as well as child safety, misinformation, and fraud, complementing its catastrophe-focused Responsible Scaling Policy. The framework analyzes impacts along five dimensions—physical, psychological, economic, societal, and personal autonomy—considering factors like likelihood, scale, duration, causality, and mitigation feasibility. Examples include applying the framework to Computer Use and model response boundaries, where Claude 3.7 Sonnet reduced unnecessary refusals by 45% through improved handling of ambiguous requests.
 
 ## Practical use
 
-Offers a multi-dimensional checklist for product safety review, linking usage contexts, affected groups, and safeguards, while prompting scrutiny of over-refusal costs.
+Useful for understanding how an AI company systematically categorizes and evaluates model harms, and how harm assessment is translated into product features like Computer Use and training trade-offs.
 
 ## Evidence and limitations
 
-The framework is still evolving and provides no unified quantitative scoring method. The 45% figure is a company-reported evaluation result without sample or measurement details, and cannot be read as a drop in real-world harms.
+This is Anthropic's official self-described framework, still evolving, with no independent verification; the 45% refusal-rate reduction is a self-reported result, and evaluation methodology details are limited.
 
 [Source](https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms)

@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "80e1402834cee3ff11dc129b015e32293f22e9b1d49a30aa0d280a265c930575",
   "word_count": 462,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "That access allows them to watch models take shape in training, follow the decisions that govern how those models are built and deployed, and speak directly to employees."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
   "last_checked_at": "2026-11-14T03:26:04+00:00",
   "last_error": null,
@@ -46,5 +50,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "34b59a32b0d2c3d1a41701ae359a40e330a8cb554bc1fad51ca17170315184d1"
 }

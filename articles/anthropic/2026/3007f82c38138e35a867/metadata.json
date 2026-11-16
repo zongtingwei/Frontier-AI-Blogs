@@ -87,10 +87,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Most modern evals use another AI model to review and grade responses, often called an LLM judge or grader."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-14T03:25:18+00:00",
   "content_updated_at": "2026-11-14T03:25:18+00:00",
-  "path": "articles/anthropic/2026/3007f82c38138e35a867"
+  "path": "articles/anthropic/2026/3007f82c38138e35a867",
+  "classification_input_hash": "2eef77f007aa2624bc263c5fe87cfc043348fe71cfb21017244476fac6f6609b"
 }

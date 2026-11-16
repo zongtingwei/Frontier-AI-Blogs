@@ -4,14 +4,14 @@
 
 Published: 2024-10-25
 
-The study steered 29 social-bias-related features in Claude 3 Sonnet and checked effects with bias and capability benchmarks: within a steering range of roughly -5 to 5, capability loss was small, but performance dropped markedly beyond it. Neutrality and multi-perspective features reduced bias scores across nine BBQ dimensions, though some features also caused unintended cross-domain effects, showing intervention outcomes are hard to predict from feature activation context alone.
+Anthropic ran quantitative feature-steering experiments on Claude 3 Sonnet targeting 29 social-bias-related features, evaluated with BBQ, model-written evals, MMLU, and PubMedQA. Steering factors within a "sweet spot" of (-5,5) did not significantly impair model capability, but off-target effects were observed (e.g., a "gender bias awareness" feature also affected age bias), and "neutrality" and "diverse perspectives" features reduced bias scores across nine social dimensions with little capability loss.
 
 ## Practical use
 
-Provides an evaluation approach for internal model interventions: check targeted bias, off-target effects, and general capability together, rather than treating interpretable feature names as direct behavioral controls.
+Helps readers understand the quantitative effects, scope, and risks of feature steering as a model behavior intervention, offering empirical reference for interpretability research and safety evaluation design; lessons and future directions (SAE scale, circuit research, multiplicative/conditional steering) are useful for follow-up experiment design.
 
 ## Evidence and limitations
 
-Only a small number of features and limited evaluations were studied, with noise from sampling each question 10 times; static multiple-choice tests do not represent fairness in open-ended settings, and the work does not show feature steering is ready for reliable deployment.
+Findings rest on a 34M-parameter SAE, static multiple-choice evaluations, and noise estimates from 10 samples per question, with only 29 of millions of features tested; feature labels were auto-generated and may be inaccurate, and the comparison with prompt engineering was preliminary—results should not be extrapolated directly to other models or deployment settings.
 
 [Source](https://www.anthropic.com/research/evaluating-feature-steering)

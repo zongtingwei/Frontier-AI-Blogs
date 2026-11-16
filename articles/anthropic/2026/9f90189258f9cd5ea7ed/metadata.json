@@ -38,9 +38,15 @@
   "language": "en",
   "content_hash": "8999fca6058cdfe5e2d2c8dd8a7402dd12c4bb4604311ab4005c5e1ff1c6a4fd",
   "word_count": 3971,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Training models to recognize and act on their own uncertainty is an important safety property that complements external safeguards like permission systems and human oversight.",
+    "productivity": "Experienced users are more likely to let Claude work autonomously, stepping in when something goes wrong or needs redirection."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/measuring-agent-autonomy",
   "last_checked_at": "2026-11-14T03:26:36+00:00",
   "last_error": null,
@@ -124,5 +130,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "26ac955c270f15d4a4ffac42958fbe9af850f6ed51d7524cf17263bac51a6c05"
 }

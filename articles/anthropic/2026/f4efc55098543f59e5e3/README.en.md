@@ -1,17 +1,17 @@
-# Enabling independent research on how people use Claude
+# Anthropic pilots access to Claude usage data for independent external research
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-08-26
 
-The article describes Anthropic's pilot giving three external research groups from Stanford, Oxford, and METR privacy-preserving access to usage data; each group independently posed questions over roughly 250,000 conversations and published aggregate results. Preliminary findings touch on delegation of high-stakes tasks, human oversight, co-occurrence of emotional expression and model behavior, and potential time-saving differences between coding models; researchers never accessed raw conversations, and the article discusses methodological and scaling challenges from question wording, data distribution, and per-request privacy review.
+Anthropic describes a pilot in which Stanford's SALT Lab, Oxford's Human Information Processing Lab, and METR independently designed research questions and used the privacy-preserving tool Anthropic Insights, formerly Clio, to analyze roughly 250,000 Claude.ai or Claude Code conversations from April–May 2026, with freedom to publish their findings. Early findings suggest that more than half of conversations involved users delegating consequential tasks to Claude, while users directed the interaction and Claude assisted in roughly three-quarters; METR's preliminary results suggest that newer models saved more time on coding tasks. Aggregate data from each project have been released, and Imperial College London conducted a third-party privacy audit.
 
 ## Practical use
 
-Provides aggregate data and methodological references for studying real-world AI usage, and illustrates the tradeoffs among external research autonomy, privacy protection, and verifiability of results.
+The article explains what it describes as the first instance of an AI company opening its own usage data to external researchers, including the process, privacy protections, and aggregate datasets. It can inform research into actual AI usage patterns or the design of similar data-sharing programs.
 
 ## Evidence and limitations
 
-Some studies were not yet complete; emotional co-occurrence does not establish causation, and the time-saving analysis relies on model estimates. Aggregate classification is sensitive to wording, and per study under 5% of categories and conversations were affected by safety-related redactions.
+The findings rely on aggregate analysis rather than raw conversations, and the tool is sensitive to question wording, with errors that are difficult to detect. Some studies remain ongoing, and METR's time estimates depend on Claude's own judgments; the results are preliminary and do not establish causality.
 
 [Source](https://www.anthropic.com/research/enabling-independent-research)

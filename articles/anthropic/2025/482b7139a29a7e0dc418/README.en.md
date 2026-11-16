@@ -1,17 +1,17 @@
-# Building AI for cyber defenders
+# Building AI for Cyber Defenders: Evaluating Claude Sonnet 4.5's Security Capabilities
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-09-29
 
-Anthropic describes training work for vulnerability discovery, patching, and simulated infrastructure testing, reporting Sonnet 4.5 matches or exceeds Opus 4.1 on several cybersecurity benchmarks. In official testing, Cybench pass rate was 76.5% with ten attempts per task; CyberGym scored 28.9% under a $2 per-vulnerability budget, rising to reproducing bugs in 66.7% of programs with relaxed constraints and thirty attempts. The post also covers preliminary patch research and partner feedback, urging defenders to build evaluations that reflect real workloads.
+Anthropic describes training Claude to find and patch code vulnerabilities and test simulated security infrastructure, bringing Claude Sonnet 4.5's cybersecurity performance to or above that of Opus 4.1, released two months earlier. Reported results include a 76.5% success rate within 10 attempts on Cybench, compared with 35.9% for Sonnet 3.7 six months earlier; on CyberGym, it set a new record of 28.9% under a $2-per-vulnerability budget, reproduced vulnerabilities in 66.7% of programs when allowed 30 attempts, and found new vulnerabilities in more than 33% of projects through repeated attempts. The post also discusses the DARPA AI Cyber Challenge and the Safeguards team's handling of misuse cases such as “vibe hacking,” and encourages defenders to begin experimenting with AI security applications promptly.
 
 ## Practical use
 
-Helps security teams understand how attempt counts and cost budgets affect benchmark results, and to design separate evaluations for vulnerability discovery, patch validation, and actual defensive work.
+Concrete success rates and cost figures for Claude models on public benchmarks such as Cybench and CyberGym help assess their practical capabilities in vulnerability discovery and patching. A patch-generation experiment, in which 15% of patches were judged semantically equivalent to human reference patches, and feedback from HackerOne and CrowdStrike offer reference points for designing AI-assisted vulnerability remediation workflows.
 
 ## Evidence and limitations
 
-Benchmarks and simulated tasks do not represent complex production environments. In the patch research, 15% of semantic-equivalence judgments came from model self-assessment against human patches, possibly missing other valid fixes, and partner benefits are self-reported cases.
+The results come from Anthropic's own reporting and a small number of external benchmarks; Cybench and CyberGym use simulated settings or existing vulnerabilities rather than real-world attack-and-defense conditions, while Claude's own assessment of patch quality against reference patches is subject to false negatives. Partners' reported efficiency gains lack independent verification, and the post explicitly notes that many capabilities remained early-stage and below professional security practitioners' abilities, with no capability enhancements at the time specifically targeting advanced exploitation or malware development.
 
 [Source](https://www.anthropic.com/research/building-ai-cyber-defenders)

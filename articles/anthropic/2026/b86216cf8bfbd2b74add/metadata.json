@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "d8a32d6d097ec77c6936a0b61e0fdbf60d282a7f28e8e3b0db2360e8f28a0733",
   "word_count": 2547,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we have made significant updates to our safety training"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/teaching-claude-why",
   "last_checked_at": "2026-11-14T03:26:47+00:00",
   "last_error": null,
@@ -54,5 +58,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "4d2a7167b74f83245930f4fc0e942b93fdd405039a33c76ccd10532a11bf56d9"
 }

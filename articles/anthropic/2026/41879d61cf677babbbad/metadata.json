@@ -34,9 +34,15 @@
   "language": "en",
   "content_hash": "4efcc3d4ee5b637963801a4ec1b370668211b80fa21df219d34d292a26772d97",
   "word_count": 6124,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Across almost all types of outputs (26 of 31 outputs shown) the level of AI autonomy is higher on Claude Code than chat or Cowork.",
+    "productivity": "Work conversations most often produce documents and reports (20%), followed by explanations (9%), email drafts (7%), and analyses and summaries (6%)."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/economic-index-june-2026-report",
   "last_checked_at": "2026-11-14T03:25:54+00:00",
   "last_error": null,
@@ -96,5 +102,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2ec0254c0f53c760281e7756a564986564406c8c048dae3e6c6707b25da2765b"
 }

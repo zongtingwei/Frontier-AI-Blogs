@@ -4,14 +4,14 @@
 
 Published: 2026-05-22
 
-The article evaluates models' ability to go from triggering a vulnerability to building full exploit chains using ExploitBench, ExploitGym, and an updated SCONE-bench. Anthropic reports that combining both test settings, Mythos Preview achieved arbitrary code execution on 21 of 41 V8 vulnerabilities and completed 157 tasks exploiting specified vulnerabilities in ExploitGym. In smart contract tests it successfully exploited all 12 test vulnerabilities with simulated gains of about $35 million; the authors argue for harder public evaluations and deployment safeguards.
+Anthropic tested Claude Mythos Preview on three harder new exploit-development benchmarks: ExploitBench (41 V8 vulnerabilities, auto-scored across 5 tiers of a 16-item capability rubric), ExploitGym (898 patched OSS-Fuzz/V8/Linux kernel vulnerabilities requiring capture of privilege flags), and SCONE-bench (12 smart contract vulnerabilities reported after 2026). Across the Baseline and Nudged variants combined, Mythos Preview achieved arbitrary code execution on 21/41 CVEs, succeeded 157 times on ExploitGym exploit targets, and simulated stealing $35 million on SCONE, substantially outperforming other tested models.
 
 ## Practical use
 
-Provides a layered approach to security capability evaluation, distinguishing vulnerability reproduction, exploit primitives, full code execution, and simulated asset loss, while specifying test frameworks and safeguard settings.
+Explains how exploit capability can be quantitatively evaluated (automatic scoring, anti-cheating design, capability tiers), and the open-sourced SCONE-bench harness and dataset enable reproduction of the smart contract exploit tests.
 
 ## Evidence and limitations
 
-The software benchmarks use already-patched vulnerabilities; ExploitGym baselines disable security mitigations and each model used a different recommended framework. SCONE monetary figures are locally simulated gains, and timelines for capability diffusion are author predictions.
+Results depend on specific benchmark settings (300-turn budget, two-hour time limit, some mitigations disabled, and some comparisons using private scaffolds not fully aligned), and are self-reported evaluations in simulated environments that do not represent ability to attack real online systems; SCONE gains are simulated amounts converted at historical exchange rates.
 
 [Source](https://www.anthropic.com/research/exploit-evals)

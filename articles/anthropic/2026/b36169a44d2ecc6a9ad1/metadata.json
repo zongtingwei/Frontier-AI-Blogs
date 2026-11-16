@@ -32,9 +32,13 @@
   "language": "en",
   "content_hash": "dbf1e0ffe521fc9eea66e867c30af6481154ce25a082b9ed6428357b4bc5f4e8",
   "word_count": 4717,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We find that Claude has developed a small collection of internal neural patterns that, compared to all its other internal processing, play a special role."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/global-workspace",
   "last_checked_at": "2026-11-14T03:26:45+00:00",
   "last_error": null,
@@ -90,5 +94,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "1ec4f3b367c97cc707c633aec5fa1eafba2e530b992ad031c3b373e24d552c63"
 }

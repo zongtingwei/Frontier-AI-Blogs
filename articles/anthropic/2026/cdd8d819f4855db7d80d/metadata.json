@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "77194a83019be22ff22c8603a4a8e87dde8b0a17f8588b1229bdeaa102fad621",
   "word_count": 1166,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We then developed updated training data for the classifier based on that constitution, and retrained it, and verified the new classifier would still generally trigger for harmful and dual-use research biology content",
+    "life-sciences": "It’s often difficult to tell apart beneficial and harmful uses of AI in biology."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
   "last_checked_at": "2026-11-14T03:26:59+00:00",
   "last_error": null,
@@ -55,5 +61,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "3211a82f01a48bc1c227e6cdf955b25237941a8c594fcb66428c29125a3e839a"
 }

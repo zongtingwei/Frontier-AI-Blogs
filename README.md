@@ -30,7 +30,7 @@
 <td width="50%" valign="top">
 <a href="indexes/zh/openai/README.md"><img src="assets/openai.svg" width="100%" alt="OpenAI" /></a>
 <p>模型研究、ChatGPT、Codex 与开发者应用。</p>
-<p><strong>1,487 篇博客 · 中文摘要</strong></p>
+<p><strong>1,491 篇博客 · 中文摘要</strong></p>
 <p><a href="indexes/zh/openai/README.md"><strong>浏览 OpenAI →</strong></a></p>
 <p><a href="indexes/zh/openai/all.md">全部博客</a> &nbsp;·&nbsp; <a href="indexes/zh/openai/by-year/README.md">按年份浏览</a></p>
 </td>
@@ -44,16 +44,16 @@
 </tr>
 </table>
 
-<p align="right"><sub>截至 2026 年 11 月 16 日 · 共 2,718 篇博客</sub></p>
+<p align="right"><sub>截至 2026 年 11 月 16 日 · 共 2,722 篇博客</sub></p>
 
 <a id="topics"></a>
 ## 🧭 按专题浏览
 
 | 专题 | 内容 | OpenAI | Anthropic |
 | :--- | :--- | :---: | :---: |
-| 🧠 **大模型技术与能力** | 推理、多模态、Agent、评测与可解释性 | [801 →](indexes/zh/openai/llm.md) | [732 →](indexes/zh/anthropic/llm.md) |
-| 💼 **办公与生产力** | 编程、知识工作、工具协作与企业实践 | [622 →](indexes/zh/openai/productivity.md) | [669 →](indexes/zh/anthropic/productivity.md) |
-| 🧬 **生物医药与生命科学** | 生物研究、药物发现、医疗与照护应用 | [69 →](indexes/zh/openai/life-sciences.md) | [60 →](indexes/zh/anthropic/life-sciences.md) |
+| 🧠 **大模型技术与能力** | 推理、多模态、Agent、评测与可解释性 | [804 →](indexes/zh/openai/llm.md) | [812 →](indexes/zh/anthropic/llm.md) |
+| 💼 **办公与生产力** | 编程、知识工作、工具协作与企业实践 | [624 →](indexes/zh/openai/productivity.md) | [708 →](indexes/zh/anthropic/productivity.md) |
+| 🧬 **生物医药与生命科学** | 生物研究、药物发现、医疗与照护应用 | [69 →](indexes/zh/openai/life-sciences.md) | [70 →](indexes/zh/anthropic/life-sciences.md) |
 
 <sub>按博客的实质内容归类。数字为各专题的博客数，一篇博客可属于多个专题。</sub>
 

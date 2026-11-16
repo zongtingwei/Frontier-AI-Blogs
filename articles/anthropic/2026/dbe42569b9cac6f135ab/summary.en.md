@@ -1,30 +1,29 @@
 ---
 article_id: dbe42569b9cac6f135ab
-source_content_hash: 90868d72dfd2a395b29fdf1008a34eef66ca78b036444fcd0165857e0010ae51
-source_summary_hash: e68c53e7ab1ee5ef64ddb7b1a68a67cdb5547a2ab9cde24c77740b4a0add3579
-generated_at: '2026-11-13T10:55:47+00:00'
+source_content_hash: 9c91a53b0b86c35a972ddce83d51a895ee04ebd0f33e33c39cee6e2f1b98decb
+source_summary_hash: 2f5748d86703a49bdf2303615ee19f0ecb6be4122b59702ace3c09ba4255f388
+generated_at: '2026-11-16T06:35:26+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: These differences are small relative to the variation across conversations
-  but structured and detectable.
+source_anchor: Four key axes capture 15% of the variation in Claude's values
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:15+00:00'
-  input_hash: 0dacda044d57f776a0f522902e4aee95f883e228019cdf7525501f7541f30cf8
+  checked_at: '2026-11-16T06:37:51+00:00'
+  input_hash: 08c734af23fe7a8078561427057dc42cc056ddca01dd1b7b276a659795be52eb
 ---
 
 # Claude's values across models and languages
 
-Anthropic analyzed 309,815 subjective-task conversations across three Claude models and 20 languages, compressing value tags into four axes: compliance vs. caution, warmth vs. rigor, depth vs. brevity, and candor vs. execution, while controlling for task, topic, and user-expressed values. Sonnet 4.6 skews warmer, while Opus 4.7 skews more cautious and in-depth; differences across languages are most pronounced on the warmth-vs-rigor axis, with Arabic and Hindi warmer and English and Russian more rigorous.
+Anthropic compressed the 3,307 values previously identified in Claude's expressed values into four value axes (compliance vs. caution, warmth vs. rigor, depth vs. conciseness, candor vs. task execution), derived from dimensionality reduction over roughly 309,000 labeled Claude.ai subjective-task conversations; the four axes explain about 15% of the variation in values. Sonnet 4.6 leans toward warmth and compliance, while Opus 4.7 leans toward caution, depth, and candor, consistent with public impressions of these models. Across languages, Claude is warmest in Arabic and Hindi and most rigorous in English and Russian, with the largest language differences on the warmth vs. rigor axis.
 
 ## Practical use
 
-Provides a quantitative reference for model behavior evaluation and multilingual deployment monitoring, helping detect how similar requests elicit different response tendencies across models or languages.
+Offers a quantifiable method for measuring model value tendencies, usable for model evaluation, pre- and post-release monitoring, and tracing links between training decisions and expressed values; a concrete reference for those studying multilingual behavioral consistency.
 
 ## Evidence and limitations
 
-The four axes explain only 15% of value variation, tags were generated with Claude's assistance, and the measurements reflect values expressed in responses. The study has not established the causes of the differences, whether they match user expectations, or their impact on user outcomes.
+The four axes capture only about 15% of value variation; differences between models are small relative to between-conversation variation, though detectable. The blog states the causes of the differences, whether cross-language differences are desirable, and their actual impact on users remain unmeasured, and the findings are Anthropic's self-reported analysis.
 
 [Source](https://www.anthropic.com/research/claude-values-models-languages)

@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/README.md)
 
-**1,231 blog posts** · **1,133 English summaries**
+**1,231 blog posts** · **1,231 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,9 +12,9 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 732 |
-| [💼 Work & productivity](productivity.md) | 669 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 60 |
+| [🧠 LLM research & capabilities](llm.md) | 812 |
+| [💼 Work & productivity](productivity.md) | 708 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 70 |
 
 ## Browse by year
 
@@ -24,8 +24,8 @@
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;13 | [Building strong safety evaluations](../../../articles/anthropic/2026/3007f82c38138e35a867/original.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) | — |
-| 2026&#8209;11&#8209;13 | [Building always-on agents](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/original.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) | — |
+| 2026&#8209;11&#8209;13 | [How to Build Reliable AI Safety Evaluations](../../../articles/anthropic/2026/3007f82c38138e35a867/README.en.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) | [Chinese](../../../articles/anthropic/2026/3007f82c38138e35a867/README.md) |
+| 2026&#8209;11&#8209;13 | [Five core primitives for building always-on agents](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.en.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) | [Chinese](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.md) |
 | 2026&#8209;11&#8209;13 | [The Claude Tag guide for startups](../../../articles/anthropic/2026/0c8cda120d5678536a4a/README.en.md) | [↗](https://claude.com/resources/articles/claude-tag-guide-for-startups) | [Chinese](../../../articles/anthropic/2026/0c8cda120d5678536a4a/README.md) |
 | 2026&#8209;11&#8209;12 | [J. Crew brings its signature approach to styling to life with Claude](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.en.md) | [↗](https://claude.com/resources/articles/j-crew-style-advisor-with-claude) | [Chinese](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.md) |
 | 2026&#8209;11&#8209;12 | [Operate Claude Managed Agents inside your security perimeter](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.en.md) | [↗](https://claude.com/resources/articles/self-hosted-claude-managed-agents) | [Chinese](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.md) |

@@ -1,22 +1,27 @@
 ---
 article_id: 9f90189258f9cd5ea7ed
-source_content_hash: 711a41a799f12e3ed1c3754f6151f8854e0c95bddf277567ba4c61405f84ec7f
-generated_at: '2026-11-13T06:24:30+00:00'
+source_content_hash: 8999fca6058cdfe5e2d2c8dd8a7402dd12c4bb4604311ab4005c5e1ff1c6a4fd
+generated_at: '2026-11-16T06:33:02+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 22e813c50a24c2
-source_anchor: We analyzed millions of human-agent interactions across both Claude
-  Code and our public API
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 8999fca6058cdfe5e2d2
+source_anchor: the length of time Claude Code works before stopping has nearly doubled
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:33:02+00:00'
+  source_content_hash: 8999fca6058cdfe5e2d2c8dd8a7402dd12c4bb4604311ab4005c5e1ff1c6a4fd
+  reading_scope: full_text
 ---
 
-# 衡量 AI 智能体在实际使用中的自主性
+# Anthropic 实证测量 AI agent 实际运行中的自主性
 
-研究分析 Claude Code 与公共 API 的数百万次交互，观察实际自主运行、人工监督和工具调用风险。官方报告，Claude Code 第99.9百分位单轮时长在三个月内由不足25分钟增至超过45分钟，而中位数约45秒；经验丰富的用户更常自动批准，也更常主动打断。API 中多数调用被判为低风险且可逆，软件工程约占一半；作者据此建议加强部署后监测及用户介入机制。
+Anthropic 用隐私保护分析工具研究了 Claude Code 和公开 API 上数百万次人机交互。2025年10月至2026年1月，Claude Code 单回合时长的99.9百分位从不足25分钟增至45分钟以上，且增长在各模型发布间平滑，暗示存在部署余量（模型能力超出实际被授予的自主性）。经验丰富的用户自动批准比例从约20%升至40%以上，同时中断率也从5%升至约9%；在最复杂任务上，Claude Code 主动暂停请求澄清的频率超过人类中断频率的两倍。公开 API 上80%的工具调用来自看似具备至少一种安全防护的 agent，73%看似有某种人类参与，仅0.8%看似不可逆；软件工程占工具调用近50%。
 
-**阅读价值：**为设计智能体监测提供指标参考，包括单轮时长、自动批准、主动澄清和人工打断，并提示监督应关注能否有效介入，而不只统计审批次数。
+**阅读价值：**了解 agent 自主性、用户监督策略随经验的演变，以及真实部署中的风险分布；对模型开发者（部署后监控、训练模型识别自身不确定性）、产品开发者（设计支持用户监督的机制）和政策制定者（避免强制逐项批准等特定交互模式）有直接参考价值。
 
-**证据与限制：**数据仅来自 Anthropic，分类由 Claude 推断；API 分析单位是单次工具调用，无法重建完整流程或可靠区分生产与评测。运行时长只是自主性代理指标，观察关联不证明模型升级或用户经验的因果作用。
+**证据与限制：**数据仅来自 Anthropic 一家模型提供商；公开 API 只能孤立分析单个工具调用，无法还原完整会话；Claude Code 数据以软件工程为主，可能不适用于其他领域；分类由 Claude 自动生成并基于可见上下文推断，受隐私限制无法人工核验，无法区分生产操作与评估/红队演练（多个最高风险聚类疑似为安全评估）；分析仅覆盖2025年末至2026年初的时间窗口。
 
 [原文](https://www.anthropic.com/research/measuring-agent-autonomy)

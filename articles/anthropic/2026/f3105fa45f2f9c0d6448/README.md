@@ -1,17 +1,17 @@
-# Anthropic 向 Public First Action 捐赠2000万美元
+# Anthropic 向 Public First Action 捐款 2000 万美元支持 AI 政策教育
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-02-12
 
-文章宣布 Anthropic 向跨党派组织 Public First Action 捐赠2000万美元，支持 AI 公共教育、安全保障和美国在 AI 领域的领先地位。其倡导重点包括前沿模型透明度、联邦治理框架、芯片出口管制，以及针对生物武器和网络攻击风险的定向监管。公司还反对在国会未制定更强保障前排除州级法律，并主张透明度监管集中于开发最强大模型的企业。
+Anthropic 宣布向 bipartisan 组织 Public First Action（501(c)(4)）捐款 2000 万美元，用于开展 AI 公众教育、推动安全保障政策并支持美国在 AI 领域保持领先。博客引用民调称 69% 的美国人认为政府对 AI 监管不足，并列出该组织支持的政策方向：前沿模型透明度保障、联邦 AI 治理框架、AI 芯片出口管制，以及针对 AI 生物武器与网络攻击的定向监管。
 
 ### 用途
 
-可用于了解 Anthropic 的政策优先事项、政治倡议资助方向，以及其对联邦与州级 AI 治理关系的立场。
+了解 Anthropic 官方表达的 AI 政策立场与优先议题，以及其通过政治组织参与公共治理的具体方式和支持的政策清单。
 
 ### 证据与限制
 
-这是企业捐赠及政策立场声明；关于公共利益、监管必要性和非党派性质的论述属于公司主张，文中未证明捐赠或政策的实际效果。
+内容为 Anthropic 单方立场陈述，捐款的实际效果、Public First Action 后续活动及民调结论均以博客介绍为准，不代表已落地的政策成果。
 
 [原文](https://www.anthropic.com/news/donate-public-first-action)

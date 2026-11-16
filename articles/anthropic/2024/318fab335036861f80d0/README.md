@@ -1,17 +1,17 @@
-# Claude 当时正式向巴西开放
+# Claude 在巴西上线
 
 [Anthropic 博客索引](../../../../indexes/zh/anthropic/README.md) · [按年份浏览](../../../../indexes/zh/anthropic/by-year/2024.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2024-08-01
 
-文章宣布 Claude 当时向巴西个人和企业开放，入口包括网页、Android 与 iOS 应用及 Anthropic API，并介绍 Claude 3.5 Sonnet。公告列出 Pro 每人每月110雷亚尔、用量为免费档的5倍；Team 每人每月165雷亚尔、至少5席，提供更高用量、共享聊天及管理工具，并声明未经明确许可不使用用户数据训练生成模型。
+博客介绍 Claude 当时正式面向巴西用户开放，可通过 Claude.ai 网页版、Android 与 iOS 免费移动应用以及 Anthropic API 三种渠道访问。Pro 计划为每用户每月 110 雷亚尔，提供 5 倍于免费版的使用量和新功能抢先体验；Team 计划为每用户每月 165 雷亚尔，最低 5 席，含共享聊天和管理工具。博客同时说明 Claude 的安全与隐私设计，称未经明确许可不会用用户数据训练模型。
 
 ### 用途
 
-可用于追溯 Claude 在巴西的上线范围、当地订阅定价，以及个人、团队和开发者入口的区别。
+了解当时巴西市场可用的 Claude 访问渠道、各订阅计划的价格与功能差异，以及 Anthropic 官方对数据隐私的说明。
 
 ### 证据与限制
 
-价格、模型、用量及隐私表述均属于发布时的官方说明，不能据此确认今天的服务条件；文中没有独立安全或隐私审计结果。
+为产品发布公告，价格、功能与计划内容均为当时官方表述，可能随时间变化；未包含技术评测或独立验证数据。
 
 [原文](https://www.anthropic.com/news/claude-brazil)

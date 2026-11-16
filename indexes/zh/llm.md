@@ -4,5 +4,5 @@
 
 | 公司 | 中文摘要 |
 |---|---:|
-| [OpenAI](openai/llm.md) | 801 篇 |
-| [Anthropic](anthropic/llm.md) | 732 篇 |
+| [OpenAI](openai/llm.md) | 804 篇 |
+| [Anthropic](anthropic/llm.md) | 812 篇 |

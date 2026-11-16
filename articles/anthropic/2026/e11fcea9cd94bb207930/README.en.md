@@ -4,14 +4,14 @@
 
 Published: 2026-06-09
 
-The article introduces Claude Fable 5 and Claude Mythos 5, which share the same underlying model: Fable 5 targets general use, with some requests routed by a safety classifier to Opus 4.8, while Mythos 5 opens some less-restricted capabilities to trusted partners. Anthropic reports performance in coding, vision, long tasks, and biological research, including protein design candidates and unpublished genomics work, and states that model traffic must be retained for 30 days for safety purposes. A notice at the top of the page indicates access to both models was paused, so the availability arrangements at publication cannot be assumed to remain in effect.
+Anthropic announced the release of Claude Fable 5, a Mythos-tier model, plus Claude Mythos 5 for specific partners—the same base model with some cybersecurity safeguards removed. Fable 5 includes safety classifiers for cybersecurity, biochemistry, and distillation requests that fall back to Claude Opus 4.8 when triggered, with officials saying fewer than 5% of sessions on average are diverted; pricing is $10 per million input tokens and $50 per million output tokens. The blog reports benchmarks in software engineering, vision, long-context memory, protein design, and genomics along with enterprise self-reported results, and introduces a 30-day traffic data retention policy.
 
 ## Practical use
 
-It clarifies how a single underlying model can be deployed in tiers using a classifier, fallback routing, and a trusted-access program, and the research cases can serve as reference for designing agentic research evaluations.
+Useful for understanding the models' capability positioning at the time, the classifier fallback mechanism, pricing, the phased rollout of subscription plans, and the scope limits of Mythos 5's Project Glasswing and biology trusted-access program.
 
 ## Evidence and limitations
 
-Benchmark scores, customer efficiency feedback, and internal research are different types of evidence. Drug design candidates, hypothesis preferences, and computational predictions cannot prove clinical efficacy, some research remains unpublished, and safety testing does not guarantee the safeguards cannot be bypassed.
+Benchmarks and enterprise evaluations are official or partner self-reported results, with details requiring the system card. Drug design, molecular biology hypotheses, and genomics research are early-stage validation—one hypothesis was independently corroborated but most remain under experimental evaluation; Mythos 5 access is restricted to trusted partners, and the blog announced suspending access to both models with no set restoration date.
 
 [Source](https://www.anthropic.com/news/claude-fable-5-mythos-5)

@@ -31,9 +31,15 @@
   "language": "en",
   "content_hash": "b802c53b0878e7ee2eaeb7226408e2aea83632755d0a5d85bdaeb6171967fec6",
   "word_count": 3709,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "we asked Anthropic staff what share of the work of building an early-2026 frontier model is done by AI today, and what they expect it to be in the future",
+    "productivity": "the lines of code engineers added tripled in the month after adopting coding agents and sales representatives closed more deals with clients after adopting AI agents."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/ai-expectations-gap",
   "last_checked_at": "2026-11-14T03:27:17+00:00",
   "last_error": null,
@@ -61,5 +67,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "71e4c4aed7b45956a073be19dc00b0480d9de8153f6fb1ba28812994dec8a89e"
 }

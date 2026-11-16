@@ -35,7 +35,7 @@
   "word_count": 3613,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/labor-market-impacts",
   "last_checked_at": "2026-11-14T03:25:40+00:00",
   "last_error": null,
@@ -67,5 +67,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "684e04804cd4696e414a6ed1af2a43f0f88f0fb5aa9cce4c8b7014feaa6dc067"
 }

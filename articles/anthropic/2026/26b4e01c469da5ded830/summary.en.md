@@ -1,29 +1,30 @@
 ---
 article_id: 26b4e01c469da5ded830
-source_content_hash: 4bb3288b8ec1ded7b929e4b3e2549ab30509ec1cae4c78dda91b566d40256035
-source_summary_hash: ec00f0b78006a5759f668ba84f0b602399ee28bca83376bbdce74d42c991f100
-generated_at: '2026-11-13T10:45:47+00:00'
+source_content_hash: 3d130536f0cf5eb7c1df71304bdaf5e7b96ae5fdb0a9e0969df94376560c2f6a
+source_summary_hash: d1115170ec89ff4a4010bb7714053eab8abb024a435d0a28160710aa941d3100
+generated_at: '2026-11-16T06:35:22+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We plan to primarily fund projects in the $5-30 million range
+source_anchor: This $200 million fund will support external research on interventions
+  proposed in the EPF
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:15+00:00'
-  input_hash: b4e656dc4ebb477bca0c7c669d30322126ec9e032ff5366b854297bd39416e6a
+  checked_at: '2026-11-16T06:37:38+00:00'
+  input_hash: b487412337ab50a2be45d9e9d133e3b189e7401b5cbcfb73c1b3562ffc051344
 ---
 
 # A research agenda for the Economic Futures Research Fund
 
-The article describes Anthropic's $200 million Economic Futures Research Fund, which will fund external teams studying interventions against AI's economic impacts. Five priorities cover workplace organization, employment transitions, income support, workers sharing in growth gains, and public investment; the fund favors large-scale randomized controlled trials and scalable pilots, plans to primarily fund projects of $5–30 million, does not directly fund projects below $1 million, and accepts only institutional applications.
+Anthropic has committed $200 million to fund external research on interventions addressing AI's economic impacts, using large-scale randomized controlled trials, innovative pilots, and program evaluations. Five priorities are workplace AI integration, skills and employment transitions, income security, worker sharing in AI growth gains, and the effectiveness of public investment. The fund is global, plans mainly to fund projects of $5–30 million, encourages teams to publish findings at key milestones, and will scale promising pilots.
 
 ## Practical use
 
-Gives labor economics, public policy, and social program teams reference points for research topics and project sizing, emphasizing timely public release of interim findings and comparison of interventions across contexts.
+Useful for judging how research proposals match the fund's agenda and for designing trials of enterprise AI deployment, retraining, income support, or public services. The blog lists specific fundable directions and institutional eligibility requirements, noting it does not directly fund projects under $1 million and does not accept applications from individuals.
 
 ## Evidence and limitations
 
-The article is a funding commitment and research agenda, not empirical conclusions about policy effectiveness. AI diffusion speed and economic impacts remain uncertain, and although topics are global in framing, the specific designs lean toward US contexts.
+This is a funding program and research agenda; it does not report trial results or proven effects of these interventions. AI diffusion speed and economic impacts remain uncertain, existing job-training evidence may not apply to AI shocks, and although the fund is global, the listed directions lean toward US contexts.
 
 [Source](https://www.anthropic.com/news/economic-futures-research-fund-agenda)

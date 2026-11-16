@@ -1,20 +1,103 @@
 {
-  "generated_at": "2026-11-16T06:17:10+00:00",
+  "generated_at": "2026-11-16T06:48:49+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-16T02:51:34+00:00",
-    "finished_at": "2026-11-16T02:54:39+00:00",
-    "mode": "daily",
+    "started_at": "2026-11-16T06:28:47+00:00",
+    "finished_at": "2026-11-16T06:46:50+00:00",
+    "mode": "recovery",
     "status": "partial",
     "discovered": 3073,
-    "archived": 3067,
-    "pending": 332,
-    "new": 0,
+    "archived": 3071,
+    "pending": 328,
+    "new": 4,
     "updated": 0,
-    "failures": 332
+    "failures": 2
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "2e8f421d2ee2a3dfd36b",
+      "source": "openai",
+      "title": "A step toward defining the Standard Model on a lattice",
+      "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
+      "published_at": "2026-11-15",
+      "first_seen_at": "2026-11-16T00:05:59+00:00",
+      "content_updated_at": "2026-11-16T06:28:48+00:00",
+      "canonical_url": "https://openai.com/index/step-toward-defining-the-standard-model",
+      "content_hash": "d9520ddd485bd69b9f5e51860535c1412dacecd138b3faa72cc686e3e7c671e1",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b",
+      "word_count": 2765,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md",
+      "summary_en_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md"
+    },
+    {
+      "id": "a99dfdd20d85acbbb850",
+      "source": "openai",
+      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
+      "published_at": "2026-11-13",
+      "first_seen_at": "2026-11-14T03:25:09+00:00",
+      "content_updated_at": "2026-11-16T06:28:47+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/shield",
+      "content_hash": "f9f712e5e271d3d66f381379d5620b1e999c4460dae460a6f1e8cee040135630",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a99dfdd20d85acbbb850",
+      "word_count": 594,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.md",
+      "summary_en_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.en.md"
+    },
+    {
+      "id": "7d4d71d056da02862d0b",
+      "source": "openai",
+      "title": "Introducing ChatGPT Wallet",
+      "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+      "published_at": "2026-11-13",
+      "first_seen_at": "2026-11-14T03:25:09+00:00",
+      "content_updated_at": "2026-11-16T06:28:48+00:00",
+      "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "content_hash": "e7229bd1a774a8995f589c81e1776c032e751c453f64f6c1a6a94b99437117b2",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/7d4d71d056da02862d0b",
+      "word_count": 799,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7d4d71d056da02862d0b/README.md",
+      "summary_en_path": "articles/openai/2026/7d4d71d056da02862d0b/README.en.md"
+    },
     {
       "id": "d7726fc963b246408ee1",
       "source": "openai-developers",
@@ -348,6 +431,31 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md",
       "summary_en_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md"
+    },
+    {
+      "id": "33b95c2112c46efd0955",
+      "source": "openai",
+      "title": "Our new blog for science",
+      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+      "published_at": "2026-11-15",
+      "first_seen_at": "2026-11-16T00:05:59+00:00",
+      "content_updated_at": "2026-11-16T06:28:49+00:00",
+      "canonical_url": "https://openai.com/index/our-new-blog-for-science",
+      "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
+      "tags": [],
+      "path": "articles/openai/2026/33b95c2112c46efd0955",
+      "word_count": 553,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/33b95c2112c46efd0955/README.md",
+      "summary_en_path": "articles/openai/2026/33b95c2112c46efd0955/README.en.md"
     },
     {
       "id": "d7c1da8cb7dc41da688b",
@@ -1004,115 +1112,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0d297090385ad5a72451/README.md",
       "summary_en_path": "articles/openai/2026/0d297090385ad5a72451/README.en.md"
-    },
-    {
-      "id": "574dbaf7fc8731e40575",
-      "source": "openai",
-      "title": "Fair use benefits everyone",
-      "description": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-      "published_at": "2026-10-30",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:07:18+00:00",
-      "canonical_url": "https://openai.com/index/fair-use-benefits-everyone",
-      "content_hash": "52e501ccce02606162f66abbb81f0d6aa881e1197b74f6ec415a90d1bf32b862",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/574dbaf7fc8731e40575",
-      "word_count": 2608,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/574dbaf7fc8731e40575/README.md",
-      "summary_en_path": "articles/openai/2026/574dbaf7fc8731e40575/README.en.md"
-    },
-    {
-      "id": "5192656040346573963c",
-      "source": "model-reports",
-      "title": "GPT-Rosalind-6 System Card Addendum",
-      "description": null,
-      "published_at": "2026-10-30",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:55+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-rosalind-6/gpt-rosalind-6.pdf",
-      "content_hash": "6a5c6275c2fcd7001396d7b4897f99833ad08446a5da2b1b71d9b58e55c25b66",
-      "tags": [
-        "llm",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/5192656040346573963c",
-      "word_count": 4292,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/5192656040346573963c/README.md",
-      "summary_en_path": "articles/openai/2026/5192656040346573963c/README.en.md"
-    },
-    {
-      "id": "d948735545c20cf30721",
-      "source": "openai",
-      "title": "How Ropes & Gray is developing AI for transactional diligence",
-      "description": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
-      "published_at": "2026-10-29",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:12:17+00:00",
-      "canonical_url": "https://openai.com/index/ropes-gray-ai-diligence",
-      "content_hash": "5c5d3a20661ad57cad9ef09751f0a07e7a9b45dd2b72144676bbd554210ffaa4",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/d948735545c20cf30721",
-      "word_count": 887,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d948735545c20cf30721/README.md",
-      "summary_en_path": "articles/openai/2026/d948735545c20cf30721/README.en.md"
-    },
-    {
-      "id": "9349f418e7bc7ab45091",
-      "source": "openai",
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "description": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-      "published_at": "2026-10-29",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:09:42+00:00",
-      "canonical_url": "https://openai.com/index/updated-model-spec",
-      "content_hash": "e266edf1d3c9df278fe4cca1ebaa42c503b36950a4b63a15f9dcbad3c682e74f",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/9349f418e7bc7ab45091",
-      "word_count": 1189,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/safety/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9349f418e7bc7ab45091/README.md",
-      "summary_en_path": "articles/openai/2026/9349f418e7bc7ab45091/README.en.md"
     }
   ],
   "report_candidates": [

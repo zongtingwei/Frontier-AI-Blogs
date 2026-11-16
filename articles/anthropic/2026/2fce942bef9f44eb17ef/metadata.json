@@ -35,10 +35,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Always-on agents are stateful and proactive, meaning they manage context across sessions and take actions without direct supervision."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-14T03:25:19+00:00",
   "content_updated_at": "2026-11-14T03:25:19+00:00",
-  "path": "articles/anthropic/2026/2fce942bef9f44eb17ef"
+  "path": "articles/anthropic/2026/2fce942bef9f44eb17ef",
+  "classification_input_hash": "b8c56dc9633fc4264c730f281adf2a36976cdb705e28990de81d219b0a7191f6"
 }

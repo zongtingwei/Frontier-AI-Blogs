@@ -4,14 +4,14 @@
 
 Published: 2026-06-16
 
-Analyzing about 400,000 Claude Code interactive sessions, the research finds users make roughly 70% of planning decisions on average while Claude makes about 80% of execution decisions, and the more task domain knowledge users have, the more agent actions each instruction typically triggers. Transcript-based evaluation shows verifiable success rates of about 15% for novice sessions versus 28% to 33% for intermediate and above, with relatively small gaps across occupations. Usage over the observation period also shifted from debugging toward software operation, data analysis, and documentation work.
+An official report analyzed about 400,000 Claude Code interaction sessions from roughly 235,000 users between October 2025 and April 2026, using a model to classify tasks, human-AI division of labor, and success rates. Users on average made about 70% of planning decisions but only 20% of execution decisions; higher domain knowledge scores corresponded to more actions per instruction, with verified success rates rising from 15% for novices to 28–33% for medium-and-above levels. Over the same period, the share of code-fixing sessions fell from 33% to 19%, while deployment/operations, data analysis, and documentation writing rose.
 
 ## Practical use
 
-Offers a reference for agent-usage training: emphasize problem definition, domain constraints, result verification, and error correction, and evaluate the planning-execution division of labor as part of collaboration workflows.
+Its task classification, decision-attribution, and success-evidence framework can be used to evaluate agentic coding usage, with clear task rules, verification requests, and error correction as user training priorities.
 
 ## Evidence and limitations
 
-This is an observational analysis in which expertise level, occupation, and success all rely on model classification, so causality cannot be established. Real-world post-delivery use and economic returns were not observed, and non-interactive usage was excluded.
+This is an observational analysis where domain knowledge, occupation, and success are all model-inferred from sessions, so it cannot establish causality between expertise and success; within-session verification does not reflect real code adoption or economic returns. Non-interactive use was excluded, and task value was estimated from freelance quotes rather than actual income.
 
 [Source](https://www.anthropic.com/research/claude-code-expertise)

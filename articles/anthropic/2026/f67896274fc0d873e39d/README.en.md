@@ -4,14 +4,14 @@
 
 Published: 2026-10-16
 
-The article compares surveys of US adults and Anthropic employees from August 2026: the two groups largely agree about what AI could do at the time, but employees expected faster subsequent progress, adoption, and time savings. On average, employees thought AI could do 75% of their current job tasks by 2030, versus 28% among US workers; in both groups, those expecting their work to be more automatable also predicted higher unemployment. An economic model mapped the two groups' answers into 2030 GDP growth scenarios of 17.1% and 5.4% respectively (median).
+This blog presents results from an August 2026 survey comparing a nationally representative sample of US adults with Anthropic employees. The two groups broadly agree on AI's current capabilities but diverge on future progress: 91% of employees expect AI to be capable of making a Nobel-level discovery by 2030, versus 39% of US adults; employees expect AI to be able to do 75% of their current job by 2030, versus 28% among US workers. Both groups reason similarly about the labor market—those expecting AI to take on more of their own work predict higher unemployment—and based on economic models, the median answers imply 5.4% GDP growth by 2030 for US adults versus 17.1% for employees.
 
 ## Practical use
 
-Helps distinguish sources of expectations—capability, adoption, autonomy, efficiency, and employment transitions—and can inform scenario analysis and public communication, avoiding equating technology expectations directly with employment outcomes.
+Useful for understanding specific differences between the public and frontier AI lab staff on capability expectations, adoption barriers, automation, and time savings, and how those expectations translate into quantitative economic-model outputs, such as each 10-point increase in one's own job exposure corresponding to a predicted 0.4-point rise in unemployment.
 
 ## Evidence and limitations
 
-The surveys reflect subjective expectations and self-reported experiences, and the employee sample does not represent the public. The GDP figures are scenario projections dependent on model assumptions, and the correlation between job exposure and unemployment expectations does not establish causation.
+The survey reflects respondents' expectations, not actual economic outcomes; employee responses are personal views from an internal survey and do not represent Anthropic's company plans or forecasts; website-test participants were a self-selected sample more interested in AI; the implied GDP growth figures rest on assumptions of a particular economic framework.
 
 [Source](https://www.anthropic.com/research/ai-expectations-gap)

@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "c5ff2380a074cd27eb242bb4491bcfe8d7dc694aed2f9405142698851abc8163",
   "word_count": 2861,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Techniques can be used to help models complete tasks more effectively, including domain-specific reinforcement learning training, prompt engineering, and supervised fine-tuning."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/reflections-on-our-responsible-scaling-policy",
   "last_checked_at": "2026-11-14T03:26:41+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "e5f4ae6bcfe4714ed34269adc1a757f182388c4ee2ae5e1dd2319be902da71d5"
 }

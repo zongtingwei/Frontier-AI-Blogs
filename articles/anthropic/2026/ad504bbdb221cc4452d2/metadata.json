@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "337a41ad77f13779a4b3a10bac9c0422028124b2f45fde00b905480661316b4d",
   "word_count": 1274,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Ask Claude to adapt materials for students at different readiness levels and it builds a differentiation plan for you, plus personalized student-facing materials for each proficiency level."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/claude-for-teachers",
   "last_checked_at": "2026-11-14T03:26:42+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "5fb9ac11f2e2c63fda82bf0687ac1183103b8a54c397e60b915ad2bd40489179"
 }

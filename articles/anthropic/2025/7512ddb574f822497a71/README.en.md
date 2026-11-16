@@ -4,14 +4,14 @@
 
 Published: 2025-05-22
 
-Anthropic activated ASL-3 protections for Claude Opus 4 without first determining whether the model's capabilities actually require them, deploying the safeguards proactively ahead of a possible capability threshold. The measures target end-to-end misuse related to chemical, biological, radiological and nuclear weapons plus generic jailbreaks, combining Constitutional Classifiers, monitoring, and continuous patching. For weight security, over 100 controls are used, including two-person authorization and initial outbound bandwidth limits, aimed mainly at capable non-state attackers.
+Anthropic announced that it deployed Claude Opus 4 under the ASL-3 standard. Without confirming the model actually requires ASL-3 protections, it proactively adopted the higher tier out of caution under its Responsible Scaling Policy. The deployment focuses on preventing CBRN-related misuse via a three-part approach: Constitutional Classifiers real-time classifiers, jailbreak detection monitoring, and a bug bounty program. Security measures include over 100 controls with an emphasis on protecting model weights, including initial outbound bandwidth limits to prevent weight exfiltration. Anthropic reports that pre-production testing shows substantially reduced jailbreak success rates at moderate compute overhead.
 
 ## Practical use
 
-Provides an engineering reference for tiered deployment of frontier models, real-time input/output protection, and model weight protection, clarifying which threat ranges different measures address.
+The post explains the logic behind escalating safety standards when deploying frontier models, the concrete technical measures for CBRN protection (classifiers, detection, iterative defenses), and practical controls against model weight theft, offering a reference for designing similar safety frameworks.
 
 ## Evidence and limitations
 
-Activating ASL-3 does not confirm the model has crossed the capability threshold, and it does not cover all misuse or jailbreaks. Evidence of effectiveness comes mainly from official test descriptions, and false-positive rates and the maturity of security controls still require ongoing improvement.
+This is Anthropic's self-reported description of its own safety measures. The ASL-3 deployment measures do not target non-CBRN harms, non-universal jailbreaks, or preventing extraction of common individual pieces of public information (though they may incidentally block these); this scoping does not apply to weight-protection controls. Classifier effectiveness is based on pre-production testing, measures may produce false positives and require ongoing iteration, and Anthropic states it may remove or adjust ASL-3 protections after future evaluations.
 
 [Source](https://www.anthropic.com/news/activating-asl3-protections)

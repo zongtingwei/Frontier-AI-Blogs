@@ -1,22 +1,28 @@
 ---
 article_id: 76bd0a5c7994a326bd5a
-source_content_hash: 55b212a35e1c673ad0fcb52de5f6112780819f2977865161631e2a4235251a0c
-generated_at: '2026-11-13T07:30:31+00:00'
+source_content_hash: be5713ec87173ee0f4bc5ce9f72fa68344b397dab6062822d484bbc70db8903e
+generated_at: '2026-11-16T06:33:29+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: a9e15ea3aff9fd
-source_anchor: For each dimension, we consider factors like likelihood, scale, affected
-  populations, duration, causality
+method: api_reading
+generator: glm-5.3-flash
+batch_id: be5713ec87173ee0f4bc
+source_anchor: understanding and addressing the full spectrum of potential impacts
+  becomes increasingly important
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:33:29+00:00'
+  source_content_hash: be5713ec87173ee0f4bc5ce9f72fa68344b397dab6062822d484bbc70db8903e
+  reading_scope: full_text
 ---
 
-# Anthropic 理解与应对 AI 危害的方法
+# Anthropic 介绍其理解与应对 AI 危害的方法框架
 
-Anthropic 介绍了补充灾难性风险政策的危害评估框架，从身体、心理、经济、社会和个人自主性五个维度，考虑发生概率、规模、持续时间、因果关系及缓解可行性。文章以计算机使用和模型回答边界为例，说明如何结合测试、监测与执法设计防护，并报告 Claude 3.7 Sonnet 的不必要拒绝减少了 45%。
+博客介绍 Anthropic 评估和缓解其系统潜在危害的框架，覆盖生物威胁等灾难性风险以及儿童安全、虚假信息和欺诈等问题，与聚焦灾难性风险的 Responsible Scaling Policy 互补。该框架沿身体、心理、经济、社会和个人自主五个维度分析影响，并考虑可能性、规模、持续时间、因果性和缓解可行性等因素。文章还举例说明框架在 Computer Use 和模型响应边界上的应用，如 Claude 3.7 Sonnet 通过改进对模糊请求的处理，减少了 45% 的不必要拒绝。
 
-**阅读价值：**为产品安全评审提供多维度检查思路，有助于把具体使用情境、受影响群体与相应防护措施联系起来，同时审视过度拒绝的代价。
+**阅读价值：**可用于了解 AI 公司如何系统化分类和评估模型危害，以及将危害评估落实到产品功能（如 Computer Use）和模型训练权衡中的具体做法。
 
-**证据与限制：**框架仍在演进，未给出统一的量化评分方法；45% 属于官方报告的评测结果，本文未展开样本与测量细节，不能推断整体实际危害同比下降。
+**证据与限制：**这是 Anthropic 官方自述的方法框架，仍在演进中，未提供独立验证；45% 拒绝率下降为其自报结果，具体评测方法细节有限。
 
 [原文](https://www.anthropic.com/news/our-approach-to-understanding-and-addressing-ai-harms)

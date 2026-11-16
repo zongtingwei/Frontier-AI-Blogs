@@ -1,29 +1,30 @@
 ---
 article_id: aeba4a5ac745f0d1771c
-source_content_hash: cf14961f0cf3fc78b73480ab23506053b26bd0bfbca3a041ba12790b714055ee
-source_summary_hash: b4bb14f3555da10e3c57e0cf8c67941403a71e6b7ab1adf9e539ec2f43ba875c
-generated_at: '2026-11-13T10:48:31+00:00'
+source_content_hash: 3ed5c8c4f11b07cd6a5a7a91d3860541b6e2fffcae3506b6e6204378d4dacda3
+source_summary_hash: 615519a80f8139393f46b10e8186fa900b5d63521542bfcdb3f0e4a9099dc70b
+generated_at: '2026-11-16T06:35:50+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The classifier sees only user messages and the agent's tool calls
+source_anchor: delegates approvals to model-based classifiers—a middle ground between
+  manual review and no guardrails
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:17+00:00'
-  input_hash: 4ca409f3dc3852222c666c55a6d8dd08159e159ec2c631c5b48436c5b0767769
+  checked_at: '2026-11-16T06:37:48+00:00'
+  input_hash: 77726f99ae524d7f91ec4c8b5f08fdb1817bc1d0453faefa71bf0dd752a1a22e
 ---
 
 # How we built Claude Code auto mode: a safer way to skip permissions
 
-The article describes Claude Code auto mode's two-layer defense: input-side checks for prompt injection in tool results, and an execution-side Sonnet 4.6 classifier reviewing operations needing further judgment. The classifier sees only user messages and tool calls, using fast screening plus reasoning review to decide whether an operation exceeds authorized boundaries. Anthropic's internal evaluations report the full pipeline reduced false blocking of benign actions from 8.5% to 0.4%, but 17% of genuinely overeager behaviors were still missed.
+Anthropic's blog describes Claude Code's new auto mode, a middle ground between the default sandbox and --dangerously-skip-permissions that delegates approvals to model-based classifiers. The system has two layers: server-side prompt-injection probes scanning tool outputs, and a transcript classifier (running on Sonnet 4.6) that uses a single-token fast filter, with chain-of-thought re-review only for flagged high-risk actions like out-of-project shell commands and network requests. By design the classifier excludes assistant messages and tool outputs, seeing only user messages and tool calls; evaluation showed the deployed pipeline's end-to-end false positive rate dropped from 8.5% to 0.4%, with a 17% false negative rate on real over-aggressive actions (n=52).
 
 ## Practical use
 
-Useful as a reference for permission layering, authorization-scope judgment, isolating untrusted tool output, and continuing execution after refusals, for assessing the cost and risk of auto-approval.
+It explains the threat model, layered classifier architecture, and design tradeoffs of agentic permission systems—such as excluding assistant text to prevent injection, two-stage review to cut false positives and enable cache reuse, sub-agent handoff checks, and escalation to humans after 3 consecutive refusals—useful for building auto-approval or agent safety mechanisms.
 
 ## Evidence and limitations
 
-The real dangerous-behavior test set has only 52 cases, mostly from internal scenarios; auto mode can still misread authorization and cannot replace careful human review for high-risk infrastructure.
+The data comes from Anthropic internal real traffic (n=10,000) and a small labeled set (n=52, acknowledged by the authors as small), and the 17% false negative rate means dangerous actions can still slip through. The authors explicitly state auto mode is not suitable as a replacement for careful human review in high-risk infrastructure scenarios, and classifier judgment of authorization blast radius remains the main failure mode.
 
 [Source](https://www.anthropic.com/research/claude-code-auto-mode)

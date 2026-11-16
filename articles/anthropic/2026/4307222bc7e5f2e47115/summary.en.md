@@ -1,30 +1,29 @@
 ---
 article_id: 4307222bc7e5f2e47115
-source_content_hash: 4f4fd8383873d88a5b22b21725ebd6296ff1c5bb0400d751f66a894c039fb0df
-source_summary_hash: 8d4e75210746eb6959d5c76ed08fa668f619620e8d82b80bca7f0186a49b4b21
-generated_at: '2026-11-13T10:47:36+00:00'
+source_content_hash: 011bbfff95c2d3f74f5e629979fc91c2cabd4b237a807d175f56c2e511bc18f5
+source_summary_hash: a1dcba0330ad3f9b342306121f69687f76c03404d3ee1627e5d5665fea4aca8f
+generated_at: '2026-11-16T06:35:32+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our safety assessments found that Sonnet 5 shows an overall lower rate
-  of undesirable behaviors
+source_anchor: We did not deliberately train Sonnet 5 on cybersecurity tasks
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: 367ad2cb74f0d6fe7b26e0d08df8dbb4ccc9802fe32ea6aca4b9ef6b493875ba
+  checked_at: '2026-11-16T06:37:32+00:00'
+  input_hash: 45357e5705553200d670a32102adccfd0cc24ff46e50f2f9b4790e76ed1496fe
 ---
 
 # Introducing Claude Sonnet 5
 
-The article introduces Claude Sonnet 5, reporting improvements over Sonnet 4.6 in reasoning, tool use, coding, and knowledge work, with performance on some high-effort tasks comparable to Opus 4.8. Safety assessments show an overall reduction in undesirable behaviors, though some audited behaviors still lag stronger models, and the model did not produce fully functional exploits in specific browser vulnerability tests. The article also covers default cyber safety protections, with later revisions updating pricing and the BrowseComp evaluation methodology.
+Anthropic announced Claude Sonnet 5, positioned as its most agentic Sonnet model, capable of making plans, using tools such as a browser and terminal, and running autonomously, with performance near Opus 4.8 at a lower price. The company reports notable improvements over the previous Sonnet 4.6 in reasoning, tool use, coding, and knowledge work, better refusal of malicious requests and resistance to prompt-injection hijacking in agentic safety evaluations, and lower hallucination and sycophancy rates; in behavioral audits its misalignment rate was below Sonnet 4.6 but above Opus 4.8 and Claude Mythos Preview. The model was not deliberately trained on cybersecurity tasks, performs notably worse than Opus 4.8 and Mythos 5 on dangerous cyber-skill evaluations such as developing exploits, and ships with real-time cybersecurity protections enabled by default. Pricing at launch is $2 per million input tokens and $10 per million output tokens, confirmed as permanent in an August 10, 2026 update.
 
 ## Practical use
 
-Provides a reference for comparing model capability, effort settings, usage costs, and safety boundaries, and reminds readers to check evaluation methods and announcement revision records.
+Helps developers understand Sonnet 5's capabilities relative to Sonnet 4.6 and Opus 4.8, its safety evaluation results, pricing and availability across plans, and how to use effort levels to trade off cost versus performance.
 
 ## Evidence and limitations
 
-Conclusions come from official evaluations and early user feedback and cannot be generalized as advantages on all tasks or guarantees of no risk; the BrowseComp chart had a corrected methodology, and the provided text omits the chart's full values.
+Performance and safety conclusions come from Anthropic's self-reported evaluations and system card, and benchmark scores can change with evaluation methodology (the blog once corrected a BrowseComp chart over methodology issues); pricing and feature descriptions reflect the situation at publication.
 
 [Source](https://www.anthropic.com/news/claude-sonnet-5)

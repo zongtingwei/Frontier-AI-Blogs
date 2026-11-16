@@ -28,10 +28,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Claude Code advances modern engineering practices, including code generation and analysis, documentation, and testing."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-14T03:25:20+00:00",
   "content_updated_at": "2026-11-14T03:25:20+00:00",
-  "path": "articles/anthropic/undated/8e7ec0a41e4d8806fc75"
+  "path": "articles/anthropic/undated/8e7ec0a41e4d8806fc75",
+  "classification_input_hash": "1dd5d96fcb0031a9a829f941a3f526c9031b265b683903a39ad087da18340dd3"
 }

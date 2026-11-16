@@ -36,9 +36,13 @@
   "language": "en",
   "content_hash": "a2240a5bb88ebdbfe8df8aa324d9f1cccd231f43a056c37adeae795151cd093e",
   "word_count": 2614,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "97% of coding agent users and 77% of other AI users report using it to generate code. Next most common is editing prose, followed by asking for methods advice and background on prior research."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
   "last_checked_at": "2026-11-14T03:27:14+00:00",
   "last_error": null,
@@ -58,5 +62,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2041e8516aaa717e3a058f0f252121221cbea56dae40724526bbbe1c1886149d"
 }

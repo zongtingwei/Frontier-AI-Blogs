@@ -29,7 +29,7 @@
   "word_count": 845,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/build-ai-in-america",
   "last_checked_at": "2026-11-14T03:27:02+00:00",
   "last_error": null,
@@ -49,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "8f5caf3fbc6415e25d6c360c3dc8c9a6376fa786534d765ebfb1fe538c70aca0"
 }

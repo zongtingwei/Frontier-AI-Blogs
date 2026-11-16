@@ -1,22 +1,28 @@
 ---
 article_id: 5019b9256d83a04c46e7
-source_content_hash: e8f42502fb9a6d04bf7ca1b19b370a14e996912b611aca2bf8c5e388c71d361c
-generated_at: '2026-11-13T07:38:51+00:00'
+source_content_hash: b37372e3e4f0f83e9f28641f3669ed077bd849af9817ace25ed9da9d7e3e8891
+generated_at: '2026-11-16T06:34:15+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 2d5e260ddd6530
+method: api_reading
+generator: authorized logged-in Codex CLI
+batch_id: b37372e3e4f0f83e9f28
 source_anchor: We successfully extracted millions of features from the middle layer
   of Claude 3.0 Sonnet
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: authorized logged-in Codex CLI
+  verdict: pass
+  checked_at: '2026-11-16T06:34:15+00:00'
+  source_content_hash: b37372e3e4f0f83e9f28641f3669ed077bd849af9817ace25ed9da9d7e3e8891
+  reading_scope: full_text
 ---
 
-# 绘制大语言模型的概念图谱
+# 用可解释特征绘制 Claude 3 Sonnet 的内部概念图谱
 
-文章报告利用字典学习，从 Claude 3 Sonnet 中间层提取数百万个特征，覆盖实体、抽象概念及安全相关行为，其中部分可跨语言和图像响应。研究通过增强金门大桥、诈骗邮件和迎合等特征观察到对应输出变化，表明这些特征不仅与输入概念相关，也能因果性地影响实验中的模型行为。
+博客介绍，Anthropic 将字典学习扩展到 Claude 3.0 Sonnet，从其中间层提取数百万个可解释特征，覆盖实体、抽象概念及安全相关行为，部分特征可跨语言和图像激活。研究按神经元激活模式衡量特征距离，发现相邻特征具有一定语义关联。实验中，人工增强金门大桥、诈骗邮件或奉承相关特征会改变模型回答，为这些特征参与塑造行为提供了因果证据。
 
-**阅读价值：**为理解神经元叠加表示、特征相似性和激活干预提供实例，并为监测危险行为及分析安全训练效果提供研究参考。
+**阅读价值：**为研究模型内部概念表示、通过特征干预分析行为提供方法参考，并提出利用安全相关特征监测欺骗、减少偏见和检查训练后残留风险的研究方向。
 
-**证据与限制：**已发现特征仅覆盖部分概念，完整提取成本高昂，相关计算回路尚未厘清；存在危险内容特征不意味着模型通常会实施该行为，实际安全收益仍待验证。
+**证据与限制：**已提取特征仅覆盖模型所学概念的一小部分，现有方法完整提取的计算成本过高；识别特征尚未解释其参与的计算回路。人工干预下的行为不代表模型通常会如此回应，相关方法能否实际改善安全性仍待验证。
 
 [原文](https://www.anthropic.com/research/mapping-mind-language-model)

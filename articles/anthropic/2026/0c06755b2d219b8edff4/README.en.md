@@ -1,17 +1,17 @@
-# Focus areas for The Anthropic Institute
+# The Anthropic Institute's Research Agenda: Four Focus Areas
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-05-07
 
-The Anthropic Institute's research agenda spans economic diffusion, threats and resilience, AI systems in real-world settings, and AI-driven R&D, planning to use frontier-lab internal information to study societal impact and publish findings. Specific questions include employment and benefit distribution, dual-use risks, human autonomy, agent governance, and monitoring and control of AI self-improvement. The Institute also plans to share finer-grained data and tools to inform external decisions and Anthropic's own governance, updating the agenda as evidence evolves.
+The blog introduces The Anthropic Institute (TAI)'s research agenda, which draws on information from inside a frontier AI lab to study AI's real-world impacts and publish its findings. Its four focus areas are economic diffusion, threats and resilience, AI systems in the wild, and AI-driven research and development. It also announces more frequent Anthropic Economic Index data, security and resilience research, and a four-month paid Anthropic Fellow program, with the agenda to be revised as evidence accumulates.
 
 ## Practical use
 
-Serves as a topic list for societal-impact research, helping researchers translate broad questions into concrete directions such as employment monitoring, risk warning, agent accountability, or R&D speed measurement.
+The agenda's specific research questions—including enterprise AI adoption, dual-use capabilities, autonomous agent governance, and control of AI-driven acceleration—can help readers identify research directions, apply to the Fellow program, or assess its data-sharing plans.
 
 ## Evidence and limitations
 
-This is a continuously revised research plan, and the listed employment changes, intelligence explosion, and governance mechanisms are mostly open questions. Internal early observations cannot directly represent society at large, nor do they prove any intervention effective.
+This page outlines research questions and plans rather than findings or empirical data; the agenda is a living document marked as updated on May 7, 2026. References to changes in internal efficiency and similar developments are early company-reported observations that have not been independently verified.
 
 [Source](https://www.anthropic.com/news/anthropic-institute-agenda)

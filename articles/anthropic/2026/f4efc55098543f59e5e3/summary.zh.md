@@ -1,22 +1,28 @@
 ---
 article_id: f4efc55098543f59e5e3
-source_content_hash: f0f75e224b58b3e479097254d6df79e82754839ac6a9e80374be174782a9d08d
-generated_at: '2026-11-13T06:18:44+00:00'
+source_content_hash: 0c06ea32fddebdbfc172b5c3d3d3bd13aef2014668c04e6ec8cc8f2deb0abaab
+generated_at: '2026-11-16T06:30:03+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d7e96ac2a7d474
-source_anchor: researchers never accessed raw conversations, only aggregated outputs
-  after the same legal and privacy review
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 0c06ea32fddebdbfc172
+source_anchor: roughly 250,000 Claude.ai or Claude Code conversations from April-May
+  2026
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:30:03+00:00'
+  source_content_hash: 0c06ea32fddebdbfc172b5c3d3d3bd13aef2014668c04e6ec8cc8f2deb0abaab
+  reading_scope: full_text
 ---
 
-# 支持独立研究者分析人们如何使用 Claude
+# Anthropic 开放 Claude 使用数据支持外部独立研究试点
 
-文章介绍 Anthropic 向斯坦福、牛津和 METR 三组外部研究者试点开放隐私保护的使用数据分析，各组围绕约二十五万段对话独立设问，并公开聚合结果。初步发现涉及高后果任务委托、人类监督、情绪与模型行为的共现，以及不同编码模型的潜在节时差异；研究者不接触原始对话，文章同时讨论问题措辞、数据分布和逐次隐私审核带来的方法与扩展难题。
+Anthropic 介绍一项试点项目：斯坦福 SALT Lab、牛津 Human Information Processing Lab 与 METR 三家机构通过隐私保护工具 Anthropic Insights（原 Clio），各自设计研究问题，分析约 250,000 条 2026 年 4-5 月的 Claude.ai 或 Claude Code 对话，并可自由发表结果。早期发现包括超过一半对话涉及用户委托 Claude 处理有后果的任务，约四分之三对话中用户主导方向、Claude 协助；METR 初步结果显示较新模型为编码任务节省更多时间。项目公开了各项目的汇总数据，并由帝国理工学院进行第三方隐私审计。
 
-**阅读价值：**为研究真实 AI 使用行为提供聚合数据与方法参考，也展示外部研究自主性、隐私保护和结果可核查性之间的取舍。
+**阅读价值：**了解 AI 公司首次向外部研究者开放自有使用数据的运作方式、隐私保护机制与汇总数据集，可用于研究 AI 实际使用模式或设计类似的数据共享计划。
 
-**证据与限制：**部分研究尚未完成；情绪共现不证明因果，节时分析依赖模型估计。聚合分类对措辞敏感，每项研究另有不足5%的类别和对话受安全删改影响。
+**证据与限制：**发现基于聚合分析而非原始对话，工具对问题措辞敏感且错误难以发现；部分研究仍在进行中，METR 的时间估计依赖 Claude 自身判断，结论为初步结果，不构成因果结论。
 
 [原文](https://www.anthropic.com/research/enabling-independent-research)

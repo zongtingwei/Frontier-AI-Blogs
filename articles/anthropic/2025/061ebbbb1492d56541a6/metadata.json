@@ -30,9 +30,15 @@
   "language": "en",
   "content_hash": "dea3f515577458d986234489e01b3124399b3fdc92110f72927d0caf85b3481c",
   "word_count": 2371,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Many of the mistakes Claudius made are very likely the result of the model needing additional scaffolding—that is, more careful prompts, easier-to-use business tools.",
+    "productivity": "Claudius decided what to stock, how to price its inventory, when to restock (or stop selling) items, and how to reply to customers"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-vend-1",
   "last_checked_at": "2026-11-14T03:25:21+00:00",
   "last_error": null,
@@ -60,5 +66,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "033a915597c5fd0cef1817c6d624e15781038f1b44dbedacda8e4419cfdc1fcb"
 }

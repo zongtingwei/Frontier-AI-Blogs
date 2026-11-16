@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "de2be8908348d9b054ea2bb14bc41227388971402457eb986dda4bbde6257393",
   "word_count": 545,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Test both precautions and harms (i.e., evaluate the risk of both overcompliance and overrefusal);"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/wellbeing-research-grants",
   "last_checked_at": "2026-11-14T03:25:36+00:00",
   "last_error": null,
@@ -49,5 +53,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b1e2428c66e44b2b746d2f5d401dab216426c18b0b8c0f27b52806622a552940"
 }

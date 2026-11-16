@@ -28,10 +28,15 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "AMOS has cut report prep time to 5–10 minutes and surfaces weekly merchant growth signals, some of which were previously undetected."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-14T03:25:19+00:00",
   "content_updated_at": "2026-11-14T03:25:19+00:00",
-  "path": "articles/anthropic/undated/676024197eb46346b586"
+  "path": "articles/anthropic/undated/676024197eb46346b586",
+  "classification_input_hash": "3f45888928c4c8bc8cd1cb25b31e15f2da26f2084bd4099e89363b579321f17e"
 }

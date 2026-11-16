@@ -1,30 +1,29 @@
 ---
 article_id: f3105fa45f2f9c0d6448
-source_content_hash: 910c9a2cb4230cfad9cefc982d2c12a9a29db3675aaf5007b10d97f350f4ca6f
-source_summary_hash: 462a296eaf1920af76c30fb9c987d32cdf4c294c6555fc8ec8107e994b1958ca
-generated_at: '2026-11-13T10:45:34+00:00'
+source_content_hash: 9eb015fa7588cf525c05ff1174ddaa440c32bea1fd35b20bc49bbece96f88c1f
+source_summary_hash: 120dc3e28fb2f70a2ecffc97c93f8f3c87ce97b6d16365a32053d146c62a77d4
+generated_at: '2026-11-16T06:35:54+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Founded and led both by Republican and Democratic strategists, it works
-  across party lines
+source_anchor: Anthropic is contributing $20 million to Public First Action
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:14+00:00'
-  input_hash: 935f834d3214f58ed55afee57bd3e2bf1665e5e3c173fff35ab207973f6f494a
+  checked_at: '2026-11-16T06:37:37+00:00'
+  input_hash: 36d9cff098a9cda2bb5710f07481a3f9e649f8a002c828a695452583ac4c508a
 ---
 
 # Anthropic is donating $20 million to Public First Action
 
-Anthropic announced a $20 million donation to the bipartisan organization Public First Action, supporting AI public education, safety safeguards, and US leadership in AI. Its advocacy priorities include frontier model transparency, a federal governance framework, chip export controls, and targeted regulation of biological weapon and cyberattack risks. The company also opposes preempting state-level laws before Congress enacts stronger safeguards, and argues transparency regulation should focus on companies developing the most powerful models.
+Anthropic announced a $20 million donation to Public First Action, a bipartisan 501(c)(4) organization, to fund public AI education, advance safety-focused policies, and support U.S. leadership in AI. The blog cites polling that 69% of Americans believe the government is under-regulating AI, and lists the policy directions the organization supports: transparency safeguards for frontier models, a federal AI governance framework, AI chip export controls, and targeted regulation of AI-enabled bioweapons and cyberattacks.
 
 ## Practical use
 
-Useful for understanding Anthropic's policy priorities, political advocacy funding direction, and its stance on federal versus state AI governance.
+Provides Anthropic's officially stated AI policy positions and priorities, plus a concrete list of policies it supports and how it engages in public governance through a political organization.
 
 ## Evidence and limitations
 
-This is a corporate donation and policy-position statement; claims about public benefit, regulatory necessity, and non-partisanship are company positions, and the article does not demonstrate the actual effects of the donation or policies.
+The content is a one-sided statement from Anthropic; the donation's actual effects, Public First Action's subsequent activities, and the polling conclusions are as described in the blog and do not represent enacted policy outcomes.
 
 [Source](https://www.anthropic.com/news/donate-public-first-action)

@@ -2,7 +2,7 @@
   "id": "33b95c2112c46efd0955",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-16T00:05:59+00:00",
   "url": "https://openai.com/index/our-new-blog-for-science",
   "discovered_via": [
@@ -14,8 +14,42 @@
   "published_at": "2026-11-15",
   "feed_published_at": "2026-11-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T02:52:04+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/our-new-blog-for-science",
+  "last_attempt_at": "2026-11-16T06:28:47+00:00",
+  "last_error": null,
   "path": "articles/openai/2026/33b95c2112c46efd0955",
-  "needs_recheck": true
+  "needs_recheck": true,
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/our-new-blog-for-science",
+  "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf",
+      "label": "quasi-Riemann hypothesis ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-15",
+  "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
+  "word_count": 553,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/our-new-blog-for-science",
+  "last_checked_at": "2026-11-16T06:28:49+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T06:28:49+00:00",
+  "content_updated_at": "2026-11-16T06:28:49+00:00",
+  "classification_input_hash": "5ee79ea08eda19c0e86dc663f6583eab4c528636eea712946c994823fe9621b0"
 }

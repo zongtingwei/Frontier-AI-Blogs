@@ -32,9 +32,17 @@
   "language": "en",
   "content_hash": "0c059122583f1c73bd0fef464c1f23496dd4ba3de104a2245ce61ab7dab55615",
   "word_count": 1766,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We ran three Claude models (Mythos 5.1, Mythos 5, and Opus 5) against 16 targets with the accelerated biomolecular models described in this post.",
+    "productivity": "In addition to developing transferable kernels, we pointed Claude at each individual model with the goal of producing more specific optimizations.",
+    "life-sciences": "Molecular machines folded successfully using Big mode include human mitochondrial complex I, the TRiC chaperone complex, a proteasome, and a bacterial ribosome, each closely matching its experimentally determined structure."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-uplifts-biomolecular-modeling",
   "last_checked_at": "2026-11-14T03:26:46+00:00",
   "last_error": null,
@@ -82,5 +90,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9f8d99b987d678f8e5ca0530db70f4a412a1a049caefd68455ed44cf014f18a1"
 }

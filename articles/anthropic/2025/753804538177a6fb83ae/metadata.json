@@ -29,7 +29,7 @@
   "word_count": 832,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/securing-america-s-compute-advantage-anthropic-s-position-on-the-diffusion-rule",
   "last_checked_at": "2026-11-14T03:26:15+00:00",
   "last_error": null,
@@ -49,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "34b99c92dab2de6d6712d4da0b7dab7b46d915b5ce09abf7f3973c612a931bf5"
 }

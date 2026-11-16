@@ -38,9 +38,13 @@
   "language": "en",
   "content_hash": "f96de1780a5f466d4c93515edc89b562d29c0590bef06e9452e7a1a72c0588db",
   "word_count": 19416,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We use interpretability methods to identify discrepancies between Claude’s internals and its outputted text or actions."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
   "last_checked_at": "2026-11-14T03:25:54+00:00",
   "last_error": null,
@@ -124,5 +128,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2b5c735e49610eb2e733e7d64482ec30683bcd437005cdcfd3b3901184a7a3ee"
 }

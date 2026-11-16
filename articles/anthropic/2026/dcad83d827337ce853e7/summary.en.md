@@ -1,29 +1,30 @@
 ---
 article_id: dcad83d827337ce853e7
-source_content_hash: 772e15dce104a9fc4a97a0699304c1d70f2346422ab7e9e51880b1c1a677a293
-source_summary_hash: 7d3e32e3d7de93ff9f5c09958057427c8e4711afe8f606997f8db370eb6fef82
-generated_at: '2026-11-13T10:56:29+00:00'
+source_content_hash: 04cab0cc129f1245e3774b80273deb556eb8f904efa0d66f4955b9d733d82c12
+source_summary_hash: deb45851e52da5570864ce8697ae4dc2110a26a6c5b33b3d5964dc2344d3268d
+generated_at: '2026-11-16T06:35:08+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: BigHat’s lab made and tested about 1,010 variants in about 10 weeks.
+model: authorized logged-in Codex CLI
+source_anchor: One design was about 70% shorter than the standard version, and in
+  lab tests
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:56:31+00:00'
-  input_hash: 281bcdf17bf14519029a7b066835dc0a0dfab77228a1cadabdc753fb4db9da06
+  checked_at: '2026-11-16T06:37:53+00:00'
+  input_hash: a5b9763f62c3e39ea3feb23b6d9cce9a8c5feb802b1751ff90a77e94f431a5b0
 ---
 
-# Early progress on accelerating drug development with Claude
+# Early progress in collaborations to accelerate drug development with Claude
 
-Anthropic describes collaborations with six organizations plus its own drug discovery programs, using Claude for molecular design, lead optimization, manufacturing document review, and clinical trial planning. Reported early experiments include shortening CAR genetic constructs with improved cell assay performance, designing antibodies that bind or remove IgE, and in BigHat's lab making and testing about 1,010 variants in about 10 weeks to improve antibody fragment properties. Enveda separately reported an 89% reduction in manual document review time, and Anthropic's own muscular dystrophy program has produced mouse experiment results; overall the work remains largely preclinical.
+The blog describes Anthropic's work with six organizations using Claude for molecular design, lead optimization, manufacturing document review, and clinical trial planning, alongside its own drug research. According to the official report, one Generate CAR T design shortened part of the genetic instructions by about 70% and increased receptor expression to about 10 times the baseline in laboratory tests; BigHat tested 1,010 variants in about 10 weeks, with the best version showing more than a tenfold improvement in binding. Enveda reported an 89% reduction in manual document review time, while Anthropic's own muscular dystrophy project produced preliminary mouse results; the research overall remains largely preclinical.
 
 ## Practical use
 
-Offers drug research teams case references for identifying process bottlenecks beyond molecular design, showing concrete paths for connecting experimental data, re-checking measurement metrics, and assisting with manufacturing document review.
+The examples of connecting Claude to experimental data systems, iterating on molecular designs, checking measurement metrics, and reviewing manufacturing documents can inform the design of drug research assistance workflows and validation plans.
 
 ## Evidence and limitations
 
-Results come mainly from Anthropic's own and partner-reported accounts; molecular and cell experiments, mouse results, and company-reported efficiency gains cannot be treated as evidence of efficacy in humans. Improved clinical trial success rates remain unverified, and the faster timeline to human trials is a projection conditional on candidates continuing to perform.
+The results come from official reports and partner case studies: laboratory molecular performance, mouse results, and company-reported time savings do not establish efficacy in humans or improved clinical success rates. Analyses of clinical trial success probabilities remain exploratory, and the expectation of entering human trials no earlier than the end of 2028 depends on successful further validation of the drug candidates.
 
 [Source](https://www.anthropic.com/research/early-progress-drug-development)

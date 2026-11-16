@@ -1,29 +1,29 @@
 ---
 article_id: ad55208f067fb11b6a51
-source_content_hash: ccc03c503f5ace6b5c62ba6085d8a9796d509220babd9ecc6ba17cd7435bcdab
-source_summary_hash: 52185e2b3c937b45330260415f5cd7768a861a3f9ff926a3f2434d1ae194ff9f
-generated_at: '2026-11-13T10:55:41+00:00'
+source_content_hash: ff19ae09480e4c1cf838f4a582aca8b1cfda00fcc704b521680a5afdeb33e2ac
+source_summary_hash: 8fb552803e050dcefcc3559ea650d1b7a66256b3a9bbaa2a9e133e089a4013ff
+generated_at: '2026-11-16T06:35:20+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: it has increased this bound from 41.6% to 67.2%.
+source_anchor: has improved on a longstanding lower bound for the fraction of zeros
 alignment_review:
-  model: manual_bilingual_review
+  model: authorized logged-in Codex CLI
   verdict: pass
-  checked_at: '2026-11-13T11:00:10+00:00'
-  input_hash: 71e0d343c09f65349ba2ad51161ea509f22c3e71affff3f1815a97bef7b60353
+  checked_at: '2026-11-16T06:38:35+00:00'
+  input_hash: 4bc9f32ac324bbcea80170df366b4a0b353f01a0d1fa6e54ba1c9078703d45ed
 ---
 
-# Learning More About Claude's Mathematical Capabilities: Research on Zeros of the Riemann Zeta Function
+# Learning more about Claude's mathematical capabilities
 
-Anthropic reports that an unreleased Claude research version, while attempting to prove the Riemann Hypothesis, raised the lower bound on the proportion of zeros satisfying the hypothesis from 41.6% to 67.2%, without solving the conjecture itself. The model combined existing mathematical results across two sessions totaling 31 million output tokens of exploration, and used subagents for numerical checks and proof review. The article says internal mathematicians verified the results, and an associated Lean formalization passed a designated verification tool.
+Anthropic's blog reports that an unreleased research version of Claude worked on the Riemann hypothesis and, without solving it, improved the lower bound on the fraction of zeta function zeros satisfying the hypothesis from 41.6% to 67.2%. The model did this in Claude Code across two sessions, roughly 31 million output tokens, and coordination of about 60 subagents, combining ideas from Aryan, Baluyot, and others and a 2000 Bombieri paper, with self-checks via numerical verification, mutual review, and arXiv novelty checks. Anthropic mathematicians Levent Alpöge and Ralph Furman verified the result, a Lean formalized proof produced with Eric Easley passed standard verification tools, and experts Brian Conrey and Dan Goldston also reviewed the paper.
 
 ## Practical use
 
-Serves as a case study of how AI can combine existing theorems, organize multi-agent exploration, and integrate human review with formal verification.
+Shows a concrete case of how an AI model combines existing analytic number theory results, the verification pipeline (human review plus Lean formalization), and a subagent-based workflow for mathematical exploration.
 
 ## Evidence and limitations
 
-The results and verification claims rest on Anthropic's own account, and the article does not present the full proof. The model was an unreleased research version, and the authors do not expect these techniques to prove the Riemann Hypothesis.
+The result does not prove the Riemann hypothesis, and the blog does not claim the techniques could lead to a proof. Verification relied on Anthropic's internal mathematicians and a few experts, and the performance reflects a research-version model under specific conditions, not models generally or general mathematical ability.
 
 [Source](https://www.anthropic.com/research/riemann-zeta)

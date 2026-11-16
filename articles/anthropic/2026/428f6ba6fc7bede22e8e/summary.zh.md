@@ -1,21 +1,28 @@
 ---
 article_id: 428f6ba6fc7bede22e8e
-source_content_hash: b29a0edb342c3a314880207379235caddd0ec6a992a8ba1e486db6b9874ad8cb
-generated_at: '2026-11-13T06:31:14+00:00'
+source_content_hash: a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e
+generated_at: '2026-11-16T06:32:46+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1a27731b7ab429
-source_anchor: none of the measures should be taken as exact or definitive
+method: api_reading
+generator: authorized logged-in Codex CLI
+batch_id: a4042eda2bdb68f61d23
+source_anchor: We use Claude to estimate the extent to which usage varies along these
+  dimensions
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:32:46+00:00'
+  source_content_hash: a4042eda2bdb68f61d23db1335e814636ce1297e75423ad4797cde15023e2f9e
+  reading_scope: full_text
 ---
 
-# Anthropic 经济指数报告：经济基础指标
+# Anthropic 经济指数：用五类基础指标分析 AI 使用与生产率
 
-报告分析 2025 年 11 月各一百万条 Claude.ai 对话与第一方 API 记录，由 Claude 估计任务复杂度、技能、用途、自主程度和成功情况。官方发现使用仍集中于编程等任务，Claude.ai 协作增强型使用占比回升，复杂任务的估计节时收益更高但成功率更低。纳入成功率后，未来十年美国劳动生产率年增速的模型推算增量，由 1.8 个百分点降至对话样本的 1.2 和 API 样本的 1.0 个百分点。
+官方报告分析2025年11月的100万段 Claude.ai 对话和100万条第一方 API 记录，由 Claude 估计任务复杂度、人机技能、使用目的、自主性与任务成功五类指标。结果显示，使用仍集中于编程等任务，Claude.ai 协作增强型使用占52%，复杂任务的估计节时收益更高，但成功率更低。纳入任务成功率后，未来十年美国劳动生产率年增速增量的模型推算由1.8个百分点降至对话样本的1.2和 API 样本的1.0个百分点。
 
-**阅读价值：**为研究 AI 使用差异和职业影响提供指标框架，强调结合任务耗时、成功率与任务互补性，避免仅凭任务覆盖率判断自动化潜力。
+**阅读价值：**提供按任务、职业和地区比较 AI 使用的指标与公开数据，可供研究者结合任务耗时、频率和成功率评估职业暴露，并分析可靠性及任务互补关系如何影响生产率预测。
 
-**证据与限制：**指标由模型分类和估计，验证以方向准确为主；样本仅代表当时 Claude 使用，API 为单轮记录。地域关系不证明因果，生产率与职业变化属于假设推算，并非实际增长、失业或临床能力验证。
+**证据与限制：**时间、技能和成功率主要由 Claude 判断，验证侧重方向准确性；样本仅反映当时 Claude 用户主动选择的任务，API 记录也不包含完整多轮过程。地区关联不证明因果，生产率与岗位技能变化属于依赖假设的推算，并非已实现的经济增长或就业结果。
 
 [原文](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)

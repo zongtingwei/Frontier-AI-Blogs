@@ -5,4 +5,4 @@
 | 公司 | 中文摘要 |
 |---|---:|
 | [OpenAI](openai/life-sciences.md) | 69 篇 |
-| [Anthropic](anthropic/life-sciences.md) | 60 篇 |
+| [Anthropic](anthropic/life-sciences.md) | 70 篇 |

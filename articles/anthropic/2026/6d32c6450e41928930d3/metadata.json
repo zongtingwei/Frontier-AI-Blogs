@@ -25,9 +25,15 @@
   "language": "en",
   "content_hash": "b368b2ad310fd05c9c0436fa4bd9404d255a93d49953d83987f1a6aceb078046",
   "word_count": 3448,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Higher effort helps when the model needs to think longer, call more tools, or check its own work more.",
+    "productivity": "Keep small models on work where a mistake is cheap to spot, like finding files, running tests and reading logs. Keep code edits and judgment calls on the main model."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.dev/blog/which-claude-model-should-you-build-with",
   "last_checked_at": "2026-11-16T02:54:32+00:00",
   "last_error": null,
@@ -38,5 +44,6 @@
   "path": "articles/anthropic/2026/6d32c6450e41928930d3",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "941be16b36b66bd3771c33bdbeca2bdaa8d638cc055e06ded718b17ccb32190f"
 }

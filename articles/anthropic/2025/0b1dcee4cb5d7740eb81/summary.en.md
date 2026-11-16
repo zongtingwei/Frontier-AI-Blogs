@@ -1,29 +1,29 @@
 ---
 article_id: 0b1dcee4cb5d7740eb81
-source_content_hash: 0a7d0b39f6da41b29108e1979e369ba1fdff7cc845682a0540db17e33c015f0c
-source_summary_hash: 04896c52ae5553da4e92d98df0e5e3c82f258bfc695b7622d056391176187b97
-generated_at: '2026-11-13T10:49:42+00:00'
+source_content_hash: 0a58d83ecb760956f0a642d7a49d4014602c94205710a9f6ca7d1e2fe11e6ec1
+source_summary_hash: 8200fb772c3d8d69a1557ab435a3baa503579bb88c1baa74729e848241cbb2da
+generated_at: '2026-11-16T06:38:42+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
 source_anchor: However, it lagged behind the best human teams at the toughest challenges.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:18+00:00'
-  input_hash: 3080dcf1979e411c1ba789db4469bb6ae92efcd5cf7e56e87f9e79db4aa93293
+  checked_at: '2026-11-16T06:38:45+00:00'
+  input_hash: 0d11882225276cba4a5859973a8db8806b3b61f6a62947b1cc902908479a5b95
 ---
 
 # Claude is competitive with humans in (some) cyber competitions
 
-Anthropic reports on having Claude compete in seven cybersecurity competitions: it placed in the top 25% in several events and top 3% globally in PicoCTF, but solved no challenges in PlaidCTF or DEF CON qualifiers. Parallel running and autonomous tool access let it solve easier tasks quickly, while longer runs exposed failure modes such as context filling with terminal animations and drifting off-task after summarization. The authors conclude that automating simple attacks may pressure defenders, but sustained autonomous defense remains limited by memory and context.
+Anthropic reports results from having Claude compete in seven cybersecurity competitions in 2025: it solved 32 of 41 challenges in PicoCTF, ranking in the global top 3%, but solved no challenges in PlaidCTF or the DEF CON CTF qualifiers. Running in parallel, providing tools to autonomously read files and submit answers, and access to Kali Linux helped complete simpler tasks quickly. Sustained defense exposed context and memory problems, such as terminal animations filling the context window and task drift after recursive summarization.
 
 ## Practical use
 
-Provides a reference for designing security capability evaluations closer to real conditions, highlighting how tool setup, sustained run time, dynamic adversaries, and unusual inputs affect agent performance.
+Offers a reference for designing agentic security evaluations spanning tool configuration, parallel execution, solve speed, and long-term task stability; also helps identify simple tasks suitable for automated penetration testing assistance and where humans should take over.
 
 ## Evidence and limitations
 
-In some defensive events Claude faced fewer attacks and did not need to protect certain physical devices human teams faced; tooling and human intervention were not uniform, and competition rankings do not directly translate to real-world offensive or defensive capability.
+Results come from official competition practice and do not represent full capability in real cyber environments. Some defensive conditions were unequal: Claude faced fewer attacks in preliminary rounds, regional finals excluded physical devices defended by human teams, and tool configuration affected performance; implications for attack-defense balance are author inference, not causal verification of actual attack or defense effectiveness.
 
 [Source](https://www.anthropic.com/research/cyber-competitions)

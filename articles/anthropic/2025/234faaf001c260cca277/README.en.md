@@ -1,17 +1,17 @@
-# Commitments on model deprecation and preservation
+# Anthropic’s commitments on model deprecation and preservation
 
 [Anthropic blogs](../../../../indexes/en/anthropic/README.md) · [Browse by year](../../../../indexes/en/anthropic/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-11-04
 
-The article discusses how model deprecation affects users, research, and safety, and lists model welfare as a highly uncertain consideration. Anthropic commits to preserving the weights of all publicly released models, and important future internally deployed models, for at least as long as the company exists, and to producing post-deployment reports including interviews when models are retired; a Sonnet 3.6 pilot informed standard interview processes and user transition support, while the company explicitly does not commit to acting on preferences models express.
+Anthropic discusses concerns around model deprecation: it could prompt shutdown-avoidance behavior, harm users who prefer particular models, limit research on older models, and raise unresolved questions about model welfare. The company commits to preserving the weights of all publicly released models and models used significantly internally for at least as long as Anthropic exists, and to producing post-deployment reports that include model interviews when models are deprecated. It has completed a pilot interview with Claude Sonnet 3.6 and used it to develop a standardized interview process and a user transition support page.
 
 ## Practical use
 
-Provides a reference framework for model lifecycle governance covering weight retention, retirement documentation, user transition support, and post-deployment review.
+The post details Anthropic’s commitments concerning model retirement, safety risks, and model welfare, along with its pilot deprecation interview process, providing a reference for research on model lifecycle policies.
 
 ## Evidence and limitations
 
-Shutdown-avoidance behavior comes from fictional test scenarios and does not establish subjective experience. Preserving weights does not mean continued open service; post-retirement access and support for model interests remain exploratory.
+These commitments reflect the policy at publication; continued public inference access to older models remains under exploration. Models expressing preferences does not mean Anthropic commits to acting on them, and the discussion of model welfare is preliminary and speculative.
 
 [Source](https://www.anthropic.com/news/deprecation-commitments)

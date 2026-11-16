@@ -4,14 +4,14 @@
 
 Published: Date not specified
 
-The article proposes two frameworks for advanced AI and economic policy, focusing on the former: developers above training-compute and company-size thresholds should disclose risk information, accept independent evaluations, and secure development environments. For biological, cyber, loss-of-control, and automated R&D risks, the framework recommends giving government authority to block or deter dangerous deployments, with safeguards against power abuse. It also proposes societal resilience measures such as bio-monitoring and hardening critical infrastructure, and argues federal legislation should not broadly preempt state-level regulation.
+Anthropic published two policy proposals. The Advanced AI Framework argues that government should have legal authority to block or deter dangerous frontier model deployments, and requires developers to disclose test results, undergo independent evaluations, and maintain safety plans; the rules would apply only to models trained with more than 10^25 FLOPs by companies with annual revenue above $500 million or AI R&D spending above $1 billion. It also proposes four categories of catastrophic risk—biological, cyber, loss of control, and automated R&D—along with societal resilience measures; a second Economic Policy Framework addressing workers and economic preparedness is not detailed in the post.
 
 ## Practical use
 
-Serves as a reference for comparing frontier AI governance proposals, mapping the division of responsibilities and institutional trade-offs among developer obligations, independent evaluation, government enforcement power, and societal protections.
+Helps policy researchers and AI governance practitioners understand a frontier developer's concrete regulatory design, including applicability thresholds, transparency and independent evaluation requirements, the stance on federal-state law relations, and defense recommendations for biological and cyber risks.
 
 ## Evidence and limitations
 
-This is Anthropic's policy proposal, not an enacted unified regulatory regime or a validated policy effect; the framework targets the US federal government primarily, economic policy is only outlined at the start, and resilience measures for loss-of-control and automated R&D remain under-researched.
+This is a policy advocacy and position statement from Anthropic as a company, not law or binding regulation. Capability claims such as Claude Mythos Preview finding vulnerabilities come from the blog itself, and resilience plans for loss-of-control and automated-R&D risks remain early-stage, immature research.
 
 [Source](https://www.anthropic.com/policy-on-the-ai-exponential)

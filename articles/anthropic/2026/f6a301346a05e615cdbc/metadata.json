@@ -35,9 +35,15 @@
   "language": "en",
   "content_hash": "5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5",
   "word_count": 3834,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously",
+    "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/formal-verification",
   "last_checked_at": "2026-11-14T03:27:18+00:00",
   "last_error": null,
@@ -93,5 +99,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "a6d07fffc030bc4e40f8d26550aa39a13604a0b749e11254041917d0b1cca0c0"
 }

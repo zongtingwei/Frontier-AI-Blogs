@@ -29,9 +29,15 @@
   "language": "en",
   "content_hash": "0c06ea32fddebdbfc172b5c3d3d3bd13aef2014668c04e6ec8cc8f2deb0abaab",
   "word_count": 1910,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "external researchers have run public independent studies on an AI company's own usage data",
+    "productivity": "METR is estimating real-world productivity gains from coding agents and how these increases in productivity change across model generations"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/enabling-independent-research",
   "last_checked_at": "2026-11-14T03:27:17+00:00",
   "last_error": null,
@@ -63,5 +69,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "56b1f824de6a7f0cf530ac1c7c8bfb607553c742b7fa85d0ef9630304432fd5f"
 }

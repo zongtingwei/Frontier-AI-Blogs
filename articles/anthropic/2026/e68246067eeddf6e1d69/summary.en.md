@@ -1,30 +1,29 @@
 ---
 article_id: e68246067eeddf6e1d69
-source_content_hash: e296f907c5a2c35a6c77886a89616379233cfc228ef63234a4c7382217b55993
-source_summary_hash: 46b8617848e073110c3c31038259a5a9987abe03f9ff96e90f7ec021b19018b5
-generated_at: '2026-11-13T10:52:27+00:00'
+source_content_hash: b868c175077e927c9baa096a38cd3362855c1ca8df509c84698d1d0356db5447
+source_summary_hash: 860185b2498b75c0f2678fba2d0cda4594d7e69c64163ab863d61e63eb824652
+generated_at: '2026-11-16T06:35:15+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Instead of using an arbitrary random number generator to pick the next
-  word,
+source_anchor: Future Claude models will generate text that contains a watermark.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:12+00:00'
-  input_hash: 61bac9e0a2d5f7e651ae104c6d453c15e4207e755d08bffeeb30c96c7fbb6b9f
+  checked_at: '2026-11-16T06:37:34+00:00'
+  input_hash: e09ddc0d2caf2234fcc7dc11044b4c91865f3e32a5f99baeac9dd084f4cda0be
 ---
 
 # How Claude's text watermark works
 
-The article explains Anthropic's planned text watermark for Claude, implemented with SynthID-Text: a key and prior context alter the source of randomness in word selection so text shows a statistically detectable pattern, without adding hidden characters or extra tokens. Officials say internal testing found no quality impact, the watermark contains no user identity information, and a private preview of a detection API is being offered to eligible organizations. Supporting files also record Claude's involvement via C2PA metadata.
+Future Claude models will embed watermarks in generated text to help judge the likelihood that Claude was involved in writing it, in line with the EU AI Act. The method builds on SynthID-Text, published by Google DeepMind in Nature in 2024, which changes the source of randomness only when multiple candidate tokens are equally plausible, producing a detectable pattern via a secret key. Anthropic states the watermark does not affect output quality or price and contains no user identity information, notes watermarks are sparser in code and factual passages, and is launching a private preview of a detection API for qualified organizations such as regulators, media, and researchers.
 
 ## Practical use
 
-Helps distinguish text watermarking from general AI text detection and file provenance credentials, and explains why a probabilistic provenance judgment is not proof of authorship or ownership.
+Helps readers understand how the watermark is embedded, which text types have sparse watermarks (factual statements, proofreading, code), who can access the detection API, and its limits (a full rewrite can remove it).
 
 ## Evidence and limitations
 
-It can only indicate that Claude may have been involved, not that text was human-written, and it cannot identify other models. Short texts, fact-dense content, and light editing are harder to detect, full rewording removes the watermark; quality conclusions come mainly from the company's tests and statements relayed in the article.
+This is Anthropic's own description, with effectiveness and quality impact based on its internal tests and the Google DeepMind paper. The watermark can only estimate the likelihood of Claude's involvement—it cannot confirm human writing or distinguish other AI, detection is unreliable on small samples, and the API is limited at launch to qualified organizations required by EU rules.
 
 [Source](https://www.anthropic.com/news/claude-text-watermark)

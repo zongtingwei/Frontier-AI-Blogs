@@ -33,9 +33,15 @@
   "language": "en",
   "content_hash": "937806fd8329189dc489359449f8bf6aa38516092366d37ab103d0ace346bb02",
   "word_count": 1196,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "For all 10 alignment failures, Claude found fixes that improved the target benchmarks without degrading capabilities.",
+    "productivity": "Claude tackled one alignment failure at a time through a loop of searching literature, proposing methods and data, training, and then testing."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
   "last_checked_at": "2026-11-14T03:26:41+00:00",
   "last_error": null,
@@ -79,5 +85,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "9e6e5e84f5b844bfe6f0169950ac122e38caac88837fc14b8c2008b6a0ec4c01"
 }

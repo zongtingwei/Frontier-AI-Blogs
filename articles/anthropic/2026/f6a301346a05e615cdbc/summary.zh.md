@@ -1,21 +1,28 @@
 ---
 article_id: f6a301346a05e615cdbc
-source_content_hash: 2ad67c512661e3768869ffc3cdf272cd84ba144ccee6ffbeba125517ca3fc68b
-generated_at: '2026-11-13T06:13:14+00:00'
+source_content_hash: 5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5
+generated_at: '2026-11-16T06:29:32+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: ef8d1a344580e0
-source_anchor: for 239 entry points across 123 different OSS-Fuzz libraries
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 5b8186cfb4c8d933900d
+source_anchor: we proved security properties at the assembly code level (RISC-V) in
+  over 100 real-world
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-16T06:29:32+00:00'
+  source_content_hash: 5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5
+  reading_scope: full_text
 ---
 
-# 大语言模型让更大规模的软件形式化验证成为可能
+# LLM 使形式化软件验证在大规模上可行
 
-文章介绍 Anthropic 与 Theorem 将现有模糊测试转成 RISC-V 二进制规格，由 Claude 编写证明并交给 Rocq 检查。官方报告，团队修复发现的问题后，为123个开源库的239个入口证明了限定条件下、输入小于64 MB时不会崩溃，并生成约1.8亿行证明；共享已有证明还降低了小规模实验中的 token 消耗。
+Anthropic 与 Theorem 合作，用 Claude 将 Google OSS-Fuzz 的模糊测试自动转为形式化规范，在 RISC-V 汇编层面证明其永不崩溃。数周内为 123 个开源库的 239 个入口点完成证明，生成约 1.8 亿行 Rocq 证明；过程中发现并修复了数百个漏洞，包括模糊测试难以触达的大输入越界写、多年潜伏的逻辑漏洞，并重新发现 CVE-2026-56132。博客还介绍了 zlib 规范证明、Rust 版 Python 解释器验证等其他案例。
 
-**阅读价值：**为复用测试入口定义安全性质、在二进制层面验证现有软件，以及通过证明失败定位漏洞提供可借鉴的方法。
+**阅读价值：**了解如何把现有模糊测试转成可证明的规范、LLM 辅助形式化验证的流程与成本（如共享工作区节省 17% token）、以及“已证明不等于无漏洞”的信任边界分析；证明与语义模型已开源，可复用于自有项目验证。
 
-**证据与限制：**证明依赖正确的规格、机器语义和检查器，并限定于固定内存预算下的单线程静态 RISC-V/Linux 程序；未覆盖全部入口或所有内存错误，不能推出整个库无缺陷或实际部署均安全。
+**证据与限制：**证明仅覆盖特定假设：单线程静态 RISC-V 二进制、musl libc、64 MB 以内输入、Linux 固定内存预算；未覆盖全部入口点与死代码，ASan 也无法检测所有内存安全问题；规范或机器语义与现实的偏差处仍可能存在漏洞。模型效率对比（Opus 5.5 比 Opus 5 少约 40% token）基于 36 个小任务的官方自报数据。
 
 [原文](https://www.anthropic.com/research/formal-verification)

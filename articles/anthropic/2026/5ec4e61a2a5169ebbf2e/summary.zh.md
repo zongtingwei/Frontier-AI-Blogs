@@ -1,22 +1,28 @@
 ---
 article_id: 5ec4e61a2a5169ebbf2e
-source_content_hash: 3d66ef5a6e57979f2bad67023095fdb3245939bd8e9b7234ad3b579eb070f231
-generated_at: '2026-11-13T06:29:58+00:00'
+source_content_hash: 80e1402834cee3ff11dc129b015e32293f22e9b1d49a30aa0d280a265c930575
+generated_at: '2026-11-16T06:30:26+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 349bd5989c11a9
-source_anchor: embedded evaluators will work inside AI companies, with access comparable
-  to an employee's.
+method: api_reading
+generator: authorized logged-in Codex CLI
+batch_id: 80e1402834cee3ff11dc
+source_anchor: Anthropic and Accenture each expect to invest at least $1 billion in
+  building capacity
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: authorized logged-in Codex CLI
+  verdict: pass
+  checked_at: '2026-11-16T06:30:26+00:00'
+  source_content_hash: 80e1402834cee3ff11dc129b015e32293f22e9b1d49a30aa0d280a265c930575
+  reading_scope: full_text
 ---
 
-# 与埃森哲合作开展嵌入式评估
+# Anthropic 与埃森哲合作探索嵌入式 AI 评估
 
-Anthropic 宣布与埃森哲合作，由其 AI 专业业务 Faculty 牵头开展模型评估、红队测试、对齐评估和防护检验，双方各预计在未来五年投入至少十亿美元建设相关能力。嵌入式评估者拟获得接近员工的内部访问权限，以观察训练、部署决策并核查安全承诺。初期工作由 Anthropic 直接资助，合作不具排他性，具体访问、报告和长期筹资机制仍在探索。
+博客宣布 Anthropic 与埃森哲合作，由后者旗下 AI 业务 Faculty 牵头开展模型评估、红队测试、对齐评估及安全防护测试。拟议的嵌入式评估让评估人员以接近员工的权限观察训练、了解开发部署决策并与员工交流，以核查安全承诺、识别盲点和报告事件。双方预计未来五年各投入至少10亿美元建设相关能力；Anthropic 将直接资助埃森哲的评估工作，合作不具排他性，模型安全责任仍由 Anthropic 承担。
 
-**阅读价值：**为理解外部测试向持续内部观察扩展提供参考，便于讨论评估者访问权限、事件报告、资助机制与企业责任之间的关系。
+**阅读价值：**为设计 AI 外部监督机制提供参考，具体展示内部访问权限如何支持训练过程观察、决策审查及安全承诺核验，并提出多家评估机构参与的安排。
 
-**证据与限制：**这是合作及投入预期，尚无完成的评估结果；访问和披露标准未定，直接由被评估方资助的安排也不能仅凭公告证明其独立性已经得到保障。
+**证据与限制：**这是合作与投入计划，未提供已完成的评估结果或安全改善证据。具体运作方式仍在制定，信息访问、结果报告及独立评估融资尚无统一标准；当前直接资助安排也不同于文中设想的长期联合或政府资金机制。
 
 [原文](https://www.anthropic.com/news/accenture-embedded-evaluation)

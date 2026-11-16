@@ -29,9 +29,13 @@
   "language": "en",
   "content_hash": "9c91a53b0b86c35a972ddce83d51a895ee04ebd0f33e33c39cee6e2f1b98decb",
   "word_count": 3310,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We then applied dimensionality reduction, a technique that compresses the labeled values into axes based on which ones Claude tends to express together."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/claude-values-models-languages",
   "last_checked_at": "2026-11-14T03:27:03+00:00",
   "last_error": null,
@@ -67,5 +71,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "d12f54b221d37adac8a8cf46bde51cfd6493652c6d69be2fd7e89139964cfc35"
 }

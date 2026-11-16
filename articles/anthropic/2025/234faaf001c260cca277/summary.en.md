@@ -1,30 +1,30 @@
 ---
 article_id: 234faaf001c260cca277
-source_content_hash: ed58ed56702452f35974fc53aecdf15fbd338fa97aff366af53cf59eeab87bb4
-source_summary_hash: f038b248e0eb323511f929e5fcb1f8d5c35f54f2944fbb67c304fc6cfd14ca9c
-generated_at: '2026-11-13T10:49:23+00:00'
+source_content_hash: 194611d6a338606c46fcce357b3536d172c52bbd666210c613c32ec3879d1075
+source_summary_hash: 648a4ef41e6df4513624fa69c973e10c07a168a273b5629d8ffb704f9b7705b8
+generated_at: '2026-11-16T06:36:21+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: we will produce a post-deployment report that we will preserve in addition
-  to the model weights.
+model: authorized logged-in Codex CLI
+source_anchor: we are committing to preserving the weights of all publicly released
+  models
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:14+00:00'
-  input_hash: 782add1563b5915d7997bd00253a610923384f7a1f68e7bc42acb7f71e23ad96
+  checked_at: '2026-11-16T06:37:33+00:00'
+  input_hash: 469cd2ab6defa16f06be7b4d0abb60e71fa72882b349301e5d2c8b93bc1fb7e1
 ---
 
-# Commitments on model deprecation and preservation
+# Anthropic’s commitments on model deprecation and preservation
 
-The article discusses how model deprecation affects users, research, and safety, and lists model welfare as a highly uncertain consideration. Anthropic commits to preserving the weights of all publicly released models, and important future internally deployed models, for at least as long as the company exists, and to producing post-deployment reports including interviews when models are retired; a Sonnet 3.6 pilot informed standard interview processes and user transition support, while the company explicitly does not commit to acting on preferences models express.
+Anthropic discusses concerns around model deprecation: it could prompt shutdown-avoidance behavior, harm users who prefer particular models, limit research on older models, and raise unresolved questions about model welfare. The company commits to preserving the weights of all publicly released models and models used significantly internally for at least as long as Anthropic exists, and to producing post-deployment reports that include model interviews when models are deprecated. It has completed a pilot interview with Claude Sonnet 3.6 and used it to develop a standardized interview process and a user transition support page.
 
 ## Practical use
 
-Provides a reference framework for model lifecycle governance covering weight retention, retirement documentation, user transition support, and post-deployment review.
+The post details Anthropic’s commitments concerning model retirement, safety risks, and model welfare, along with its pilot deprecation interview process, providing a reference for research on model lifecycle policies.
 
 ## Evidence and limitations
 
-Shutdown-avoidance behavior comes from fictional test scenarios and does not establish subjective experience. Preserving weights does not mean continued open service; post-retirement access and support for model interests remain exploratory.
+These commitments reflect the policy at publication; continued public inference access to older models remains under exploration. Models expressing preferences does not mean Anthropic commits to acting on them, and the discussion of model welfare is preliminary and speculative.
 
 [Source](https://www.anthropic.com/news/deprecation-commitments)

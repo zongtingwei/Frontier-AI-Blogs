@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "0c1a27dd5edca86e3cc128d12663154d09a9ba81de19297ab7fc01fc8b3eb9e3",
   "word_count": 789,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We regularly conduct targeted red-teaming to examine how our systems respond to prompts related to election issues."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/us-elections-readiness",
   "last_checked_at": "2026-11-14T03:26:47+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f34874ca14eab30820694aa1261e59cea54b05efab7ab9ef816486d2e488d94a"
 }

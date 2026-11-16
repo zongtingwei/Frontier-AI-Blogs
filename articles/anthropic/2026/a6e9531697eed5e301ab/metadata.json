@@ -27,9 +27,15 @@
   "language": "en",
   "content_hash": "236020140ec341106c42cbac2dc4db80fbfc1b894e52efb7e3fe039734b7fa1e",
   "word_count": 2060,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "we tested how Claude fared against the dedicated NMR software chemists rely on today",
+    "life-sciences": "NMR spectroscopy—one of the canonical techniques chemists rely on for this—is one of the most time-consuming steps in synthetic chemistry"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/making-claude-a-chemist",
   "last_checked_at": "2026-11-14T03:26:39+00:00",
   "last_error": null,
@@ -45,5 +51,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2e6a64db9375014904468e7de08f1db39c06f419c8196dc0532b790a7b413e0b"
 }

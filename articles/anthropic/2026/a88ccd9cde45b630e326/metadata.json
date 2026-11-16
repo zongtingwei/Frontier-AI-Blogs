@@ -40,9 +40,15 @@
   "language": "en",
   "content_hash": "296a4a3fb3dc521b44e841abf494a8beaa56c8b3932f5420418a968745b67c00",
   "word_count": 5210,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "is there a set of prompts, like instructions to a talented G2, that can guide an AI to produce a high-quality physics paper",
+    "productivity": "running Claude Code with access to files, terminal commands, agents, skills, memory etc. It makes a big difference"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/vibe-physics",
   "last_checked_at": "2026-11-14T03:26:40+00:00",
   "last_error": null,
@@ -118,5 +124,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "767f57e957aef86b29135bfd1a57591ea7d82ce68cb1b68391d0e246a13b5a6a"
 }

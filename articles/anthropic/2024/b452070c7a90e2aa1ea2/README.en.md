@@ -4,14 +4,14 @@
 
 Published: 2024-07-01
 
-Anthropic announces a program funding third-party development of model evaluations, focused on AI safety level assessments, advanced capability and safety metrics, and evaluation tooling and infrastructure. Solicited areas include cyber and CBRN risks, autonomy, social manipulation, scientific research, multilingual, and societal impacts, supporting both model grading and controlled trials with and without model assistance. The article lays out evaluation principles including difficulty, training data contamination prevention, expert baselines, reproducibility, and connection to real-world threats.
+The blog introduces Anthropic's grant initiative soliciting third-party organizations to develop evaluations that measure advanced model capabilities and risks. Priority areas include ASL-level security assessments (cybersecurity, CBRN, model autonomy, national security, social manipulation, alignment risks), advanced capability and safety metrics, and infrastructure and tooling for evaluation development. It also lists ten principles for good evaluations, such as sufficient difficulty, avoiding training data contamination, scalability, and expert baselines. Proposals are submitted via an application form, with rolling review, funding options, and guidance from domain experts.
 
 ## Practical use
 
-Provides a framework for designing model benchmarks and research proposals, emphasizing linking tested capabilities to real risks and validating evaluations via expert involvement, controlled trials, and small-scale iteration.
+Useful for understanding the types of evaluations sought, proposal directions, and concrete design standards for high-quality evaluations, whether writing an evaluation development proposal or designing safety benchmarks.
 
 ## Evidence and limitations
 
-This is a funding initiative and methodology guidance, not a report of completed evaluations; listed risks do not demonstrate that models possess the corresponding capabilities, and high scores do not automatically imply real-world harm. Application channels and funding arrangements were as of the announcement date.
+This is an official Anthropic program description reflecting solicitation directions and requirements at time of publication; funding details and review outcomes are not given and should be confirmed through official application channels.
 
 [Source](https://www.anthropic.com/news/a-new-initiative-for-developing-third-party-model-evaluations)

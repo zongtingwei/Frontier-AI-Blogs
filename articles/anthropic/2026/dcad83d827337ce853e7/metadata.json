@@ -30,9 +30,17 @@
   "language": "en",
   "content_hash": "04cab0cc129f1245e3774b80273deb556eb8f904efa0d66f4955b9d733d82c12",
   "word_count": 1867,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Claude converted Divergence Labs’ goals into a detailed design plan, and then, largely autonomously, generated roughly 35,000 antibody designs in about a month to be narrowed down and tested.",
+    "productivity": "Enveda built a system that connects all of its manufacturing documents to Claude, then lets Claude flag any possible issues.",
+    "life-sciences": "BigHat’s scientists and an Anthropic researcher worked with Claude to improve these three properties in two leads, both antibody fragments that could become parts of future drugs"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/early-progress-drug-development",
   "last_checked_at": "2026-11-14T03:27:04+00:00",
   "last_error": null,
@@ -52,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "caf55dc97ad647c229708210421ec867fbf31296727a923b42e0a597ec0248ac"
 }

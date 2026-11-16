@@ -4,14 +4,14 @@
 
 Published: 2026-06-30
 
-The article introduces Claude Sonnet 5, reporting improvements over Sonnet 4.6 in reasoning, tool use, coding, and knowledge work, with performance on some high-effort tasks comparable to Opus 4.8. Safety assessments show an overall reduction in undesirable behaviors, though some audited behaviors still lag stronger models, and the model did not produce fully functional exploits in specific browser vulnerability tests. The article also covers default cyber safety protections, with later revisions updating pricing and the BrowseComp evaluation methodology.
+Anthropic announced Claude Sonnet 5, positioned as its most agentic Sonnet model, capable of making plans, using tools such as a browser and terminal, and running autonomously, with performance near Opus 4.8 at a lower price. The company reports notable improvements over the previous Sonnet 4.6 in reasoning, tool use, coding, and knowledge work, better refusal of malicious requests and resistance to prompt-injection hijacking in agentic safety evaluations, and lower hallucination and sycophancy rates; in behavioral audits its misalignment rate was below Sonnet 4.6 but above Opus 4.8 and Claude Mythos Preview. The model was not deliberately trained on cybersecurity tasks, performs notably worse than Opus 4.8 and Mythos 5 on dangerous cyber-skill evaluations such as developing exploits, and ships with real-time cybersecurity protections enabled by default. Pricing at launch is $2 per million input tokens and $10 per million output tokens, confirmed as permanent in an August 10, 2026 update.
 
 ## Practical use
 
-Provides a reference for comparing model capability, effort settings, usage costs, and safety boundaries, and reminds readers to check evaluation methods and announcement revision records.
+Helps developers understand Sonnet 5's capabilities relative to Sonnet 4.6 and Opus 4.8, its safety evaluation results, pricing and availability across plans, and how to use effort levels to trade off cost versus performance.
 
 ## Evidence and limitations
 
-Conclusions come from official evaluations and early user feedback and cannot be generalized as advantages on all tasks or guarantees of no risk; the BrowseComp chart had a corrected methodology, and the provided text omits the chart's full values.
+Performance and safety conclusions come from Anthropic's self-reported evaluations and system card, and benchmark scores can change with evaluation methodology (the blog once corrected a BrowseComp chart over methodology issues); pricing and feature descriptions reflect the situation at publication.
 
 [Source](https://www.anthropic.com/news/claude-sonnet-5)

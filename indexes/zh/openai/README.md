@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/openai/README.md)
 
-共 **1,487 篇中文摘要**。
+共 **1,491 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,22 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 801 |
-| [办公与生产力](productivity.md) | 622 |
+| [大模型技术与能力](llm.md) | 804 |
+| [办公与生产力](productivity.md) | 624 |
 | [生物医药与生命科学](life-sciences.md) | 69 |
 
 ## 按年份浏览
 
-[2026（609）](by-year/2026.md) · [2025（366）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（69）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（44）](by-year/undated.md)
+[2026（613）](by-year/2026.md) · [2025（366）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（69）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（44）](by-year/undated.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;15 | [OpenAI 开设科学博客的介绍](../../../articles/openai/2026/33b95c2112c46efd0955/README.md) | [↗](https://openai.com/index/our-new-blog-for-science) |
+| 2026&#8209;11&#8209;15 | [借助 GPT‑6 Astra 探索标准模型的非微扰格点定义](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) |
+| 2026&#8209;11&#8209;13 | [Shield 用 GPT-6 Astra 让 AI 代理接管老旧门户操作](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) | [↗](https://openai.com/business/customer-stories/shield) |
+| 2026&#8209;11&#8209;13 | [ChatGPT Wallet：通过支付令牌与逐笔授权支持智能体购物](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) |
 | 2026&#8209;11&#8209;12 | [支持人工智能与儿童安全研究](../../../articles/openai/2026/d7c1da8cb7dc41da688b/README.md) | [↗](https://openai.com/index/children-first-declaration) |
 | 2026&#8209;11&#8209;12 | [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) |
 | 2026&#8209;11&#8209;12 | [Gondola 借助 Codex 扩大开发产出，营收同比翻倍](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) | [↗](https://openai.com/business/customer-stories/gondola) |
@@ -32,9 +36,5 @@
 | 2026&#8209;11&#8209;12 | [Holiday Extras 借助 Codex 重新思考软件开发的可能性](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) |
 | 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
-| 2026&#8209;11&#8209;10 | [工作前沿：AI 对自由职业工作的影响](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
-| 2026&#8209;11&#8209;10 | [推出 Businesses in ChatGPT 商家功能](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
-| 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
-| 2026&#8209;11&#8209;10 | [弥合教育中的 AI 使用指导缺口](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) |
 
 [数据下载](../../data.md#openai)

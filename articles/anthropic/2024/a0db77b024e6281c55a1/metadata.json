@@ -45,9 +45,13 @@
   "language": "en",
   "content_hash": "6aff0b43a02ab855fb72bfaebdbfa4fca5f342bd8f76bfab8bc5e47b2c111469",
   "word_count": 3224,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "we ran a series of quantitative experiments, where we modified certain features and tracked how the model responses changed"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/evaluating-feature-steering",
   "last_checked_at": "2026-11-14T03:26:37+00:00",
   "last_error": null,
@@ -139,5 +143,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "aa832c9bf48fa8556ec65c3d483edb13b647528b80352ce78082668ce9a4da89"
 }

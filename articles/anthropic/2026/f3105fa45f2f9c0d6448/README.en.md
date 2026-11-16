@@ -4,14 +4,14 @@
 
 Published: 2026-02-12
 
-Anthropic announced a $20 million donation to the bipartisan organization Public First Action, supporting AI public education, safety safeguards, and US leadership in AI. Its advocacy priorities include frontier model transparency, a federal governance framework, chip export controls, and targeted regulation of biological weapon and cyberattack risks. The company also opposes preempting state-level laws before Congress enacts stronger safeguards, and argues transparency regulation should focus on companies developing the most powerful models.
+Anthropic announced a $20 million donation to Public First Action, a bipartisan 501(c)(4) organization, to fund public AI education, advance safety-focused policies, and support U.S. leadership in AI. The blog cites polling that 69% of Americans believe the government is under-regulating AI, and lists the policy directions the organization supports: transparency safeguards for frontier models, a federal AI governance framework, AI chip export controls, and targeted regulation of AI-enabled bioweapons and cyberattacks.
 
 ## Practical use
 
-Useful for understanding Anthropic's policy priorities, political advocacy funding direction, and its stance on federal versus state AI governance.
+Provides Anthropic's officially stated AI policy positions and priorities, plus a concrete list of policies it supports and how it engages in public governance through a political organization.
 
 ## Evidence and limitations
 
-This is a corporate donation and policy-position statement; claims about public benefit, regulatory necessity, and non-partisanship are company positions, and the article does not demonstrate the actual effects of the donation or policies.
+The content is a one-sided statement from Anthropic; the donation's actual effects, Public First Action's subsequent activities, and the polling conclusions are as described in the blog and do not represent enacted policy outcomes.
 
 [Source](https://www.anthropic.com/news/donate-public-first-action)

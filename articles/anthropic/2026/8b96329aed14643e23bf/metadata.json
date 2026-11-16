@@ -27,9 +27,13 @@
   "language": "en",
   "content_hash": "862ef458110cefcf9c19f288975cc6804fd50b807e2605845f00ce32fc22b44f",
   "word_count": 3144,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "These evaluations are a critical step in developing and releasing models—a nuanced understanding of model capabilities allows us to design appropriate safeguards and ultimately release models safely."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
   "last_checked_at": "2026-11-14T03:26:27+00:00",
   "last_error": null,
@@ -45,5 +49,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "b577a4bcb123387b78c00354feb540107f0a4917751d959916e63193a3d46883"
 }

@@ -30,9 +30,17 @@
   "language": "en",
   "content_hash": "266c4b6fe8a98fc7e653d2c5d079aa767141ffd0791cb3be39ad4baa2985d7c2",
   "word_count": 3226,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We ran Opus 4.8 and Mythos Preview in multi-target mode with 48 hours of wall time and up to 12,500 NVIDIA H100 hours of compute for running specialized protein design and folding models.",
+    "productivity": "Claude Science processed and interpreted both files in parallel within those 25 minutes.",
+    "life-sciences": "Claude designed 15 confirmed binders across six targets that contain at least 20% β-strand, demonstrating its ability to reason about protein structure."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/Claude-accelerates-protein-design",
   "last_checked_at": "2026-11-14T03:26:38+00:00",
   "last_error": null,
@@ -76,5 +84,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2bc9d9dac176d983c1e1923c66d6be633f1efdd844aa166b5da1937e96ef5807"
 }

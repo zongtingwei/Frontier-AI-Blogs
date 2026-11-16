@@ -30,9 +30,13 @@
   "language": "en",
   "content_hash": "5941194f68decfad31a26ad06b58522d9baad44761a7f57f37f7d6a3bc744740",
   "word_count": 3109,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "examples of unintended model actions we’ve observed during evaluations and internal use of Claude"
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
   "last_checked_at": "2026-11-14T03:27:10+00:00",
   "last_error": null,
@@ -56,5 +60,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "2e0ca294cc7eff38dd02edd27cb994a43bdaafb74efaef955663d10209f56624"
 }

@@ -31,9 +31,13 @@
   "language": "en",
   "content_hash": "1e16cf9443d5dfb0aec3c10e7373589d58f0294cc1cb8e2b6bca21a77d818985",
   "word_count": 905,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Enough *access* to meaningfully evaluate risks. Beyond access to the latest models, evaluators also need visibility into how those models were trained, into how our safeguards function, and more."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
   "last_checked_at": "2026-11-14T03:26:54+00:00",
   "last_error": null,
@@ -61,5 +65,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "7d9d26909bdf312adff2bdd8f0b365ba7b834a065e139a94b4b897b308120991"
 }

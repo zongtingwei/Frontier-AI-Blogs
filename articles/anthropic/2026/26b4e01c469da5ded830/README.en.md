@@ -4,14 +4,14 @@
 
 Published: 2026-07-22
 
-The article describes Anthropic's $200 million Economic Futures Research Fund, which will fund external teams studying interventions against AI's economic impacts. Five priorities cover workplace organization, employment transitions, income support, workers sharing in growth gains, and public investment; the fund favors large-scale randomized controlled trials and scalable pilots, plans to primarily fund projects of $5–30 million, does not directly fund projects below $1 million, and accepts only institutional applications.
+Anthropic has committed $200 million to fund external research on interventions addressing AI's economic impacts, using large-scale randomized controlled trials, innovative pilots, and program evaluations. Five priorities are workplace AI integration, skills and employment transitions, income security, worker sharing in AI growth gains, and the effectiveness of public investment. The fund is global, plans mainly to fund projects of $5–30 million, encourages teams to publish findings at key milestones, and will scale promising pilots.
 
 ## Practical use
 
-Gives labor economics, public policy, and social program teams reference points for research topics and project sizing, emphasizing timely public release of interim findings and comparison of interventions across contexts.
+Useful for judging how research proposals match the fund's agenda and for designing trials of enterprise AI deployment, retraining, income support, or public services. The blog lists specific fundable directions and institutional eligibility requirements, noting it does not directly fund projects under $1 million and does not accept applications from individuals.
 
 ## Evidence and limitations
 
-The article is a funding commitment and research agenda, not empirical conclusions about policy effectiveness. AI diffusion speed and economic impacts remain uncertain, and although topics are global in framing, the specific designs lean toward US contexts.
+This is a funding program and research agenda; it does not report trial results or proven effects of these interventions. AI diffusion speed and economic impacts remain uncertain, existing job-training evidence may not apply to AI shocks, and although the fund is global, the listed directions lean toward US contexts.
 
 [Source](https://www.anthropic.com/news/economic-futures-research-fund-agenda)

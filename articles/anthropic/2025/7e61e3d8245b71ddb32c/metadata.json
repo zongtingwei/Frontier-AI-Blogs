@@ -28,9 +28,13 @@
   "language": "en",
   "content_hash": "06c3a571cb62e01e6da1b9e8a70ffa4646f47656a1abfced2db0f6faf6effa05",
   "word_count": 2959,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "One of the evaluations we use to assess the ability of Claude to contribute to AI R&D is a test of its ability to train a machine learning model that could be used to control a quadruped robot."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/project-fetch-robot-dog",
   "last_checked_at": "2026-11-14T03:26:20+00:00",
   "last_error": null,
@@ -50,5 +54,6 @@
     }
   ],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "98d7084b11dd1b09d60cc45f3578afe340d47050884a0ceceaf04d96d90ca655"
 }
