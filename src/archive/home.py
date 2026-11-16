@@ -10,13 +10,15 @@ def company_cards(counts, language):
     """GitHub-safe cards: square logo assets and identical block structure."""
     labels = LABELS if language == 'zh' else EN_LABELS
     read, years, unit = ('开始阅读', '按年份', '篇博客') if language == 'zh' else ('Read blogs', 'By year', 'blogs')
-    lines = ['<!-- company-cards:start -->', '<table>']
+    # GitHub strips custom CSS; a transparent sizing image lets equal columns fill the README.
+    lines = ['<!-- company-cards:start -->', '<table width="100%">']
     for offset in (0, 3):
         lines.append('<tr>')
         for publisher in list(labels)[offset:offset + 3]:
             name = escape(labels[publisher]).replace(' ', '&nbsp;')
             root = f'indexes/{language}/{publisher}'
             lines += ['<td width="33%" align="center" valign="top">',
+                '<img src="assets/card-width.svg" width="1200" height="1" alt="" />',
                 f'<p align="center"><img src="assets/logos/cards/{publisher}.svg" width="56" height="56" alt="{escape(labels[publisher])}" /></p>',
                 f'<h3 align="center">{name}</h3>',
                 f'<p align="center"><strong data-company="{publisher}">{counts[publisher]:,} {unit}</strong></p>',

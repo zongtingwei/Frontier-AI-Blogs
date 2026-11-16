@@ -17,21 +17,24 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 ## Browse by company
 
 <!-- company-cards:start -->
-<table>
+<table width="100%">
 <tr>
 <td width="33%" align="center" valign="top">
+<img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/openai.svg" width="56" height="56" alt="OpenAI" /></p>
 <h3 align="center">OpenAI</h3>
 <p align="center"><strong data-company="openai">1,491 blogs</strong></p>
 <p align="center"><a href="indexes/en/openai/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/openai/by-year/README.md">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
+<img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/anthropic.svg" width="56" height="56" alt="Anthropic" /></p>
 <h3 align="center">Anthropic</h3>
 <p align="center"><strong data-company="anthropic">1,231 blogs</strong></p>
 <p align="center"><a href="indexes/en/anthropic/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/anthropic/by-year/README.md">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
+<img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
 <p align="center"><strong data-company="google">58 blogs</strong></p>
@@ -40,18 +43,21 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 </tr>
 <tr>
 <td width="33%" align="center" valign="top">
+<img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/qwen.svg" width="56" height="56" alt="Alibaba Qwen" /></p>
 <h3 align="center">Alibaba&nbsp;Qwen</h3>
 <p align="center"><strong data-company="qwen">41 blogs</strong></p>
 <p align="center"><a href="indexes/en/qwen/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/qwen/by-year/README.md">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
+<img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/tencent.svg" width="56" height="56" alt="Tencent Hunyuan" /></p>
 <h3 align="center">Tencent&nbsp;Hunyuan</h3>
 <p align="center"><strong data-company="tencent">12 blogs</strong></p>
 <p align="center"><a href="indexes/en/tencent/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/tencent/by-year/README.md">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
+<img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/bytedance.svg" width="56" height="56" alt="ByteDance Seed" /></p>
 <h3 align="center">ByteDance&nbsp;Seed</h3>
 <p align="center"><strong data-company="bytedance">38 blogs</strong></p>
