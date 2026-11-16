@@ -138,7 +138,7 @@ def request_batch(batch, key, provider, root=ROOT, review=False, stop=None, over
                 json=dict(model=MODELS[provider], messages=[dict(role='system', content=prompt + (f'\nPrevious response failed validation: {last_error}. Correct the schema and exact source quotations.' if attempt else '')),
                     dict(role='user', content=json.dumps(inputs, ensure_ascii=False))],
                     response_format={'type':'json_object'}, reasoning_effort='low', max_tokens=12000), timeout=(15,240),
-                    allow_cli=any(r.get('kind') == 'model_report' for r in batch), root=root)
+                    allow_cli=True, root=root)
             if response.status_code in (401,402,403) and stop is not None:
                 stop.set()
             if response.status_code != 200:

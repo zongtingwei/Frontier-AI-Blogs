@@ -71,7 +71,7 @@ def review_batch(batch, key, model, root=ROOT, provider='kimi', stop=None):
                     json=dict(model=model, messages=[dict(role='system', content=PROMPT),
                         dict(role='user', content=json.dumps(inputs, ensure_ascii=False))],
                         response_format={'type':'json_object'}, reasoning_effort='low', max_tokens=12000),
-                    timeout=(15, 240), allow_cli=any(r.get('kind') == 'model_report' for r in batch), root=root)
+                    timeout=(15, 240), allow_cli=True, root=root)
                 if response.status_code != 200:
                     if response.status_code == 429 and stop is not None:
                         message = response.text.lower()
@@ -127,7 +127,7 @@ def repair(rec, issues, key, model, root=ROOT, provider='kimi'):
                 response_format={'type':'json_object'}, reasoning_effort='low', max_tokens=8000)
             response = model_post(summaries.ENDPOINTS[provider] + '/chat/completions',
                 headers={'Authorization':'Bearer '+key}, json=payload, timeout=(15,240),
-                allow_cli=rec.get('kind') == 'model_report', root=root)
+                allow_cli=True, root=root)
             if response.status_code != 200:
                 raise ValueError(f'API HTTP {response.status_code}')
             choice = response.json()['choices'][0]

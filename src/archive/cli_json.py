@@ -35,7 +35,7 @@ def post(url, *, headers, json, timeout, allow_cli=False, root=ROOT):
         raise ContentRestricted('Source input requires a narrower, non-operational overview')
     if not allow_cli or response.status_code == 200:
         return response
-    if response.status_code not in (400, 402, 429):
+    if response.status_code not in (400, 401, 402, 429, 500, 502, 503, 504):
         return response
     try:
         message = json['messages'][-1]['content']

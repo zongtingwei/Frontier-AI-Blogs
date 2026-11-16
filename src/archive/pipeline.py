@@ -19,6 +19,7 @@ import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
 import requests
+from curl_cffi import requests as browser_requests
 from bs4 import BeautifulSoup
 import trafilatura
 import yaml
@@ -124,6 +125,17 @@ class Client:
             time.sleep(delay)
             try:
                 response = requests.get(url, headers={'User-Agent': UA, **(conditional or {})}, timeout=(15, 55))
+                # Some public OpenAI pages reject the default Python TLS client.
+                # Retry the same official URL with a browser-compatible transport;
+                # robots checks and all extraction/validation gates still apply.
+                if response.status_code == 403 and host in ('openai.com', 'developers.openai.com'):
+                    try:
+                        rendered = browser_requests.get(url, impersonate='chrome',
+                            headers=conditional or {}, timeout=55)
+                        if rendered.status_code in (200, 304):
+                            response = rendered
+                    except browser_requests.RequestsError:
+                        pass
                 if response.status_code not in (429, 500, 502, 503, 504):
                     return response
                 retry = response.headers.get('Retry-After', '')

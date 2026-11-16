@@ -42,7 +42,8 @@ def stale_archive(root, at=None):
     at = at or datetime.now(timezone.utc)
     result = read_json(root / 'reports/latest-run.json', {})
     try:
-        return at - datetime.fromisoformat(result['finished_at']) > timedelta(hours=18)
+        return (result.get('status') == 'partial' or
+                at - datetime.fromisoformat(result['finished_at']) > timedelta(hours=18))
     except (KeyError, TypeError, ValueError):
         return True
 
@@ -78,6 +79,17 @@ def restore_completed(previous, work):
         cache = previous / '.cache' / name
         if cache.is_dir():
             shutil.copytree(cache, work / '.cache' / name, dirs_exist_ok=True)
+
+
+def recent_blog_gaps(root, at=None):
+    """Do not report success while newly discovered blogs are absent from reading pages."""
+    at = at or datetime.now(timezone.utc)
+    cutoff = (at - timedelta(days=7)).date().isoformat()
+    records = read_json(root / 'state/catalog.json', {})
+    return [r['id'] for r in records.values()
+            if r.get('kind') != 'model_report' and (r.get('published_at') or '') >= cutoff
+            and (r.get('status') != 'archived' or not en.current(r, root)
+                 or not review.reviewed(r, root))]
 
 
 def record_briefing(root, payload):
@@ -181,6 +193,14 @@ def execute(args):
                     options = ['--workers', str(args.workers)]
                     if args.credentials_docx:
                         options += ['--credentials-docx', str(args.credentials_docx)]
+                    # Keep the latest verified blogs moving even if PDF discovery
+                    # is slow or a report cannot yet be extracted.
+                    run_module(work, 'enrich', *options, '--allow-pending-reports')
+                    if not publish(work, 'archive: refresh bilingual blog reading'):
+                        previous = work
+                        continue
+                    write_json(state_path, dict(status='running', phase='reports', worktree=str(work),
+                        blog_commit=git(work, 'rev-parse', 'HEAD').stdout.strip(), updated_at=now()))
                     run_module(work, 'model_reports', *options)
                     if previous != work:
                         restore_completed(previous, work)
@@ -192,6 +212,11 @@ def execute(args):
                     run_module(work, 'briefing')
                     run_module(work, 'validate')
                 if publish(work, 'archive: synchronize bilingual reading and briefings'):
+                    if args.command == 'sync':
+                        missing = recent_blog_gaps(work)
+                        if missing:
+                            write_json(work / '.cache/recent-blog-gaps.json', missing)
+                            raise RuntimeError(f'{len(missing)} recent blogs still need archival or bilingual review; verified pages published')
                     result.update(status='success', worktree=str(work), commit=git(work, 'rev-parse', 'HEAD').stdout.strip())
                     write_json(state_path, result)
                     print(json.dumps(result, ensure_ascii=False), flush=True)

@@ -178,7 +178,7 @@ def generate(batch, key, model, stop, root=ROOT, provider='glm'):
                     payload.update(reasoning_effort='low')
                 response = model_post(ENDPOINTS[provider] + '/chat/completions',
                     headers={'Authorization': 'Bearer ' + key}, json=payload, timeout=(15, 240),
-                    allow_cli=any(r.get('kind') == 'model_report' for r in batch), root=root)
+                    allow_cli=True, root=root)
                 if response.status_code != 200:
                     # Never log response bodies: providers may echo request information.
                     if response.status_code == 400:

@@ -69,6 +69,33 @@ def fake_api(calls):
     return post
 
 
+def test_pending_pdf_does_not_block_verified_latest_blogs(tmp_path, monkeypatch):
+    records = fixture_archive(tmp_path, monkeypatch)
+    calls = []
+    monkeypatch.setenv('GLM_API_KEY', 'test-key')
+    monkeypatch.setattr(enrich.requests, 'post', fake_api(calls))
+    write_json(tmp_path / 'reports/model-report-sync.json', {'pending': 1, 'source_errors': 0})
+    result = enrich.complete(workers=2, allow_pending_reports=True)
+    assert result['report_pending'] == 1
+    assert result['chinese_pending'] == result['english_pending'] == 0
+    for rec in records.values():
+        assert review.reviewed(rec, tmp_path)
+        for lang in ('zh', 'en'):
+            page = tmp_path / f'indexes/{lang}/{rec["publisher"]}/README.md'
+            assert rec['id'] in page.read_text()
+    with pytest.raises(RuntimeError, match='Report discovery/archive incomplete'):
+        enrich.complete(workers=2)
+
+
+def test_recent_missing_blog_cannot_be_reported_as_success(tmp_path):
+    write_json(tmp_path / 'state/catalog.json', {
+        'recent': {'id': 'recent', 'status': 'pending', 'published_at': '2026-11-15'},
+        'old': {'id': 'old', 'status': 'pending', 'published_at': '2020-01-01'},
+        'report': {'id': 'report', 'kind': 'model_report', 'status': 'pending', 'published_at': '2026-11-15'},
+    })
+    assert daily.recent_blog_gaps(tmp_path, datetime(2026, 11, 16, tzinfo=timezone.utc)) == ['recent']
+
+
 def test_entire_backlog_new_year_both_languages_and_resume(tmp_path, monkeypatch):
     records = fixture_archive(tmp_path, monkeypatch)
     calls = []
@@ -245,6 +272,10 @@ def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tm
     runs = []
     def run_module(work, module, *args):
         if module == 'model_reports':
+            # The public reading update must already be on the remote before
+            # report extraction starts (which can be slow or fail).
+            daily.git(work, 'fetch', '--quiet', 'origin', 'main')
+            assert daily.git(work, 'show', 'origin/main:reports/bilingual-sync.json').returncode == 0
             return
         assert module == 'enrich'
         runs.append(work)
@@ -260,7 +291,8 @@ def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tm
         return real_publish(work, message)
     monkeypatch.setattr(daily, 'publish', race)
     result = daily.execute(SimpleNamespace(command='sync', credentials_docx=None, workers=1, remote=str(remote)))
-    assert result['status'] == 'success' and len(runs) == 2
+    # One rejected blog publication, then blog and report passes on the new head.
+    assert result['status'] == 'success' and len(runs) == 3
     assert (repo / 'README.md').read_text() == 'Unrelated user edit\n'
     assert (Path(result['worktree']) / 'state/concurrent.json').exists()
     assert daily.git(Path(result['worktree']), 'show', 'HEAD:README.md').stdout == 'Committed\n'

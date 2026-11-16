@@ -91,10 +91,11 @@ def test_reports_have_separate_bilingual_entries_and_file_links(tmp_path):
         assert '../' in text
 
 
-def test_cli_fallback_receives_public_payload_not_api_credentials(monkeypatch,tmp_path):
+@pytest.mark.parametrize('status', [400, 401, 429])
+def test_cli_fallback_receives_public_payload_not_api_credentials(monkeypatch,tmp_path,status):
     from archive import cli_json
     class Restricted:
-        status_code=400
+        status_code=status
     monkeypatch.setattr(cli_json.requests,'post',lambda *a,**k:Restricted())
     received=[]
     def complete(prompt,payload,root):

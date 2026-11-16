@@ -8,6 +8,32 @@ import yaml
 from archive.pipeline import canonical, article_id, accepted, extract, classify, fetch_article, date_value, summary_current, discovery_health
 
 
+def test_openai_public_page_retries_with_browser_transport(monkeypatch):
+    from archive import pipeline as p
+    denied = Mock(status_code=403)
+    success = Mock(status_code=200)
+    monkeypatch.setattr(p.requests, 'get', Mock(return_value=denied))
+    browser = Mock(return_value=success)
+    monkeypatch.setattr(p.browser_requests, 'get', browser)
+    client = p.Client()
+    assert client.get('https://openai.com/index/new-blog', check_robots=False) is success
+    assert browser.call_args.args == ('https://openai.com/index/new-blog',)
+    assert client.get('https://example.com/private', check_robots=False) is denied
+    assert browser.call_count == 1
+
+
+def test_browser_transport_cannot_bypass_robots(monkeypatch):
+    from archive import pipeline as p
+    import pytest
+    client = p.Client()
+    client.robots['openai.com'] = Mock(can_fetch=Mock(return_value=False))
+    browser = Mock()
+    monkeypatch.setattr(p.browser_requests, 'get', browser)
+    with pytest.raises(RuntimeError, match='robots.txt'):
+        client.get('https://openai.com/index/new-blog')
+    browser.assert_not_called()
+
+
 def test_tracking_and_redirect_host_normalization():
     assert canonical('http://anthropic.com/news/test/?utm_source=x#part') == 'https://www.anthropic.com/news/test'
     assert article_id('https://openai.com/index/test/?utm=x') == article_id('https://openai.com/index/test')

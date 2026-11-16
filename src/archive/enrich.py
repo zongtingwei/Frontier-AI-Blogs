@@ -34,7 +34,7 @@ def chinese(rec, key, provider, stop):
                 json=dict(model=MODELS[provider], messages=[dict(role='system', content=prompt),
                     dict(role='user', content=json.dumps(dict(article_id=rec['id'], original=text, corrections_required=issues), ensure_ascii=False))],
                     response_format={'type': 'json_object'}, reasoning_effort='low', max_tokens=6000),
-                timeout=(15, 240), allow_cli=rec.get('kind') == 'model_report', root=ROOT)
+                timeout=(15, 240), allow_cli=True, root=ROOT)
             if response.status_code in (401, 402, 403):
                 stop.set()
             if response.status_code != 200:
@@ -59,7 +59,7 @@ def chinese(rec, key, provider, stop):
                 json=dict(model=MODELS[provider], messages=[dict(role='system', content=GROUNDING),
                     dict(role='user', content=json.dumps(dict(original=text, summary=items[0]), ensure_ascii=False))],
                     response_format={'type': 'json_object'}, reasoning_effort='low', max_tokens=3000),
-                timeout=(15, 240), allow_cli=rec.get('kind') == 'model_report', root=ROOT)
+                timeout=(15, 240), allow_cli=True, root=ROOT)
             if audit.status_code in (401, 402, 403):
                 stop.set()
             if audit.status_code != 200:
@@ -108,7 +108,7 @@ def parallel(rows, function, workers):
             yield future.result()
 
 
-def complete(docx=None, workers=6):
+def complete(docx=None, workers=6, allow_pending_reports=False):
     records = read_json(ROOT / 'state/catalog.json', {})
     queue_path = ROOT / '.cache/english-review/flagged.json'
     queue = read_json(queue_path, {})
@@ -167,7 +167,7 @@ def complete(docx=None, workers=6):
     report_sync = read_json(ROOT / 'reports/model-report-sync.json', {})
     result.update(report_pending=report_sync.get('pending', 0), report_source_errors=report_sync.get('source_errors', 0))
     write_json(ROOT / 'reports/bilingual-sync.json', result)
-    if result['report_pending'] or result['report_source_errors']:
+    if not allow_pending_reports and (result['report_pending'] or result['report_source_errors']):
         raise RuntimeError('Report discovery/archive incomplete; saved work will resume next run')
     return result
 
@@ -176,10 +176,12 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--credentials-docx', type=Path)
     parser.add_argument('--workers', type=int, default=6)
+    parser.add_argument('--allow-pending-reports', action='store_true',
+                        help='Publish verified reading pages while PDF discovery remains pending')
     args = parser.parse_args()
     if args.workers < 1:
         parser.error('workers must be positive')
-    print(json.dumps(complete(args.credentials_docx, args.workers)), flush=True)
+    print(json.dumps(complete(args.credentials_docx, args.workers, args.allow_pending_reports)), flush=True)
 
 
 if __name__ == '__main__':
