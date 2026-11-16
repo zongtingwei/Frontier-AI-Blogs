@@ -50,16 +50,14 @@
   "content_updated_at": "2026-11-13T14:58:23+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:23+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "In this section we assess the risk that catastrophic harm might be caused by misalignment\nin current Anthropic models.",
-    "productivity": "Several interviewees also reported significant time savings in research and\nresearch-adjacent tasks such as figure-making, data analysis, and in non-R&D support\ntasks such as planning and decision-making.",
-    "life-sciences": "This section covers risks related to two of our RSP threat models: one centered around\nnon-novel chemical/biological weapons production, and one on novel chemical/biological\nweapons production."
+    "productivity": "Several interviewees also reported significant time savings in research and\nresearch-adjacent tasks such as figure-making, data analysis, and in non-R&D support\ntasks such as planning and decision-making."
   },
-  "classification_input_hash": "bffbe4bd0ca1238d6f2a5c513b9f584134838265ecfbd7e1365071e2d14b91bc"
+  "classification_input_hash": "d7b216af8aa4bdbae2e1f8a21f266c9881f1c692aede99ef1d110f9c48d38324"
 }

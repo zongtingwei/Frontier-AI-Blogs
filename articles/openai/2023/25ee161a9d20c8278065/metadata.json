@@ -55,5 +55,5 @@
     "llm": "We evaluated vote prediction by prompting an LLM with a participant’s previous voting\nhistory and asking if the participant would agree or disagree with a given comment",
     "productivity": "Both of these summaries concur with manual analysis of the data, and demonstrate\nthat LLMs are capable of summarizing data from Polis conversations."
   },
-  "classification_input_hash": "28f97f3a8ab53ac8f50c435f240615517a3d2eec6cbe8953734bb3029cf14ab6"
+  "classification_input_hash": "81aa0f18b628a5d9229de26e1f1240841d00d4b18a2976c4431c369a77ecfa9e"
 }

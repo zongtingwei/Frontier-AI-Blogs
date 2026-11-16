@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Our findings demonstrate that chain-of-thought monitoring can be very effective in detecting certain\nclasses of misaligned behaviors in reasoning models."
   },
-  "classification_input_hash": "2368aab3fc654f75831a1fbb18cbfc3639bda0914dbd41b99772daa7443ec894"
+  "classification_input_hash": "73f909c7c0086905eb72fef7c993ebc73ecb7148ae372e796633a931c47a6821"
 }

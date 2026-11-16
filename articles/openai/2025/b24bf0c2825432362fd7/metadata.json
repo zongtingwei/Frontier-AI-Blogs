@@ -48,15 +48,13 @@
   ],
   "content_updated_at": "2026-11-13T14:58:47+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:01+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "It is our first model natively trained to operate across multiple\ncontext windows through a process called compaction, coherently working over millions of tokens\nin a single task.",
-    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 fully held-out virology troubleshooting questions from SecureBio."
+    "llm": "It is our first model natively trained to operate across multiple\ncontext windows through a process called compaction, coherently working over millions of tokens\nin a single task."
   },
-  "classification_input_hash": "abd99b83ef01aed9a805f63ac851740edc4dbe051c7559d9f1308914edb60787"
+  "classification_input_hash": "18cc82989c365e2b56ed6358b6fc046899e50f5601494a661511148c9de2fef9"
 }

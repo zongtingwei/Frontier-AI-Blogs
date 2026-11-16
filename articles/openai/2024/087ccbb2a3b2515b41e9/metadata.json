@@ -55,5 +55,5 @@
     "llm": "Our LLM critics are auto-regressive Transformer policies similar to InstructGPT and ChatGPT [19].",
     "productivity": "Humans write substantially more comprehensive critiques with help from LLM critics.."
   },
-  "classification_input_hash": "408e2c8da6eeee1a1fd588a4699b7cc511a1247da65ae6eacc48421a620cc857"
+  "classification_input_hash": "f74ac99c725d73f539049f50a8808137c035d512515be81229a20dfaf2ede83c"
 }

@@ -51,7 +51,7 @@
   "file_updated_at": "2026-11-13T15:01:50+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "life-sciences": "This case study asks whether an analyst can recover direct disease log-odds effects for two nearby\nproteins from protein and disease association summaries"
+    "life-sciences": "This case study asks whether an analyst can recover direct disease log-odds effects for two nearby\nproteins from protein and disease association summaries, a locus correlation reference, and pro-\ntein measurement records."
   },
-  "classification_input_hash": "4e75ec9ac0a62d98111ac96c2262d9aaaa2620cc3576162d35f088e72dab9ffc"
+  "classification_input_hash": "a96504fcfc32d2b3fa200a61e4ca0f2c6398dcb4a4bf3f3331f1c5b90756d537"
 }

@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "CLIP jointly trains an image encoder and a text encoder to predict the correct pairings"
   },
-  "classification_input_hash": "5865283b07c86f06118178c51024757739f18a203c0238a490ce362ba5d02936"
+  "classification_input_hash": "11d480766a5b210946a6f3770b83d42f1e5d4662ac184953b274469a797f5bba"
 }

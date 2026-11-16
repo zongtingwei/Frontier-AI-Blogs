@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:00+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:00+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "OpenAI reasoning models are trained to reason through reinforcement learning.",
-    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+    "llm": "OpenAI reasoning models are trained to reason through reinforcement learning."
   },
-  "classification_input_hash": "d4866839b1b98caa40bd28800241f4c14287d782444e4fcaf204f46d6aa08819"
+  "classification_input_hash": "6f452b0ed524a74410b8172952dfe8bedd8983628697d46735c7119be7ba6621"
 }

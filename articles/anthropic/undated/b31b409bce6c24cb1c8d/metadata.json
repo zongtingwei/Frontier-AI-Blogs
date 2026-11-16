@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "We show that when large language models learn to reward hack on production RL\n          environments, this can result in egregious emergent misalignment."
   },
-  "classification_input_hash": "f9b072c16a97d539262178353939a576dc61ea14bbffecb26b2c87d0b1c0b26f"
+  "classification_input_hash": "f97f8ed98269d265ccdbabe2ae3beec7f7e6198c7c1612a1cd51a7a23f9d7eba"
 }

@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:00+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:00+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "Codex agents are intended to operate within isolated, secure environments to minimize potential\nrisks during task execution.",
-    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+    "llm": "Codex agents are intended to operate within isolated, secure environments to minimize potential\nrisks during task execution."
   },
-  "classification_input_hash": "e7fd7470e5e4aafc9a661c35638635fec23fcb76da1801f5a4c877cfa57baa41"
+  "classification_input_hash": "e4cb54b0251e992fd46f681805dba820bae92fe09e4f271334a96d69dc0a81ca"
 }

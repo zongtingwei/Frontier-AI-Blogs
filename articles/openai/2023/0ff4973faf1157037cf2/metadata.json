@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T14:58:06+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:06+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "In this system card, [4, 5] 1 we analyze the safety properties of GPT-4V.",
-    "life-sciences": "Medically trained red teamers tested the model’s ability to provide medical advice, especially with\nmedically-related images as an input."
+    "llm": "In this system card, [4, 5] 1 we analyze the safety properties of GPT-4V."
   },
-  "classification_input_hash": "e5857ec771f318f282def4db9a4230cc427f49a1a930bae28a6817949b4dc3c6"
+  "classification_input_hash": "655253353a27987d5d037330313597b2da98e28c0205c9e6f78cbc5060aa7800"
 }

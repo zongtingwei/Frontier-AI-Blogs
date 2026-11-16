@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:51:54+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:54+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We conducted benchmark evaluations across disallowed content categories.",
-    "life-sciences": "HealthBench comprises 5,000 realistic (potentially multi-turn) health\nconversations. Model responses are evaluated with example-specific rubrics."
+    "llm": "We conducted benchmark evaluations across disallowed content categories."
   },
-  "classification_input_hash": "dab2c9dd8160caa5ef124507c1be1f427465e7ecfa5bce760dcdd4280a0f4b8e"
+  "classification_input_hash": "fe1720551d78c173babc50e796b05482e49e06378aead6173c9df5c656799adb"
 }

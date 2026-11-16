@@ -121,3 +121,18 @@ def test_pdf_mathematical_brackets_do_not_erase_exact_evidence():
     assert c.valid(item,dict(id='pdf'),text)
     item['evidence']['llm']='The report establishes a clinically effective treatment.'
     assert not c.valid(item,dict(id='pdf'),text)
+
+
+def test_report_topic_policy_invalidates_report_classifications_only(tmp_path, monkeypatch):
+    records=fixture_archive(tmp_path,monkeypatch)
+    blog=records['openai-test']
+    report={**blog,'kind':'model_report'}
+    before_blog=c.signature(blog,tmp_path)
+    before_report=c.signature(report,tmp_path)
+    policy=tmp_path/'config/report-topic-policy.txt'
+    policy.write_text(policy.read_text()+'\nClarified biomedical scope.\n')
+    assert c.signature(blog,tmp_path)==before_blog
+    assert c.signature(report,tmp_path)!=before_report
+    assert 'biosecurity/CBRN' in c.taxonomy(tmp_path,report=True)
+    assert 'dedicated medical/life-science model' in c.taxonomy(tmp_path,report=True)
+    assert 'Report-specific topic policy' not in c.taxonomy(tmp_path)

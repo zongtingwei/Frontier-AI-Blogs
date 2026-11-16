@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Our largest model, iGPT-L, is essentially identical to GPT-2."
   },
-  "classification_input_hash": "784a1de9d36c3fd44452726e3617511629dcfdfd3ebbeb12d49da04e9139ae40"
+  "classification_input_hash": "dcc55bf564f2d4a107132c78cfa7021fbf234f56c2e39b31ce307fe5ae130d0b"
 }

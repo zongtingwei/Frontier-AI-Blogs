@@ -48,15 +48,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:53+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:53+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We evaluate chain-of-thought (CoT) monitorability: whether a monitor can infer safety-relevant\nproperties of a model’s behavior from its reasoning trace.",
-    "life-sciences": "We conducted three distinct red team campaigns to assess gpt-5-thinking’s safety against\nbioweaponization applications."
+    "llm": "We evaluate chain-of-thought (CoT) monitorability: whether a monitor can infer safety-relevant\nproperties of a model’s behavior from its reasoning trace."
   },
-  "classification_input_hash": "1f94d5e3403159ce7589c4c986d5c2874fcf42ade3cf8d873a22787e956cbddb"
+  "classification_input_hash": "f981397e443f3ea579e02b5ab392939c624902b5e2d0e276e2a042bc5e74a3d3"
 }

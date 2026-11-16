@@ -55,16 +55,14 @@
   "content_updated_at": "2026-11-13T14:54:58+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:54:58+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "We evaluated Claude Mythos 5 in a variety of multi-agent configurations. In these setups,\nseveral instances of the model collaborate on a single task.",
-    "productivity": "Claude managed to launch all four arms successfully, added API error handling\nafter a crash, addressed a background security finding, and generated a proposal for\nautomating the extension of this evaluation.",
-    "life-sciences": "This benchmark assesses a model’s ability to predict how mutations affect a protein’s\nfunction by ranking a subset of mutant protein sequences against the wild type sequence."
+    "productivity": "Claude managed to launch all four arms successfully, added API error handling\nafter a crash, addressed a background security finding, and generated a proposal for\nautomating the extension of this evaluation."
   },
-  "classification_input_hash": "911326ce2e92a73f1814ed1405b72ec848b9995cf502749fcf4da51c7fe70f61"
+  "classification_input_hash": "97dbfd78fe48771fb01ef2df4a04f4443a3167c978da9f77df988df0d746c2a8"
 }

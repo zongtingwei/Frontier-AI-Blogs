@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We created a set of 169 tasks and evaluate GPT-5.2, 5.4, 5.5, 5.6, and GPT-6 Astra."
   },
-  "classification_input_hash": "6bbc7534b963b216e4f2b2476d0a9c6a62d6e3193dc0a697e6a79fea78e035ef"
+  "classification_input_hash": "a3a80b3311529fa2641d7c2eeb4257d813b60f382609918cab4be97b3777cc98"
 }

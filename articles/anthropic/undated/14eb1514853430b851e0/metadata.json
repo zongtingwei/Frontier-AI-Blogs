@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Our alignment assessment, drawing on simulated scenarios, interpretability investigations,\nmonitoring of internal and external pilot usage, and external testing, found no evidence of\ndangerous coherent misaligned goals in Claude Opus 4.6."
   },
-  "classification_input_hash": "2d729630dcaa60a4f54d47064743f86c8a9791b7c6bc732cc0ff3a5316ea8717"
+  "classification_input_hash": "67aa56ffa71611ac81cb4ecddf48c6c1b5d36d58f340ce3ea2b4f1a1d28c47e3"
 }

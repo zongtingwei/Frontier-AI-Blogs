@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "We ran supervised fine-tuning (SL) and reinforcement learning (RL) on a dataset that includes harmless responses to MSJ prompts."
   },
-  "classification_input_hash": "510a2b5cd5fb2676ecb37b11a8d92a9cb1691aeb79d6e3a8a012d9efcc54ed07"
+  "classification_input_hash": "5340c58d3296d8d0ad240350568573fe4cb3abe996cc2310f22a11d1babc0104"
 }

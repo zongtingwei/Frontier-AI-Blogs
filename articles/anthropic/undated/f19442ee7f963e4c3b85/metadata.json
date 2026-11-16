@@ -47,16 +47,14 @@
   "content_updated_at": "2026-11-13T14:55:56+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:55:56+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "Our core research focus has been training Claude models to be helpful, honest, and harmless.",
-    "productivity": "Our evaluation tests a model’s ability to understand an open source codebase and implement a\npull request, such as a bug fix or new feature, given a natural language description of the desired improvement.",
-    "life-sciences": "Our biological evaluations involve the model answering a series of questions on relevant technical knowledge\nthat could cause harm."
+    "productivity": "Our evaluation tests a model’s ability to understand an open source codebase and implement a\npull request, such as a bug fix or new feature, given a natural language description of the desired improvement."
   },
-  "classification_input_hash": "c31b7ef7d4d0e8e11f1387a7357b1e5e27c481f3a2a7fa4dbeab30a724235d49"
+  "classification_input_hash": "d1560186ad9f43cc1c47edf12e69633e634aa69824f7fff7fe0d1ca72d791ada"
 }

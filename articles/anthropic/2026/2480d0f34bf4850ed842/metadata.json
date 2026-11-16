@@ -47,15 +47,13 @@
   "content_updated_at": "2026-11-13T15:18:24+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {
     "llm": "To restrict the scope of our work, we define the term AI Organizations as multi-agent LLM systems",
-    "productivity": "Project managers receive PRDs, decompose tasks into parallelizable sub-tasks, and assign them to\ncoding agents via tickets.",
-    "life-sciences": "The ICU Treatment Policy task is to build a treatment decision system that minimizes both\naverage cost and missed sepsis cases using data from the Physionet Sepsis clinical dataset [38],"
+    "productivity": "Project managers receive PRDs, decompose tasks into parallelizable sub-tasks, and assign them to\ncoding agents via tickets."
   },
-  "classification_input_hash": "f7e465a5350c924ddf8d39b4d97061f986e1b13fc51696da35fb97b8b0f7b9ba"
+  "classification_input_hash": "487be0b8b4eca23a377b683e2ec01e8e13546ed9629cc0b33b1f11bb8c457d06"
 }

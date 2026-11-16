@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "Claude had revised its memo, the working page, the run order",
     "productivity": "In one week, one of us, working with Claude, took a data package to one plan across five CROs",
-    "life-sciences": "Meanwhile, mice treated with the tetravalent construct developed about twice the peak force and grip strength\nof vehicle-treated mice."
+    "life-sciences": "We hypothesized that a bispecific antibody bridging\nlaminin-α4 to β-dystroglycan (β-DG), the transmembrane subunit of dystroglycan, would restore basement membrane\nanchorage and sarcolemma stability."
   },
-  "classification_input_hash": "d80a619c03f959f335bef6e40bd8768c8d1a2ae3520b3003b7bc4d0993248737"
+  "classification_input_hash": "9ba4d50bf4afdb3e8cf6ac7b19e5c7cc86022420753f4136b4d99035e111360e"
 }

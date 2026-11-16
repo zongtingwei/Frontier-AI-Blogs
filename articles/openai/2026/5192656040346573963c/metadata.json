@@ -55,7 +55,7 @@
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "We also evaluate GPT-Rosalind-6’s instruction following, honesty, resistance to prompt injection,\nand behavior when using tools.",
-    "life-sciences": "MedChemBench v7 tests chemical structure interpretation, structure-activity relationships, and\npredictions of drug potency and toxicity."
+    "life-sciences": "GPT-Rosalind-6 is a frontier reasoning model for biology, drug discovery, and translational\nmedicine."
   },
-  "classification_input_hash": "a2804fd6837cd1fb272e52c7bfeba3cad6587eb1cd87afdfa159c6e629ed1b25"
+  "classification_input_hash": "9dd797a5067a012a05cec0ebbfc1e592a8734fc7613f49b275564091cb8f82c1"
 }

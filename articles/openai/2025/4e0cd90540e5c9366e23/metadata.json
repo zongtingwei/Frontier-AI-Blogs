@@ -46,15 +46,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:51+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:51+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "OpenAI reasoning models are trained with reinforcement learning to perform complex reasoning.",
-    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 virology troubleshooting questions from SecureBio."
+    "llm": "OpenAI reasoning models are trained with reinforcement learning to perform complex reasoning."
   },
-  "classification_input_hash": "196ec0c23fe5133413652d998a7acbfc4275e067c7698382a55645f21086c73f"
+  "classification_input_hash": "1344b2ecab557f5ecd6574df178615638511e0899eacb4a96ea68ab6072eeb56"
 }

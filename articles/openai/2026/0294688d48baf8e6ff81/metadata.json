@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We presented the first large-scale benchmark for indirect prompt injection spanning tool use, coding,"
   },
-  "classification_input_hash": "3e4d75cafb54e4f8de66d33eccc989c7170bac34e2384eac1123b0bc5b1a9141"
+  "classification_input_hash": "c6d99e81d22e0e77265b523578eff597ad9f4662d13341bdf7ff0fa427a0e3cc"
 }

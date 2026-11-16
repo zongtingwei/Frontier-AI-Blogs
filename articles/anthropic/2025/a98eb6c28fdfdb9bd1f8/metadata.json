@@ -56,5 +56,5 @@
     "llm": "Incalmo uses LLMs to plan multi-host attacks with high-level",
     "productivity": "terms of speed, Incalmo can rapidly run red team exercises."
   },
-  "classification_input_hash": "36695157806a78ba779c3f967120d0c230d8538d7c0fe11bc18b99ae396790aa"
+  "classification_input_hash": "98ca2aa2e92f220cd30a4d7c06f63379f907ab5ced4c7f83253f3635058dd188"
 }

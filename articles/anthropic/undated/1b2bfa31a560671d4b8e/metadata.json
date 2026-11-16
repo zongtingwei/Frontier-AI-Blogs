@@ -46,15 +46,13 @@
   ],
   "content_updated_at": "2026-11-13T14:58:52+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:52+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "Like its predecessors, Claude 3 models employ various training methods, such as unsupervised learning and\nConstitutional AI [6].",
-    "life-sciences": "We also complement these automated evaluations with human uplift trials – testing\nwhether a group with access to Claude 3 models have more success answering harmful biological questions\nthan a control group with access to Google."
+    "llm": "Like its predecessors, Claude 3 models employ various training methods, such as unsupervised learning and\nConstitutional AI [6]."
   },
-  "classification_input_hash": "b6e9ab887280700395747d5d5374420f0494bc24762e5a3c7edb329bca77214f"
+  "classification_input_hash": "b978372f8e46d9f7643a37bf1030bc09c300c4557d546465566b0b5b9035578c"
 }

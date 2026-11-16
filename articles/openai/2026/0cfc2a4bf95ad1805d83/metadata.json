@@ -49,15 +49,13 @@
   ],
   "content_updated_at": "2026-11-13T14:51:55+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:55+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies.",
-    "life-sciences": "We found that\nit has comparable rates of recall and precision to our similar live text-based\nbiological risk mitigation systems."
+    "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies."
   },
-  "classification_input_hash": "536cb211c766f6d1c293665f08d4288e4fb3fa1eaff80b4b4baf6045c3e03616"
+  "classification_input_hash": "9e2e493d9840fd2e9f37dcc78ee87e4fcc6efff2ee2ef561abec8f58be0fdf6c"
 }

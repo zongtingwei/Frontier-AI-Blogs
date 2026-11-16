@@ -51,16 +51,14 @@
   "content_updated_at": "2026-11-13T14:55:08+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:55:08+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "Claude Opus 4.8 is a new large language model from Anthropic.",
-    "productivity": "Claude was asked to babysit pull requests and to diagnose and fix CI (continuous\nintegration) failures until a set of pull requests were mergeable.",
-    "life-sciences": "Assesses ability to execute bioinformatics workflows spanning areas like targeted and\nlong-read sequence analysis, metagenome assembly, and chromatin profiling."
+    "productivity": "Claude was asked to babysit pull requests and to diagnose and fix CI (continuous\nintegration) failures until a set of pull requests were mergeable."
   },
-  "classification_input_hash": "8aef4cc94fb2e566cdf1359b659644c1034359ba586347a486204105a05cd730"
+  "classification_input_hash": "fe032fa25d47ef7e9f60f6fd304b8382e917d75cc09a8a797cb8d7da623a1ab9"
 }

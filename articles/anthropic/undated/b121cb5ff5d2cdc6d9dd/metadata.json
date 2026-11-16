@@ -55,5 +55,5 @@
     "llm": "We evaluate frontier models on TASTE at max reasoning effort.",
     "productivity": "We generate AI safety research proposals with Opus 4.6 using existing human-written research\nproposals as seeds."
   },
-  "classification_input_hash": "e3592f747db4c4341becc9702a66d5065fbc7b6c4444f7dc8f85a34a60502c55"
+  "classification_input_hash": "702de34b8393ec98ff9f76fffbff9cef41bcfeaf44d5b25d68b313ea3e2116cb"
 }

@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "Profluent-E1 supports both single-sequence scoring and retrieval-augmented inference",
     "productivity": "Claude produced optimized packages for 36 model implementations, covering more than 30 open-source models",
-    "life-sciences": "These models predict the three-dimensional structure of a protein or of a complex of proteins, nucleic acids and small molecules."
+    "life-sciences": "Open-source deep-learning models for biomolecular structure prediction, protein design, genomics, and protein lan-\nguage modeling are widely used. Running them at scale is expensive, and modeling the largest molecular machines\nrequires more GPU memory than"
   },
-  "classification_input_hash": "154bb9ac4e38b22a81ac4efeba6923195c1e7be10cf8c98746f5700cce7c2b38"
+  "classification_input_hash": "c2f31016d29405016dc363e52c53517972008b69387c50a031550beb891743e0"
 }

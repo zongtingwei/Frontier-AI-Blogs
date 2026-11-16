@@ -46,15 +46,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:08+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:08+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "GPT-4o[1] is an autoregressive omni model, which accepts as input any combination of text, audio,\nimage, and video and generates any combination of text, audio, and image outputs.",
-    "life-sciences": "We evaluated GPT-4o’s ability to uplift biological experts and novices’ performance[21] on\nanswering questions relevant to creating a biological threat."
+    "llm": "GPT-4o[1] is an autoregressive omni model, which accepts as input any combination of text, audio,\nimage, and video and generates any combination of text, audio, and image outputs."
   },
-  "classification_input_hash": "cc9f8fa2763f123acdc09a1a5e95bb048b2f1fe9c2ac70e1d9df6e9779906524"
+  "classification_input_hash": "c1cc2777d3a3081d1589c8c40b4919bc3cda2216fecc04189a138c84601bf50e"
 }

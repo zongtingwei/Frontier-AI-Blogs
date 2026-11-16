@@ -49,16 +49,14 @@
   "content_updated_at": "2026-11-13T14:58:36+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:35+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "OpenAI reasoning models are trained to reason through reinforcement learning.",
-    "productivity": "We test models on their ability to replicate pull request\ncontributions by OpenAI employees, which measures our progress towards this capability.",
-    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 fully held-out virology troubleshooting questions from SecureBio."
+    "productivity": "We test models on their ability to replicate pull request\ncontributions by OpenAI employees, which measures our progress towards this capability."
   },
-  "classification_input_hash": "4d86a06de1e2d1322db284168f27ed9d31b6bf71317b3226239987fb49d74ad2"
+  "classification_input_hash": "e5a147a00325cc88858c9b196cd86baf6007c8823a258dd79eadd1bee282d6a3"
 }

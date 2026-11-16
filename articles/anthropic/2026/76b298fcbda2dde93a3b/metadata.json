@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "Claude gave scoring to one service and selection to one coordinating agent, so no agent that generated a design also scored or selected\nit.",
     "productivity": "Claude designed the binders, helped us draft our prompt and four follow-ups, analyzed the data, drew the figures, and\ndrafted this report under our supervision.",
-    "life-sciences": "Seventeen of the 211 designs tested met the criteria for binding: seven against Cn2, four against AaH II, four against\nAaH I, and two against LqhIII"
+    "life-sciences": "Here\nwe evaluated whether Claude can design binders against medically relevant scorpion toxins."
   },
-  "classification_input_hash": "3696d60115b4cb6579531d8dfe6882c7b64754f8de387484a14d74bddb5ea347"
+  "classification_input_hash": "175da570d5d98bba95382cccc3efc742e107d9411773142958073d9c321fc81d"
 }

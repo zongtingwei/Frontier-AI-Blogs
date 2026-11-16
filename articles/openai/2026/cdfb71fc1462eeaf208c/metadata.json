@@ -55,5 +55,5 @@
     "productivity": "A correct solution must keep the 20 kb target surface, mask low-mappability bins,\nremove the case-only SV stripe from the expected-count fit",
     "life-sciences": "This case study asks an analyst to quantify a focal chromatin loop gain at one 20 kb Hi-C interaction\nwhile avoiding a series of plausible shortcuts."
   },
-  "classification_input_hash": "740546fc7589c8ad0fd492aa3e63ca8bead6e0a8ad3a193b430d94d5fa59e6ad"
+  "classification_input_hash": "2ba7c2505b19ec33e863944ac3c193d1d036295e9f222ea2ea45fb4eb7d36c93"
 }

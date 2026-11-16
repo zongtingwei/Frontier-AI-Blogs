@@ -48,16 +48,14 @@
   "content_updated_at": "2026-11-13T14:59:17+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:59:17+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "This system card reports a range of evaluations of Opus 4.8’s\ncapabilities and its safety-related characteristics and behaviors.",
-    "productivity": "AutomationBench60 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow.",
-    "life-sciences": "Assesses ability to execute bioinformatics workflows spanning areas like targeted and\nlong-read sequence analysis, metagenome assembly, and chromatin profiling."
+    "productivity": "AutomationBench60 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow."
   },
-  "classification_input_hash": "5baf1120cb71be6d6d39939de4190e331020355814c9647411734aa59100d69e"
+  "classification_input_hash": "06420420cfc1e63b6af37dfd17f4590749ecf0eeebb9dd45d2bf37621dcab8a0"
 }

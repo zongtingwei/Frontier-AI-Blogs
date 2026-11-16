@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We find that across multiple-choice benchmarks, agentic coding, and safety tasks, models become\nmore incoherent with longer reasoning (Fig. 2), even when controlling for task difficulty (Fig. 3)."
   },
-  "classification_input_hash": "c5ee0512985a6f1db16427c9149087b27d2bb8b075e690fff9bcd1de470bf5a9"
+  "classification_input_hash": "3a1fb4dc3c929874a27893ec913943f8a3db82cd33123b3bcf157884c7bc65c3"
 }

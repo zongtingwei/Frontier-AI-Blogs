@@ -50,16 +50,14 @@
   "content_updated_at": "2026-11-13T14:58:54+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:54+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "This system card mainly focuses on safety-related testing of the models.",
-    "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding.",
-    "life-sciences": "We primarily focus on biological risks with the largest consequences, such as pandemics."
+    "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding."
   },
-  "classification_input_hash": "ef2483d3fb720502a974a535181a209f1b9c56c42f36658ecb8be40dfde01171"
+  "classification_input_hash": "c9a8b717626edd7f9a373bdc15373889c27dd8f23ac4b3513d524d1750bd89f6"
 }

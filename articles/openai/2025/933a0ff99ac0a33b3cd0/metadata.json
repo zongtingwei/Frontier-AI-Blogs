@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "In this paper, we\nformalize the threat model of these attacks and present mitigations developed\nfor ChatGPT Agents."
   },
-  "classification_input_hash": "9aad5ca18c394060b3810723b4a2269686c6fcf6208a01550f59f7a3e3542df7"
+  "classification_input_hash": "b567ac0d3feaef10214e26f26469b3a60a0fe67c8b78d5e161ab7c9d0e7bffa6"
 }

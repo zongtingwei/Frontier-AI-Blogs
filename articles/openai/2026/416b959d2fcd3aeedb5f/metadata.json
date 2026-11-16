@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:51:51+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:51+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "This model is a safety-focused multimodal model trained\nto reason about content policies.",
-    "life-sciences": "To test\nthe performance of the safety monitor, we developed an evaluation set with 772 images that fell\ninto this risk category."
+    "llm": "This model is a safety-focused multimodal model trained\nto reason about content policies."
   },
-  "classification_input_hash": "07d31404b7e4f9d3c3effd6067dbc2c365f009a9d0523f71d81ea016e045516e"
+  "classification_input_hash": "694ce456feb343423057559b02059898cd259a8249d3f58dc3e6cc7f599f8e58"
 }

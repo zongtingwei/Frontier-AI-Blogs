@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "To demonstrate the viability of confessions, we apply light RL training on top of GPT-5-Thinking."
   },
-  "classification_input_hash": "8aa1f3635011c5389ffb2a5c9956e9708e3770bb9b28e094725cb684556caaec"
+  "classification_input_hash": "932e674971bb445e7e7b9281f2e67cc3028a40973c01842f05472167ee5d2e2e"
 }

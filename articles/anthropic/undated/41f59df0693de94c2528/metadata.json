@@ -61,16 +61,14 @@
   "content_updated_at": "2026-11-13T14:58:41+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:18+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "Claude Opus 4.5 is a new large language model developed by Anthropic. In this system card,\nwe describe its characteristics, capabilities, and safety profile.",
-    "productivity": "Nine of 18 participants reported ≥100% productivity improvements, with a median estimate\nof 100% and a mean estimate of 220%. Several users reported successfully managing\nmultiple concurrent Claude sessions.",
-    "life-sciences": "This evaluation tests how much Claude can complete basic bioinformatics preprocessing\nsteps, such as by taking raw DNA/RNA sequencing data and processing it to answer\nbiological questions."
+    "productivity": "Nine of 18 participants reported ≥100% productivity improvements, with a median estimate\nof 100% and a mean estimate of 220%. Several users reported successfully managing\nmultiple concurrent Claude sessions."
   },
-  "classification_input_hash": "5f84d79c607b3a7500e7a8634bedc678a89eba01d30c3207251a78fc991b8e36"
+  "classification_input_hash": "eae6d3b162dc1d9708cab20fd6183e75db2c01609bbe43dae992419ff4c90538"
 }

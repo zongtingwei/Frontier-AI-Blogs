@@ -49,16 +49,14 @@
   "content_updated_at": "2026-11-13T14:54:19+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:54:19+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "This\n \nsystem\n \ncard\n \ndescribes\n \nClaude\n \nOpus\n \n5,\n \nthe\n \nlatest\n \nlarge\n \nlanguage\n \nmodel\n \nfrom\n \nAnthropic.",
-    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets.",
-    "life-sciences": "Developed\n \nby\n \nLatchBio,\n \nthese\n \nevaluations\n \nassess\n \nthe\n \nability\n \nto\n \nsolve\n \nchallenging\n \nreal-world\n \nbioinformatics\n \nproblems."
+    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets."
   },
-  "classification_input_hash": "2878e80c528a20746845b21fcf805ad4aa5497aa1fb8dbc5bf4c32b6f9331028"
+  "classification_input_hash": "005c21039c3b41c5f0a273e67f4879a280c45c35c77bb6a2ac7e9172ed6b453f"
 }

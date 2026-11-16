@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Overall, these results show that an LLM can effectively integrate synthetic\ndata generated through ELM in a novel domain."
   },
-  "classification_input_hash": "76d9b62f2c6bec14fd5abfd77b42ee5882696023ca630180077b6ea985bf1a01"
+  "classification_input_hash": "0253b2a2a67c7fce1048113e1d0ad4d56da04a18f419dc480580171bca7d0caa"
 }

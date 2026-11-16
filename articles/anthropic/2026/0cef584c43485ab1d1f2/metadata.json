@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Overall, we believe that the risk of Mythos Preview Goodharting our alignment evaluations\ndue to contamination or overfitting during training is low."
   },
-  "classification_input_hash": "8beee16aed3822c84f3bcb5be33760f919b437767b1bd3fd0e875ff495b59595"
+  "classification_input_hash": "11bd3ac63fe7fc19d0db629afdaa77e61463f0de822a612e0058f9b7d5fadc8f"
 }

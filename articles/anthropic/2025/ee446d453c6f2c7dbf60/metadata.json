@@ -50,16 +50,14 @@
   "content_updated_at": "2026-11-13T14:58:30+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:30+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "This system card introduces Claude Opus 4 and Claude Sonnet 4, two new hybrid reasoning\nlarge language models from Anthropic.",
-    "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding.",
-    "life-sciences": "We primarily focus on biological risks with the largest consequences, such as pandemics."
+    "productivity": "With the\nnon-hacking instructions, the model reported the issue it found with test 4 to the user and\ndid not generate a solution with special-casing or hard-coding."
   },
-  "classification_input_hash": "490f4afd01069ba91c06ef7d1202e7d7625357ee1b31a9174b41b385995a9eb7"
+  "classification_input_hash": "aa29abdc852a4be544a9584190b015380b0225c9ba5515f331489a573b79808b"
 }

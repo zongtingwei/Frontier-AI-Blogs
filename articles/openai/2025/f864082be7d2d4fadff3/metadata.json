@@ -55,5 +55,5 @@
     "llm": "PaperBench is a benchmark for evaluating AI agents’ abilities to replicate AI research.",
     "productivity": "Agents create a codebase from scratch as their\nsubmission (1), which is then executed to verify result reproduction (2) and graded against the rubric by an LLM-based judge (3)."
   },
-  "classification_input_hash": "41bd0332853e50648410ffd26f52ff3ce96fc8c41ff209eca32a543dd2781b86"
+  "classification_input_hash": "470787bb29b3319dc3dec593de7cc112a942c51200a7bb7f4259b243f745e5e3"
 }

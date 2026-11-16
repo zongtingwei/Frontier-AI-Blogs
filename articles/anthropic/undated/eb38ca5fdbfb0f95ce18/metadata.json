@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T15:00:09+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:00:09+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "Like its predecessors, Claude 3 models employ various training methods, such as unsupervised learning and\nConstitutional AI [6].",
-    "life-sciences": "whether a group with access to Claude 3 models have more success answering harmful biological questions\nthan a control group with access to Google."
+    "llm": "Like its predecessors, Claude 3 models employ various training methods, such as unsupervised learning and\nConstitutional AI [6]."
   },
-  "classification_input_hash": "9095cfa5b559ea629346f07cf59ef6ad0672ed04898795ff0277fb11023d29ae"
+  "classification_input_hash": "5e4d335b5768b21986a91aa45534fa8cef9cc88b341767b4f98e01e26b557649"
 }

@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Using OpenAI’s GPT-5 as a grader, we ran tests on a subsample of 250 prompts for additional\nvalidity of the automated Claude graders."
   },
-  "classification_input_hash": "27c875eec1d097a1c4fcb28ea182fca0be3071619a85ab5b2ead46bd7b07f525"
+  "classification_input_hash": "97f9fe80316019eb617fbe41d0a2157ef73c99b43ebfdfb9e3a9d4e7590be464"
 }

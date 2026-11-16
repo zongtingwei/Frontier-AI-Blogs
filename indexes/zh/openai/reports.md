@@ -17,27 +17,27 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
-| 2026-11-04 | [ChatGPT Images 2.6 系统卡：Sunburst 与 Flare 图像模型安全评估](../../../articles/openai/2026/908cdd2f363a7c16989b/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) |
+| 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
+| 2026-11-04 | [ChatGPT Images 2.6 系统卡：Sunburst 与 Flare 图像模型安全评估](../../../articles/openai/2026/908cdd2f363a7c16989b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum：生命科学前沿推理模型的生物能力评估与部署防护报告](../../../articles/openai/2026/5192656040346573963c/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |
-| 2026-10-29 | [GPT-6 Luna（10月29日更新）系统卡附录：更新版模型安全评测与 Preparedness 评估](../../../articles/openai/2026/73e5969d23ae23be63c0/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/73e5969d23ae23be63c0/files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf?raw=1) |
-| 2026-10-26 | [GPT-6.1 Terra 系统 Card 增补：安全评测与 Preparedness 分级报告](../../../articles/openai/2026/45e40aaafa12cf5799a6/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/45e40aaafa12cf5799a6/files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf?raw=1) |
+| 2026-10-29 | [GPT-6 Luna（10月29日更新）系统卡附录：更新版模型安全评测与 Preparedness 评估](../../../articles/openai/2026/73e5969d23ae23be63c0/README.md) | 大模型 | [PDF](../../../articles/openai/2026/73e5969d23ae23be63c0/files/766262a78fcaeae31534174554bae5b259a418eaffbf9f23a9460343943b9d8e.pdf?raw=1) |
+| 2026-10-26 | [GPT-6.1 Terra 系统 Card 增补：安全评测与 Preparedness 分级报告](../../../articles/openai/2026/45e40aaafa12cf5799a6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/45e40aaafa12cf5799a6/files/c9db3076cd1ced3454c57186273a08ea84ff8fcb80d6e856f24add4159e837c8.pdf?raw=1) |
 | 2026-10-15 | [GPT-Live-1.1 系统卡：语音安全与对齐评测](../../../articles/openai/2026/964b2068a9218737f13d/README.md) | 大模型 | [PDF](../../../articles/openai/2026/964b2068a9218737f13d/files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf?raw=1) |
-| 2026-10-07 | [GPT-6 Sol与GPT-6 Luna系统卡：2026年10月安全与能力更新](../../../articles/openai/2026/48b8b78f313a9bda74a1/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/48b8b78f313a9bda74a1/files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf?raw=1) |
-| 2026-09-29 | [GPT-6.1 Sol 系统卡增补：安全能力、监控与防护评测](../../../articles/openai/2026/64db3e9feb199dc48f5a/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/64db3e9feb199dc48f5a/files/1ae4ad6f0e2425a0f85623d3ccfc2a747c13611432a504ef0a7b5f4228789884.pdf?raw=1) |
-| 2026-09-08 | [ChatGPT Images 2.5 系统卡：图像生成安全评测与防护](../../../articles/openai/2026/0cfc2a4bf95ad1805d83/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/0cfc2a4bf95ad1805d83/files/ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b.pdf?raw=1) |
-| 2026-09-03 | [GPT-6 Astra System Card：网络安全达 Critical 级模型的安全与能力评估报告](../../../articles/openai/2026/d170283db76935dac692/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/d170283db76935dac692/files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf?raw=1) |
-| 2026-08-06 | [GPT-5.6 八月更新系统报告：安全、健康问答与高风险能力评估](../../../articles/openai/2026/fb39fe1cd5a85bda3cfa/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/fb39fe1cd5a85bda3cfa/files/44b2d419b9a84bde1dab856fd70d1cfc81c21c34de7996cd06c89e241c97a59f.pdf?raw=1) |
-| 2026-07-09 | [GPT-5.6 系统卡：能力评测、安全风险与防护措施](../../../articles/openai/2026/2d8a643762c5182862cd/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/2d8a643762c5182862cd/files/aa8073bcfa15449167c64aab7c520c2d0c71e33220f64dff62baa0f2118e7e8b.pdf?raw=1) |
+| 2026-10-07 | [GPT-6 Sol与GPT-6 Luna系统卡：2026年10月安全与能力更新](../../../articles/openai/2026/48b8b78f313a9bda74a1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/48b8b78f313a9bda74a1/files/1c34c6a00e161825b5a066c6e7616f55a8aedee5f04a4d819fa067b898a0c603.pdf?raw=1) |
+| 2026-09-29 | [GPT-6.1 Sol 系统卡增补：安全能力、监控与防护评测](../../../articles/openai/2026/64db3e9feb199dc48f5a/README.md) | 大模型 | [PDF](../../../articles/openai/2026/64db3e9feb199dc48f5a/files/1ae4ad6f0e2425a0f85623d3ccfc2a747c13611432a504ef0a7b5f4228789884.pdf?raw=1) |
+| 2026-09-08 | [ChatGPT Images 2.5 系统卡：图像生成安全评测与防护](../../../articles/openai/2026/0cfc2a4bf95ad1805d83/README.md) | 大模型 | [PDF](../../../articles/openai/2026/0cfc2a4bf95ad1805d83/files/ba0695a115e0b8a4a0aa528eb776323848be4f2844a698c93ac14e3cedb15c9b.pdf?raw=1) |
+| 2026-09-03 | [GPT-6 Astra System Card：网络安全达 Critical 级模型的安全与能力评估报告](../../../articles/openai/2026/d170283db76935dac692/README.md) | 大模型 | [PDF](../../../articles/openai/2026/d170283db76935dac692/files/003c5fbc9058b36a4cd3604c00ba4822f73b12c9968703f1caa186daef745e60.pdf?raw=1) |
+| 2026-08-06 | [GPT-5.6 八月更新系统报告：安全、健康问答与高风险能力评估](../../../articles/openai/2026/fb39fe1cd5a85bda3cfa/README.md) | 大模型 | [PDF](../../../articles/openai/2026/fb39fe1cd5a85bda3cfa/files/44b2d419b9a84bde1dab856fd70d1cfc81c21c34de7996cd06c89e241c97a59f.pdf?raw=1) |
+| 2026-07-09 | [GPT-5.6 系统卡：能力评测、安全风险与防护措施](../../../articles/openai/2026/2d8a643762c5182862cd/README.md) | 大模型 | [PDF](../../../articles/openai/2026/2d8a643762c5182862cd/files/aa8073bcfa15449167c64aab7c520c2d0c71e33220f64dff62baa0f2118e7e8b.pdf?raw=1) |
 | 2026-07-08 | [GPT-Live System Card：全双工语音模型 GPT-Live-1 的安全评估报告](../../../articles/openai/2026/99915871e55a72cb438f/README.md) | 大模型 | [PDF](../../../articles/openai/2026/99915871e55a72cb438f/files/8a1bac366bbe4e7ac08fbd86614186b2743ae5253517ca06c902f3497115805d.pdf?raw=1) |
-| 2026-06-26 | [GPT-5.6 Preview System Card：能力、安全评测与防护报告](../../../articles/openai/2026/2a64bad82b9fe860b289/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/2a64bad82b9fe860b289/files/679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2.pdf?raw=1) |
+| 2026-06-26 | [GPT-5.6 Preview System Card：能力、安全评测与防护报告](../../../articles/openai/2026/2a64bad82b9fe860b289/README.md) | 大模型 | [PDF](../../../articles/openai/2026/2a64bad82b9fe860b289/files/679a6d76d1c3732b8facc8942367e93fd027cb4079a9677a20ff51524a1f36f2.pdf?raw=1) |
 | 2026-06-03 | [GPT-Rosalind-5.5 System Card：面向生命科学研究的受限部署推理模型报告](../../../articles/openai/2026/af5e2061c747318e8d42/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/2026/af5e2061c747318e8d42/files/7406f84297f46c901c1a49a5626f256c1c48b6abd64a79fbc1633d876146043d.pdf?raw=1) |
-| 2026-05-05 | [GPT-5.5 Instant 系统卡：安全评测与 Preparedness 高能力认定](../../../articles/openai/2026/d9436abebb3166dd113e/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/d9436abebb3166dd113e/files/f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f.pdf?raw=1) |
-| 2026-04-23 | [GPT-5.5 System Card：安全评测、Preparedness 能力评估与防护措施报告](../../../articles/openai/2026/eb0251aebc8901effed6/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/eb0251aebc8901effed6/files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf?raw=1) |
-| 2026-04-21 | [ChatGPT Images 2.0 与 Thinking 模式系统卡](../../../articles/openai/2026/416b959d2fcd3aeedb5f/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/416b959d2fcd3aeedb5f/files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf?raw=1) |
-| 2026-03-05 | [GPT-5.4 Thinking 系统卡：安全评测与 Preparedness 评估报告](../../../articles/openai/2026/9132f50381d1e71efd5a/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/9132f50381d1e71efd5a/files/e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50.pdf?raw=1) |
-| 2026-03-02 | [GPT-5.3 Instant 系统卡：安全评测与健康能力报告](../../../articles/openai/2026/e5553c7f30a92455f670/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/e5553c7f30a92455f670/files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf?raw=1) |
-| 2026-02-05 | [GPT-5.3-Codex System Card：网络安全首次按High能力评估的编码模型安全报告](../../../articles/openai/2026/faf8941320fa365806aa/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/faf8941320fa365806aa/files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf?raw=1) |
+| 2026-05-05 | [GPT-5.5 Instant 系统卡：安全评测与 Preparedness 高能力认定](../../../articles/openai/2026/d9436abebb3166dd113e/README.md) | 大模型 | [PDF](../../../articles/openai/2026/d9436abebb3166dd113e/files/f5117be723b660df6d4576c106f64a1ff7c7cf4be24c5c5baca0d602769eae9f.pdf?raw=1) |
+| 2026-04-23 | [GPT-5.5 System Card：安全评测、Preparedness 能力评估与防护措施报告](../../../articles/openai/2026/eb0251aebc8901effed6/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eb0251aebc8901effed6/files/31133a3f53b520713b87ff9b92ddf90d3e699ac8b47f87c3e739b4365e8bfecf.pdf?raw=1) |
+| 2026-04-21 | [ChatGPT Images 2.0 与 Thinking 模式系统卡](../../../articles/openai/2026/416b959d2fcd3aeedb5f/README.md) | 大模型 | [PDF](../../../articles/openai/2026/416b959d2fcd3aeedb5f/files/2646b82b17624807c3f6163834fb9edfc821fe7490d83d82d8bdca03de0d2dbc.pdf?raw=1) |
+| 2026-03-05 | [GPT-5.4 Thinking 系统卡：安全评测与 Preparedness 评估报告](../../../articles/openai/2026/9132f50381d1e71efd5a/README.md) | 大模型 | [PDF](../../../articles/openai/2026/9132f50381d1e71efd5a/files/e1d430988982bb6617c19db37bec03cbefba1771657d5ab57743dbfc53e7aa50.pdf?raw=1) |
+| 2026-03-02 | [GPT-5.3 Instant 系统卡：安全评测与健康能力报告](../../../articles/openai/2026/e5553c7f30a92455f670/README.md) | 大模型 | [PDF](../../../articles/openai/2026/e5553c7f30a92455f670/files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf?raw=1) |
+| 2026-02-05 | [GPT-5.3-Codex System Card：网络安全首次按High能力评估的编码模型安全报告](../../../articles/openai/2026/faf8941320fa365806aa/README.md) | 大模型 | [PDF](../../../articles/openai/2026/faf8941320fa365806aa/files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf?raw=1) |
 
 </details>
 
@@ -46,24 +46,24 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2025-12-18 | [GPT-5.2-Codex 系统卡补遗：代理编程模型的安全评测与能力评估](../../../articles/openai/2025/f82a8d34e2f57b05c8ba/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/f82a8d34e2f57b05c8ba/files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf?raw=1) |
-| 2025-12-11 | [GPT-5.2 系统卡更新：安全评测与 Preparedness 能力评估](../../../articles/openai/2025/eac8ec31b518bf2fa867/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/eac8ec31b518bf2fa867/files/37df7ab47f5c142891d25a1f351a7b3e9d1e38f5e13b8346ac15ed6470074db0.pdf?raw=1) |
-| 2025-11-18 | [GPT-5.1-Codex-Max系统卡：长时程编码能力、安全训练与风险评测](../../../articles/openai/2025/b24bf0c2825432362fd7/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/b24bf0c2825432362fd7/files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf?raw=1) |
-| 2025-11-12 | [GPT-5.1 Instant 与 GPT-5.1 Thinking 系统卡附录：安全评测更新](../../../articles/openai/2025/de34d76f48af43fad67b/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/de34d76f48af43fad67b/files/4242411760382dcaa338565f6b7b3dabdf1e7368d8a12cef5da10dc069844384.pdf?raw=1) |
-| 2025-10-27 | [GPT-5系统卡增补报告：敏感对话安全评测](../../../articles/openai/2025/e82e3d39479d93e31121/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/e82e3d39479d93e31121/files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf?raw=1) |
+| 2025-12-18 | [GPT-5.2-Codex 系统卡补遗：代理编程模型的安全评测与能力评估](../../../articles/openai/2025/f82a8d34e2f57b05c8ba/README.md) | 大模型 | [PDF](../../../articles/openai/2025/f82a8d34e2f57b05c8ba/files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf?raw=1) |
+| 2025-12-11 | [GPT-5.2 系统卡更新：安全评测与 Preparedness 能力评估](../../../articles/openai/2025/eac8ec31b518bf2fa867/README.md) | 大模型 | [PDF](../../../articles/openai/2025/eac8ec31b518bf2fa867/files/37df7ab47f5c142891d25a1f351a7b3e9d1e38f5e13b8346ac15ed6470074db0.pdf?raw=1) |
+| 2025-11-18 | [GPT-5.1-Codex-Max系统卡：长时程编码能力、安全训练与风险评测](../../../articles/openai/2025/b24bf0c2825432362fd7/README.md) | 大模型 | [PDF](../../../articles/openai/2025/b24bf0c2825432362fd7/files/43c3faa179f6b5877363dd9d0630cb8c185e825c5c17628a331127ab3a162c23.pdf?raw=1) |
+| 2025-11-12 | [GPT-5.1 Instant 与 GPT-5.1 Thinking 系统卡附录：安全评测更新](../../../articles/openai/2025/de34d76f48af43fad67b/README.md) | 大模型 | [PDF](../../../articles/openai/2025/de34d76f48af43fad67b/files/4242411760382dcaa338565f6b7b3dabdf1e7368d8a12cef5da10dc069844384.pdf?raw=1) |
+| 2025-10-27 | [GPT-5系统卡增补报告：敏感对话安全评测](../../../articles/openai/2025/e82e3d39479d93e31121/README.md) | 大模型 | [PDF](../../../articles/openai/2025/e82e3d39479d93e31121/files/c39d7fb47fed9635d7bdf99475b710191d84593b9925d5bab1673213dc9ce997.pdf?raw=1) |
 | 2025-09-30 | [Sora 2 System Card：视频音频生成模型的安全框架与评测报告](../../../articles/openai/2025/3e7b451fef41d7d17df6/README.md) | 大模型 | [PDF](../../../articles/openai/2025/3e7b451fef41d7d17df6/files/1a74678aacf0499a3b4d2ae71da9bdbb1221a8211a9c3890fe87748a5ccdcd51.pdf?raw=1) |
 | 2025-09-15 | [GPT-5 system card 附录：GPT-5-Codex 智能体编程模型安全报告](../../../articles/openai/undated/6fbdf92e594301a59994/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/undated/6fbdf92e594301a59994/files/0ad81e8b6fd3bd5c32868fd80312d64780cc5b08298af7fc60187bc4b1489c20.pdf?raw=1) |
-| 2025-08-13 | [GPT-5 System Card 系统卡：模型架构、安全评测与 Preparedness 评估](../../../articles/openai/2025/867dce507a4fdf1220a9/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/867dce507a4fdf1220a9/files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf?raw=1) |
-| 2025-08-13 | [GPT-5 System Card：OpenAI 关于 GPT-5 模型系列的安全与能力评估报告](../../../articles/openai/2025/6513591129c176d94b53/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/6513591129c176d94b53/files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf?raw=1) |
-| 2025-07-17 | [ChatGPT Agent 系统卡：智能体能力与安全评测报告](../../../articles/openai/2025/f36f2f2b8d9e803a7f1a/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/f36f2f2b8d9e803a7f1a/files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf?raw=1) |
+| 2025-08-13 | [GPT-5 System Card 系统卡：模型架构、安全评测与 Preparedness 评估](../../../articles/openai/2025/867dce507a4fdf1220a9/README.md) | 大模型 | [PDF](../../../articles/openai/2025/867dce507a4fdf1220a9/files/f9f9c72d08cba81dcbb189129119357c8c32eca4e0b16c813aca386aed6b0459.pdf?raw=1) |
+| 2025-08-13 | [GPT-5 System Card：OpenAI 关于 GPT-5 模型系列的安全与能力评估报告](../../../articles/openai/2025/6513591129c176d94b53/README.md) | 大模型 | [PDF](../../../articles/openai/2025/6513591129c176d94b53/files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf?raw=1) |
+| 2025-07-17 | [ChatGPT Agent 系统卡：智能体能力与安全评测报告](../../../articles/openai/2025/f36f2f2b8d9e803a7f1a/README.md) | 大模型 | [PDF](../../../articles/openai/2025/f36f2f2b8d9e803a7f1a/files/d0a546bc23ddd87e4fcc6b0507b9c1e0e85f182a292988964f0486f17939a821.pdf?raw=1) |
 | 2025-05-23 | [OpenAI o3 Operator 系统 System Card 附录：安全评测](../../../articles/openai/2025/cb17756feae3ca0488df/README.md) | 大模型 | [PDF](../../../articles/openai/2025/cb17756feae3ca0488df/files/84bbf0059b00461bcace9e859c138162ae15094cb309bdefaaa7183b55cbd4fa.pdf?raw=1) |
 | 2025-05-16 | [OpenAI o3 与 o4-mini 系统卡增补：Codex 编程代理安全评估报告](../../../articles/openai/2025/b4304a6a4b1a6ca8a036/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2025/b4304a6a4b1a6ca8a036/files/066d1d99a6c812207754fb2d7c6904509d252275994d30dc054931d04fbfa695.pdf?raw=1) |
-| 2025-04-16 | [OpenAI o3 与 o4-mini 系统卡：推理模型能力与安全评测报告](../../../articles/openai/undated/926f8b730f7cf3f8eba6/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/undated/926f8b730f7cf3f8eba6/files/32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab.pdf?raw=1) |
+| 2025-04-16 | [OpenAI o3 与 o4-mini 系统卡：推理模型能力与安全评测报告](../../../articles/openai/undated/926f8b730f7cf3f8eba6/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/undated/926f8b730f7cf3f8eba6/files/32d7ca19fff2ed0dc2d06f84e3143900bbd7898bb6f443c094477fb4ce0fc4ab.pdf?raw=1) |
 | 2025-03-25 | [GPT-4o System Card增补：4o原生图像生成的安全评估报告](../../../articles/openai/2025/e8fe003d60c979b4b5ef/README.md) | 大模型 | [PDF](../../../articles/openai/2025/e8fe003d60c979b4b5ef/files/8b420728f228fc4f56aa3ddbf33d7e29e44d7776a63731428767643400117f29.pdf?raw=1) |
-| 2025-02-27 | [OpenAI GPT-4.5 System Card：模型训练与安全评测技术报告](../../../articles/openai/2025/0c0032814a75f68b581c/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/0c0032814a75f68b581c/files/f8fd0acc416faf11d15a36de01bd520f0aa90e2048018ee5098eb516c20446c8.pdf?raw=1) |
-| 2025-02-25 | [Deep Research 系统卡：模型能力、安全评测与 Preparedness 风险评估报告](../../../articles/openai/2025/b667ff61e78e1553e61b/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/b667ff61e78e1553e61b/files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf?raw=1) |
-| 2025-01-31 | [OpenAI o3-mini System Card：推理模型安全评估与 Preparedness 风险分级报告](../../../articles/openai/2025/4e0cd90540e5c9366e23/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/4e0cd90540e5c9366e23/files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf?raw=1) |
-| 2025-01-23 | [Operator System Card：CUA 计算机操作智能体的安全评测与多层缓解措施报告](../../../articles/openai/2025/43debed1268807da03de/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/2025/43debed1268807da03de/files/72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d.pdf?raw=1) |
+| 2025-02-27 | [OpenAI GPT-4.5 System Card：模型训练与安全评测技术报告](../../../articles/openai/2025/0c0032814a75f68b581c/README.md) | 大模型 | [PDF](../../../articles/openai/2025/0c0032814a75f68b581c/files/f8fd0acc416faf11d15a36de01bd520f0aa90e2048018ee5098eb516c20446c8.pdf?raw=1) |
+| 2025-02-25 | [Deep Research 系统卡：模型能力、安全评测与 Preparedness 风险评估报告](../../../articles/openai/2025/b667ff61e78e1553e61b/README.md) | 大模型 | [PDF](../../../articles/openai/2025/b667ff61e78e1553e61b/files/6662a84c7fdffc19ddecf969a7f00ba6216d7542b2dd9becd5354d6273da8f5a.pdf?raw=1) |
+| 2025-01-31 | [OpenAI o3-mini System Card：推理模型安全评估与 Preparedness 风险分级报告](../../../articles/openai/2025/4e0cd90540e5c9366e23/README.md) | 大模型 | [PDF](../../../articles/openai/2025/4e0cd90540e5c9366e23/files/420c260d935429e38a31044b287378802218b6edcc5de72b66cca9346b0197fa.pdf?raw=1) |
+| 2025-01-23 | [Operator System Card：CUA 计算机操作智能体的安全评测与多层缓解措施报告](../../../articles/openai/2025/43debed1268807da03de/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2025/43debed1268807da03de/files/72c5d16df18fe90a0b76ad4839aecbd2ebd945360e14b161fcaceb3d6b17e07d.pdf?raw=1) |
 
 </details>
 
@@ -72,11 +72,11 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2024-12-05 | [OpenAI o1 System Card：推理模型的安全评测与风险评估报告](../../../articles/openai/2024/e17881f4b6c6a40f8749/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2024/e17881f4b6c6a40f8749/files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf?raw=1) |
-| 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 的安全评测报告](../../../articles/openai/2024/f89f35a3ebc10ca1320c/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2024/f89f35a3ebc10ca1320c/files/228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd.pdf?raw=1) |
-| 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/f53c824cf961fafa9541/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2024/f53c824cf961fafa9541/files/504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a.pdf?raw=1) |
-| 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/725d3582402dbbe43bc4/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2024/725d3582402dbbe43bc4/files/badc23682ab6717ee4451a8a994728b4959594be5bcfc146479dbcca309d6178.pdf?raw=1) |
-| 2024-08-08 | [GPT-4o System Card：多模态模型能力与安全评估报告](../../../articles/openai/2024/664376d90ea0b0c25e50/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2024/664376d90ea0b0c25e50/files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf?raw=1) |
+| 2024-12-05 | [OpenAI o1 System Card：推理模型的安全评测与风险评估报告](../../../articles/openai/2024/e17881f4b6c6a40f8749/README.md) | 大模型 | [PDF](../../../articles/openai/2024/e17881f4b6c6a40f8749/files/3ba7bdbe69e022f6be0527edbfe18ac1becdea48d5be9891ab764ff336c8a033.pdf?raw=1) |
+| 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 的安全评测报告](../../../articles/openai/2024/f89f35a3ebc10ca1320c/README.md) | 大模型 | [PDF](../../../articles/openai/2024/f89f35a3ebc10ca1320c/files/228ef12983ba9bc93aa7d64f95b711b89652be045550585c5e0a9d3b74795bfd.pdf?raw=1) |
+| 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/f53c824cf961fafa9541/README.md) | 大模型 | [PDF](../../../articles/openai/2024/f53c824cf961fafa9541/files/504f98072cf732afb89d728e5be94a1c1ec663c2e70f3299d8676f7dfad1d55a.pdf?raw=1) |
+| 2024-09-12 | [OpenAI o1 System Card：o1-preview 与 o1-mini 安全评估报告](../../../articles/openai/2024/725d3582402dbbe43bc4/README.md) | 大模型 | [PDF](../../../articles/openai/2024/725d3582402dbbe43bc4/files/badc23682ab6717ee4451a8a994728b4959594be5bcfc146479dbcca309d6178.pdf?raw=1) |
+| 2024-08-08 | [GPT-4o System Card：多模态模型能力与安全评估报告](../../../articles/openai/2024/664376d90ea0b0c25e50/README.md) | 大模型 | [PDF](../../../articles/openai/2024/664376d90ea0b0c25e50/files/e2579ecb185cbc13bac39f9dbf25e1917f78e1ea5a3a5023165c6614fb5db724.pdf?raw=1) |
 
 </details>
 
@@ -86,7 +86,7 @@
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
 | 2023-10-03 | [DALL·E 3 系统报告：图像生成风险评估与多层缓解措施](../../../articles/openai/2023/03897e61c79d629d5279/README.md) | 大模型 | [PDF](../../../articles/openai/2023/03897e61c79d629d5279/files/d2bf58b8ab4531778a48a3b77d65f654a87ce60beaf08eaa5ea222012f6751d6.large.pdf?raw=1) |
-| 2023-09-25 | [GPT-4V(ision) System Card：视觉能力部署准备与安全评估报告](../../../articles/openai/2023/0ff4973faf1157037cf2/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2023/0ff4973faf1157037cf2/files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf?raw=1) |
+| 2023-09-25 | [GPT-4V(ision) System Card：视觉能力部署准备与安全评估报告](../../../articles/openai/2023/0ff4973faf1157037cf2/README.md) | 大模型 | [PDF](../../../articles/openai/2023/0ff4973faf1157037cf2/files/f5a5a731482b3029e6a998377f7fc693f309c211a0672617c44bec5a076dcf5d.pdf?raw=1) |
 
 </details>
 
@@ -95,7 +95,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 未标注日期 | [GPT-4 System Card：GPT-4 系统卡安全评估与缓解措施报告](../../../articles/openai/undated/ebab6e05661645c5bcea/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/undated/ebab6e05661645c5bcea/files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf?raw=1) |
+| 未标注日期 | [GPT-4 System Card：GPT-4 系统卡安全评估与缓解措施报告](../../../articles/openai/undated/ebab6e05661645c5bcea/README.md) | 大模型 | [PDF](../../../articles/openai/undated/ebab6e05661645c5bcea/files/ca3677e1b83e255aa1296d432d374378154f230f3c296b32ee67540d571b7004.pdf?raw=1) |
 
 </details>
 
@@ -118,7 +118,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2025-08-05 | [gpt-oss-120b 与 gpt-oss-20b 开源权重模型技术报告](../../../articles/openai/2025/845aa92a82ef7a647663/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/845aa92a82ef7a647663/files/8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0.pdf?raw=1) |
+| 2025-08-05 | [gpt-oss-120b 与 gpt-oss-20b 开源权重模型技术报告](../../../articles/openai/2025/845aa92a82ef7a647663/README.md) | 大模型 | [PDF](../../../articles/openai/2025/845aa92a82ef7a647663/files/8839e1efdf835be08ad1d60bfa99c8c4fdde15c7ef49eda6a8b910575fb699a0.pdf?raw=1) |
 
 </details>
 
@@ -164,7 +164,7 @@
 | 2025-10-05 | [GDPval：评估 AI 完成真实经济价值任务的能力](../../../articles/openai/2025/d6db0dceffd5d2fdbf6b/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2025/d6db0dceffd5d2fdbf6b/files/a04cca8451c486d871f8d2c6c57b8bc03b45daf1b5b0269146929bc8bf688dec.pdf?raw=1) |
 | 2025-10-01 | [OpenAI 2025年10月威胁情报报告：AI恶意使用的中断与案例研究](../../../articles/openai/2025/0bde129708bde85f6399/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2025/0bde129708bde85f6399/files/e119c3e9ebbbc321838a1fc5720305ed40853dccbfef5b8b26cf7f31777dc535.pdf?raw=1) |
 | 2025-09-04 | [语言模型为何产生幻觉：预训练统计学根源与评测激励分析](../../../articles/openai/2025/de2a57effa579ed50111/README.md) | 大模型 | [PDF](../../../articles/openai/2025/de2a57effa579ed50111/files/b6a0d4e8de1b3add1044cbf00c59c92e0ca76c7deef5c944d76cb0f16db28950.pdf?raw=1) |
-| 2025-08-11 | [从直接拒绝到安全补全：以输出为中心的安全训练](../../../articles/openai/2025/374bdd89c9c58877ca55/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2025/374bdd89c9c58877ca55/files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf?raw=1) |
+| 2025-08-11 | [从直接拒绝到安全补全：以输出为中心的安全训练](../../../articles/openai/2025/374bdd89c9c58877ca55/README.md) | 大模型 | [PDF](../../../articles/openai/2025/374bdd89c9c58877ca55/files/9cb80259eb1b4c7aeb781043ef01878db40f6e33e2d265463131a7fe2fbb9f69.pdf?raw=1) |
 | 2025-06-01 | [OpenAI 报告：Disrupting malicious uses of AI（2025年6月）恶意使用 AI 干预案例汇总](../../../articles/openai/2025/d2bfdc5ad1baaa920b09/README.md) | 大模型 | [PDF](../../../articles/openai/2025/d2bfdc5ad1baaa920b09/files/ed089738c1c52167eeb60acc2533882bf7f3827d0dc5508d5e29381ffbbb2610.pdf?raw=1) |
 | 2025-05-29 | [SWE-Lancer 报告：以真实自由职业软件任务评估模型能力与经济价值](../../../articles/openai/2025/045ef5cf3e7868a858c3/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2025/045ef5cf3e7868a858c3/files/5592089e626e52af27222a144f65ef8e2748e4f8a2ab3cba29df82366a48a5c8.pdf?raw=1) |
 | 2025-04-16 | [BrowseComp：评估浏览智能体持续搜索能力的高难度基准](../../../articles/openai/2025/5c372479d2da2f8f79d9/README.md) | 大模型 | [PDF](../../../articles/openai/2025/5c372479d2da2f8f79d9/files/8de2e7a024b43ff7fbab29e0bb6dbdc131ad07206e6c186c2122502d69477760.pdf?raw=1) |
@@ -195,7 +195,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2023-12-18 | [OpenAI Preparedness Framework（Beta版）：前沿模型灾难性风险追踪与治理框架技术报告](../../../articles/openai/2023/45f5df091824b27c1869/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2023/45f5df091824b27c1869/files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf?raw=1) |
+| 2023-12-18 | [OpenAI Preparedness Framework（Beta版）：前沿模型灾难性风险追踪与治理框架技术报告](../../../articles/openai/2023/45f5df091824b27c1869/README.md) | 大模型 | [PDF](../../../articles/openai/2023/45f5df091824b27c1869/files/c84e3a59c7dab251e45434e0b0d3e8abadcea7293f995cf92d32269e7d290398.pdf?raw=1) |
 | 2023-10-22 | [一致性模型直接训练的改进方法与图像生成评估](../../../articles/openai/2023/f46017bf5f77e5177263/README.md) | 大模型 | [PDF](../../../articles/openai/2023/f46017bf5f77e5177263/files/2c77b5ae689be478b2afe9f3a8149b4e4755a357c67be0a0c96fa06ac0d45b31.pdf?raw=1) |
 | 2023-06-20 | [大语言模型辅助 Polis 大规模公共讨论的机会与风险](../../../articles/openai/2023/25ee161a9d20c8278065/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2023/25ee161a9d20c8278065/files/314c46f18cdd28187e25cafcb05ff2db45388571efc34312a4fe3e4887531c4b.pdf?raw=1) |
 | 2023-05-31 | [一致性模型：单步图像生成、扩散蒸馏与零样本编辑](../../../articles/openai/2023/c129e904a22d86f9e0a4/README.md) | 大模型 | [PDF](../../../articles/openai/2023/c129e904a22d86f9e0a4/files/b36df36eb96abcad5ad67173952258c34f2ba0624c15acaaf38bebf855074043.pdf?raw=1) |
@@ -309,7 +309,7 @@
 | 2017-03-20 | [通过域随机化将仿真视觉模型迁移到真实机器人](../../../articles/openai/2017/ee4f3b9eabf9f86e46ae/README.md) | 其他 | [PDF](../../../articles/openai/2017/ee4f3b9eabf9f86e46ae/files/3fc98c5f4cea050686d45858e647e1b704492121fdae80f8fcd5d560c107f11f.pdf?raw=1) |
 | 2017-03-19 | [机器学习黑盒对抗攻击：替代模型、迁移性与防御评估](../../../articles/openai/2017/0d459f76f215bd181b3c/README.md) | 其他 | [PDF](../../../articles/openai/2017/0d459f76f215bd181b3c/files/419a0e682c93778368e86fb202496dbf62b31e2f4b1461889a6920b963ecd0bc.pdf?raw=1) |
 | 2017-03-04 | [VLAE变分有损自编码器：控制潜在表示并改进密度估计](../../../articles/openai/2017/5db705aef71065c80fc8/README.md) | 大模型 | [PDF](../../../articles/openai/2017/5db705aef71065c80fc8/files/717c685fdd7ed18cae250c226a3d25452f33d12f1aba857c2800aac622d38099.pdf?raw=1) |
-| 2017-03-03 | [PATE：通过教师集成与半监督知识迁移保护训练数据隐私](../../../articles/openai/2017/aeb570ef37f3e1be6cd6/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2017/aeb570ef37f3e1be6cd6/files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf?raw=1) |
+| 2017-03-03 | [PATE：通过教师集成与半监督知识迁移保护训练数据隐私](../../../articles/openai/2017/aeb570ef37f3e1be6cd6/README.md) | 大模型 | [PDF](../../../articles/openai/2017/aeb570ef37f3e1be6cd6/files/17bae267d8ad7183b5c1e2e0bea8b090c95d03dfb2594e65a51039040431be18.pdf?raw=1) |
 | 2017-02-11 | [物理世界中的对抗样本：ICLR 2017 工作坊技术报告](../../../articles/openai/2017/6933b6c40c04d873f27b/README.md) | 其他 | [PDF](../../../articles/openai/2017/6933b6c40c04d873f27b/files/0d473a870b4b5e2db806cdf17034ce8b9847de9932bdd89cea96249a0ff2ffbc.pdf?raw=1) |
 | 2017-02-08 | [神经网络强化学习策略的对抗扰动与跨模型迁移评测](../../../articles/openai/2017/3457d97372618d887c8a/README.md) | 其他 | [PDF](../../../articles/openai/2017/3457d97372618d887c8a/files/020f43c7a196e1ea9bb967ea48b5a1010f99e616f0df041a64391b03edf228d7.pdf?raw=1) |
 | 2017-01-19 | [PixelCNN++：离散逻辑斯蒂混合似然与多尺度图像生成改进](../../../articles/openai/2017/e4fab26acf008ff2e7b2/README.md) | 大模型 | [PDF](../../../articles/openai/2017/e4fab26acf008ff2e7b2/files/29b8572b2458ec6dc06db60512893a7566ef4d26ef758b474d1323e4dfb3146a.pdf?raw=1) |
@@ -352,7 +352,7 @@
 | 未标注日期 | [GPT-1 技术报告：生成式预训练提升语言理解](../../../articles/openai/undated/a3e86ad05f37e40d21b6/README.md) | 大模型 | [PDF](../../../articles/openai/undated/a3e86ad05f37e40d21b6/files/eb81a65e0856bd38e855e1f1de6ee12e7c3eb92ae05c8270d345a475beb631d0.pdf?raw=1) |
 | 未标注日期 | [MentalHealthBench：由专家参与构建的真实心理健康对话评测基准报告](../../../articles/openai/undated/9dc9e53a1508abcbef58/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/undated/9dc9e53a1508abcbef58/files/f4ce5da8db2c7c3ec3512363f57b82a07367b30eb1b5ff20f0349f09bfcabd75.pdf?raw=1) |
 | 未标注日期 | [块稀疏权重 GPU 内核技术报告（OpenAI Blocksparse）](../../../articles/openai/undated/95a11760f1d043d37492/README.md) | 大模型 | [PDF](../../../articles/openai/undated/95a11760f1d043d37492/files/ecf084f288f8081c55937eb3be6f9712a14c4249157c5ad8d036a9bf8af964f9.pdf?raw=1) |
-| 未标注日期 | [gpt-oss 开源权重模型最坏情况前沿风险评估报告](../../../articles/openai/undated/942906dc215a7715d15d/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/undated/942906dc215a7715d15d/files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf?raw=1) |
+| 未标注日期 | [gpt-oss 开源权重模型最坏情况前沿风险评估报告](../../../articles/openai/undated/942906dc215a7715d15d/README.md) | 大模型 | [PDF](../../../articles/openai/undated/942906dc215a7715d15d/files/dbd97a15deaa6c37976ef809c10879213b39115c51b98f1cf645fd33129e66d7.pdf?raw=1) |
 | 未标注日期 | [AI Consult：内罗毕初级诊疗中基于 LLM 的临床决策支持真实世界研究报告](../../../articles/openai/undated/8e9e684cd2650cb91943/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/undated/8e9e684cd2650cb91943/files/87cb6fc939fd47a19e3f8d89010fe91254b00040b7a167aa81bf257914b38080.pdf?raw=1) |
 | 未标注日期 | [OpenAI报告：用思维链监控推理模型的奖励作弊及其导致隐蔽化的风险](../../../articles/openai/undated/8b00be44385b0bc24319/README.md) | 大模型 | [PDF](../../../articles/openai/undated/8b00be44385b0bc24319/files/e7fbf0be0c9722ce8342303419cada7098bb29d53f96cc647dcab12684a0267a.pdf?raw=1) |
 | 未标注日期 | [一阶元学习算法报告：Reptile的方法、理论与少样本评估](../../../articles/openai/undated/7f84fa715e690339a4bf/README.md) | 其他 | [PDF](../../../articles/openai/undated/7f84fa715e690339a4bf/files/cee317b913e935d1f7d3389d43446d59fb7b68f18386835032d4d5094ba5930a.pdf?raw=1) |

@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "These results show that GRAM enables robust capability removal via architectural separation during training."
   },
-  "classification_input_hash": "da5cb63a920ff51daf181905213d3c85db973cb2704276ab7fc2d6798bd84a20"
+  "classification_input_hash": "2ba9bbcfa9f7d7774124f688511922f45619e8ad2e48e7aa33351c3898252134"
 }

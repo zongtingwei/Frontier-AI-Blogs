@@ -51,7 +51,7 @@
   "file_updated_at": "2026-11-13T15:01:51+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "life-sciences": "The estimands are the parent-specific ancestry-A fractions and single-pulse admixture times."
+    "life-sciences": "The re-\nquested output contains four target quantities: the ancestry-A fraction and single-pulse admixture\ntime for the lower-A parental haplotype and for the higher-A parental haplotype."
   },
-  "classification_input_hash": "85c1ba34fd1a946c156d1e4126187679a37b968c2891734ff31c4351ebb7f944"
+  "classification_input_hash": "315a31a0100bc24a812aee5a433e4657d635a94c6bfd6bd00ad638e950ce67d5"
 }

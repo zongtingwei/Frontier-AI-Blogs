@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Our contribution is in\nbuilding a novel, descriptive image captioning system and measuring the impact of using synthetic\ncaptions when training generative models."
   },
-  "classification_input_hash": "916335c7f4d162f79bfc4e0fdac2b28db8e679deb05f7c7cbf913c0a756de48f"
+  "classification_input_hash": "55518bb6cb92af7dc941016510511850fce1cb584e369d6efab26f690c95ce25"
 }

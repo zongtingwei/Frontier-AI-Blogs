@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "All large-scale models are finetuned from the base GPT-4 model (OpenAI, 2023)."
   },
-  "classification_input_hash": "af74ca049730ae2c463207e3fdb93077a05c6433271e9e234163b802c08e2907"
+  "classification_input_hash": "107078e32f039aae15bc360d86d5b0ee68d70c6754145b03858fd8f76b3e5bdc"
 }

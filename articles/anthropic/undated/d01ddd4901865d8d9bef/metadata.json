@@ -54,16 +54,14 @@
   "content_updated_at": "2026-11-13T14:56:37+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:51+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "We assessed Claude Mythos 5.1 for the presence of concerning misalignment-related\nbehaviors, with particular attention to risks that we expect to increase in importance as\nmodel capabilities improve.",
-    "productivity": "AutomationBench27 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow.",
-    "life-sciences": "This assessment looks at models’ ability to assist with molecular biology protocols,\nincluding by using web search tools to find additional details about protocols online."
+    "productivity": "AutomationBench27 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow."
   },
-  "classification_input_hash": "9cd593d9859ebf4805003c7637ce382a008ed9ff35ea78aa6e5a9d39296e7e4b"
+  "classification_input_hash": "a761b75d477575181de2185564afbeb57514ecfb6a8ecb4d0525e6e5056c8137"
 }

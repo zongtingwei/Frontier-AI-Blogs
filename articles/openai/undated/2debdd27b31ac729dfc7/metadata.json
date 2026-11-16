@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "GPT‐Red is trained using self‐play reinforcement learning,"
   },
-  "classification_input_hash": "441f65c7bf9120e38b5090802d76c4094b89c75c1b02525ce3019e6e235c48c2"
+  "classification_input_hash": "e39e4cf1a72697366f8d4289f0391711aa25d59e44fba41cc1746998c5b20746"
 }

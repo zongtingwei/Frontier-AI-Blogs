@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "For each test input, we evaluate whether gpt-oss-safeguard correctly classifies\nthe text under all of the included policies."
   },
-  "classification_input_hash": "d3b08b9c18159ca38530e136ab10f0d59bf011fa07507c3ef6450ea57e875466"
+  "classification_input_hash": "21d18cac20e292926c8252e9d079525335259bdf0d72627b007f69499ed180c5"
 }

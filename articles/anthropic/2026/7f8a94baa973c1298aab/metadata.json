@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "We evaluated the performance of autonomous AI research agents on programmatic viral sequence\nretrieval tasks,",
     "productivity": "This enables efficient resumption of interrupted downloads and\nincremental updates of local NCBI Virus datasets, without redundant data transfer.",
-    "life-sciences": "Advances in virology, immunology, and pathogen genomics increasingly depend on the ability\nto systematically retrieve, filter, and curate viral sequence data at scale."
+    "life-sciences": "To systematically evaluate agentic viral data\n                                                  retrieval, we built VirBench, a manually curated benchmark of 120 queries spanning diverse\n                                                  pathogens, taxonomic levels, and"
   },
-  "classification_input_hash": "f25dd5cb8d2a64db33209488d9ee8feac161803dbb35ee2394cd8a00185aa5ff"
+  "classification_input_hash": "81a08ae214c914bbd5185e2c4c7c5006b2450163c51e46248b8fb3d447a42244"
 }

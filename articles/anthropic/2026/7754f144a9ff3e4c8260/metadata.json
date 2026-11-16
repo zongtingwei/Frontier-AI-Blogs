@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We evaluated five models: the closed frontier models Claude Opus 4.8, Sonnet 5,\nMythos 5, and GPT-5.5, and the fully open-weights GLM-5.2."
   },
-  "classification_input_hash": "411233021418b4b57cf333f0f2c314d5ae2402e6a2e3432e9ebaff91d33c63f2"
+  "classification_input_hash": "aad496fd66918cdc98b888d7ad02ba58fdbdcdf0440113d5012327539273ce3a"
 }

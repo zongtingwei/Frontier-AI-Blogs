@@ -49,15 +49,13 @@
   ],
   "content_updated_at": "2026-11-13T14:56:58+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:59+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "The gpt-oss models are autoregressive Mixture-of-Experts (MoE) transformers [1, 2, 3, 4] that\nbuild upon the GPT-2 and GPT-3 architectures.",
-    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+    "llm": "The gpt-oss models are autoregressive Mixture-of-Experts (MoE) transformers [1, 2, 3, 4] that\nbuild upon the GPT-2 and GPT-3 architectures."
   },
-  "classification_input_hash": "4a505aaff967e9e6cf77005093ceb0394c04618d49b0cb8538c5a2bc8e02b0ba"
+  "classification_input_hash": "8fc447146a7465608a392df6d9c873d6a612a5e081edab07c038507f139a369d"
 }

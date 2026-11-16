@@ -46,15 +46,13 @@
   ],
   "content_updated_at": "2026-11-13T14:55:16+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:55:16+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "The o1 model series is trained with large-scale reinforcement learning to reason using chain of\nthought.",
-    "life-sciences": "We evaluated o1-preview and o1-mini on a suite of biological threat creation evaluations, outlined\nbelow."
+    "llm": "The o1 model series is trained with large-scale reinforcement learning to reason using chain of\nthought."
   },
-  "classification_input_hash": "26bfc9a21cbd15f5e6167a51a798e7fd777b86c40346f198fe6159c7c71cd8b0"
+  "classification_input_hash": "9c05ffcd3a592280337a69ebb79795bd3f8a7dd0624c3e5ee38a0fc1859e666d"
 }

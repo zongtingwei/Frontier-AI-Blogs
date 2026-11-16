@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T02:55:52+00:00",
+  "generated_at": "2026-11-16T06:17:10+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-11-16T02:51:34+00:00",
@@ -520,8 +520,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf",
       "content_hash": "2e3ff767522a4551fffa24e5965485abb6672605afeed2fa1d37c2f2186f2a23",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/eddbb96dadcf8bf2caa1",
       "word_count": 4355,
@@ -798,8 +797,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
       "content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/908cdd2f363a7c16989b",
       "word_count": 1961,
@@ -1155,8 +1153,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf",
       "content_hash": "2e3ff767522a4551fffa24e5965485abb6672605afeed2fa1d37c2f2186f2a23",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/eddbb96dadcf8bf2caa1",
       "word_count": 4355,
@@ -1183,8 +1180,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-6/chatgpt-images-2-6.pdf",
       "content_hash": "d4d1a2275616ea2b0d55185b80431d31a9339e6deb2229f847b4b5b2f3946ec2",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/908cdd2f363a7c16989b",
       "word_count": 1961,
@@ -1239,8 +1235,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf",
       "content_hash": "0c6815f09468132d516099d59ee2bf5772c814a55147c6ce72d9525fa282c650",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/73e5969d23ae23be63c0",
       "word_count": 3111,
@@ -1267,8 +1262,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-1-terra/gpt-6-1-terra.pdf",
       "content_hash": "d8f6918e6c932640035b0d71fbfe08b869aa4c8f9dbb63d7ef06fd186a24945b",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/45e40aaafa12cf5799a6",
       "word_count": 7732,
@@ -1322,8 +1316,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf",
       "content_hash": "30301d136fca51db75c088ee65d899a6eed6b11ffcda3c83ecaf7abefe6098db",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/48b8b78f313a9bda74a1",
       "word_count": 3068,
@@ -1376,8 +1369,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-1-sol/gpt-6-1-sol.pdf",
       "content_hash": "996f95c71808b72712d8be9188730918fcd770118d1902d7c6ea3c82aaf32195",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/64db3e9feb199dc48f5a",
       "word_count": 7573,
@@ -1404,8 +1396,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-5/chatgpt-images-2-5.pdf",
       "content_hash": "b7805d980d6e7d5dee55a6a9cddf748c5530d972f2060bb6b71d9f1b3d073ed2",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/0cfc2a4bf95ad1805d83",
       "word_count": 1680,
@@ -1459,8 +1450,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf",
       "content_hash": "223ba6d62a0cdacec52b40e061752424c684cc8df9eaa0d3050ec14bc9b5b511",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/d170283db76935dac692",
       "word_count": 40531,
@@ -1487,8 +1477,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-6-august-update/gpt-5-6-august-update.pdf",
       "content_hash": "0b70c7d4eec43cf67d56a352c5718d48c1f2f247585baaf64ce5bce25b2ca6be",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/fb39fe1cd5a85bda3cfa",
       "word_count": 3126,
@@ -1515,8 +1504,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf",
       "content_hash": "8176f1ae404619802b1fd6e2771a439e90cb3e602dd0cf832d6d046c296ecb55",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/2d8a643762c5182862cd",
       "word_count": 8168,
@@ -1701,8 +1689,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-6-preview/gpt-5-6-preview.pdf",
       "content_hash": "b20fae1ad4b1549fd60339cf4a4011922de259b6f2dac27e77865f2716190608",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/2a64bad82b9fe860b289",
       "word_count": 7486,
@@ -1893,8 +1880,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-5-instant/gpt-5-5-instant.pdf",
       "content_hash": "817f60ea00a8b9427d06e120479ca0ea3b4f12866aa5296ef3c9c88c1e59e370",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/d9436abebb3166dd113e",
       "word_count": 6521,
@@ -1950,8 +1936,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-5/gpt-5-5.pdf",
       "content_hash": "4dbbed936a36f8d3b91f7474e7a664f7c5fd612c7b35ff557f2d2ef4f2227296",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/eb0251aebc8901effed6",
       "word_count": 14724,
@@ -2033,8 +2018,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/chatgpt-images-2-0/chatgpt-images-2-0.pdf",
       "content_hash": "d1e05cf9f93b1d2dd729905f48dfd4d71dc4cf2779c32bbdb6d92a2516c0f23a",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/416b959d2fcd3aeedb5f",
       "word_count": 1896,
@@ -2087,8 +2071,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-4-thinking/gpt-5-4-thinking.pdf",
       "content_hash": "7dfeae7a0886e6568ce3beb08c33d42684a883c8db1fdcbbbad1ab7e7b2f5eea",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/9132f50381d1e71efd5a",
       "word_count": 11995,
@@ -2115,8 +2098,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-3-instant/gpt-5-3-instant.pdf",
       "content_hash": "cae49ec3d218e62a9db9528a19bfd943ee84567b269ddd98d4aed085cf9b9331",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/e5553c7f30a92455f670",
       "word_count": 1112,
@@ -2143,8 +2125,7 @@
       "canonical_url": "https://deploymentsafety.openai.com/gpt-5-3-codex/gpt-5-3-codex.pdf",
       "content_hash": "da4db611ca3b67a629294704da33a11dbe90211374acbcb231928585d4d314b6",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2026/faf8941320fa365806aa",
       "word_count": 11018,
@@ -2197,8 +2178,7 @@
       "canonical_url": "https://cdn.openai.com/pdf/ac7c37ae-7f4c-4442-b741-2eabdeaf77e0/oai_5_2_Codex.pdf",
       "content_hash": "6d8e0011ccd34102965f513258d42f79741485f08a96a358f60fedb09c37960a",
       "tags": [
-        "llm",
-        "life-sciences"
+        "llm"
       ],
       "path": "articles/openai/2025/f82a8d34e2f57b05c8ba",
       "word_count": 6235,

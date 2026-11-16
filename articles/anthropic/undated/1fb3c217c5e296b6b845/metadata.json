@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "We demonstrate that production LLMs will fake alignment in at least some plausibly realistic setups."
   },
-  "classification_input_hash": "71616fc495284e8dad5730baed42bc5ddcdff0bd27ae6e761cda5d2fc9f642d5"
+  "classification_input_hash": "485aa5a11d2705531250289d4f01f4b55c801c1a0d7000f84ebf9034a3506776"
 }

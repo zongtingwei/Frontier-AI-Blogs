@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:51:52+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:52+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies.",
-    "life-sciences": "For the Cyber and Biological categories, we adapted existing language-model\ncapability evaluations to assess image-generation capabilities."
+    "llm": "This model is a safety-focused multimodal model trained to reason about\nprompt intent and content policies."
   },
-  "classification_input_hash": "cc90dc1073043c8503e8ac954b6dd2eba24d1f999b264c8abe4482ae1d114109"
+  "classification_input_hash": "c785f74c1fc0e4c721133ff9da5894447fab7b6570cc795864a884d8e85d321f"
 }

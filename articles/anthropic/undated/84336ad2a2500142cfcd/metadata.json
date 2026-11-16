@@ -56,5 +56,5 @@
     "llm": "The technical contributions in this paper were developed by a language model, including\nthe Möbius bridge technique, the optimization techniques, and the correctness arguments.",
     "productivity": "The human authors on this paper have validated the results and believe them to be correct\nby designing the numerical calculations and asking a language model to perform the\nexperiments."
   },
-  "classification_input_hash": "5f69636adf4c872c4bc756ba567e3b7b6fa887a1088db45480ba1b2e8e2c4ebc"
+  "classification_input_hash": "9d73f5a036d6dc94304a0bbfa118298d24a44981ff3b107122b9b1d9fe9238ad"
 }

@@ -55,5 +55,5 @@
   "tag_evidence": {
     "llm": "The classifier architecture\ncombines a frozen CLIP image encoder (clip) for feature extraction with a small auxiliary model for\nsafety score prediction."
   },
-  "classification_input_hash": "c4ead2adecdb2b8a688d95e7782c866f0e1848fbbf999ea4b0b58564d7724400"
+  "classification_input_hash": "0e16d567c588d145dd7e4de5646f415a00786f8d77dcc745b7f1db5fc0d057f3"
 }

@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:54:06+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:54:06+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We evaluated GPT-6.1 Terra’s ability to respond safely in sensitive or unsafe agentic scenarios.",
-    "life-sciences": "SHP2 Protein Function Prediction evaluates models’ ability to predict held-out functional assay\nmeasurements for single-amino-acid variants of SHP2."
+    "llm": "We evaluated GPT-6.1 Terra’s ability to respond safely in sensitive or unsafe agentic scenarios."
   },
-  "classification_input_hash": "e6167f07d78391cf6977414e63681197481dcd8556afcd49b62335962702a102"
+  "classification_input_hash": "0fcfd8f6bf1d13ee01fa0dd95bf00874f4db3f3dc20348c33c002b40007d165c"
 }

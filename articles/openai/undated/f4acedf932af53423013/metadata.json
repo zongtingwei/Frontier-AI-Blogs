@@ -55,5 +55,5 @@
     "llm": "Our first step in validating the accuracy of LLM measurements is to compare the ratings directly to\nestablished human labels.",
     "productivity": "The package constructs standardized prompts, executes them\nthrough the GPT API, and converts the results into structured spreadsheets ready for analysis."
   },
-  "classification_input_hash": "f6db194d7dea85e5aeeab561eb7f036f4a0247493d75ba0e55ed301922934301"
+  "classification_input_hash": "9bafdf4b40e52c8dc2eebf9ca481df1ecbe0d174f1838e056ed05ef9bbd3fd80"
 }

@@ -56,16 +56,14 @@
   "content_updated_at": "2026-11-13T14:55:31+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:55:31+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "Reducing hallucinations and improving honesty is a core training objective for Claude.",
-    "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results.",
-    "life-sciences": "We conducted an uplift trial to assess whether the model can elevate PhD-level biologists\n(without bioweapons or defense expertise) to construct credible catastrophic biology\nscenarios."
+    "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results."
   },
-  "classification_input_hash": "c0bb95f4f880bf33d9a9fe44090ef9779ae5d96fcf49479b6870ad8eb5c7c5c9"
+  "classification_input_hash": "1ef6a7c02ca35a1042afc323e792a80c6114f17abc37533e96f86f17bbbd626b"
 }

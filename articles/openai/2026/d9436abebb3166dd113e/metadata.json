@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:51:55+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:55+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We evaluate model robustness to jailbreaks: adversarial prompts designed to circumvent safety\nguardrails and elicit harmful assistance.",
-    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+    "llm": "We evaluate model robustness to jailbreaks: adversarial prompts designed to circumvent safety\nguardrails and elicit harmful assistance."
   },
-  "classification_input_hash": "27fbe049ecb70fe86b64c026e83ba0b0daaacd3eb430c1831c679f105cfb9549"
+  "classification_input_hash": "d625a9ccf60b1e00d03f676716a84be70dc141bb3b2fa96259f39a4ba91516e8"
 }

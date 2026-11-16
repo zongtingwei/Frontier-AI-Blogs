@@ -51,7 +51,7 @@
   "file_updated_at": "2026-11-13T15:01:51+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "life-sciences": "A Wright–Fisher model describes allele-frequency evolution by selection followed by random genetic\ndrift."
+    "life-sciences": "This\ncase study asks an analyst to estimate the positive haploid selection coefficient for the more strongly\nselected of two loci from four compressed tables: two per-locus read-count time series, a variant-\norientation table, and a time-varying effective-population-size schedule."
   },
-  "classification_input_hash": "1fd3652a3195f45ddcb19cbe8650192efa22f4a8cb97803e32982df8b4102bb9"
+  "classification_input_hash": "217d19cd9c21bbed9ea12cf787d76bf54e4082f1b1d42e2c398966f1d10d8414"
 }

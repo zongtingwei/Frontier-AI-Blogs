@@ -55,5 +55,5 @@
   "tag_evidence": {
     "llm": "BrowseComp can be seen as an incomplete but useful benchmark for agents that browse the internet."
   },
-  "classification_input_hash": "a222327fc9399efbdba7aad225655999ebed7a41d53af90dd0256590aca1c995"
+  "classification_input_hash": "23be922b79ee80bfc1bf8b1e81e983de00e6dfd9d324ec225f89050373a6f708"
 }

@@ -49,16 +49,14 @@
   "content_updated_at": "2026-11-13T14:52:36+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:36+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "We assessed Claude Sonnet 5 for the presence of concerning misalignment-related \n behaviors",
-    "productivity": "Tasks mirror actual professional work products including \n documents, slides, diagrams, and spreadsheets.",
-    "life-sciences": "We evaluated the model’s ability to understand the relationship between biomolecular \n structure and function."
+    "productivity": "Tasks mirror actual professional work products including \n documents, slides, diagrams, and spreadsheets."
   },
-  "classification_input_hash": "8fda4ea6e5f3ea45d726d1401577e4f12dac2dc69a4c1517be7d942f72651822"
+  "classification_input_hash": "ecba2364ed6f62cd7e268859384a40c0baf4d786d836affce7e3940e51ae86d3"
 }

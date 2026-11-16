@@ -54,14 +54,12 @@
   ],
   "content_updated_at": "2026-11-13T15:05:16+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:05:16+00:00",
   "tag_evidence": {
-    "llm": "Our work aligning Astra spans the entire training stack.",
-    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal\n     setting, we evaluate models on a set of 322 virology troubleshooting questions from\n     SecureBio."
+    "llm": "Our work aligning Astra spans the entire training stack."
   },
-  "classification_input_hash": "4273c9c911e3f307a5a33e1591d42c77eb49c566af629a265908f2fe51663e77"
+  "classification_input_hash": "4f270c05a935d1e518c538bf241c6d41ad6ec384c9a7a2bfc6571143bb08b799"
 }

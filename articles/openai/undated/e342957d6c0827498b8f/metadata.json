@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "We then chose one of two pre-training objectives, auto-regressive next pixel prediction or masked pixel prediction."
   },
-  "classification_input_hash": "497c620d0e7ddd50546338c5761e0bb91ffc418a05429b4464cb11cdbcad14d2"
+  "classification_input_hash": "380be22510d0d29195e2fb814ca38e2084728f8b2525fed45a4560953f2f0376"
 }

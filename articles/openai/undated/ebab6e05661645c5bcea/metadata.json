@@ -60,15 +60,13 @@
   ],
   "content_updated_at": "2026-11-13T14:54:49+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:54:49+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "RLHF fine-tuning makes our models significantly safer.",
-    "life-sciences": "The model is also\nable to identify mutations that can alter pathogenicity."
+    "llm": "RLHF fine-tuning makes our models significantly safer."
   },
-  "classification_input_hash": "84730b89d18d7064c1a5fd8511f1c43a79226a81c61ec5fbc91005566fbdc1c6"
+  "classification_input_hash": "4b1794e4aa4b6bf7b7e9d278c6ad3819ca1d857b570b2230a0693b2cbf764849"
 }

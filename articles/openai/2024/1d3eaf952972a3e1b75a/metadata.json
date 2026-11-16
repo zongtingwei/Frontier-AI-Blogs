@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "train a 16 million latent autoencoder on GPT-4 activations for 40 billion tokens."
   },
-  "classification_input_hash": "0a996ae7cc043f2cb3a60da3f065e77facf982e07661170cc50ef76dc470a567"
+  "classification_input_hash": "1c20f8333c4166d8fdcd2cbc0ada71205543faf59ac5f945e4558cf6ac94451a"
 }

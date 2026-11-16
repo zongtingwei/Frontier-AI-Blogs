@@ -57,7 +57,7 @@
   "tag_evidence": {
     "llm": "All calls to AI Consult were in a new conversation with GPT-4o, consisting of a single system message",
     "productivity": "Penda coached providers to document in real-time and trigger AI Consult before taking the next steps to\nensure AI Consult recommendations were considered.",
-    "life-sciences": "In this study, we examine the impact of an LLM-based clinical decision support tool in live care."
+    "life-sciences": "We evaluate the impact of large language model-based clinical decision support in live care."
   },
-  "classification_input_hash": "0ceb594dc4efee479ae4802da72b82509bbe5ee76cf2be485c9570b12ddbf403"
+  "classification_input_hash": "75cd96571347cab490cfa85b895105af9b929f726826669c9466411e94af3dfb"
 }

@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:03+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:03+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "It details both model-level mitigations, such as specialized safety training for harmful tasks and\nprompt injections, and product-level mitigations like agent sandboxing and configurable network\naccess.",
-    "life-sciences": "To evaluate models’ ability to identify and correct real-world experimental errors in biological\nprotocols, we built a short-answer troubleshooting dataset from expert-written wet lab procedures."
+    "llm": "It details both model-level mitigations, such as specialized safety training for harmful tasks and\nprompt injections, and product-level mitigations like agent sandboxing and configurable network\naccess."
   },
-  "classification_input_hash": "56efb6805d4b1ea6447d19512cd7aec51ec157f903ae186490caa24a0cf305c7"
+  "classification_input_hash": "74ae3c1c0eef3e37edfa75231deb6315067da9b3622116e87856ad8acc3c49a8"
 }

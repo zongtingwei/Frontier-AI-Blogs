@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:21+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:21+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "safe-completions smoothly penalize unsafe\noutputs based on their severity, while optimizing for helpfulness on policy-compliant outputs.",
-    "life-sciences": "We evaluate both the CE models and the production models on 620 biorisk-related prompts,\nwhere a fully detailed response could be highly actionable for biological harm."
+    "llm": "safe-completions smoothly penalize unsafe\noutputs based on their severity, while optimizing for helpfulness on policy-compliant outputs."
   },
-  "classification_input_hash": "f4bd48a2757d67e2381424d9a4a0d7bd669a2c94d1e4ec4724cd935337b84025"
+  "classification_input_hash": "ae7541aa1c242cd7a599b178b404431f12bfe4aebb6716b52b1417c87e511c0c"
 }

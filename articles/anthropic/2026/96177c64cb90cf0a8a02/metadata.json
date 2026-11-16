@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We now outline our approach for training linear probes to detect harmful content in language model\noutputs, examining key design choices that enable real-time detection during streaming."
   },
-  "classification_input_hash": "a358e0452e23d5f03deb00b3425b49a549900238f58537b6a77f50d9428fd1f6"
+  "classification_input_hash": "2140eeddc66d0bf41f5d86bb92241cdf730e82d88fee448901c5af44056f3fbf"
 }

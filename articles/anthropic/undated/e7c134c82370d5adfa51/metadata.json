@@ -55,5 +55,5 @@
     "llm": "A team of Claude agents working in parallel wrote the statements, checked one another’s\nstatements, and proved them.",
     "productivity": "The morning after the final\ncard closed, the team recompiled all 29,511 cards from source outside the platform, and the next\nday built the whole tree as a single Lean project."
   },
-  "classification_input_hash": "5fc69ed33535c713979bc14db791e90f342991c6065ed5359fc55ba35b738a4e"
+  "classification_input_hash": "6f34bddb4644a7c50bbeac0ceb84d967a9120203fcc69df3ac0247481da4db0c"
 }

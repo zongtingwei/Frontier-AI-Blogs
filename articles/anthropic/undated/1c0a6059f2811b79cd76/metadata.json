@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "We can also use SHADE-Arena to measure the capability of current frontier LLMs to identify attacks."
   },
-  "classification_input_hash": "7e21daa7007a7807863f635e2fa0f68011f7fdd14cca8728aafb349e88f0cd07"
+  "classification_input_hash": "1c1fc0989326abdef5084717e0ea89f24840927b41dad238e0b5984f74535a9b"
 }

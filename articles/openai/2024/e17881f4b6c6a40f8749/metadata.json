@@ -46,15 +46,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:58+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:58+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "The o1 large language model family is trained with reinforcement learning to perform complex\nreasoning.",
-    "life-sciences": "We evaluated o1 on a suite of chemical and biological threat creation evaluations, outlined below."
+    "llm": "The o1 large language model family is trained with reinforcement learning to perform complex\nreasoning."
   },
-  "classification_input_hash": "1e804db1c79f80f70ac365dd0b59b53df5d2f77be4c411b891f3dea0e1fb6314"
+  "classification_input_hash": "50ca1edb4605a5da6ed9a6e03920fb4079e8fa195c9a6c92ca33ca19669c1d7b"
 }

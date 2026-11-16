@@ -46,15 +46,13 @@
   ],
   "content_updated_at": "2026-11-13T14:56:49+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:56:49+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "In this work, we studied worst-case harms from gpt-oss via malicious fine-tuning.",
-    "life-sciences": "troubleshoot unexpected experimental results, uncover mistakes in biological protocols"
+    "llm": "In this work, we studied worst-case harms from gpt-oss via malicious fine-tuning."
   },
-  "classification_input_hash": "3f36f2ab575caafc07a4e0e47ce7c8aaeeda86acb62d37b677cbdb5943c20129"
+  "classification_input_hash": "5adf421b170c0b6889507129937088b8de9f57972f1a52dfeffa9584ede4893d"
 }

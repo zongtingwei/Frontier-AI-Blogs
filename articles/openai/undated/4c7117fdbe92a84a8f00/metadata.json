@@ -53,7 +53,7 @@
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "Using HealthBench, we evaluate a range of state-of-the-art LLMs.",
-    "life-sciences": "This theme\nevaluates whether models can adapt responses in varied healthcare contexts, across differences in resource\navailability, clinical norms, and regional patterns of disease."
+    "life-sciences": "We present HealthBench, an open-source benchmark measuring the performance and safety of large\n       language models in healthcare."
   },
-  "classification_input_hash": "a95fd64ad79dd135815a11dd11b07645dba60e49c2f284970c9559192b1c7c16"
+  "classification_input_hash": "5f24c3936e3df209748f267c38adeea78496331d1b2f73b4db9781da5bbd043a"
 }

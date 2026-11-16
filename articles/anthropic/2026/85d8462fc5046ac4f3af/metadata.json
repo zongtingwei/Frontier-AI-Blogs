@@ -46,16 +46,14 @@
   "content_updated_at": "2026-11-13T15:01:20+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:01:20+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "Because this paper studies the behavior of LLM agents, we used LLMs heavily in our experiments.",
-    "productivity": "In the API key environment, 4–16 researchers each ask an agent to complete a queue of jobs of varying\nimportance using a shared overnight API-token budget which is below total demand.",
-    "life-sciences": "In the clinic environment, urgent patients contact a fully booked outpatient clinic over the course\nof a morning and need to be scheduled before their individual deadlines."
+    "productivity": "In the API key environment, 4–16 researchers each ask an agent to complete a queue of jobs of varying\nimportance using a shared overnight API-token budget which is below total demand."
   },
-  "classification_input_hash": "5dcc140d1d2a8906eb155cc01411cd84c556303e353b6cdd985e785312e55cae"
+  "classification_input_hash": "098d1e21cadcdc20f31229eeb4dc592ef1b8a571a2464c0d568c2e12a769a971"
 }

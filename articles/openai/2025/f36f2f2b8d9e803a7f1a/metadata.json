@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:11+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:11+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "ChatGPT agent includes specialized prompt injection robustness training designed to mitigate\nthe risk of prompt injection attacks.",
-    "life-sciences": "To evaluate models’ ability to troubleshoot wet lab experiments in a multimodal setting, we\nevaluate models on a set of 350 fully held-out virology troubleshooting questions from SecureBio."
+    "llm": "ChatGPT agent includes specialized prompt injection robustness training designed to mitigate\nthe risk of prompt injection attacks."
   },
-  "classification_input_hash": "49cae4ddd061ef789617105c4cca305e13998577e960cc3b9f377b5c26116fc5"
+  "classification_input_hash": "57878087909ad7c97d1a2d2ef6199e8dbd8dd09d533ab58bcd67e344dbd42265"
 }

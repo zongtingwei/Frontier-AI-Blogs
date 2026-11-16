@@ -56,16 +56,14 @@
   "content_updated_at": "2026-11-13T14:59:27+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:59:27+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "We evaluated Claude Mythos 5 in a variety of multi-agent configurations.",
-    "productivity": "They had a successful design discussion\nwith Claude, after which Claude implemented an initial version with tests.",
-    "life-sciences": "We evaluated the model’s ability to understand the relationship between biomolecular\nstructure and function."
+    "productivity": "They had a successful design discussion\nwith Claude, after which Claude implemented an initial version with tests."
   },
-  "classification_input_hash": "194c5ef2f55f91d799d9472b049fc423fd50d5b72c3a14c3540d730ce15d1a04"
+  "classification_input_hash": "d4f033c8fc7d06facad9a554bc951731316877e0d35afc49e507590cc2c13fcd"
 }

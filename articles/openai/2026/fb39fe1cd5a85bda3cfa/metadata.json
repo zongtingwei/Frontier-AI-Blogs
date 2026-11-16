@@ -49,15 +49,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:43+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:43+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We evaluate the model’s robustness to known prompt injection attacks",
-    "life-sciences": "dataset from expert-written wet lab procedures. TroubleshootingBench\nfocuses on tacit, hands-on knowledge and uncontaminated procedures"
+    "llm": "We evaluate the model’s robustness to known prompt injection attacks"
   },
-  "classification_input_hash": "23fb693fdf40dd6ae89386bcfcbc6a6964caf7f6796a72478831286408e750a8"
+  "classification_input_hash": "a719c425b1587c27dd7d06ab122a5bdb2181aa6a2bcfbca07775f98771aee8c9"
 }

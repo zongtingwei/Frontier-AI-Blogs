@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We used deliberative alignment to align OpenAI’s o-series models, including o1-preview, o1, and o3-mini."
   },
-  "classification_input_hash": "6c813aa96587c259679de8ad671f5d432233e0043ad02c28c6c8a3cebc06624d"
+  "classification_input_hash": "5a854fb5b7ce5df1e6832c0dc316a416b78ba90e4bac124dd3ec8472d8b65f05"
 }

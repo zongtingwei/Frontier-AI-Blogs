@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "We evaluate a set of frontier general-purpose and domain-specialized language models on LifeSciBench,",
     "productivity": "The tasks cover core research capabilities such as interpreting evidence, analyzing data, designing\nexperiments, troubleshooting results, and communicating scientific conclusions.",
-    "life-sciences": "Its tasks span multiple subfields\nof biology and stages of drug discovery."
+    "life-sciences": "We introduce LifeSciBench, a benchmark of 750 expert-authored tasks designed to evaluate\n     whether language models can handle realistic life science research work."
   },
-  "classification_input_hash": "d5913ed8beca7fec0d144562d9cf59a80c6a3439fdd6cdaf016de642b1f44b25"
+  "classification_input_hash": "a6c63e31f720a3cf0c1f7a49399a75e24b01e530179f9964b75b63d21784e06a"
 }

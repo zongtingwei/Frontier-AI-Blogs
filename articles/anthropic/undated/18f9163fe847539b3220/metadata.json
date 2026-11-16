@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Our Autonomous Replication and Adaption (ARA) evaluations involve the model attempting a\nseries of tasks autonomously in custom environments."
   },
-  "classification_input_hash": "4fc1280c50acb9a988f04903ac4c7b2ab50dbc35a0e735bd4f62cd531c092fcf"
+  "classification_input_hash": "2c0875914979eaadd7c6463f1c82b4df9a8ef4f601bfc55cb3fa0eefa0cddce9"
 }

@@ -57,16 +57,14 @@
   "content_updated_at": "2026-11-13T14:59:43+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:59:43+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "This system card describes Claude Opus 4.6, a large language model from Anthropic.",
-    "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and\ngenerate polished, structured outputs across multiple file types—mirroring the full analyst\nworkflow from raw data to the final deliverable.",
-    "life-sciences": "Assesses ability to execute bioinformatics workflows spanning areas like targeted and\nlong-read sequence analysis, metagenome assembly, and chromatin profiling."
+    "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and\ngenerate polished, structured outputs across multiple file types—mirroring the full analyst\nworkflow from raw data to the final deliverable."
   },
-  "classification_input_hash": "6e294e2d6145cf13f5df63a0c2175bac6e38dd6b081526415e44093705a66585"
+  "classification_input_hash": "2fc704db70c1feebcfbc29eaf36134f8f9f587a3348fd30588f0ce9b7917b067"
 }

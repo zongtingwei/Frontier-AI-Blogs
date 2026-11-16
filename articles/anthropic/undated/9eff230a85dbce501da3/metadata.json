@@ -54,16 +54,14 @@
   "content_updated_at": "2026-11-13T14:53:59+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:59+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "This system card describes Claude Opus 4.6, a large language model from Anthropic.",
-    "productivity": "Real-World Finance is an internal evaluation designed by Anthropic to measure end-to-end \n performance on the kind of work ﬁnance professionals actually produce.",
-    "life-sciences": "Assesses ability to execute bioinformatics workﬂows spanning areas like targeted and \n long-read sequence analysis, metagenome assembly, and chromatin proﬁling."
+    "productivity": "Real-World Finance is an internal evaluation designed by Anthropic to measure end-to-end \n performance on the kind of work ﬁnance professionals actually produce."
   },
-  "classification_input_hash": "bd6d802fdebb529d45831d9840005ae32167dad1ee7be82ef4f07b6635a638d9"
+  "classification_input_hash": "bca403f8d5e1013470daca9f776ff48bdbf66de9f43fa491c0675352e9b1fdfc"
 }

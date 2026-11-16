@@ -55,5 +55,5 @@
     "llm": "We use decoder-only Transformers similar to GPT-2 [20] and GPT-3 [21].",
     "productivity": "We used it to formalize more than 200 theorems and exercises."
   },
-  "classification_input_hash": "3c47717ebfffa89332e606541414ff4b1f3954ace02fa1251ffb45c2ab8e92d2"
+  "classification_input_hash": "ab667312b4679e75f3e6e4904839160288661fb0f0dfee911fe366b651beb4dd"
 }

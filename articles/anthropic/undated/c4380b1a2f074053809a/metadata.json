@@ -48,14 +48,12 @@
   ],
   "content_updated_at": "2026-11-13T15:18:24+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {
-    "llm": "Our alignment assessment, drawing on simulated scenarios, interpretability investigations,",
-    "life-sciences": "Section 4 discussed production of non-novel biological and chemical agents."
+    "llm": "Our alignment assessment, drawing on simulated scenarios, interpretability investigations,"
   },
-  "classification_input_hash": "93699a1cf4b78661987ab2fd093eee55cf3ee158a9f4f08bce1b33605d4eaf7e"
+  "classification_input_hash": "7212da59a2bdec39e4982712d069fe76da0233aefd9700b2b68e7f39e609ccf4"
 }

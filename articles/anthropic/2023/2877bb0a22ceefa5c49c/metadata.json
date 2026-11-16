@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Our findings clearly demonstrate that CoT explanations can be plausible yet systematically unfaithful."
   },
-  "classification_input_hash": "206e411d85a5ca9e3190f92aa1881f62c23418e3ce1907bdecc5227a2222ff95"
+  "classification_input_hash": "5e0685849b9c65e159a6c9bce40e68180426b2cd6ccbf73a3af7b9e4993b8117"
 }

@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:46+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:46+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "In this section, we evaluate model robustness to jailbreaks: adversarial\npromptsdesignedtocircumventmodelrefusaltrainingandelicitharmful\nassistance.",
-    "life-sciences": "MentalHealthBenchisanopenbenchmarkdevelopedwithmentalhealth\nexpertsformeasuringhowAIsystemsrespondinrealisticmentalhealth\nconversations."
+    "llm": "In this section, we evaluate model robustness to jailbreaks: adversarial\npromptsdesignedtocircumventmodelrefusaltrainingandelicitharmful\nassistance."
   },
-  "classification_input_hash": "773a9167676b7e43fd9bbad62a5621d3dddb62e1c1a9d529fe07a14a9be05e4c"
+  "classification_input_hash": "40fa70397f722da1c6a01d103d9e167471de58b381cebe3d17b601de936824ec"
 }

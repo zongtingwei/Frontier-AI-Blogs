@@ -56,16 +56,14 @@
   "content_updated_at": "2026-11-13T14:58:26+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:26+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "This System Card assesses the model’s capabilities and reports many detailed safety\nevaluations.",
-    "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results.",
-    "life-sciences": "We partnered with Dyno Therapeutics, a company focused on using AI to engineer gene\ntherapies, to evaluate model performance on sequence-to-function prediction and design."
+    "productivity": "A core behavioral shift we found is that Claude Mythos Preview can be handed an\nengineering objective and left to work through the whole cycle: investigation,\nimplementation, testing, and reporting results."
   },
-  "classification_input_hash": "c05e451f03c88364daa61d0419be6182ef365c247a565f463f52e04774e7792d"
+  "classification_input_hash": "a5cb8f442e438368415c8f6d9b27f675ad9bfc4706b072750db0f12ab9398bbb"
 }

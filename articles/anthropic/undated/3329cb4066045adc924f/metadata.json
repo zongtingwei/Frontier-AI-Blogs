@@ -49,16 +49,14 @@
   "content_updated_at": "2026-11-13T14:55:08+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:55:08+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "After pretraining, the model underwent substantial post-training and fine-tuning to make\nit an assistant whose behavior aligns with the values described in Claude’s constitution.",
-    "productivity": "AutomationBench25 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow.",
-    "life-sciences": "This section reports evaluations of capabilities that support beneficial life sciences\nresearch. They cover bioinformatics, cell-based assay analysis, biomedical image analysis,\nmedicinal chemistry, protein design, protein understanding, and laboratory protocols."
+    "productivity": "AutomationBench25 is a benchmark from Zapier that measures whether an agent can\ncomplete a realistic end-to-end business workflow."
   },
-  "classification_input_hash": "e3070dcc25faac56bacea105aebb38d7206f25089d2ae2a79c9eccf2f26c1969"
+  "classification_input_hash": "81bd02674215719f593c3d8ba8b528b7a4b05d01ee062ac2a4921581af3c8219"
 }

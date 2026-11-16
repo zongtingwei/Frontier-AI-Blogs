@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T15:00:03+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:00:03+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "We next include the full forecasting details and results for the probability of jailbreaking the model",
-    "life-sciences": "We test for outputs related to two categories of misuse: biological substances and chemical substances."
+    "llm": "We next include the full forecasting details and results for the probability of jailbreaking the model"
   },
-  "classification_input_hash": "92a0c52001cdc87847bd7c47e283cb7b11de94e56f0f7fb500894e1c3495f4cd"
+  "classification_input_hash": "f9f3626f31ceee04d489bc89340a95adfa1e14c9507ab57ec45cac21c946fb2f"
 }

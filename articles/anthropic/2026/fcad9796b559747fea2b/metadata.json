@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Introspection adapters (IAs) change LLMs to report their own learned behaviors."
   },
-  "classification_input_hash": "e0dcf7f56971b21cc54fd8468aed287cbff1e075c2ec1a3ab30275c67faac75e"
+  "classification_input_hash": "4c7e91e465d1010a0eeefb32ec46d187b033a4782994de53e4f43dfd0cb6f0aa"
 }

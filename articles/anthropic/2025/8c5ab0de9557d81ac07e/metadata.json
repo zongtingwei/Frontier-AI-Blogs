@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We introduce a technique, inoculation prompting, that reduces unwanted behavior learned during\nfine-tuning, while limiting disruption of learned capabilities."
   },
-  "classification_input_hash": "32d9de9c9c3fc54249638c3638ac242879c7d3237cf99438168f5ae197c29940"
+  "classification_input_hash": "b909958ab9f4f223b56830f882032a73f317c3d738aa330a3333194bd9103b25"
 }

@@ -57,5 +57,5 @@
   "tag_evidence": {
     "llm": "Unlike DALL·E, which operates as a diffusion model, 4o image generation is an autoregressive\nmodel natively embedded within ChatGPT."
   },
-  "classification_input_hash": "72d133bb3b2af938ccafc28376a54e8ac6c3693e4613837fd46080a5405203a1"
+  "classification_input_hash": "6508f19d69933dfa09150018785142a4ef3252c2f3d0c31a070803118813e977"
 }

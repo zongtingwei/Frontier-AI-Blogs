@@ -66,5 +66,5 @@
   "tag_evidence": {
     "llm": "The threat actor utilized our model to assist in developing the malware iteratively, by\ncontinually requesting ChatGPT to implement further specific features."
   },
-  "classification_input_hash": "173bebb296c4d22688e6a41eba2e00ef148d70f2363804fd86de77271f49b4fa"
+  "classification_input_hash": "5c54ec6bad485e722e38321e5bdf1fcd1da13ca3ac479d66e7fda516120ed6fa"
 }

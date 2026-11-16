@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Figure 26: Scatter plot of Claude 3.7 Sonnet internal monitor\nsuspicion scores versus Claude 3.5 Sonnet external monitor\nsuspicion scores."
   },
-  "classification_input_hash": "7fa1b175c61e865cf57531c0bd08d8eab52a5604fd6773b17e16695467802692"
+  "classification_input_hash": "1dbbeae1c69f24d5d19434563113e357048d8dba5c3229fec72fb763503219da"
 }

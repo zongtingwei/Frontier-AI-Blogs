@@ -46,14 +46,12 @@
   ],
   "content_updated_at": "2026-11-13T15:18:24+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {
-    "llm": "We validate our classification schemas by comparing model predictions against human labels on a held-out evaluation set.",
-    "life-sciences": "Users consulted the AI compulsively across 50-200+ exchanges for every health-related decision, frequently asking"
+    "llm": "We validate our classification schemas by comparing model predictions against human labels on a held-out evaluation set."
   },
-  "classification_input_hash": "f9e8ffb358bf9cedd28830ed0c6f6fdaf5dc0e7d29f51acb6398ef145e1eaf13"
+  "classification_input_hash": "2c0ee9b4b3b12b01b1e86420d4fa5c389b9328bc409b9bf0bf18d6f5a159153c"
 }

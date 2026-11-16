@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We use the unclipped GRPO loss to fine-tune GPT-OSS-120B."
   },
-  "classification_input_hash": "6ecd6b210b61c6cf269852bd4ff7389cafe213c757c6efca931a9e424bf5e93c"
+  "classification_input_hash": "0651dc3272a91b7bb2333240ac1ba708e9ad9421ba0ba0782b48734de9de03a2"
 }

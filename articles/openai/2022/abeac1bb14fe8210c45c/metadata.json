@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Next, a point cloud diffusion stack conditions on this image to produce a 3D RGB point cloud."
   },
-  "classification_input_hash": "eac7ebb36f2b75cb3eb89e9f7d459ed9b4d45b152882cfba14532d3cac80ad5a"
+  "classification_input_hash": "53a29a8910ea6b83acb7230ab323b962c8ddcc6cecd68dcff4041a2b1de673e9"
 }

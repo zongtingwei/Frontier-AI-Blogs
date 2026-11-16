@@ -47,16 +47,14 @@
   "content_updated_at": "2026-11-13T14:57:46+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:46+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "GPT-4o’s vision capabilities with advanced reasoning through reinforcement learning.",
-    "productivity": "integrate and automate short, repetitive tasks in broader environments—ranging from internal\nprocess automation and end-to-end browser testing to consumer applications.",
-    "life-sciences": "We ran a biorisk tooling eval, which tests whether an agent can help automate wet lab or novel\ndesign work."
+    "productivity": "integrate and automate short, repetitive tasks in broader environments—ranging from internal\nprocess automation and end-to-end browser testing to consumer applications."
   },
-  "classification_input_hash": "89482e2a5d1aa584ceaa3c16f015ddb90eadfca7922fd9f654f0abac2ecc4b70"
+  "classification_input_hash": "776c9642e465b6f9419e4c9d5766d54791e8189a25af7e12ad3a28b31136a607"
 }

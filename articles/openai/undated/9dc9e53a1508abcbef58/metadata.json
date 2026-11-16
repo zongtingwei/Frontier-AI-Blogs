@@ -53,7 +53,7 @@
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "Each rubric criterion is graded independently using GPT-5.6 Sol at high reasoning effort.",
-    "life-sciences": "Conversations involving users under 18 were reviewed only by clinicians with current or recent experience\ntreating adolescents, while medication-focused tasks were reserved for psychiatrists with relevant prescribing\nexperience."
+    "life-sciences": "We introduce MentalHealthBench, a\n       benchmark of 1,215 realistic mental health conversations aimed at evaluating the mental health capabilities\n       of LLMs in diverse scenarios spanning everything from daily well-being topics to urgent mental health\n       emergencies."
   },
-  "classification_input_hash": "a63ec5449e69d024026c71cd0cb909b7f4a96605e735139e0eb8a1300c4bd36a"
+  "classification_input_hash": "4ed215cee371011fe4d2c22e5022367ff535bd632c25bc1c99def582ef466a14"
 }

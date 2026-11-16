@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We have presented OT-GAN, a new variant of GANs where the generator is trained to minimize\na novel distance metric over probability distributions."
   },
-  "classification_input_hash": "cf89a3c8808a32bcef3c44a49cdd9a3b405bb8a0a187294d8fb85282961c567f"
+  "classification_input_hash": "962b2a0d42a3719cba30d39ae866e5b590454ee68881b11b1c6d0cc1079efc24"
 }

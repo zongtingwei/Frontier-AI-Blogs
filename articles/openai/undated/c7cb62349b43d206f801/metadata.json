@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "Coding agents were most effective when the intended result could be checked against an external reference,",
     "productivity": "The intervention consisted of a backend rewrite/migration of a mature, numerically sensitive scientific\nlibrary, followed by targeted feature development (multi-GPU training) on a pre-release branch.",
-    "life-sciences": "Hifiasm was developed by Cheng et al. in 2021 for haplotype-resolved de novo genome assembly."
+    "life-sciences": "we present an exploratory field report of eight early case studies in the application of\n          LLM agents to scientific computing across a range of project scopes, from lightweight maintenance tasks\n          to full performance-oriented rewrites of"
   },
-  "classification_input_hash": "5c791ab70c82c29669fe60e40eea78d42b6b87dcfd1b4af70f32daadc7bd3199"
+  "classification_input_hash": "80b38600f5b2a0d02ca1e7613197354633c4f62020e5e51ed9b52215b06b79fb"
 }

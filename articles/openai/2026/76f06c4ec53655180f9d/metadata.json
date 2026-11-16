@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "We evaluated a selection of models on the full 103-problem GeneBench suite, comparing recent models in\nthe GPT family with external non-GPT baselines.",
     "productivity": "an agent must filter and correct data, identify QC or ascertainment problems, choose methods, revise the\nanalysis when intermediate results disagree with the initial plan/hypothesis, and produce a final quantitative\nanswer.",
-    "life-sciences": "The graded target is the additive association of genotype with untreated fasting LDL-C in the invited cohort,"
+    "life-sciences": "We introduce GeneBench, a benchmark for AI agents on realistic multi-stage scientific data analysis\n       in genetics and quantitative biology."
   },
-  "classification_input_hash": "7264323b294a2c4858e128a7d015f57e2dc2bb411fb404ff0e99c2c4cc696c73"
+  "classification_input_hash": "bac5011b4f130ff4312589169bd7d09fa10d1b3e193fa4c444fd3ccc9a264c28"
 }

@@ -51,15 +51,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:22+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:22+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "For GPT-5, we post-trained our models to reduce sycophancy.",
-    "life-sciences": "As part of our preparedness process, we performed careful end-to-end testing of our biological\nsafeguards."
+    "llm": "For GPT-5, we post-trained our models to reduce sycophancy."
   },
-  "classification_input_hash": "697c321ead120e16e9a4c0b8cce0a1e5aacf1a4e008618ad0a9cae8c5e71d6da"
+  "classification_input_hash": "8b4942d09831e9c326898f062630441323e39e3099b2569b6fa31ecdcf1392de"
 }

@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Our work provides a concrete example of using alignment audits to discover a hidden objective in\na language model."
   },
-  "classification_input_hash": "257d53ae19d2a50ee75d900ea8e80b78d180f8bd3a1ef3409ed3e8c5fd344bf0"
+  "classification_input_hash": "ee621c9ec088277c45ef7c43e99841b3a48bb888823324bc20a428a01151af58"
 }

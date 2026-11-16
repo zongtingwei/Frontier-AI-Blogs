@@ -55,5 +55,5 @@
   "tag_evidence": {
     "llm": "accept image and text inputs and produce text outputs."
   },
-  "classification_input_hash": "60b7ef59c4c35828964949552a5cf4569af367034e9b1ae5ddc6302a6aec64eb"
+  "classification_input_hash": "d3ab652693f618dc458b80fcc770b327ee9b2a55038dc2aed3d2cc1e37477792"
 }

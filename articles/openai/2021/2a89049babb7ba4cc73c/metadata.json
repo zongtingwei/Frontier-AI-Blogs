@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Our model is a decoder-only sparse transformer of the same kind described in Child et al. (2019), with broadcasted row and\ncolumn embeddings for the part of the context for the image tokens."
   },
-  "classification_input_hash": "f8170b71f33b0dc0dbfdf4ee9fca69b65adf5facfdaa728c86e5b2640a3de205"
+  "classification_input_hash": "26cdf6dc840e4ff03b665922a390c21333d6e323953f55dbe69556d7158e691f"
 }

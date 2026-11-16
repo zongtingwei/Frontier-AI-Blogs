@@ -17,7 +17,7 @@ def fixture_archive(tmp_path, monkeypatch):
     for module in (pipeline, zh, enrich, en, review, briefing, validate):
         monkeypatch.setattr(module, 'ROOT', tmp_path)
     (tmp_path / 'config').mkdir()
-    for name in ('summary-prompt.txt', 'topics.yaml', 'classification-prompt.txt'):
+    for name in ('summary-prompt.txt', 'topics.yaml', 'classification-prompt.txt', 'report-topic-policy.txt'):
         shutil.copy(Path('config') / name, tmp_path / 'config' / name)
     (tmp_path / 'digests').mkdir()
     records = {}

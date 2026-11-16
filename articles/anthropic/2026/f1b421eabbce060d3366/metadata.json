@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "GRAFT adapts gradient routing [22, 23] to language model post-training."
   },
-  "classification_input_hash": "f47fb3c53316d0c140b0034e3f3436984d0c1eb3a8dcbc4104bd88d5cbe4da8a"
+  "classification_input_hash": "db89e84e387cf24475f3e3366dbd6bb77a5fff6bfbc3b560252f2d5181511da1"
 }

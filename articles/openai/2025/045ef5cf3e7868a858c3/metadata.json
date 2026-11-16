@@ -55,5 +55,5 @@
     "llm": "As language models grow more capable, it is increasingly important to publish challenging, un-hackable software engineering\nbenchmarks.",
     "productivity": "Attempting tasks with o1 before passing failed tasks to freelancers could reduce costs by 1/3 on Diamond IC SWE tasks."
   },
-  "classification_input_hash": "c931bcd4abf834892d413698f920d7560d49ac13f79cd37c244dfbd360e48acb"
+  "classification_input_hash": "2260e8f99ecefc02b3cde34fefc07f33fafc7b81d50ee459741f12567941eb8e"
 }

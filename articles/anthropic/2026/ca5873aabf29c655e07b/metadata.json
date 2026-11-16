@@ -48,16 +48,14 @@
   "content_updated_at": "2026-11-13T15:00:47+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:00:47+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "This system card describes Claude Opus 5, the latest large language model from Anthropic.",
-    "productivity": "Toolathlon is an agentic benchmark of 108 real-world tool-use tasks spanning office\nproductivity, e-commerce and operations, data analysis, and web research.",
-    "life-sciences": "This benchmark assesses a model’s ability to predict how mutations affect a protein’s\nfunction by ranking a subset of mutant protein sequences against the wild type sequence."
+    "productivity": "Toolathlon is an agentic benchmark of 108 real-world tool-use tasks spanning office\nproductivity, e-commerce and operations, data analysis, and web research."
   },
-  "classification_input_hash": "a5f28cb444b4acd43c719910447d8b49eaff82b415275713c15121aabde159d0"
+  "classification_input_hash": "2dc81ebbdd20ff42c716d72d0d8fe2d3e2b368ee2a65488090323c15593a8f47"
 }

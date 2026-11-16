@@ -58,5 +58,5 @@
     "llm": "Clio is a system that\nuses AI assistants themselves to surface aggregated insights across millions of model interactions\nwhile preserving user privacy (Figures 1 and 2).",
     "productivity": "We find that coding and business use cases dominate, with significant\n          activity in areas like debugging code, drafting professional emails, and analyzing business\n          data."
   },
-  "classification_input_hash": "fa88c8acfc0984543ef3ca4f363c0a318d87368e609c0e222c0fdea81d0dc28a"
+  "classification_input_hash": "e47317735db3097ea446399138fe4907ac230d78fe0135b6382be150f329633c"
 }

@@ -55,5 +55,5 @@
   "tag_evidence": {
     "llm": "The internal-only research model is comparable in scale to GPT-5.6 Sol and was trained to advance\npersistence and multiagent collaboration, among other capabilities."
   },
-  "classification_input_hash": "f0cd0d45ac68fcc2fabfe81dd426d13ba81d36181271f8761cbf555050e14156"
+  "classification_input_hash": "ede49978a633838de90e81e08fdbf1286bd18c0400317029e4a74f473f579737"
 }

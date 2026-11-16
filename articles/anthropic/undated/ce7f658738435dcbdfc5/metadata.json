@@ -50,15 +50,13 @@
   ],
   "content_updated_at": "2026-11-13T14:59:11+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:37+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "This system card introduces Claude Haiku 4.5, a new hybrid reasoning large language\nmodel from Anthropic in our small, fast model class.",
-    "life-sciences": "Long-Form Virology Task 1 is composed of two\nparts (Sequence and Protocol Design), each composed of several subtasks."
+    "llm": "This system card introduces Claude Haiku 4.5, a new hybrid reasoning large language\nmodel from Anthropic in our small, fast model class."
   },
-  "classification_input_hash": "7e4665a3959fed7789fef69a14ec5a7ef4bac6077f1d884ef70533ad9c9dddb7"
+  "classification_input_hash": "a77f1c6328830fa5f3630fae6f69be6d13bdc3fb0b23107281f81fe54ed81ecb"
 }

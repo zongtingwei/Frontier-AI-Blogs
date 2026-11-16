@@ -55,5 +55,5 @@
     "productivity": "After ambient subtraction, state recovery, and batch discovery, aggregate corrected CXCL10 and\ntotal UMIs across activated cells within each donor, then fit the Poisson rate model:",
     "life-sciences": "This case study asks an analyst to recover a state-restricted single-cell eQTL effect from a small\npanel of five genes measured in 588 cells across 24 donors."
   },
-  "classification_input_hash": "1bb361e3931fc6a53e287b1b118c3165e72dd24868cba30867d25b96a7246a13"
+  "classification_input_hash": "aef43b7518d8e410c31f0e338883e8cfdd6cff7d2c18db9119cb055d3dc35e3a"
 }

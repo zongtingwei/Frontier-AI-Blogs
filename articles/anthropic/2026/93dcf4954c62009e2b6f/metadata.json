@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "Claude ran every campaign autonomously from one protocol prompt (about 16,000 words)",
     "productivity": "What the campaigns establish is that an AI agent can exercise this expertise autonomously, across 16 targets\nat once and within one to two days.",
-    "life-sciences": "By the integrated call, 354 of the 1,320 designs bound their targets, a hit rate of 26.8%."
+    "life-sciences": "Two independent contract research organizations synthesized every design exactly as delivered and measured its binding,\nwith 15 of the 16 targets giving interpretable measurements."
   },
-  "classification_input_hash": "2d8badd3834ab592e3784e4bf67e772ef2307a030c660a92a34c21571107fa35"
+  "classification_input_hash": "a86f4e87db4cbe8edc0eafb58222d5c73ecbf445a61a0a7356cd2347ef3c5fda"
 }

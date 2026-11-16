@@ -58,5 +58,5 @@
     "llm": "We provide updated\nkey evaluations and results from our safety testing.",
     "productivity": "Our evaluation tests a model’s ability to understand an open source codebase and implement a\npull request, such as a bug fix or new feature, given a natural language description of the desired improvement."
   },
-  "classification_input_hash": "8e65401e0f03638239c2bc7318ce9299428577af3921c981b6b0a76fc74a27eb"
+  "classification_input_hash": "2551752d2a18af2ed90f9db1bda445aed1e15a02877e3240aba14cc6a6cb6021"
 }

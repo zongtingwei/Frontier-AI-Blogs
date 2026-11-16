@@ -54,16 +54,14 @@
   "content_updated_at": "2026-11-13T15:00:03+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:00:03+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "Claude Opus 4.6 is a new large language model developed by Anthropic. In this system card,\nwe describe its characteristics, capabilities, and safety profile.",
-    "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and\ngenerate polished, structured outputs across multiple file types—mirroring the full analyst\nworkflow from raw data to the final deliverable.",
-    "life-sciences": "Assesses ability to understand the relationship between biomolecular structure and\nfunction. Given only structural data and basic tools, the model must answer questions\nabout a biomolecule’s function."
+    "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and\ngenerate polished, structured outputs across multiple file types—mirroring the full analyst\nworkflow from raw data to the final deliverable."
   },
-  "classification_input_hash": "dcad71e1bed6da8ab8b68e1587b5304e2a7eaf6f4f81cd7e632066cb730ccda2"
+  "classification_input_hash": "fc6f2e85b3bb1a2f998223718f4a28814bc385c5c8b002a26281b9a3c3ca9d09"
 }

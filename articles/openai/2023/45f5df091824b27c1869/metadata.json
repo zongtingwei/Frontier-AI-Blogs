@@ -65,15 +65,13 @@
   ],
   "content_updated_at": "2026-11-13T14:56:24+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:56:24+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "A central part of meeting our safety baselines is implementing mitigations to address various\ntypes of model risk.",
-    "life-sciences": "GPT vs search eval: Post-PhD professionals trained in biology (specifically genetics,"
+    "llm": "A central part of meeting our safety baselines is implementing mitigations to address various\ntypes of model risk."
   },
-  "classification_input_hash": "db1ef603c9f3cbcb23e27cf81b3c43abb21f314fbb0f2debaf695876c3f8f42e"
+  "classification_input_hash": "9a68580bd7af3f127b759cb7a2382b9949655ea96b87317248b1df2ffc154d4e"
 }

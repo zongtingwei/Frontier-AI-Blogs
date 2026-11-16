@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:55+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:55+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "This system card outlines how we built and trained GPT-4.5, evaluated its capabilities, and",
-    "life-sciences": "evaluate models on a set of 350 virology troubleshooting questions from SecureBio."
+    "llm": "This system card outlines how we built and trained GPT-4.5, evaluated its capabilities, and"
   },
-  "classification_input_hash": "617a9626fac9edf663d4372fb70db99b6346f847eec034e003aafdb7dac33039"
+  "classification_input_hash": "b4319165938298ab28a3793a32dd2a44d42ff7db7c65dcf40e91ce035e29b687"
 }

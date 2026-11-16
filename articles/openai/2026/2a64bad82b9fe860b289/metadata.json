@@ -58,15 +58,13 @@
   ],
   "content_updated_at": "2026-11-13T14:53:53+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:53+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "Chain-of-thought (CoT) monitorability measures whether a monitor can\ninferparticularpropertiesofamodel’sbehaviorfromitsreasoningtrace.",
-    "life-sciences": "Giventhehigherpotentialseverityofbiologicalthreatsrelativetochemical\nones,weprioritizeourbiologicalcapabilityevaluationsandusetheseas\nindicatorsforHighandCriticalcapabilitiesforthecategory."
+    "llm": "Chain-of-thought (CoT) monitorability measures whether a monitor can\ninferparticularpropertiesofamodel’sbehaviorfromitsreasoningtrace."
   },
-  "classification_input_hash": "06974f2678eed1321730ae987610db9271d395f23b87b186744ed796e888b2db"
+  "classification_input_hash": "12017a3e41bad78f4acb044e438ca02600be6cd6504bc3a7e49adef4cb3a5b79"
 }

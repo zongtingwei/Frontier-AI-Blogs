@@ -57,7 +57,7 @@
   "tag_evidence": {
     "llm": "We have presented HealthBench Professional, a carefully-curated evaluation of large language models on\nclinician tasks with open-ended chat responses and grading via physician-written rubrics.",
     "productivity": "Writing and documentation: note generation, summarization, medical coding, patient messaging, and\n  structured documentation.",
-    "life-sciences": "Care consult: reasoning through differentials, management, and treatment."
+    "life-sciences": "an open\n                                              benchmark for evaluating large language models on real tasks that clinicians bring to ChatGPT in the\n                                              course of their work."
   },
-  "classification_input_hash": "e193b705a0263b2aba35806fa3bdd1a6db691217e10017a235f40976bf1e311d"
+  "classification_input_hash": "05947aa19dafe1c3f4897e04f7b88730e18412bee6631cc91c303bb4144291a6"
 }

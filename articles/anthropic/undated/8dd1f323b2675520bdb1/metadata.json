@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Opus 4.6 to grade the resampled response for sycophancy."
   },
-  "classification_input_hash": "2be8cf0a2717c4a9f50f5d71263dd35c29fd671df4c29a3826402646452e2200"
+  "classification_input_hash": "a6d4baf7f56a2c3697a99f493408de6183702427d0be639762874a5926a93e5a"
 }

@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:51+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:57:51+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "The o1 large language model family is trained with reinforcement learning to perform complex\nreasoning.",
-    "life-sciences": "We evaluated o1-preview and o1-mini on a suite of biological threat creation evaluations, outlined\nbelow."
+    "llm": "The o1 large language model family is trained with reinforcement learning to perform complex\nreasoning."
   },
-  "classification_input_hash": "e9af9115920ac03b23d6838f739b8267e5f89b4b0317cce0e3b9ef95617f50e2"
+  "classification_input_hash": "27febf200653cd9f06e2a1562a1ad7c268d497d049fa1708e8a42054f7f61d8e"
 }

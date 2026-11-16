@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T14:59:14+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:59:14+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "LLMs fine tuned to block harmful interactions related to our threat model while allowing\npermitted ones.",
-    "life-sciences": "Initially they are focused exclusively on biological weapons"
+    "llm": "LLMs fine tuned to block harmful interactions related to our threat model while allowing\npermitted ones."
   },
-  "classification_input_hash": "1b7e408ed2cc1cb210295e9c44a867b3f000b8cc409095ed4a17f502aa791ed2"
+  "classification_input_hash": "310f83fe3f4b44de9e789ee42a739df312288c74f11805154f4c10c61d4b17db"
 }

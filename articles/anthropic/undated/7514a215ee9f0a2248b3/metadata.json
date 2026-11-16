@@ -46,15 +46,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:51+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:51+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "Claude\n \nOpus\n \n4.1\n \nrepresents\n \nincremental\n \nimprovements\n \nover\n \nClaude\n \nOpus\n \n4,\n \nwith\n \nenhancements\n \nin\n \nreasoning\n \nquality,\n \ninstruction-following,\n \nand\n \noverall\n \nperformance.",
-    "life-sciences": "Short-horizon\n \ncomputational\n \nbiology\n \ntasks:\n \nWe\n \nobserved\n \nminor\n \nimprovements\n \non\n \n2\n \nof\n \n6\n \nbioinformatics\n \ntasks\n \nrequiring\n \ntool\n \nuse\n \nand\n \ndebugging."
+    "llm": "Claude\n \nOpus\n \n4.1\n \nrepresents\n \nincremental\n \nimprovements\n \nover\n \nClaude\n \nOpus\n \n4,\n \nwith\n \nenhancements\n \nin\n \nreasoning\n \nquality,\n \ninstruction-following,\n \nand\n \noverall\n \nperformance."
   },
-  "classification_input_hash": "0e1e9fdee3d4a93c8d05606a41f9b6dbd29fe7165e0fa80037e24bcf37b2c587"
+  "classification_input_hash": "5667a98893001da6ae392d33ff39166bd7bc25af697f590cc303dff64432f639"
 }

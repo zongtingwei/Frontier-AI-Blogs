@@ -49,16 +49,14 @@
   "content_updated_at": "2026-11-13T14:55:34+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:55:34+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "We evaluated Claude Opus 5.5’s performance in multi-agent configurations.",
-    "productivity": "Tasks mirror actual professional work products, including\ndocuments, slides, diagrams, and spreadsheets.",
-    "life-sciences": "Developed by LatchBio, this set of evaluations assesses a model’s ability to solve challenging\nreal-world bioinformatics problems."
+    "productivity": "Tasks mirror actual professional work products, including\ndocuments, slides, diagrams, and spreadsheets."
   },
-  "classification_input_hash": "ea501b9e97dacc3bde5f901b379d8c1411f425d83b332c550e9e2abd28d13819"
+  "classification_input_hash": "038f3410ac0092335d36835cf08df9e51f1f8d7c159cf77eafc0ff1e35632510"
 }

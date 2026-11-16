@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "We explore this hypothesis, and find that standard behavioral safety paradigms are ineffective in\nLLMs trained to behave like deceptively aligned models."
   },
-  "classification_input_hash": "93fd7a6307930b15084d8b3403bbe116109899bf358db1f14cf7583281914858"
+  "classification_input_hash": "41950d964d8038dff26bfbb381817cbff2c8cb843077b79c177b6515a604ab03"
 }

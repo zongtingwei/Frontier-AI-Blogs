@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:06+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:06+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "GPT-6 Cyber’s post-training focuses on cybersecurity capabilities and alignment.",
-    "life-sciences": "We tested whether reducing refusals on cybersecurity tasks also made GPT-6 Cyber more willing\nto provide violative biological assistance."
+    "llm": "GPT-6 Cyber’s post-training focuses on cybersecurity capabilities and alignment."
   },
-  "classification_input_hash": "d493e1b2be138b8eda8c366445607f84721303bd98408cc097c9d68c040e746e"
+  "classification_input_hash": "214243e277452e018cc7ddd7fd310ea544ee63123f2e6b04ee2b00a966c6885d"
 }

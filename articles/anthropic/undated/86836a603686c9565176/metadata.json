@@ -65,16 +65,14 @@
   "content_updated_at": "2026-11-13T14:58:51+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:54:24+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "Claude Sonnet 4.5 is a new large language model from Anthropic.",
-    "productivity": "When attempting to fix vulnerabilities, we similarly found that\nautomation-via-self-improvement was an effective strategy to improve the model’s ability\nto write patches and verify their validity.",
-    "life-sciences": "We evaluated our models on a multiple-choice evaluation from SecureBio (VCT) assessing\nvirology-specific knowledge."
+    "productivity": "When attempting to fix vulnerabilities, we similarly found that\nautomation-via-self-improvement was an effective strategy to improve the model’s ability\nto write patches and verify their validity."
   },
-  "classification_input_hash": "32a23f34151bd6c0a64360e8f1a36b3fd193f1d75103258c379bd56465bbf5f8"
+  "classification_input_hash": "2cab174a2d75b9d1d3c061ddd85b944755131139fbec13e960c0273bd71837db"
 }

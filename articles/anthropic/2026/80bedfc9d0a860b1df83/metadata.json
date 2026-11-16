@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Sparse autoencoders decompose model activations into sparse, interpretable features"
   },
-  "classification_input_hash": "64c827534ff5b95bb6567eab9a9e6d057f197f06583961c666f75177c732e12c"
+  "classification_input_hash": "d82840f0970701e207460baf4d90afe5ddaf2e94335f11280ddc7ad57354444a"
 }

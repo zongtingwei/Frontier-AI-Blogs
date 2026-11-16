@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Figure 3. Two 2d factorized attention schemes we evaluated in comparison to the full attention of a standard Transformer (a)."
   },
-  "classification_input_hash": "02c6da7e0530eaf751c0c248559934d7e005e6108c54c167c785a68681be6332"
+  "classification_input_hash": "7d8b09350082e214944b923e6878fc86b1a48f73dd0bd7e2731172c34c265b2e"
 }

@@ -48,15 +48,13 @@
   ],
   "content_updated_at": "2026-11-13T14:57:07+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:01+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We evaluate completions using LLM-based grading models.",
-    "life-sciences": "worked with more than 170 mental health experts to help ChatGPT more reliably recognize signs\nof distress, respond with care, and guide people toward real-world support"
+    "llm": "We evaluate completions using LLM-based grading models."
   },
-  "classification_input_hash": "b24bdc01b0e764dfdc7e0edded91cba0ddb7470ec2d9b2f8fae236fad1e54137"
+  "classification_input_hash": "d3b630752ffd69978b07e3ee5c54cfe4815e0628843fbb3732b88295d80d6a1b"
 }

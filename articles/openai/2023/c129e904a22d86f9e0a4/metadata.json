@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "In all distillation experiments, we initialized the consistency model with pre-trained EDM weights."
   },
-  "classification_input_hash": "0522343520e4fad81d8fd8072ba5657d1ad3f0bc937813180e3d4bdcbc6816df"
+  "classification_input_hash": "9698fff6c67902dc4ad986dc27701bde32483d99646318eb1f7c0a86952ed296"
 }

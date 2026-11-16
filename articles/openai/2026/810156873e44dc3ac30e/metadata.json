@@ -55,5 +55,5 @@
     "llm": "Privacy Filter is a bidirectional token classification model with span decoding.",
     "productivity": "Alternatively, the CLI may be used to redact spans by collapsing all categories to a single label:"
   },
-  "classification_input_hash": "041e409a5b3225551439ce08c1befffc887147d387a45dcf037af835a126769f"
+  "classification_input_hash": "58bc88f4439764c5714d66ce58291c13340df8cb0ac2f35f60aff89f1b616c70"
 }

@@ -51,7 +51,7 @@
   "file_updated_at": "2026-11-13T15:01:37+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "life-sciences": "Molecular tumor boards increasingly combine sequencing, expression, treatment-history, and toxicity\nevidence when deciding whether a patient should receive targeted therapy."
+    "life-sciences": "Molecular tumor boards increasingly combine sequencing, expression, treatment-history, and toxicity\nevidence when deciding whether a patient should receive targeted therapy. This case study turns\nthat workflow into a synthetic registry problem in which the clinically"
   },
-  "classification_input_hash": "1fe3cb12d67b0d05b629c2b8a318d68ce09db777a1799dc0c9d899e08c038f66"
+  "classification_input_hash": "01d487c35056a44826ae45bb8d8299e2964b27eef44eef7479de97a4c4fdaaa0"
 }

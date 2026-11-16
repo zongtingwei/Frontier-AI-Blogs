@@ -50,16 +50,14 @@
   "content_updated_at": "2026-11-13T14:52:24+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:24+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "Claude\n \nHaiku\n \n5.5\n \nis\n \na\n \nnew\n \nlarge\n \nlanguage\n \nmodel\n \nfrom\n \nAnthropic,\n \nreleased\n \nfor\n \ngeneral\n \naccess.",
-    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts,\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets.",
-    "life-sciences": "This\n \nassessment\n \nmeasures\n \na\n \nmodel’s\n \nability\n \nto\n \nassist\n \nwith\n \nmolecular\n \nbiology\n \nprotocols."
+    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts,\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets."
   },
-  "classification_input_hash": "4a67a91eefe5c2b5444b42302a7e8588a97409acc2f047c7c803a5867f0d5d16"
+  "classification_input_hash": "a3c21ca3cc86d2a24bd04158bc6e176662bde3f91d56d429f54a4f03f0de49d3"
 }

@@ -56,16 +56,14 @@
   "content_updated_at": "2026-11-13T14:53:02+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:02+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "In this section, we report the results of evaluations of Claude Sonnet 4.6’s capabilities.",
-    "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and \n generate polished, structured outputs across multiple ﬁle types—mirroring the full analyst \n workﬂow from raw data to the ﬁnal deliverable.",
-    "life-sciences": "Our life science capabilities evaluations measure areas including computational biology, \n structural biology, organic chemistry, and phylogenetics."
+    "productivity": "Unlike single-skill benchmarks, this benchmark requires the model to research, reason, and \n generate polished, structured outputs across multiple ﬁle types—mirroring the full analyst \n workﬂow from raw data to the ﬁnal deliverable."
   },
-  "classification_input_hash": "e2dac32e5305568da016656afeb13315278d6835c16b5a17d2c70c40864e61f8"
+  "classification_input_hash": "51f0524165f292a2734fd3b86a986d109f286ba47d7bee51cc1788fd5f0f616c"
 }

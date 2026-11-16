@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "We introduce HealthBench Professional, an evaluation of LLM performance and safety on clinician-relevant\nprofessional tasks, designed to complement HealthBench’s broader evaluation.",
     "productivity": "Writing and documentation: note generation, summarization, medical coding, patient messaging, and\n  structured documentation.",
-    "life-sciences": "Care consult: reasoning through differentials, management, and treatment."
+    "life-sciences": "We introduce HealthBench Professional, an open\n     benchmark for evaluating large language models on real tasks that clinicians bring to ChatGPT in the\n     course of their work."
   },
-  "classification_input_hash": "aad1b10ff053e524e6ba901cb1053b7d5f7b1ef34fbb1c92ed32777ad319e823"
+  "classification_input_hash": "b5716f2729f38bc2394ffbd852b681f6429f511d4f04f4d40f4e111fa4c37a4e"
 }

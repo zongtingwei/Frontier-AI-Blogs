@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Comparison of cpt-text to previous methods on 11 zero-shot search tasks in the BEIR evaluation suite"
   },
-  "classification_input_hash": "e16c973ef8077ebc3914d8f671a9fb521f79282f8fa9428777b17519f93c88bb"
+  "classification_input_hash": "f13ca3b91a420a4dc07aa81cd3cf589c8e92827f23ffd1c34e9bc9ab831a1a43"
 }

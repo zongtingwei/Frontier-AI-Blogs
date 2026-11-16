@@ -46,16 +46,14 @@
   "content_updated_at": "2026-11-13T15:00:35+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T15:00:35+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
     "llm": "We’ve also built classifiers designed specifically to detect adversarial extraction.",
-    "productivity": "In parallel, the actor used Claude, combined with browser automation agents, to run the\nback office for these procurement efforts.",
-    "life-sciences": "Here, we present five case studies of actors using our models in ways that could support\nbiological weapons development."
+    "productivity": "In parallel, the actor used Claude, combined with browser automation agents, to run the\nback office for these procurement efforts."
   },
-  "classification_input_hash": "2ea32d58688d837d6a3423b301fd888843457f6a73ce801297b85c930a61eeaa"
+  "classification_input_hash": "5ed36585138513c265e62be902a0d883b530eccb510317d8ab8a569ac742ee1f"
 }

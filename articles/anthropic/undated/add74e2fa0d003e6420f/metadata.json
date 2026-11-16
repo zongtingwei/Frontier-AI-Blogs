@@ -52,16 +52,14 @@
   "content_updated_at": "2026-11-13T14:52:21+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:21+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "Claude\n \nSonnet\n \n5.5\n \nis\n \na\n \nnew\n \nlarge\n \nlanguage\n \nmodel\n \nfrom\n \nAnthropic,\n \nreleased\n \nfor\n \ngeneral\n \naccess.",
-    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts,\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets.",
-    "life-sciences": "This\n \nassessment\n \nlooks\n \nat\n \nmodels’\n \nability\n \nto\n \nassist\n \nwith\n \nmolecular\n \nbiology\n \nprotocols."
+    "productivity": "Tasks\n \nmirror\n \nactual\n \nprofessional\n \nwork\n \nproducts,\n \nincluding\n \ndocuments,\n \nslides,\n \ndiagrams,\n \nand\n \nspreadsheets."
   },
-  "classification_input_hash": "c4b6210446d9f8ee7e135ba4ff3f8df7e795a813b59dddd079418e4af51780bb"
+  "classification_input_hash": "4a03695648bd583869728c3d83c3e3ea09ea32d6613db6830843da4e85e52178"
 }

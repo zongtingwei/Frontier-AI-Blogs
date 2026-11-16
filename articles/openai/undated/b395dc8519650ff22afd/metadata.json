@@ -55,7 +55,7 @@
   "tag_evidence": {
     "llm": "We used a Pydantic model to ﬁlter GPT-5-designed experiments for scientiﬁc validity",
     "productivity": "Iterative\nexperimental design, experiment execution, data capture and analysis, data interpretation, and\nnew hypothesis generation were all handled by the LLM-driven autonomous lab.",
-    "life-sciences": "the simultaneous cost- and titer-optimization of cell-free protein synthesis."
+    "life-sciences": "We used an autonomous lab, comprising a large language model (LLM) and a fully automated\ncloud laboratory, to optimize the cost eﬃciency of cell-free protein synthesis (CFPS)."
   },
-  "classification_input_hash": "bbebdd10c8789a9990d66e1a1dcb680311a1258246001cc8c5d8a9ddc5c317fd"
+  "classification_input_hash": "4c461f3948c903b08bc4353991be474dc56b3965278f72037c98eb7a68f5f7be"
 }

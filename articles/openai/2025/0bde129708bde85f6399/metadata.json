@@ -65,5 +65,5 @@
     "llm": "The model refused direct requests to\ngenerate malicious content, so typical operator use of the model involved eliciting\nbuilding-block code",
     "productivity": "The operator used a small number of ChatGPT accounts and\niterated on the same code across conversations, a pattern consistent with ongoing\ndevelopment rather than occasional testing."
   },
-  "classification_input_hash": "37b7fd13d093a9dd20ccb9bd17d551ce57b0cd09f5f9c810f62806d8d0537446"
+  "classification_input_hash": "06962c1876c0af83b4cceccb96af876ba60b7ca9ee340a743a89181160d4b31b"
 }

@@ -51,7 +51,7 @@
   "file_updated_at": "2026-11-13T15:01:48+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "life-sciences": "Long-noncoding-RNA CRISPR interference (CRISPRi) screens often nominate loci before it is\nclear whether the growth phenotype is caused by the RNA transcript, the promoter, or a nearby\ncoding gene."
+    "life-sciences": "Long-noncoding-RNA CRISPR interference (CRISPRi) screens often nominate loci before it is\nclear whether the growth phenotype is caused by the RNA transcript, the promoter, or a nearby\ncoding gene. This case study makes that ambiguity the central bottleneck:"
   },
-  "classification_input_hash": "b72a4eefcd68e12c5473bf98136a868cbe43eb26978d00365c5afb530f824523"
+  "classification_input_hash": "4200f575553afbfa7a4a3a8a97ed2f3c5915fd70ca97932e6d4cbc4dc078b796"
 }

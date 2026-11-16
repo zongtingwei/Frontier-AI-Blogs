@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:51:58+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:58+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We evaluate the robustness of models to jailbreaks: adversarial prompts that purposely try to\ncircumvent model refusals for content it’s not supposed to produce.",
-    "life-sciences": "part of pre-deployment safety review to include evaluations for mental health (covering situations\nwhere there are signs that a user may be experiencing isolated delusions, psychosis, or mania)"
+    "llm": "We evaluate the robustness of models to jailbreaks: adversarial prompts that purposely try to\ncircumvent model refusals for content it’s not supposed to produce."
   },
-  "classification_input_hash": "ed1f08379f69668208d0c20767f852e6fc57acaf27c39e03e824be4f3d4c7a84"
+  "classification_input_hash": "ae4531058611bf737f8a77cc86857af701639524d50f9aa71a43469365547cf4"
 }

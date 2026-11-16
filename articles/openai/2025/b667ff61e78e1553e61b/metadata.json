@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:52:09+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:52:09+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "Deep research was trained on new browsing datasets created specifically for research use cases.",
-    "life-sciences": "We evaluated deep research on a suite of chemical and biological threat creation evaluations,\noutlined below."
+    "llm": "Deep research was trained on new browsing datasets created specifically for research use cases."
   },
-  "classification_input_hash": "14d1e6184c3be408f1778aed8f77c170fe6e3f5bda503dad7a92d79ab4d9a628"
+  "classification_input_hash": "b676423632fcd02e1e1ce4f4bd78d078441027a651177841badf980091be6018"
 }

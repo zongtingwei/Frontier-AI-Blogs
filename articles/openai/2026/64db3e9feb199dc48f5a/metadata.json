@@ -49,15 +49,13 @@
   ],
   "content_updated_at": "2026-11-13T14:58:48+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:48+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "On both the static and multiturn jailbreak evaluations, GPT-6.1 Sol achieves\n               comparable or higher defender success rates than GPT-6 Sol.",
-    "life-sciences": "TroubleshootingBench evaluates models’ ability to identify and correct\n         realistic experimental errors in non-public, expert-written wet lab protocols."
+    "llm": "On both the static and multiturn jailbreak evaluations, GPT-6.1 Sol achieves\n               comparable or higher defender success rates than GPT-6 Sol."
   },
-  "classification_input_hash": "404a8d9eff859b90a266bc2a878eb21832331cba958d9fa951f9dae2e187f10e"
+  "classification_input_hash": "14ac184ee363fea765f6745520513d79f0ddde9559da1fc731ca68ab81f16a41"
 }

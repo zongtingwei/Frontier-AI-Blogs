@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We train LLM assistants on environments from our curriculum and measure whether they learn\ngaming behaviors which generalize to unseen environments."
   },
-  "classification_input_hash": "cda2b368c9e5d143c1f56aaa53fc7629167bd266dc7187f481b98d38d59b0ae9"
+  "classification_input_hash": "653775cc44184653be43c819643cd37109e339cbb83b1707b2ffc19ba118e4fa"
 }

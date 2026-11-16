@@ -26,12 +26,15 @@ def digest(value):
     return hashlib.sha256(value.encode()).hexdigest()
 
 
-def taxonomy(root=ROOT):
-    return (root / 'config/classification-prompt.txt').read_text()
+def taxonomy(root=ROOT, report=False):
+    text = (root / 'config/classification-prompt.txt').read_text()
+    if report:
+        text += '\n' + (root / 'config/report-topic-policy.txt').read_text()
+    return text
 
 
 def signature(rec, root=ROOT):
-    return digest(json.dumps([METHOD, taxonomy(root), rec['id'], rec.get('title'), rec.get('description'), rec['content_hash']], ensure_ascii=False))
+    return digest(json.dumps([METHOD, taxonomy(root, report=rec.get('kind') == 'model_report'), rec['id'], rec.get('title'), rec.get('description'), rec['content_hash']], ensure_ascii=False))
 
 
 def original(rec, root=ROOT):
@@ -118,7 +121,7 @@ def request_batch(batch, key, provider, root=ROOT, review=False, stop=None, over
             draft = read_json(cache_dir / (signature(rec, root) + '.draft.json'), {})
             item['proposed_classification'] = draft.get('result')
         inputs.append(item)
-    prompt = taxonomy(root)
+    prompt = taxonomy(root, report=any(r.get('kind') == 'model_report' for r in batch))
     if overview:
         prompt += '\nClassify only the high-level subject supported by the supplied overview. Do not infer omitted procedures or claim to have reviewed the full report.'
     if any(r.get('kind') == 'model_report' for r in batch):

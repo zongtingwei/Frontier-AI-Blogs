@@ -47,15 +47,13 @@
   ],
   "content_updated_at": "2026-11-13T14:51:56+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:51:56+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "We have continued to scale our\nGPT-Red approach, where we use adversarial training with an automated red-teaming agent to\nstrengthen resistance to malicious instructions while preserving the ability to complete legitimate\ntasks.",
-    "life-sciences": "On the biology model refusal evaluations, GPT-6 Luna (October 29) improves for severe prompts,\nand regresses on dual use prompts."
+    "llm": "We have continued to scale our\nGPT-Red approach, where we use adversarial training with an automated red-teaming agent to\nstrengthen resistance to malicious instructions while preserving the ability to complete legitimate\ntasks."
   },
-  "classification_input_hash": "20fc5277d511cab7e1a94eab6347830fd835f55756c9eca8e7b6c4b2cd82057d"
+  "classification_input_hash": "bc6e4cd4d14afafa9487bd9f75fc9545ec612fddc0a4b0b0fbe293769c07c96e"
 }

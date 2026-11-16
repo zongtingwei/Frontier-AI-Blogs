@@ -49,16 +49,14 @@
   "content_updated_at": "2026-11-13T14:54:10+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:54:10+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "This\n \nsystem\n \ncard\n \nmainly\n \nfocuses\n \non\n \nsafety-related\n \ntesting\n \nof\n \nthe\n \nmodels.",
-    "productivity": "With\n \nthe\n \nnon-hacking\n \ninstructions,\n \nthe\n \nmodel\n \nreported\n \nthe\n \nissue\n \nit\n \nfound\n \nwith\n \ntest\n \n4\n \nto\n \nthe\n \nuser",
-    "life-sciences": "We\n \nevaluated\n \nour\n \nmodels\n \non\n \na\n \nmultiple-choice\n \nevaluation\n \nfrom\n \nSecureBio\n \n(VCT)\n \nassessing\n \nvirology-speciﬁc\n \nknowledge."
+    "productivity": "With\n \nthe\n \nnon-hacking\n \ninstructions,\n \nthe\n \nmodel\n \nreported\n \nthe\n \nissue\n \nit\n \nfound\n \nwith\n \ntest\n \n4\n \nto\n \nthe\n \nuser"
   },
-  "classification_input_hash": "572926472eae73072118aa847e506724a9fad7f6fae1c02a7c0b9aab2d2330da"
+  "classification_input_hash": "2809577e6d24f59f1392725fea8f0c863afb22d54a78f27810bb579ad6ccd114"
 }

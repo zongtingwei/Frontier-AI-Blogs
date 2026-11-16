@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "Finally, we fine-tune a language model via reinforcement learning (RL) using the GfH preference model as\na reward model, resulting in a policy model trained by Reinforcement Learning from AI Feedback (RLAIF)."
   },
-  "classification_input_hash": "c39c4e7ef5fe3b0c23840a6f0858b3d569c63f40ce3cf73f1f346c57c92643c7"
+  "classification_input_hash": "db0c3a37a7640f8d335cfcd104366dc45061995de5d34866e5b4719f1da9e706"
 }

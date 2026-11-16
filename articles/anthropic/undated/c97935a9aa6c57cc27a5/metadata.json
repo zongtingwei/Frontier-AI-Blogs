@@ -55,5 +55,5 @@
     "llm": "In brief: Anthropic Insights works by having Claude read a sample of conversations and\nanswer a fixed set of researcher-written questions about each one",
     "productivity": "For understanding prevalence, we recommend using\ncategorical classifiers, then using open-ended clusters to get qualitative insight into what\ncomprises each category."
   },
-  "classification_input_hash": "03911567b7b666b93ddf82790ed167acf2a4ad603f6e576fa7a07f093efb79d9"
+  "classification_input_hash": "02d9263fddc9bedf988db7a2718ba8205309e9cdb2b1164bd553c36e37065fe4"
 }

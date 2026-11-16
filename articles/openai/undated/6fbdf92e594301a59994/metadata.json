@@ -57,5 +57,5 @@
     "llm": "GPT-5-Codex is a version of GPT-5 optimized for agentic coding in Codex.",
     "productivity": "We are enabling users to decide on a per-project basis which sites, if any, to let the agent access\nwhile it is running. This includes the ability to provide a custom allowlist or denylist."
   },
-  "classification_input_hash": "96c5513a49344fd83a1fdfc5e7fa65c171fa9d660a625198dd2e9a4094b2346c"
+  "classification_input_hash": "3124070743009f5e6d69fe05db9dfc0f4519928c0618282972c700478f9d4720"
 }

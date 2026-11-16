@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "training of continuous-time consistency models, enabling smooth scaling up to 1.5 billion parameters"
   },
-  "classification_input_hash": "f7c820968649fc19799a576c5369ba3e32c61cb20c7ba451593cc90616261fa2"
+  "classification_input_hash": "b23c3a95e40ec2cbd9e2b55e011304543537d7fe073289568c68d9a18dcd7a42"
 }

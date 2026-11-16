@@ -53,7 +53,7 @@
   "file_updated_at": "2026-11-13T15:18:24+00:00",
   "tag_evidence": {
     "productivity": "align all files by marker id, then sort by chromosome and pos cM.",
-    "life-sciences": "The major QTL is at the chromosome-1 marker nearest 48.7 cM and gives founder F5 an additive\neffect:"
+    "life-sciences": "Multi-parent recombinant populations localize quantitative trait loci (QTLs) by observing mosaics\nof founder haplotypes, but routine analysis files often expose only biallelic marker calls rather than\nthe founder states needed for a founder-specific association scan."
   },
-  "classification_input_hash": "a4a5a6e9a2f8a2c05babb1bd1994d5ad87b4fe9eec46d428fff2a67e89d9e2c3"
+  "classification_input_hash": "86cb81367ed750052347eccd6d11525248f107f7d3b1c33f8b1c472a02387362"
 }

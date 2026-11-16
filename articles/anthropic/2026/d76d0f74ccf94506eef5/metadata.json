@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "We train Claude Haiku 4.5 with reinforcement learning."
   },
-  "classification_input_hash": "cfb7b58a0a7855a1a2d1cdfabe1ef2a56958c8e24f98b85c521dd4e75234a1ad"
+  "classification_input_hash": "823f55e0110989242100f8982ecb6d1ce9d09294841a27d54f29c12359a3ee77"
 }

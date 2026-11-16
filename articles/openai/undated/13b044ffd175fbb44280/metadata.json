@@ -56,5 +56,5 @@
   "tag_evidence": {
     "llm": "Here we aim to improve how we train a red-teamer LLM to obtain diverse yet\neffective attacks."
   },
-  "classification_input_hash": "27e6f0803b741bb2f7edc26007f479e7bf3f472059b6a9a1dee603bfcb7f98c6"
+  "classification_input_hash": "7f4c7eb566bdbfecf6e7f5859877d84d47945c140904dc9b11883ba130ceb345"
 }

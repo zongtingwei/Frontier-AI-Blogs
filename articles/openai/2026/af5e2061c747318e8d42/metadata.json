@@ -57,7 +57,7 @@
   "tag_evidence": {
     "llm": "GPT-Rosalind-5.5 is incrementally trained from GPT-5.5 with training data related to beneficial\nlife sciences capability.",
     "productivity": "based on realistic scientific data, can an\nagent plan valid analysis, QC, modeling, and corrections to arrive at decision-relative answers?",
-    "life-sciences": "To evaluate GPT-Rosalind-5.5 on medicinal chemistry, a field focused on turning molecules\ninto useful drugs,"
+    "life-sciences": "GPT-Rosalind-5.5 is a new model in the GPT-Rosalind series, our frontier reasoning model built\nto support research across biology, drug discovery, and translational medicine."
   },
-  "classification_input_hash": "bbf40d26d8abd56b71b2452714132ae4cc860d3f3312fecea905810015f02e59"
+  "classification_input_hash": "43ce5e3af9bf5abd9d370896c6bd20981ffe7208c8e4d7f2718510d68812a900"
 }

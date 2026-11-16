@@ -59,16 +59,14 @@
   "content_updated_at": "2026-11-13T14:58:23+00:00",
   "tags": [
     "llm",
-    "productivity",
-    "life-sciences"
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:54:18+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
     "llm": "This system card describes Claude Opus 4.7, a large language model from Anthropic.",
-    "productivity": "answering tasks derived from documents, spreadsheets, and presentations that knowledge",
-    "life-sciences": "Assesses ability to detect and fix errors in molecular biology protocols"
+    "productivity": "answering tasks derived from documents, spreadsheets, and presentations that knowledge"
   },
-  "classification_input_hash": "dba8a922f046791d057b0e0ec95269cc7381263b700edcb6239ec241ce4bdd8f"
+  "classification_input_hash": "da29b911e34b9e8f278ce9b5cbc8d320f77f4342e4da5febf8a25a1b10e47fe6"
 }

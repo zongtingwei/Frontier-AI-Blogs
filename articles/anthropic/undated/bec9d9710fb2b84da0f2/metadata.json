@@ -45,15 +45,13 @@
   ],
   "content_updated_at": "2026-11-13T14:58:56+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:58:56+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "Monitoring classifiers can\noutperform real-time classifiers because they are not subject to the same latency and\ncomputation constraints.",
-    "life-sciences": "We conducted an uplift trial that assesses how well participants can construct a detailed,\nend-to-end virus acquisition protocol by utilizing a jailbreak developed by an expert red\nteamer."
+    "llm": "Monitoring classifiers can\noutperform real-time classifiers because they are not subject to the same latency and\ncomputation constraints."
   },
-  "classification_input_hash": "bcdad3dba6cabb9465129e04f5ea8cd9cd73fa026b6f646302c02c343eff77e5"
+  "classification_input_hash": "fe43f2ca876257af3c208dc52a2af53460ac4b7ae983e667b33d03d88a4aedcd"
 }

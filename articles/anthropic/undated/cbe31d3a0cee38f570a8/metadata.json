@@ -52,15 +52,13 @@
   ],
   "content_updated_at": "2026-11-13T14:58:57+00:00",
   "tags": [
-    "llm",
-    "life-sciences"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:16+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "This system card introduces Claude 3.7 Sonnet, a hybrid reasoning model.",
-    "life-sciences": "We conducted two controlled trials measuring AI assistance in bioweapons acquisition and planning."
+    "llm": "This system card introduces Claude 3.7 Sonnet, a hybrid reasoning model."
   },
-  "classification_input_hash": "079445714b2f042ff48a941f25cab8fb7dd5e0455f34d9c0b80c45810c05e479"
+  "classification_input_hash": "8ef1412d572641d06b3aea2e2d9d0d5a5ac32a453dbf783182cb06b6695affad"
 }

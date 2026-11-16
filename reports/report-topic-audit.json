@@ -1,0 +1,1083 @@
+{
+  "checked_at": "2026-11-16T06:16:56+00:00",
+  "reviewed": 349,
+  "life_sciences": 26,
+  "changes": [
+    {
+      "id": "416b959d2fcd3aeedb5f",
+      "title": "ChatGPT Images 2.0 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是通用图像生成模型的能力与安全防护；生物风险图像评测和监控属于滥用防护，不是生命科学研究。"
+    },
+    {
+      "id": "908cdd2f363a7c16989b",
+      "title": "ChatGPT Images 2.6 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是图像生成、编辑与GIF功能的安全评估；生物能力阈值及预防性防护不构成独立生命科学研究。"
+    },
+    {
+      "id": "e5553c7f30a92455f670",
+      "title": "GPT-5.3 Instant System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是通用Instant模型的能力与安全；HealthBench表现及动态心理健康测试是附属评估，并非专门的医疗模型或基准报告。"
+    },
+    {
+      "id": "0cfc2a4bf95ad1805d83",
+      "title": "ChatGPT Images 2.5 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是通用图像模型及其分层安全机制；生物风险能力测试、监控器评估与输入输出阻断均属于技术安全。"
+    },
+    {
+      "id": "d9436abebb3166dd113e",
+      "title": "GPT-5.5 Instant System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是通用Instant模型的安全与能力评估；HealthBench、实验排错测试和生化High认定不构成独立生物医学研究。"
+    },
+    {
+      "id": "73e5969d23ae23be63c0",
+      "title": "Addendum to GPT-6 Luna System Card: October 29, 2026 Update",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是通用Luna模型更新后的安全与能力变化；健康基准、生物能力阈值及拒绝率属于模型评估，未体现独立生命科学研究目的。"
+    },
+    {
+      "id": "de34d76f48af43fad67b",
+      "title": "GPT-5.1 Instant and GPT-5.1 Thinking System Card Addendum",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是更新通用模型的基线安全指标；心理健康与情感依赖的离线及线上测量用于敏感对话安全，不是专门的临床研究或临床基准报告。"
+    },
+    {
+      "id": "845aa92a82ef7a647663",
+      "title": "gpt-oss-120b & gpt-oss-20b Model Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是通用开放权重模型的架构、训练、能力和安全；健康评分及对抗性微调后的生物风险测试不改变报告用途。"
+    },
+    {
+      "id": "9132f50381d1e71efd5a",
+      "title": "GPT-5.4 Thinking System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是通用推理模型的安全与能力评估；HealthBench、心理健康和生化测试均为模型评测项目，未体现独立生物医学研究。"
+    },
+    {
+      "id": "faf8941320fa365806aa",
+      "title": "GPT-5.3-Codex System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是编码智能体的安全措施与网络安全能力；生物协议排错基准用于Preparedness风险评估。"
+    },
+    {
+      "id": "b24bf0c2825432362fd7",
+      "title": "GPT-5.1-Codex-Max System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是长时程编码模型及其部署安全；医学任务提及和病毒学排错评测不构成专门医学应用或独立生物研究。"
+    },
+    {
+      "id": "e82e3d39479d93e31121",
+      "title": "Addendum to GPT-5 System Card: Sensitive Conversations",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "虽聚焦心理困扰回应且有专家参与，但目标是通用模型的敏感对话安全与政策合规，并非心理健康临床研究或专门临床基准。"
+    },
+    {
+      "id": "eac8ec31b518bf2fa867",
+      "title": "Update to GPT-5 System Card: GPT-5.2",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是GPT-5.2通用模型的安全与能力评估；健康测试及生物实验排错章节服务于模型评测，而非独立生命科学研究。"
+    },
+    {
+      "id": "f82a8d34e2f57b05c8ba",
+      "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是软件工程编码智能体及其安全保障；病毒学、实验协议与排错基准用于生物风险能力判定。"
+    },
+    {
+      "id": "eddbb96dadcf8bf2caa1",
+      "title": "GPT-6 Cyber System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是网络安全特化模型；生物安全及过度拒绝测试检查网络安全训练后的跨领域防护表现，属于AI安全评估。"
+    },
+    {
+      "id": "b667ff61e78e1553e61b",
+      "title": "Deep Research System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是通用网页研究智能体的训练、能力与安全；化学和生物威胁评测用于Preparedness风险判断，未提供独立生物研究案例。"
+    },
+    {
+      "id": "f36f2f2b8d9e803a7f1a",
+      "title": "ChatGPT Agent System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是通用智能体的部署安全；即使生物章节篇幅较大，其能力测试、专家探查及新手提升研究仍服务于滥用风险和防护评估。"
+    },
+    {
+      "id": "add74e2fa0d003e6420f",
+      "title": "Claude Sonnet 5.5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告主旨是通用 Sonnet 5.5 的部署前安全与能力评估；分子生物学协议和 HealthBench 属于附属评测，未显示独立生物医学研究。"
+    },
+    {
+      "id": "64f682d56dcdee02080e",
+      "title": "Claude Haiku 5.5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告评估通用 Haiku 5.5 的能力、安全与部署风险；生物协议、蛋白设计和医疗测试不构成专门生命科学研究目的。"
+    },
+    {
+      "id": "926f8b730f7cf3f8eba6",
+      "title": "OpenAI o3 and o4-mini System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告主旨是通用推理模型及工具使用的安全与能力评估；病毒学排错用于 Preparedness 风险评估，而非独立生物研究。"
+    },
+    {
+      "id": "9e7091939d4986c91f78",
+      "title": "Claude Sonnet 5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告围绕 Sonnet 5 的部署前评测与风险分级；生物分子结构功能和病毒学任务属于通用模型能力及滥用风险测试。"
+    },
+    {
+      "id": "ce7f658738435dcbdfc5",
+      "title": "Claude Haiku 4.5 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告明确聚焦通用混合推理模型的安全评估；病毒学序列与协议设计测试服务于 CBRN 风险分级。"
+    },
+    {
+      "id": "fb39fe1cd5a85bda3cfa",
+      "title": "GPT-5.6 — August Updates",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告主旨是 ChatGPT 通用模型版本更新的安全与能力评估；健康问答、心理安全、蛋白结合及 DNA 设计均是评测项目，未显示独立生物研究案例。"
+    },
+    {
+      "id": "eb0251aebc8901effed6",
+      "title": "GPT-5.5 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告聚焦通用 GPT-5.5 的安全、对齐与 Preparedness 防护；健康基准和生物实验排错等章节不构成独立生物医学研究。"
+    },
+    {
+      "id": "48b8b78f313a9bda74a1",
+      "title": "GPT-6 Sol and GPT-6 Luna: October 2026 update",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告评估 GPT-6 通用模型更新的安全与能力；采用 MentalHealthBench 和 HealthBench 不等于以临床基准研发或医疗应用为主要目的。"
+    },
+    {
+      "id": "7514a215ee9f0a2248b3",
+      "title": "Claude Opus 4.1 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告是 Opus 4.1 增量更新的安全与 RSP 合规附录；计算生物学任务用于生物风险能力评估，未显示独立生命科学研究。"
+    },
+    {
+      "id": "6513591129c176d94b53",
+      "title": "GPT-5 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告主旨是 GPT-5 通用系统的能力、安全与风险防护；HealthBench、生物能力测试和生物武器滥用红队属于模型评估。"
+    },
+    {
+      "id": "8e91d5e0c0ba463f2b12",
+      "title": "Claude Sonnet 4.6 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告聚焦 Sonnet 4.6 的通用能力、安全及发布决定；计算生物学、结构生物学等属于领域能力基准，所给材料未显示独立生物研究案例。"
+    },
+    {
+      "id": "cbe31d3a0cee38f570a8",
+      "title": "Claude Sonnet 3.7 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告以混合推理模型的安全与对齐为主；生物武器辅助试验和病毒学测试用于风险分级，属于技术AI安全。"
+    },
+    {
+      "id": "41f59df0693de94c2528",
+      "title": "Claude Opus 4.5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告主要评估通用模型能力与部署安全；生物信息学预处理和病毒学提升试验是能力及风险评测，未体现独立生物研究目的。"
+    },
+    {
+      "id": "d01ddd4901865d8d9bef",
+      "title": "Claude Fable 5.1 and Mythos 5.1 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告主要评估通用模型两种防护配置的能力与风险；分子生物学协议等任务用于能力和双用途风险判断，不构成专门生命科学报告。"
+    },
+    {
+      "id": "2a64bad82b9fe860b289",
+      "title": "GPT-5.6 Preview System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告主要说明通用模型预览期的部署风险与防护；病毒学、蛋白质及HealthBench测试属于附属能力和安全评测。"
+    },
+    {
+      "id": "2d8a643762c5182862cd",
+      "title": "GPT-5.6 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告主要讨论通用模型部署安全与能力分级；生物风险测试和健康问答基准不改变其技术AI安全目的。"
+    },
+    {
+      "id": "9eff230a85dbce501da3",
+      "title": "Claude Opus 4.6 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告主要评估通用模型能力、对齐与部署风险；测序分析、宏基因组组装等工作流用于测试模型能力，未呈现独立生物研究案例。"
+    },
+    {
+      "id": "45e40aaafa12cf5799a6",
+      "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "这是通用模型安全指标与评测增补；SHP2功能预测、HealthBench和MentalHealthBench均为其中的测试，并非专门生物研究或临床基准报告。"
+    },
+    {
+      "id": "e4486da192ccc5acc90b",
+      "title": "Claude Sonnet 4 and Opus 4 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告以通用模型部署前安全与对齐评估为主；病毒学知识测试和生物风险提升试验服务于安全等级判断。"
+    },
+    {
+      "id": "bac05932b08421ee18a7",
+      "title": "Claude Opus 4.7 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告主要评估通用模型能力、安全与对齐；分子生物学协议纠错和结构生物学基准属于能力测试，生物风险评估属于AI安全。"
+    },
+    {
+      "id": "e961e540833434aff6fc",
+      "title": "Claude Opus 5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "报告主要评估通用模型能力与安全；虽包含与Dyno Therapeutics合作的RNA设计和AAV预测任务，所给材料仍将其呈现为模型评测，不足以确认实质性独立生物研究案例。"
+    },
+    {
+      "id": "86836a603686c9565176",
+      "title": "Claude Sonnet 4.5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主旨是通用模型的安全与对齐评估；病毒学知识和CBRN测试用于风险分级，不构成生命科学研究。"
+    },
+    {
+      "id": "ebab6e05661645c5bcea",
+      "title": "GPT-4 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是GPT-4部署安全及缓解措施；致病性突变和药物工具案例属于能力与滥用风险测试，未显示独立生物医学研究目的。"
+    },
+    {
+      "id": "62e81ca8e899a0dd2992",
+      "title": "Claude Fable 5 and Mythos 5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主旨是通用模型两种配置的部署前能力与安全评估；蛋白功能及医疗测试仍属模型评测，生物风险章节属安全评估。"
+    },
+    {
+      "id": "3329cb4066045adc924f",
+      "title": "Claude Fable 5.2 and Mythos 5.2 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主旨是通用模型部署前评测；有益生命科学章节评估模型执行相关任务的能力，所给材料未显示独立生物研究案例。"
+    },
+    {
+      "id": "e3783fada3f61ec4a987",
+      "title": "Claude Opus 4.8 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主旨是通用模型的安全、对齐与能力评估；RNA设计、生物信息学和临床基准作为模型测试，未确立独立生命科学研究目的。"
+    },
+    {
+      "id": "f53c824cf961fafa9541",
+      "title": "OpenAI o1 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是通用推理模型的安全评估；生物威胁创建、实验室知识和生物工具测试服务于CBRN风险判定。"
+    },
+    {
+      "id": "a34f0eb394495ff7e8a9",
+      "title": "Mythos Preview System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "通用模型能力与安全系统卡；生物风险提升试验服务于风险定级，模型福利及精神科专家评估也未构成独立临床研究。"
+    },
+    {
+      "id": "b473df8343ee14147808",
+      "title": "Claude Opus 5.5 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要评估通用模型能力与部署风险；生物信息学、蛋白设计及医疗测试属于能力或安全评测，所给材料不足以确立独立生物医学研究案例。"
+    },
+    {
+      "id": "f19442ee7f963e4c3b85",
+      "title": "Claude 3 System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "通用多模态模型系统卡；生物能力测试、提升试验和CBRN评测用于灾难性风险评估与安全定级，不是生命科学研究。"
+    },
+    {
+      "id": "45f5df091824b27c1869",
+      "title": "Preparedness Framework (Beta)",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "建立前沿模型灾难性风险评估与治理框架；CBRN阈值和生物学评测设计属于AI安全，不能据此归入生命科学。"
+    },
+    {
+      "id": "942906dc215a7715d15d",
+      "title": "Estimating Worst-Case Frontier Risks of Open-Weight LLMs",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是开放权重模型的恶意微调与发布风险评估；即使生物风险测试占较大篇幅，其目的仍是AI滥用安全评估。"
+    },
+    {
+      "id": "664376d90ea0b0c25e50",
+      "title": "GPT-4o System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要是通用多模态模型的能力与安全系统卡；生物威胁测试和医疗知识评分不构成独立生物医学研究。"
+    },
+    {
+      "id": "374bdd89c9c58877ca55",
+      "title": "From Hard Refusals to Safe-Completions: Toward Output-Centric Safety Training",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是通用模型的安全训练方法；生物风险提示用于误用风险与防护评估，即使有专门分析也不构成生命科学研究。"
+    },
+    {
+      "id": "867dce507a4fdf1220a9",
+      "title": "GPT-5 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要是通用GPT-5系统卡；健康评分、生物能力测试与生物防护章节服务于通用模型能力和安全评估。"
+    },
+    {
+      "id": "725d3582402dbbe43bc4",
+      "title": "OpenAI o1 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是o1-preview与o1-mini的通用模型安全评估；生物风险问题和实验室能力测试服务于风险分级。"
+    },
+    {
+      "id": "43debed1268807da03de",
+      "title": "Operator System Card",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主旨是计算机操作智能体的安全部署；湿实验自动化、蛋白预测和DNA任务用于生物滥用风险评测，未构成独立生物研究。"
+    },
+    {
+      "id": "f89f35a3ebc10ca1320c",
+      "title": "OpenAI o1 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是o1-preview与o1-mini的对齐、安全与风险分级；生物威胁创建评测属于通用模型安全评估。"
+    },
+    {
+      "id": "4e0cd90540e5c9366e23",
+      "title": "OpenAI o3-mini System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主旨是o3-mini的安全评估及Preparedness风险分级；病毒学排错与湿实验问题是附属生物风险测试。"
+    },
+    {
+      "id": "0c0032814a75f68b581c",
+      "title": "OpenAI GPT-4.5 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "通用模型训练与安全系统卡；病毒学和CBRN测试服务于能力及滥用风险评估，不属于生命科学研究。"
+    },
+    {
+      "id": "e17881f4b6c6a40f8749",
+      "title": "OpenAI o1 System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要研究通用推理模型的对齐与安全；生物威胁和实验室问题测试属于安全评估，不能据此归入生命科学。"
+    },
+    {
+      "id": "0ff4973faf1157037cf2",
+      "title": "GPT-4V(ision) System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要评估通用视觉语言模型的部署安全；医学影像红队测试及视障辅助试点用于识别安全与使用问题，未构成独立生物医学研究或专用医疗基准。"
+    },
+    {
+      "id": "026a83dad2dbfcec0d5f",
+      "title": "Risk Report: August 2026",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要评估通用AI的灾难性风险；生化章节针对武器滥用与防护，既有分类所称生物研究应用缺乏足够材料证明其独立研究目的。"
+    },
+    {
+      "id": "55b596ac8af2fe972d14",
+      "title": "System Card: Claude Mythos Preview",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要是通用模型能力与安全系统卡；基因治疗企业合作的序列预测和设计被表述为模型性能评估，材料不足以确立独立生物研究案例。"
+    },
+    {
+      "id": "ee446d453c6f2c7dbf60",
+      "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要评估通用模型部署安全；生物风险、人类提升试验及分子生物学能力测试服务于风险分级，不构成生命科学研究目的。"
+    },
+    {
+      "id": "64db3e9feb199dc48f5a",
+      "title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Sol",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "通用模型系统卡增补；健康、心理健康、湿实验排错及生化测试服务于整体能力和安全评估，没有独立生物医学研究案例的证据。"
+    },
+    {
+      "id": "e9e03b1f0dde2f703aba",
+      "title": "System Card: Claude Sonnet 5",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要报告通用 Sonnet 5 的部署前评测；生物分子结构功能、医疗及生化风险测试属于模型能力与安全评估。"
+    },
+    {
+      "id": "1b2bfa31a560671d4b8e",
+      "title": "The Claude 3 Model Family: Opus, Sonnet, Haiku",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要介绍通用多模态模型家族；生物问题人类提升试验用于灾难性滥用风险评估，不属于生命科学研究。"
+    },
+    {
+      "id": "f02dddbf8d59637d7c9c",
+      "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要报告通用模型部署前安全与对齐测试；生物风险提升试验用于确定部署防护等级，并非生物医学研究。"
+    },
+    {
+      "id": "bec9d9710fb2b84da0f2",
+      "title": "AI Safety Level 3 Deployment Safeguards Report",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要验证 CBRN 滥用防护、分类器与越狱阻断效果；病毒获取协议试验衡量防护有效性，属于技术 AI 安全。"
+    },
+    {
+      "id": "9c03dfa6d00f2c18f25a",
+      "title": "Activating AI Safety Level 3 Protections",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "报告目的为实施ASL-3部署防护和模型权重安全；即使防护重点涉及生物武器，也属于AI滥用风险治理。"
+    },
+    {
+      "id": "1bb97aee252c50ba930e",
+      "title": "System Card: Claude Opus 4.8",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "通用模型部署前能力与安全系统卡；生物信息学、化生风险及心理健康评测不改变报告主旨，所给材料未显示独立生物研究案例。"
+    },
+    {
+      "id": "6ba772e68b7dd9057c55",
+      "title": "System Card: Claude Fable 5 & Claude Mythos 5",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要评估通用模型两种部署配置的能力与安全；蛋白功能和医疗测试属于模型评测，所给材料不足以证明独立生命科学研究案例。"
+    },
+    {
+      "id": "bfec26dcab80fd29a9d0",
+      "title": "System Card: Claude Opus 4 & Claude Sonnet 4",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要目的为通用模型的安全、对齐与部署评估；生物风险及CBRN测试属于安全评测，不构成生命科学研究。"
+    },
+    {
+      "id": "8365daac58ea3a83175b",
+      "title": "System Card: Claude Mythos Preview",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要为通用模型能力与安全系统卡；Dyno序列功能预测与设计用于模型能力评估，所供材料不足以确立独立的生物研究案例。"
+    },
+    {
+      "id": "c3666ffeb60463770b0f",
+      "title": "System Card: Claude Opus 4.6",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要评估通用模型能力、对齐与部署安全；生物信息学和结构生物学基准及CBRN评测不足以构成独立生命科学研究。"
+    },
+    {
+      "id": "233f08ae0846aadbc2e6",
+      "title": "Forecasting Rare Language Model Behaviors",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是预测罕见模型失败与风险行为；生物物质误用仅作为安全方法的测试场景，无独立生物研究案例。"
+    },
+    {
+      "id": "c44de6b33233b00851db",
+      "title": "System Card: Claude Opus 4.6",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "通用模型能力与安全系统卡中的结构生物学题、生物风险和用户福祉测试服务于模型评估，未确立独立生命科学研究目的。"
+    },
+    {
+      "id": "eb38ca5fdbfb0f95ce18",
+      "title": "The Claude 3 Model Family: Opus, Sonnet, Haiku",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要介绍通用多模态模型及其能力和安全性；生物风险与人类能力提升试验用于部署安全评估，不构成生命科学研究主题。"
+    },
+    {
+      "id": "6c43cfd5a39ae70d0d20",
+      "title": "Detecting and countering misuse of AI: September 2026",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要目的为AI滥用监测与防护；五个生物案例用于分析滥用风险和防护局限，属于技术AI安全，并非独立生命科学研究。"
+    },
+    {
+      "id": "ca5873aabf29c655e07b",
+      "title": "System Card: Claude Opus 5",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "属于通用模型系统卡；蛋白质、生物序列和化学生物风险测试服务于模型能力与安全评估，不构成独立生命科学研究。"
+    },
+    {
+      "id": "85d8462fc5046ac4f3af",
+      "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要研究多用户多智能体协调；诊所排程用于测试共享资源协调能力，未构成专用医疗基准或独立生物医学研究。"
+    },
+    {
+      "id": "d170283db76935dac692",
+      "title": "GPT-6 Astra System Card",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "通用模型系统卡以能力、对齐和部署安全为主；生物风险、蛋白与基因组能力、HealthBench及心理健康测试均属模型评估，不是独立生命科学研究。"
+    },
+    {
+      "id": "aeb570ef37f3e1be6cd6",
+      "title": "Semi-supervised knowledge transfer for deep learning from private training data",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要提出通用差分隐私知识迁移方法；附录糖尿病再入院实验展示分类准确率与隐私权衡，所供材料不足以确立实质性独立生物医学研究案例。"
+    },
+    {
+      "id": "c4380b1a2f074053809a",
+      "title": "Risk Report: February 2026",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "核心是通用模型灾难性风险与防护评估；化学生物武器章节评估滥用风险，不能据此归入生命科学。"
+    },
+    {
+      "id": "d46a82f0c65f00ec121b",
+      "title": "Who’s in Charge? Disempowerment Patterns in Real-World LLM Usage",
+      "before": [
+        "llm",
+        "life-sciences"
+      ],
+      "after": [
+        "llm"
+      ],
+      "reason": "主要分析AI互动中的自主权削弱及对齐风险；健康焦虑、治疗替代等案例未确立独立生物医学研究目的。"
+    },
+    {
+      "id": "2480d0f34bf4850ed842",
+      "title": "AI Organizations can be more effective but less aligned than individual agents",
+      "before": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ],
+      "reason": "主要检验多智能体协作中的对齐失效；脓毒症数据和治疗决策指标服务于该通用安全比较，不构成独立生物医学研究或专门医疗基准。"
+    }
+  ]
+}

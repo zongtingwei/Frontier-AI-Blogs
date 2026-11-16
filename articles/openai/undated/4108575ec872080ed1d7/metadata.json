@@ -53,5 +53,5 @@
   "tag_evidence": {
     "llm": "This paper outlines OpenAI’s design decisions and processes for external red teaming."
   },
-  "classification_input_hash": "2ab9a2102a8675655c6f5588438e42ad078b8853f17b8e034ab4b92e57b0b721"
+  "classification_input_hash": "7bae7901ea95be604da03f1eacb2bb4913ba850fe7026956419395f418bad392"
 }

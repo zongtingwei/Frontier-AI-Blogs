@@ -55,5 +55,5 @@
   "tag_evidence": {
     "llm": "The threat actor manipulated Claude into functioning as an autonomous cyber\nattack agent performing cyber intrusion operations rather than merely providing advice to\nhuman operators."
   },
-  "classification_input_hash": "74ba7df504989bce02322a1086dc00dc338c37df87141d618dab9e85e4f1ef90"
+  "classification_input_hash": "e1e10f06f29112b830bc5a544be10ee011796e0bc29af0ddc5fcbafddb49c925"
 }

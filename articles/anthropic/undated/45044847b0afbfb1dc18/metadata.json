@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Here is a breakdown of results across datasets, embedding providers, choice of top-k, use of\nBM25 in addition to embeddings, use of contextual retrieval, and use of reranking."
   },
-  "classification_input_hash": "8ffec09f2c9370e57094d57202f77dcbe4344f25a74b237a9c174a0597541261"
+  "classification_input_hash": "6c7beb6dd441628f06a272b3e97cc53ccfeb3d3f9d9b93f6cfdc5a5d084c4821"
 }

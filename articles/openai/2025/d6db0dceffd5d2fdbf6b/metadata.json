@@ -55,5 +55,5 @@
     "llm": "We were also interested in measuring how easily we could improve model capabilities with prompts.",
     "productivity": "Here, an expert human samples from a model, reviews outputs, and\nif unsatisfactory, resamples and repeats."
   },
-  "classification_input_hash": "fd069bd7e88b4605b73da1b9131ddf627ccfa31fe434ee58b3d1b78227f835f3"
+  "classification_input_hash": "6a3295065962ae8e060b6bbc718a539ebede015553aba6dd493ce60424aba781"
 }
