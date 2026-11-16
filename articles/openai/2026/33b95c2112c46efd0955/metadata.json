@@ -9,12 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/science/"
   ],
-  "sitemap_lastmod": "2026-11-15T22:01:24.556Z",
+  "sitemap_lastmod": "2026-11-16T01:29:13.340Z",
   "title": "Our new blog for science",
   "published_at": "2026-11-15",
   "feed_published_at": "2026-11-15",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T00:06:07+00:00",
+  "last_attempt_at": "2026-11-16T02:52:04+00:00",
   "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/our-new-blog-for-science",
-  "path": "articles/openai/2026/33b95c2112c46efd0955"
+  "path": "articles/openai/2026/33b95c2112c46efd0955",
+  "needs_recheck": true
 }

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-16T00:09:22+00:00",
+  "generated_at": "2026-11-16T02:55:52+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-16T00:05:37+00:00",
-    "finished_at": "2026-11-16T00:08:38+00:00",
-    "mode": "reconcile",
+    "started_at": "2026-11-16T02:51:34+00:00",
+    "finished_at": "2026-11-16T02:54:39+00:00",
+    "mode": "daily",
     "status": "partial",
     "discovered": 3073,
     "archived": 3067,
