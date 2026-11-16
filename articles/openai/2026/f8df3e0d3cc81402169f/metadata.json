@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:58.125Z",
   "title": "GPT‑Red: Unlocking Self-Improvement for Robustness",
   "published_at": "2026-07-15",
-  "last_attempt_at": "2026-11-16T02:54:15+00:00",
+  "last_attempt_at": "2026-11-16T08:40:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/unlocking-self-improvement-gpt-red",
@@ -35,8 +35,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/unlocking-self-improvement-gpt-red",
-  "last_checked_at": "2026-11-13T05:13:38+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/unlocking-self-improvement-gpt-red",
+  "last_checked_at": "2026-11-16T08:40:28+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:38+00:00",
@@ -44,5 +44,21 @@
   "path": "articles/openai/2026/f8df3e0d3cc81402169f",
   "feed_published_at": "2026-07-15",
   "classification_input_hash": "bdf4cd13bc5a6ea450e612828cba0c08c42643d9a562edb8caa47b50630ab870",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/gpt-red-automated-red-teaming-via-self-play-at-scale.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.15714",
+      "label": "the indirect prompt injection arena from Dziemian et al. (2025) ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-07-15",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

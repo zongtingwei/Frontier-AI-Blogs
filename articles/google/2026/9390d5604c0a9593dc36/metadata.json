@@ -1,0 +1,60 @@
+{
+  "id": "9390d5604c0a9593dc36",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Educators can now add Guided Learning to assignments in Google Classroom to help students get extra support",
+  "published_at": "2026-11-04",
+  "feed_updated_at": "2026-11-04T06:39:59.264-08:00",
+  "feed_published_at": "2026-11-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://services.google.com/fh/files/misc/classroom_guidedlearning_guide.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://services.google.com/fh/files/misc/classroom_guidedlearning_guide.pdf",
+      "label": "Guided Learning"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/classroom_guidedlearning_guide.pdf",
+      "label": "Guided Learning in Classroom Guide"
+    },
+    {
+      "url": "https://services.google.com/fh/files/misc/classroom_guidedlearning_guide.pdf",
+      "label": "Guided Learning in Classroom Guide"
+    }
+  ],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "f01be07ab6c338c9cd0e236c06adf1dc4e8e819a298d0fa5fa65d12bcd58af64",
+  "word_count": 700,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/educators-can-now-add-guided-learning-to-assignments-in-Google-Classroom-to-help-students-get-extra-support.html",
+  "last_checked_at": "2026-11-16T08:38:51+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "this feature enables educators to embed structured and curriculum-informed AI-guided sessions directly into their lesson plans while maintaining visibility into student progress"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:51+00:00",
+  "content_updated_at": "2026-11-16T08:38:51+00:00",
+  "path": "articles/google/2026/9390d5604c0a9593dc36",
+  "classification_input_hash": "cbfd0f164b38e0bbc77a19d76fa26911185fb6de514a14da16633261241202a4"
+}

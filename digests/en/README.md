@@ -8,7 +8,7 @@ Archive updates list newly collected and revised blog posts. Dates in blog lists
 
 | Date | Added | Revised |
 | :--- | ---: | ---: |
-| [2026-11-16](2026/11/16.md) | 72 | 0 |
+| [2026-11-16](2026/11/16.md) | 153 | 3 |
 | [2026-11-15](2026/11/15.md) | 0 | 0 |
 | [2026-11-14](2026/11/14.md) | 9 | 89 |
 | [2026-11-13](2026/11/13.md) | 2,709 | 0 |

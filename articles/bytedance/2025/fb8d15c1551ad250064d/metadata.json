@@ -1,0 +1,44 @@
+{
+  "id": "fb8d15c1551ad250064d",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available",
+  "title": "Tech Report of Seedance 1.0 Is Now Publicly Available",
+  "published_at": "2025-06-11",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2025-06-11",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available",
+  "description": "Tech Report of Seedance 1.0 Is Now Publicly Available",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-11",
+  "content_hash": "745d5b070b6a67ac33c05af38d9def6bb7ba8089cdf0d9a68f835539a9d90245",
+  "word_count": 1978,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/tech-report-of-seedance-1-0-is-now-publicly-available",
+  "last_checked_at": "2026-11-16T08:39:18+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The ByteDance Seed team has officially released Seedance 1.0, its foundation model for video generation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:18+00:00",
+  "content_updated_at": "2026-11-16T08:39:18+00:00",
+  "path": "articles/bytedance/2025/fb8d15c1551ad250064d",
+  "classification_input_hash": "79553f7f48a6ab671cb9ac513af7fd7573b009b8a1f502ba0e02ba1c56a77239"
+}

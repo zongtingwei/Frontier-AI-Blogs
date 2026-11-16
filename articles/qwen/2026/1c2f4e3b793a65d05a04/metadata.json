@@ -1,0 +1,48 @@
+{
+  "id": "1c2f4e3b793a65d05a04",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3.7",
+  "title": "Qwen3.7: The Agent Frontier",
+  "published_at": "2026-05-20",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-05-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:00+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3.7",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/SKYLENAGE-AI/QwenClawBench](https://github.com/SKYLENAGE-AI/QwenClawBench"
+  ],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-05-20",
+  "content_hash": "fe916dc4018a7e1537f05ce68938c5630a598b6d2431154b39da0615d197fbd5",
+  "word_count": 3600,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3.7",
+  "last_checked_at": "2026-11-16T08:39:03+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today we introduce **Qwen3.7-Max**, our latest proprietary model designed for the agent era.",
+    "productivity": "Qwen3.7-Max serves as your advanced coworker for real-world productivity."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:03+00:00",
+  "content_updated_at": "2026-11-16T08:39:03+00:00",
+  "path": "articles/qwen/2026/1c2f4e3b793a65d05a04",
+  "classification_input_hash": "52f0c546725b0132a1993edeae14fa7151a780bcf32e935216654d27a248b75f"
+}

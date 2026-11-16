@@ -18,6 +18,23 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 </details>
 
-## Revised blog posts · 0
+## Revised blog posts · 3
 
-No blog posts.
+<details>
+<summary><strong>2026-11</strong> · 2 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../../articles/openai/2026/67672a694e389b29af55/README.md) |
+| 2026&#8209;11&#8209;10 | [Cogent and OpenAI models build cyber defense factories for enterprises](../../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-10</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;10&#8209;02 | [A Practical Guide to the GPT-6 Model Family](../../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
+
+</details>

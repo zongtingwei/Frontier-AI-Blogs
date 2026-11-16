@@ -1,0 +1,45 @@
+{
+  "id": "ec8d5622decca3bc0a95",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Take actions on your notebooks from Gemini Notebook directly in the Gemini app",
+  "published_at": "2026-10-23",
+  "feed_updated_at": "2026-10-23T12:55:25.869-07:00",
+  "feed_published_at": "2026-10-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "68656a4e92c1d28566c486934df39cfb219212a509b25a5c987e693734765250",
+  "word_count": 368,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/take-actions-on-your-notebooks-from-Gemini-Notebook-directly-in-the-Gemini-app.html",
+  "last_checked_at": "2026-11-16T08:38:56+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "This new integration allows you to manage and query notebooks directly within your chats using natural language."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:56+00:00",
+  "content_updated_at": "2026-11-16T08:38:56+00:00",
+  "path": "articles/google/2026/ec8d5622decca3bc0a95",
+  "classification_input_hash": "9c4eddcafad47deb4f518fcea3fda1f26bfd0acca4eb43fb90016545d9bb4521"
+}

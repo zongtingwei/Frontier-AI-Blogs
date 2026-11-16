@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:45:01.242Z",
   "title": "Estimating worst case frontier risks of open weight LLMs",
   "published_at": "2025-08-05",
-  "last_attempt_at": "2026-11-16T02:52:23+00:00",
+  "last_attempt_at": "2026-11-16T08:41:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
@@ -36,8 +36,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
-  "last_checked_at": "2026-11-13T05:04:48+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/estimating-worst-case-frontier-risks-of-open-weight-llms",
+  "last_checked_at": "2026-11-16T08:41:33+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:48+00:00",
@@ -45,5 +45,17 @@
   "path": "articles/openai/2025/1b667a11f9a62c748253",
   "feed_published_at": "2025-08-05",
   "classification_input_hash": "1ecfb622240c94b9ba9591984c4ccc574de816652910a9d5661289f6c158273a",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-08-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

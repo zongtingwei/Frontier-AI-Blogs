@@ -23,7 +23,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;11&#8209;10 | [Introducing Businesses in ChatGPT](../../../../articles/openai/2026/991ad48e8559b2fefa9f/README.en.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) | [Chinese](../../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) |
 | 2026&#8209;11&#8209;10 | [Singapore Airlines elevates travel &amp; work with OpenAI technology](../../../../articles/openai/2026/9092d5eb66f29547408d/README.en.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) | [Chinese](../../../../articles/openai/2026/9092d5eb66f29547408d/README.md) |
 | 2026&#8209;11&#8209;10 | [Closing the AI guidance gap in education](../../../../articles/openai/2026/69d4d9d74efa01629a6c/README.en.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) | [Chinese](../../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) |
-| 2026&#8209;11&#8209;10 | [Cogent and OpenAI build cyber defense factories for enterprises](../../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
+| 2026&#8209;11&#8209;10 | [Cogent and OpenAI models build cyber defense factories for enterprises](../../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
 | 2026&#8209;11&#8209;10 | [Helping caregivers use AI in everyday life](../../../../articles/openai/2026/0f0020abcf733229d29f/README.en.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) | [Chinese](../../../../articles/openai/2026/0f0020abcf733229d29f/README.md) |
 | 2026&#8209;11&#8209;10 | [Pushing voice agents further: inside four GPT-Live builds](../../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) | [Chinese](../../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) |
 | 2026&#8209;11&#8209;09 | [ChatGPT Enterprise now available in AWS Marketplace](../../../../articles/openai/2026/caa9073cefb43725f1a5/README.en.md) | [↗](https://openai.com/index/chatgpt-enterprise-aws-marketplace) | [Chinese](../../../../articles/openai/2026/caa9073cefb43725f1a5/README.md) |
@@ -160,7 +160,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2026&#8209;10&#8209;06 | [Sharing AI progress in mathematics](../../../../articles/openai/2026/00427e47df5ef3064509/README.en.md) | [↗](https://openai.com/index/sharing-ai-progress-in-mathematics) | [Chinese](../../../../articles/openai/2026/00427e47df5ef3064509/README.md) |
 | 2026&#8209;10&#8209;05 | [Our approach to EU text provenance rules](../../../../articles/openai/2026/d2b5b29b4c8155256199/README.en.md) | [↗](https://openai.com/index/eu-text-provenance) | [Chinese](../../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) |
 | 2026&#8209;10&#8209;05 | [Building advertising for the way people use AI](../../../../articles/openai/2026/2d8e70fb45cef7470a5b/README.en.md) | [↗](https://openai.com/index/new-chatgpt-ads-format-and-measurement) | [Chinese](../../../../articles/openai/2026/2d8e70fb45cef7470a5b/README.md) |
-| 2026&#8209;10&#8209;02 | [A model guide for the GPT-6 family](../../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
+| 2026&#8209;10&#8209;02 | [A Practical Guide to the GPT-6 Model Family](../../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
 | 2026&#8209;10&#8209;02 | [Chatham scales its capital markets expertise with OpenAI](../../../../articles/openai/2026/882596cbc7639eb42bf2/README.en.md) | [↗](https://openai.com/index/chatham-financial) | [Chinese](../../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) |
 | 2026&#8209;10&#8209;01 | [The eternal complement](../../../../articles/openai/2026/b8087b88cb63ae7fc829/README.en.md) | [↗](https://openai.com/index/the-eternal-complement) | [Chinese](../../../../articles/openai/2026/b8087b88cb63ae7fc829/README.md) |
 | 2026&#8209;10&#8209;01 | [How Albertsons Companies is reimagining retail from the inside out](../../../../articles/openai/2026/637d3dfa247fa816a4c4/README.en.md) | [↗](https://openai.com/index/albertsons-reimagining-retail) | [Chinese](../../../../articles/openai/2026/637d3dfa247fa816a4c4/README.md) |
@@ -1265,7 +1265,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 </details>
 
 <details>
-<summary><strong>2025-03</strong> · 21 blog posts</summary>
+<summary><strong>2025-03</strong> · 22 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1283,6 +1283,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2025&#8209;03&#8209;18 | [New in ChatGPT for Business: March 2025](../../../../articles/openai/2025/84d16901341528e860b5/README.en.md) | [↗](https://openai.com/business/learn/new-in-chatgpt-for-work-march-updates-2025) | [Chinese](../../../../articles/openai/2025/84d16901341528e860b5/README.md) |
 | 2025&#8209;03&#8209;18 | [How EliseAI uses AI to improve efficiency in housing and healthcare](../../../../articles/openai/2025/1c657592b9ae9349bd8b/README.en.md) | [↗](https://openai.com/index/eliseai-minna-song) | [Chinese](../../../../articles/openai/2025/1c657592b9ae9349bd8b/README.md) |
 | 2025&#8209;03&#8209;14 | [The court rejects Elon&#x27;s latest attempt to slow OpenAI down](../../../../articles/openai/2025/a14828a5864e54cbd365/README.en.md) | [↗](https://openai.com/index/court-rejects-elon) | [Chinese](../../../../articles/openai/2025/a14828a5864e54cbd365/README.md) |
+| 2025&#8209;03&#8209;13 | [OpenAI&#x27;s proposals for the U.S. AI Action Plan](../../../../articles/openai/2025/5c738935151fe00f4928/README.en.md) | [↗](https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan) | [Chinese](../../../../articles/openai/2025/5c738935151fe00f4928/README.md) |
 | 2025&#8209;03&#8209;12 | [LY Corporation](../../../../articles/openai/2025/ea9377b7c4790f055095/README.en.md) | [↗](https://openai.com/index/ly-corporation) | [Chinese](../../../../articles/openai/2025/ea9377b7c4790f055095/README.md) |
 | 2025&#8209;03&#8209;11 | [New tools for building agents: Responses API and Agents SDK](../../../../articles/openai/2025/bd68567228d606f30c64/README.en.md) | [↗](https://openai.com/index/new-tools-for-building-agents) | [Chinese](../../../../articles/openai/2025/bd68567228d606f30c64/README.md) |
 | 2025&#8209;03&#8209;10 | [Detecting misbehavior in frontier reasoning models](../../../../articles/openai/2025/62125fff56fe4d11f6b2/README.en.md) | [↗](https://openai.com/index/chain-of-thought-monitoring) | [Chinese](../../../../articles/openai/2025/62125fff56fe4d11f6b2/README.md) |
@@ -1739,7 +1740,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 </details>
 
 <details>
-<summary><strong>2023-06</strong> · 6 blog posts</summary>
+<summary><strong>2023-06</strong> · 7 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -1748,6 +1749,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | 2023&#8209;06&#8209;22 | [Sam Altman&#x27;s Written Testimony Before the U.S. Senate](../../../../articles/openai/2023/8b34baa53d1175e6c35c/README.en.md) | [↗](https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate) | [Chinese](../../../../articles/openai/2023/8b34baa53d1175e6c35c/README.md) |
 | 2023&#8209;06&#8209;22 | [Questions for the Record](../../../../articles/openai/2023/4327627febfab24d4396/README.en.md) | [↗](https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record) | [Chinese](../../../../articles/openai/2023/4327627febfab24d4396/README.md) |
 | 2023&#8209;06&#8209;13 | [Function calling and other API updates](../../../../articles/openai/2023/6b76b870b4ae29afc95d/README.en.md) | [↗](https://openai.com/index/function-calling-and-other-api-updates) | [Chinese](../../../../articles/openai/2023/6b76b870b4ae29afc95d/README.md) |
+| 2023&#8209;06&#8209;12 | [Comment on NTIA AI Accountability Policy](../../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.en.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) | [Chinese](../../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.md) |
 | 2023&#8209;06&#8209;01 | [OpenAI Cybersecurity Grant Program](../../../../articles/openai/2023/5d09182746369af4085f/README.en.md) | [↗](https://openai.com/index/openai-cybersecurity-grant-program) | [Chinese](../../../../articles/openai/2023/5d09182746369af4085f/README.md) |
 
 </details>
@@ -2650,11 +2652,10 @@ English summaries and archived originals. Chinese summaries are linked separatel
 </details>
 
 <details>
-<summary><strong>Undated (1–25 / 44)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (1–25 / 42)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| — | [Comment on NTIA AI Accountability Policy](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.en.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) | [Chinese](../../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) |
 | — | [Zalando boosts the customer experience with its Assistant, powered by GPT-4o mini](../../../../articles/openai/undated/ea7e93607e815b640b53/README.en.md) | [↗](https://openai.com/index/zalando) | [Chinese](../../../../articles/openai/undated/ea7e93607e815b640b53/README.md) |
 | — | [Intelligence at Work: Cyber](../../../../articles/openai/undated/e8eb89e203e7581591d1/README.en.md) | [↗](https://openai.com/business/learn/intelligence-at-work-cyber) | [Chinese](../../../../articles/openai/undated/e8eb89e203e7581591d1/README.md) |
 | — | [Creating new simulations of black holes with Codex](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.en.md) | [↗](https://openai.com/index/creating-new-simulations-black-holes) | [Chinese](../../../../articles/openai/undated/d42f4c4a66c858344c52/README.md) |
@@ -2679,16 +2680,15 @@ English summaries and archived originals. Chinese summaries are linked separatel
 | — | [Get access to OpenAI on AWS](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.en.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) | [Chinese](../../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) |
 | — | [Download the ChatGPT Work guide for data teams](../../../../articles/openai/undated/681b4eeb117e135e38de/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) | [Chinese](../../../../articles/openai/undated/681b4eeb117e135e38de/README.md) |
 | — | [Disrupting malicious uses of AI](../../../../articles/openai/undated/661b1216b480a70cab7f/README.en.md) | [↗](https://openai.com/index/disrupting-malicious-uses-of-ai) | [Chinese](../../../../articles/openai/undated/661b1216b480a70cab7f/README.md) |
+| — | [Download the ChatGPT Work guide for finance teams](../../../../articles/openai/undated/5f779041761db7b32844/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) | [Chinese](../../../../articles/openai/undated/5f779041761db7b32844/README.md) |
 
 </details>
 
 <details>
-<summary><strong>Undated (26–44 / 44)</strong> · 19 blog posts</summary>
+<summary><strong>Undated (26–42 / 42)</strong> · 17 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| — | [Download the ChatGPT Work guide for finance teams](../../../../articles/openai/undated/5f779041761db7b32844/README.en.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-finance-teams) | [Chinese](../../../../articles/openai/undated/5f779041761db7b32844/README.md) |
-| — | [OpenAI&#x27;s proposals for the U.S. AI Action Plan](../../../../articles/openai/undated/5c738935151fe00f4928/README.en.md) | [↗](https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan) | [Chinese](../../../../articles/openai/undated/5c738935151fe00f4928/README.md) |
 | — | [Download the board guide to cybersecurity and AI](../../../../articles/openai/undated/4b7e171af05715ebe699/README.en.md) | [↗](https://openai.com/business/learn/board-guide-cybersecurity-ai) | [Chinese](../../../../articles/openai/undated/4b7e171af05715ebe699/README.md) |
 | — | [DALL·E 2](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.en.md) | [↗](https://openai.com/index/dall-e-2) | [Chinese](../../../../articles/openai/undated/4a8bccb8dab122d77840/README.md) |
 | — | [Creating video from text](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.en.md) | [↗](https://openai.com/index/sora) | [Chinese](../../../../articles/openai/undated/486eae78d3210b80dd6c/README.md) |

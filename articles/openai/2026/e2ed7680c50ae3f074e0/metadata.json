@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:20.250Z",
   "title": "The future of the firm",
   "published_at": "2026-10-28",
-  "last_attempt_at": "2026-11-16T02:54:06+00:00",
+  "last_attempt_at": "2026-11-16T08:39:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/the-future-of-the-firm",
@@ -32,8 +32,8 @@
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-future-of-the-firm",
-  "last_checked_at": "2026-11-13T05:12:46+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/the-future-of-the-firm",
+  "last_checked_at": "2026-11-16T08:39:45+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:46+00:00",
@@ -41,5 +41,29 @@
   "path": "articles/openai/2026/e2ed7680c50ae3f074e0",
   "feed_published_at": "2026-10-28",
   "classification_input_hash": "f2d46a181f0ca54d03b64671418a321e58596d68e421b9a4d258ca8ea00275da",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://www.census.gov/fedcasic/fc2021/pdf/4A_Noon.pdf#page=3",
+      "label": "very little ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://web.stanford.edu/~milgrom/publishedarticles/Multitask%20Principal%20Agent.pdf",
+      "label": "measure pantomimes ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://www.hbs.edu/ris/Publication%20Files/Bernstein_TransparencyParadox_ASQ_June2012_cdaaee20-3a45-4a07-8867-9761a5d4b5e8.pdf",
+      "label": "implemented lightly ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://ucema.edu.ar/~je49/organizacion/Fama_Jensen.pdf",
+      "label": "reap the rewards ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

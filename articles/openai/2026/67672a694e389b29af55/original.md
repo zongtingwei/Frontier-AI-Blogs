@@ -24,7 +24,7 @@ $1.34
 
 Model cost for GPT‑6.1 Sol in Amplitude’s Opportunity Investigator evaluation.
 
-Amplitude has always helped teams see how people actually use their products. Its proactive product agent Wave helps teams turn those insights into shipped improvements. Amplitude describes Wave as roughly 80% powered by OpenAI models, including GPT‑6.1 Sol, GPT‑6 Luna, and GPT‑Image‑2.5 Flare. Wave turns product insights into implementation plans teams can ship to coding agents, including Codex, then measures the impact.
+Amplitude has always helped teams see how people actually use their products. Its proactive product agent [Wave(opens in a new window)](https://www.amplitude.com/wave) helps teams turn those insights into shipped improvements. Amplitude describes Wave as roughly 80% powered by OpenAI models, including GPT‑6.1 Sol, GPT‑6 Luna, and GPT‑Image‑2.5 Flare. Wave turns product insights into implementation plans teams can ship to coding agents, including Codex, then measures the impact.
 
 Amplitude estimates that Wave can help teams ship product improvements in 1–2 days, down from roughly a month. On Amplitude’s own homepage, Wave helped personalize suggestion cards, driving a 160% lift in card-driven sends.
 

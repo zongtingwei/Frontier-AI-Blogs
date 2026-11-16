@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:36.581Z",
   "title": "Building more helpful ChatGPT experiences for everyone",
   "published_at": "2025-09-02",
-  "last_attempt_at": "2026-11-16T02:52:48+00:00",
+  "last_attempt_at": "2026-11-16T08:41:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
@@ -36,8 +36,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
-  "last_checked_at": "2026-11-13T05:06:45+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/building-more-helpful-chatgpt-experiences-for-everyone",
+  "last_checked_at": "2026-11-16T08:41:30+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:45+00:00",
@@ -45,5 +45,17 @@
   "path": "articles/openai/2025/4955eca90327b60ac28f",
   "feed_published_at": "2025-09-02",
   "classification_input_hash": "4ec403728cbc93168cc35502537a7030d34a1ef4ca37f82e214bbf915f01d229",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/gpt-5-system-card.pdf",
+      "label": "our testing shows ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-09-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

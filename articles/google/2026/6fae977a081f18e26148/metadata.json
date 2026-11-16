@@ -1,0 +1,45 @@
+{
+  "id": "6fae977a081f18e26148",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Fill with Gemini now provides cell-level citations for web sources and supports larger requests",
+  "published_at": "2026-10-28",
+  "feed_updated_at": "2026-10-28T09:35:13.276-07:00",
+  "feed_published_at": "2026-10-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "fe821302f49df3d4604bf9cac699ed6617d9df120df3f7ffd609c791bb3f3e3c",
+  "word_count": 356,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html",
+  "last_checked_at": "2026-11-16T08:38:55+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "upgraded processing delivers faster response times and improved cell-over-cell consistency, performing up to 55 times faster than manual entry for 500 cell tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:55+00:00",
+  "content_updated_at": "2026-11-16T08:38:55+00:00",
+  "path": "articles/google/2026/6fae977a081f18e26148",
+  "classification_input_hash": "0fd20f55c9e22ee1a23c9d09e8de85329b91665475c912fa0b6f94cb893008a4"
+}

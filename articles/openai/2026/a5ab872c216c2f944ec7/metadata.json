@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:29.959Z",
   "title": "Safety and alignment in an era of long-horizon models",
   "published_at": "2026-07-20",
-  "last_attempt_at": "2026-11-16T02:53:33+00:00",
+  "last_attempt_at": "2026-11-16T08:40:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/safety-alignment-long-horizon-models",
@@ -39,8 +39,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/safety-alignment-long-horizon-models",
-  "last_checked_at": "2026-11-13T05:10:22+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/safety-alignment-long-horizon-models",
+  "last_checked_at": "2026-11-16T08:40:27+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:22+00:00",
@@ -48,5 +48,45 @@
   "path": "articles/openai/2026/a5ab872c216c2f944ec7",
   "feed_published_at": "2026-07-20",
   "classification_input_hash": "e5e110a8d554c273fc92bfd5ab7afe923a2646d99b0da74ecea50b26fb4a5447",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt",
+      "label": "NanoGPT speedrun ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt/pull/291",
+      "label": "3030 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt/pull/294",
+      "label": "2990 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt/pull/300",
+      "label": "2930 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt/pull/305",
+      "label": "2925 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt/pull/307",
+      "label": "2900 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt/pull/309",
+      "label": "2890 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/KellerJordan/modded-nanogpt/pull/300",
+      "label": "PR 300 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-07-20",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

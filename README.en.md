@@ -33,7 +33,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <td width="33%" valign="top">
 <img src="assets/logos/google.jpeg" width="48" alt="Google" />
 <h3>Google</h3>
-<p><strong data-company="google">32 blog posts</strong></p>
+<p><strong data-company="google">58 blog posts</strong></p>
 <a href="indexes/en/google/README.md">Browse →</a> · <a href="indexes/en/google/by-year/README.md">By year</a>
 </td>
 </tr>
@@ -41,7 +41,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <td width="33%" valign="top">
 <img src="assets/logos/qwen.png" width="28" height="28" alt="Alibaba Qwen" />
 <h3>Alibaba Qwen</h3>
-<p><strong data-company="qwen">8 blog posts</strong></p>
+<p><strong data-company="qwen">41 blog posts</strong></p>
 <a href="indexes/en/qwen/README.md">Browse →</a> · <a href="indexes/en/qwen/by-year/README.md">By year</a>
 </td>
 <td width="33%" valign="top">
@@ -53,7 +53,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <td width="33%" valign="top">
 <img src="assets/logos/bytedance.png" width="44" alt="ByteDance Seed" />
 <h3>ByteDance Seed</h3>
-<p><strong data-company="bytedance">16 blog posts</strong></p>
+<p><strong data-company="bytedance">38 blog posts</strong></p>
 <a href="indexes/en/bytedance/README.md">Browse →</a> · <a href="indexes/en/bytedance/by-year/README.md">By year</a>
 </td>
 </tr>

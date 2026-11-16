@@ -1,0 +1,51 @@
+{
+  "id": "d360ec57435cd2eade9b",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning",
+  "title": "Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning",
+  "published_at": "2025-07-24",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/audio"
+  ],
+  "feed_published_at": "2025-07-24",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:13+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning",
+  "description": "Seed LiveInterpret 2.0 Released: An End-to-End Simultaneous Interpretation Model Featuring Ultra-High Accuracy Close to Human Interpreters, Low Latency of 3 Seconds, and Real-Time Voice Cloning",
+  "author": null,
+  "resources": [
+    "http://arxiv.org/pdf/2507.17527"
+  ],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/pdf/2507.17527",
+      "label": "http://arxiv.org/pdf/2507.17527"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-07-24",
+  "content_hash": "be564449cf510f559edb6fc74908d44d320079856b4011bd29118ff284836a91",
+  "word_count": 1797,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-liveinterpret-2-0-released-an-end-to-end-simultaneous-interpretation-model-featuring-ultra-high-accuracy-close-to-human-interpreters-low-latency-of-3-seconds-and-real-time-voice-cloning",
+  "last_checked_at": "2026-11-16T08:39:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "During the continual training (CT) process, ByteDance Seed used both parallel and non-parallel speech data to achieve modality alignment between speech and text."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:16+00:00",
+  "content_updated_at": "2026-11-16T08:39:16+00:00",
+  "path": "articles/bytedance/2025/d360ec57435cd2eade9b",
+  "classification_input_hash": "e1ef39aac6893567c0ffd34ae39fda5ef75cdac08c9a7a4c5bd568802dfbf831"
+}

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-15T10:05:59.236Z",
   "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
   "published_at": "2026-10-21",
-  "last_attempt_at": "2026-11-16T02:54:05+00:00",
+  "last_attempt_at": "2026-11-16T08:39:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/empowering-cyber-defenders",
@@ -35,8 +35,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/empowering-cyber-defenders",
-  "last_checked_at": "2026-11-13T05:12:45+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/empowering-cyber-defenders",
+  "last_checked_at": "2026-11-16T08:39:51+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:45+00:00",
@@ -44,5 +44,25 @@
   "path": "articles/openai/2026/e270f5ba4688033de075",
   "feed_published_at": "2026-10-21",
   "classification_input_hash": "b8d3a325e75a258d682f39c28fcfd57f95c3dcd2a2012c8491068ee9dc3095aa",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/8c2f4a91-7d63-4b0e-9f25-a1d8c6e70342/cybersecurity-2-0-blueprint.pdf",
+      "label": "Read the blueprint (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/25752ecb-0e5c-47f9-b9e4-c0f4d76f8d3d/a-blueprint-for-a-federal-framework.pdf",
+      "label": "frontier safety blueprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/8c2f4a91-7d63-4b0e-9f25-a1d8c6e70342/cybersecurity-2-0-blueprint.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-21",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

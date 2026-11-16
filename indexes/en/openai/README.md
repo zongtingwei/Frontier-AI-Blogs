@@ -18,7 +18,7 @@
 
 ## Browse by year
 
-[2026 (613)](by-year/2026.md) · [2025 (366)](by-year/2025.md) · [2024 (176)](by-year/2024.md) · [2023 (69)](by-year/2023.md) · [2022 (37)](by-year/2022.md) · [2021 (20)](by-year/2021.md) · [2020 (15)](by-year/2020.md) · [2019 (32)](by-year/2019.md) · [2018 (49)](by-year/2018.md) · [2017 (44)](by-year/2017.md) · [2016 (25)](by-year/2016.md) · [2015 (1)](by-year/2015.md) · [Undated (44)](by-year/undated.md)
+[2026 (613)](by-year/2026.md) · [2025 (367)](by-year/2025.md) · [2024 (176)](by-year/2024.md) · [2023 (70)](by-year/2023.md) · [2022 (37)](by-year/2022.md) · [2021 (20)](by-year/2021.md) · [2020 (15)](by-year/2020.md) · [2019 (32)](by-year/2019.md) · [2018 (49)](by-year/2018.md) · [2017 (44)](by-year/2017.md) · [2016 (25)](by-year/2016.md) · [2015 (1)](by-year/2015.md) · [Undated (42)](by-year/undated.md)
 
 ## Latest blog posts
 

@@ -1,0 +1,61 @@
+{
+  "id": "72482d63cf32ea56865c",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines",
+  "title": "Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines",
+  "published_at": "2025-03-04",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/frontier-research"
+  ],
+  "feed_published_at": "2025-03-04",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:19+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines",
+  "description": "Doubao (Seed) Team Launched SuperGPQA— an Open-source Benchmark Test Set Covering 285 Disciplines",
+  "author": null,
+  "resources": [
+    "https://arxiv.org/pdf/2502.14739",
+    "https://github.com/SuperGPQA/SuperGPQA",
+    "https://huggingface.co/datasets/m-a-p/SuperGPQA"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/pdf/2502.14739",
+      "label": "https://arxiv.org/pdf/2502.14739"
+    },
+    {
+      "url": "https://huggingface.co/datasets/m-a-p/SuperGPQA",
+      "label": "https://huggingface.co/datasets/m-a-p/SuperGPQA"
+    },
+    {
+      "url": "https://github.com/SuperGPQA/SuperGPQA",
+      "label": "https://github.com/SuperGPQA/SuperGPQA"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-03-04",
+  "content_hash": "81eae3b0bc27746e56b03b9c7defae23811d603d13e271afeaa5d9d924105c7b",
+  "word_count": 1714,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/doubao-seed-team-launched-supergpqa-an-open-source-benchmark-test-set-covering-285-disciplines",
+  "last_checked_at": "2026-11-16T08:39:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To comprehensively measure LLMs' abilities to generalize and the upper limit of their inference capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:21+00:00",
+  "content_updated_at": "2026-11-16T08:39:21+00:00",
+  "path": "articles/bytedance/2025/72482d63cf32ea56865c",
+  "classification_input_hash": "5d0206f4c964b7b2f4e093d81b4ed761fa17bc9323f815bcb93a3483280a6ac3"
+}

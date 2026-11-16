@@ -11,7 +11,7 @@ Expand a year, then a month to view blog posts.
 | [2026](#2026) | 332 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
-| [2023](#2023) | 46 |
+| [2023](#2023) | 47 |
 | [2022](#2022) | 34 |
 | [2021](#2021) | 16 |
 | [2020](#2020) | 14 |
@@ -19,7 +19,7 @@ Expand a year, then a month to view blog posts.
 | [2018](#2018) | 12 |
 | [2017](#2017) | 10 |
 | [2016](#2016) | 13 |
-| [Undated](#undated) | 11 |
+| [Undated](#undated) | 10 |
 
 ## 2026
 
@@ -38,7 +38,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../articles/openai/2026/67672a694e389b29af55/README.md) |
 | 2026&#8209;11&#8209;11 | [JioStar&#x27;s chief architect on AI discovery at 500M-user scale](../../../articles/openai/2026/55ff14dc4213127df72a/README.en.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) | [Chinese](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) |
 | 2026&#8209;11&#8209;10 | [Singapore Airlines elevates travel &amp; work with OpenAI technology](../../../articles/openai/2026/9092d5eb66f29547408d/README.en.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) | [Chinese](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) |
-| 2026&#8209;11&#8209;10 | [Cogent and OpenAI build cyber defense factories for enterprises](../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
+| 2026&#8209;11&#8209;10 | [Cogent and OpenAI models build cyber defense factories for enterprises](../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
 | 2026&#8209;11&#8209;10 | [Pushing voice agents further: inside four GPT-Live builds](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) | [Chinese](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) |
 | 2026&#8209;11&#8209;09 | [Control Room: a centralized stop system for research model workloads](../../../articles/openai/2026/952d2516af2e905436ad/README.en.md) | [↗](https://openai.com/index/control-room) | [Chinese](../../../articles/openai/2026/952d2516af2e905436ad/README.md) |
 | 2026&#8209;11&#8209;09 | [Building a retro handheld game with Codex and ModRetro Chromatic](../../../articles/openai/2026/69e94d3b69ad0a468545/README.en.md) | [↗](https://developers.openai.com/blog/build-a-game-with-modretro-chromatic) | [Chinese](../../../articles/openai/2026/69e94d3b69ad0a468545/README.md) |
@@ -113,7 +113,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;06 | [How Jump Trading is scaling quant research with ChatGPT](../../../articles/openai/2026/ebb413cc5359756bf923/README.en.md) | [↗](https://openai.com/index/jump-trading) | [Chinese](../../../articles/openai/2026/ebb413cc5359756bf923/README.md) |
 | 2026&#8209;10&#8209;06 | [Sharing AI progress in mathematics](../../../articles/openai/2026/00427e47df5ef3064509/README.en.md) | [↗](https://openai.com/index/sharing-ai-progress-in-mathematics) | [Chinese](../../../articles/openai/2026/00427e47df5ef3064509/README.md) |
 | 2026&#8209;10&#8209;05 | [Our approach to EU text provenance rules](../../../articles/openai/2026/d2b5b29b4c8155256199/README.en.md) | [↗](https://openai.com/index/eu-text-provenance) | [Chinese](../../../articles/openai/2026/d2b5b29b4c8155256199/README.md) |
-| 2026&#8209;10&#8209;02 | [A model guide for the GPT-6 family](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
+| 2026&#8209;10&#8209;02 | [A Practical Guide to the GPT-6 Model Family](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.en.md) | [↗](https://openai.com/index/practical-guide-building-gpt-6) | [Chinese](../../../articles/openai/2026/c38af6e5cae43e23a64c/README.md) |
 | 2026&#8209;10&#8209;02 | [Chatham scales its capital markets expertise with OpenAI](../../../articles/openai/2026/882596cbc7639eb42bf2/README.en.md) | [↗](https://openai.com/index/chatham-financial) | [Chinese](../../../articles/openai/2026/882596cbc7639eb42bf2/README.md) |
 
 </details>
@@ -1026,7 +1026,7 @@ Expand a year, then a month to view blog posts.
 ## 2023
 
 <details>
-<summary>View 46 blog posts</summary>
+<summary>View 47 blog posts</summary>
 
 <details>
 <summary><strong>2023-12</strong> · 3 blog posts</summary>
@@ -1101,13 +1101,14 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2023-06</strong> · 4 blog posts</summary>
+<summary><strong>2023-06</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2023&#8209;06&#8209;22 | [Sam Altman&#x27;s Written Testimony Before the U.S. Senate](../../../articles/openai/2023/8b34baa53d1175e6c35c/README.en.md) | [↗](https://openai.com/global-affairs/testimony-of-sam-altman-before-the-us-senate) | [Chinese](../../../articles/openai/2023/8b34baa53d1175e6c35c/README.md) |
 | 2023&#8209;06&#8209;22 | [Questions for the Record](../../../articles/openai/2023/4327627febfab24d4396/README.en.md) | [↗](https://openai.com/global-affairs/sam-altman-senate-questions-for-the-record) | [Chinese](../../../articles/openai/2023/4327627febfab24d4396/README.md) |
 | 2023&#8209;06&#8209;13 | [Function calling and other API updates](../../../articles/openai/2023/6b76b870b4ae29afc95d/README.en.md) | [↗](https://openai.com/index/function-calling-and-other-api-updates) | [Chinese](../../../articles/openai/2023/6b76b870b4ae29afc95d/README.md) |
+| 2023&#8209;06&#8209;12 | [Comment on NTIA AI Accountability Policy](../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.en.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) | [Chinese](../../../articles/openai/2023/feab5aa3e5e0b8139ad8/README.md) |
 | 2023&#8209;06&#8209;01 | [OpenAI Cybersecurity Grant Program](../../../articles/openai/2023/5d09182746369af4085f/README.en.md) | [↗](https://openai.com/index/openai-cybersecurity-grant-program) | [Chinese](../../../articles/openai/2023/5d09182746369af4085f/README.md) |
 
 </details>
@@ -1849,14 +1850,13 @@ Expand a year, then a month to view blog posts.
 ## Undated
 
 <details>
-<summary>View 11 blog posts</summary>
+<summary>View 10 blog posts</summary>
 
 <details>
-<summary><strong>Undated</strong> · 11 blog posts</summary>
+<summary><strong>Undated</strong> · 10 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| — | [Comment on NTIA AI Accountability Policy](../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.en.md) | [↗](https://openai.com/global-affairs/comment-on-ntia-ai-accountability-policy) | [Chinese](../../../articles/openai/undated/feab5aa3e5e0b8139ad8/README.md) |
 | — | [Zalando boosts the customer experience with its Assistant, powered by GPT-4o mini](../../../articles/openai/undated/ea7e93607e815b640b53/README.en.md) | [↗](https://openai.com/index/zalando) | [Chinese](../../../articles/openai/undated/ea7e93607e815b640b53/README.md) |
 | — | [Intelligence at Work: Cyber](../../../articles/openai/undated/e8eb89e203e7581591d1/README.en.md) | [↗](https://openai.com/business/learn/intelligence-at-work-cyber) | [Chinese](../../../articles/openai/undated/e8eb89e203e7581591d1/README.md) |
 | — | [GPT-4o System Card External Testers Acknowledgements](../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.en.md) | [↗](https://openai.com/index/gpt-4o-system-card/external-testers-acknowledgements) | [Chinese](../../../articles/openai/undated/d2d9ab3370bef28a6f49/README.md) |

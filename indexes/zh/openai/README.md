@@ -18,7 +18,7 @@
 
 ## 按年份浏览
 
-[2026（613）](by-year/2026.md) · [2025（366）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（69）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（44）](by-year/undated.md)
+[2026（613）](by-year/2026.md) · [2025（367）](by-year/2025.md) · [2024（176）](by-year/2024.md) · [2023（70）](by-year/2023.md) · [2022（37）](by-year/2022.md) · [2021（20）](by-year/2021.md) · [2020（15）](by-year/2020.md) · [2019（32）](by-year/2019.md) · [2018（49）](by-year/2018.md) · [2017（44）](by-year/2017.md) · [2016（25）](by-year/2016.md) · [2015（1）](by-year/2015.md) · [未标注日期（42）](by-year/undated.md)
 
 ## 最近发布
 
@@ -31,7 +31,7 @@
 | 2026&#8209;11&#8209;12 | [支持人工智能与儿童安全研究](../../../articles/openai/2026/d7c1da8cb7dc41da688b/README.md) | [↗](https://openai.com/index/children-first-declaration) |
 | 2026&#8209;11&#8209;12 | [OpenAI 如何保障 OpenClaw 等持久运行智能体的安全](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) |
 | 2026&#8209;11&#8209;12 | [Gondola 借助 Codex 扩大开发产出，营收同比翻倍](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) | [↗](https://openai.com/business/customer-stories/gondola) |
-| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 将产品改进交付时间缩至一至两天](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
+| 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
 | 2026&#8209;11&#8209;12 | [Gilbert + Tobin 如何用 AI 重新思考律所业务](../../../articles/openai/2026/65b96c238445cdedc96b/README.md) | [↗](https://openai.com/index/gilbert-tobin-sam-nickless) |
 | 2026&#8209;11&#8209;12 | [Holiday Extras 借助 Codex 重新思考软件开发的可能性](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) |
 | 2026&#8209;11&#8209;11 | [为退伍军人与军人提供 ChatGPT Plus](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) |

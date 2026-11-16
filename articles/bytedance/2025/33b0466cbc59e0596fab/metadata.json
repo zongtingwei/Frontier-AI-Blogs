@@ -1,0 +1,47 @@
+{
+  "id": "33b0466cbc59e0596fab",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+  "title": "Seed Research ￨ GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
+  "published_at": "2025-07-22",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/frontier-research"
+  ],
+  "feed_published_at": "2025-07-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+  "description": "Seed Research ￨ GR-3 Released: A Generalist Robot Model for Generalization, Long-Horizon Tasks, and Bi-Manual Deformable Object Manipulation",
+  "author": null,
+  "resources": [
+    "http://arxiv.org/abs/2507.15493"
+  ],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/2507.15493",
+      "label": "http://arxiv.org/abs/2507.15493"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-07-22",
+  "content_hash": "9be447ee250e2d262ec38be4f8f129f120cbf661c852248f085ff8f5a55b45d5",
+  "word_count": 2535,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-research-gr-3-released-a-generalist-robot-model-for-generalization-long-horizon-tasks-and-bi-manual-deformable-object-manipulation",
+  "last_checked_at": "2026-11-16T08:39:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:16+00:00",
+  "content_updated_at": "2026-11-16T08:39:16+00:00",
+  "path": "articles/bytedance/2025/33b0466cbc59e0596fab",
+  "classification_input_hash": "156d824221703938194f6a49d4aae10e756e0df2b5ac2d6c55708a667f458428"
+}

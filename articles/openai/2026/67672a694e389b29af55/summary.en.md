@@ -1,30 +1,30 @@
 ---
 article_id: 67672a694e389b29af55
-source_content_hash: 26819057cba926ce5b900330a8867ed407ac48f9992c3ad67b1aa27ffcec65d4
-source_summary_hash: b2535f016b10b5618d5daa198018b7043a74adfa442fdeca8ded583da373d3e0
-generated_at: '2026-11-13T10:42:29+00:00'
+source_content_hash: b9193044dc27ad83b6ce3d2a53a458dda20f0122641cc6ee7aca812b5afdd7da
+source_summary_hash: b9afaf6c18c9f6db54e78ce9c6c1a8fa1f3c0c1f276cb157573f62e860a522ac
+generated_at: '2026-11-16T08:44:51+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: messages sent through homepage suggestion cards increased 160% relative
-  to control after one day
+source_anchor: Amplitude estimates that Wave can help teams ship product improvements
+  in 1–2 days
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:55:13+00:00'
-  input_hash: 00970459c12a052e5689c88cea6c84abfa251816e089776db9f9df6f753eedb6
+  checked_at: '2026-11-16T08:48:32+00:00'
+  input_hash: 01aaaa243b67393c7bdc3cd3dd0ff5d111e9ce99486cbe350f39e271e7be4b13
 ---
 
 # How Amplitude ships product improvements in 1–2 days with OpenAI
 
-The case describes how Amplitude's proactive product agent Wave combines usage data, session replays, customer feedback, and code to find opportunities, generates technical plans handed to coding agents for implementation, and then tracks results. The company estimates product improvements can ship in one to two days and reports that personalized homepage suggestion cards increased message sends 160% relative to control after one day in a single experiment; internal evaluations illustrate configuring different models per task to balance quality, cost, and latency.
+Amplitude's proactive product agent Wave is roughly 80% built on OpenAI models (GPT-6.1 Sol, GPT-6 Luna, and GPT-Image-2.5 Flare), analyzing session replays, data, and code to find improvement opportunities, generate technical plans, then hand off to coding agents like Codex and measure impact. In a homepage case study, Wave noticed users bypassing generic suggestion cards and personalized them based on recent activity, raising card sends 160% versus control within a day. Amplitude reports task-specific evaluations scoring GPT-6.1 Sol 4.06/5 on survey-style benchmarks and estimates release time shrinking from about a month to 1–2 days.
 
 ## Practical use
 
-Provides a workflow reference from behavioral data analysis to improvement plans, acceptance criteria, code implementation, and effect measurement, and shows the practice of evaluating models separately per task.
+Shows a multi-model agent workflow design (reasoning, low-cost scanning, image mockups) plus the full pipeline from opportunity discovery to coding-agent handoff with A/B validation, useful as a reference for product agent architecture and model selection evaluation.
 
 ## Evidence and limitations
 
-Delivery times are company estimates; the 160% figure refers to card-triggered message volume in a single homepage experiment and cannot be equated with overall user growth. Model results come from company internal evaluations, shipping-time statistics cover only shipped projects, and the curve shown is an interpolated illustration.
+Data comes from Amplitude's self-reported internal evaluations and a single homepage case; customer-side statistics are interpolated from milestones and labeled illustrative. Wave was in beta, so results like the 160% lift are not guaranteed to generalize.
 
 [Source](https://openai.com/business/customer-stories/amplitude)

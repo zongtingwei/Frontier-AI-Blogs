@@ -1,0 +1,44 @@
+{
+  "id": "930c7c11ae0831ddfbc2",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+  "title": "Sound and Vision, All in One Take | The Official Release of Seedance 1.5 pro",
+  "published_at": "2025-12-16",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/visual"
+  ],
+  "feed_published_at": "2025-12-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:10+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+  "description": "Sound and Vision, All in One Take | The Official Release of Seedance 1.5 pro",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-16",
+  "content_hash": "096cd11db38e64fb6df8ea872b39a423b3fd442af6036310394b15401c463e57",
+  "word_count": 2512,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/sound-and-vision-all-in-one-take-the-official-release-of-seedance-1-5-pro",
+  "last_checked_at": "2026-11-16T08:39:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We proposed a unified framework for joint audio-visual generation based on the MMDiT architecture"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:12+00:00",
+  "content_updated_at": "2026-11-16T08:39:12+00:00",
+  "path": "articles/bytedance/2025/930c7c11ae0831ddfbc2",
+  "classification_input_hash": "68f9359205c31fc3e04690f126a9c6ea7658e4f9f40288241af4337df5907505"
+}

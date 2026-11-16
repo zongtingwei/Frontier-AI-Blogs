@@ -14,8 +14,8 @@
   "published_at": "2026-11-12",
   "feed_published_at": "2026-11-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T02:54:28+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/gondola",
+  "last_attempt_at": "2026-11-16T08:39:22+00:00",
+  "last_error": null,
   "path": "articles/openai/2026/b9840fd67063a36a400d",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/gondola",
@@ -38,11 +38,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/gondola",
-  "last_checked_at": "2026-11-13T05:17:49+00:00",
+  "last_checked_at": "2026-11-16T08:39:25+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:49+00:00",
   "content_updated_at": "2026-11-13T05:17:49+00:00",
-  "needs_recheck": true,
-  "classification_input_hash": "54e4bcaf2b0083de730e99bd73a81f828b404e83a77677aa761b5e1ca19e1e4e"
+  "classification_input_hash": "54e4bcaf2b0083de730e99bd73a81f828b404e83a77677aa761b5e1ca19e1e4e",
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

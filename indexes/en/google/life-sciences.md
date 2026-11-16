@@ -2,18 +2,18 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/life-sciences.md)
 
-**6 blog posts** · English summaries and archived originals
+**7 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 6 |
+| [2026](#2026) | 7 |
 
 ## 2026
 
 <details>
-<summary>View 6 blog posts</summary>
+<summary>View 7 blog posts</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 blog posts</summary>
@@ -27,11 +27,12 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10</strong> · 1 blog post</summary>
+<summary><strong>2026-10</strong> · 2 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;10&#8209;15 | [Accelerating antimicrobial peptide searches with Google Antigravity: a workflow demonstration](../../../articles/google/2026/3b88e631408680364ea9/README.en.md) | [↗](https://deepmind.google/blog/accelerating-antimicrobial-discovery) | [Chinese](../../../articles/google/2026/3b88e631408680364ea9/README.md) |
+| 2026&#8209;10&#8209;02 | [Google&#x27;s AI announcements for September 2026: Gemini 4 Argon and more](../../../articles/google/2026/aacb8ca8a4a96bc0cfec/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026) | [Chinese](../../../articles/google/2026/aacb8ca8a4a96bc0cfec/README.md) |
 
 </details>
 

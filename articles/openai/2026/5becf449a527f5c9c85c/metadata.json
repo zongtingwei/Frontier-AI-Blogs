@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-15T10:05:52.473Z",
   "title": "Codex Security: now in research preview",
   "published_at": "2026-03-06",
-  "last_attempt_at": "2026-11-16T02:52:55+00:00",
+  "last_attempt_at": "2026-11-16T08:40:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/codex-security-now-in-research-preview",
@@ -39,8 +39,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/codex-security-now-in-research-preview",
-  "last_checked_at": "2026-11-13T05:07:30+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/codex-security-now-in-research-preview",
+  "last_checked_at": "2026-11-16T08:40:56+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:30+00:00",
@@ -48,5 +48,29 @@
   "path": "articles/openai/2026/5becf449a527f5c9c85c",
   "feed_published_at": "2026-03-06",
   "classification_input_hash": "8bd201c29831eb92f1e607bc385161916e91f1cb83119218a6bb367fc6a6c287",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openssh/openssh-portable/commit/c991273c18afc490313a9f282383eaf59d9c13b9",
+      "label": "OpenSSH ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/gogs/gogs/security/advisories/GHSA-p6x6-9mx6-26wj",
+      "label": "GOGS ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-p6x6-9mx6-26wj",
+      "label": "CVE-2025-64175 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-fc3h-92p8-h36f",
+      "label": "CVE-2026-25242 ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-03-06",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

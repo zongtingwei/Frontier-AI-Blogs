@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-15T10:05:52.123Z",
   "title": "Building a safe, effective sandbox to enable Codex on Windows",
   "published_at": "2026-05-13",
-  "last_attempt_at": "2026-11-16T02:52:49+00:00",
+  "last_attempt_at": "2026-11-16T08:40:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/building-codex-windows-sandbox",
@@ -35,8 +35,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-codex-windows-sandbox",
-  "last_checked_at": "2026-11-13T05:06:47+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/building-codex-windows-sandbox",
+  "last_checked_at": "2026-11-16T08:40:41+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:47+00:00",
@@ -44,5 +44,13 @@
   "path": "articles/openai/2026/4a3442a5ca8c193564d3",
   "feed_published_at": "2026-05-13",
   "classification_input_hash": "435312cdf0ff420c59d814f5adc56b54ae7c8a1416b547d5ff37e180a127aaeb",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-05-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

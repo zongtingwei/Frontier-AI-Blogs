@@ -1,0 +1,61 @@
+{
+  "id": "467a71bde20b94afd467",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated",
+  "title": "Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated",
+  "published_at": "2025-05-19",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/foundation"
+  ],
+  "feed_published_at": "2025-05-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:17+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated",
+  "description": "Seed-Coder Open-Sourced: LLM-Based Code Data Building Method Validated",
+  "author": null,
+  "resources": [
+    "https://github.com/ByteDance-Seed/Seed-Coder",
+    "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf",
+    "https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning-bf16"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf",
+      "label": "https://github.com/ByteDance-Seed/Seed-Coder/blob/master/Seed-Coder.pdf"
+    },
+    {
+      "url": "https://github.com/ByteDance-Seed/Seed-Coder",
+      "label": "https://github.com/ByteDance-Seed/Seed-Coder"
+    },
+    {
+      "url": "https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning-bf16",
+      "label": "https://huggingface.co/ByteDance-Seed/Seed-Coder-8B-Reasoning-bf16"
+    }
+  ],
+  "language": "en",
+  "page_published_at": "2025-05-19",
+  "content_hash": "26765ddea94ec9e03beae1b2f8a8b28303ab2ccecffc8af9ada1976e97bf15db",
+  "word_count": 1603,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/seed-coder-open-sourced-llm-based-code-data-building-method-validated",
+  "last_checked_at": "2026-11-16T08:39:19+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Seed-Coder, a family of open-source code models of 8B size trained on the pipeline, excels in code generation and code completion tasks"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:19+00:00",
+  "content_updated_at": "2026-11-16T08:39:19+00:00",
+  "path": "articles/bytedance/2025/467a71bde20b94afd467",
+  "classification_input_hash": "d21470b58788cdc093e8e676d850733c3d40d08b38e4e53e18162e0efed4824f"
+}

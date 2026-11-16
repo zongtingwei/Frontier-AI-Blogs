@@ -1,0 +1,44 @@
+{
+  "id": "c95c66e90efeaf3c7cb1",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen-agentworld",
+  "title": "Qwen-AgentWorld: Language World Models for General Agents",
+  "published_at": "2026-06-23",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-06-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:58+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen-agentworld",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-06-23",
+  "content_hash": "260188fd0bd8cb4674add40d0d256c31cfd1616499bf0647fca2065c5ff609f1",
+  "word_count": 3314,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen-agentworld",
+  "last_checked_at": "2026-11-16T08:38:59+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "trained end-to-end with environment modeling as the explicit objective from continual pre-training onward"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:59+00:00",
+  "content_updated_at": "2026-11-16T08:38:59+00:00",
+  "path": "articles/qwen/2026/c95c66e90efeaf3c7cb1",
+  "classification_input_hash": "f39cf1c830825bb5579f655915e9b69206bcb03738d4ad4949598780e846a9be"
+}

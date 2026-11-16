@@ -1,0 +1,45 @@
+{
+  "id": "a3988ff6e2f31db4ea67",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Edit entire presentations with Gemini in Google Slides",
+  "published_at": "2026-10-30",
+  "feed_updated_at": "2026-10-30T11:54:03.258-07:00",
+  "feed_published_at": "2026-10-30",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:50+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "8ace3f8fa4760bfd23bd82bf8c1be76cf4fea1ab418fbc06cf9cfac742743e54",
+  "word_count": 448,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/edit-entire-presentations-with-gemini-in-Google-Slides.html",
+  "last_checked_at": "2026-11-16T08:38:53+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "With a single prompt in the Slides side panel, you can update content throughout a deck, refresh visual styles in bulk, or match the style of another presentation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:53+00:00",
+  "content_updated_at": "2026-11-16T08:38:53+00:00",
+  "path": "articles/google/2026/a3988ff6e2f31db4ea67",
+  "classification_input_hash": "7eb18f4b9f9b6d23b3b961427b5965288b5edcff6cc32265aac2a50af21ff28b"
+}

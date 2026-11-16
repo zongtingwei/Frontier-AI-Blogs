@@ -111,6 +111,8 @@ If you’re building computer use into your own app, give the model a tool that 
 
 ![Higgsfield AI demonstrates GPT-6.1 Sol multitasking and computer use in ChatGPT.](https://images.ctfassets.net/kftzwdyauwt9/4hpVcAhs91d4pc8IFCucvF/e22b669e9d4de0ff54464d997d39d0d7/higgsfield-tweet-textured-light.png?w=3840&q=90&fm=webp)
 
+## Author
+
 ## Keep reading
 
 [View all](https://openai.com/news/)

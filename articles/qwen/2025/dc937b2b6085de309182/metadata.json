@@ -1,0 +1,44 @@
+{
+  "id": "dc937b2b6085de309182",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen-image-edit-2511",
+  "title": "Qwen-Image-Edit-2511: Improve Consistency",
+  "published_at": "2025-12-23",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2025-12-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen-image-edit-2511",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-23",
+  "content_hash": "150d5a933cf45befb93bebeb61372f337c62fa30342ccee2f601b99083ca96e8",
+  "word_count": 425,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen-image-edit-2511",
+  "last_checked_at": "2026-11-16T08:39:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Key enhancements in Qwen-Image-Edit-2511 include: mitigate image drift, improved character consistency，integrated LoRA capabilities"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:11+00:00",
+  "content_updated_at": "2026-11-16T08:39:11+00:00",
+  "path": "articles/qwen/2025/dc937b2b6085de309182",
+  "classification_input_hash": "49bd6d077d129d39323e357fc26177700abec1f786be47976b23b13b6988def4"
+}

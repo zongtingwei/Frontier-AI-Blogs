@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:45.157Z",
   "title": "Introducing gpt-oss",
   "published_at": "2025-08-05",
-  "last_attempt_at": "2026-11-16T02:52:17+00:00",
+  "last_attempt_at": "2026-11-16T08:41:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-gpt-oss",
@@ -44,8 +44,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-gpt-oss",
-  "last_checked_at": "2026-11-13T05:04:27+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-gpt-oss",
+  "last_checked_at": "2026-11-16T08:41:33+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:27+00:00",
@@ -53,5 +53,65 @@
   "path": "articles/openai/2025/12865e8612c71cb912fc",
   "feed_published_at": "2025-08-05",
   "classification_input_hash": "48d330eea2cd6cb932f8dd3037f0a6e084a979d9fc50e5406c1ce16229042ec3",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://huggingface.co/openai/gpt-oss-120b",
+      "label": "Explore on Hugging Face (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.10925",
+      "label": "Read model card (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "label": "Preparedness Framework ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/231bf018-659a-494d-976c-2efdfc72b652/oai_gpt-oss_Model_Safety.pdf",
+      "label": "in a research paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.10925",
+      "label": "model card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.10925",
+      "label": "model card ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/html/2507.11473v1",
+      "label": "shared ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.13208",
+      "label": "instruction hierarchy ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/harmony",
+      "label": "harmony renderer ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+      "label": "Research Paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06538",
+      "label": "MOE ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.14165",
+      "label": "Research Paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://arxiv.org/abs/2104.09864",
+      "label": "RoPE ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-08-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

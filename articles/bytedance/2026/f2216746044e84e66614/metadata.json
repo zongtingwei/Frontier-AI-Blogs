@@ -6,6 +6,7 @@
   "first_seen_at": "2026-11-16T07:13:25+00:00",
   "url": "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model",
   "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/audio",
     "https://seed.bytedance.com/en/research"
   ],
   "title": "From Speech to Audio Creation | Introducing the Seed Audio 1.0 Audio Creation Model",

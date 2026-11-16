@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-14T12:44:33.149Z",
   "title": "Helping people when they need it most",
   "published_at": "2025-08-26",
-  "last_attempt_at": "2026-11-16T02:54:01+00:00",
+  "last_attempt_at": "2026-11-16T08:41:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/helping-people-when-they-need-it-most",
@@ -33,8 +33,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/helping-people-when-they-need-it-most",
-  "last_checked_at": "2026-11-13T05:12:27+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/helping-people-when-they-need-it-most",
+  "last_checked_at": "2026-11-16T08:41:31+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:27+00:00",
@@ -42,5 +42,13 @@
   "path": "articles/openai/2025/dd0a7bcfd7cd5ec8e797",
   "feed_published_at": "2025-08-26",
   "classification_input_hash": "4d98a208ecd7e96942485ef8a3dfee9f854bc84be11e1b699a1a4ffc2942bb4d",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-08-26",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

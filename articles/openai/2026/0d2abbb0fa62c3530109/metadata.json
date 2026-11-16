@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-15T10:05:52.689Z",
   "title": "Keeping your data safe when an AI agent clicks a link",
   "published_at": "2026-01-28",
-  "last_attempt_at": "2026-11-16T02:52:14+00:00",
+  "last_attempt_at": "2026-11-16T08:41:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-agent-link-safety",
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-agent-link-safety",
-  "last_checked_at": "2026-11-13T05:04:13+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ai-agent-link-safety",
+  "last_checked_at": "2026-11-16T08:41:04+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:13+00:00",
@@ -43,5 +43,17 @@
   "path": "articles/openai/2026/0d2abbb0fa62c3530109",
   "feed_published_at": "2026-01-28",
   "classification_input_hash": "69967e3f546598612387b50b77a363a492e625efb7e031815ea55554ddcf4261",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "http://cdn.openai.com/pdf/dd8e7875-e606-42b4-80a1-f824e4e11cf4/prevent-url-data-exfil.pdf",
+      "label": "corresponding paper ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

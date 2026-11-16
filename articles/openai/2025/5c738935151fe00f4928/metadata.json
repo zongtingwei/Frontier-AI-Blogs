@@ -1,0 +1,56 @@
+{
+  "id": "5c738935151fe00f4928",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-13T05:03:06+00:00",
+  "url": "https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-05-22T19:03:33.532Z",
+  "last_attempt_at": "2026-11-16T08:40:35+00:00",
+  "title": "OpenAI’s proposals for the U.S. AI Action Plan",
+  "published_at": "2025-03-13",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan",
+  "description": "Recommendations build on OpenAI’s Economic Blueprint to strengthen America’s AI leadership.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/global-affairs/openai-us-economicblueprint-feb-2025-edu-update.pdf",
+    "https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf",
+    "https://github.com/openai"
+  ],
+  "language": "en-US",
+  "content_hash": "3ae01a1fe71ad332d86b5abefdd5af5bd61a07202abdf21f19e3aaa018c42822",
+  "word_count": 637,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "final_url": "https://openai.com/global-affairs/openai-proposals-for-the-us-ai-action-plan",
+  "last_checked_at": "2026-11-16T08:40:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "first_archived_at": "2026-11-13T05:07:33+00:00",
+  "content_updated_at": "2026-11-13T05:07:33+00:00",
+  "path": "articles/openai/2025/5c738935151fe00f4928",
+  "classification_input_hash": "c324ad9be87878acb74812aab9b77bf966ebaeb8ec8d2597e32840eb8c228eb3",
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/global-affairs/openai-us-economicblueprint-feb-2025-edu-update.pdf",
+      "label": "OpenAI’s Economic Blueprint ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/global-affairs/ostp-rfi/ec680b75-d539-4653-b297-8bcf6e5f7686/openai-response-ostp-nsf-rfi-notice-request-for-information-on-the-development-of-an-artificial-intelligence-ai-action-plan.pdf",
+      "label": "here ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
+}

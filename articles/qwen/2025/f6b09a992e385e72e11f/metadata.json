@@ -1,0 +1,44 @@
+{
+  "id": "f6b09a992e385e72e11f",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3-tts-vc-voicedesign",
+  "title": "Qwen3-TTS Steps Up: Voice Cloning and Voice Design!",
+  "published_at": "2025-12-23",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2025-12-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:08+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3-tts-vc-voicedesign",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-12-23",
+  "content_hash": "f3213767169be9f77f7203910b67b74d1a001ea908e10e27d627cc782668cb48",
+  "word_count": 2645,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3-tts-vc-voicedesign",
+  "last_checked_at": "2026-11-16T08:39:11+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "On InstructTTS-Eval, it significantly outperforms GPT-4o-mini-tts and Mimo-audio-7b-instruct overall"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:11+00:00",
+  "content_updated_at": "2026-11-16T08:39:11+00:00",
+  "path": "articles/qwen/2025/f6b09a992e385e72e11f",
+  "classification_input_hash": "183f88777f57275d8dda8b8505b96becb9fa968ddc5c3d3c3c60ab25f04daae7"
+}

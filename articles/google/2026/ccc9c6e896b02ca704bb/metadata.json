@@ -1,0 +1,45 @@
+{
+  "id": "ccc9c6e896b02ca704bb",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Google Workspace Weekly Recap - October 23, 2026",
+  "published_at": "2026-10-23",
+  "feed_updated_at": "2026-10-23T14:06:14.902-07:00",
+  "feed_published_at": "2026-10-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:53+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "99374e33066ac3dab5b50e2b921a7c2346fe4dd4a4ac147b18a72c618a1efc17",
+  "word_count": 940,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/10/weekly-recap-10-23-2026.html",
+  "last_checked_at": "2026-11-16T08:38:56+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can use Gemini to interact and analyze that data conversationally, right in Google Sheets. Gemini queries run against the full dataset in BigQuery"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:56+00:00",
+  "content_updated_at": "2026-11-16T08:38:56+00:00",
+  "path": "articles/google/2026/ccc9c6e896b02ca704bb",
+  "classification_input_hash": "4fa54165363bd61a4baeb5c53ee8791ad3b2b09e6348eb47b67ac8d87efd07a2"
+}

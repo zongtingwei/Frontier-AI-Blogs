@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/qwen/README.md)
 
-共 **8 篇中文摘要**。
+共 **41 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,13 +12,13 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 8 |
-| [办公与生产力](productivity.md) | 6 |
+| [大模型技术与能力](llm.md) | 35 |
+| [办公与生产力](productivity.md) | 11 |
 | [生物医药与生命科学](life-sciences.md) | 1 |
 
 ## 按年份浏览
 
-[2026（8）](by-year/2026.md)
+[2026（33）](by-year/2026.md) · [2025（8）](by-year/2025.md)
 
 ## 最近发布
 
@@ -32,3 +32,7 @@
 | 2026&#8209;09&#8209;03 | [E-Commerce Bench：长期电商经营的七维智能体评测](../../../articles/qwen/2026/33577d137c27eff9e7ac/README.md) | [↗](https://qwen.ai/blog?id=e-commerce-bench) |
 | 2026&#8209;08&#8209;26 | [Qwen3.8-Flash-Next：降低训练与长上下文推理成本的混合架构](../../../articles/qwen/2026/b90ce025dc5cb9815d0d/README.md) | [↗](https://qwen.ai/blog?id=qwen3.8-flash-next) |
 | 2026&#8209;08&#8209;03 | [Qwen3.8-Max 发布：编码与协作能力展示](../../../articles/qwen/2026/29578a85932db50f83bd/README.md) | [↗](https://qwen.ai/blog?id=qwen3.8) |
+| 2026&#8209;07&#8209;21 | [Qwen-Image-3.0 发布：丰富内容、真实细节与深度知识](../../../articles/qwen/2026/20f3adc106bb4630636a/README.md) | [↗](https://qwen.ai/blog?id=qwen-image-3.0) |
+| 2026&#8209;06&#8209;23 | [Qwen-AgentWorld：面向通用智能体的语言世界模型](../../../articles/qwen/2026/c95c66e90efeaf3c7cb1/README.md) | [↗](https://qwen.ai/blog?id=qwen-agentworld) |
+| 2026&#8209;06&#8209;16 | [Qwen-Robot Suite：面向物理世界智能的基础模型套件概览](../../../articles/qwen/2026/cd4aa99af2bc48545c52/README.md) | [↗](https://qwen.ai/blog?id=qwen-robotsuite) |
+| 2026&#8209;06&#8209;16 | [Qwen-RobotNav：面向智能体导航系统的可配置导航模型](../../../articles/qwen/2026/c7ead31637f05a18d146/README.md) | [↗](https://qwen.ai/blog?id=qwen-robotnav) |

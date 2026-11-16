@@ -1,0 +1,47 @@
+{
+  "id": "b29526b4a6c66a1651e3",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:28+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini",
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "title": "A new wave of Connected Apps is rolling out to Gemini.",
+  "published_at": "2026-09-23",
+  "feed_published_at": "2026-09-23",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:56+00:00",
+  "modified_at": "2026-09-23",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini",
+  "description": "Gemini is adding new Connected Apps, including Adobe, Airtable, Linear, Peloton and more to help you easily tackle your to-do list.",
+  "author": {
+    "@type": "Person",
+    "name": "Mai Lowe"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-09-23",
+  "content_hash": "444043aede1abd13164998e4cee1e5737051dd27a3a4b3d04d43542d46cec02b",
+  "word_count": 146,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini",
+  "last_checked_at": "2026-11-16T08:38:58+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Manage projects, organize databases, dictate notes and more with Airtable, Linear, monday.com, PandaDoc, Wispr AI and Zoho."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:58+00:00",
+  "content_updated_at": "2026-11-16T08:38:58+00:00",
+  "path": "articles/google/2026/b29526b4a6c66a1651e3",
+  "classification_input_hash": "e20ea9195f0c5c50e8dd27621719dbb45eede7a5529015934d38a0b45f6edd4a"
+}

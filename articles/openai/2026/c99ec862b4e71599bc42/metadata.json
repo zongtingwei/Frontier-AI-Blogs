@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-15T10:06:16.921Z",
   "title": "Third-party cyber evaluations involving OpenAI models",
   "published_at": "2026-08-04",
-  "last_attempt_at": "2026-11-16T02:53:53+00:00",
+  "last_attempt_at": "2026-11-16T08:40:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
-  "last_checked_at": "2026-11-13T05:11:44+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
+  "last_checked_at": "2026-11-16T08:40:22+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:44+00:00",
@@ -41,5 +41,13 @@
   "path": "articles/openai/2026/c99ec862b4e71599bc42",
   "feed_published_at": "2026-08-04",
   "classification_input_hash": "8efaa6bfa5a261afb24301e3b600f37465367b226e0b9210afcba8e06c4c8765",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-04",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

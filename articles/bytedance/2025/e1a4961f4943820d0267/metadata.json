@@ -1,0 +1,44 @@
+{
+  "id": "e1a4961f4943820d0267",
+  "source": "bytedance-seed",
+  "publisher": "bytedance",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:49+00:00",
+  "url": "https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched",
+  "title": "Built on Seed1.6-Flash, Seed-1.6-Embedding Launched",
+  "published_at": "2025-06-28",
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog_list/foundation"
+  ],
+  "feed_published_at": "2025-06-28",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:39:15+00:00",
+  "modified_at": null,
+  "canonical_url": "https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched",
+  "description": "Built on Seed1.6-Flash, Seed-1.6-Embedding Launched",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2025-06-28",
+  "content_hash": "7c59c2c0b9ccf5cf26917bfd2410f376ececd9cf33867e3cf0e2aefb81bfb0cd",
+  "word_count": 802,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://seed.bytedance.com/en/blog/built-on-seed1-6-flash-seed-1-6-embedding-launched",
+  "last_checked_at": "2026-11-16T08:39:17+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "The model architecture is based on Seed1.6-Flash, which fully preserves and enhances the model's multimodal understanding capabilities for text, images, videos, and mixed modalities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:17+00:00",
+  "content_updated_at": "2026-11-16T08:39:17+00:00",
+  "path": "articles/bytedance/2025/e1a4961f4943820d0267",
+  "classification_input_hash": "e70713f088627905fb0212684fd329a9082839ed2afbe07954b1d9cfaca1476c"
+}

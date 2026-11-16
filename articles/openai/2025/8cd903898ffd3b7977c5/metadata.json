@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-15T10:05:51.880Z",
   "title": "Understanding prompt injections: a frontier security challenge",
   "published_at": "2025-11-07",
-  "last_attempt_at": "2026-11-16T02:53:21+00:00",
+  "last_attempt_at": "2026-11-16T08:41:16+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/prompt-injections",
@@ -33,8 +33,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/prompt-injections",
-  "last_checked_at": "2026-11-13T05:09:27+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/prompt-injections",
+  "last_checked_at": "2026-11-16T08:41:19+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:27+00:00",
@@ -42,5 +42,17 @@
   "path": "articles/openai/2025/8cd903898ffd3b7977c5",
   "feed_published_at": "2025-11-07",
   "classification_input_hash": "4d3ec391622bd3ccf60ef4014eef220158371bc00570b69a5878ae7c9b6ab208",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/papers/diverse-and-effective-red-teaming.pdf",
+      "label": "studying ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

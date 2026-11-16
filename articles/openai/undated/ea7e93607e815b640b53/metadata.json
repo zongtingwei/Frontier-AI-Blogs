@@ -9,7 +9,7 @@
     "https://openai.com/sitemap.xml/page/"
   ],
   "sitemap_lastmod": "2026-11-05T01:11:19.979Z",
-  "last_attempt_at": "2026-11-16T02:54:08+00:00",
+  "last_attempt_at": "2026-11-16T08:39:31+00:00",
   "title": "Zalando boosts the customer experience with its Assistant, powered by GPT‑4o mini",
   "published_at": null,
   "date_source": null,
@@ -33,13 +33,20 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/zalando",
-  "last_checked_at": "2026-11-13T05:13:05+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/zalando",
+  "last_checked_at": "2026-11-16T08:39:34+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:05+00:00",
   "content_updated_at": "2026-11-13T05:13:05+00:00",
   "path": "articles/openai/undated/ea7e93607e815b640b53",
-  "date_needs_recheck": true,
-  "classification_input_hash": "012a9e93452cad407ceae91c4d0ad96eb9e385b36c44fae49bf9bf522da671f4"
+  "classification_input_hash": "012a9e93452cad407ceae91c4d0ad96eb9e385b36c44fae49bf9bf522da671f4",
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

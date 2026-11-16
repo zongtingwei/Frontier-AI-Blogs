@@ -1,0 +1,48 @@
+{
+  "id": "1809664d20064a1ba891",
+  "source": "qwen",
+  "publisher": "qwen",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:36+00:00",
+  "url": "https://qwen.ai/blog?id=qwen3.7-plus",
+  "title": "Qwen3.7-Plus: Multimodal Agent Intelligence",
+  "published_at": "2026-06-01",
+  "discovered_via": [
+    "https://qwen.ai/api/v2/article/retrieval?type=qwen_ai&language=en-US"
+  ],
+  "feed_published_at": "2026-06-01",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:59+00:00",
+  "modified_at": null,
+  "canonical_url": "https://qwen.ai/blog?id=qwen3.7-plus",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/SKYLENAGE-AI/QwenClawBench](https://github.com/SKYLENAGE-AI/QwenClawBench"
+  ],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-06-01",
+  "content_hash": "e770d14abd2553bd97be86a9c44492af8ab0f8945b339ffb0c5add0c3d33e1da",
+  "word_count": 3888,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://qwen.ai/blog?id=qwen3.7-plus",
+  "last_checked_at": "2026-11-16T08:39:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a multimodal agent model that unifies vision and language into a single, versatile agent foundation",
+    "productivity": "As a versatile coding agent and productivity assistant, it handles the full spectrum from frontend prototyping to complex software engineering and multi-step workflow automation with full-modality input."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:39:02+00:00",
+  "content_updated_at": "2026-11-16T08:39:02+00:00",
+  "path": "articles/qwen/2026/1809664d20064a1ba891",
+  "classification_input_hash": "f6991425eacbaf6756d4c53507453066ccde097887ad2b4d83004ae83759870b"
+}

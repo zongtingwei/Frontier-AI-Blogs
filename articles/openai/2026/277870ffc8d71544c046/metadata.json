@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/engineering/"
   ],
-  "sitemap_lastmod": "2026-11-15T19:55:38.305Z",
+  "sitemap_lastmod": "2026-11-16T03:42:54.905Z",
   "title": "Scaling Git at OpenAI",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-11-16T02:52:29+00:00",
+  "last_attempt_at": "2026-11-16T08:39:38+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/scaling-git-at-openai",
@@ -33,8 +33,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/scaling-git-at-openai",
-  "last_checked_at": "2026-11-13T05:05:17+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/scaling-git-at-openai",
+  "last_checked_at": "2026-11-16T08:39:41+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:17+00:00",
@@ -42,5 +42,21 @@
   "path": "articles/openai/2026/277870ffc8d71544c046",
   "feed_published_at": "2026-11-02",
   "classification_input_hash": "fca1a12c6065eb381491cc91bf998a8a2b986f4453d54b07e65632566da66f8a",
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/git",
+      "label": "copy of Git ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/git",
+      "label": "OpenAI’s Git build ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-11-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

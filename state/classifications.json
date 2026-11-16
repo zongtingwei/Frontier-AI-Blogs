@@ -9952,12 +9952,13 @@
     }
   },
   "c38af6e5cae43e23a64c": {
-    "input_hash": "d1256ecf4946b278b15650947a5cc172f17c22b630e8e069ddfa074a5995747a",
-    "source_content_hash": "fe376fa8820ea59c98fd90630d8e406c81239fd844f2d4fae99fb807e40ca282",
+    "input_hash": "f1cce77fee75605721278b70290b8125343d0c6516c05c63f41c47923d2db181",
+    "source_content_hash": "2aa5e2e1b84273c0cdf6f30080fb13dedf1477a335dbca4aae7fb41296016e6b",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:51+00:00",
+    "checked_at": "2026-11-16T08:50:57+00:00",
     "result": {
       "article_id": "c38af6e5cae43e23a64c",
       "tags": [
@@ -9966,9 +9967,9 @@
       ],
       "evidence": {
         "llm": "this guide explains how to choose a GPT‑6 model, give it effective instructions, manage long-running work, and prepare for production.",
-        "productivity": "Whether you’re turning an idea into a working prototype, building and testing a feature, or orchestrating multi-step workflows across code repositories, databases, and external APIs"
+        "productivity": "orchestrating multi-step workflows across code repositories, databases, and external APIs"
       },
-      "reason": "Detailed technical guide to model selection, reasoning effort, prompt/skill engineering, caching, steering, and multi-agent orchestration (llm), applied to concrete coding and production deployment workflows (productivity)."
+      "reason": "Detailed technical guide on GPT-6 model selection, reasoning effort, prompting, caching, steering, and multi-agent APIs, applied to coding and production workflows. Both tags well supported."
     }
   },
   "4586c5f3db353f7d037e": {
@@ -18174,12 +18175,13 @@
     }
   },
   "37e4452e64c861cffe83": {
-    "input_hash": "84296e458d641cf3e79465b9fc1a8acfbed9942bca2cd16b663fd8cb30f89845",
-    "source_content_hash": "b0a7d7aeaee1933cef507507db9e49147ea1ec2a25d69e5cd5d3cabeca8f8b24",
+    "input_hash": "6a6c9ac3f59d3cb90f0f476fa33923dcd4be64d91f9c36f748eab7692632b76b",
+    "source_content_hash": "19bb11f82e6404eab5c9428502457da71ccb84d85d0a3a3c14508cb3f2143518",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:41:11+00:00",
+    "checked_at": "2026-11-16T08:51:23+00:00",
     "result": {
       "article_id": "37e4452e64c861cffe83",
       "tags": [
@@ -18188,9 +18190,9 @@
       ],
       "evidence": {
         "llm": "The models can chain tool calls sequentially and in parallel while retaining context across remediation workflows.",
-        "productivity": "a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%, and a Fortune 500 IT services customer achieved 5× vulnerability-triage throughput."
+        "productivity": "a Fortune 1000 automotive customer reduced its mean time to remediate critical vulnerabilities by 75%"
       },
-      "reason": "Customer story with substantive detail on agent orchestration, context engines, policy enforcement, and model evaluation/selection for security remediation, plus concrete enterprise work outcomes and Codex use. No biomedical content."
+      "reason": "Customer story whose core is building and deploying security-remediation agents on OpenAI models, with detailed discussion of model selection, evaluation, context handling, tool-calling, and policy enforcement (llm), and concrete enterprise vulnerability-management workflows with measured outcomes (productivity). No biomedical content."
     }
   },
   "02e9abf47eaf3fa01f98": {
@@ -40037,12 +40039,13 @@
     }
   },
   "67672a694e389b29af55": {
-    "input_hash": "b4ac397989b6a8206363134c337721ebb5d6e8190451a386d091f26138bb5bbd",
-    "source_content_hash": "26819057cba926ce5b900330a8867ed407ac48f9992c3ad67b1aa27ffcec65d4",
+    "input_hash": "beed16114176385b1851fe1c72f470ed66d81d8a58410ae746f67e6841958286",
+    "source_content_hash": "b9193044dc27ad83b6ce3d2a53a458dda20f0122641cc6ee7aca812b5afdd7da",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:42:07+00:00",
+    "checked_at": "2026-11-16T08:51:24+00:00",
     "result": {
       "article_id": "67672a694e389b29af55",
       "tags": [
@@ -40053,7 +40056,7 @@
         "llm": "Amplitude evaluates quality, latency, and cost for each task, then assigns models accordingly.",
         "productivity": "Wave turns product insights into implementation plans teams can ship to coding agents, including Codex, then measures the impact."
       },
-      "reason": "Customer story with concrete workflows (analysis, technical plans, coding agent handoff, A/B testing) plus detailed model evaluation comparisons across tasks. Both agentic model capability and productivity deployment are substantive."
+      "reason": "Confirmed on re-read. The article centrally covers detailed model evaluation and selection (benchmark scores for GPT-6.1 Sol, GPT-6 Luna, and image model across criteria like evidence grounding and cost) supporting llm, and concrete product-development and coding-agent workflows supporting productivity. No biomedical content."
     }
   },
   "921456099702a7322cb0": {
@@ -60927,6 +60930,1529 @@
         "llm": "Solving these tasks requires models to reason over messy and fragmented real-life context, rather than relying only on pre-trained world knowledge."
       },
       "reason": "The article substantively introduces CL-bench Life, evaluates 12 language models, and analyzes their context-learning failures and limitations. Everyday assistance scenarios are benchmark examples rather than a productivity guide, while workout and injury logs are not substantive biomedical coverage."
+    }
+  },
+  "652ef59c836640dae721": {
+    "input_hash": "c4be2c025d8cb8ef7fa525f2db6a71f3bc93a547c1711a63729470de355f5725",
+    "source_content_hash": "84082863e7f3cbf11e6d379db0d15e0f3a2df6c62b0affaf2067fd218475e969",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:50:56+00:00",
+    "result": {
+      "article_id": "652ef59c836640dae721",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Built on top of **Qwen3-Next-80B-A3B-Base**, which adopts a novel architecture with hybrid attention and MoE",
+        "productivity": "has been agentically trained at scale on large-scale executable task synthesis, environment interaction, and reinforcement learning, obtaining strong coding and agentic capabilities"
+      },
+      "reason": "Technical report on a code-focused language model: hybrid attention/MoE architecture, RL-based agentic training, and SWE-Bench benchmark evaluations support llm. Coding agent deployment and developer workflows (SWE-Agent, CLI tools, Cline) support productivity. No life-sciences content."
+    }
+  },
+  "b2e8cac498d3c775d996": {
+    "input_hash": "17740c58e468765a4a485828bc22c96a06fb5021fbaced1040e224d69851c0c0",
+    "source_content_hash": "c4a061be656b336af0aef54c7495243e86826de0e666d7055908c8598c25b294",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:01+00:00",
+    "result": {
+      "article_id": "b2e8cac498d3c775d996",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Qwen3.5-Omni is Qwen’s latest generation of fully omnimodal LLM, supporting the understanding of text, images, audio, and audio-visual content."
+      },
+      "reason": "Confirmed llm: substantive model release covering Thinker-Talker/MoE/TMRoPE/ARIA architecture, training, extensive benchmark evaluations, speech generation, and API usage. The Medical VQA rows (SLAKE, PMC-VQA) are a small subset of evaluation tables, not a substantial biomedical subject, so life-sciences stays excluded. No concrete productivity workflows are the focus beyond API usage examples, which remain model-technical content."
+    }
+  },
+  "ef72bc6ebce38b904069": {
+    "input_hash": "ff1302dc7ee609aa1bb5fda3440a1a20dfe01a6fbdc137fa7d3bc1847c76951f",
+    "source_content_hash": "5de48cd993c9c9b13a7f870f1835cecc9e0ac4336b2ad035c3104c86b5bde97a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:01+00:00",
+    "result": {
+      "article_id": "ef72bc6ebce38b904069",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Upload an image: Choose an image from your local computer, Drive, or Photos to create an avatar from."
+      },
+      "reason": "Feature announcement for custom avatars in Google Vids, a workspace video tool; concrete creative workflow use with no technical model discussion."
+    }
+  },
+  "039bb5c6ff614c4f1dbd": {
+    "input_hash": "d3a1523e28386ead1554e75948dc859fa73aa49f1456699228e8abb4feeb9a17",
+    "source_content_hash": "d846356084dcf211dc5886d6b2cdd96aa196b29ccb873c016f3da06c93800d43",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:01+00:00",
+    "result": {
+      "article_id": "039bb5c6ff614c4f1dbd",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Gemini will now provide the exact web sources referenced directly within each individual cell."
+      },
+      "reason": "Weekly recap of Workspace updates covering Sheets AI data generation, pivot tables, Slides editing, and file creation—office productivity workflows only; AI mentions are usage-level, not technical."
+    }
+  },
+  "a3988ff6e2f31db4ea67": {
+    "input_hash": "7eb18f4b9f9b6d23b3b961427b5965288b5edcff6cc32265aac2a50af21ff28b",
+    "source_content_hash": "8ace3f8fa4760bfd23bd82bf8c1be76cf4fea1ab418fbc06cf9cfac742743e54",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:01+00:00",
+    "result": {
+      "article_id": "a3988ff6e2f31db4ea67",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "With a single prompt in the Slides side panel, you can update content throughout a deck, refresh visual styles in bulk, or match the style of another presentation."
+      },
+      "reason": "Gemini feature in Google Slides for bulk-editing presentations; focused on concrete document-editing workflows, not model capabilities or training."
+    }
+  },
+  "3571ebde91f82d4f6806": {
+    "input_hash": "5b7f0180d9f55448ea0e472ca9792f62b5ae0b831719574edbec47347f7f7e95",
+    "source_content_hash": "ff1d888ad0216cd8e38b3f3b7aa300626fe556a4cec8e7ff6311fad178ac863e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:01+00:00",
+    "result": {
+      "article_id": "3571ebde91f82d4f6806",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Generate structured trackers, tables, and data models from a prompt, preview them in Gemini, and open them directly in Google Sheets."
+      },
+      "reason": "File generation and editing within the Gemini app for decks, sheets, documents, PDFs, and code; substantively about practical document workflows, not technical AI content."
+    }
+  },
+  "9bba06d3fe80d8d017a6": {
+    "input_hash": "7eafd47e8f0497310f0814ee8184692ac447745fdbb069da6705d626ae4caac9",
+    "source_content_hash": "aceacbbf3244435dec9def03ac299c9bfd1863dfc98948aebd63ff509e04c230",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:01+00:00",
+    "result": {
+      "article_id": "9bba06d3fe80d8d017a6",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Users can access this library in the Gemini student hub by clicking on \"Try immersive explorations\""
+      },
+      "reason": "Interactive learning explorations in the Gemini app tied to the student hub; educational learning tooling. Molecules and atoms are illustrative topic examples, not life-sciences content, and no model technical detail is discussed."
+    }
+  },
+  "7383a87bb4983d60bf7f": {
+    "input_hash": "8c603cca88cd0a71ca6196d57ade90c9464a80cd2fc125396ac39315eba083a8",
+    "source_content_hash": "616f18bed3d276f28724c1c62ddb85a9026bbf8267b1cb25b2dd3c2f627a4ebc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:01+00:00",
+    "result": {
+      "article_id": "7383a87bb4983d60bf7f",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Google Sheets now supports compact form layout for pivot tables, which keeps multi-level pivot tables readable while reducing excessive horizontal scrolling."
+      },
+      "reason": "Spreadsheet feature for pivot table layouts and Excel import compatibility; a concrete data-analysis workflow improvement with no AI or other focus-category content."
+    }
+  },
+  "1c2f4e3b793a65d05a04": {
+    "input_hash": "52f0c546725b0132a1993edeae14fa7151a780bcf32e935216654d27a248b75f",
+    "source_content_hash": "fe916dc4018a7e1537f05ce68938c5630a598b6d2431154b39da0615d197fbd5",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "1c2f4e3b793a65d05a04",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Today we introduce **Qwen3.7-Max**, our latest proprietary model designed for the agent era.",
+        "productivity": "Qwen3.7-Max serves as your advanced coworker for real-world productivity."
+      },
+      "reason": "Model release with detailed capability evaluations, agent RL training, reward-hacking monitoring, and environment scaling (llm). Substantive sections on office automation, document reformatting, data analysis, spreadsheet and workflow tasks (productivity)."
+    }
+  },
+  "2ebc386c8531a478e075": {
+    "input_hash": "11beb58fee46e38cd81ac2b4770be70573f2dc2dd5c95ebf423a858e13c81edd",
+    "source_content_hash": "f619684260d4fc412ff0f268721529f1677a02f2f2eb7481896a244b426cb0d2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "2ebc386c8531a478e075",
+      "tags": [],
+      "evidence": {},
+      "reason": "Embodied video world model for robotics, driving, and navigation; physical/motor-control technology, not language-model capability, productivity workflows, or life sciences."
+    }
+  },
+  "3caabb4a9b33a7e262d7": {
+    "input_hash": "3c6748f3c4fcaf3a421d1a56cd11620b6652c7fbf034a7ef6ec1a18a86470de9",
+    "source_content_hash": "7184f70e471bdd4f5185b8c39ddd0b772f841878fb475af4945aca8b86fbaaec",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "3caabb4a9b33a7e262d7",
+      "tags": [],
+      "evidence": {},
+      "reason": "Robotic manipulation VLA foundation model; per guidelines robotics/motor control alone does not qualify as llm, and no productivity or life-sciences subject is present."
+    }
+  },
+  "cd4aa99af2bc48545c52": {
+    "input_hash": "0dc4a92cbb2544d8a54dfcbe1e94f0cf5b0862bb090f87450d1c22b31eb7b0a8",
+    "source_content_hash": "037b7b329096058164e38dcb2f07b1fcc12f3632b62125daf81b7ef0a645a3ff",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "cd4aa99af2bc48545c52",
+      "tags": [],
+      "evidence": {},
+      "reason": "Overview of a robotics foundation model suite for navigation, manipulation, and world modeling; embodied physical intelligence, not language-model research, productivity, or life sciences."
+    }
+  },
+  "c95c66e90efeaf3c7cb1": {
+    "input_hash": "f39cf1c830825bb5579f655915e9b69206bcb03738d4ad4949598780e846a9be",
+    "source_content_hash": "260188fd0bd8cb4674add40d0d256c31cfd1616499bf0647fca2065c5ff609f1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "c95c66e90efeaf3c7cb1",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "trained end-to-end with environment modeling as the explicit objective from continual pre-training onward"
+      },
+      "reason": "Technical release of a language world model for agents: training pipeline (CPT/SFT/RL), benchmark, and evaluation results. Agent training improves coding/tool-use benchmarks but no concrete workplace workflow is described; medicine appears only as a training-corpus keyword, so no other tags."
+    }
+  },
+  "20f3adc106bb4630636a": {
+    "input_hash": "16d157df08bfd27249e41092698ce073ae3696ee3813af1df8bd3c368dfddf6c",
+    "source_content_hash": "f73d57e6dbc02461f8c083765462490aae9971c0f32a5f34f485cb255a849a44",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "20f3adc106bb4630636a",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "the third-generation foundational image generation model in the Qwen-Image series"
+      },
+      "reason": "Multimodal image generation model release detailing capabilities: 4.5k-token instructions, 10px text rendering, editing, multilingual output. The productivity sentence is a closing marketing claim, not a substantive workflow section, so productivity is excluded."
+    }
+  },
+  "6fae977a081f18e26148": {
+    "input_hash": "0fd20f55c9e22ee1a23c9d09e8de85329b91665475c912fa0b6f94cb893008a4",
+    "source_content_hash": "fe821302f49df3d4604bf9cac699ed6617d9df120df3f7ffd609c791bb3f3e3c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "6fae977a081f18e26148",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "upgraded processing delivers faster response times and improved cell-over-cell consistency, performing up to 55 times faster than manual entry for 500 cell tasks"
+      },
+      "reason": "Google Sheets AI feature for generating and auditing cell data; spreadsheet workflows are the focus, with no model technology discussion."
+    }
+  },
+  "ccc9c6e896b02ca704bb": {
+    "input_hash": "4fa54165363bd61a4baeb5c53ee8791ad3b2b09e6348eb47b67ac8d87efd07a2",
+    "source_content_hash": "99374e33066ac3dab5b50e2b921a7c2346fe4dd4a4ac147b18a72c618a1efc17",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "ccc9c6e896b02ca704bb",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "you can use Gemini to interact and analyze that data conversationally, right in Google Sheets. Gemini queries run against the full dataset in BigQuery"
+      },
+      "reason": "Weekly recap of concrete Workspace work features (data analysis, meeting recaps, docs, video editing); no substantive model or agent technology discussion, no life-sciences content."
+    }
+  },
+  "ec8d5622decca3bc0a95": {
+    "input_hash": "9c4eddcafad47deb4f518fcea3fda1f26bfd0acca4eb43fb90016545d9bb4521",
+    "source_content_hash": "68656a4e92c1d28566c486934df39cfb219212a509b25a5c987e693734765250",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "ec8d5622decca3bc0a95",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "This new integration allows you to manage and query notebooks directly within your chats using natural language."
+      },
+      "reason": "Product feature announcement for a Connected App integration supporting note-taking and research workflows; no technical model discussion."
+    }
+  },
+  "969a7c2b77873a8f1c85": {
+    "input_hash": "336d3f42ad05676293d25c09a15283e3da12bd65e731ebf14a20e03565d8644f",
+    "source_content_hash": "8fed263fc570f548768812e5d676372060c70a802e0888e4e16b23ba17eab818",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "969a7c2b77873a8f1c85",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "you can extract a video's audio as a standalone clip that can play under other video tracks or span freely across multiple scenes on your timeline"
+      },
+      "reason": "Video editing capability in Google Vids for content-creation workflows; no AI technology or biomedical content."
+    }
+  },
+  "6023f76c84c69ab1d358": {
+    "input_hash": "d3e20cd14c3ab65f337ba0c1fdd03f69907776ff211b416378c6e2c7bcca0254",
+    "source_content_hash": "aa868633b4b9342c06ed892f7da8f2ae2b3564306a453de04653f173a39298c9",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "6023f76c84c69ab1d358",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "This update gives creators precise control over pacing and scene timing, streamlining video editing"
+      },
+      "reason": "Playback speed controls in Google Vids for video editing; no substantive AI technology or other focus-category content."
+    }
+  },
+  "55be72522c0f6fcbae11": {
+    "input_hash": "41c08abfbd81228003578df23161e137a5f730e88052ed69abdfc2d0ce706771",
+    "source_content_hash": "1129818f77a2fceed826f89e46943a67069ed6d9806fb1ac9c2806d84c19e1b0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "55be72522c0f6fcbae11",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Qwen DeepResearch 2511 employs a **multi-agent collaborative mechanism**, with joint optimization in areas such as user need analysis",
+        "productivity": "no longer just a simple information retrieval tool, but your dedicated research assistant"
+      },
+      "reason": "Announces an LLM-based deep research agent with multi-agent orchestration, evaluation across anti-hallucination and instruction following, and file/search integration — substantive agent technology. Its central use case is research and report workflows, a concrete productivity application. No life-sciences content."
+    }
+  },
+  "0868c42cc3e918661549": {
+    "input_hash": "813dde8a130f147a59ac279981e16f0852c2efda45dd8094777db32480833581",
+    "source_content_hash": "540a05909df2818917e1d450f32995989ca9fa754eeeba649a21603ce26df471",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "0868c42cc3e918661549",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "next-generation native multimodal large model capable of seamlessly processing multiple input modalities—including text, images, audio, and video—and generating both text and natural-sounding speech outputs"
+      },
+      "reason": "Multimodal omni model release with benchmark gains across text, speech, image, video plus prompt control; purely model technology, no productivity or life-sciences focus."
+    }
+  },
+  "3c28a2ca192e67796db8": {
+    "input_hash": "927e949aeac468d29c4f638dff14c896f255009a4577716c962eba81deecc29c",
+    "source_content_hash": "d3734e0c60c059efb7dfbbafca99a5c803a6e47da0f2595189af5106b17387d2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "3c28a2ca192e67796db8",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Built on the recently open-sourced and powerful Qwen3-VL foundation models, these models are specifically engineered for multimodal information retrieval and cross-modal understanding."
+      },
+      "reason": "Technical release of multimodal embedding/reranker models with architecture, training paradigm, benchmarks, and usage code; central subject is model technology only."
+    }
+  },
+  "50bd4ddf12f9e1570ecf": {
+    "input_hash": "c8cfb6796e5856edc0d410b275c9bf2816e9333cf97854658cc8d715773aeab9",
+    "source_content_hash": "a3cf17afd8144f3fa25fef0e6319dc96fc47035945926e3080beef901e3c3cf3",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "50bd4ddf12f9e1570ecf",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Powered by the innovative Qwen3-TTS-Tokenizer-12Hz multi-codebook speech encoder, Qwen3-TTS achieves efficient compression and robust representation of speech signals."
+      },
+      "reason": "Open-sourced TTS generative model family with tokenizer architecture, voice cloning/design, and SOTA evaluations; generative speech model technology, not a use-case article."
+    }
+  },
+  "bdd68b80c0137628a023": {
+    "input_hash": "dff1f06d0a452a094eceea30b4e3882fe5a1657e09e5893aa3f4953807bc0ff0",
+    "source_content_hash": "7ed4cadc0eaa59e37c7f8d7638b2ab2be2f1a1c0162d5be513bc8a2d24de5ab9",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "bdd68b80c0137628a023",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "the December update of Qwen-Image’s text-to-image foundational model"
+      },
+      "reason": "Text-to-image foundation model update described via capability comparisons and blind evaluations; generative model capabilities are the entire subject."
+    }
+  },
+  "b8c552fd350a2b9141ee": {
+    "input_hash": "080b0737325437caadbc5051f472dec7e38023ee127e21e7c9d71306d93f9e28",
+    "source_content_hash": "2dbf5ec98961eafa32d65a5df1bb9c777d454a1f24b6fa17ea828cc07946af41",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "b8c552fd350a2b9141ee",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "an LLM based NAR timestamp predictor that is able to align text-speech pairs in 11 languages"
+      },
+      "reason": "Open-sourced ASR and forced-alignment models built on Qwen3-Omni, with benchmarks, inference tooling, and demos; speech model technology, no productivity or life-sciences subject."
+    }
+  },
+  "1d7badf5342ce1caa8f2": {
+    "input_hash": "a082346fb208c7713f50311207e82bd228a4222024ee33050586d9b19a28ce14",
+    "source_content_hash": "65e3452f44bbe0ae151a7b8ec5188cea72a53da776855c92b4baab7f4d4ee756",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:02+00:00",
+    "result": {
+      "article_id": "1d7badf5342ce1caa8f2",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "By scaling up model parameters and leveraging substantial computational resources for reinforcement learning, Qwen3-Max-Thinking achieves significant performance improvements across multiple dimensions"
+      },
+      "reason": "Flagship reasoning model release covering RL training, test-time scaling, tool-use training, and extensive benchmark comparisons; API snippets are brief developer pointers, not a substantive productivity focus."
+    }
+  },
+  "972b881527e9ac1670ae": {
+    "input_hash": "c2fa1ec019c4d13b7ebdd50e309072d002ad54b5568148c9f09ccb1314ba4af7",
+    "source_content_hash": "6ced40f4b525dbaefcba533f00dbd4a43d9ea5176b482fd4d34c76df19163633",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:05+00:00",
+    "result": {
+      "article_id": "972b881527e9ac1670ae",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Reinforcement learning (RL) has become a core ingredient in advancing the reasoning capabilities of large language models (LLMs)."
+      },
+      "reason": "Technical article on a new RL training method (SAPO) for LLMs, with objective math, comparisons to GRPO/GSPO, and experiments on Qwen3 models. No productivity or life-sciences content."
+    }
+  },
+  "dc937b2b6085de309182": {
+    "input_hash": "49bd6d077d129d39323e357fc26177700abec1f786be47976b23b13b6988def4",
+    "source_content_hash": "150d5a933cf45befb93bebeb61372f337c62fa30342ccee2f601b99083ca96e8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:05+00:00",
+    "result": {
+      "article_id": "dc937b2b6085de309182",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Key enhancements in Qwen-Image-Edit-2511 include: mitigate image drift, improved character consistency，integrated LoRA capabilities"
+      },
+      "reason": "Release post for a generative image-editing model, detailing capabilities (consistency, LoRA integration, geometric reasoning). Generative multimodal model release qualifies for llm; no productivity workflows discussed."
+    }
+  },
+  "324598de202cc4f25d51": {
+    "input_hash": "73a1d9d477825054688484351c7fa4089c5bbc53bf9d076e705e76160cc6f814",
+    "source_content_hash": "e68d29b4407995730015aceb20aaad9197c73bb81412365f190fc04987d92e75",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:05+00:00",
+    "result": {
+      "article_id": "324598de202cc4f25d51",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a model capable of decomposing an image into multiple RGBA layers. This layered representation unlocks inherent editability"
+      },
+      "reason": "Technical release for a generative vision model performing layered image decomposition and editing. Generative model capabilities discussion qualifies; no other subjects present."
+    }
+  },
+  "efd7c4969ddba57e9fd7": {
+    "input_hash": "33e92745e4a56110023c063eee6cba239b940dd7c032cd97bba255c409568918",
+    "source_content_hash": "60dae5f11d2a3c4a81d930102fd8032ad7a339c8fcb148b324e6f180370000ad",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:05+00:00",
+    "result": {
+      "article_id": "efd7c4969ddba57e9fd7",
+      "tags": [],
+      "evidence": {},
+      "reason": "Two-sentence announcement of a preview model's availability on Arena. No substantive capability, training, or workflow discussion, so no tag applies."
+    }
+  },
+  "f6b09a992e385e72e11f": {
+    "input_hash": "183f88777f57275d8dda8b8505b96becb9fa968ddc5c3d3c3c60ab25f04daae7",
+    "source_content_hash": "f3213767169be9f77f7203910b67b74d1a001ea908e10e27d627cc782668cb48",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:05+00:00",
+    "result": {
+      "article_id": "f6b09a992e385e72e11f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "On InstructTTS-Eval, it significantly outperforms GPT-4o-mini-tts and Mimo-audio-7b-instruct overall"
+      },
+      "reason": "Substantive discussion of generative speech models' capabilities, benchmark evaluations (WER, InstructTTS-Eval), and API usage. The API code snippets are documentation of model use, not a productivity workflow focus, so productivity is not added."
+    }
+  },
+  "ccb557a5988c76e2a324": {
+    "input_hash": "4c53da566dd4272c408befa558ee7fb977b3d023c90a38ecf65e38808020f89c",
+    "source_content_hash": "dd7ae89a248ba81c1260b1bdbe08d3fd36e647d2b9f68d1dd391e4243cd0c36a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:05+00:00",
+    "result": {
+      "article_id": "ccb557a5988c76e2a324",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Qwen3-TTS-Flash is a flagship text-to-speech model that supports multi-timbre, multi-lingual, and multi-dialect speech synthesis."
+      },
+      "reason": "Model release detailing TTS capabilities, multilingual/dialect coverage, and WER benchmark comparisons, with API examples. Central subject is generative model capabilities; no substantial productivity or life-sciences content."
+    }
+  },
+  "76fc92e539f26f5b10df": {
+    "input_hash": "2fe6881ce07e6495d488fbebfcb84566d5c04b882e048f78f99dd753649b5c4c",
+    "source_content_hash": "5bffc5bdccd4faaf456b613a010f9c3a52d164dcced2f9d298dbda8391ae8be2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:07+00:00",
+    "result": {
+      "article_id": "76fc92e539f26f5b10df",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Seed Diffusion Preview, an experimental diffusion language model"
+      },
+      "reason": "Central subject is a diffusion language model: its two-stage diffusion training, constrained-order learning, on-policy parallel decoding, and benchmark evaluations. Code is the experimental domain for validating model capability, not a productivity workflow, so productivity is not tagged."
+    }
+  },
+  "0ad0cdda433d9b3ba018": {
+    "input_hash": "d73c0d161246e9aa885c7bc4c93832bb837f2291b702c80d08ee3aed99681912",
+    "source_content_hash": "ac777e9a1d8d4d55230f5ca871b20f03cd1ae9971482477b237066f8e6da7874",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:07+00:00",
+    "result": {
+      "article_id": "0ad0cdda433d9b3ba018",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "a new Google Classroom integration that lets teachers add Guided Learning to any assignment is now rolling out globally"
+      },
+      "reason": "Weekly recap of Workspace feature launches covering meetings, classroom, encryption, and form analysis; the subject is work/education productivity tools, with no substantive model technology discussion."
+    }
+  },
+  "6aa8935159471a507c5c": {
+    "input_hash": "ca3384bcc2b1327c3b760b6d4969157e5260fe6346ac5869b44f5dba2deed848",
+    "source_content_hash": "fc2e01e337ac732c6cccf4dcc1619f72c96a32bd5d67018c111778e7c19d2ecf",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:07+00:00",
+    "result": {
+      "article_id": "6aa8935159471a507c5c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Omni 1.2 provides longer duration videos up to 15 seconds and improved quality resulting in higher character consistency and vocal realism.",
+        "productivity": "Users now have access to Gemini Omni 1.2 Flash directly within Google Vids."
+      },
+      "reason": "Announces deployment of a generative multimodal video/audio model with concrete capability details (duration, reference consistency, speaker realism) inside a workspace video tool, so both model capability and a concrete productivity use are covered."
+    }
+  },
+  "9e323c37109d16218f2c": {
+    "input_hash": "2d52bab6dcdca6f125fffc9b3ac30eb87184ec8f132d581fddf3bdcbf1257f74",
+    "source_content_hash": "dc4e11f3b61172858ece8006da5615c86937c40fb5321387c807b96385e708a7",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:07+00:00",
+    "result": {
+      "article_id": "9e323c37109d16218f2c",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Gemini analyzes your responses by writing and running Python code, so findings like counts, percentages, and comparisons are grounded in your actual response data."
+      },
+      "reason": "Concrete form-response analysis workflow feature for workplace data analysis; the Python-execution mechanism is a brief usage detail, not substantive model technology."
+    }
+  },
+  "c56fa4766921b68d7290": {
+    "input_hash": "81b77a8780fa904acccae5f2ba977005545cf5c9a0a81a4adef1745f31597d68",
+    "source_content_hash": "9b7cb04c2ae9a3b527663e7028eb935ccee2880659c2e84cbc0fb36279b86858",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:07+00:00",
+    "result": {
+      "article_id": "c56fa4766921b68d7290",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "CSE integrates directly with the Google Workspace Rules Engine, enabling admins to set up customizable rules"
+      },
+      "reason": "Enterprise admin data-governance and encryption enforcement for Workspace files; no model technology or biomedical content, so only the administrative/productivity workflow tag applies."
+    }
+  },
+  "9390d5604c0a9593dc36": {
+    "input_hash": "cbfd0f164b38e0bbc77a19d76fa26911185fb6de514a14da16633261241202a4",
+    "source_content_hash": "f01be07ab6c338c9cd0e236c06adf1dc4e8e819a298d0fa5fa65d12bcd58af64",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:07+00:00",
+    "result": {
+      "article_id": "9390d5604c0a9593dc36",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "this feature enables educators to embed structured and curriculum-informed AI-guided sessions directly into their lesson plans while maintaining visibility into student progress"
+      },
+      "reason": "Detailed description of a teaching and student learning workflow with concrete educator use cases; classroom/workplace learning is productivity, and mentions of LearnLM grounding are references rather than a technical model discussion."
+    }
+  },
+  "14e418fb528dc0154373": {
+    "input_hash": "a81a6a095697b03ccdfadae8a74631d6b42aeef8123780f35294d9926ea32095",
+    "source_content_hash": "9c6b1e60ae79c31d3feb2424cbf20204e1738e5d4761fea2444a44a9b72f9786",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:07+00:00",
+    "result": {
+      "article_id": "14e418fb528dc0154373",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "the ability to set custom policy text from the admin console that is displayed prior to users joining Google Meet calls"
+      },
+      "reason": "Admin configuration feature for displaying meeting-policy notices around recordings, transcriptions, and Gemini notes; an administrative workspace feature with no substantive model or biomedical content."
+    }
+  },
+  "644947bc39658025497c": {
+    "input_hash": "d2941bfc7d82b2e786010ad872af5ffb74d409627792da0d7494decb76c719e3",
+    "source_content_hash": "085f4124cfac903742900ea60cce512e302db51ab3ccb805d1dccf3c4bf71b7a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:08+00:00",
+    "result": {
+      "article_id": "644947bc39658025497c",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "can be used to evaluate and improve \"self-debugging\" capabilities of the large model"
+      },
+      "reason": "Core subject is a multilingual benchmark and RL dataset for evaluating and training LLM code-repair capabilities. This is technical model evaluation work, not a concrete developer productivity workflow or customer story."
+    }
+  },
+  "305f9f64dcb373584632": {
+    "input_hash": "13b102c74c8e5698f7c309bc826fb2c7484aaf9ca36f8ff580a7eb08661b8d66",
+    "source_content_hash": "bef8a2808275b87ff2b5254e67edebeb572a082213a60631dce550ec6efd8954",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:09+00:00",
+    "result": {
+      "article_id": "305f9f64dcb373584632",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a high-performance linear attention kernel library built on TileLang"
+      },
+      "reason": "Deep technical work on fused GDN linear-attention kernels for forward/backward passes and context parallelism in Qwen language model training and inference; no productivity or life-sciences subject."
+    }
+  },
+  "efe28af572709552f13e": {
+    "input_hash": "dd04246de608efc4c44aeedf72a74359fd47748ed4d1c590c2b8181b4eec3bf9",
+    "source_content_hash": "5b1d8c074f56b663c148b9fdc84581ad95d784465ead405bcf7a151d84be011a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:09+00:00",
+    "result": {
+      "article_id": "efe28af572709552f13e",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "we inserted and trained Sparse Autoencoders (SAEs) within Qwen's hidden layers"
+      },
+      "reason": "Interpretability toolkit with SAEs trained over LLM hidden states, feature-controlled inference, SFT/RL fine-tuning, and evaluation redundancy analysis — squarely model interpretability and training; no productivity or life-sciences focus."
+    }
+  },
+  "0e172c682b1dc4570567": {
+    "input_hash": "94bd7104114919b68712e37551e5707f7e30171c0c2d99b8c38055bba007c9a0",
+    "source_content_hash": "ca72021521ad36d46f0499ea0783726890cacd976abdff4d3c6c786a89c9eaf5",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:09+00:00",
+    "result": {
+      "article_id": "0e172c682b1dc4570567",
+      "tags": [],
+      "evidence": {},
+      "reason": "Vision-language-action model for robotic manipulation, navigation, and cross-embodiment control. The subject is embodied/robot action generation, which guidelines exclude from llm (robotics/motor control), and no productivity or biomedical subject is present."
+    }
+  },
+  "1809664d20064a1ba891": {
+    "input_hash": "f6991425eacbaf6756d4c53507453066ccde097887ad2b4d83004ae83759870b",
+    "source_content_hash": "e770d14abd2553bd97be86a9c44492af8ab0f8945b339ffb0c5add0c3d33e1da",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:09+00:00",
+    "result": {
+      "article_id": "1809664d20064a1ba891",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "a multimodal agent model that unifies vision and language into a single, versatile agent foundation",
+        "productivity": "As a versatile coding agent and productivity assistant, it handles the full spectrum from frontend prototyping to complex software engineering and multi-step workflow automation with full-modality input."
+      },
+      "reason": "Multimodal agent model release with extensive capability benchmarks, plus substantive concrete use cases: hybrid-agent software development, browser GUI automation of cloud-console workflows, and coding-assistant integration. Both model technology and practical work workflows are central."
+    }
+  },
+  "f21a8cb9b9ce5abde972": {
+    "input_hash": "753ebc98eca9707d45e45e892001c2ed2a057ec1e3279ece6af29d67b8105015",
+    "source_content_hash": "2589f3be229954bf9ccc9a8d0708fa8b3a646df3d01d34a4b64b9adc7ebe266f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:09+00:00",
+    "result": {
+      "article_id": "f21a8cb9b9ce5abde972",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "It delivers real-time, multimodal translation that not only hears and translates speech, but also sees and understands visual context"
+      },
+      "reason": "Speech/multimodal translation model with architecture (Thinker-Talker), streaming latency, voice cloning, and benchmark details. Meeting/livestream scenarios are illustrative demos, not substantive productivity-workflow discussion."
+    }
+  },
+  "c7ead31637f05a18d146": {
+    "input_hash": "c2d8266c46846d7ebefbcb234d1f65d8f499caddbc1306269a435ec4801fbc7c",
+    "source_content_hash": "8bf0294008c87867a45b47177726a2d295ba2a70644c2d6307a2c9bd275e0dae",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:09+00:00",
+    "result": {
+      "article_id": "c7ead31637f05a18d146",
+      "tags": [],
+      "evidence": {},
+      "reason": "Navigation model for robots covering instruction following, object search, tracking, and driving with waypoint prediction and real quadruped deployment; navigation/robotics control is excluded from llm, and no productivity or life-sciences subject appears."
+    }
+  },
+  "aacb8ca8a4a96bc0cfec": {
+    "input_hash": "bb7c7150bacb085a7beadf4bb1bf3629454228bea823847260f787e2fab7292d",
+    "source_content_hash": "6631a72b59070c460d19967cb5495e94d79df6522394bfca7087b406cdb5c587",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:10+00:00",
+    "result": {
+      "article_id": "aacb8ca8a4a96bc0cfec",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "Gemini 4 Argon is engineered to bring advanced reasoning to the most difficult of problems. Built with an industry-leading 1-million-token output limit",
+        "life-sciences": "AlphaGenome Atlas, a database that predicts the effects of every possible single nucleotide variant in the human genome, all 9 billion of them"
+      },
+      "reason": "A monthly roundup whose dominant content is frontier model launches (Gemini 4 Argon, 3.8 Flash and Flash Cyber, Live audio models, TTS, Lyria) with capability, safety-rollout and multimodal detail. It also contains substantial standalone life-sciences sections: AlphaGenome Atlas for genome-wide variant prediction, the fruit fly brain connectome, and methane detection. Productivity features appear only as brief itemized mentions within the roundup, not as a central subject."
+    }
+  },
+  "e8e0bfab56ba1a2c98e0": {
+    "input_hash": "b3bc22edc732564beca70d715d7e96acaefc50b417700e0689dbf421faa568ed",
+    "source_content_hash": "b96a22745e513bc4ad55b0d84d46aff194bb97b69704b710d12f8746a26f0264",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:10+00:00",
+    "result": {
+      "article_id": "e8e0bfab56ba1a2c98e0",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "To train Gemini Live for conversational, real-world context, we partnered with Aira to visually interpret data for a total of tens of thousands of hours. More than 1,000 members of Aira’s Trusted Tester network helped stress-test and refine the model"
+      },
+      "reason": "Detailed coverage of Gemini Live's multimodal visual interpretation capability, including model training data, testing with expert evaluators, safety guardrails, and deployment constraints; it is an accessibility product use, not a work-productivity or biomedical article."
+    }
+  },
+  "b29526b4a6c66a1651e3": {
+    "input_hash": "e20ea9195f0c5c50e8dd27621719dbb45eede7a5529015934d38a0b45f6edd4a",
+    "source_content_hash": "444043aede1abd13164998e4cee1e5737051dd27a3a4b3d04d43542d46cec02b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:10+00:00",
+    "result": {
+      "article_id": "b29526b4a6c66a1651e3",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Manage projects, organize databases, dictate notes and more with Airtable, Linear, monday.com, PandaDoc, Wispr AI and Zoho."
+      },
+      "reason": "Announcement of app integrations centered on concrete work and organization workflows (project management, databases, note dictation, design and web building); no substantive model technology discussion, so llm is excluded."
+    }
+  },
+  "72b56895324eb8ab7790": {
+    "input_hash": "00ed8325a88c96b620a678692b5795a128f298136adb9a5abb2182c2126cb632",
+    "source_content_hash": "94676b59323ff42b9660e642cd48cd8110e31e594d5d7643c90d527bfa4f2601",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:10+00:00",
+    "result": {
+      "article_id": "72b56895324eb8ab7790",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Build customized meal plans and matching grocery lists tailored to dietary restrictions or picky eaters."
+      },
+      "reason": "Practical task-oriented uses of Gemini for repairs, meal planning, receipt/expense tracking, and purchase comparison, explicitly framed as time-saving productivity gains backed by ATLAS data; no model-research or biomedical substance."
+    }
+  },
+  "ca11f5a155cee3a9b930": {
+    "input_hash": "26704514b15f781a391cbc600925e633c5c70b883f50422976e704c35f1bffb2",
+    "source_content_hash": "f670d158fff15138830bd3acc1aa42c1eb881de4da46d33f64faeac4f5e8c1e3",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:10+00:00",
+    "result": {
+      "article_id": "ca11f5a155cee3a9b930",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Press Alt + Space on your PC at any time to open Gemini over your active work. Whether you need a quick fact-check on a document or a few catchy title ideas for a presentation"
+      },
+      "reason": "Desktop app launch focused on concrete work workflows: instant document assistance, delegating multi-step tasks, drafting summaries from Gmail/Drive, and generating presentation assets. No technical model discussion, so llm is excluded."
+    }
+  },
+  "9ec50e5febe2af86d959": {
+    "input_hash": "8f8a6297796a1f7854da1cfdc0671b479f634df73e7c31ae97fed604c18bc117",
+    "source_content_hash": "ac07073340a5e62e3ad238b648d02c6b5eb56637be5135d239567b54ccb4dd5e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:10+00:00",
+    "result": {
+      "article_id": "9ec50e5febe2af86d959",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Lyria 3.5, our best-sounding music generation model, is now available in the Gemini app and the Gemini API. Lyria 3.5 brings more expressive vocals and richer musical arrangements"
+      },
+      "reason": "Centrally about a generative music model's capabilities and its availability through the Gemini app, API, and AI Studio; the usage framing is creative generation rather than office productivity, and there is no life-sciences content."
+    }
+  },
+  "17ee9f8ee43584f2a545": {
+    "input_hash": "996662e02df24ac10f857c829e3d51981e53c25ada8989e8b915752b4694d8ba",
+    "source_content_hash": "170ee331274bf84a94e46a32e8c85cf5367f3e5d76ceecf2f2e4c62ce02c2d63",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:13+00:00",
+    "result": {
+      "article_id": "17ee9f8ee43584f2a545",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Built on an innovative hybrid architecture that fuses linear attention (via Gated Delta Networks) with a sparse mixture-of-experts"
+      },
+      "reason": "A detailed open-weight model release covering hybrid MoE/linear-attention architecture, extensive benchmark evaluations across language, vision, agents, and coding, pretraining data, and an RL training infrastructure. Coding and GUI-agent demos showcase model capabilities rather than serving as substantive productivity workflow guidance, so productivity is excluded; no substantive biomedical content."
+    }
+  },
+  "3b62da45e2dc94f7a646": {
+    "input_hash": "ed686a122b1cbd0fa3ce1c9fff899bc51a70b2e164911312ab87f26aae1851b3",
+    "source_content_hash": "fc0f5f2d831226bf0668c70dd321389d0b2dd33a370c6260848738d740a852b1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:13+00:00",
+    "result": {
+      "article_id": "3b62da45e2dc94f7a646",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Trained with 12T tokens, Seed-OSS-36B has achieved impressive results on mainstream benchmarks"
+      },
+      "reason": "Announces an open-source foundation model with technical details: native 512K long-context training, flexible thinking-budget control for inference, synthetic instruction data in pretraining, and benchmark evaluations of reasoning, math, code, and agent capabilities. No substantive productivity workflows or life-sciences content."
+    }
+  },
+  "898fff17fd86521c01e5": {
+    "input_hash": "b615e09c6d27336ce6e8b16f46811143e5719bff1168313c32fce888b84406ab",
+    "source_content_hash": "bf315d2c023a612db7c1bcedc77fb9142757bd94b06597d3395deec26e28f145",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:14+00:00",
+    "result": {
+      "article_id": "898fff17fd86521c01e5",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "an integrated voice understanding and generation model that realizes end-to-end speech dialogues"
+      },
+      "reason": "Central subject is the technical design, training, safety mechanisms and human evaluation of an end-to-end speech dialogue model. No productivity workflows or life-sciences content."
+    }
+  },
+  "dc8fffab9519a8ef8861": {
+    "input_hash": "591382951d18434ffd929a7bd544fc73c8de9b0969f16a3124a323916e22bcac",
+    "source_content_hash": "07b9532a80620794acc2551dded5dfa7612099d3de53b86b0bdea25fc7a263ce",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:14+00:00",
+    "result": {
+      "article_id": "dc8fffab9519a8ef8861",
+      "tags": [],
+      "evidence": {},
+      "reason": "Robotics reinforcement learning for dexterous shoe lacing (VLA model with critic models and online RL). Per guidelines, robotics/motor control alone does not qualify as llm, and no other listed subject is central."
+    }
+  },
+  "33b0466cbc59e0596fab": {
+    "input_hash": "156d824221703938194f6a49d4aae10e756e0df2b5ac2d6c55708a667f458428",
+    "source_content_hash": "9be447ee250e2d262ec38be4f8f129f120cbf661c852248f085ff8f5a55b45d5",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:14+00:00",
+    "result": {
+      "article_id": "33b0466cbc59e0596fab",
+      "tags": [],
+      "evidence": {},
+      "reason": "Vision-language-action robot manipulation model plus robot hardware; robotics/motor control focus, not language-model, productivity, or life-sciences subject matter."
+    }
+  },
+  "bd6a455634bb9563f62b": {
+    "input_hash": "ec44eeb1a2ebfedca1aec6f057bb4f63b2363550b17fe78a3bc2026d3e524f92",
+    "source_content_hash": "8a4108464bba1e1c7e990720bdb0673a749cf6fb5e192576001fe72c7f30eef1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:14+00:00",
+    "result": {
+      "article_id": "bd6a455634bb9563f62b",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a novel Reinforcement Learning (RL) training method. This carefully designed scaling RL method enables small models to achieve mathematical reasoning capabilities comparable to super-large models"
+      },
+      "reason": "Detailed technical article on RL training of language models: data curriculum, sampling temperature, length extrapolation, multi-stage training, and reasoning benchmarks. No productivity or life-sciences content."
+    }
+  },
+  "f01d7636e387314c619d": {
+    "input_hash": "fcdfabed740d202d3eeb13e29b8184f5c7208be05141071d94c716ececd45c68",
+    "source_content_hash": "e99c7e234c0975f800cadc4dd294438686bd78abf45b298695de79a41b4fdb46",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:14+00:00",
+    "result": {
+      "article_id": "f01d7636e387314c619d",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "BAGEL is a Unified Multimodal Model for both understanding and generation with 7B activated parameters (14B total parameters). It adopts the MoT (Mixture-of-Transformer-Experts) architecture"
+      },
+      "reason": "Technical deep dive into a multimodal foundation model: architecture, interleaved pretraining, emergent capability stages, and benchmark evaluations. Not productivity workflows or life sciences."
+    }
+  },
+  "f5e6b06d3ce755631ba3": {
+    "input_hash": "47c4de226fe6a8da39e9e37e87360886c0282fa0030cb96e6b4a83ec75034c8a",
+    "source_content_hash": "a409e1d53371317beaeb0b44fcdcd9202f4f599070dc4aedd54362c3cbdf621f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:14+00:00",
+    "result": {
+      "article_id": "f5e6b06d3ce755631ba3",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a multimodal intelligent agent built from vision-language models, capable of executing diverse tasks efficiently in a virtual context"
+      },
+      "reason": "Substantive technical discussion of a GUI agent model: reinforcement learning, System 2 reasoning, unified action modeling, and benchmark evaluations. The brief form-filling/file use cases are examples, not a substantive productivity focus."
+    }
+  },
+  "c41f396cf5407f29396f": {
+    "input_hash": "0c916e84401ec5809ce5cc0428c1037bb802e23aade6b0b92b73b8b09f0e4897",
+    "source_content_hash": "1bc98f2baa284970ec3e097aa9559dc9c81ce313d332b37b95ea3bb05ee8d1c4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:15+00:00",
+    "result": {
+      "article_id": "c41f396cf5407f29396f",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a next-generation foundational image generation model"
+      },
+      "reason": "Launch post for a multimodal image generation/editing model with benchmark results, architecture notes, and detailed capability demos (typography, photorealism, editing). The PPT/infographic examples showcase model rendering capability rather than serving as a productivity workflow guide, so productivity is excluded; no life-sciences content."
+    }
+  },
+  "b733f7d9a8589648482c": {
+    "input_hash": "abe02de695347cc5dbe74a47c55195789810e04765c0dd795c71f1fbc89d5041",
+    "source_content_hash": "dfe66133e8ec0659a856489d7328e1df53bbd7a7d5c3c28a6ef42da3efa0a44f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:15+00:00",
+    "result": {
+      "article_id": "b733f7d9a8589648482c",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Qwen3.6-Plus achieves comprehensive improvements in coding agents, general agents, and tool usage by deeply integrating reasoning, memory, and execution capabilities.",
+        "productivity": "You can seamlessly integrate the API with popular third-party coding assistants, including OpenClaw, Claude Code, Qwen Code, Kilo Code, Cline, and OpenCode, to streamline development workflows"
+      },
+      "reason": "Model release with extensive benchmark evaluations, multimodal and agentic capability discussion (llm), plus substantial concrete deployment sections: OpenClaw/Qwen Code/Claude Code setup and detailed workflow demos (thesis planning, financial P&L report, runtime health audit). No life-sciences content."
+    }
+  },
+  "068eb427302c0a7c73a9": {
+    "input_hash": "a20034f9cd0cf1cccf036b94449e2c1a3a478d1a147e40d65ebb01243cdf70a7",
+    "source_content_hash": "16a9fdda258be580b43139be560a339c34f09c96f303be06e9616c59fb281bc3",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:15+00:00",
+    "result": {
+      "article_id": "068eb427302c0a7c73a9",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "this preview release brings stronger world knowledge and instruction following, along with significant agentic coding improvements across a wide range of benchmarks"
+      },
+      "reason": "Preview release announcement centered on benchmark gains and capability claims. The API usage and integration content is brief boilerplate with no concrete workflow discussion, so productivity is excluded; no life-sciences content."
+    }
+  },
+  "763fc5b73a10c4ae65ef": {
+    "input_hash": "9242f08722837273920ab22038f9f54d83e68299e0b6ab3d8ebb323318583f4b",
+    "source_content_hash": "b2a025918ba761cebc6bbe5e83c8560a4152d14fcd34c71df947fdcaa2a31dda",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:15+00:00",
+    "result": {
+      "article_id": "763fc5b73a10c4ae65ef",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a sparse yet remarkably capable mixture-of-experts (MoE) model with 35 billion total parameters and only 3 billion active parameters"
+      },
+      "reason": "Open-source model release focused on MoE architecture, agentic coding and multimodal benchmark evaluations. Coding-assistant setup is brief, repeated boilerplate and not a substantive workflow focus, so productivity is excluded; no life-sciences content."
+    }
+  },
+  "d15d82b7347c62a3623b": {
+    "input_hash": "a355cc5d1dadee1a924c8f53ba16aff0e1bbbe45c7e981f52b179f54a0baa48a",
+    "source_content_hash": "acc354492b6c160a97573bc1b03073dac8602b0c41a1e7b889056e90fa2c7efb",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:15+00:00",
+    "result": {
+      "article_id": "d15d82b7347c62a3623b",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "a dense 27-billion-parameter multimodal model"
+      },
+      "reason": "Open-source dense model release centered on architecture, benchmark evaluations, and multimodal capability. The coding-assistant and API sections are short boilerplate without concrete workflow guidance, so productivity is not a substantial standalone subject; no life-sciences content."
+    }
+  },
+  "60396e444100aacec18e": {
+    "input_hash": "eaa6855bdeca82e2a3fbee15429de357ad5b964ffe0cb6d5155a044fe88da0b1",
+    "source_content_hash": "9fe2d8592425f81237e64ed646be21237a8db81184e36b7c27b2334f1e1cb94e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:16+00:00",
+    "result": {
+      "article_id": "60396e444100aacec18e",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Powered by just a single transformer—without any bespoke architecture, the model delivers strong visual pretraining capability."
+      },
+      "reason": "Technical release detailing architecture, unified depth-ray representation, training philosophy, and benchmark results of a visual spatial reconstruction model; no productivity or biomedical focus."
+    }
+  },
+  "0f108be293ea591bf0d9": {
+    "input_hash": "a68812048fd3d7c9dda77b504dd8fef20c51ab331aa3da214011f4b586451168",
+    "source_content_hash": "92d3cef50317f9003a5792fb4fc450651db6c7faf1450ba1ae09d4e03501adfc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:16+00:00",
+    "result": {
+      "article_id": "0f108be293ea591bf0d9",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Built on an innovative Diffusion Transformer (DiT) architecture and trained on large-scale datasets, Seed3D 1.0 can generate complete 3D models with detailed geometry, photorealistic textures"
+      },
+      "reason": "Substantive coverage of a generative 3D model: DiT architecture, data pipeline, VAE/multi-view texture/PBR modules, and extensive benchmark and human evaluations. Robot-simulation use is application context, not a productivity workflow focus."
+    }
+  },
+  "6a6d7de7830eed894be2": {
+    "input_hash": "94913408b1bd2f89ec01cd2524a80f8fe8e81df161129119336936c1b7f2e514",
+    "source_content_hash": "54628acb365a00f5fccb22c01424f3279be22ceb5251b9a31056c22892c64e21",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:16+00:00",
+    "result": {
+      "article_id": "6a6d7de7830eed894be2",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Seedream 4.0 features a unified architecture that enables both text-to-image generation and general-purpose editing, integrating commonsense knowledge and reasoning capabilities."
+      },
+      "reason": "Detailed technical discussion of a multimodal image generation/editing model: joint training of generation and editing, SFT/RLHF, distillation, quantization, speculative decoding, and evaluations. Creative-work scenarios are illustrative examples, not the central productivity subject."
+    }
+  },
+  "fb8d15c1551ad250064d": {
+    "input_hash": "79553f7f48a6ab671cb9ac513af7fd7573b009b8a1f502ba0e02ba1c56a77239",
+    "source_content_hash": "745d5b070b6a67ac33c05af38d9def6bb7ba8089cdf0d9a68f835539a9d90245",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:16+00:00",
+    "result": {
+      "article_id": "fb8d15c1551ad250064d",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "The ByteDance Seed team has officially released Seedance 1.0, its foundation model for video generation"
+      },
+      "reason": "Detailed tech report on a video generation foundation model: diffusion transformer architecture with MM-RoPE, data curation and caption model, RLHF with composite reward models, and inference acceleration; no productivity or biomedical content."
+    }
+  },
+  "5e13d89f61cf93cbcc43": {
+    "input_hash": "4c2a2b340e5159448e3d2b186918bf8bc4414ce28baeb2eb12d15089c6c1475a",
+    "source_content_hash": "885eefec3d1bcf6683fc49405efc6dad233e44eff387f28374a9122bf2e5c28f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:16+00:00",
+    "result": {
+      "article_id": "5e13d89f61cf93cbcc43",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Built upon the text-to-image (T2I) model Seedream 3.0, SeedEdit 3.0 employs diverse data merging methods and a set of specialized reward models."
+      },
+      "reason": "Technical article on an image editing generative model: data merging strategy, multi-stage training, reward models, cross-modal alignment, and inference speedup techniques. Editing use cases are model capability demonstrations, not a productivity case study."
+    }
+  },
+  "d360ec57435cd2eade9b": {
+    "input_hash": "e1ef39aac6893567c0ffd34ae39fda5ef75cdac08c9a7a4c5bd568802dfbf831",
+    "source_content_hash": "be564449cf510f559edb6fc74908d44d320079856b4011bd29118ff284836a91",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:16+00:00",
+    "result": {
+      "article_id": "d360ec57435cd2eade9b",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "During the continual training (CT) process, ByteDance Seed used both parallel and non-parallel speech data to achieve modality alignment between speech and text."
+      },
+      "reason": "Detailed article on an end-to-end speech-to-speech simultaneous interpretation model: CT/SFT/RL training pipeline, full-duplex architecture, zero-shot voice cloning, and human and benchmark evaluations. Workplace interpretation demos are illustrative, so productivity is excluded."
+    }
+  },
+  "72482d63cf32ea56865c": {
+    "input_hash": "5d0206f4c964b7b2f4e093d81b4ed761fa17bc9323f815bcb93a3483280a6ac3",
+    "source_content_hash": "81eae3b0bc27746e56b03b9c7defae23811d603d13e271afeaa5d9d924105c7b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:20+00:00",
+    "result": {
+      "article_id": "72482d63cf32ea56865c",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "To comprehensively measure LLMs' abilities to generalize and the upper limit of their inference capabilities"
+      },
+      "reason": "Core subject is building an LLM evaluation benchmark across 285 disciplines and model capability analysis; no concrete workplace productivity use or life-sciences research focus."
+    }
+  },
+  "03abeb511b2560a4370a": {
+    "input_hash": "e87e776586aa0e38eb1138edfdbaae63c7b31e98dfbb75a6c9e9fe15d8d044e0",
+    "source_content_hash": "2e867fa5ee0c8e49c32577c7443685ec63f62028c37a5e2d47f13a91fa34c670",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:20+00:00",
+    "result": {
+      "article_id": "03abeb511b2560a4370a",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Seed1.6 was pre-trained using 23B active parameters and 230B total parameters. It incorporated multimodal capabilities"
+      },
+      "reason": "Technical overview of Seed1.6 pre-training, AdaCoT reasoning, RL post-training, and benchmark evaluations. Gaokao/JEE exam scores are model evaluations, not study/productivity or life-sciences content."
+    }
+  },
+  "4fbdd2e8bf75634d9ab3": {
+    "input_hash": "5531b43769d25cff9d9c53b8afcd7c76f5c59946fd42b1c27e694121aa860ef9",
+    "source_content_hash": "daf9f0703b3b76733c74242c34a645bb033c67cbe4bf8fb6f5de90b499dad606",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:21+00:00",
+    "result": {
+      "article_id": "4fbdd2e8bf75634d9ab3",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "She uses it to write product descriptions, newsletters, and catchy hooks for social media, saving her two to three hours every day"
+      },
+      "reason": "Concrete small-business workflows (financial analysis, marketing content, customer service, business planning) are the central subject; model technology is only briefly mentioned as a feature (Nano Banana image generation), not substantively discussed."
+    }
+  },
+  "28f10a2ec778051bfb1a": {
+    "input_hash": "a191af54be27b9572d4bb0d2d22beade85c154d5a8f04024e9323c29189824c3",
+    "source_content_hash": "d6d86029f4b6da0932326ce367958958187e48042561b206e4182712b63ebe1d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:22+00:00",
+    "result": {
+      "article_id": "28f10a2ec778051bfb1a",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Seed1.5-VL is the latest visual-language multimodal large model released by ByteDance's Seed team."
+      },
+      "reason": "Technical report covering a multimodal VLM's architecture, data construction, pre/post-training (SFT, RLHF/RLVR), infrastructure, and benchmark evaluations across image, video, and GUI agent tasks. The brief mention of using the model for automated regression testing is a passing use case, not a substantive productivity focus, and no life-sciences content appears."
+    }
+  },
+  "9b3106bb3d0b94876c6d": {
+    "input_hash": "8beb2cf11d9f242b4e72611e8299af90c991814609c086a8d70de7e605792bd9",
+    "source_content_hash": "7fe66487eba8166ea0da9fc17ec00b78380ca809c95316305efc5534265676c2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:22+00:00",
+    "result": {
+      "article_id": "9b3106bb3d0b94876c6d",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "BFS-Prover, an efficient automated formal theorem proving system based on large language models (LLMs) and best-first search (BFS)"
+      },
+      "reason": "The article's central subject is an LLM-based theorem-proving model, covering its training pipeline (expert iteration with data filtering, DPO from Lean4 compiler feedback), search algorithm design, and benchmark evaluation on MiniF2F. Mathematics is the capability domain evaluated, not a substantive life-sciences or productivity workflow, so only llm applies."
+    }
+  },
+  "e1a4961f4943820d0267": {
+    "input_hash": "e70713f088627905fb0212684fd329a9082839ed2afbe07954b1d9cfaca1476c",
+    "source_content_hash": "7c59c2c0b9ccf5cf26917bfd2410f376ececd9cf33867e3cf0e2aefb81bfb0cd",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:22+00:00",
+    "result": {
+      "article_id": "e1a4961f4943820d0267",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "The model architecture is based on Seed1.6-Flash, which fully preserves and enhances the model's multimodal understanding capabilities for text, images, videos, and mixed modalities."
+      },
+      "reason": "Technical release detailing a multimodal embedding model's dual-tower architecture, three-stage contrastive training pipeline, and benchmark evaluations. No productivity or life-sciences content."
+    }
+  },
+  "a128891378e42ce095b4": {
+    "input_hash": "42c2e3a9215a758a3a6851308520f24df23b4a936082727b7283efe43fddfc3c",
+    "source_content_hash": "f975eae43e13ec8189373d3845fb526ab8d802152cedba8b8068e696ec1b907a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:23+00:00",
+    "result": {
+      "article_id": "a128891378e42ce095b4",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Developers integrate with a cloud-hosted MCP server or Android MCP using the AppFunctions APIs, then use the Google Connected Console to register, test, and submit their app."
+      },
+      "reason": "The article's central subject is a developer platform for building app integrations that expose capabilities to the Gemini app and Search, including concrete technical integration details (MCP servers, AppFunctions APIs, testing, latency monitoring). This qualifies as technical development and use of LLM-based systems. The listed partner apps are examples, and no concrete workplace workflows or life-sciences content is present."
+    }
+  },
+  "467a71bde20b94afd467": {
+    "input_hash": "d21470b58788cdc093e8e676d850733c3d40d08b38e4e53e18162e0efed4824f",
+    "source_content_hash": "26765ddea94ec9e03beae1b2f8a8b28303ab2ccecffc8af9ada1976e97bf15db",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:23+00:00",
+    "result": {
+      "article_id": "467a71bde20b94afd467",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Seed-Coder, a family of open-source code models of 8B size trained on the pipeline, excels in code generation and code completion tasks"
+      },
+      "reason": "Focused on training data pipeline, post-training (SFT, RL), and evaluations of an open-source code LLM family."
+    }
+  },
+  "930c7c11ae0831ddfbc2": {
+    "input_hash": "68f9359205c31fc3e04690f126a9c6ea7658e4f9f40288241af4337df5907505",
+    "source_content_hash": "096cd11db38e64fb6df8ea872b39a423b3fd442af6036310394b15401c463e57",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:24+00:00",
+    "result": {
+      "article_id": "930c7c11ae0831ddfbc2",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "We proposed a unified framework for joint audio-visual generation based on the MMDiT architecture"
+      },
+      "reason": "Technical release article for a joint audio-visual generative model, detailing MMDiT multimodal architecture, multi-stage data pipeline, SFT/RLHF post-training, inference distillation acceleration, and benchmark evaluations (SeedVideoBench 1.5). This substantively covers multimodal generative model technology and capability evaluations, qualifying for llm. Creative use cases are demonstrations of model capability rather than concrete workplace productivity workflows, so productivity is excluded; no biomedical content appears."
+    }
+  },
+  "c69ca328a70433eddd10": {
+    "input_hash": "ecce84a685b79b10a94d0859a2ad2605a3b83a2bc105604a219135b14de35606",
+    "source_content_hash": "ea20a686248616b47cdc4a67b35618a3be3092f5273dd941ac6ac370ae255aa1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-16T08:51:24+00:00",
+    "result": {
+      "article_id": "c69ca328a70433eddd10",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Gemini 4 Argon is now available in the Gemini app, delivering frontier reasoning and improved performance across complex tasks.",
+        "productivity": "Argon also brings major improvements in coding, so we’re making it easier to switch between chatting and coding with Google Antigravity's agentic coding interface"
+      },
+      "reason": "Central subject is a frontier model release with reasoning, coding, and agentic capabilities; it also describes concrete usage workflows (agentic coding interface, background tasks, app integrations) rather than being a pure subscription promo."
     }
   }
 }

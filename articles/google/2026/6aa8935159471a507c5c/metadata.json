@@ -1,0 +1,47 @@
+{
+  "id": "6aa8935159471a507c5c",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-16T08:38:31+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default"
+  ],
+  "title": "Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality",
+  "published_at": "2026-11-05",
+  "feed_updated_at": "2026-11-05T12:24:13.664-08:00",
+  "feed_published_at": "2026-11-05",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-16T08:38:49+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "und",
+  "page_published_at": null,
+  "content_hash": "fc2e01e337ac732c6cccf4dcc1619f72c96a32bd5d67018c111778e7c19d2ecf",
+  "word_count": 266,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html",
+  "last_checked_at": "2026-11-16T08:38:51+00:00",
+  "last_error": null,
+  "etag": "W/\"f8609bfcc5fb24b325533ac752dfa6e1eed7f34f7fc459994d14e8312dd3616a\"",
+  "http_last_modified": "Mon, 16 Nov 2026 02:35:08 GMT",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Omni 1.2 provides longer duration videos up to 15 seconds and improved quality resulting in higher character consistency and vocal realism.",
+    "productivity": "Users now have access to Gemini Omni 1.2 Flash directly within Google Vids."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-16T08:38:51+00:00",
+  "content_updated_at": "2026-11-16T08:38:51+00:00",
+  "path": "articles/google/2026/6aa8935159471a507c5c",
+  "classification_input_hash": "ca3384bcc2b1327c3b760b6d4969157e5260fe6346ac5869b44f5dba2deed848"
+}
