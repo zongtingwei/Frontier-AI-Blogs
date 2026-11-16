@@ -1,6 +1,6 @@
 <div align="center">
 
-# Frontier AI Blogs
+<img src="assets/header-frontier.svg" width="1200" alt="Frontier AI Blogs — OpenAI, Anthropic, Google, Alibaba Qwen, Tencent Hunyuan, ByteDance Seed" />
 
 ### Learn from Frontier AI Blogs
 
