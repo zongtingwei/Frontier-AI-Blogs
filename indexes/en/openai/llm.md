@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**804 blog posts** · English summaries and archived originals
+**803 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 332 |
+| [2026](#2026) | 331 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,7 +24,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 332 blog posts</summary>
+<summary>View 331 blog posts</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 24 blog posts</summary>
@@ -225,7 +225,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 21 blog posts</summary>
+<summary><strong>2026-07</strong> · 20 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -235,7 +235,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;07&#8209;30 | [Advancing the price-performance frontier with GPT-5.6](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.en.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) | [Chinese](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) |
 | 2026&#8209;07&#8209;30 | [How avatarin built a 24/7 retail agent with GPT-Realtime](../../../articles/openai/2026/da425c76a8c018d071b2/README.en.md) | [↗](https://openai.com/index/avatarin) | [Chinese](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) |
 | 2026&#8209;07&#8209;29 | [How GPT-5.6 fuses frontier intelligence with frontier efficiency](../../../articles/openai/2026/eb71f165025c2507b7b7/README.en.md) | [↗](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency) | [Chinese](../../../articles/openai/2026/eb71f165025c2507b7b7/README.md) |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 | 2026&#8209;07&#8209;29 | [How enabling two settings tripled our scores on the ARC-AGI-3 benchmark](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.en.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) | [Chinese](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) |
 | 2026&#8209;07&#8209;27 | [How AI is expanding what people do at work](../../../articles/openai/2026/db9d0913513df69e6eee/README.en.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) | [Chinese](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) |
 | 2026&#8209;07&#8209;23 | [Launching Health in ChatGPT](../../../articles/openai/2026/bf70d809f9542eeef4af/README.en.md) | [↗](https://openai.com/index/health-in-chatgpt) | [Chinese](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) |

@@ -11,7 +11,7 @@
   ],
   "sitemap_lastmod": "2026-11-10T11:32:16.000Z",
   "title": "Anthropic launches roadshow for proposed initial public offering",
-  "last_attempt_at": "2026-11-16T02:54:32+00:00",
+  "last_attempt_at": "2026-11-17T05:11:04+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-10",
@@ -25,12 +25,12 @@
   "resources": [],
   "language": "en",
   "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
-  "word_count": 290,
+  "word_count": 307,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/roadshow-launch",
-  "last_checked_at": "2026-11-16T02:54:32+00:00",
+  "last_checked_at": "2026-11-17T05:11:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,6 @@
   "classification_input_hash": "2e8b31189a4339a0d6b7e347ac9b60d636477f642599bed30b8f4cc2822d75f8",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

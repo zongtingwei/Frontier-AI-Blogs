@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/productivity.md)
 
-**624 blog posts** · English summaries and archived originals
+**623 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 354 |
+| [2026](#2026) | 353 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,7 +21,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 354 blog posts</summary>
+<summary>View 353 blog posts</summary>
 
 <details>
 <summary><strong>2026-11 (1–25 / 30)</strong> · 25 blog posts</summary>
@@ -253,14 +253,13 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-07 (1–25 / 27)</strong> · 25 blog posts</summary>
+<summary><strong>2026-07 (1–25 / 26)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | 2026&#8209;07&#8209;31 | [Univé builds an AI-ready workforce](../../../articles/openai/2026/cd88270c00622dafecb0/README.en.md) | [↗](https://openai.com/index/unive) | [Chinese](../../../articles/openai/2026/cd88270c00622dafecb0/README.md) |
 | 2026&#8209;07&#8209;30 | [Advancing the price-performance frontier with GPT-5.6](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.en.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) | [Chinese](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) |
 | 2026&#8209;07&#8209;30 | [How avatarin built a 24/7 retail agent with GPT-Realtime](../../../articles/openai/2026/da425c76a8c018d071b2/README.en.md) | [↗](https://openai.com/index/avatarin) | [Chinese](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 | 2026&#8209;07&#8209;28 | [Scientific Computing in the Age of Agentic AI](../../../articles/openai/2026/824b5ba22f1e74f57103/README.en.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) | [Chinese](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) |
 | 2026&#8209;07&#8209;27 | [How AI is expanding what people do at work](../../../articles/openai/2026/db9d0913513df69e6eee/README.en.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) | [Chinese](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) |
 | 2026&#8209;07&#8209;22 | [How news organizations are using AI to advance their vital missions](../../../articles/openai/2026/932591afba7f1cf55372/README.en.md) | [↗](https://openai.com/index/how-news-organizations-are-using-ai) | [Chinese](../../../articles/openai/2026/932591afba7f1cf55372/README.md) |
@@ -282,15 +281,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;07&#8209;09 | [GPT-5.6 is now the preferred model in Microsoft 365 Copilot](../../../articles/openai/2026/b98a594ec40e8f26c796/README.en.md) | [↗](https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot) | [Chinese](../../../articles/openai/2026/b98a594ec40e8f26c796/README.md) |
 | 2026&#8209;07&#8209;09 | [ChatGPT Work: an agent for more complex work](../../../articles/openai/2026/2015b07b78a1afecfd58/README.en.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) | [Chinese](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) |
 | 2026&#8209;07&#8209;08 | [Helping K–12 educators build practical AI skills](../../../articles/openai/2026/3447f8d32f7ed63de07b/README.en.md) | [↗](https://openai.com/index/k-12-educators-practical-skills) | [Chinese](../../../articles/openai/2026/3447f8d32f7ed63de07b/README.md) |
+| 2026&#8209;07&#8209;07 | [MUFG aims to become AI-native with OpenAI](../../../articles/openai/2026/b7195bbec0581aa4f92a/README.en.md) | [↗](https://openai.com/index/mufg) | [Chinese](../../../articles/openai/2026/b7195bbec0581aa4f92a/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-07 (26–27 / 27)</strong> · 2 blog posts</summary>
+<summary><strong>2026-07 (26–26 / 26)</strong> · 1 blog post</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;07 | [MUFG aims to become AI-native with OpenAI](../../../articles/openai/2026/b7195bbec0581aa4f92a/README.en.md) | [↗](https://openai.com/index/mufg) | [Chinese](../../../articles/openai/2026/b7195bbec0581aa4f92a/README.md) |
 | 2026&#8209;07&#8209;07 | [Australian Payments Plus moves faster with ChatGPT and Codex](../../../articles/openai/2026/ab9ea62ec59ebe1add5f/README.en.md) | [↗](https://openai.com/index/australian-payments-plus) | [Chinese](../../../articles/openai/2026/ab9ea62ec59ebe1add5f/README.md) |
 
 </details>

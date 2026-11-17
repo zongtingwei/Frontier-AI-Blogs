@@ -383,7 +383,7 @@
 | 2026&#8209;07&#8209;30 | [GPT‑5.6 通过降价与快速模式提升性价比](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) |
 | 2026&#8209;07&#8209;30 | [avatarin 如何用 GPT‑Realtime 构建全天候零售购物智能体](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) | [↗](https://openai.com/index/avatarin) |
 | 2026&#8209;07&#8209;29 | [GPT‑5.6 如何兼顾前沿智能与运行效率](../../../articles/openai/2026/eb71f165025c2507b7b7/README.md) | [↗](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency) |
-| 2026&#8209;07&#8209;29 | [通过 ChatGPT 学术研究者计划加速科学发现](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
+| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;29 | [两项设置如何使 ARC-AGI-3 基准成绩提升至约三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;27 | [AI 如何扩展人们在工作中承担的任务](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |

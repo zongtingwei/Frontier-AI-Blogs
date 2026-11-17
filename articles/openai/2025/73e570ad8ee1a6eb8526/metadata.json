@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:41.788Z",
+  "sitemap_lastmod": "2026-11-16T20:47:52.350Z",
   "title": "How Podium is arming 10,000+ SMBs with AI agents",
   "published_at": "2025-12-11",
-  "last_attempt_at": "2026-11-13T05:08:25+00:00",
+  "last_attempt_at": "2026-11-17T05:11:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/podium",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "eda454ee5001ccddc97f026eaa85f9f23d6cad84b670d87bae986817c894f75b",
-  "word_count": 892,
+  "word_count": 967,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/podium",
-  "last_checked_at": "2026-11-13T05:08:28+00:00",
+  "last_checked_at": "2026-11-17T05:11:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:08:28+00:00",
   "path": "articles/openai/2025/73e570ad8ee1a6eb8526",
   "feed_published_at": "2025-12-11",
-  "classification_input_hash": "8eee74f00554e1b6f7667981a3a7afaad96cc7a89d66b79651b5428b5976de83"
+  "classification_input_hash": "8eee74f00554e1b6f7667981a3a7afaad96cc7a89d66b79651b5428b5976de83",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-12-11",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

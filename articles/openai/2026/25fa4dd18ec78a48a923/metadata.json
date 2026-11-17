@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-16T08:03:33.190Z",
+  "sitemap_lastmod": "2026-11-16T19:23:58.205Z",
   "title": "Setting a new standard for responsible AI infrastructure",
   "published_at": "2026-11-05",
-  "last_attempt_at": "2026-11-16T08:39:33+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-17T05:11:08+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
   "path": "articles/openai/2026/25fa4dd18ec78a48a923",
   "feed_published_at": "2026-11-05",
   "date_source": "official_feed",
@@ -55,5 +55,7 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "aliases": [],
+  "needs_recheck": true
 }

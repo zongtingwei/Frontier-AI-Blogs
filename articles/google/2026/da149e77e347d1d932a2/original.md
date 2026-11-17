@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html
 
-November 13, 2026
-
-# Google Workspace Weekly Recap - November 13, 2026
-
 ### Quickly confirm system-applied classification labels in Google Drive, Docs, Sheets, and Slides
 
 We’re making it faster to confirm automatically applied classification labels in Google Drive, Docs, Sheets, and Slides. Previously, files labeled by AI classification or default classification rules only showed a Review button in the top banner. Now, when a single label is automatically applied, users with permission to modify it see Accept and Edit buttons directly in the banner. | [Learn more](https://workspaceupdates.googleblog.com/2026/11/quickly-confirm-system-applied-classification-labels-in-Google-Drive-Docs-Sheets-and-Slides.html)

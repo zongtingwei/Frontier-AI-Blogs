@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-13T22:12:30.369Z",
   "title": "ChatGPT Plus for veterans and servicemembers",
   "published_at": "2026-11-11",
-  "last_attempt_at": "2026-11-16T08:39:24+00:00",
+  "last_attempt_at": "2026-11-17T05:11:02+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-plus-for-veterans",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "1631cddc8c0f76eb0a7c76f262efd171d5e6ae09f145312bb1c5c38358569399",
-  "word_count": 826,
+  "word_count": 1041,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-plus-for-veterans",
-  "last_checked_at": "2026-11-16T08:39:27+00:00",
+  "last_checked_at": "2026-11-17T05:11:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,6 @@
   ],
   "page_published_at": "2026-11-11",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

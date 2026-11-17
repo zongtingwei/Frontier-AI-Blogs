@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:14.035Z",
+  "sitemap_lastmod": "2026-11-16T20:47:33.933Z",
   "title": "How Localiza reorganized work around generative AI",
   "published_at": "2026-10-16",
-  "last_attempt_at": "2026-11-13T05:12:05+00:00",
+  "last_attempt_at": "2026-11-17T05:11:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/localiza-generative-ai",
@@ -35,12 +35,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/localiza-generative-ai",
   "last_checked_at": "2026-11-13T05:12:08+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/localiza-generative-ai",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:08+00:00",
   "content_updated_at": "2026-11-13T05:12:08+00:00",
   "path": "articles/openai/2026/d3b9ba6f7bd01af06315",
   "feed_published_at": "2026-10-16",
-  "classification_input_hash": "ed2550677dc4384d0821d39999d8d280f376d91b2a6c979f49bbc6dde50a19df"
+  "classification_input_hash": "ed2550677dc4384d0821d39999d8d280f376d91b2a6c979f49bbc6dde50a19df",
+  "aliases": [],
+  "needs_recheck": true
 }

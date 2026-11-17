@@ -55,5 +55,6 @@
   ],
   "page_published_at": "2025-09-15",
   "extractor_version": 2,
-  "content_quality": "short_page"
+  "content_quality": "short_page",
+  "aliases": []
 }

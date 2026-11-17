@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:14:13.813Z",
+  "sitemap_lastmod": "2026-11-17T04:51:26.594Z",
   "title": "Introducing ChatGPT Wallet",
   "published_at": "2026-11-13",
   "feed_published_at": "2026-11-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T06:28:44+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-17T05:10:58+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-chatgpt-wallet",
   "path": "articles/openai/2026/7d4d71d056da02862d0b",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
@@ -52,5 +52,7 @@
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T06:28:48+00:00",
   "content_updated_at": "2026-11-16T06:28:48+00:00",
-  "classification_input_hash": "aabdd30295dba08e07d854489cdd42484d075c80f6afe89050c276d33a6045d3"
+  "classification_input_hash": "aabdd30295dba08e07d854489cdd42484d075c80f6afe89050c276d33a6045d3",
+  "aliases": [],
+  "needs_recheck": true
 }

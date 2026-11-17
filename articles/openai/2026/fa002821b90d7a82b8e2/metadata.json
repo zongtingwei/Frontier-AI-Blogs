@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:50:14.816Z",
+  "sitemap_lastmod": "2026-11-16T20:47:40.965Z",
   "title": "Parloa builds service agents customers want to talk to",
   "published_at": "2026-05-07",
-  "last_attempt_at": "2026-11-13T05:13:39+00:00",
+  "last_attempt_at": "2026-11-17T05:11:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/parloa",
@@ -35,12 +35,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/parloa",
   "last_checked_at": "2026-11-13T05:13:42+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/parloa",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:42+00:00",
   "content_updated_at": "2026-11-13T05:13:42+00:00",
   "path": "articles/openai/2026/fa002821b90d7a82b8e2",
   "feed_published_at": "2026-05-07",
-  "classification_input_hash": "1dfe482d3b1185cf212cf3e4d8eb5d7fff1e9f7a56772a919d684fa10b60033a"
+  "classification_input_hash": "1dfe482d3b1185cf212cf3e4d8eb5d7fff1e9f7a56772a919d684fa10b60033a",
+  "aliases": [],
+  "needs_recheck": true
 }

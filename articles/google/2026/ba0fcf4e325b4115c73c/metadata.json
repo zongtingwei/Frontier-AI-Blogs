@@ -10,7 +10,7 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-  "last_attempt_at": "2026-11-16T11:13:52+00:00",
+  "last_attempt_at": "2026-11-17T05:11:02+00:00",
   "published_at": "2026-11-11",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-16",
@@ -58,13 +58,13 @@
   ],
   "language": "en",
   "content_hash": "29c36f463151cc6bcc4fcb0fe015ab762a387234fc5e6c007e38c54759735a2c",
-  "word_count": 1936,
+  "word_count": 2105,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
-  "last_checked_at": "2026-11-16T11:13:54+00:00",
+  "last_checked_at": "2026-11-17T05:11:03+00:00",
   "last_error": null,
-  "etag": "\"hzE7fA\"",
+  "etag": "\"HnxZRA\"",
   "http_last_modified": null,
   "tags": [
     "life-sciences"

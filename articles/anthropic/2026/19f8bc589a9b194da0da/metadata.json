@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Your apps can now open in Claude, and Claude can work in them",
-  "last_attempt_at": "2026-11-16T02:54:31+00:00",
+  "last_attempt_at": "2026-11-17T05:11:06+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -20,7 +20,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "e0950d6dc14dc06cd1c499b94ca8edc7b9a20582f8c51e28f0777a0dcfa917cb",
-  "word_count": 666,
+  "word_count": 726,
   "tags": [
     "llm",
     "productivity"
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
-  "last_checked_at": "2026-11-16T02:54:32+00:00",
+  "last_checked_at": "2026-11-17T05:11:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,6 @@
   "classification_input_hash": "1d38f096ae3d6a43c7d83c808045ca7abb50c16d7ce7c63ce75aa35a268d5beb",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

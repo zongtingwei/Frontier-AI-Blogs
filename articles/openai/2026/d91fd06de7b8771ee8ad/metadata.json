@@ -1,0 +1,22 @@
+{
+  "id": "d91fd06de7b8771ee8ad",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-17T05:09:49+00:00",
+  "url": "https://openai.com/index/science-at-the-frontier",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/science/"
+  ],
+  "sitemap_lastmod": "2026-11-17T04:36:46.226Z",
+  "title": "Science at the Frontier: How scientists use ChatGPT",
+  "published_at": "2026-11-16",
+  "aliases": [],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/science-at-the-frontier",
+  "path": "articles/openai/2026/d91fd06de7b8771ee8ad"
+}

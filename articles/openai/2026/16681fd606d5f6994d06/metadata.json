@@ -42,5 +42,6 @@
   "first_archived_at": "2026-11-13T05:15:05+00:00",
   "content_updated_at": "2026-11-13T05:15:05+00:00",
   "path": "articles/openai/2026/16681fd606d5f6994d06",
-  "classification_input_hash": "0720588d7ec8f2cf346e585ec722c83ddb844c159f3a153708f6e43a55043acb"
+  "classification_input_hash": "0720588d7ec8f2cf346e585ec722c83ddb844c159f3a153708f6e43a55043acb",
+  "aliases": []
 }

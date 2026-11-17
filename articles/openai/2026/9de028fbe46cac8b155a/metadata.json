@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:36.115Z",
+  "sitemap_lastmod": "2026-11-16T20:47:31.298Z",
   "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
   "published_at": "2026-09-25",
-  "last_attempt_at": "2026-11-13T05:15:43+00:00",
+  "last_attempt_at": "2026-11-17T05:11:18+00:00",
   "last_error": null,
   "path": "articles/openai/2026/9de028fbe46cac8b155a",
   "feed_published_at": "2026-09-25",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2026-09-25",
   "content_hash": "1abad9397c49c09aa0a2f0dba6a8c8286ffa7959e51c2fdb267c2e7236c12667",
-  "word_count": 871,
+  "word_count": 934,
   "tags": [
     "llm",
     "productivity"
@@ -40,10 +40,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/proaction",
-  "last_checked_at": "2026-11-13T05:15:46+00:00",
+  "last_checked_at": "2026-11-17T05:11:20+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:46+00:00",
   "content_updated_at": "2026-11-13T05:15:46+00:00",
-  "classification_input_hash": "b28249f23ee919d59f1010b55efbda1f1128a763efe8feb9aeb4b93710fa4461"
+  "classification_input_hash": "b28249f23ee919d59f1010b55efbda1f1128a763efe8feb9aeb4b93710fa4461",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

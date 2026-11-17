@@ -13,39 +13,50 @@
   ],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-16T07:13:31+00:00",
+  "last_attempt_at": "2026-11-17T05:10:56+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen4-max",
-  "description": null,
-  "author": null,
-  "resources": [],
-  "resource_links": [],
-  "language": "en",
+  "description": "QWEN STUDIO DISCORD\nToday, we are introducing Qwen4-Max, your new AI teammate for work, creativity, and discovery. Qwen4-Max is built on the new Qwen4 architecture, with a 2.4-trillion-parameter backbone, native vision capabilities, and a one-million-token context window.\nQwen4-Max advances real-world productivity through greater proficiency with professional tools, stronger long-horizon task execution, and higher-quality deliverables. It can take on a wide range of creative and professional work, spanning 3D modeling, game development, precision manufacturing, finance, law, healthcare, and frontier scientific discovery.",
+  "author": {
+    "@type": "Person",
+    "name": "Qwen Team"
+  },
+  "resources": [
+    "https://github.com/Job-Bench/job-bench-eval/commit/660b33a86ed032559df0b2fdc1ad38cf7ceb83f3",
+    "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin",
+    "https://huggingface.co/datasets/JobBench/job-bench/commit/d43a66575635da0d3f6cb9a20976dc1a60f3ffc9"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin",
+      "label": "Qwen-Live-Delivery-Plugin"
+    },
+    {
+      "url": "https://huggingface.co/datasets/JobBench/job-bench/commit/d43a66575635da0d3f6cb9a20976dc1a60f3ffc9",
+      "label": "dataset"
+    },
+    {
+      "url": "https://github.com/Job-Bench/job-bench-eval/commit/660b33a86ed032559df0b2fdc1ad38cf7ceb83f3",
+      "label": "evaluation code"
+    }
+  ],
+  "language": "en-US",
   "page_published_at": "2026-11-16",
   "content_hash": "075a619f24a23fea5e36241da829a5add7ce4435249019dfe4d1ac0e093437f1",
-  "word_count": 3438,
+  "word_count": 4006,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen4-max",
-  "last_checked_at": "2026-11-16T07:13:33+00:00",
+  "last_checked_at": "2026-11-17T05:10:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [
-    "llm",
-    "productivity",
-    "life-sciences"
-  ],
-  "tag_evidence": {
-    "llm": "Four parallel residual branches use dynamic read and write gates to strengthen information flow across layers and improve training stability.",
-    "productivity": "It uses Blender to carry out geometry modeling, scene assembly, material setup, lighting, and rendering, progressively turning creative ideas into detailed 3D works with a distinct visual style.",
-    "life-sciences": "It then conducts multiple rounds of structural design, property prediction, and molecular docking, using evaluation feedback to refine its optimization strategy."
-  },
-  "classification_method": "semantic_topics_v2",
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-11-16T07:13:33+00:00",
   "path": "articles/qwen/2026/756563a4144915c6b62a",
-  "classification_input_hash": "b06cc78603ae2b5ceda62792c7cb882e30b1ada444b151015df46d8ecaec7902",
   "aliases": [],
   "source_identity": "qwen:qwen4-max",
   "source_language": "en-US"

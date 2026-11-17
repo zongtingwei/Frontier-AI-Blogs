@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:44.808Z",
+  "sitemap_lastmod": "2026-11-16T20:47:37.168Z",
   "title": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
   "published_at": "2026-01-27",
-  "last_attempt_at": "2026-11-13T05:12:33+00:00",
+  "last_attempt_at": "2026-11-17T05:11:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/trustbank",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "b3741ebfd89b24c2b6fe2fc6e65b69c364ad82bd839ad9b147425381c23b0591",
-  "word_count": 1133,
+  "word_count": 1204,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/trustbank",
-  "last_checked_at": "2026-11-13T05:12:37+00:00",
+  "last_checked_at": "2026-11-17T05:11:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:12:37+00:00",
   "path": "articles/openai/2026/df8617fa40e90e400498",
   "feed_published_at": "2026-01-27",
-  "classification_input_hash": "efd955c1cb62ff8e32d03051fac18d43ef07dc964ad656f80fada586b798b062"
+  "classification_input_hash": "efd955c1cb62ff8e32d03051fac18d43ef07dc964ad656f80fada586b798b062",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-27",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

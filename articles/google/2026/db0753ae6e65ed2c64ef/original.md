@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html
 
-November 10, 2026
-
-# Schedule meetings in a single click from conversations in Google Chat
-
 With help from Gemini, we’re making it easier than ever to schedule meetings directly from conversations in Google Chat.
 
 When someone in a Chat conversation with up to five members suggests finding a time to meet, using a phrase such as “Are you free tomorrow afternoon to go over the proposal?” or “Let’s grab 15 minutes to discuss this in person”, Gemini automatically detects the intent to schedule a meeting, and underlines the relevant text. Hovering over the underlined text reveals a scheduling card that includes:

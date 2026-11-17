@@ -45,5 +45,6 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:11+00:00",
   "content_updated_at": "2026-11-13T05:16:11+00:00",
-  "classification_input_hash": "c9f46315e1428ed56044d909b22e6e816d12b55026b6e84321a4cc8dff87cc2f"
+  "classification_input_hash": "c9f46315e1428ed56044d909b22e6e816d12b55026b6e84321a4cc8dff87cc2f",
+  "aliases": []
 }

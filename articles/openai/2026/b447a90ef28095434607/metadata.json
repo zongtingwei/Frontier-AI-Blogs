@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:49.814Z",
+  "sitemap_lastmod": "2026-11-16T20:47:39.894Z",
   "title": "Inside Praktika's conversational approach to language learning",
   "published_at": "2026-01-22",
-  "last_attempt_at": "2026-11-13T05:10:53+00:00",
+  "last_attempt_at": "2026-11-17T05:11:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/praktika",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "6b69f3fd5bac5ebce5882f2bfe6a8da285f46b96393f6cbc52e222a8db7a6f00",
-  "word_count": 927,
+  "word_count": 1032,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/praktika",
-  "last_checked_at": "2026-11-13T05:10:56+00:00",
+  "last_checked_at": "2026-11-17T05:11:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:10:56+00:00",
   "path": "articles/openai/2026/b447a90ef28095434607",
   "feed_published_at": "2026-01-22",
-  "classification_input_hash": "441a3b134c65eed0d3510ab762516df9c9895de08fec6e6cc4ed08fe850b1f31"
+  "classification_input_hash": "441a3b134c65eed0d3510ab762516df9c9895de08fec6e6cc4ed08fe850b1f31",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-22",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

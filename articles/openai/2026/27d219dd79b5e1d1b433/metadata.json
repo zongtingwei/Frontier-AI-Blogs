@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T23:09:03.288Z",
+  "sitemap_lastmod": "2026-11-16T20:47:50.035Z",
   "title": "Datadog uses Codex for system-level code review",
   "published_at": "2026-01-09",
-  "last_attempt_at": "2026-11-13T05:05:16+00:00",
+  "last_attempt_at": "2026-11-17T05:11:34+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/datadog",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d048acc38d154f98aa02c88b3d625d8b64c9865d490654d47bfccf9165fa2c28",
-  "word_count": 897,
+  "word_count": 933,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/datadog",
-  "last_checked_at": "2026-11-13T05:05:19+00:00",
+  "last_checked_at": "2026-11-17T05:11:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,15 @@
   "content_updated_at": "2026-11-13T05:05:19+00:00",
   "path": "articles/openai/2026/27d219dd79b5e1d1b433",
   "feed_published_at": "2026-01-09",
-  "classification_input_hash": "d79ee31f44d29b5ea24dfca435d15c1f5c9b8518922fbe557222a7a1236e1fa0"
+  "classification_input_hash": "d79ee31f44d29b5ea24dfca435d15c1f5c9b8518922fbe557222a7a1236e1fa0",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-09",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

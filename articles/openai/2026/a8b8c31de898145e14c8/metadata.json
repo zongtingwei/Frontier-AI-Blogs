@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:34:39.599Z",
+  "sitemap_lastmod": "2026-11-16T20:47:47.580Z",
   "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
   "published_at": "2026-10-14",
-  "last_attempt_at": "2026-11-13T05:10:26+00:00",
+  "last_attempt_at": "2026-11-17T05:11:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/third-moment-research",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d43539a3e409b39099c66ef684a8d2da79ab73f9090ef33a49c15523927123bf",
-  "word_count": 1168,
+  "word_count": 1290,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/third-moment-research",
-  "last_checked_at": "2026-11-13T05:10:27+00:00",
+  "last_checked_at": "2026-11-17T05:11:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:10:27+00:00",
   "path": "articles/openai/2026/a8b8c31de898145e14c8",
   "feed_published_at": "2026-10-14",
-  "classification_input_hash": "7dff290e63c80758844eebb035042594e4c11d932b8e384bfb15fdfbbcc70cda"
+  "classification_input_hash": "7dff290e63c80758844eebb035042594e4c11d932b8e384bfb15fdfbbcc70cda",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-14",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

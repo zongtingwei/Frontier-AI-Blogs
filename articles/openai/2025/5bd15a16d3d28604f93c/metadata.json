@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:30.876Z",
+  "sitemap_lastmod": "2026-11-16T20:47:45.808Z",
   "title": "Lowe’s leverages AI to power home improvement retail",
   "published_at": "2025-05-05",
-  "last_attempt_at": "2026-11-13T05:07:27+00:00",
+  "last_attempt_at": "2026-11-17T05:11:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/lowes-chandhu-nair",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "917e891695dbf85a8571465b621b7a4b5d59d0b107b4435d4fceb1056905c797",
-  "word_count": 1237,
+  "word_count": 1326,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lowes-chandhu-nair",
-  "last_checked_at": "2026-11-13T05:07:28+00:00",
+  "last_checked_at": "2026-11-17T05:11:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,15 @@
   "content_updated_at": "2026-11-13T05:07:28+00:00",
   "path": "articles/openai/2025/5bd15a16d3d28604f93c",
   "feed_published_at": "2025-05-05",
-  "classification_input_hash": "abde66a8411bdd9891f101a127b50e1e1e75bbbfdab16dd41ca3f9bd40f208fb"
+  "classification_input_hash": "abde66a8411bdd9891f101a127b50e1e1e75bbbfdab16dd41ca3f9bd40f208fb",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-05-05",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

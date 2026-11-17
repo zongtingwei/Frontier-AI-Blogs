@@ -68,5 +68,6 @@
   ],
   "page_published_at": "2022-11-30",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html
 
-November 10, 2026
-
-# Expanding Gemini in Gmail to more Google Workspace users
-
 We’re expanding the availability of some Gemini in Gmail features to more Google Workspace users aged 18 and older. Previously available to consumer accounts and specific Workspace editions, these tools are now being brought to the core Workspace experience by expanding availability to all Workspace users 18 years and older to help users with a school or work account manage their communications more efficiently.
 
 Specifically, eligible users will now have access to:

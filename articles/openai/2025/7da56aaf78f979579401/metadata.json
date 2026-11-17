@@ -39,5 +39,6 @@
   "path": "articles/openai/2025/7da56aaf78f979579401",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "d45dfd08ce6807bbc1626081401b9a1c2c1f22589d7d2c5ee19a7a21428a14e8"
+  "classification_input_hash": "d45dfd08ce6807bbc1626081401b9a1c2c1f22589d7d2c5ee19a7a21428a14e8",
+  "aliases": []
 }

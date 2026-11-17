@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
-  "last_attempt_at": "2026-11-16T02:54:31+00:00",
+  "last_attempt_at": "2026-11-17T05:11:02+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -25,7 +25,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "790f648c31c6fca34c1b6d6e3001dbf24de9a1c8986915341e3cc5eb05b2736c",
-  "word_count": 2076,
+  "word_count": 2231,
   "tags": [
     "llm",
     "productivity"
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
-  "last_checked_at": "2026-11-16T02:54:33+00:00",
+  "last_checked_at": "2026-11-17T05:11:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,6 @@
   "classification_input_hash": "eb568eb14055f295d0d7b4c0c7e16bcd25500e3c268dd2f3d027fd2148e4be30",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

@@ -1,0 +1,21 @@
+{
+  "id": "3d4aeac88b69acfaa9cd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-17T05:09:49+00:00",
+  "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-17T02:10:13.054Z",
+  "title": "At Holiday Extras, dots get to work before anyone asks",
+  "published_at": "2026-11-16",
+  "aliases": [],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-17T05:10:53+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/holiday-extras-dots",
+  "path": "articles/openai/2026/3d4aeac88b69acfaa9cd"
+}

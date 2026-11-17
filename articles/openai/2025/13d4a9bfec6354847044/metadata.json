@@ -50,5 +50,6 @@
   ],
   "page_published_at": "2025-11-19",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

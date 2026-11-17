@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-09-01",
+  "sitemap_lastmod": "2026-11-16",
   "aliases": [],
-  "last_attempt_at": "2026-11-16T11:17:41+00:00",
+  "last_attempt_at": "2026-11-17T05:11:23+00:00",
   "title": "Ask a Scientist: How do researchers use AI to predict a cyclone?",
   "published_at": "2026-09-01",
   "date_source": "structured_metadata",
-  "modified_at": "2026-09-01",
+  "modified_at": "2026-11-16",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions",
   "description": "A Google DeepMind scientist explains how AI weather prediction works and how it can help warn communities earlier than ever.",
   "author": {
@@ -36,7 +36,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions",
-  "last_checked_at": "2026-11-16T11:17:51+00:00",
+  "last_checked_at": "2026-11-17T05:11:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

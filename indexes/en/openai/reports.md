@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**212 reports** · PDFs, original text and bilingual summaries
+**213 reports** · PDFs, original text and bilingual summaries
 
 [Official system cards](https://deploymentsafety.openai.com/)
 
@@ -105,10 +105,11 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 1 reports</summary>
+<summary><strong>2026</strong> · 2 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
+| 2026-11-16 | [OpenAI CSAM Image Classifier Model Card](../../../articles/openai/2026/0998a08dbbc122aacc34/original.md) | Other | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
 | 2026-04-22 | [OpenAI Privacy Filter Model Card: Bidirectional PII Detection and Redaction](../../../articles/openai/2026/810156873e44dc3ac30e/README.en.md) | LLMs · Productivity | [PDF](../../../articles/openai/2026/810156873e44dc3ac30e/files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf?raw=1) |
 
 </details>

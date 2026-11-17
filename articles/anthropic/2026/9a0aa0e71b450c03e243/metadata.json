@@ -1,0 +1,43 @@
+{
+  "id": "9a0aa0e71b450c03e243",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-17T05:09:57+00:00",
+  "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-16",
+  "title": "How the Claude Code team thinks about verification",
+  "aliases": [],
+  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "published_at": "2026-11-16",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+  "description": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
+  "author": {
+    "@type": "Person",
+    "name": "Addy Osmani"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "46df13025d4329ee1ddfa85a3351d966faf9d6b84d5918bd9b723299e4569546",
+  "word_count": 2370,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+  "last_checked_at": "2026-11-17T05:10:53+00:00",
+  "last_error": null,
+  "etag": "W/\"b1a646570ec7afeb8d98e7b4a78deb39\"",
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-17T05:10:53+00:00",
+  "content_updated_at": "2026-11-17T05:10:53+00:00",
+  "path": "articles/anthropic/2026/9a0aa0e71b450c03e243"
+}

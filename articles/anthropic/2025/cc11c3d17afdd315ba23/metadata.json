@@ -42,5 +42,6 @@
   "path": "articles/anthropic/2025/cc11c3d17afdd315ba23",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "dccba80549552e5c4fdc582c8faf5c435d787b7e03741c8bd880c538f2ff5439"
+  "classification_input_hash": "dccba80549552e5c4fdc582c8faf5c435d787b7e03741c8bd880c538f2ff5439",
+  "aliases": []
 }

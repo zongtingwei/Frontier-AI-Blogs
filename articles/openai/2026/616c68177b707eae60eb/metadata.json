@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:41.596Z",
+  "sitemap_lastmod": "2026-11-16T10:52:49.838Z",
   "title": "Australian universities are creating AI-native graduates",
   "published_at": "2026-11-05",
-  "last_attempt_at": "2026-11-16T08:39:33+00:00",
+  "last_attempt_at": "2026-11-17T05:11:08+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/australian-universities-ai-native-graduates",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "459554c9003e4fa00e1fc486d0f5ee6e41085e04c04e4577aebb6c40611507cf",
-  "word_count": 1581,
+  "word_count": 1671,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/australian-universities-ai-native-graduates",
-  "last_checked_at": "2026-11-16T08:39:35+00:00",
+  "last_checked_at": "2026-11-17T05:11:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -50,5 +50,6 @@
   ],
   "page_published_at": "2026-11-05",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

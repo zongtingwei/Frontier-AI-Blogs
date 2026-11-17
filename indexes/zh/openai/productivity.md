@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/productivity.md)
 
-共 624 篇中文摘要。
+共 623 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 354 |
+| [2026](#2026) | 353 |
 | [2025](#2025) | 162 |
 | [2024](#2024) | 47 |
 | [2023](#2023) | 18 |
@@ -21,7 +21,7 @@
 ## 2026
 
 <details>
-<summary>查看 354 篇博客</summary>
+<summary>查看 353 篇博客</summary>
 
 <details>
 <summary><strong>2026-11（1–25 / 30）</strong> · 25 篇</summary>
@@ -253,14 +253,13 @@
 </details>
 
 <details>
-<summary><strong>2026-07（1–25 / 27）</strong> · 25 篇</summary>
+<summary><strong>2026-07（1–25 / 26）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;07&#8209;31 | [Univé 通过治理与员工创新建设 AI 就绪团队](../../../articles/openai/2026/cd88270c00622dafecb0/README.md) | [↗](https://openai.com/index/unive) |
 | 2026&#8209;07&#8209;30 | [GPT‑5.6 通过降价与快速模式提升性价比](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) |
 | 2026&#8209;07&#8209;30 | [avatarin 如何用 GPT‑Realtime 构建全天候零售购物智能体](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) | [↗](https://openai.com/index/avatarin) |
-| 2026&#8209;07&#8209;29 | [通过 ChatGPT 学术研究者计划加速科学发现](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;27 | [AI 如何扩展人们在工作中承担的任务](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |
 | 2026&#8209;07&#8209;22 | [新闻机构如何利用 AI 推进报道、读者服务与经营](../../../articles/openai/2026/932591afba7f1cf55372/README.md) | [↗](https://openai.com/index/how-news-organizations-are-using-ai) |
@@ -282,15 +281,15 @@
 | 2026&#8209;07&#8209;09 | [GPT‑5.6 将成为 Microsoft 365 Copilot 的首选模型](../../../articles/openai/2026/b98a594ec40e8f26c796/README.md) | [↗](https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot) |
 | 2026&#8209;07&#8209;09 | [ChatGPT Work：协助完成更复杂工作的智能体](../../../articles/openai/2026/2015b07b78a1afecfd58/README.md) | [↗](https://openai.com/index/chatgpt-for-your-most-ambitious-work) |
 | 2026&#8209;07&#8209;08 | [帮助中小学教育工作者培养实用 AI 技能](../../../articles/openai/2026/3447f8d32f7ed63de07b/README.md) | [↗](https://openai.com/index/k-12-educators-practical-skills) |
+| 2026&#8209;07&#8209;07 | [MUFG 携手 OpenAI 推进 AI 原生转型](../../../articles/openai/2026/b7195bbec0581aa4f92a/README.md) | [↗](https://openai.com/index/mufg) |
 
 </details>
 
 <details>
-<summary><strong>2026-07（26–27 / 27）</strong> · 2 篇</summary>
+<summary><strong>2026-07（26–26 / 26）</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;07&#8209;07 | [MUFG 携手 OpenAI 推进 AI 原生转型](../../../articles/openai/2026/b7195bbec0581aa4f92a/README.md) | [↗](https://openai.com/index/mufg) |
 | 2026&#8209;07&#8209;07 | [Australian Payments Plus 借助 ChatGPT 与 Codex 加快工作](../../../articles/openai/2026/ab9ea62ec59ebe1add5f/README.md) | [↗](https://openai.com/index/australian-payments-plus) |
 
 </details>

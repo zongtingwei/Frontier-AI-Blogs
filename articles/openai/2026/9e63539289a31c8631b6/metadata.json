@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:34:36.990Z",
+  "sitemap_lastmod": "2026-11-16T20:47:47.209Z",
   "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
   "published_at": "2026-10-16",
-  "last_attempt_at": "2026-11-13T05:10:04+00:00",
+  "last_attempt_at": "2026-11-17T05:11:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
@@ -35,12 +35,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
   "last_checked_at": "2026-11-13T05:10:05+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/stack-overflow-chatgpt-plugin",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:05+00:00",
   "content_updated_at": "2026-11-13T05:10:05+00:00",
   "path": "articles/openai/2026/9e63539289a31c8631b6",
   "feed_published_at": "2026-10-16",
-  "classification_input_hash": "56213c9c73ab9b6c2ba401ab4b3d1b71fbcac11745644e43b887426219d2b509"
+  "classification_input_hash": "56213c9c73ab9b6c2ba401ab4b3d1b71fbcac11745644e43b887426219d2b509",
+  "aliases": [],
+  "needs_recheck": true
 }

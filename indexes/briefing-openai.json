@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-16T08:52:00+00:00",
+  "generated_at": "2026-11-17T05:14:27+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-16T08:37:17+00:00",
-    "finished_at": "2026-11-16T08:41:55+00:00",
+    "started_at": "2026-11-17T05:09:27+00:00",
+    "finished_at": "2026-11-17T05:11:59+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 3222,
-    "archived": 3220,
-    "pending": 2,
-    "new": 81,
-    "updated": 3,
-    "failures": 2
+    "discovered": 10327,
+    "archived": 10319,
+    "pending": 59,
+    "new": 18,
+    "updated": 8,
+    "failures": 59
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -29,7 +29,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b",
-      "word_count": 2765,
+      "word_count": 2874,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -114,7 +114,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/d7726fc963b246408ee1",
-      "word_count": 1367,
+      "word_count": 1523,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -169,7 +169,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/67672a694e389b29af55",
-      "word_count": 1065,
+      "word_count": 1181,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -223,7 +223,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/4922ca6fb0dd92994c34",
-      "word_count": 824,
+      "word_count": 875,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -250,7 +250,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/ac94b61a25ade5edbf71",
-      "word_count": 826,
+      "word_count": 1041,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -291,6 +291,57 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/55ff14dc4213127df72a/README.md",
       "summary_en_path": "articles/openai/2026/55ff14dc4213127df72a/README.en.md"
+    },
+    {
+      "id": "33b95c2112c46efd0955",
+      "source": "openai",
+      "title": "Our new blog for science",
+      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+      "published_at": "2026-11-15",
+      "first_seen_at": "2026-11-16T00:05:59+00:00",
+      "content_updated_at": "2026-11-16T06:28:49+00:00",
+      "canonical_url": "https://openai.com/index/our-new-blog-for-science",
+      "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
+      "tags": [],
+      "path": "articles/openai/2026/33b95c2112c46efd0955",
+      "word_count": 553,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/33b95c2112c46efd0955/README.md",
+      "summary_en_path": "articles/openai/2026/33b95c2112c46efd0955/README.en.md"
+    },
+    {
+      "id": "d7c1da8cb7dc41da688b",
+      "source": "openai",
+      "title": "Supporting research on AI and children’s safety",
+      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+      "published_at": "2026-11-12",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-11-13T05:12:15+00:00",
+      "canonical_url": "https://openai.com/index/children-first-declaration",
+      "content_hash": "71f7bd3f2b062b1cdd5ce2ea84000a8a13182884ccbd761b00f8a1ec7808e05d",
+      "tags": [],
+      "path": "articles/openai/2026/d7c1da8cb7dc41da688b",
+      "word_count": 277,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.md",
+      "summary_en_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.en.md"
     },
     {
       "id": "9092d5eb66f29547408d",
@@ -334,7 +385,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/69d4d9d74efa01629a6c",
-      "word_count": 704,
+      "word_count": 728,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -391,7 +442,7 @@
         "life-sciences"
       ],
       "path": "articles/openai/2026/0f0020abcf733229d29f",
-      "word_count": 448,
+      "word_count": 467,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -421,7 +472,7 @@
         "life-sciences"
       ],
       "path": "articles/openai/2026/0d3aedc15fd9cfcfdd01",
-      "word_count": 5164,
+      "word_count": 5633,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -433,57 +484,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md",
       "summary_en_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md"
-    },
-    {
-      "id": "33b95c2112c46efd0955",
-      "source": "openai",
-      "title": "Our new blog for science",
-      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "published_at": "2026-11-15",
-      "first_seen_at": "2026-11-16T00:05:59+00:00",
-      "content_updated_at": "2026-11-16T06:28:49+00:00",
-      "canonical_url": "https://openai.com/index/our-new-blog-for-science",
-      "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
-      "tags": [],
-      "path": "articles/openai/2026/33b95c2112c46efd0955",
-      "word_count": 553,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/33b95c2112c46efd0955/README.md",
-      "summary_en_path": "articles/openai/2026/33b95c2112c46efd0955/README.en.md"
-    },
-    {
-      "id": "d7c1da8cb7dc41da688b",
-      "source": "openai",
-      "title": "Supporting research on AI and children’s safety",
-      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "published_at": "2026-11-12",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:12:15+00:00",
-      "canonical_url": "https://openai.com/index/children-first-declaration",
-      "content_hash": "71f7bd3f2b062b1cdd5ce2ea84000a8a13182884ccbd761b00f8a1ec7808e05d",
-      "tags": [],
-      "path": "articles/openai/2026/d7c1da8cb7dc41da688b",
-      "word_count": 277,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.md",
-      "summary_en_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.en.md"
     },
     {
       "id": "81209450b91a7acb6d82",
@@ -581,7 +581,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/02e9abf47eaf3fa01f98",
-      "word_count": 966,
+      "word_count": 1026,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -743,7 +743,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/616c68177b707eae60eb",
-      "word_count": 1581,
+      "word_count": 1671,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -798,7 +798,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/14e90e72d3401ddf817f",
-      "word_count": 1937,
+      "word_count": 2211,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1076,7 +1076,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/277870ffc8d71544c046",
-      "word_count": 5077,
+      "word_count": 5224,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,

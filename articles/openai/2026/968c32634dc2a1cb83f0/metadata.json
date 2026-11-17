@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:47.317Z",
+  "sitemap_lastmod": "2026-11-16T20:47:30.886Z",
   "title": "Perplexity trusts GPT‑6 Astra with end-to-end systems",
   "published_at": "2026-09-14",
-  "last_attempt_at": "2026-11-13T05:15:39+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-17T05:11:21+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/perplexity-improving-accuracy-with-astra",
   "path": "articles/openai/2026/968c32634dc2a1cb83f0",
   "feed_published_at": "2026-09-14",
   "date_source": "official_feed",
@@ -45,5 +45,7 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:42+00:00",
   "content_updated_at": "2026-11-13T05:15:42+00:00",
-  "classification_input_hash": "e96bfd66b8af96301facc7bb039851114d65286f85db096d0be806a6ac3aaffb"
+  "classification_input_hash": "e96bfd66b8af96301facc7bb039851114d65286f85db096d0be806a6ac3aaffb",
+  "aliases": [],
+  "needs_recheck": true
 }

@@ -63,5 +63,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "2041e8516aaa717e3a058f0f252121221cbea56dae40724526bbbe1c1886149d"
+  "classification_input_hash": "2041e8516aaa717e3a058f0f252121221cbea56dae40724526bbbe1c1886149d",
+  "aliases": []
 }

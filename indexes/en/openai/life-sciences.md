@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/life-sciences.md)
 
-**69 blog posts** · English summaries and archived originals
+**68 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 38 |
+| [2026](#2026) | 37 |
 | [2025](#2025) | 13 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
@@ -17,7 +17,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 38 blog posts</summary>
+<summary>View 37 blog posts</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 3 blog posts</summary>
@@ -65,11 +65,10 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 4 blog posts</summary>
+<summary><strong>2026-07</strong> · 3 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 | 2026&#8209;07&#8209;28 | [Scientific Computing in the Age of Agentic AI](../../../articles/openai/2026/824b5ba22f1e74f57103/README.en.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) | [Chinese](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) |
 | 2026&#8209;07&#8209;23 | [Launching Health in ChatGPT](../../../articles/openai/2026/bf70d809f9542eeef4af/README.en.md) | [↗](https://openai.com/index/health-in-chatgpt) | [Chinese](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) |
 | 2026&#8209;07&#8209;09 | [OpenAI Bio Bug Bounty](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.en.md) | [↗](https://openai.com/index/bio-bug-bounty) | [Chinese](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) |

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:35.542Z",
+  "sitemap_lastmod": "2026-11-16T20:47:28.941Z",
   "title": "Choco automates food distribution with AI agents",
   "published_at": "2026-04-27",
-  "last_attempt_at": "2026-11-13T05:12:04+00:00",
+  "last_attempt_at": "2026-11-17T05:11:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/choco",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "cc6c5c37d6fcca8c8f0cdc7ed84aca92587e27e3368dbbfde6ca029cf7a756d0",
-  "word_count": 832,
+  "word_count": 971,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/choco",
-  "last_checked_at": "2026-11-13T05:12:06+00:00",
+  "last_checked_at": "2026-11-17T05:11:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:12:06+00:00",
   "path": "articles/openai/2026/d385c9eee6daddf42dca",
   "feed_published_at": "2026-04-27",
-  "classification_input_hash": "43ff13268b413ac8f9773460e163c8e1930af7d7f58fbfb61133091c98f1799e"
+  "classification_input_hash": "43ff13268b413ac8f9773460e163c8e1930af7d7f58fbfb61133091c98f1799e",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-27",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

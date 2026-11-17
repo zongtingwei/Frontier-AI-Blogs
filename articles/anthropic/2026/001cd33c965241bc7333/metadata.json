@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
-  "last_attempt_at": "2026-11-16T02:54:31+00:00",
+  "last_attempt_at": "2026-11-17T05:11:07+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -20,7 +20,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "8d750317bfaf264629a2f3176457a9f195e9992b95c64c3c8368815e48ec70fc",
-  "word_count": 816,
+  "word_count": 853,
   "tags": [
     "productivity"
   ],
@@ -29,7 +29,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-  "last_checked_at": "2026-11-16T02:54:31+00:00",
+  "last_checked_at": "2026-11-17T05:11:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,6 @@
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "52412dacf7ea903e7bece2498aaf500414c429a663038d247aede3e1e33028c8"
+  "classification_input_hash": "52412dacf7ea903e7bece2498aaf500414c429a663038d247aede3e1e33028c8",
+  "aliases": []
 }

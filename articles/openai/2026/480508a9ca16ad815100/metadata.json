@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:34.479Z",
+  "sitemap_lastmod": "2026-11-16T20:47:43.198Z",
   "title": "How Omio is building the future of conversational travel",
   "published_at": "2026-06-23",
-  "last_attempt_at": "2026-11-13T05:06:39+00:00",
+  "last_attempt_at": "2026-11-17T05:11:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/omio",
@@ -35,12 +35,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/omio",
   "last_checked_at": "2026-11-13T05:06:41+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/omio",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:41+00:00",
   "content_updated_at": "2026-11-13T05:06:41+00:00",
   "path": "articles/openai/2026/480508a9ca16ad815100",
   "feed_published_at": "2026-06-23",
-  "classification_input_hash": "ec37d1693bc961e5691d4d7b19691c8a9850732b989601374403906d0485e75c"
+  "classification_input_hash": "ec37d1693bc961e5691d4d7b19691c8a9850732b989601374403906d0485e75c",
+  "aliases": [],
+  "needs_recheck": true
 }

@@ -4,7 +4,7 @@ Source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/
 
 # Introducing Gemini 4 Hydrogen
 
-*Last updated November 13, 2026*
+*Last updated November 16, 2026*
 
 Today, we’re introducing Gemini 4 Hydrogen, bringing cutting-edge intelligence to everyone — with speed and efficiency for everyday coding and agentic workflows.
 
@@ -90,7 +90,7 @@ Gemini 4 Hydrogen brings improvements from our latest Gemini 4 safety and securi
 Building on our commitment to[reasoning transparency](https://institute.deepmind.com/essays/the-case-for-reasoning-transparency/), Hydrogen also preserves 99.9% chain-of-thought legibility with zero deceptive reasoning edits across more than 200,000 audited turns. Against indirect prompt injection attacks, Hydrogen is more than 2.3x more resilient on the Gray Swan IPI benchmark, while significantly improving robustness across tool use, computer use, and coding agents.
 - **Helpful, reliable everyday interactions:** Across our product surfaces, we tuned Hydrogen to make everyday conversations more reliable and safe. Our updated safeguards are also much more precise at distinguishing between real biosecurity risks and legitimate medical or scientific questions — keeping false refusals on HealthBench Pro under 0.4%.
 
-For more details see the Gemini 4 Hydrogen [model card](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf).
+For more details see the Gemini 4 Hydrogen [model card](https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Hydrogen-Model-Card.pdf) and the [Safety and Security Report](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf).
 
 ## Gemini 4 Hydrogen, available to everyone today
 

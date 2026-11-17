@@ -1,14 +1,14 @@
 # 收录概览
 
-更新：2026-11-16T11:35:56+00:00
+更新：2026-11-17T05:11:59+00:00
 
-已收录 **9,680 篇**官方博客，按公司浏览：
+已收录 **9,678 篇**官方博客，按公司浏览：
 
 | 公司 | 已收录博客 |
 |---|---:|
-| OpenAI | 1,491 |
-| Anthropic | 1,231 |
-| Google | 6,788 |
+| OpenAI | 1,495 |
+| Anthropic | 1,234 |
+| Google | 6,779 |
 | 阿里 Qwen | 85 |
 | 腾讯混元 | 17 |
 | 字节豆包 | 68 |
@@ -23,4 +23,5 @@
 - [字节豆包 博客索引](../indexes/zh/bytedance/README.md)
 - [OpenAI 技术报告与模型卡](../indexes/zh/openai/reports.md)
 - [Anthropic 技术报告与模型卡](../indexes/zh/anthropic/reports.md)
+- [Google 技术报告与模型卡](../indexes/zh/google/reports.md)
 - [更新记录](../digests/README.md)

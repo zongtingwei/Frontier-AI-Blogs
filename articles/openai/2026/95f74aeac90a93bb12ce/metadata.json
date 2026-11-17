@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:26:54.648Z",
+  "sitemap_lastmod": "2026-11-16T20:47:43.649Z",
   "title": "Model ML completes finance work more efficiently with GPT‑5.6 Sol",
   "published_at": "2026-08-10",
-  "last_attempt_at": "2026-11-13T05:09:45+00:00",
+  "last_attempt_at": "2026-11-17T05:11:25+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/model-ml",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "4561e36fa4d9c1d631cad33a4824b0f3669a130825b74bf69ceb3dc89ca92283",
-  "word_count": 1101,
+  "word_count": 1195,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/model-ml",
-  "last_checked_at": "2026-11-13T05:09:47+00:00",
+  "last_checked_at": "2026-11-17T05:11:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:09:47+00:00",
   "path": "articles/openai/2026/95f74aeac90a93bb12ce",
   "feed_published_at": "2026-08-10",
-  "classification_input_hash": "3a165c02efb980cd038b039a4a139f1ce4a50e875102eabb2e399da0163610f8"
+  "classification_input_hash": "3a165c02efb980cd038b039a4a139f1ce4a50e875102eabb2e399da0163610f8",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-10",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-07",
+  "sitemap_lastmod": "2026-11-16",
   "aliases": [],
-  "last_attempt_at": "2026-11-16T11:17:30+00:00",
+  "last_attempt_at": "2026-11-17T05:11:17+00:00",
   "title": "Ask a Scientist: How are researchers using AI to help pregnant women access ultrasounds?",
   "published_at": "2026-10-06",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-07",
+  "modified_at": "2026-11-16",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blind-sweep-ultrasounds-ai",
   "description": "Google researchers used AI and blind sweep ultrasounds to accurately detect fetal age. See how this technology expands prenatal care access.",
   "author": {
@@ -29,7 +29,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blind-sweep-ultrasounds-ai",
-  "last_checked_at": "2026-11-16T11:17:39+00:00",
+  "last_checked_at": "2026-11-17T05:11:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

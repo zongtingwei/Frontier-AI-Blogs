@@ -1,0 +1,42 @@
+{
+  "id": "e064cdc0ef6bfc1ede43",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-17T05:10:04+00:00",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-16",
+  "aliases": [],
+  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "title": "The era of autonomous attacks has arrived.",
+  "published_at": "2026-11-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-16",
+  "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026",
+  "description": "See how bad actors are shifting to autonomous attacks and how Google AI Threat Defense uses Gemini to defend against them.",
+  "author": {
+    "@type": "Person",
+    "name": "Google Threat Intelligence Group (GTIG)"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "610bc22b28ddffcd2bea4b7edf12ef62efe516ddbab8063fe73417a26d90f038",
+  "word_count": 164,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026",
+  "last_checked_at": "2026-11-17T05:10:53+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-17T05:10:53+00:00",
+  "content_updated_at": "2026-11-17T05:10:53+00:00",
+  "path": "articles/google/2026/e064cdc0ef6bfc1ede43"
+}

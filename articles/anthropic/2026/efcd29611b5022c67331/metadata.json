@@ -39,5 +39,6 @@
   "classification_input_hash": "12da83f597d87459681a6543499b204a55c639993cdd7f5af134bc722c493a90",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

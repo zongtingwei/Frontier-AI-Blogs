@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-16T04:26:31.975Z",
+  "sitemap_lastmod": "2026-11-17T00:32:52.344Z",
   "title": "LifeVal",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-11-16T08:39:38+00:00",
+  "last_attempt_at": "2026-11-17T05:11:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/lifeval",
@@ -37,7 +37,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lifeval",
   "last_checked_at": "2026-11-16T08:39:40+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/lifeval",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:27+00:00",
@@ -57,5 +57,7 @@
   ],
   "page_published_at": "2026-11-02",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": [],
+  "needs_recheck": true
 }

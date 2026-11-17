@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
-  "last_attempt_at": "2026-11-16T02:54:32+00:00",
+  "last_attempt_at": "2026-11-17T05:11:06+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -20,7 +20,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "b882b094527e76238f0f0227f3767299acca7daf49887ed3b9874735007318b6",
-  "word_count": 1236,
+  "word_count": 1349,
   "tags": [
     "productivity"
   ],
@@ -29,7 +29,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-  "last_checked_at": "2026-11-16T02:54:33+00:00",
+  "last_checked_at": "2026-11-17T05:11:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,6 @@
   "classification_input_hash": "07ba34feab55c58843e873c7cc7a994f2ca1c8472a0b077ac955a172335fbd14",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

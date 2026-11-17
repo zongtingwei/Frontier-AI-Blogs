@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html
 
-November 11, 2026
-
-# Publish a Sheets canvas as a standalone link
-
 Earlier this year we [introduced Sheets canvas](https://workspaceupdates.googleblog.com/2026/08/use-google-sheets-canvas-to-visualize-data.html), which uses Gemini to turn spreadsheet data into interactive mini-apps like dashboards, kanban boards, and calendars. Starting today, you can publish a Sheets canvas directly to its own link, granting others read-only access to interact with the mini-app without sharing the full source spreadsheet. The published link is separate from the spreadsheet URL and has its own audience setting, so you can publish a canvas to your whole organization even if the file itself is shared with a smaller group.
 
 For example:

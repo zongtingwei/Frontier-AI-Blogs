@@ -72,5 +72,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "d12f54b221d37adac8a8cf46bde51cfd6493652c6d69be2fd7e89139964cfc35"
+  "classification_input_hash": "d12f54b221d37adac8a8cf46bde51cfd6493652c6d69be2fd7e89139964cfc35",
+  "aliases": []
 }

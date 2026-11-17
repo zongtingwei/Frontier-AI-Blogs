@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Introducing Claude for Manufacturing",
-  "last_attempt_at": "2026-11-16T02:54:33+00:00",
+  "last_attempt_at": "2026-11-17T05:11:00+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -20,7 +20,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "fc10b6ea2688e40889bd8664b85b1b3a251f6b5c19ec2b610989d25bcaa543e4",
-  "word_count": 855,
+  "word_count": 915,
   "tags": [
     "productivity"
   ],
@@ -29,7 +29,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-for-manufacturing",
-  "last_checked_at": "2026-11-16T02:54:34+00:00",
+  "last_checked_at": "2026-11-17T05:11:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,6 @@
   "classification_input_hash": "cadb9fb659376a9d24d623ddcb82bd9f28a3b44e246039f07756369028559572",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:59:05.120Z",
+  "sitemap_lastmod": "2026-11-16T20:47:41.441Z",
   "title": "Playco cut manual fixes 50% prototyping games with GPT‑6 Astra",
   "published_at": "2026-09-03",
-  "last_attempt_at": "2026-11-13T05:05:43+00:00",
+  "last_attempt_at": "2026-11-17T05:11:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/playco-game-prototyping-with-astra",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "efac176d6023e0da0ae449612142fd2d6d77983c53c80f5239b7e4b1876ba8e3",
-  "word_count": 440,
+  "word_count": 450,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/playco-game-prototyping-with-astra",
-  "last_checked_at": "2026-11-13T05:05:45+00:00",
+  "last_checked_at": "2026-11-17T05:11:26+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:05:45+00:00",
   "path": "articles/openai/2026/325e9dcd840a97e90ffb",
   "feed_published_at": "2026-09-03",
-  "classification_input_hash": "93c5f3f86bd9a514e60fcb81b71a84e4178f2361c314ec5d75e685522fb6d1be"
+  "classification_input_hash": "93c5f3f86bd9a514e60fcb81b71a84e4178f2361c314ec5d75e685522fb6d1be",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-03",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

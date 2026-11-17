@@ -2,10 +2,6 @@
 
 Source: https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html
 
-November 11, 2026
-
-# Organize and communicate complex information with numbered and nested lists in Google Chat
-
 You can now use numbered lists and nested lists in your Google Chat messages. Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status updates.
 
 You can mix bulleted and numbered lists in the same message and nest items up to five levels deep. Start a numbered list from the formatting toolbar or by typing "1." at the start of a line. Lists can be created in Google Chat on the web and will display for everyone in the conversation on web, Android, and iOS. Support for creating lists on Android and iOS will follow.

@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**212 份报告** · PDF、原文与中英文摘要
+**213 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deploymentsafety.openai.com/)
 
@@ -105,10 +105,11 @@
 ## Model Card
 
 <details open>
-<summary><strong>2026</strong> · 1 份报告</summary>
+<summary><strong>2026</strong> · 2 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-11-16 | [OpenAI CSAM Image Classifier Model Card](../../../articles/openai/2026/0998a08dbbc122aacc34/original.md) | 其他 | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
 | 2026-04-22 | [OpenAI Privacy Filter 模型卡：双向 PII 检测与脱敏](../../../articles/openai/2026/810156873e44dc3ac30e/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2026/810156873e44dc3ac30e/files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf?raw=1) |
 
 </details>

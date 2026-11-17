@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-16T08:52:00+00:00",
+  "generated_at": "2026-11-17T05:14:27+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-16T08:37:17+00:00",
-    "finished_at": "2026-11-16T08:41:55+00:00",
+    "started_at": "2026-11-17T05:09:27+00:00",
+    "finished_at": "2026-11-17T05:11:59+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 3222,
-    "archived": 3220,
-    "pending": 2,
-    "new": 81,
-    "updated": 3,
-    "failures": 2
+    "discovered": 10327,
+    "archived": 10319,
+    "pending": 59,
+    "new": 18,
+    "updated": 8,
+    "failures": 59
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -173,7 +173,7 @@
         "productivity"
       ],
       "path": "articles/anthropic/2026/001cd33c965241bc7333",
-      "word_count": 816,
+      "word_count": 853,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -200,7 +200,7 @@
         "llm"
       ],
       "path": "articles/anthropic/2026/3007f82c38138e35a867",
-      "word_count": 4990,
+      "word_count": 5440,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -228,7 +228,7 @@
         "llm"
       ],
       "path": "articles/anthropic/2026/2fce942bef9f44eb17ef",
-      "word_count": 2592,
+      "word_count": 2794,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -256,7 +256,7 @@
         "productivity"
       ],
       "path": "articles/anthropic/2026/de39c5946a7a9f562120",
-      "word_count": 640,
+      "word_count": 719,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -283,7 +283,7 @@
         "llm"
       ],
       "path": "articles/anthropic/2026/23e8ac3f97dad8c18289",
-      "word_count": 1928,
+      "word_count": 2158,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -309,7 +309,7 @@
         "llm"
       ],
       "path": "articles/anthropic/2026/a91f693ccfefbc443422",
-      "word_count": 1582,
+      "word_count": 1734,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -320,31 +320,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.md",
       "summary_en_path": "articles/anthropic/2026/a91f693ccfefbc443422/README.en.md"
-    },
-    {
-      "id": "84757a8b6e04ab0dc5be",
-      "source": "anthropic",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "description": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:09:04+00:00",
-      "canonical_url": "https://www.anthropic.com/news/roadshow-launch",
-      "content_hash": "3cefb6a135d30f7e24f8b88b8d8ba5e13e258cfb92c5f80271c4d7e5598c3c02",
-      "tags": [],
-      "path": "articles/anthropic/2026/84757a8b6e04ab0dc5be",
-      "word_count": 290,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md",
-      "summary_en_path": "articles/anthropic/2026/84757a8b6e04ab0dc5be/README.en.md"
     },
     {
       "id": "efcd29611b5022c67331",
@@ -1091,6 +1066,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.md",
       "summary_en_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.en.md"
+    },
+    {
+      "id": "13225fd2d35747347372",
+      "source": "claude",
+      "title": "Building agents: When to fold subagents into your main agent loop ",
+      "description": "When to consider using fewer subagents and how to migrate the into your main loop.",
+      "published_at": "2026-10-22",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-13T05:04:28+00:00",
+      "canonical_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "content_hash": "8b4f8048b3643caaf8bfa45f509fde5b5059eef322045b9640d3987c673a0804",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/13225fd2d35747347372",
+      "word_count": 2911,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/13225fd2d35747347372/README.md",
+      "summary_en_path": "articles/anthropic/2026/13225fd2d35747347372/README.en.md"
     }
   ],
   "report_candidates": [
@@ -1607,6 +1608,34 @@
       "summary_en_path": "articles/anthropic/2026/e9e03b1f0dde2f703aba/README.en.md"
     },
     {
+      "id": "9e7091939d4986c91f78",
+      "source": "model-reports",
+      "title": "Claude Sonnet 5 System Card",
+      "description": null,
+      "published_at": "2026-06-30",
+      "first_seen_at": "2026-11-13T14:51:48+00:00",
+      "content_updated_at": "2026-11-13T14:52:36+00:00",
+      "canonical_url": "https://assets.claude.com/283ef97c476cf442c91d9a37d5b214242a55bb92.pdf",
+      "content_hash": "2d6da642c68266184df168d92e436f2e93489514b3409021110b2f0d8d9e52e5",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/undated/9e7091939d4986c91f78",
+      "word_count": 35049,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/33573adb9f1871b903f79b77d7755a44cc20bb913ef48ac9000ddb090e41f7ed.pdf",
+      "publication_label": "June 2026",
+      "related_blogs": [
+        "https://www.anthropic.com/research/building-strong-safety-evaluations",
+        "https://www.anthropic.com/system-cards"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/undated/9e7091939d4986c91f78/README.md",
+      "summary_en_path": "articles/anthropic/undated/9e7091939d4986c91f78/README.en.md"
+    },
+    {
       "id": "80bedfc9d0a860b1df83",
       "source": "model-reports",
       "title": "Turn-Averaged SAEs for Feature Discovery and Long-Context Attribution",
@@ -2054,7 +2083,7 @@
     {
       "id": "61c18e15a92395ca52e6",
       "source": "model-reports",
-      "title": "Appendix to “Measuring AI agent autonomy in practice”",
+      "title": "Appendix to 'Measuring AI agent autonomy in practice'",
       "description": null,
       "published_at": "2026-02-19",
       "first_seen_at": "2026-11-13T14:51:48+00:00",
@@ -2161,32 +2190,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/d46a82f0c65f00ec121b/README.md",
       "summary_en_path": "articles/anthropic/2026/d46a82f0c65f00ec121b/README.en.md"
-    },
-    {
-      "id": "888d7715f7c07ce44222",
-      "source": "model-reports",
-      "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
-      "description": null,
-      "published_at": "2026-01-15",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:00:11+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2601.10387",
-      "content_hash": "37894241911f4a180d963a35e38dc139b952270c559a5c83ea94bfce2c1c248e",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/888d7715f7c07ce44222",
-      "word_count": 28256,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/e9e638ad3057f4cdb7e43b5a3fcf0011786c7d1d5bd6e54fe7feb189a799ad09.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research/assistant-axis"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/888d7715f7c07ce44222/README.md",
-      "summary_en_path": "articles/anthropic/2026/888d7715f7c07ce44222/README.en.md"
     }
   ]
 }

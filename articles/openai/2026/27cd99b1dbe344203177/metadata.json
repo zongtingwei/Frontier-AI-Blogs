@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:51:46.674Z",
+  "sitemap_lastmod": "2026-11-16T20:47:30.416Z",
   "title": "Hex turns complex analysis into visual reports with GPT‑6 Astra",
   "published_at": "2026-09-16",
-  "last_attempt_at": "2026-11-13T05:05:16+00:00",
+  "last_attempt_at": "2026-11-17T05:11:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hex-gpt-6-astra",
@@ -35,12 +35,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hex-gpt-6-astra",
   "last_checked_at": "2026-11-13T05:05:19+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/hex-gpt-6-astra",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:19+00:00",
   "content_updated_at": "2026-11-13T05:05:19+00:00",
   "path": "articles/openai/2026/27cd99b1dbe344203177",
   "feed_published_at": "2026-09-16",
-  "classification_input_hash": "9e22b3d2682486a0c768393a32167e6b0788f31fc95c9414814313a3054aa305"
+  "classification_input_hash": "9e22b3d2682486a0c768393a32167e6b0788f31fc95c9414814313a3054aa305",
+  "aliases": [],
+  "needs_recheck": true
 }

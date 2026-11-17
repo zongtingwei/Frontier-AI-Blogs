@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:53:36.672Z",
+  "sitemap_lastmod": "2026-11-16T20:47:32.144Z",
   "title": "Chatham scales its capital markets expertise with OpenAI",
   "published_at": "2026-10-02",
-  "last_attempt_at": "2026-11-13T05:09:12+00:00",
+  "last_attempt_at": "2026-11-17T05:11:17+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatham-financial",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "dcce81b8953c4d816354f9fc5c39b4c1fd82cb27b82a04796e9d1920b3d1edb8",
-  "word_count": 809,
+  "word_count": 887,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatham-financial",
-  "last_checked_at": "2026-11-13T05:09:15+00:00",
+  "last_checked_at": "2026-11-17T05:11:19+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:09:15+00:00",
   "path": "articles/openai/2026/882596cbc7639eb42bf2",
   "feed_published_at": "2026-10-02",
-  "classification_input_hash": "04b514ffe7c3c558e96b64a9e4243bd5d339805ad6efa396d9aca4dd655374d9"
+  "classification_input_hash": "04b514ffe7c3c558e96b64a9e4243bd5d339805ad6efa396d9aca4dd655374d9",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

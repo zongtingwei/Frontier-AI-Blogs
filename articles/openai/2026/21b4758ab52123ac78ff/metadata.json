@@ -1,0 +1,54 @@
+{
+  "id": "21b4758ab52123ac78ff",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-17T05:09:49+00:00",
+  "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/product/"
+  ],
+  "sitemap_lastmod": "2026-11-17T04:39:32.332Z",
+  "title": "Advancing computer-use agents for healthcare teams",
+  "published_at": "2026-11-16",
+  "aliases": [],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-17T05:10:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+  "description": null,
+  "author": null,
+  "resources": [
+    "https://github.com/cvs-health/cua-agent-kit",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/cvs-health/cua-agent-kit",
+      "label": "Agent Kit ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-16",
+  "content_hash": "cbcb918d448e5a7147b143f1a9844d402f89bd6f25f32c35550a30dfa2d1f42a",
+  "word_count": 1379,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+  "last_checked_at": "2026-11-17T05:10:57+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-17T05:10:57+00:00",
+  "content_updated_at": "2026-11-17T05:10:57+00:00",
+  "path": "articles/openai/2026/21b4758ab52123ac78ff"
+}

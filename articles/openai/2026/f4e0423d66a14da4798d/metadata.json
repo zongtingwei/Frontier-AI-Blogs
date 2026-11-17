@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/global-affairs/",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:38:20.674Z",
+  "sitemap_lastmod": "2026-11-17T02:43:02.133Z",
   "title": "Advancing youth safety and opportunity through global leadership",
   "published_at": "2026-06-02",
-  "last_attempt_at": "2026-11-13T05:13:28+00:00",
+  "last_attempt_at": "2026-11-17T05:11:29+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership",
@@ -30,12 +30,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership",
   "last_checked_at": "2026-11-13T05:13:31+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/advancing-youth-safety-and-opportunity-through-global-leadership",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:31+00:00",
   "content_updated_at": "2026-11-13T05:13:31+00:00",
   "path": "articles/openai/2026/f4e0423d66a14da4798d",
   "feed_published_at": "2026-06-02",
-  "classification_input_hash": "c71f17ec1bf0e10a3b4ca25b7a283e5be19154afd8acc5f8c83fb2b312371a7b"
+  "classification_input_hash": "c71f17ec1bf0e10a3b4ca25b7a283e5be19154afd8acc5f8c83fb2b312371a7b",
+  "aliases": [],
+  "needs_recheck": true
 }

@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:34.345Z",
+  "sitemap_lastmod": "2026-11-16T20:47:39.917Z",
   "title": "How Preply combines AI and human tutors to personalize learning",
   "published_at": "2026-06-12",
-  "last_attempt_at": "2026-11-13T05:16:04+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-17T05:11:29+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/preply",
   "path": "articles/openai/2026/ddc7b24a91dcf271798b",
   "feed_published_at": "2026-06-12",
   "date_source": "official_feed",
@@ -43,5 +43,7 @@
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:16:07+00:00",
   "content_updated_at": "2026-11-13T05:16:07+00:00",
-  "classification_input_hash": "8c304713bdcf06b8e40aaa8abe3a316194d500b19087fdb23f79b94469f12db9"
+  "classification_input_hash": "8c304713bdcf06b8e40aaa8abe3a316194d500b19087fdb23f79b94469f12db9",
+  "aliases": [],
+  "needs_recheck": true
 }

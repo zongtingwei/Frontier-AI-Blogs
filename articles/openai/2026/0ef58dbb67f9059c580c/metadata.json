@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T23:03:39.482Z",
+  "sitemap_lastmod": "2026-11-16T20:47:37.575Z",
   "title": "Uber uses OpenAI to help people earn smarter and book faster",
   "published_at": "2026-05-06",
-  "last_attempt_at": "2026-11-13T05:14:58+00:00",
+  "last_attempt_at": "2026-11-17T05:11:31+00:00",
   "last_error": null,
   "path": "articles/openai/2026/0ef58dbb67f9059c580c",
   "feed_published_at": "2026-05-06",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2026-05-06",
   "content_hash": "6201bee0af6579f1a4243550d5e9e36745a1ed00e524631d3bd87db1f5152dc1",
-  "word_count": 1283,
+  "word_count": 1335,
   "tags": [
     "productivity"
   ],
@@ -38,10 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/uber",
-  "last_checked_at": "2026-11-13T05:15:02+00:00",
+  "last_checked_at": "2026-11-17T05:11:33+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:02+00:00",
   "content_updated_at": "2026-11-13T05:15:02+00:00",
-  "classification_input_hash": "83e393d8f12cd7af99efdcbaa48b35904146c90b09f7ce4a09097b0611e7056d"
+  "classification_input_hash": "83e393d8f12cd7af99efdcbaa48b35904146c90b09f7ce4a09097b0611e7056d",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

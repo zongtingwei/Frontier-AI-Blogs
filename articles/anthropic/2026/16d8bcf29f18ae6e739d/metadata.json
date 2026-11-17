@@ -35,5 +35,6 @@
   "first_archived_at": "2026-11-13T05:04:36+00:00",
   "content_updated_at": "2026-11-13T05:04:36+00:00",
   "path": "articles/anthropic/2026/16d8bcf29f18ae6e739d",
-  "classification_input_hash": "92ca8dd71c2ec9fcb492349f13f08f6ef1501a31c1900180634d6f4bac3f10f8"
+  "classification_input_hash": "92ca8dd71c2ec9fcb492349f13f08f6ef1501a31c1900180634d6f4bac3f10f8",
+  "aliases": []
 }

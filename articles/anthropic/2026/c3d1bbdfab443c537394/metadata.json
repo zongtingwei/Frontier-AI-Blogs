@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Operate Claude Managed Agents inside your security perimeter",
-  "last_attempt_at": "2026-11-16T02:54:33+00:00",
+  "last_attempt_at": "2026-11-17T05:10:59+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -20,7 +20,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "ef7a2c7aa6ca4184714e15651d6f791082056cdbafbb1492aa1d93d05cd2df36",
-  "word_count": 695,
+  "word_count": 800,
   "tags": [
     "llm",
     "productivity"
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-  "last_checked_at": "2026-11-16T02:54:35+00:00",
+  "last_checked_at": "2026-11-17T05:11:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,6 @@
   "classification_input_hash": "304ad3a592f92f878f41fd6ca5f15dcc4f3778e51b95bf39db6c1735db04235b",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

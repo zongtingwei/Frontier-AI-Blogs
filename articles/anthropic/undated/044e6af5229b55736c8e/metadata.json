@@ -59,5 +59,6 @@
       "label": "evaluating whether a model can be safely deployed"
     }
   ],
-  "classification_input_hash": "60a078e2ca3681e438e5bff4becbbfcd1fe6d3ac70db0ba987be4f09f8aef691"
+  "classification_input_hash": "60a078e2ca3681e438e5bff4becbbfcd1fe6d3ac70db0ba987be4f09f8aef691",
+  "aliases": []
 }

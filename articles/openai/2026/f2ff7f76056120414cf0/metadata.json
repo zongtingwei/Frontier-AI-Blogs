@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:51:15.355Z",
+  "sitemap_lastmod": "2026-11-16T20:47:30.430Z",
   "title": "How invideo improves color grading 3x with GPT‑6 Astra",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-11-13T05:13:23+00:00",
+  "last_attempt_at": "2026-11-17T05:11:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "ff366a5b098d39c568807fcc1abe66e0fa5d95c4006b8e9c0966c28d7520b884",
-  "word_count": 374,
+  "word_count": 393,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/invideo-builds-with-gpt-6-astra",
-  "last_checked_at": "2026-11-13T05:13:26+00:00",
+  "last_checked_at": "2026-11-17T05:11:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:13:26+00:00",
   "path": "articles/openai/2026/f2ff7f76056120414cf0",
   "feed_published_at": "2026-09-23",
-  "classification_input_hash": "f836cb3006a885cd345c6af6cbd8bbe11eabef9219308fbad62533cb515ecb70"
+  "classification_input_hash": "f836cb3006a885cd345c6af6cbd8bbe11eabef9219308fbad62533cb515ecb70",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

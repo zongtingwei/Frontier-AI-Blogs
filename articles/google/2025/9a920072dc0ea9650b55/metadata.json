@@ -9,11 +9,11 @@
     "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/intl/zh-tw/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-01-07",
+  "sitemap_lastmod": "2025-05-20",
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
   ],
-  "last_attempt_at": "2026-11-16T11:18:56+00:00",
+  "last_attempt_at": "2026-11-17T05:11:39+00:00",
   "title": "Our vision for building a universal AI assistant",
   "published_at": "2025-05-20",
   "date_source": "structured_metadata",
@@ -32,7 +32,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-  "last_checked_at": "2026-11-16T11:19:07+00:00",
+  "last_checked_at": "2026-11-17T05:11:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

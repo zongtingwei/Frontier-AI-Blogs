@@ -9,11 +9,11 @@
     "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/intl/zh-tw/sitemap.xml"
   ],
-  "sitemap_lastmod": "2024-09-27",
+  "sitemap_lastmod": "2024-12-04",
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
   ],
-  "last_attempt_at": "2026-11-16T11:10:07+00:00",
+  "last_attempt_at": "2026-11-17T05:11:42+00:00",
   "title": "Bard gets its biggest upgrade yet with Gemini",
   "published_at": "2023-12-06",
   "date_source": "structured_metadata",
@@ -35,11 +35,11 @@
   ],
   "language": "en-us",
   "content_hash": "1c872e9347742a8aa48b2ed774f964d8e5760a4792e3bb8c9333ded948e68831",
-  "word_count": 533,
+  "word_count": 612,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-  "last_checked_at": "2026-11-16T11:10:14+00:00",
+  "last_checked_at": "2026-11-17T05:11:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

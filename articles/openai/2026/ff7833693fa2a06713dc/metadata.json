@@ -1,0 +1,21 @@
+{
+  "id": "ff7833693fa2a06713dc",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-17T05:09:49+00:00",
+  "url": "https://openai.com/index/lvmh-media-division-partnership",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-16T09:06:33.075Z",
+  "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+  "published_at": "2026-11-16",
+  "aliases": [],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/lvmh-media-division-partnership",
+  "path": "articles/openai/2026/ff7833693fa2a06713dc"
+}

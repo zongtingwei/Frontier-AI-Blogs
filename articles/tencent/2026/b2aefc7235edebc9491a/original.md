@@ -9,6 +9,7 @@ Ultimate cost-efficiency for everyday productivity
 
 Tencent Cloud
 
+OpenRouter
 
 WorkBuddy
 
@@ -43,10 +44,240 @@ Across training, evaluation, and inference, we aggressively optimized for cost e
 space height = 32 
 
 
-![WorkIndex (internal)](https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026111611524733_51fbef7c9be00d9b879da91bfe0b8428.png
+content = '''
+```echarts
+{
+  baseOption: {
+    tooltip: {
+      trigger: 'item',
+      confine: true,
+      backgroundColor: '#1f1f1f',
+      borderWidth: 0,
+      borderRadius: 8,
+      padding: [8, 12],
+      textStyle: { color: '#a3a3a3', fontSize: 13 }
+    },
+    grid: { left: 0, right: 0, top: 40, bottom: 56, show: true, borderColor: '#e5e5e5' },
+    xAxis: {
+      type: 'log',
+      min: 0.018,
+      max: 1.1,
+      name: 'Cost per task (USD)',
+      nameLocation: 'middle',
+      nameGap: 32,
+      nameTextStyle: { color: '#888' },
+      axisLine: { show: false },
+      axisTick: { show: false, customValues: [0.02, 0.05, 0.1, 0.2, 0.5, 1] },
+      axisLabel: { customValues: [0.02, 0.05, 0.1, 0.2, 0.5, 1], color: '#888' },
+      splitLine: { show: true, lineStyle: { color: '#eee' } }
+    },
+    yAxis: {
+      type: 'value',
+      min: 30,
+      max: 55,
+      interval: 5,
+      name: 'Performance',
+      nameLocation: 'end',
+      nameGap: 12,
+      nameTextStyle: { color: '#888', align: 'left' },
+      axisLine: { show: false },
+      axisLabel: { color: '#888' },
+      splitLine: { lineStyle: { color: '#eee' } }
+    },
+    series: [
+      {
+        type: 'line',
+        symbol: 'circle',
+        symbolSize: 14,
+        lineStyle: { color: '#00BAFF', width: 1.5 },
+        itemStyle: { color: '#29b6f6', borderColor: '#fff', borderWidth: 2 },
+        label: { show: true, formatter: '{b}', fontSize: 13, fontWeight: 'bold', color: '#222' },
+        data: [
+          {
+            name: 'Hy4 flash', value: [0.028, 42.1],
+            label: { position: 'bottom', align: 'left', offset: [6, 0] },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.028 · 42.1</span>' }
+          },
+          {
+            name: 'DeepSeek-V4.1-Flash-1017', value: [0.225, 44.4],
+            label: { position: 'top', align: 'right', offset: [-6, 0] },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.225 · 44.4</span>' }
+          },
+          {
+            name: 'Hy4', value: [0.801, 51.4],
+            label: { position: 'top', align: 'right', offset: [-6, 0] },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.801 · 51.4</span>' }
+          }
+        ]
+      },
+      {
+        type: 'scatter',
+        symbolSize: 10,
+        itemStyle: { color: '#9aa3b2', opacity: 1 },
+        label: { show: true, position: 'right', formatter: '{b}', fontSize: 13, color: '#333' },
+        data: [
+          {
+            name: 'Qwen3.8-Flash-Next', value: [0.098, 41.0],
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.098 · 41.0</span>' }
+          },
+          {
+            name: 'Hy4 preview', value: [0.450, 39.7],
+            label: { position: 'left', offset: [0, 3] },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.450 · 39.7</span>' }
+          },
+          {
+            name: 'GLM-5.3-Flash', value: [0.239, 37.7],
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.239 · 37.7</span>' }
+          },
+          {
+            name: 'GPT-6 Luna', value: [0.126, 34.1],
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.126 · 34.1</span>' }
+          }
+        ]
+      }
+    ]
+  },
+  media: [
+    {
+      option: {
+        series: [
+          { label: { fontSize: 13 } },
+          { label: { fontSize: 13 } }
+        ]
+      }
+    },
+    {
+      query: { maxWidth: 500 },
+      option: {
+        series: [
+          { label: { fontSize: 10 } },
+          { label: { fontSize: 10 } }
+        ]
+      }
+    }
+  ]
+}
+```
+'''
+
+content = '''
+```echarts
+{
+  baseOption: {
+    tooltip: {
+      trigger: 'item',
+      confine: true,
+      backgroundColor: '#1f1f1f',
+      borderWidth: 0,
+      borderRadius: 8,
+      padding: [8, 12],
+      textStyle: { color: '#a3a3a3', fontSize: 13 }
+    },
+    grid: { left: 0, right: 0, top: 40, bottom: 56, show: true, borderColor: '#e5e5e5' },
+    xAxis: {
+      type: 'log',
+      min: 0.028,
+      max: 4,
+      name: 'Cost per task (USD)',
+      nameLocation: 'middle',
+      nameGap: 32,
+      nameTextStyle: { color: '#888' },
+      axisLine: { show: false },
+      axisTick: { show: false, customValues: [0.05, 0.1, 0.2, 0.5, 1, 2] },
+      axisLabel: { customValues: [0.05, 0.1, 0.2, 0.5, 1, 2], color: '#888' },
+      splitLine: { show: true, lineStyle: { color: '#eee' } }
+    },
+    yAxis: {
+      type: 'value',
+      min: 30,
+      max: 65,
+      interval: 5,
+      name: 'Performance',
+      nameLocation: 'end',
+      nameGap: 12,
+      nameTextStyle: { color: '#888', align: 'left' },
+      axisLine: { show: false },
+      axisLabel: { color: '#888' },
+      splitLine: { lineStyle: { color: '#eee' } }
+    },
+    series: [
+      {
+        type: 'line',
+        symbol: 'circle',
+        symbolSize: 14,
+        lineStyle: { color: '#00BAFF', width: 1.5 },
+        itemStyle: { color: '#29b6f6', borderColor: '#fff', borderWidth: 2 },
+        label: { show: true, formatter: '{b}', fontSize: 13, fontWeight: 'bold', color: '#222' },
+        data: [
+          {
+            name: 'Hy4 flash', value: [0.042, 48.3],
+            label: { position: 'bottom' },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.042 · 48.3</span>' }
+          },
+          {
+            name: 'DeepSeek-V4.1-Flash-1017', value: [0.379, 56.5],
+            label: { position: 'top', align: 'right', offset: [-6, 0] },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.379 · 56.5</span>' }
+          },
+          {
+            name: 'Hy4', value: [1.208, 59.8],
+            label: { position: 'right' },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$1.208 · 59.8</span>' }
+          }
+        ]
+      },
+      {
+        type: 'scatter',
+        symbolSize: 10,
+        itemStyle: { color: '#9aa3b2', opacity: 1 },
+        label: { show: true, position: 'right', formatter: '{b}', fontSize: 13, color: '#333' },
+        data: [
+          {
+            name: 'Qwen3.8-Flash-Next', value: [0.604, 48.1],
+            label: { position: 'top' },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.604 · 48.1</span>' }
+          },
+          {
+            name: 'GLM-5.3-Flash', value: [0.632, 47.5],
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.632 · 47.5</span>' }
+          },
+          {
+            name: 'GPT-6 Luna', value: [0.211, 39.2],
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$0.211 · 39.2</span>' }
+          },
+          {
+            name: 'Hy4 preview', value: [2.754, 45.9],
+            label: { position: 'bottom', align: 'right', offset: [4, 2] },
+            tooltip: { formatter: '{b}<br/><span style="color:#fff;font-size:15px">$2.754 · 45.9</span>' }
+          }
+        ]
+      }
+    ]
+  },
+  media: [
+    {
+      option: {
+        series: [
+          { label: { fontSize: 13 } },
+          { label: { fontSize: 13 } }
+        ]
+      }
+    },
+    {
+      query: { maxWidth: 500 },
+      option: {
+        series: [
+          { label: { fontSize: 10 } },
+          { label: { fontSize: 10 } }
+        ]
+      }
+    }
+  ]
+}
+```
+'''
 
 
-![Open Benchmarks](https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026111611531254_a5f45ebc9f2c3c64d2564a2208e04ec5.png
 !!#737373 !12 Figure 1: Performance and cost across internal and external tasks. WorkIndex comprises 8 evaluation sets covering slide creation, slide editing, human-AI slide co-writing, Markdown human-AI co-writing, document editing, spreadsheet repair, audio/video processing, and visual understanding. Open Benchmarks includes 7 public agent benchmarks: DeepSWE, ProgramBench, Terminal-Bench 4.0, APEX-Agents, AutomationBench, HLE, and OSWorld 2.1.!!!
 
 
@@ -56,7 +287,7 @@ space height = 32
 
 In a blind evaluation with 85 internal WorkBuddy users across 259 tasks spanning 27 categories, Hy4 flash achieved user satisfaction close to Claude Haiku 5.5, while recording the shortest end-to-end completion time and significantly lower cost per task than any other evaluated model.
 
-![Clipboard_Screenshot_1794808338.png](https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/f9d8bf22/2026111613523135_bfb10732f6f929374a443a361185e990.png
+![【英】模型盲测结果.png](https://hy-model-ap-prod-1258344703.cos.ap-guangzhou.myqcloud.com/llm-blog/default/9a5ea02f/2026111618141370_db54462c7aa7b74fc604703b2f1d9dba.png 
 
 Hy4 flash is now available across Tencent Cloud TokenHub, WorkBuddy, Yuanbao, WeCom, QQ, ima, Marvis, and more, and will launch on OpenRouter soon. Through November 30, users can access it for free in WorkBuddy and get 50% off API pricing via Tencent Cloud TokenHub. 
 

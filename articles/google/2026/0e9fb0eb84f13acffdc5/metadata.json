@@ -10,7 +10,7 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-  "last_attempt_at": "2026-11-16T11:13:53+00:00",
+  "last_attempt_at": "2026-11-17T05:11:07+00:00",
   "published_at": "2026-11-10",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-12",
@@ -46,13 +46,13 @@
   ],
   "language": "en",
   "content_hash": "96989ed54113c27953edaea9d694c4562dea43493f581ac14dc7abfdac43393c",
-  "word_count": 864,
+  "word_count": 912,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/introducing-alphaproof-code",
-  "last_checked_at": "2026-11-16T11:13:56+00:00",
+  "last_checked_at": "2026-11-17T05:11:08+00:00",
   "last_error": null,
-  "etag": "\"hzE7fA\"",
+  "etag": "\"HnxZRA\"",
   "http_last_modified": null,
   "tags": [
     "llm"

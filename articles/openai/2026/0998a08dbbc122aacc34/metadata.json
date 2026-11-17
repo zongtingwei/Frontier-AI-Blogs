@@ -1,0 +1,53 @@
+{
+  "id": "0998a08dbbc122aacc34",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "OpenAI CSAM Image Classifier Model Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/csam-image-classifier",
+  "canonical_url": "https://deploymentsafety.openai.com/csam-image-classifier/csam-image-classifier.pdf",
+  "final_url": "https://deploymentsafety.openai.com/csam-image-classifier/csam-image-classifier.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/csam-image-classifier",
+    "https://deploymentsafety.openai.com/csam-image-classifier/csam-image-classifier.pdf"
+  ],
+  "published_at": "2026-11-16",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/0998a08dbbc122aacc34",
+  "content_hash": "5026ed802937909bc3728b69fa87cd89a3835e05a73d1ef8a70eef1231efac35",
+  "file_hash": "011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc",
+  "file_path": "files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc",
+      "content_hash": "5026ed802937909bc3728b69fa87cd89a3835e05a73d1ef8a70eef1231efac35",
+      "path": "files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf",
+      "archived_at": "2026-11-17T05:13:25+00:00"
+    }
+  ],
+  "word_count": 4664,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-17T05:12:52+00:00",
+  "first_archived_at": "2026-11-17T05:13:25+00:00",
+  "last_checked_at": "2026-11-17T05:13:25+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-17T05:13:25+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-17T05:13:25+00:00"
+}

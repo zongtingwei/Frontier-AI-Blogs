@@ -44,5 +44,6 @@
   "path": "articles/anthropic/undated/e9dd1299e96b817842af",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "571d8e756bf387c397acb7a07cad8a10418d05f9835bea553dd3db51032bd6ce"
+  "classification_input_hash": "571d8e756bf387c397acb7a07cad8a10418d05f9835bea553dd3db51032bd6ce",
+  "aliases": []
 }

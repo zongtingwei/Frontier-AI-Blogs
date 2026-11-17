@@ -52,5 +52,6 @@
   "page_published_at": "2026-10-02",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "f1cce77fee75605721278b70290b8125343d0c6516c05c63f41c47923d2db181"
+  "classification_input_hash": "f1cce77fee75605721278b70290b8125343d0c6516c05c63f41c47923d2db181",
+  "aliases": []
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:52:37.242Z",
+  "sitemap_lastmod": "2026-11-16T20:47:28.543Z",
   "title": "How Virgin Atlantic uses AI to enhance every step of travel",
   "published_at": "2025-12-08",
-  "last_attempt_at": "2026-11-13T05:05:15+00:00",
+  "last_attempt_at": "2026-11-17T05:11:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/virgin-atlantic-oliver-byers",
@@ -33,12 +33,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/virgin-atlantic-oliver-byers",
   "last_checked_at": "2026-11-13T05:05:18+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/virgin-atlantic-oliver-byers",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:18+00:00",
   "content_updated_at": "2026-11-13T05:05:18+00:00",
   "path": "articles/openai/2025/279ad923876ae125157f",
   "feed_published_at": "2025-12-08",
-  "classification_input_hash": "c2dfd5dccc115c4c0b99da190149dcc508c1eb13e1292a32f4e9fd5e50802fc6"
+  "classification_input_hash": "c2dfd5dccc115c4c0b99da190149dcc508c1eb13e1292a32f4e9fd5e50802fc6",
+  "aliases": [],
+  "needs_recheck": true
 }

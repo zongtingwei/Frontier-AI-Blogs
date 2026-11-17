@@ -42,5 +42,6 @@
   "path": "articles/openai/undated/b3d8859fa802093b0fb6",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "657c695d9253a5d97b7d82dec4a7e4297a8c194d7069fac717faf3b725af7862"
+  "classification_input_hash": "657c695d9253a5d97b7d82dec4a7e4297a8c194d7069fac717faf3b725af7862",
+  "aliases": []
 }

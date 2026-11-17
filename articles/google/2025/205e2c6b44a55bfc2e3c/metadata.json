@@ -9,11 +9,11 @@
     "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/intl/zh-tw/sitemap.xml"
   ],
-  "sitemap_lastmod": "2025-03-21",
+  "sitemap_lastmod": "2025-03-19",
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
   ],
-  "last_attempt_at": "2026-11-16T11:09:51+00:00",
+  "last_attempt_at": "2026-11-17T05:11:40+00:00",
   "title": "New ways to collaborate and get creative with Gemini",
   "published_at": "2025-03-18",
   "date_source": "structured_metadata",
@@ -28,11 +28,11 @@
   "resource_links": [],
   "language": "en-us",
   "content_hash": "0b04c8748fd583c90f74488a6c5fd6297502a88f5697c84af7d2d62b86fd5870",
-  "word_count": 732,
+  "word_count": 818,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-  "last_checked_at": "2026-11-16T11:09:58+00:00",
+  "last_checked_at": "2026-11-17T05:11:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

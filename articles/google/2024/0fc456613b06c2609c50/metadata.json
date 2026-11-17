@@ -9,11 +9,11 @@
     "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/intl/zh-tw/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-03-19",
+  "sitemap_lastmod": "2024-12-04",
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
   ],
-  "last_attempt_at": "2026-11-16T11:06:09+00:00",
+  "last_attempt_at": "2026-11-17T05:11:41+00:00",
   "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
   "published_at": "2024-02-01",
   "date_source": "structured_metadata",
@@ -35,11 +35,11 @@
   ],
   "language": "en-us",
   "content_hash": "0affd78ec2179eacbed3e46f586e36af4d985692f0de6b569497bf406e97e41b",
-  "word_count": 744,
+  "word_count": 981,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-  "last_checked_at": "2026-11-16T11:06:16+00:00",
+  "last_checked_at": "2026-11-17T05:11:42+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

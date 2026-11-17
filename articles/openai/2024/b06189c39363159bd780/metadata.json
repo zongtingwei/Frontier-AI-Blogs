@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-03T21:33:28.804Z",
+  "sitemap_lastmod": "2026-11-16T20:47:45.231Z",
   "title": "MavenAGI launches automated customer support agents powered by OpenAI",
   "published_at": "2024-05-29",
-  "last_attempt_at": "2026-11-13T05:10:43+00:00",
+  "last_attempt_at": "2026-11-17T05:11:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/mavenagi",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "94ccfa23567a6645678014982b4056ebd716c3b41e28f73417e121a2e9efc0e8",
-  "word_count": 916,
+  "word_count": 1002,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mavenagi",
-  "last_checked_at": "2026-11-13T05:10:46+00:00",
+  "last_checked_at": "2026-11-17T05:11:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:10:46+00:00",
   "path": "articles/openai/2024/b06189c39363159bd780",
   "feed_published_at": "2024-05-29",
-  "classification_input_hash": "f4604baef6a1a7f9c8fcea4e430198ee0294af148a078679894c40cd7c231cb4"
+  "classification_input_hash": "f4604baef6a1a7f9c8fcea4e430198ee0294af148a078679894c40cd7c231cb4",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

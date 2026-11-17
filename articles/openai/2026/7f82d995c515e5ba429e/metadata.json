@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:51:23.859Z",
+  "sitemap_lastmod": "2026-11-16T20:47:29.957Z",
   "title": "How Fyxer built an AI executive assistant people trust",
   "published_at": "2026-09-14",
-  "last_attempt_at": "2026-11-13T05:08:52+00:00",
+  "last_attempt_at": "2026-11-17T05:11:21+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/fyxer",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d661e3ab6c99fa4cd4d2a56db39e02e246892d9525357f70153fa0a5ae3a0edb",
-  "word_count": 1083,
+  "word_count": 1119,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/fyxer",
-  "last_checked_at": "2026-11-13T05:08:55+00:00",
+  "last_checked_at": "2026-11-17T05:11:24+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:08:55+00:00",
   "path": "articles/openai/2026/7f82d995c515e5ba429e",
   "feed_published_at": "2026-09-14",
-  "classification_input_hash": "8d41e0ecb52909e6940a936c597229fb8366a8def2ca9399a9230577c4ca316b"
+  "classification_input_hash": "8d41e0ecb52909e6940a936c597229fb8366a8def2ca9399a9230577c4ca316b",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-14",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

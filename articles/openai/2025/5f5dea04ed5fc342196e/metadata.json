@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:57.506Z",
+  "sitemap_lastmod": "2026-11-16T20:47:42.089Z",
   "title": "Inside JetBrains—the company reshaping how the world writes code",
   "published_at": "2025-11-25",
-  "last_attempt_at": "2026-11-13T05:07:37+00:00",
+  "last_attempt_at": "2026-11-17T05:11:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/jetbrains-2025",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "85b93d41c4cd44c74ef7e35aa5c88d55dd693c72f0646acf84776b84a27c15ae",
-  "word_count": 452,
+  "word_count": 476,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/jetbrains-2025",
-  "last_checked_at": "2026-11-13T05:07:39+00:00",
+  "last_checked_at": "2026-11-17T05:11:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -40,5 +40,15 @@
   "content_updated_at": "2026-11-13T05:07:39+00:00",
   "path": "articles/openai/2025/5f5dea04ed5fc342196e",
   "feed_published_at": "2025-11-25",
-  "classification_input_hash": "2889463f77e60ef81a085c0ac3ad9994bd52cac67249655cbb98b53128e5cb21"
+  "classification_input_hash": "2889463f77e60ef81a085c0ac3ad9994bd52cac67249655cbb98b53128e5cb21",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-11-25",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

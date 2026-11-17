@@ -9,7 +9,7 @@
     "https://alignment.anthropic.com/"
   ],
   "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
-  "last_attempt_at": "2026-11-16T02:54:33+00:00",
+  "last_attempt_at": "2026-11-17T05:11:04+00:00",
   "published_at": "2026-11-10",
   "date_source": "visible_article_header",
   "modified_at": null,
@@ -35,7 +35,7 @@
   ],
   "language": "en",
   "content_hash": "343e819f2c0df45eaf7fc768ab01fb006dccba4e7c4c32131ac5c6ec9676d843",
-  "word_count": 1582,
+  "word_count": 1734,
   "tags": [
     "llm"
   ],
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://alignment.anthropic.com/2026/homeopathic-learning",
-  "last_checked_at": "2026-11-16T02:54:33+00:00",
+  "last_checked_at": "2026-11-17T05:11:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -131,5 +131,6 @@
       "url": "https://arxiv.org/abs/2604.25891",
       "label": "Dubiński et al., 2026"
     }
-  ]
+  ],
+  "aliases": []
 }

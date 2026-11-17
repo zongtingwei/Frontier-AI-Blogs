@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:16.117Z",
+  "sitemap_lastmod": "2026-11-16T20:47:33.154Z",
   "title": "Legora is building the agentic operating system for legal work",
   "published_at": "2026-10-28",
-  "last_attempt_at": "2026-11-13T05:08:19+00:00",
+  "last_attempt_at": "2026-11-17T05:11:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/legora",
@@ -33,12 +33,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/legora",
   "last_checked_at": "2026-11-13T05:08:22+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/legora",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:22+00:00",
   "content_updated_at": "2026-11-13T05:08:22+00:00",
   "path": "articles/openai/2026/709cc8e2bd467b791689",
   "feed_published_at": "2026-10-28",
-  "classification_input_hash": "3a240524434f3aac3e1f94bf41690bdfff128409b7b8baed47e51581b4a503f1"
+  "classification_input_hash": "3a240524434f3aac3e1f94bf41690bdfff128409b7b8baed47e51581b4a503f1",
+  "aliases": [],
+  "needs_recheck": true
 }

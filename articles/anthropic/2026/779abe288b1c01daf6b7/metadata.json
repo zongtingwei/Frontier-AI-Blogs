@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Introducing Claude Meetings",
-  "last_attempt_at": "2026-11-16T02:54:33+00:00",
+  "last_attempt_at": "2026-11-17T05:11:01+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -20,7 +20,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "e7398f88516348459aedd5ebe823e104b60b210c29d98197c519fdc6fc62da07",
-  "word_count": 723,
+  "word_count": 790,
   "tags": [
     "productivity"
   ],
@@ -29,7 +29,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/claude-meetings",
-  "last_checked_at": "2026-11-16T02:54:34+00:00",
+  "last_checked_at": "2026-11-17T05:11:02+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -39,5 +39,6 @@
   "classification_input_hash": "f1fd603fc66cdde9041af2a4e8560dbad602e29eb52e5c08a66322efa423a51b",
   "resource_links": [],
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "aliases": []
 }

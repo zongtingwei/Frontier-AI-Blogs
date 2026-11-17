@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-14T16:10:37.000Z",
+  "sitemap_lastmod": "2026-11-16T20:46:07.417Z",
   "title": "Barclays scales Claude to upgrade operations and improve client experience ",
-  "last_attempt_at": "2026-11-13T05:11:23+00:00",
+  "last_attempt_at": "2026-11-17T05:11:17+00:00",
   "published_at": "2026-10-01",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-14",
+  "modified_at": "2026-11-16",
   "canonical_url": "https://www.anthropic.com/news/barclays-scales-claude",
   "description": "Barclays, the British universal bank, is expanding its strategic collaboration with Anthropic to integrate secure, enterprise-grade AI systems across its global operations.",
   "author": {
@@ -25,7 +25,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "199fc1b9adb0c6e0edac52aaaa499eddee2333ca907d1f066a5b33a81126caf8",
-  "word_count": 682,
+  "word_count": 694,
   "tags": [
     "productivity"
   ],
@@ -34,12 +34,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/barclays-scales-claude",
-  "last_checked_at": "2026-11-13T05:11:24+00:00",
+  "last_checked_at": "2026-11-17T05:11:18+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:24+00:00",
   "content_updated_at": "2026-11-13T05:11:24+00:00",
   "path": "articles/anthropic/2026/c08402b8f22a4b159df3",
-  "classification_input_hash": "0cba891f1ef3efe8067dd9eb4b4b7b286e4300bbf260d184148a2b523a7b9a31"
+  "classification_input_hash": "0cba891f1ef3efe8067dd9eb4b4b7b286e4300bbf260d184148a2b523a7b9a31",
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

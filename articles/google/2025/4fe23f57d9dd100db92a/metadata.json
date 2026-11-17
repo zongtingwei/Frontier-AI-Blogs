@@ -9,11 +9,11 @@
     "https://blog.google/en-us/sitemap.xml",
     "https://blog.google/intl/zh-tw/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-01-07",
+  "sitemap_lastmod": "2025-05-20",
   "aliases": [
     "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
   ],
-  "last_attempt_at": "2026-11-16T11:08:31+00:00",
+  "last_attempt_at": "2026-11-17T05:11:39+00:00",
   "title": "Gemini gets more personal, proactive and powerful",
   "published_at": "2025-05-20",
   "date_source": "structured_metadata",
@@ -28,11 +28,11 @@
   "resource_links": [],
   "language": "en-us",
   "content_hash": "fa344a7d7f4402582f30f1e19e34e2e3b6c6cd0d11662cef42841bf1b6aa5fdc",
-  "word_count": 1345,
+  "word_count": 1518,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-  "last_checked_at": "2026-11-16T11:08:38+00:00",
+  "last_checked_at": "2026-11-17T05:11:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

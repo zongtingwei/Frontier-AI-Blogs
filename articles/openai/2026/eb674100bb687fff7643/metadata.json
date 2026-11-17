@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:49:41.044Z",
+  "sitemap_lastmod": "2026-11-16T20:47:32.757Z",
   "title": "Basis completes a tax workbook 2x faster with GPT‑6 Astra",
   "published_at": "2026-09-28",
-  "last_attempt_at": "2026-11-13T05:13:05+00:00",
+  "last_attempt_at": "2026-11-17T05:11:18+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/basis-tax-workbook-with-astra",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "e411426dc537aeb129b3a7a46d0e173efe0a455948b6b4ccaf868548a7979977",
-  "word_count": 390,
+  "word_count": 418,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/basis-tax-workbook-with-astra",
-  "last_checked_at": "2026-11-13T05:13:07+00:00",
+  "last_checked_at": "2026-11-17T05:11:20+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -42,5 +42,15 @@
   "content_updated_at": "2026-11-13T05:13:07+00:00",
   "path": "articles/openai/2026/eb674100bb687fff7643",
   "feed_published_at": "2026-09-28",
-  "classification_input_hash": "3ee20b8a8abfa47379dcfdc7c07813e6f4a722ff26bfd4cc6f8c9906aee46221"
+  "classification_input_hash": "3ee20b8a8abfa47379dcfdc7c07813e6f4a722ff26bfd4cc6f8c9906aee46221",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

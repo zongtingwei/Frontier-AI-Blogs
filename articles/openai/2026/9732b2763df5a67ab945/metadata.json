@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-10T21:28:39.257Z",
+  "sitemap_lastmod": "2026-11-16T20:47:28.946Z",
   "title": "How Itaú is building generative AI for its entire customer base",
   "published_at": "2026-10-16",
-  "last_attempt_at": "2026-11-13T05:09:49+00:00",
+  "last_attempt_at": "2026-11-17T05:11:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/itau-generative-ai",
@@ -33,12 +33,14 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/itau-generative-ai",
   "last_checked_at": "2026-11-13T05:09:51+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/itau-generative-ai",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:51+00:00",
   "content_updated_at": "2026-11-13T05:09:51+00:00",
   "path": "articles/openai/2026/9732b2763df5a67ab945",
   "feed_published_at": "2026-10-16",
-  "classification_input_hash": "c52605471a78941b126c67784b03aebd54f1277d6423444a288aa07030838698"
+  "classification_input_hash": "c52605471a78941b126c67784b03aebd54f1277d6423444a288aa07030838698",
+  "aliases": [],
+  "needs_recheck": true
 }

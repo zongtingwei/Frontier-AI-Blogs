@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T23:00:45.598Z",
+  "sitemap_lastmod": "2026-11-16T21:37:42.749Z",
   "title": "Asana cuts model costs 76x in browser tests with GPT‑6.1 Sol",
   "published_at": "2026-10-09",
-  "last_attempt_at": "2026-11-13T05:17:45+00:00",
+  "last_attempt_at": "2026-11-17T05:11:17+00:00",
   "last_error": null,
   "path": "articles/openai/2026/9bf93d58cc35db9987f8",
   "feed_published_at": "2026-10-09",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2026-10-09",
   "content_hash": "1ff761410c0cb5794a5f152542cb39660dde4899c18a524269abaf5a253bbe04",
-  "word_count": 1296,
+  "word_count": 1411,
   "tags": [
     "llm",
     "productivity"
@@ -40,10 +40,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/asana-browser-agent",
-  "last_checked_at": "2026-11-13T05:17:48+00:00",
+  "last_checked_at": "2026-11-17T05:11:19+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:17:48+00:00",
   "content_updated_at": "2026-11-13T05:17:48+00:00",
-  "classification_input_hash": "afb963210f989b06aa2e5c83eb5a6f04494ca48f74f6b181a65f6f7220b264c9"
+  "classification_input_hash": "afb963210f989b06aa2e5c83eb5a6f04494ca48f74f6b181a65f6f7220b264c9",
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

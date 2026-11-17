@@ -9,12 +9,12 @@
     "https://www.anthropic.com/news",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-17T05:44:50.000Z",
+  "sitemap_lastmod": "2026-11-16T20:50:09.800Z",
   "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-  "last_attempt_at": "2026-11-13T05:05:06+00:00",
+  "last_attempt_at": "2026-11-17T05:11:16+00:00",
   "published_at": "2026-10-14",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-17",
+  "modified_at": "2026-11-16",
   "canonical_url": "https://www.anthropic.com/news/singapore-office-opening",
   "description": "Anthropic opens its fifth Asia-Pacific office in Singapore and signs an MOU with the government on AI safety, evaluation, and responsible adoption.",
   "author": {
@@ -25,7 +25,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "a8168fce58dfdb50bf228b926f83c707fd1896e7a98933fa6c447d66d8241e63",
-  "word_count": 859,
+  "word_count": 964,
   "tags": [
     "productivity"
   ],
@@ -34,12 +34,16 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/singapore-office-opening",
-  "last_checked_at": "2026-11-13T05:05:07+00:00",
+  "last_checked_at": "2026-11-17T05:11:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:07+00:00",
   "content_updated_at": "2026-11-13T05:05:07+00:00",
   "path": "articles/anthropic/2026/241a0eb7150b75c2c4dd",
-  "classification_input_hash": "4682d57d3a0a8754b26ef48491cffba40f2f68d7b107748572bfca72e7eee223"
+  "classification_input_hash": "4682d57d3a0a8754b26ef48491cffba40f2f68d7b107748572bfca72e7eee223",
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }
