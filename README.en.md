@@ -24,21 +24,21 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <p align="center"><img src="assets/logos/cards/openai.svg" width="56" height="56" alt="OpenAI" /></p>
 <h3 align="center">OpenAI</h3>
 <p align="center"><strong data-company="openai">1,495 blogs</strong></p>
-<p align="center"><a href="indexes/en/openai/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/openai/by-year/README.md">By&nbsp;year</a></p>
+<p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=openai">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/anthropic.svg" width="56" height="56" alt="Anthropic" /></p>
 <h3 align="center">Anthropic</h3>
 <p align="center"><strong data-company="anthropic">1,234 blogs</strong></p>
-<p align="center"><a href="indexes/en/anthropic/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/anthropic/by-year/README.md">By&nbsp;year</a></p>
+<p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=anthropic">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=anthropic">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
 <p align="center"><strong data-company="google">6,779 blogs</strong></p>
-<p align="center"><a href="indexes/en/google/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/google/by-year/README.md">By&nbsp;year</a></p>
+<p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=google">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=google">By&nbsp;year</a></p>
 </td>
 </tr>
 <tr>
@@ -47,21 +47,21 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <p align="center"><img src="assets/logos/cards/qwen.svg" width="56" height="56" alt="Alibaba Qwen" /></p>
 <h3 align="center">Alibaba&nbsp;Qwen</h3>
 <p align="center"><strong data-company="qwen">85 blogs</strong></p>
-<p align="center"><a href="indexes/en/qwen/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/qwen/by-year/README.md">By&nbsp;year</a></p>
+<p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=qwen">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=qwen">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/tencent.svg" width="56" height="56" alt="Tencent Hunyuan" /></p>
 <h3 align="center">Tencent&nbsp;Hunyuan</h3>
 <p align="center"><strong data-company="tencent">17 blogs</strong></p>
-<p align="center"><a href="indexes/en/tencent/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/tencent/by-year/README.md">By&nbsp;year</a></p>
+<p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=tencent">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=tencent">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/bytedance.svg" width="56" height="56" alt="ByteDance Seed" /></p>
 <h3 align="center">ByteDance&nbsp;Seed</h3>
 <p align="center"><strong data-company="bytedance">68 blogs</strong></p>
-<p align="center"><a href="indexes/en/bytedance/README.md">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="indexes/en/bytedance/by-year/README.md">By&nbsp;year</a></p>
+<p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=bytedance">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=bytedance">By&nbsp;year</a></p>
 </td>
 </tr>
 </table>
@@ -73,21 +73,21 @@ Google includes Gemini, Workspace and DeepMind. Qwen, Hunyuan and Seed include t
 
 **🧠 Models & capabilities**
 
-[OpenAI](indexes/en/openai/llm.md) · [Anthropic](indexes/en/anthropic/llm.md) · [Google](indexes/en/google/llm.md) · [Alibaba Qwen](indexes/en/qwen/llm.md) · [Tencent Hunyuan](indexes/en/tencent/llm.md) · [ByteDance Seed](indexes/en/bytedance/llm.md)
+[OpenAI](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai&topic=llm) · [Anthropic](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=anthropic&topic=llm) · [Google](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=google&topic=llm) · [Alibaba Qwen](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=qwen&topic=llm) · [Tencent Hunyuan](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=tencent&topic=llm) · [ByteDance Seed](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=bytedance&topic=llm)
 
 **💼 Work & productivity**
 
-[OpenAI](indexes/en/openai/productivity.md) · [Anthropic](indexes/en/anthropic/productivity.md) · [Google](indexes/en/google/productivity.md) · [Alibaba Qwen](indexes/en/qwen/productivity.md) · [Tencent Hunyuan](indexes/en/tencent/productivity.md) · [ByteDance Seed](indexes/en/bytedance/productivity.md)
+[OpenAI](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai&topic=productivity) · [Anthropic](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=anthropic&topic=productivity) · [Google](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=google&topic=productivity) · [Alibaba Qwen](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=qwen&topic=productivity) · [Tencent Hunyuan](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=tencent&topic=productivity) · [ByteDance Seed](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=bytedance&topic=productivity)
 
 **🧬 Biomedicine & life sciences**
 
-[OpenAI](indexes/en/openai/life-sciences.md) · [Anthropic](indexes/en/anthropic/life-sciences.md) · [Google](indexes/en/google/life-sciences.md) · [Alibaba Qwen](indexes/en/qwen/life-sciences.md) · [Tencent Hunyuan](indexes/en/tencent/life-sciences.md) · [ByteDance Seed](indexes/en/bytedance/life-sciences.md)
+[OpenAI](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai&topic=life-sciences) · [Anthropic](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=anthropic&topic=life-sciences) · [Google](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=google&topic=life-sciences) · [Alibaba Qwen](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=qwen&topic=life-sciences) · [Tencent Hunyuan](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=tencent&topic=life-sciences) · [ByteDance Seed](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=bytedance&topic=life-sciences)
 
 Categories follow the substantive content; a blog may belong to multiple topics.
 
 ## Technical reports & model cards
 
-[OpenAI](indexes/en/openai/reports.md) · [Anthropic](indexes/en/anthropic/reports.md)
+[OpenAI](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai&kind=report) · [Anthropic](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=anthropic&kind=report)
 
 Reports have separate Chinese and English summaries, official source links and archived PDFs.
 
