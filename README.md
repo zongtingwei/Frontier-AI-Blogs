@@ -10,8 +10,6 @@
 
 **[🌐 打开阅读网站](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site)**
 
-搜索 · 双语摘要 · 主题趋势 · 收藏
-
 </div>
 
 ## 按公司浏览
