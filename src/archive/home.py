@@ -5,6 +5,8 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from archive.publishers import LABELS, EN_LABELS
 
+READING_SITE = 'https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/'
+
 
 def company_cards(counts, language):
     """GitHub-safe cards: square logo assets and identical block structure."""
@@ -16,13 +18,14 @@ def company_cards(counts, language):
         lines.append('<tr>')
         for publisher in list(labels)[offset:offset + 3]:
             name = escape(labels[publisher]).replace(' ', '&nbsp;')
-            root = f'indexes/{language}/{publisher}'
+            browse = f'{READING_SITE}#browse?publisher={publisher}'
+            trends = f'{READING_SITE}#trends?publisher={publisher}'
             lines += ['<td width="33%" align="center" valign="top">',
                 '<img src="assets/card-width.svg" width="1200" height="1" alt="" />',
                 f'<p align="center"><img src="assets/logos/cards/{publisher}.svg" width="56" height="56" alt="{escape(labels[publisher])}" /></p>',
                 f'<h3 align="center">{name}</h3>',
                 f'<p align="center"><strong data-company="{publisher}">{counts[publisher]:,} {unit}</strong></p>',
-                f'<p align="center"><a href="{root}/README.md">{read.replace(" ", "&nbsp;")}&nbsp;→</a>&nbsp;·&nbsp;<a href="{root}/by-year/README.md">{years.replace(" ", "&nbsp;")}</a></p>',
+                f'<p align="center"><a href="{browse}">{read.replace(" ", "&nbsp;")}&nbsp;→</a>&nbsp;·&nbsp;<a href="{trends}">{years.replace(" ", "&nbsp;")}</a></p>',
                 '</td>']
         lines.append('</tr>')
     return '\n'.join(lines + ['</table>', '<!-- company-cards:end -->'])
