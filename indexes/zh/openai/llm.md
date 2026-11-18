@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 807 篇中文摘要。
+共 808 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 335 |
+| [2026](#2026) | 336 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,13 +24,14 @@
 ## 2026
 
 <details>
-<summary>查看 335 篇博客</summary>
+<summary>查看 336 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 27）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 28）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 发布：定位、基准成绩与定价](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
 | 2026&#8209;11&#8209;16 | [OpenAI介绍首批嵌入式独立安全评估安排](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) |
 | 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新增计算机使用代理、临床搜索改进与 20 多个医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
 | 2026&#8209;11&#8209;16 | [OpenAI 介绍面向医疗团队的计算机使用智能体及评测结果](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
@@ -55,15 +56,15 @@
 | 2026&#8209;11&#8209;04 | [推出 Images 2.6](../../../articles/openai/2026/295354ff422b0d4db922/README.md) | [↗](https://openai.com/index/introducing-images-2-6) |
 | 2026&#8209;11&#8209;03 | [Cisco 如何借助 OpenAI 实现机器速度的网络防御](../../../articles/openai/2026/34e7d62615202d0de65f/README.md) | [↗](https://openai.com/index/cisco-cyber) |
 | 2026&#8209;11&#8209;03 | [加速面向物理世界的工程研发](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) |
-| 2026&#8209;11&#8209;02 | [LifeVal：衡量 AI 在日常生活任务上的进展](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) | [↗](https://openai.com/index/lifeval) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–27 / 27）</strong> · 2 篇</summary>
+<summary><strong>2026-11（26–28 / 28）</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;02 | [LifeVal：衡量 AI 在日常生活任务上的进展](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) | [↗](https://openai.com/index/lifeval) |
 | 2026&#8209;11&#8209;02 | [Qodo 通过 Codex 将组织上下文引入 AI 代码审查](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) | [↗](https://openai.com/index/qodo-codex-plugin) |
 | 2026&#8209;11&#8209;02 | [筹备下一轮安全冲刺，强化 OpenAI 系统防护](../../../articles/openai/2026/0d297090385ad5a72451/README.md) | [↗](https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai) |
 

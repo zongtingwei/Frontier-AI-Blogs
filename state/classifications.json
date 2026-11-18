@@ -192411,5 +192411,26 @@
       },
       "reason": "The article substantively examines long-running Claude agents, sub-agent coordination, telemetry-driven iteration, and newer models’ ability to maintain goals across compactions. It also details a practical software-engineering workflow for load testing, diagnosing failures, implementing fixes, and hardening a production service."
     }
+  },
+  "8f6af8c44a4a1bfb5de3": {
+    "input_hash": "b996a8186721bccbf606c58a08fef51559ad6248310f56cd9340cdf40df3b32b",
+    "source_content_hash": "548a63fd0617d23ee1b22a335a57e293c60e2da6485c6b75a6aded1728c7a119",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T04:27:36+00:00",
+    "result": {
+      "article_id": "8f6af8c44a4a1bfb5de3",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits.",
+        "productivity": "We trained GPT‑6.2 Astra to create clearer, better-designed slides, spreadsheets, and documents that more closely follow the conventions professionals use in fields like law, sales, finance, and accounting."
+      },
+      "reason": "Model release with capabilities, benchmarks, safety/alignment, and pricing (llm), plus substantial sections on professional documents, slides, coding workflows, and computer use (productivity). Scientific benchmarks and the biological-capability threshold are brief, so life-sciences is excluded."
+    }
   }
 }

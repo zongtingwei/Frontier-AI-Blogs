@@ -507745,7 +507745,7 @@
     "id": "8f6af8c44a4a1bfb5de3",
     "source": "openai",
     "publisher": "openai",
-    "status": "pending",
+    "status": "archived",
     "first_seen_at": "2026-11-18T03:02:04+00:00",
     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
     "discovered_via": [
@@ -507758,9 +507758,44 @@
     "aliases": [],
     "feed_published_at": "2026-11-17",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-18T03:04:24+00:00",
-    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "path": "articles/openai/2026/8f6af8c44a4a1bfb5de3"
+    "last_attempt_at": "2026-11-18T04:22:42+00:00",
+    "last_error": null,
+    "path": "articles/openai/2026/8f6af8c44a4a1bfb5de3",
+    "modified_at": null,
+    "canonical_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "description": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+    "author": null,
+    "resources": [
+      "https://github.com/openai"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "language": "en-US",
+    "page_published_at": null,
+    "content_hash": "548a63fd0617d23ee1b22a335a57e293c60e2da6485c6b75a6aded1728c7a119",
+    "word_count": 2417,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "last_checked_at": "2026-11-18T04:22:45+00:00",
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Both models deliver better results on demanding tasks with fewer output tokens, so you can get more done within your usage limits.",
+      "productivity": "We trained GPT‑6.2 Astra to create clearer, better-designed slides, spreadsheets, and documents that more closely follow the conventions professionals use in fields like law, sales, finance, and accounting."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-18T04:22:45+00:00",
+    "content_updated_at": "2026-11-18T04:22:45+00:00",
+    "classification_input_hash": "b996a8186721bccbf606c58a08fef51559ad6248310f56cd9340cdf40df3b32b"
   },
   "9434292048106a1c3b9a": {
     "id": "9434292048106a1c3b9a",

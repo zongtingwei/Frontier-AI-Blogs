@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,495 篇中文摘要。
+共 1,496 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 617 |
+| [2026](#2026) | 618 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,13 +25,14 @@
 ## 2026
 
 <details>
-<summary>查看 617 篇博客</summary>
+<summary>查看 618 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 54）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 55）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 发布：定位、基准成绩与定价](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
 | 2026&#8209;11&#8209;16 | [OpenAI介绍首批嵌入式独立安全评估安排](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) |
 | 2026&#8209;11&#8209;16 | [King&#x27;s Trust 与 OpenAI 达成100万英镑合作，帮助英国NEET青年学习AI技能](../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.md) | [↗](https://openai.com/index/the-kings-trust-and-openai) |
 | 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新增计算机使用代理、临床搜索改进与 20 多个医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
@@ -56,15 +57,15 @@
 | 2026&#8209;11&#8209;10 | [帮助照护者在日常生活中使用 AI](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) |
 | 2026&#8209;11&#8209;10 | [推进语音智能体：四个 GPT‑Live 应用的构建实践](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) |
 | 2026&#8209;11&#8209;09 | [ChatGPT Enterprise 上架 AWS Marketplace](../../../articles/openai/2026/caa9073cefb43725f1a5/README.md) | [↗](https://openai.com/index/chatgpt-enterprise-aws-marketplace) |
-| 2026&#8209;11&#8209;09 | [Control Room：研究模型工作负载的集中停止系统](../../../articles/openai/2026/952d2516af2e905436ad/README.md) | [↗](https://openai.com/index/control-room) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 54）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 55）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;09 | [Control Room：研究模型工作负载的集中停止系统](../../../articles/openai/2026/952d2516af2e905436ad/README.md) | [↗](https://openai.com/index/control-room) |
 | 2026&#8209;11&#8209;09 | [VistaPrint 如何帮助小企业开展宣传](../../../articles/openai/2026/81209450b91a7acb6d82/README.md) | [↗](https://openai.com/ads/customers/vistaprint) |
 | 2026&#8209;11&#8209;09 | [使用 Codex 与 ModRetro Chromatic 制作复古掌机游戏](../../../articles/openai/2026/69e94d3b69ad0a468545/README.md) | [↗](https://developers.openai.com/blog/build-a-game-with-modretro-chromatic) |
 | 2026&#8209;11&#8209;09 | [Kuken Industries 将七十年图纸档案检索缩短至数分钟](../../../articles/openai/2026/2e34e84f0999c607fcd0/README.md) | [↗](https://openai.com/index/kuken) |
@@ -89,15 +90,15 @@
 | 2026&#8209;11&#8209;03 | [OpenAI 宣布任命 Jill Hazelbaker 为首席企业事务官](../../../articles/openai/2026/019edb616369c3322f4c/README.md) | [↗](https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer) |
 | 2026&#8209;11&#8209;02 | [OpenAI 提高安全漏洞赏金并增加报告激励](../../../articles/openai/2026/bca108e4c77bd86b238b/README.md) | [↗](https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties) |
 | 2026&#8209;11&#8209;02 | [OpenAI 任命 Dan Driscoll 为国家安全现代化高级顾问](../../../articles/openai/2026/945f879ef3a469b4aebe/README.md) | [↗](https://openai.com/index/dan-driscoll-joins-openai) |
-| 2026&#8209;11&#8209;02 | [OpenAI 推出 Grid Protectors 电网支持计划](../../../articles/openai/2026/5d33ed0c66ace544e65f/README.md) | [↗](https://openai.com/index/grid-protectors-program) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（51–54 / 54）</strong> · 4 篇</summary>
+<summary><strong>2026-11（51–55 / 55）</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;02 | [OpenAI 推出 Grid Protectors 电网支持计划](../../../articles/openai/2026/5d33ed0c66ace544e65f/README.md) | [↗](https://openai.com/index/grid-protectors-program) |
 | 2026&#8209;11&#8209;02 | [LifeVal：衡量 AI 在日常生活任务上的进展](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) | [↗](https://openai.com/index/lifeval) |
 | 2026&#8209;11&#8209;02 | [Qodo 通过 Codex 将组织上下文引入 AI 代码审查](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) | [↗](https://openai.com/index/qodo-codex-plugin) |
 | 2026&#8209;11&#8209;02 | [OpenAI 如何扩展 Git 以支持大规模并行开发](../../../articles/openai/2026/277870ffc8d71544c046/README.md) | [↗](https://openai.com/index/scaling-git-at-openai) |
