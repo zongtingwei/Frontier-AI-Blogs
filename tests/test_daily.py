@@ -196,6 +196,8 @@ def test_record_is_idempotent_and_rejects_changed_or_wrong_company(tmp_path, mon
 
 def test_readme_counts_refresh_without_losing_design(tmp_path):
     from archive.home import refresh
+    site = 'https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/'
+    publishers = ('openai', 'anthropic', 'google', 'qwen', 'tencent', 'bytedance')
     for name in ('README.md', 'README.en.md'):
         shutil.copy(name, tmp_path / name)
     refresh({'a':dict(status='archived', publisher='openai'), 'b':dict(status='pending', publisher='anthropic')}, tmp_path)
@@ -208,7 +210,13 @@ def test_readme_counts_refresh_without_losing_design(tmp_path):
         assert '<strong data-company="qwen">0 ' in text
         assert 'Learn from Frontier AI Blogs' in text
         assert text.count('data-company=') == 6
-        assert 'life-sciences.md' in text and 'productivity.md' in text
+        for publisher in publishers:
+            for view in ('browse', 'trends'):
+                assert f'href="{site}#{view}?publisher={publisher}"' in text
+            for topic in ('llm', 'productivity', 'life-sciences'):
+                assert f'({site}#browse?publisher={publisher}&topic={topic})' in text
+        for publisher in ('openai', 'anthropic'):
+            assert f'({site}#browse?publisher={publisher}&kind=report)' in text
 
 
 def test_freshness_missing_old_and_current(tmp_path):
