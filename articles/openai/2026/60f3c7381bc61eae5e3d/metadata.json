@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:32+00:00",
+  "last_attempt_at": "2026-11-18T04:34:12+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/the-kings-trust-and-openai",
   "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
@@ -36,8 +36,8 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/the-kings-trust-and-openai",
-  "last_checked_at": "2026-11-17T05:10:55+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/the-kings-trust-and-openai",
+  "last_checked_at": "2026-11-18T04:34:14+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
@@ -46,6 +46,5 @@
   "first_archived_at": "2026-11-17T05:10:55+00:00",
   "content_updated_at": "2026-11-17T05:10:55+00:00",
   "path": "articles/openai/2026/60f3c7381bc61eae5e3d",
-  "needs_recheck": true,
   "classification_input_hash": "b536d173495e64e7719fc7373e4530441ca1e388d0aecaa6440bde0e70512875"
 }

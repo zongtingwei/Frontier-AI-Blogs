@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-16T20:47:39.336Z",
   "title": "Replit expands access to software creation with GPT‑5.6 Luna",
   "published_at": "2026-08-19",
-  "last_attempt_at": "2026-11-18T03:05:40+00:00",
+  "last_attempt_at": "2026-11-18T04:35:05+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/replit",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "4f8f76bc824653b9f861d570c03c0f3e4400efe4cfe601ca554d85b6bfed3032",
-  "word_count": 530,
+  "word_count": 562,
   "tags": [
     "llm",
     "productivity"
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/replit",
-  "last_checked_at": "2026-11-13T05:05:37+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/replit",
+  "last_checked_at": "2026-11-18T04:35:08+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:37+00:00",
@@ -44,5 +44,13 @@
   "feed_published_at": "2026-08-19",
   "classification_input_hash": "ee580212ab8619790e91c6685619a92ad0d62880983776bd5cb9c3fe91da3fad",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-19",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

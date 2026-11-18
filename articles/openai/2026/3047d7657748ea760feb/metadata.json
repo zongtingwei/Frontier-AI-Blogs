@@ -2,20 +2,49 @@
   "id": "3047d7657748ea760feb",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-18T03:02:04+00:00",
   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
   "discovered_via": [
+    "https://openai.com/news/",
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-18T02:57:58.767Z",
+  "sitemap_lastmod": "2026-11-18T04:24:37.514Z",
   "title": "Introducing ChatGPT for Sales",
   "published_at": "2026-11-17",
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:24+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-chatgpt-for-sales",
-  "path": "articles/openai/2026/3047d7657748ea760feb"
+  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/3047d7657748ea760feb",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-chatgpt-for-sales",
+  "description": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-17",
+  "content_hash": "e1e1f170fee4565cf55bd1305b1c343f8e0227581a58a060c50828d2a376d920",
+  "word_count": 1008,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/introducing-chatgpt-for-sales",
+  "last_checked_at": "2026-11-18T04:34:09+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-18T04:34:09+00:00",
+  "content_updated_at": "2026-11-18T04:34:09+00:00"
 }

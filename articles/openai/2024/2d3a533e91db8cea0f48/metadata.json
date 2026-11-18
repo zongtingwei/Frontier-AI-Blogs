@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-18T00:08:39.434Z",
   "title": "Hello GPT‑4o",
   "published_at": "2024-05-13",
-  "last_attempt_at": "2026-11-18T03:06:52+00:00",
+  "last_attempt_at": "2026-11-18T04:35:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hello-gpt-4o",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "ceb01ee9d9a8340e5af1e1f335249c80907d298c85478af9daae566817b21f77",
-  "word_count": 1638,
+  "word_count": 1696,
   "tags": [
     "llm"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hello-gpt-4o",
-  "last_checked_at": "2026-11-13T05:05:32+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/hello-gpt-4o",
+  "last_checked_at": "2026-11-18T04:35:54+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:32+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2024-05-13",
   "classification_input_hash": "a30fb259cec013dd50304a6ac2f9d0225b8e6ef6b030480e95820e01ce80049f",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-05-13",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

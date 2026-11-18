@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-18T04:29:18+00:00",
+  "generated_at": "2026-11-18T04:38:59+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-18T03:01:02+00:00",
-    "finished_at": "2026-11-18T03:07:17+00:00",
+    "started_at": "2026-11-18T04:32:42+00:00",
+    "finished_at": "2026-11-18T04:36:14+00:00",
     "mode": "daily",
     "status": "partial",
     "discovered": 10343,
-    "archived": 10329,
-    "pending": 247,
-    "new": 9,
-    "updated": 4,
-    "failures": 247
+    "archived": 10340,
+    "pending": 11,
+    "new": 10,
+    "updated": 1,
+    "failures": 11
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -36,6 +36,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://openai.com/news/",
         "https://openai.com/news/rss.xml",
         "https://openai.com/sitemap.xml/product/",
         "https://openai.com/sitemap.xml/release/"
@@ -64,6 +65,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://openai.com/news/",
         "https://openai.com/news/rss.xml",
         "https://openai.com/sitemap.xml/safety/"
       ],
@@ -170,7 +172,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/a99dfdd20d85acbbb850",
-      "word_count": 594,
+      "word_count": 646,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -182,35 +184,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.md",
       "summary_en_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.en.md"
-    },
-    {
-      "id": "7d4d71d056da02862d0b",
-      "source": "openai",
-      "title": "Introducing ChatGPT Wallet",
-      "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-      "published_at": "2026-11-13",
-      "first_seen_at": "2026-11-14T03:25:09+00:00",
-      "content_updated_at": "2026-11-16T06:28:48+00:00",
-      "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "content_hash": "e7229bd1a774a8995f589c81e1776c032e751c453f64f6c1a6a94b99437117b2",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/7d4d71d056da02862d0b",
-      "word_count": 799,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/7d4d71d056da02862d0b/README.md",
-      "summary_en_path": "articles/openai/2026/7d4d71d056da02862d0b/README.en.md"
     },
     {
       "id": "d7726fc963b246408ee1",
@@ -253,7 +226,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/b9840fd67063a36a400d",
-      "word_count": 1005,
+      "word_count": 1072,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -308,7 +281,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/65b96c238445cdedc96b",
-      "word_count": 833,
+      "word_count": 857,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -385,7 +358,7 @@
       "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
       "tags": [],
       "path": "articles/openai/2026/33b95c2112c46efd0955",
-      "word_count": 553,
+      "word_count": 622,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -467,7 +440,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/55ff14dc4213127df72a",
-      "word_count": 875,
+      "word_count": 918,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -495,7 +468,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/9092d5eb66f29547408d",
-      "word_count": 1123,
+      "word_count": 1171,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -551,7 +524,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/37e4452e64c861cffe83",
-      "word_count": 987,
+      "word_count": 1073,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -691,7 +664,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/2e34e84f0999c607fcd0",
-      "word_count": 813,
+      "word_count": 903,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -799,7 +772,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/db9792e954d447010915",
-      "word_count": 965,
+      "word_count": 1009,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -827,7 +800,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/bbd492caba72ca544b8b",
-      "word_count": 1092,
+      "word_count": 1151,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -854,7 +827,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/a8e215d1c3fca63aee0f",
-      "word_count": 818,
+      "word_count": 858,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -965,7 +938,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/fbaa86a829ad59fd10c5",
-      "word_count": 3905,
+      "word_count": 4138,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -993,7 +966,7 @@
         "llm"
       ],
       "path": "articles/openai/2026/a3433e936d2c04bfa772",
-      "word_count": 279,
+      "word_count": 334,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1022,7 +995,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/981785a01550309d0739",
-      "word_count": 605,
+      "word_count": 636,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1076,7 +1049,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/1be4fdd8e6ca80f0ec01",
-      "word_count": 461,
+      "word_count": 502,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1103,7 +1076,7 @@
         "productivity"
       ],
       "path": "articles/openai/2026/fc87a45dcfbf03d41725",
-      "word_count": 1176,
+      "word_count": 1221,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1115,6 +1088,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/fc87a45dcfbf03d41725/README.md",
       "summary_en_path": "articles/openai/2026/fc87a45dcfbf03d41725/README.en.md"
+    },
+    {
+      "id": "34e7d62615202d0de65f",
+      "source": "openai",
+      "title": "How Cisco defends at machine speed with OpenAI",
+      "description": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses.",
+      "published_at": "2026-11-03",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-11-13T05:05:55+00:00",
+      "canonical_url": "https://openai.com/index/cisco-cyber",
+      "content_hash": "038bfdc04169ecfc1d5497218b26fcc9279b57f16777ccb3fa4ef68a171d9429",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/34e7d62615202d0de65f",
+      "word_count": 594,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/34e7d62615202d0de65f/README.md",
+      "summary_en_path": "articles/openai/2026/34e7d62615202d0de65f/README.en.md"
     }
   ],
   "report_candidates": [

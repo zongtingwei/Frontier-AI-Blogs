@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-18T01:53:22.768Z",
   "title": "Radisson Hotel Group brings hotel discovery into ChatGPT",
   "published_at": "2026-10-07",
-  "last_attempt_at": "2026-11-18T03:05:14+00:00",
+  "last_attempt_at": "2026-11-18T04:34:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/radisson",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "9a18045447ba966b9a5ba70d34d79dba60e9247c3fb53508e2d1be75929f6bad",
-  "word_count": 1097,
+  "word_count": 1248,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/radisson",
-  "last_checked_at": "2026-11-13T05:06:57+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/radisson",
+  "last_checked_at": "2026-11-18T04:34:53+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:57+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2026-10-07",
   "classification_input_hash": "0ec42cf3c77c8b8f2baf120bc541a6ef8bbc81c5e13e00574e752e5db800c390",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-07",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

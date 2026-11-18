@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:02:37.069Z",
   "title": "Reimagining advertising with AI",
   "published_at": "2026-09-16",
-  "last_attempt_at": "2026-11-18T03:05:24+00:00",
+  "last_attempt_at": "2026-11-18T04:34:58+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/reimagining-advertising-with-ai",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "0fad6073175cad793c72cd63dbea3d023a3705d334359ab72c91765af2509104",
-  "word_count": 759,
+  "word_count": 829,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/reimagining-advertising-with-ai",
-  "last_checked_at": "2026-11-16T08:40:06+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/reimagining-advertising-with-ai",
+  "last_checked_at": "2026-11-18T04:35:00+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:08+00:00",
@@ -50,6 +50,5 @@
   "page_published_at": "2026-09-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

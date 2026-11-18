@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T21:23:49.915Z",
   "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
   "published_at": "2026-09-23",
-  "last_attempt_at": "2026-11-18T03:05:22+00:00",
+  "last_attempt_at": "2026-11-18T04:34:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ringg",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "33253d100d223eaa4f7ce53195f8d9a0567e6426baf0c553d0e264d7be55e3fb",
-  "word_count": 1154,
+  "word_count": 1298,
   "tags": [
     "llm",
     "productivity"
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ringg",
-  "last_checked_at": "2026-11-13T05:06:58+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ringg",
+  "last_checked_at": "2026-11-18T04:34:57+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:58+00:00",
@@ -44,5 +44,13 @@
   "feed_published_at": "2026-09-23",
   "classification_input_hash": "30b1db04f2406087f7b78f73b719ef6391470c47b36fb5a891812172d0cacd5e",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-23",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:52:57.611Z",
   "title": "GPT‑6.1 Sol helps CodeRabbit strengthen security across complex codebases",
   "published_at": "2026-10-26",
-  "last_attempt_at": "2026-11-18T03:05:02+00:00",
+  "last_attempt_at": "2026-11-18T04:34:37+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "f7a332646b3a1be1563bd3714a0da930d4e5966513a543cb45bfe591e432cca1",
-  "word_count": 296,
+  "word_count": 343,
   "tags": [
     "llm",
     "productivity"
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-  "last_checked_at": "2026-11-16T08:39:47+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+  "last_checked_at": "2026-11-18T04:34:40+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:50+00:00",
@@ -52,6 +52,5 @@
   "page_published_at": "2026-10-26",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

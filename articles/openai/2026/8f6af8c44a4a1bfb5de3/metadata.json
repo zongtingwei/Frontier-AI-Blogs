@@ -6,6 +6,7 @@
   "first_seen_at": "2026-11-18T03:02:04+00:00",
   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
   "discovered_via": [
+    "https://openai.com/news/",
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"

@@ -4,10 +4,40 @@
 
 点击月份查看博客，日期为原文发布日期。
 
-新增收录：0 篇。
+<details>
+<summary><strong>新增收录</strong> · 10 篇</summary>
 
 <details>
-<summary><strong>正文修订</strong> · 1 篇</summary>
+<summary><strong>2026-11</strong> · 10 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) | [↗](https://openai.com/index/astra-law-6-2) |
+| 2026&#8209;11&#8209;17 | [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile) | [↗](https://openai.com/index/introducing-openai-for-chile) |
+| 2026&#8209;11&#8209;17 | [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) |
+| 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
+| 2026&#8209;11&#8209;16 | [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership) | [↗](https://openai.com/index/lvmh-media-division-partnership) |
+| 2026&#8209;11&#8209;16 | [Strengthening the fight against online child sexual abuse with new tools and support](https://openai.com/index/strengthening-online-child-safety) | [↗](https://openai.com/index/strengthening-online-child-safety) |
+| 2026&#8209;11&#8209;16 | [Science at the frontier](https://openai.com/index/science-at-the-frontier) | [↗](https://openai.com/index/science-at-the-frontier) |
+| 2026&#8209;11&#8209;16 | [How Revolut raises ambition without lowering the bar](https://openai.com/business/customer-stories/revolut) | [↗](https://openai.com/business/customer-stories/revolut) |
+| 2026&#8209;11&#8209;16 | [At Holiday Extras, dots get to work before anyone asks](https://openai.com/business/customer-stories/holiday-extras-dots) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) |
+| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>正文修订</strong> · 2 篇</summary>
+
+<details>
+<summary><strong>2026-11</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet) | [↗](https://openai.com/index/introducing-chatgpt-wallet) |
+
+</details>
 
 <details>
 <summary><strong>2026-09</strong> · 1 篇</summary>

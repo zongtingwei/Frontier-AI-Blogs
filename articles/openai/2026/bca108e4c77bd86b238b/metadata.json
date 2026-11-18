@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:52:56.912Z",
   "title": "Rewarding defenders with bigger bug bounties",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-11-18T03:04:50+00:00",
+  "last_attempt_at": "2026-11-18T04:34:29+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
@@ -23,13 +23,13 @@
   ],
   "language": "en-US",
   "content_hash": "93c8a4cc3823dcee7c956e2fffcad788b5b0c4a99f6842db0cb84159c1775556",
-  "word_count": 613,
+  "word_count": 647,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-  "last_checked_at": "2026-11-16T08:39:39+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+  "last_checked_at": "2026-11-18T04:34:32+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:17+00:00",
@@ -46,6 +46,5 @@
   "page_published_at": "2026-11-02",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

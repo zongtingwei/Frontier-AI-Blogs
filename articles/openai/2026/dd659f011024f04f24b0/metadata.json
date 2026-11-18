@@ -2,10 +2,11 @@
   "id": "dd659f011024f04f24b0",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-17T05:09:49+00:00",
   "url": "https://openai.com/index/strengthening-online-child-safety",
   "discovered_via": [
+    "https://openai.com/news/",
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
@@ -15,8 +16,40 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:25+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/strengthening-online-child-safety",
+  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_error": null,
   "path": "articles/openai/2026/dd659f011024f04f24b0",
-  "needs_recheck": true
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/strengthening-online-child-safety",
+  "description": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.esafety.gov.au/sites/default/files/2026-02/Designing-for-Safety_Preventing-child-sexual-exploitation-and-abuse-online_CSEA-toolkit.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.esafety.gov.au/sites/default/files/2026-02/Designing-for-Safety_Preventing-child-sexual-exploitation-and-abuse-online_CSEA-toolkit.pdf",
+      "label": "well ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-16",
+  "content_hash": "a79b4ff99fd12ec9e4aa32d34225aed57934ab6e3fabe6839ba5cbd518550553",
+  "word_count": 1695,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/strengthening-online-child-safety",
+  "last_checked_at": "2026-11-18T04:34:10+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-18T04:34:10+00:00",
+  "content_updated_at": "2026-11-18T04:34:10+00:00"
 }

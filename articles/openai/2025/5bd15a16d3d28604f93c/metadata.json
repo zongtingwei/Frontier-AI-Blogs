@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:24.199Z",
   "title": "Lowe’s leverages AI to power home improvement retail",
   "published_at": "2025-05-05",
-  "last_attempt_at": "2026-11-18T03:06:41+00:00",
+  "last_attempt_at": "2026-11-18T04:35:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/lowes-chandhu-nair",
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lowes-chandhu-nair",
-  "last_checked_at": "2026-11-17T05:11:42+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/lowes-chandhu-nair",
+  "last_checked_at": "2026-11-18T04:35:48+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:28+00:00",
@@ -50,6 +50,5 @@
   ],
   "page_published_at": "2025-05-05",
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "needs_recheck": true
+  "content_quality": "extracted"
 }

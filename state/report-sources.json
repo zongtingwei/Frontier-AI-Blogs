@@ -1,19 +1,19 @@
 {
   "openai": {
-    "checked_at": "2026-11-17T05:12:51+00:00",
+    "checked_at": "2026-11-18T04:37:11+00:00",
     "errors": [],
-    "discovered": 33,
-    "last_healthy_count": 33,
-    "sitemap_reports": 35
+    "discovered": 34,
+    "last_healthy_count": 34,
+    "sitemap_reports": 36
   },
   "anthropic": {
-    "checked_at": "2026-11-17T05:12:52+00:00",
+    "checked_at": "2026-11-18T04:37:12+00:00",
     "errors": [],
     "discovered": 23,
     "last_healthy_count": 23
   },
   "google": {
-    "checked_at": "2026-11-17T05:12:52+00:00",
+    "checked_at": "2026-11-18T04:37:12+00:00",
     "errors": [],
     "discovered": 55,
     "last_healthy_count": 55

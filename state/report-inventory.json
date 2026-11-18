@@ -26,7 +26,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6 Cyber System Card"
     },
-    "last_checked_at": "2026-11-17T05:12:58+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68,7 +68,7 @@
       "low_text_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:17+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -110,7 +110,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-Rosalind-6 System Card Addendum"
     },
-    "last_checked_at": "2026-11-17T05:12:56+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -152,7 +152,7 @@
       "low_text_pages": [],
       "pdf_title": "Addendum to GPT-6 Luna System Card: October 29, 2026 Update"
     },
-    "last_checked_at": "2026-11-17T05:12:58+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -194,7 +194,7 @@
       "low_text_pages": [],
       "pdf_title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra"
     },
-    "last_checked_at": "2026-11-17T05:13:00+00:00",
+    "last_checked_at": "2026-11-18T04:37:20+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1484,7 +1484,7 @@
       ],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-11-17T05:13:01+00:00",
+    "last_checked_at": "2026-11-18T04:37:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1527,7 +1527,7 @@
       ],
       "pdf_title": "Claude Haiku 5.5 System Card"
     },
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -3302,6 +3302,16 @@
       {
         "article_id": "e66cc71d0943fe40ad64",
         "title": "Responding to the next frontier of critical cyber capabilities",
+        "label": "Preparedness Framework ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "05738f6c55b714788050",
+        "title": "Introducing GPT‑5",
+        "label": "defined threshold ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "dfe7e0c6ff3981408b54",
+        "title": "Introducing GPT‑5.5",
         "label": "Preparedness Framework ⁠ (opens in a new window)"
       }
     ],
@@ -6266,7 +6276,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6302,7 +6312,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -8892,7 +8902,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9171,7 +9181,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9787,6 +9797,11 @@
         "article_id": "dfe7e0c6ff3981408b54",
         "title": "Introducing GPT‑5.5",
         "label": "**GeneBench**(opens in a new window)"
+      },
+      {
+        "article_id": "dfe7e0c6ff3981408b54",
+        "title": "Introducing GPT‑5.5",
+        "label": "GeneBench ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -9836,6 +9851,11 @@
         "article_id": "dfe7e0c6ff3981408b54",
         "title": "Introducing GPT‑5.5",
         "label": "new proof(opens in a new window)"
+      },
+      {
+        "article_id": "dfe7e0c6ff3981408b54",
+        "title": "Introducing GPT‑5.5",
+        "label": "new proof ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -13965,7 +13985,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14553,7 +14573,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -15937,7 +15957,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16083,7 +16103,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16589,7 +16609,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17370,7 +17390,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17527,7 +17547,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17562,7 +17582,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17722,7 +17742,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17758,7 +17778,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:57+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -19415,7 +19435,7 @@
       "title": null,
       "published_at": null,
       "format": "pdf",
-      "final_url": "https://www-cdn.anthropic.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
+      "final_url": "https://assets.claude.com/31ac578806cffd8b3d92d8affe6edc4c04d502e1.pdf",
       "landing_url": null,
       "file_hash": "4b32e2b1c8d9138c022224af3eac9871a46a62d1a4b13e000a98ac6e5e27dfe3",
       "content_hash": "a2c30e3b009a0d46783a1babd93c0d3ab66db902b2bef86c982501393f6e9793",
@@ -19423,7 +19443,7 @@
       "low_text_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-11-17T05:13:04+00:00",
+    "last_checked_at": "2026-11-18T04:37:25+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -20272,7 +20292,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:58+00:00",
+    "last_checked_at": "2026-11-18T04:37:18+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -20311,7 +20331,7 @@
       "title": null,
       "published_at": null,
       "format": "pdf",
-      "final_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+      "final_url": "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
       "landing_url": null,
       "file_hash": "ad7b55944eccfd0de47677cbe176916e5111f77004244eac7989ed9d0b3cee56",
       "content_hash": "c2f3b946ae87da66352b1455cabc816cfa1caf3a65df9958d19239d46929d982",
@@ -20319,7 +20339,7 @@
       "low_text_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-11-17T05:13:02+00:00",
+    "last_checked_at": "2026-11-18T04:37:23+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -20941,7 +20961,7 @@
       "title": null,
       "published_at": null,
       "format": "pdf",
-      "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+      "final_url": "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
       "landing_url": null,
       "file_hash": "5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a",
       "content_hash": "18933caa4ce97e88334fc45d0bd9f7ff2682d40f3e46467392e2e17ed968bae9",
@@ -20949,7 +20969,7 @@
       "low_text_pages": [],
       "pdf_title": "Appendix: LLMs are making formal software verification feasible at a much larger scale "
     },
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:19+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -21523,7 +21543,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23581,7 +23601,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23670,7 +23690,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24328,7 +24348,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:19+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25572,7 +25592,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:19+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25668,7 +25688,7 @@
       "low_text_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-11-17T05:13:03+00:00",
+    "last_checked_at": "2026-11-18T04:37:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -26849,7 +26869,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:12:59+00:00",
+    "last_checked_at": "2026-11-18T04:37:20+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -27783,6 +27803,11 @@
         "article_id": "dfe7e0c6ff3981408b54",
         "title": "Introducing GPT‑5.5",
         "label": "BixBench(opens in a new window)"
+      },
+      {
+        "article_id": "dfe7e0c6ff3981408b54",
+        "title": "Introducing GPT‑5.5",
+        "label": "BixBench ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -28392,7 +28417,7 @@
       "low_text_pages": [],
       "pdf_title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks"
     },
-    "last_checked_at": "2026-11-17T05:13:00+00:00",
+    "last_checked_at": "2026-11-18T04:37:22+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -32433,7 +32458,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:13:00+00:00",
+    "last_checked_at": "2026-11-18T04:37:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33252,7 +33277,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-17T05:13:00+00:00",
+    "last_checked_at": "2026-11-18T04:37:22+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -34550,7 +34575,7 @@
       "low_text_pages": [],
       "pdf_title": "AI Organizations are More Effective but Less Aligned than Individual Agents"
     },
-    "last_checked_at": "2026-11-17T05:13:02+00:00",
+    "last_checked_at": "2026-11-18T04:37:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -36298,7 +36323,7 @@
       ],
       "pdf_title": "Redacted Risk Report Feb 2026_Updated 5.26.26 - Google Docs"
     },
-    "last_checked_at": "2026-11-17T05:13:02+00:00",
+    "last_checked_at": "2026-11-18T04:37:24+00:00",
     "last_error": null
   },
   "c519dffeffff5b129f7d": {
@@ -36847,7 +36872,7 @@
       "low_text_pages": [],
       "pdf_title": "RSP v3.4 clean - Google Docs"
     },
-    "last_checked_at": "2026-11-17T05:13:01+00:00",
+    "last_checked_at": "2026-11-18T04:37:22+00:00",
     "last_error": null
   },
   "9d6381a3c825e7135dc9": {
@@ -38069,7 +38094,7 @@
       "low_text_pages": [],
       "pdf_title": "Appendix Guidance - Google Docs"
     },
-    "last_checked_at": "2026-11-17T05:13:02+00:00",
+    "last_checked_at": "2026-11-18T04:37:23+00:00",
     "last_error": null
   },
   "a4877cca471c76a713c6": {
@@ -38100,7 +38125,7 @@
       "low_text_pages": [],
       "pdf_title": "De novo design of protein binders against scorpion toxins with Claude"
     },
-    "last_checked_at": "2026-11-16T15:19:38+00:00",
+    "last_checked_at": "2026-11-18T04:37:30+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -38355,7 +38380,7 @@
       "low_text_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-11-16T15:19:39+00:00",
+    "last_checked_at": "2026-11-18T04:37:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -38851,7 +38876,7 @@
       "low_text_pages": [],
       "pdf_title": "Appendix: LLMs are making formal software verification feasible at a much larger scale "
     },
-    "last_checked_at": "2026-11-16T15:19:53+00:00",
+    "last_checked_at": "2026-11-18T04:37:24+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -40107,12 +40132,12 @@
       "final_url": "https://arxiv.org/pdf/2611.10110",
       "landing_url": null,
       "file_hash": "53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a",
-      "content_hash": "825366fb4eeb982776958d3d56371642801dbdb8e5d149b9c2405bdcaf9048d8",
+      "content_hash": "09e959c0b52b513fcbecfa7310fa63a1a3b71e15a9c837bbc4e649d785d74f31",
       "pages": 46,
       "low_text_pages": [],
       "pdf_title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect"
     },
-    "last_checked_at": "2026-11-16T15:20:34+00:00",
+    "last_checked_at": "2026-11-18T04:37:27+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -42939,7 +42964,7 @@
       "low_text_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-11-16T15:21:18+00:00",
+    "last_checked_at": "2026-11-18T04:37:29+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43113,7 +43138,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-16T15:21:17+00:00",
+    "last_checked_at": "2026-11-18T04:37:28+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -44129,7 +44154,7 @@
       "low_text_pages": [],
       "pdf_title": "Emerging Properties in Unified Multimodal Pretraining"
     },
-    "last_checked_at": "2026-11-17T05:13:05+00:00",
+    "last_checked_at": "2026-11-18T04:37:30+00:00",
     "last_error": null
   },
   "765b3af087dbe7cd7a38": {
@@ -44209,7 +44234,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:05+00:00",
+    "last_checked_at": "2026-11-18T04:37:30+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -44362,7 +44387,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:05+00:00",
+    "last_checked_at": "2026-11-18T04:37:30+00:00",
     "last_error": null
   },
   "4cf8451d87a39eda1c1d": {
@@ -44649,7 +44674,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:05+00:00",
+    "last_checked_at": "2026-11-18T04:37:31+00:00",
     "last_error": null
   },
   "630f4c2e2728762bf452": {
@@ -45137,7 +45162,7 @@
       ],
       "pdf_title": "arxiv_Influencer_Next_Door"
     },
-    "last_checked_at": "2026-11-17T05:13:11+00:00",
+    "last_checked_at": "2026-11-18T04:37:32+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45911,7 +45936,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:06+00:00",
+    "last_checked_at": "2026-11-18T04:37:31+00:00",
     "last_error": null
   },
   "19c3e48f1383cc8845a2": {
@@ -46242,7 +46267,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:06+00:00",
+    "last_checked_at": "2026-11-18T04:37:31+00:00",
     "last_error": null
   },
   "540568cf448a6729c40b": {
@@ -46865,7 +46890,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:06+00:00",
+    "last_checked_at": "2026-11-18T04:37:32+00:00",
     "last_error": null
   },
   "b4a347fb1e8fafa250d5": {
@@ -47146,7 +47171,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:06+00:00",
+    "last_checked_at": "2026-11-18T04:37:32+00:00",
     "last_error": null
   },
   "5f284df82c4d26d0c688": {
@@ -47797,7 +47822,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:06+00:00",
+    "last_checked_at": "2026-11-18T04:37:32+00:00",
     "last_error": null
   },
   "393eb098bac25b132b4c": {
@@ -47978,7 +48003,7 @@
       "low_text_pages": [],
       "pdf_title": "Synthesizing Programs for Images using Reinforced Adversarial Learning"
     },
-    "last_checked_at": "2026-11-17T05:13:07+00:00",
+    "last_checked_at": "2026-11-18T04:37:32+00:00",
     "last_error": null
   },
   "a588846248bcc336e0a9": {
@@ -48059,7 +48084,7 @@
       "low_text_pages": [],
       "pdf_title": "Understanding deep learning requires rethinking generalization"
     },
-    "last_checked_at": "2026-11-17T05:13:07+00:00",
+    "last_checked_at": "2026-11-18T04:37:32+00:00",
     "last_error": null
   },
   "43dfc301a85ee0d4b3bd": {
@@ -49418,7 +49443,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:07+00:00",
+    "last_checked_at": "2026-11-18T04:37:33+00:00",
     "last_error": null
   },
   "a7776af0cf36987b4561": {
@@ -49555,7 +49580,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:07+00:00",
+    "last_checked_at": "2026-11-18T04:37:33+00:00",
     "last_error": null
   },
   "d28578dd519f750a7cc6": {
@@ -49586,7 +49611,7 @@
       "low_text_pages": [],
       "pdf_title": "FeUdal Networks for Hierarchical Reinforcement Learning"
     },
-    "last_checked_at": "2026-11-17T05:13:08+00:00",
+    "last_checked_at": "2026-11-18T04:37:33+00:00",
     "last_error": null
   },
   "e1d79161cd219f80796c": {
@@ -49717,7 +49742,7 @@
       "low_text_pages": [],
       "pdf_title": "Why is Posterior Sampling Better than Optimism for Reinforcement Learning?"
     },
-    "last_checked_at": "2026-11-17T05:13:08+00:00",
+    "last_checked_at": "2026-11-18T04:37:33+00:00",
     "last_error": null
   },
   "dfd0f953cebae96b18d8": {
@@ -49748,7 +49773,7 @@
       "low_text_pages": [],
       "pdf_title": "DARLA: Improving Zero-Shot Transfer in Reinforcement Learning"
     },
-    "last_checked_at": "2026-11-17T05:13:09+00:00",
+    "last_checked_at": "2026-11-18T04:37:35+00:00",
     "last_error": null
   },
   "b98bef9914392e12f875": {
@@ -49979,7 +50004,7 @@
       "low_text_pages": [],
       "pdf_title": "Neural Audio Synthesis of Musical Notes  with WaveNet Autoencoders"
     },
-    "last_checked_at": "2026-11-17T05:13:08+00:00",
+    "last_checked_at": "2026-11-18T04:37:35+00:00",
     "last_error": null
   },
   "83142bc47053947ac4c1": {
@@ -50010,7 +50035,7 @@
       "low_text_pages": [],
       "pdf_title": "Parallel Multiscale Autoregressive Density Estimation"
     },
-    "last_checked_at": "2026-11-17T05:13:09+00:00",
+    "last_checked_at": "2026-11-18T04:37:35+00:00",
     "last_error": null
   },
   "33f2fe35c0fb5e4c4c9a": {
@@ -50344,7 +50369,7 @@
       ],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:09+00:00",
+    "last_checked_at": "2026-11-18T04:37:34+00:00",
     "last_error": null
   },
   "6b3dfc0169a22874517c": {
@@ -50427,7 +50452,7 @@
       ],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:09+00:00",
+    "last_checked_at": "2026-11-18T04:37:34+00:00",
     "last_error": null
   },
   "941322e986384070951e": {
@@ -52055,7 +52080,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:10+00:00",
+    "last_checked_at": "2026-11-18T04:37:35+00:00",
     "last_error": null
   },
   "5001a8693fd08c68ca75": {
@@ -52336,7 +52361,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:10+00:00",
+    "last_checked_at": "2026-11-18T04:37:35+00:00",
     "last_error": null
   },
   "2c417ac1bb96374ccb04": {
@@ -52864,7 +52889,7 @@
       "low_text_pages": [],
       "pdf_title": "Implementing Responsible Data Enrichment Practices at Google DeepMind - Partnership on AI"
     },
-    "last_checked_at": "2026-11-17T05:13:10+00:00",
+    "last_checked_at": "2026-11-18T04:37:36+00:00",
     "last_error": null
   },
   "3e43eeade9ce58e1c391": {
@@ -53144,7 +53169,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:10+00:00",
+    "last_checked_at": "2026-11-18T04:37:35+00:00",
     "last_error": null
   },
   "fafd703f15bda2e9dce8": {
@@ -53888,7 +53913,7 @@
       "low_text_pages": [],
       "pdf_title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time"
     },
-    "last_checked_at": "2026-11-17T05:13:11+00:00",
+    "last_checked_at": "2026-11-18T04:37:37+00:00",
     "last_error": null
   },
   "477df3235a434371e927": {
@@ -54019,7 +54044,7 @@
       "low_text_pages": [],
       "pdf_title": "Evaluating Language Models for Harmful Manipulation"
     },
-    "last_checked_at": "2026-11-17T05:13:11+00:00",
+    "last_checked_at": "2026-11-18T04:37:37+00:00",
     "last_error": null
   },
   "6da7086f305ec48b2967": {
@@ -54150,7 +54175,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:12+00:00",
+    "last_checked_at": "2026-11-18T04:37:36+00:00",
     "last_error": null
   },
   "ea1a31003f44d1695732": {
@@ -54285,7 +54310,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:11+00:00",
+    "last_checked_at": "2026-11-18T04:37:37+00:00",
     "last_error": null
   },
   "c1a8c60a7996961176f4": {
@@ -54878,7 +54903,7 @@
       "low_text_pages": [],
       "pdf_title": "Building High-level Features Using Large Scale Unsupervised Learning"
     },
-    "last_checked_at": "2026-11-17T05:13:12+00:00",
+    "last_checked_at": "2026-11-18T04:37:37+00:00",
     "last_error": null
   },
   "363d4e43cd861c94b623": {
@@ -56111,7 +56136,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:13+00:00",
+    "last_checked_at": "2026-11-18T04:37:38+00:00",
     "last_error": null
   },
   "b3185002fb6d554bda47": {
@@ -56142,7 +56167,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:14+00:00",
+    "last_checked_at": "2026-11-18T04:37:39+00:00",
     "last_error": null
   },
   "af100bdee6de13ef6774": {
@@ -56894,7 +56919,7 @@
       "low_text_pages": [],
       "pdf_title": "T5Gemma 2: Seeing, Reading, and Understanding Longer"
     },
-    "last_checked_at": "2026-11-17T05:13:19+00:00",
+    "last_checked_at": "2026-11-18T04:37:43+00:00",
     "last_error": null
   },
   "7f913cb6f92e7cb3af9a": {
@@ -57284,7 +57309,7 @@
       "low_text_pages": [],
       "pdf_title": "Re-imagining Algorithmic Fairness in India and Beyond"
     },
-    "last_checked_at": "2026-11-17T05:13:19+00:00",
+    "last_checked_at": "2026-11-18T04:37:44+00:00",
     "last_error": null
   },
   "c62f3981ef98defa023b": {
@@ -58480,7 +58505,7 @@
       ],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:19+00:00",
+    "last_checked_at": "2026-11-18T04:37:45+00:00",
     "last_error": null
   },
   "eb4548380331439d841e": {
@@ -58618,7 +58643,7 @@
       ],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-17T05:13:20+00:00",
+    "last_checked_at": "2026-11-18T04:37:46+00:00",
     "last_error": null
   },
   "92dc5133d1dff29ab264": {
@@ -58899,7 +58924,7 @@
       "low_text_pages": [],
       "pdf_title": "Facade: High-Precision Insider Threat Detection Using Deep Contextual Anomaly Detection"
     },
-    "last_checked_at": "2026-11-17T05:13:20+00:00",
+    "last_checked_at": "2026-11-18T04:37:46+00:00",
     "last_error": null
   },
   "b81a2b55a205bed862cf": {
@@ -59504,7 +59529,7 @@
       "low_text_pages": [],
       "pdf_title": "Measuring and Improving Model-Moderator Collaboration using Uncertainty Estimation"
     },
-    "last_checked_at": "2026-11-17T05:13:21+00:00",
+    "last_checked_at": "2026-11-18T04:37:46+00:00",
     "last_error": null
   },
   "1c6027a5b0a8c4406080": {
@@ -59921,7 +59946,7 @@
       "low_text_pages": [],
       "pdf_title": "Planetary Geospatial Foundation Models: A New Paradigm for Global Public Health"
     },
-    "last_checked_at": "2026-11-16T15:35:50+00:00",
+    "last_checked_at": "2026-11-18T04:37:47+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -60764,7 +60789,7 @@
       "low_text_pages": [],
       "pdf_title": "Google Infrastructure Security Design Overview - Google Docs"
     },
-    "last_checked_at": "2026-11-17T05:13:24+00:00",
+    "last_checked_at": "2026-11-18T04:37:49+00:00",
     "last_error": null
   },
   "65f840ec66724f9f31db": {
@@ -61090,7 +61115,7 @@
       "low_text_pages": [],
       "pdf_title": "IIA 2026 Alabama - Google Docs"
     },
-    "last_checked_at": "2026-11-17T05:13:24+00:00",
+    "last_checked_at": "2026-11-18T04:37:49+00:00",
     "last_error": null
   },
   "599282ef7de4bc9a48f2": {
@@ -61388,7 +61413,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-16T15:36:55+00:00",
+    "last_checked_at": "2026-11-18T04:37:49+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -63251,7 +63276,7 @@
       "low_text_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-11-17T05:13:25+00:00",
+    "last_checked_at": "2026-11-18T04:37:50+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -63288,15 +63313,181 @@
       "format": "pdf",
       "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
       "landing_url": null,
-      "file_hash": "16e83ff486f0c919c856619a1fe647771a813fb1ac58848d75505b6fb44126af",
-      "content_hash": "307566f01c15bbb5ea0005d8215e403b5624692f96f29c9124f0e2fdf8cc86fb",
+      "file_hash": "531e8ff0603a0013117e17887df14a08ea1994bf81b70c3c3e8a46654881ab7b",
+      "content_hash": "3d5f21cd40a427d4c7deb3c1812019614e895e34f0dfa6810a7244f99c2a3c5e",
       "pages": 78,
       "low_text_pages": [
         47
       ],
-      "pdf_title": "Gemini 4 Hydrogen Safety Report - Google Docs"
+      "pdf_title": "Gemini 4 Hydrogen Safety & Security Report"
     },
-    "last_checked_at": "2026-11-17T05:13:25+00:00",
+    "last_checked_at": "2026-11-18T04:37:50+00:00",
+    "last_error": null
+  },
+  "7ebd05a029938b05305c": {
+    "id": "7ebd05a029938b05305c",
+    "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+    "publisher": "openai",
+    "first_seen_at": "2026-11-18T04:37:12+00:00",
+    "status": "archived",
+    "discovered_via": [
+      "https://deploymentsafety.openai.com/",
+      "https://deploymentsafety.openai.com/sitemap.xml"
+    ],
+    "title": "GPT-6.2 System Card",
+    "published_at": "2026-11-17",
+    "date_source": "official_report_hub",
+    "report_kind": "system_card",
+    "trusted_report": true,
+    "fetched": {
+      "title": "GPT-6.2 System Card",
+      "published_at": "2026-11-17",
+      "format": "pdf",
+      "final_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+      "landing_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+      "file_hash": "1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400",
+      "content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+      "pages": 119,
+      "low_text_pages": [],
+      "pdf_title": "GPT-6.2 Astra and Sol system card"
+    },
+    "last_checked_at": "2026-11-18T04:37:54+00:00",
+    "last_error": null,
+    "scope": {
+      "include": true,
+      "kind": "system_card",
+      "title": "GPT-6.2 System Card",
+      "published_at": "2026-11-17",
+      "reason": "Listed by the official model report hub.",
+      "evidence": "https://deploymentsafety.openai.com/",
+      "method": "official_hub",
+      "scope_version": 1,
+      "reviewed": true
+    },
+    "record_id": "7ebd05a029938b05305c"
+  },
+  "e768ab061a296a136b85": {
+    "id": "e768ab061a296a136b85",
+    "url": "https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-11-18T04:37:15+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/science-at-the-frontier"
+    ],
+    "contexts": [
+      {
+        "article_id": "d91fd06de7b8771ee8ad",
+        "title": "Science at the frontier",
+        "label": "Read the paper ↗ ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf",
+      "landing_url": null,
+      "file_hash": "005094cba78f2cbddf22b30142c89a08548afdfeed1ab2262cbe1247669d747d",
+      "content_hash": "6f95e4713d25e9d429f849bcbe6e1dc7f8747734b871bf581487ac6d1d4e5cfe",
+      "pages": 76,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-18T04:37:52+00:00",
+    "last_error": null
+  },
+  "d64f4a75caa2317ff0a4": {
+    "id": "d64f4a75caa2317ff0a4",
+    "url": "https://cdn.openai.com/pdf/28615567-15d1-4e4c-907e-f837a1f2b2f4/Science%20at%20the%20Frontier-%20How%20Scientists%20Use%20ChatGPT.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-11-18T04:37:15+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/science-at-the-frontier"
+    ],
+    "contexts": [
+      {
+        "article_id": "d91fd06de7b8771ee8ad",
+        "title": "Science at the frontier",
+        "label": "download the key findings ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/28615567-15d1-4e4c-907e-f837a1f2b2f4/Science%20at%20the%20Frontier-%20How%20Scientists%20Use%20ChatGPT.pdf",
+      "landing_url": null,
+      "file_hash": "9a583539415c12b427b461ad354ed7e521d301afadac4e89e001d660ea5009b3",
+      "content_hash": "dc55246439ce8f85fd8162bfba26d93c048df297820b39793b3470fb70e8b870",
+      "pages": 9,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-18T04:37:52+00:00",
+    "last_error": null
+  },
+  "e7bb4394fb63c90e954f": {
+    "id": "e7bb4394fb63c90e954f",
+    "url": "https://www.enisa.europa.eu/sites/default/files/2026-11/ENISA_CERTEU_JOINTREPORT_Final.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-11-18T04:37:15+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
+    ],
+    "contexts": [
+      {
+        "article_id": "0e7f690aa4ff229bd2e8",
+        "title": "Strengthening NATO and allied cyber defenses with AI",
+        "label": "joint report from ENISA and CERT-EU ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://www.enisa.europa.eu/sites/default/files/2026-11/ENISA_CERTEU_JOINTREPORT_Final.pdf",
+      "landing_url": null,
+      "file_hash": "09e589be40d8bc515d4e35b623e2c17bda9e30bc32005cae1c89ca3867522ded",
+      "content_hash": "251410bb6930b0cbc8732675a0fe6ff8fc754b34e01d6c6d9a9e355abc71b3d8",
+      "pages": 15,
+      "low_text_pages": [],
+      "pdf_title": ""
+    },
+    "last_checked_at": "2026-11-18T04:37:53+00:00",
+    "last_error": null
+  },
+  "d58f6be6010bd430a8ba": {
+    "id": "d58f6be6010bd430a8ba",
+    "url": "https://arxiv.org/pdf/2610.37364",
+    "publisher": "google",
+    "first_seen_at": "2026-11-18T04:37:15+00:00",
+    "status": "scope_pending",
+    "discovered_via": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
+    ],
+    "contexts": [
+      {
+        "article_id": "ac3cfd0cc9d0d9918b01",
+        "title": "Read the EmbeddingGemma 2 technical report.",
+        "label": "official technical report"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://arxiv.org/pdf/2610.37364",
+      "landing_url": null,
+      "file_hash": "4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20",
+      "content_hash": "cc43932582a1f3b4c0c9eed2cb51cbc2d92ebbad5f97621f76bf7076ca90f566",
+      "pages": 28,
+      "low_text_pages": [],
+      "pdf_title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations"
+    },
+    "last_checked_at": "2026-11-18T04:37:51+00:00",
     "last_error": null
   }
 }

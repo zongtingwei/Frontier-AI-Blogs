@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-17T23:52:31.368Z",
   "title": "What FDE means at OpenAI",
   "published_at": "2026-10-22",
-  "last_attempt_at": "2026-11-18T03:05:05+00:00",
+  "last_attempt_at": "2026-11-18T04:34:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/forward-deployed-engineering-means",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "3655586b7bc3c4dc765606a558da6679438a686a9e3b420ba951ad9338f9d457",
-  "word_count": 2060,
+  "word_count": 2248,
   "tags": [
     "llm",
     "productivity"
@@ -36,8 +36,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/forward-deployed-engineering-means",
-  "last_checked_at": "2026-11-16T08:39:50+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/forward-deployed-engineering-means",
+  "last_checked_at": "2026-11-18T04:34:43+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:50+00:00",
@@ -58,6 +58,5 @@
   "page_published_at": "2026-10-22",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

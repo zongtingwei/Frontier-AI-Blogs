@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:18.302Z",
   "title": "Taisei Corporation shapes the next generation of talent with AI",
   "published_at": "2026-01-29",
-  "last_attempt_at": "2026-11-18T03:06:19+00:00",
+  "last_attempt_at": "2026-11-18T04:35:36+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/taisei",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "2d47860fde5a1c846d1f63dff6b1a0bb149c2a2b47b41fe01f93f5c54d63e7de",
-  "word_count": 609,
+  "word_count": 673,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/taisei",
-  "last_checked_at": "2026-11-13T05:06:01+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/taisei",
+  "last_checked_at": "2026-11-18T04:35:38+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:01+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2026-01-29",
   "classification_input_hash": "7f7be93a9e837b1219dd31dc55d3855aaca9c742487d81ef8145e13309cd3b07",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-29",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

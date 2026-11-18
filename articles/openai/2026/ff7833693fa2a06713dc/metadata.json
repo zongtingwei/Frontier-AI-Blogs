@@ -2,10 +2,11 @@
   "id": "ff7833693fa2a06713dc",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-17T05:09:49+00:00",
   "url": "https://openai.com/index/lvmh-media-division-partnership",
   "discovered_via": [
+    "https://openai.com/news/",
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
@@ -15,7 +16,35 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:24+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/lvmh-media-division-partnership",
-  "path": "articles/openai/2026/ff7833693fa2a06713dc"
+  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/ff7833693fa2a06713dc",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/lvmh-media-division-partnership",
+  "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-16",
+  "content_hash": "5111ee02becf049392ba6ffeba5a2b304fb9d40d6b164a7c788e384728426e21",
+  "word_count": 611,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/lvmh-media-division-partnership",
+  "last_checked_at": "2026-11-18T04:34:09+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-18T04:34:09+00:00",
+  "content_updated_at": "2026-11-18T04:34:09+00:00"
 }

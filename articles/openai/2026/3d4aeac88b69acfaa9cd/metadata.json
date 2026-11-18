@@ -2,21 +2,48 @@
   "id": "3d4aeac88b69acfaa9cd",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-17T05:09:49+00:00",
   "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
   "discovered_via": [
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-18T01:30:33.044Z",
+  "sitemap_lastmod": "2026-11-18T03:31:21.923Z",
   "title": "At Holiday Extras, dots get to work before anyone asks",
   "published_at": "2026-11-16",
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:26+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/holiday-extras-dots",
+  "last_attempt_at": "2026-11-18T04:34:09+00:00",
+  "last_error": null,
   "path": "articles/openai/2026/3d4aeac88b69acfaa9cd",
-  "needs_recheck": true
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+  "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-16",
+  "content_hash": "f3489b2cfb56d05b0781fef14ca96f00426c0f74480932075e805b6ae7661b23",
+  "word_count": 766,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+  "last_checked_at": "2026-11-18T04:34:11+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-18T04:34:11+00:00",
+  "content_updated_at": "2026-11-18T04:34:11+00:00"
 }

@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:47:50.141Z",
   "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
   "published_at": "2026-10-20",
-  "last_attempt_at": "2026-11-18T03:05:06+00:00",
+  "last_attempt_at": "2026-11-18T04:34:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ted-taylor-restaurant",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "1d9bbf0f790f8af1a7f5a5ce80cc26b5d1589686f6a87e786ff2002fd33f3e1f",
-  "word_count": 1020,
+  "word_count": 1070,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ted-taylor-restaurant",
-  "last_checked_at": "2026-11-13T05:04:37+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ted-taylor-restaurant",
+  "last_checked_at": "2026-11-18T04:34:46+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:37+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2026-10-20",
   "classification_input_hash": "214a8681447ae277813b10eb8cf6f62c1ab531d8784df16413d3ea4898cf0168",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-20",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

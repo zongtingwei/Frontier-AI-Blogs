@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-18T04:28:06+00:00",
+  "updated_at": "2026-11-18T04:39:39+00:00",
   "catalog_total": 9701,
-  "originals_available": 9688,
-  "current_summaries": 9688,
-  "pending_summaries": 0,
-  "missing_originals": 13,
+  "originals_available": 9698,
+  "current_summaries": 9687,
+  "pending_summaries": 11,
+  "missing_originals": 3,
   "priority_pending": 0,
   "publishers": {
     "openai": {
-      "total": 1496,
-      "summarized": 1496
+      "total": 1506,
+      "summarized": 1495
     },
     "anthropic": {
       "total": 1236,
@@ -38,12 +38,12 @@
       "summarized": 461
     },
     "llm": {
-      "total": 2692,
-      "summarized": 2692
+      "total": 2691,
+      "summarized": 2691
     },
     "productivity": {
-      "total": 6017,
-      "summarized": 6017
+      "total": 6016,
+      "summarized": 6016
     }
   }
 }

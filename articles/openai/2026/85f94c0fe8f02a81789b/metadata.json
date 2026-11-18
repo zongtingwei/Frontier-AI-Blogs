@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:11.710Z",
   "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
   "published_at": "2026-10-29",
-  "last_attempt_at": "2026-11-18T03:04:56+00:00",
+  "last_attempt_at": "2026-11-18T04:34:34+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/credit-saison",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "b20a14648f43bf3d371515f90adfc4a8223b5b7648a61189c5788e014deaea74",
-  "word_count": 1269,
+  "word_count": 1300,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/credit-saison",
-  "last_checked_at": "2026-11-16T08:39:44+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/credit-saison",
+  "last_checked_at": "2026-11-18T04:34:36+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:11+00:00",
@@ -50,6 +50,5 @@
   "page_published_at": "2026-10-29",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

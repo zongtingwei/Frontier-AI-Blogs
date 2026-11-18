@@ -14,8 +14,8 @@
   "sitemap_lastmod": "2026-11-17T23:02:37.982Z",
   "title": "Strengthening societal resilience with Rosalind Biodefense",
   "published_at": "2026-05-29",
-  "last_attempt_at": "2026-11-18T03:06:01+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
+  "last_attempt_at": "2026-11-18T04:35:23+00:00",
+  "last_error": null,
   "path": "articles/openai/2026/1c9b44953320e0b2e76c",
   "feed_published_at": "2026-05-29",
   "date_source": "official_feed",
@@ -29,7 +29,7 @@
   "language": "en-US",
   "page_published_at": "2026-05-29",
   "content_hash": "31237cb5fe3e10ac2f8dda3408ffaf75f9c0bd08aac16ad81994a0e86fb13d4e",
-  "word_count": 1236,
+  "word_count": 1345,
   "tags": [
     "llm",
     "life-sciences"
@@ -42,7 +42,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense",
-  "last_checked_at": "2026-11-16T08:40:37+00:00",
+  "last_checked_at": "2026-11-18T04:35:26+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:06+00:00",
@@ -54,6 +54,5 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

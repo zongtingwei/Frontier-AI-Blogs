@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**213 份报告** · PDF、原文与中英文摘要
+**214 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deploymentsafety.openai.com/)
 
@@ -13,10 +13,11 @@
 ## System Card
 
 <details open>
-<summary><strong>2026</strong> · 21 份报告</summary>
+<summary><strong>2026</strong> · 22 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
+| 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/original.md) | 其他 | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
 | 2026-11-04 | [ChatGPT Images 2.6 系统卡：Sunburst 与 Flare 图像模型安全评估](../../../articles/openai/2026/908cdd2f363a7c16989b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum：生命科学前沿推理模型的生物能力评估与部署防护报告](../../../articles/openai/2026/5192656040346573963c/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |

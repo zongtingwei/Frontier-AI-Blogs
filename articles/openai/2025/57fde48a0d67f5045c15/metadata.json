@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:04:36.523Z",
   "title": "Introducing data residency in Europe",
   "published_at": "2025-02-05",
-  "last_attempt_at": "2026-11-18T03:06:45+00:00",
+  "last_attempt_at": "2026-11-18T04:35:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-data-residency-in-europe",
@@ -23,13 +23,13 @@
   ],
   "language": "en-US",
   "content_hash": "3c2e593ebfd411fd9d9d9d71e36c7464ed85341c6c0ac8c35615aec9d76c0770",
-  "word_count": 602,
+  "word_count": 707,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-data-residency-in-europe",
-  "last_checked_at": "2026-11-16T08:41:40+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-data-residency-in-europe",
+  "last_checked_at": "2026-11-18T04:35:51+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:23+00:00",
@@ -46,6 +46,5 @@
   "page_published_at": "2025-02-05",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-17T23:03:12.342Z",
   "title": "Introducing Lockdown Mode and Elevated Risk labels in ChatGPT",
   "published_at": "2026-02-13",
-  "last_attempt_at": "2026-11-18T03:06:16+00:00",
+  "last_attempt_at": "2026-11-18T04:35:34+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "5a725ccb432ffb4352d7d200f1df2a49141a6625f66829086299f4bdca447433",
-  "word_count": 1006,
+  "word_count": 1155,
   "tags": [
     "llm"
   ],
@@ -33,8 +33,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
-  "last_checked_at": "2026-11-16T08:40:59+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt",
+  "last_checked_at": "2026-11-18T04:35:36+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:50+00:00",
@@ -51,6 +51,5 @@
   "page_published_at": "2026-02-13",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

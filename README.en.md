@@ -23,7 +23,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/openai.svg" width="56" height="56" alt="OpenAI" /></p>
 <h3 align="center">OpenAI</h3>
-<p align="center"><strong data-company="openai">1,496 blogs</strong></p>
+<p align="center"><strong data-company="openai">1,506 blogs</strong></p>
 <p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=openai">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">

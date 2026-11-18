@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:46.040Z",
   "title": "How Endava builds an agentic organization with Codex",
   "published_at": "2026-05-28",
-  "last_attempt_at": "2026-11-18T03:06:01+00:00",
+  "last_attempt_at": "2026-11-18T04:35:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/endava",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "48bd74c231a926b0930cf4574ab31c3ad6c6f1c4f913c9510950eaeedc0cdfaf",
-  "word_count": 787,
+  "word_count": 827,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/endava",
-  "last_checked_at": "2026-11-13T05:05:25+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/endava",
+  "last_checked_at": "2026-11-18T04:35:26+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:25+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2026-05-28",
   "classification_input_hash": "e081f2cc19872e15b28c4f568ac61d3d62a69ac1f6f1718233e5d16b5f25575c",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-05-28",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -2,7 +2,7 @@
   "id": "3b3be741a87f5e2153e6",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-18T03:02:04+00:00",
   "url": "https://openai.com/index/introducing-openai-for-chile",
   "discovered_via": [
@@ -15,7 +15,35 @@
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:24+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-openai-for-chile",
-  "path": "articles/openai/2026/3b3be741a87f5e2153e6"
+  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/3b3be741a87f5e2153e6",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-openai-for-chile",
+  "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-17",
+  "content_hash": "c8b76b9325ffc385f5188f38732635df58ff794bb2d44afece38b579e139b4d5",
+  "word_count": 524,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/introducing-openai-for-chile",
+  "last_checked_at": "2026-11-18T04:34:08+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-18T04:34:08+00:00",
+  "content_updated_at": "2026-11-18T04:34:08+00:00"
 }

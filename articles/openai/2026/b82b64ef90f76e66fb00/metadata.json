@@ -2,20 +2,48 @@
   "id": "b82b64ef90f76e66fb00",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-18T03:02:04+00:00",
   "url": "https://openai.com/business/customer-stories/revolut",
   "discovered_via": [
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-18T02:57:38.756Z",
+  "sitemap_lastmod": "2026-11-18T04:03:06.717Z",
   "title": "How Revolut raises ambition without lowering the bar",
   "published_at": "2026-11-16",
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:25+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/revolut",
-  "path": "articles/openai/2026/b82b64ef90f76e66fb00"
+  "last_attempt_at": "2026-11-18T04:34:08+00:00",
+  "last_error": null,
+  "path": "articles/openai/2026/b82b64ef90f76e66fb00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/revolut",
+  "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-16",
+  "content_hash": "dd4a3b1e08308b3a5fe6cb35d748d0052184fa7727c0f3d490b5d99070365041",
+  "word_count": 1734,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/revolut",
+  "last_checked_at": "2026-11-18T04:34:11+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-18T04:34:11+00:00",
+  "content_updated_at": "2026-11-18T04:34:11+00:00"
 }

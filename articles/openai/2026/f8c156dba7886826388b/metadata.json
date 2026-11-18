@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-17T23:52:54.837Z",
   "title": "Securing our frontier model training environment",
   "published_at": "2026-10-23",
-  "last_attempt_at": "2026-11-18T03:05:03+00:00",
+  "last_attempt_at": "2026-11-18T04:34:39+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/securing-our-frontier-model-training-environment",
@@ -32,7 +32,7 @@
   ],
   "language": "en-US",
   "content_hash": "b241acd345281da6e9d97a401542094e3438dba0378c3db1187abf8d2a2cd39f",
-  "word_count": 3094,
+  "word_count": 3406,
   "tags": [
     "llm"
   ],
@@ -41,8 +41,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-  "last_checked_at": "2026-11-16T08:39:48+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/securing-our-frontier-model-training-environment",
+  "last_checked_at": "2026-11-18T04:34:41+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:37+00:00",
@@ -91,6 +91,5 @@
   "page_published_at": "2026-10-23",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

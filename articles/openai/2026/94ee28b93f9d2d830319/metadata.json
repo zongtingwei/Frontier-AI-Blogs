@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:14.870Z",
   "title": "How Block is building AI-powered security with OpenAI technology",
   "published_at": "2026-10-14",
-  "last_attempt_at": "2026-11-18T03:05:12+00:00",
+  "last_attempt_at": "2026-11-18T04:34:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/block-ai-powered-security",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "4d3df758ca5c90ddb1bec9e59b9e30071d5fe3019ea9f22a7d8148f82596b6c4",
-  "word_count": 1083,
+  "word_count": 1142,
   "tags": [
     "llm",
     "productivity"
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/block-ai-powered-security",
-  "last_checked_at": "2026-11-13T05:09:45+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/block-ai-powered-security",
+  "last_checked_at": "2026-11-18T04:34:49+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:45+00:00",
@@ -44,5 +44,13 @@
   "feed_published_at": "2026-10-14",
   "classification_input_hash": "5a72e1b43b1afe512d15972ca8133431b7fc99678e5bdd47644d3c8c592e7025",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-10-14",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

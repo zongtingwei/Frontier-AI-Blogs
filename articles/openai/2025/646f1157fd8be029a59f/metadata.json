@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-17T23:03:09.132Z",
   "title": "Introducing OpenAI o3 and o4-mini",
   "published_at": "2025-04-16",
-  "last_attempt_at": "2026-11-18T03:06:41+00:00",
+  "last_attempt_at": "2026-11-18T04:35:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-o3-and-o4-mini",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "0bc9600e8a08e2b1c671b9f6be6d4599601a157c1ccb345571a7e61fd9456db9",
-  "word_count": 2915,
+  "word_count": 3239,
   "tags": [
     "llm"
   ],
@@ -35,8 +35,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-o3-and-o4-mini",
-  "last_checked_at": "2026-11-16T08:41:38+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-o3-and-o4-mini",
+  "last_checked_at": "2026-11-18T04:35:48+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:51+00:00",
@@ -61,6 +61,5 @@
   "page_published_at": "2025-04-16",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

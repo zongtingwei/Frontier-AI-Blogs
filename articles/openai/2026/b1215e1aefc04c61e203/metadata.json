@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:02:38.062Z",
   "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
   "published_at": "2026-10-21",
-  "last_attempt_at": "2026-11-18T03:05:06+00:00",
+  "last_attempt_at": "2026-11-18T04:34:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
@@ -23,13 +23,13 @@
   ],
   "language": "en-US",
   "content_hash": "73e27f71ebfce4062fdee4681cbb3ddd8ce187457e828f81790aa3f294bcea33",
-  "word_count": 527,
+  "word_count": 598,
   "tags": [],
   "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-  "last_checked_at": "2026-11-16T08:39:52+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/chatgpt-ads-expands-26-new-countries",
+  "last_checked_at": "2026-11-18T04:34:44+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:50+00:00",
@@ -46,6 +46,5 @@
   "page_published_at": "2026-10-21",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

@@ -4,11 +4,36 @@
 
 English summaries and archived originals. Chinese summaries are linked separately.
 
-## Newly archived · 0
+## Newly archived · 10
 
-No blog posts.
+<details>
+<summary><strong>2026-11</strong> · 10 blog posts</summary>
 
-## Revised blog posts · 1
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;17 | [Astra for Law leads in legal intelligence](../../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/original.md) | [↗](https://openai.com/index/astra-law-6-2) | — |
+| 2026&#8209;11&#8209;17 | [Introducing OpenAI for Chile](../../../../articles/openai/2026/3b3be741a87f5e2153e6/original.md) | [↗](https://openai.com/index/introducing-openai-for-chile) | — |
+| 2026&#8209;11&#8209;17 | [Introducing ChatGPT for Sales](../../../../articles/openai/2026/3047d7657748ea760feb/original.md) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) | — |
+| 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](../../../../articles/openai/2026/0e7f690aa4ff229bd2e8/original.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | — |
+| 2026&#8209;11&#8209;16 | [LVMH’s Media Division announces strategic partnership with OpenAI](../../../../articles/openai/2026/ff7833693fa2a06713dc/original.md) | [↗](https://openai.com/index/lvmh-media-division-partnership) | — |
+| 2026&#8209;11&#8209;16 | [Strengthening the fight against online child sexual abuse with new tools and support](../../../../articles/openai/2026/dd659f011024f04f24b0/original.md) | [↗](https://openai.com/index/strengthening-online-child-safety) | — |
+| 2026&#8209;11&#8209;16 | [Science at the frontier](../../../../articles/openai/2026/d91fd06de7b8771ee8ad/original.md) | [↗](https://openai.com/index/science-at-the-frontier) | — |
+| 2026&#8209;11&#8209;16 | [How Revolut raises ambition without lowering the bar](../../../../articles/openai/2026/b82b64ef90f76e66fb00/original.md) | [↗](https://openai.com/business/customer-stories/revolut) | — |
+| 2026&#8209;11&#8209;16 | [At Holiday Extras, dots get to work before anyone asks](../../../../articles/openai/2026/3d4aeac88b69acfaa9cd/original.md) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) | — |
+| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](../../../../articles/openai/2026/2d7a5d6b20fff3cd431e/original.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | — |
+
+</details>
+
+## Revised blog posts · 2
+
+<details>
+<summary><strong>2026-11</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](../../../../articles/openai/2026/7d4d71d056da02862d0b/original.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) | — |
+
+</details>
 
 <details>
 <summary><strong>2026-09</strong> · 1 blog post</summary>

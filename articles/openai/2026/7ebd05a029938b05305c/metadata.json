@@ -1,0 +1,53 @@
+{
+  "id": "7ebd05a029938b05305c",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "GPT-6.2 System Card",
+  "description": null,
+  "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+  "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+  "final_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+  "aliases": [
+    "https://deploymentsafety.openai.com/gpt-6-2-astra-sol",
+    "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf"
+  ],
+  "published_at": "2026-11-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/7ebd05a029938b05305c",
+  "content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+  "file_hash": "1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400",
+  "file_path": "files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf",
+  "pages": 119,
+  "extraction_quality": {
+    "pages": 119,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400",
+      "content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+      "path": "files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf",
+      "archived_at": "2026-11-18T04:37:54+00:00"
+    }
+  ],
+  "word_count": 35426,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-18T04:37:12+00:00",
+  "first_archived_at": "2026-11-18T04:37:54+00:00",
+  "last_checked_at": "2026-11-18T04:37:54+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deploymentsafety.openai.com/",
+    "https://deploymentsafety.openai.com/sitemap.xml"
+  ],
+  "content_updated_at": "2026-11-18T04:37:54+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-18T04:37:54+00:00"
+}

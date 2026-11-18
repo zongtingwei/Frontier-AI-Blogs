@@ -6,7 +6,7 @@ Source: https://openai.com/index/introducing-chatgpt-wallet
 
 Building trusted agentic payments with networks, banks, and businesses.
 
-We’re introducing ChatGPT Wallet, setting a new bar for secure payments by agents. It’s the first wallet that lets agents pay without access to users’ actual card details and that requires a security check for every purchase, while also preserving existing card rewards and protections for eligible disputes. Built in partnership with American Express, Mastercard, and Visa, ChatGPT Wallet will initially be available through [<u>dots</u>](https://openai.com/index/introducing-dots/) for ChatGPT Pro subscribers in the US. Alongside ChatGPT Wallet, we’re releasing tools and guidance to help businesses support customers using agents.
+We’re introducing ChatGPT Wallet, setting a new bar for secure payments by agents. It’s the first wallet that lets agents pay without access to users’ actual card details and that requires a security check for every purchase, while also preserving existing card rewards and protections for eligible disputes. Built in partnership with American Express, Chase, Mastercard, and Visa, ChatGPT Wallet will initially be available through [<u>dots</u>](https://openai.com/index/introducing-dots/) for ChatGPT Pro subscribers in the US. Alongside ChatGPT Wallet, we’re releasing tools and guidance to help businesses support customers using agents.
 
 1.2B people use ChatGPT each week, and many of them turn to it to research products, compare options, and decide what to buy. With ChatGPT Wallet, we’re now helping people complete purchases, and giving their agents a way to pay that businesses can accept with their existing systems.
 

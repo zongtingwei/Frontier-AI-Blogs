@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:43.901Z",
   "title": "LY Corporation",
   "published_at": "2025-03-12",
-  "last_attempt_at": "2026-11-18T03:06:44+00:00",
+  "last_attempt_at": "2026-11-18T04:35:47+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ly-corporation",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "8000e3115eaccde404162991e24a250a7c5bfb674e59ea007b4568e640b2361e",
-  "word_count": 853,
+  "word_count": 900,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ly-corporation",
-  "last_checked_at": "2026-11-13T05:13:05+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ly-corporation",
+  "last_checked_at": "2026-11-18T04:35:49+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:05+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2025-03-12",
   "classification_input_hash": "61851a83f12247ef46d1482056e8b977209805784f60f53846be9530fc52aad9",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -2,10 +2,11 @@
   "id": "2d7a5d6b20fff3cd431e",
   "source": "openai",
   "publisher": "openai",
-  "status": "pending",
+  "status": "archived",
   "first_seen_at": "2026-11-17T05:09:49+00:00",
   "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
   "discovered_via": [
+    "https://openai.com/news/",
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/",
@@ -17,8 +18,35 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T03:04:26+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+  "last_attempt_at": "2026-11-18T04:34:09+00:00",
+  "last_error": null,
   "path": "articles/openai/2026/2d7a5d6b20fff3cd431e",
-  "needs_recheck": true
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+  "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-16",
+  "content_hash": "2793c20642361101e1624eb1f6f80742a38fb447bcf5e12fa665c015cbc53915",
+  "word_count": 939,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+  "last_checked_at": "2026-11-18T04:34:12+00:00",
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-18T04:34:12+00:00",
+  "content_updated_at": "2026-11-18T04:34:12+00:00"
 }

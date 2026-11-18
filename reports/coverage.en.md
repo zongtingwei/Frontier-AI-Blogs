@@ -2,11 +2,11 @@
 
 [Home](../README.en.md) · [Chinese page](coverage.md)
 
-**9,688 archived blog posts**.
+**9,698 archived blog posts**.
 
 | Company | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| [OpenAI](../indexes/en/openai/README.md) | 1,496 | 1,496 | 1,496 |
+| [OpenAI](../indexes/en/openai/README.md) | 1,506 | 1,495 | 1,495 |
 | [Anthropic](../indexes/en/anthropic/README.md) | 1,236 | 1,236 | 1,236 |
 | [Google](../indexes/en/google/README.md) | 6,786 | 6,786 | 6,786 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 85 | 85 | 85 |

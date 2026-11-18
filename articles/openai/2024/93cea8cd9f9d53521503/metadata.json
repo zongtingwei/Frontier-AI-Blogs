@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:22.569Z",
   "title": "Morgan Stanley uses AI evals to shape the future of financial services",
   "published_at": "2024-12-04",
-  "last_attempt_at": "2026-11-18T03:06:48+00:00",
+  "last_attempt_at": "2026-11-18T04:35:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/morgan-stanley",
@@ -34,8 +34,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/morgan-stanley",
-  "last_checked_at": "2026-11-17T05:11:43+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/morgan-stanley",
+  "last_checked_at": "2026-11-18T04:35:52+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:43+00:00",
@@ -52,6 +52,5 @@
   ],
   "page_published_at": null,
   "extractor_version": 2,
-  "content_quality": "extracted",
-  "needs_recheck": true
+  "content_quality": "extracted"
 }

@@ -9,7 +9,7 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
-  "final_url": "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
+  "final_url": "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
   "aliases": [
     "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
     "https://www-cdn.anthropic.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf"
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:57+00:00",
-  "last_checked_at": "2026-11-17T05:13:02+00:00",
+  "last_checked_at": "2026-11-18T04:37:27+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/early-progress-drug-development"

@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-17T23:52:41.032Z",
   "title": "LifeVal",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-11-18T03:04:52+00:00",
+  "last_attempt_at": "2026-11-18T04:34:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/lifeval",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "79ed59e27f614da17e5152507184d600fc30c7318aa794e5fa381b20b2a73c26",
-  "word_count": 463,
+  "word_count": 481,
   "tags": [
     "llm",
     "productivity"
@@ -36,8 +36,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/lifeval",
-  "last_checked_at": "2026-11-16T08:39:40+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/lifeval",
+  "last_checked_at": "2026-11-18T04:34:33+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:27+00:00",
@@ -58,6 +58,5 @@
   "page_published_at": "2026-11-02",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

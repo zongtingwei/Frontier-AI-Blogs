@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:47:48.485Z",
   "title": "Heimstaden is changing residential real estate management with AI",
   "published_at": "2026-11-03",
-  "last_attempt_at": "2026-11-18T03:04:48+00:00",
+  "last_attempt_at": "2026-11-18T04:34:27+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/heimstaden",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "7f1a65b23e3d2a37534765bf0e5328aa0b911f7ff9ba1ac31b3c505d35385be2",
-  "word_count": 1176,
+  "word_count": 1221,
   "tags": [
     "productivity"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/heimstaden",
-  "last_checked_at": "2026-11-13T05:13:46+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/heimstaden",
+  "last_checked_at": "2026-11-18T04:34:30+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:46+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2026-11-03",
   "classification_input_hash": "e5d40c0293663f7ffdf19aab1641973caa7fc880ef6e1117546509087cf171a7",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-11-03",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

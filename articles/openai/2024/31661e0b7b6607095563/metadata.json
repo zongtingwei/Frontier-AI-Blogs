@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:03:06.144Z",
   "title": "Introducing improvements to the fine-tuning API and expanding our custom models program",
   "published_at": "2024-04-04",
-  "last_attempt_at": "2026-11-18T03:06:53+00:00",
+  "last_attempt_at": "2026-11-18T04:35:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "57363f4b5ad399ee8028e009b0703131267f95ebc22ed36cbc9537f3d401d6ed",
-  "word_count": 1204,
+  "word_count": 1412,
   "tags": [
     "llm"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
-  "last_checked_at": "2026-11-13T05:05:44+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program",
+  "last_checked_at": "2026-11-18T04:35:55+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:44+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2024-04-04",
   "classification_input_hash": "c6460790f27300923af1cdfaa2ab888d6122417e8f6a0eaa904a1438af0e2ed5",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2024-04-04",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

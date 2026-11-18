@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-17T23:56:25.188Z",
   "title": "Introducing the Stateful Runtime Environment for Agents in Amazon Bedrock",
   "published_at": "2026-02-27",
-  "last_attempt_at": "2026-11-18T03:06:15+00:00",
+  "last_attempt_at": "2026-11-18T04:35:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "d191d15699f93ebaab09b5de902e088ca1070ee76ea1cf57e25b054124d71651",
-  "word_count": 378,
+  "word_count": 387,
   "tags": [
     "llm"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
-  "last_checked_at": "2026-11-13T05:06:11+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-the-stateful-runtime-environment-for-agents-in-amazon-bedrock",
+  "last_checked_at": "2026-11-18T04:35:36+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:06:11+00:00",
@@ -42,5 +42,13 @@
   "feed_published_at": "2026-02-27",
   "classification_input_hash": "72197fbdc602af2efe938f6471f99cfa6ebcc0e980c5096971dfbacdf2d8504e",
   "aliases": [],
-  "needs_recheck": true
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-02-27",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

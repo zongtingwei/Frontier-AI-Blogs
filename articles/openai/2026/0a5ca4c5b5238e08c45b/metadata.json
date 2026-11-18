@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-17T23:52:31.632Z",
   "title": "How to manage AI investments in the agentic era",
   "published_at": "2026-07-14",
-  "last_attempt_at": "2026-11-18T03:05:49+00:00",
+  "last_attempt_at": "2026-11-18T04:35:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "895444e579f306cc0441ec299bbbbe4f1162ac6d05c456b54a95984e76211803",
-  "word_count": 1032,
+  "word_count": 1221,
   "tags": [
     "llm",
     "productivity"
@@ -35,8 +35,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
-  "last_checked_at": "2026-11-16T08:40:28+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/managing-ai-investments-in-agentic-era",
+  "last_checked_at": "2026-11-18T04:35:18+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:06+00:00",
@@ -53,6 +53,5 @@
   "page_published_at": "2026-07-14",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }

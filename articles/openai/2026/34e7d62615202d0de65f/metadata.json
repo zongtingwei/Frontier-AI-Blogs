@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-18T01:53:19.622Z",
   "title": "How Cisco defends at machine speed with OpenAI",
   "published_at": "2026-11-03",
-  "last_attempt_at": "2026-11-18T03:04:50+00:00",
+  "last_attempt_at": "2026-11-18T04:34:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/cisco-cyber",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "038bfdc04169ecfc1d5497218b26fcc9279b57f16777ccb3fa4ef68a171d9429",
-  "word_count": 565,
+  "word_count": 594,
   "tags": [
     "llm"
   ],
@@ -32,8 +32,8 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cisco-cyber",
-  "last_checked_at": "2026-11-16T08:39:38+00:00",
-  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/cisco-cyber",
+  "last_checked_at": "2026-11-18T04:34:31+00:00",
+  "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:55+00:00",
@@ -50,6 +50,5 @@
   "page_published_at": "2026-11-03",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": [],
-  "needs_recheck": true
+  "aliases": []
 }
