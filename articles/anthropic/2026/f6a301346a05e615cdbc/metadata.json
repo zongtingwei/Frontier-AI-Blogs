@@ -9,12 +9,12 @@
     "https://www.anthropic.com/institute",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-13T17:02:43.414Z",
+  "sitemap_lastmod": "2026-11-17T17:03:42.375Z",
   "title": "LLMs are making formal software verification feasible at a much larger scale",
-  "last_attempt_at": "2026-11-14T03:27:16+00:00",
+  "last_attempt_at": "2026-11-18T03:05:04+00:00",
   "published_at": "2026-10-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-13",
+  "modified_at": "2026-11-17",
   "canonical_url": "https://www.anthropic.com/research/formal-verification",
   "description": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
   "author": {
@@ -33,24 +33,24 @@
     "https://www.astree.ens.fr/papers/astree_airbus_sas2007.pdf"
   ],
   "language": "en",
-  "content_hash": "5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5",
-  "word_count": 3834,
+  "content_hash": "b0e1dbbba706b5cb304f4ebfcf3bb3f430bf34ccf1249bbb175e4055c0f3838d",
+  "word_count": 4294,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously",
-    "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees"
+    "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously.",
+    "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/formal-verification",
-  "last_checked_at": "2026-11-14T03:27:18+00:00",
+  "last_checked_at": "2026-11-18T03:05:09+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:33+00:00",
-  "content_updated_at": "2026-11-14T03:27:18+00:00",
+  "content_updated_at": "2026-11-18T03:05:09+00:00",
   "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
   "resource_links": [
     {
@@ -100,6 +100,6 @@
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "classification_input_hash": "a6d07fffc030bc4e40f8d26550aa39a13604a0b749e11254041917d0b1cca0c0",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "2f12b46e63a749c4ee14a0f07139fa7950c58a52074541b61fec9c9ac8d8231d"
 }

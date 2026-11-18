@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:05:46.492Z",
+  "sitemap_lastmod": "2026-11-17T23:52:40.357Z",
   "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
   "published_at": "2026-11-06",
-  "last_attempt_at": "2026-11-16T08:39:31+00:00",
+  "last_attempt_at": "2026-11-18T03:04:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/partnering-with-hacktron",
@@ -30,7 +30,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/partnering-with-hacktron",
   "last_checked_at": "2026-11-16T08:39:33+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/partnering-with-hacktron",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:12+00:00",
@@ -47,5 +47,6 @@
   "page_published_at": "2026-11-06",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

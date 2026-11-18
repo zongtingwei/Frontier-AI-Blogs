@@ -1,8 +1,8 @@
-# The era of autonomous attacks has arrived.
+# Outpace automated cyber threats with security built for nonstop defense.
 
 Source: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026
 
-# The era of autonomous attacks has arrived.
+# Outpace automated cyber threats with security built for nonstop defense.
 
 Imagine a hacker that doesn’t eat, sleep, or get tired, and never stops searching for a way in.
 

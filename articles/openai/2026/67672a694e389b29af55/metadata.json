@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-17T01:21:07.694Z",
+  "sitemap_lastmod": "2026-11-17T23:47:45.643Z",
   "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
   "published_at": "2026-11-12",
   "feed_published_at": "2026-11-12",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:11:01+00:00",
+  "last_attempt_at": "2026-11-18T03:04:38+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/customer-stories/amplitude",
   "description": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
@@ -39,7 +39,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/customer-stories/amplitude",
   "last_checked_at": "2026-11-17T05:11:02+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/amplitude",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:30+00:00",
@@ -52,5 +52,6 @@
     }
   ],
   "classification_input_hash": "beed16114176385b1851fe1c72f470ed66d81d8a58410ae746f67e6841958286",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

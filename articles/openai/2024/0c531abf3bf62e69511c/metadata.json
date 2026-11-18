@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-05T01:11:23.903Z",
+  "sitemap_lastmod": "2026-11-17T23:56:18.994Z",
   "title": "Minnesota’s Enterprise Translation Office uses ChatGPT to bridge language gaps",
   "published_at": "2024-09-26",
-  "last_attempt_at": "2026-11-13T05:04:10+00:00",
+  "last_attempt_at": "2026-11-18T03:06:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/state-of-minnesota",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "ef4570bac8c0bbf87c4b79f6021f6cd9f231eb0864c8810cf8e80601ae067e6d",
-  "word_count": 1095,
+  "word_count": 1161,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/state-of-minnesota",
-  "last_checked_at": "2026-11-13T05:04:12+00:00",
+  "last_checked_at": "2026-11-18T03:06:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2024/0c531abf3bf62e69511c",
   "feed_published_at": "2024-09-26",
   "classification_input_hash": "9d991a2752dfba4e29e54ea211f33ed87203f639c3abeaa15b3a850a97b4623c",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

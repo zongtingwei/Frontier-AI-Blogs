@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-16T18:39:11.349Z",
+  "sitemap_lastmod": "2026-11-17T23:52:20.049Z",
   "title": "Accelerating scientific discovery with ChatGPT for Academic Researchers",
   "published_at": "2026-07-29",
-  "last_attempt_at": "2026-11-17T05:11:26+00:00",
+  "last_attempt_at": "2026-11-18T03:05:46+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/chatgpt-for-academic-researchers",
@@ -27,11 +27,19 @@
   "language": "en-US",
   "content_hash": "c4c54327633fd0855ecdc47a478416b63e2384b708727cdbf9fd0d0b3be96a03",
   "word_count": 1264,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "On FrontierMath Tier 4, which measures research-level mathematical reasoning, GPT‑5.6 Sol scores 83%, compared with 72.5% for GPT‑5.5.",
+    "productivity": "Researchers use ChatGPT and Codex across nearly every stage of scientific work. ChatGPT helps researchers interrogate ideas, acquire knowledge, generate hypotheses, and communicate their findings.",
+    "life-sciences": "Researchers can use more than 75 life science skills spanning genetics, genomics, sequencing, single-cell analysis, protein modeling, and drug discovery."
+  },
+  "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/chatgpt-for-academic-researchers",
-  "last_checked_at": "2026-11-17T05:11:29+00:00",
+  "last_checked_at": "2026-11-18T03:05:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -52,5 +60,6 @@
   ],
   "page_published_at": "2026-07-29",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "classification_input_hash": "f05aa5465f70cc62ea545daee113e34895ca12c96da659391282da67de681027"
 }

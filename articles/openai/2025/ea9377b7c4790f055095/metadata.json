@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-04T23:27:04.462Z",
+  "sitemap_lastmod": "2026-11-17T23:56:43.901Z",
   "title": "LY Corporation",
   "published_at": "2025-03-12",
-  "last_attempt_at": "2026-11-13T05:13:02+00:00",
+  "last_attempt_at": "2026-11-18T03:06:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ly-corporation",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ly-corporation",
   "last_checked_at": "2026-11-13T05:13:05+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ly-corporation",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:05+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2025/ea9377b7c4790f055095",
   "feed_published_at": "2025-03-12",
   "classification_input_hash": "61851a83f12247ef46d1482056e8b977209805784f60f53846be9530fc52aad9",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

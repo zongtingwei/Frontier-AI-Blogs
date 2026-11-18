@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:52.322Z",
+  "sitemap_lastmod": "2026-11-17T21:23:57.502Z",
   "title": "VfL Wolfsburg turns ChatGPT into a club-wide capability",
   "published_at": "2026-03-05",
-  "last_attempt_at": "2026-11-13T05:05:23+00:00",
+  "last_attempt_at": "2026-11-18T03:06:15+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/vfl-wolfsburg",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/vfl-wolfsburg",
   "last_checked_at": "2026-11-13T05:05:26+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/vfl-wolfsburg",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:26+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/2b1ea71bf0b9ebc053c7",
   "feed_published_at": "2026-03-05",
   "classification_input_hash": "9b249e7aaa4f46a646a2fef9108e1d728c3dca027f7d4e97ed4b2f06596ee5c4",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

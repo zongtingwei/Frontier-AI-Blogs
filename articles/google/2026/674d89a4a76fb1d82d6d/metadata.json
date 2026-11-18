@@ -10,7 +10,7 @@
   ],
   "sitemap_lastmod": "2026-11-16",
   "aliases": [],
-  "last_attempt_at": "2026-11-17T05:10:53+00:00",
+  "last_attempt_at": "2026-11-18T03:04:31+00:00",
   "title": "Transform notes, research, and sources into interactive sites with Gemini Notebook.",
   "published_at": "2026-11-16",
   "date_source": "structured_metadata",
@@ -29,14 +29,21 @@
   "extractor_version": 2,
   "content_quality": "short_page",
   "final_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites",
-  "last_checked_at": "2026-11-17T05:10:54+00:00",
+  "last_checked_at": "2026-11-18T03:04:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "simply type “make me a site” in your Gemini Notebook chat along with a description of what you want to build for work or study",
+    "productivity": "Interactive dashboards to explore your data, such as quarterly sales performance."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:54+00:00",
   "content_updated_at": "2026-11-17T05:10:54+00:00",
-  "path": "articles/google/2026/674d89a4a76fb1d82d6d"
+  "path": "articles/google/2026/674d89a4a76fb1d82d6d",
+  "classification_input_hash": "cadf0068c9d69631271ff9aeaa57e1e515ad162d69fa1013d88ebdf6cf75f6ae"
 }

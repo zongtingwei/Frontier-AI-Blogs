@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/anthropic/README.md)
 
-共 **1,231 篇中文摘要**。
+共 **1,236 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,22 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 812 |
-| [办公与生产力](productivity.md) | 708 |
+| [大模型技术与能力](llm.md) | 815 |
+| [办公与生产力](productivity.md) | 711 |
 | [生物医药与生命科学](life-sciences.md) | 70 |
 
 ## 按年份浏览
 
-[2026（478）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（398）](by-year/undated.md)
+[2026（482）](by-year/2026.md) · [2025（225）](by-year/2025.md) · [2024（69）](by-year/2024.md) · [2023（46）](by-year/2023.md) · [2022（12）](by-year/2022.md) · [2021（3）](by-year/2021.md) · [未标注日期（399）](by-year/undated.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [用 chaos loop 在发布前加固 Claude Docs 服务](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) |
+| 2026&#8209;11&#8209;17 | [Claude Platform 推出关联计费（Linked Billing）测试版](../../../articles/anthropic/2026/9434292048106a1c3b9a/README.md) | [↗](https://claude.com/resources/articles/linked-billing-on-claude-platform) |
+| 2026&#8209;11&#8209;16 | [Claude Code 团队的代码验证方法解析](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) |
+| 2026&#8209;11&#8209;16 | [Anthropic 缩短协同漏洞披露（CVD）政策时限](../../../articles/anthropic/2026/4e6009943a7de781fd19/README.md) | [↗](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) |
 | 2026&#8209;11&#8209;13 | [如何构建可靠的 AI 安全评测](../../../articles/anthropic/2026/3007f82c38138e35a867/README.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) |
 | 2026&#8209;11&#8209;13 | [构建 always-on 智能体的五大核心原语](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) |
 | 2026&#8209;11&#8209;13 | [初创企业 Claude Tag 使用指南](../../../articles/anthropic/2026/0c8cda120d5678536a4a/README.md) | [↗](https://claude.com/resources/articles/claude-tag-guide-for-startups) |
@@ -32,7 +36,3 @@
 | 2026&#8209;11&#8209;12 | [推出 Claude for Manufacturing 制造业插件](../../../articles/anthropic/2026/bc121fc85136463b8bfd/README.md) | [↗](https://claude.com/resources/articles/claude-for-manufacturing) |
 | 2026&#8209;11&#8209;12 | [推出 Claude Meetings](../../../articles/anthropic/2026/779abe288b1c01daf6b7/README.md) | [↗](https://claude.com/resources/articles/claude-meetings) |
 | 2026&#8209;11&#8209;12 | [将 Claude Opus 5.5 作为日常知识工作的主力模型](../../../articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.md) | [↗](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work) |
-| 2026&#8209;11&#8209;11 | [一起反而更差：多用户、多智能体团队的性能如何失效](../../../articles/anthropic/2026/23e8ac3f97dad8c18289/README.md) | [↗](https://alignment.anthropic.com/2026/worse-together) |
-| 2026&#8209;11&#8209;10 | [用干净数据稀释投毒微调数据，可能反而增强其效果](../../../articles/anthropic/2026/a91f693ccfefbc443422/README.md) | [↗](https://alignment.anthropic.com/2026/homeopathic-learning) |
-| 2026&#8209;11&#8209;10 | [Anthropic 启动拟议首次公开募股路演](../../../articles/anthropic/2026/84757a8b6e04ab0dc5be/README.md) | [↗](https://www.anthropic.com/news/roadshow-launch) |
-| 2026&#8209;11&#8209;10 | [Curative 如何利用 Claude 智能体建设全国医疗服务机构网络](../../../articles/anthropic/2026/6f42239c080ae4968575/README.md) | [↗](https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude) |

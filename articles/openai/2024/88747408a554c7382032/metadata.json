@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:56.203Z",
+  "sitemap_lastmod": "2026-11-17T23:56:40.904Z",
   "title": "Data-driven beauty: How The Estée Lauder Companies unlocks insights with ChatGPT",
   "published_at": "2024-11-13",
-  "last_attempt_at": "2026-11-13T05:09:13+00:00",
+  "last_attempt_at": "2026-11-18T03:06:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/estee-lauder",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/estee-lauder",
   "last_checked_at": "2026-11-13T05:09:16+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/estee-lauder",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:09:16+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2024/88747408a554c7382032",
   "feed_published_at": "2024-11-13",
   "classification_input_hash": "0a9d91ca3c368fa4c754058590ce44c189fe3671a8bda94ebc7b102623e327fc",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

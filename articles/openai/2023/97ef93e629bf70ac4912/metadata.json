@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:29.556Z",
+  "sitemap_lastmod": "2026-11-18T00:09:03.780Z",
   "title": "GPT‑4 is OpenAI’s most advanced system, producing safer and more useful responses",
   "published_at": "2023-03-14",
-  "last_attempt_at": "2026-11-13T05:15:40+00:00",
+  "last_attempt_at": "2026-11-18T03:06:58+00:00",
   "last_error": null,
   "path": "articles/openai/2023/97ef93e629bf70ac4912",
   "feed_published_at": "2023-03-14",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2023-03-14",
   "content_hash": "f9893f27cd36487480685c6f0ac0df1f1c2511994d4cdca5587a0eedb867ccca",
-  "word_count": 302,
+  "word_count": 343,
   "tags": [
     "llm"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-4",
-  "last_checked_at": "2026-11-13T05:15:43+00:00",
+  "last_checked_at": "2026-11-18T03:07:02+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:43+00:00",
   "content_updated_at": "2026-11-13T05:15:43+00:00",
   "classification_input_hash": "29cf87dfe60ac2e9f27ad95562fb649133951d562eb72000a9dc72f566d05d75",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

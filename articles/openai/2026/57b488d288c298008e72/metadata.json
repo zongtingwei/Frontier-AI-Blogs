@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:12.023Z",
+  "sitemap_lastmod": "2026-11-18T01:53:18.722Z",
   "title": "AdventHealth advances whole-person care with OpenAI",
   "published_at": "2026-05-21",
-  "last_attempt_at": "2026-11-13T05:07:17+00:00",
+  "last_attempt_at": "2026-11-18T03:06:03+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/adventhealth",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/adventhealth",
   "last_checked_at": "2026-11-13T05:07:20+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/adventhealth",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:20+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/57b488d288c298008e72",
   "feed_published_at": "2026-05-21",
   "classification_input_hash": "bebc45791f8532e2afede51dacb2ad9420daecb9b4980514cbf79e0adbd8aad7",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

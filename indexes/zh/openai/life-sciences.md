@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/life-sciences.md)
 
-共 68 篇中文摘要。
+共 71 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 37 |
+| [2026](#2026) | 40 |
 | [2025](#2025) | 13 |
 | [2024](#2024) | 15 |
 | [2023](#2023) | 1 |
@@ -17,13 +17,15 @@
 ## 2026
 
 <details>
-<summary>查看 37 篇博客</summary>
+<summary>查看 40 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 3 篇</summary>
+<summary><strong>2026-11</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新增计算机使用代理、临床搜索改进与 20 多个医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
+| 2026&#8209;11&#8209;16 | [OpenAI 介绍面向医疗团队的计算机使用智能体及评测结果](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
 | 2026&#8209;11&#8209;10 | [帮助照护者在日常生活中使用 AI](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) |
 | 2026&#8209;11&#8209;10 | [推进语音智能体：四个 GPT‑Live 应用的构建实践](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) |
 | 2026&#8209;11&#8209;06 | [AI 能否可靠解读日常湿实验数据？](../../../articles/openai/2026/5f721228af3682c2417b/README.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) |
@@ -65,10 +67,11 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 3 篇</summary>
+<summary><strong>2026-07</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers 学术研究者免费计划介绍](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;23 | [ChatGPT 推出 Health 健康功能](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |
 | 2026&#8209;07&#8209;09 | [OpenAI 生物安全漏洞赏金计划](../../../articles/openai/2026/07aa5a8a45a2217e5772/README.md) | [↗](https://openai.com/index/bio-bug-bounty) |

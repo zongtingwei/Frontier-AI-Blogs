@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_attempt_at": "2026-11-18T03:04:31+00:00",
   "description": null,
   "author": null,
   "resources": [],
@@ -29,14 +29,15 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/more-detail-google-classroom-log-events-admin.html",
-  "last_checked_at": "2026-11-17T05:10:52+00:00",
+  "last_checked_at": "2026-11-18T03:04:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:52+00:00",
   "content_updated_at": "2026-11-17T05:10:52+00:00",
-  "path": "articles/google/2026/d42b19798345669fda70"
+  "path": "articles/google/2026/d42b19798345669fda70",
+  "classification_input_hash": "2242f54964fefac6654d7f8e19e3862ed62f5feed7f2dca66ac4813c01f3b16c"
 }

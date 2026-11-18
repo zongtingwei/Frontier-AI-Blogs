@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 803 篇中文摘要。
+共 807 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 331 |
+| [2026](#2026) | 335 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,13 +24,16 @@
 ## 2026
 
 <details>
-<summary>查看 331 篇博客</summary>
+<summary>查看 335 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 24 篇</summary>
+<summary><strong>2026-11（1–25 / 27）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;16 | [OpenAI介绍首批嵌入式独立安全评估安排](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) |
+| 2026&#8209;11&#8209;16 | [ChatGPT for Healthcare 新增计算机使用代理、临床搜索改进与 20 多个医疗插件](../../../articles/openai/2026/21e886491b30cfff0403/README.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) |
+| 2026&#8209;11&#8209;16 | [OpenAI 介绍面向医疗团队的计算机使用智能体及评测结果](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) |
 | 2026&#8209;11&#8209;15 | [借助 GPT‑6 Astra 探索标准模型的非微扰格点定义](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) |
 | 2026&#8209;11&#8209;13 | [Shield 用 GPT-6 Astra 让 AI 代理接管老旧门户操作](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) | [↗](https://openai.com/business/customer-stories/shield) |
 | 2026&#8209;11&#8209;13 | [ChatGPT Wallet：通过支付令牌与逐笔授权支持智能体购物](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) |
@@ -53,6 +56,14 @@
 | 2026&#8209;11&#8209;03 | [Cisco 如何借助 OpenAI 实现机器速度的网络防御](../../../articles/openai/2026/34e7d62615202d0de65f/README.md) | [↗](https://openai.com/index/cisco-cyber) |
 | 2026&#8209;11&#8209;03 | [加速面向物理世界的工程研发](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) |
 | 2026&#8209;11&#8209;02 | [LifeVal：衡量 AI 在日常生活任务上的进展](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) | [↗](https://openai.com/index/lifeval) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（26–27 / 27）</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;02 | [Qodo 通过 Codex 将组织上下文引入 AI 代码审查](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) | [↗](https://openai.com/index/qodo-codex-plugin) |
 | 2026&#8209;11&#8209;02 | [筹备下一轮安全冲刺，强化 OpenAI 系统防护](../../../articles/openai/2026/0d297090385ad5a72451/README.md) | [↗](https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai) |
 
@@ -176,7 +187,7 @@
 | 2026&#8209;09&#8209;03 | [Legora 使用 GPT‑6 Astra 在数分钟内核对41份文件](../../../articles/openai/2026/9281d6906e8350b6fb5c/README.md) | [↗](https://openai.com/index/legora-financial-statement-review-with-astra) |
 | 2026&#8209;09&#8209;03 | [GPT‑6 Astra 安全概览](../../../articles/openai/2026/39210f987919e80e66f6/README.md) | [↗](https://openai.com/index/safety-overview-gpt-6-astra) |
 | 2026&#8209;09&#8209;03 | [Playco 使用 GPT‑6 Astra 制作游戏原型，人工修正减少50%](../../../articles/openai/2026/325e9dcd840a97e90ffb/README.md) | [↗](https://openai.com/index/playco-game-prototyping-with-astra) |
-| 2026&#8209;09&#8209;03 | [GPT-6 Astra：新一代智能](../../../articles/openai/2026/039a4975e102cb538c36/README.md) | [↗](https://openai.com/index/gpt-6-astra) |
+| 2026&#8209;09&#8209;03 | [GPT‑6 Astra 发布：OpenAI 官方博客介绍新一代模型的计算机使用、编程与网络安全能力](../../../articles/openai/2026/039a4975e102cb538c36/README.md) | [↗](https://openai.com/index/gpt-6-astra) |
 | 2026&#8209;09&#8209;01 | [迈向 Astra：关键能力与前沿安全防护](../../../articles/openai/2026/f2694bfa96c49e91da59/README.md) | [↗](https://openai.com/index/path-to-astra) |
 | 2026&#8209;09&#8209;01 | [医疗机构可将电子健康记录及更多行业数据接入ChatGPT](../../../articles/openai/2026/c0364833b41073ca7c0e/README.md) | [↗](https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources) |
 
@@ -225,7 +236,7 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 20 篇</summary>
+<summary><strong>2026-07</strong> · 21 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -235,6 +246,7 @@
 | 2026&#8209;07&#8209;30 | [GPT‑5.6 通过降价与快速模式提升性价比](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) |
 | 2026&#8209;07&#8209;30 | [avatarin 如何用 GPT‑Realtime 构建全天候零售购物智能体](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) | [↗](https://openai.com/index/avatarin) |
 | 2026&#8209;07&#8209;29 | [GPT‑5.6 如何兼顾前沿智能与运行效率](../../../articles/openai/2026/eb71f165025c2507b7b7/README.md) | [↗](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency) |
+| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers 学术研究者免费计划介绍](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;29 | [两项设置如何使 ARC-AGI-3 基准成绩提升至约三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
 | 2026&#8209;07&#8209;27 | [AI 如何扩展人们在工作中承担的任务](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |
 | 2026&#8209;07&#8209;23 | [ChatGPT 推出 Health 健康功能](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |

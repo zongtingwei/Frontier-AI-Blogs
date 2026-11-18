@@ -24,4 +24,4 @@ You can now compare .docx files directly in Google Docs without converting them 
 ### Resources
 
 - Google Help: [Compare documents in Google Docs](https://support.google.com/docs/answer/190843#compare_documents)
-- Google Help: [Work with Microsoft Office files in Google Docs](https://support.google.com/docs/answer/9308757)
+- Google Help: [Work with Microsoft Office files in Google Docs](https://support.google.com/docs/answer/9406611?hl=en)

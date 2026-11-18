@@ -12,7 +12,7 @@
   "sitemap_lastmod": "2026-11-16",
   "title": "How the Claude Code team thinks about verification",
   "aliases": [],
-  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_attempt_at": "2026-11-18T03:04:31+00:00",
   "published_at": "2026-11-16",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -30,14 +30,21 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-  "last_checked_at": "2026-11-17T05:10:53+00:00",
+  "last_checked_at": "2026-11-18T03:04:32+00:00",
   "last_error": null,
-  "etag": "W/\"b1a646570ec7afeb8d98e7b4a78deb39\"",
+  "etag": "W/\"d9a1ff3dcebc35d247edccb92bf47ea4\"",
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "how we equip our agents to verify their work with evidence becomes extremely important",
+    "productivity": "here are the three types of tests I think are most worth investing in"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:53+00:00",
   "content_updated_at": "2026-11-17T05:10:53+00:00",
-  "path": "articles/anthropic/2026/9a0aa0e71b450c03e243"
+  "path": "articles/anthropic/2026/9a0aa0e71b450c03e243",
+  "classification_input_hash": "94c8bf286f942f07ad27d3ee8d4b75bead01c71b1b2b0c42b9ac3964a36456d3"
 }

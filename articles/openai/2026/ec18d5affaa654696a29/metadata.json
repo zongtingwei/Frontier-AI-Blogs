@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:55.441Z",
+  "sitemap_lastmod": "2026-11-17T23:56:36.486Z",
   "title": "How Indeed uses AI to help evolve the job search",
   "published_at": "2026-01-26",
-  "last_attempt_at": "2026-11-13T05:13:08+00:00",
+  "last_attempt_at": "2026-11-18T03:06:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/indeed-maggie-hulce",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "bb9fd940059589256e754a302fd50a40cd891dc9d1d384c3fa145326adb94066",
-  "word_count": 1538,
+  "word_count": 1642,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/indeed-maggie-hulce",
-  "last_checked_at": "2026-11-13T05:13:10+00:00",
+  "last_checked_at": "2026-11-18T03:06:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/ec18d5affaa654696a29",
   "feed_published_at": "2026-01-26",
   "classification_input_hash": "546aff33dc8866c9539c6b35379839041b6a610ee2100922a3ac8fa029936e2a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-26",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

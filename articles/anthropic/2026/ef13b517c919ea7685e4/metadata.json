@@ -1,0 +1,50 @@
+{
+  "id": "ef13b517c919ea7685e4",
+  "source": "claude-developers",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-18T03:02:29+00:00",
+  "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+  "discovered_via": [
+    "https://claude.dev/",
+    "https://claude.dev/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-17",
+  "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+  "aliases": [],
+  "last_attempt_at": "2026-11-18T03:04:24+00:00",
+  "published_at": "2026-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": null,
+  "canonical_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+  "description": "Claude Docs is a doc editor that you, your teammates, and Claude all work in together. The interesting part is that a Claude session anywhere, from chat to Claude Code, can open the same doc and read, write, and comment in it live, right next to you. We released Docs on September 16, 2026. This post is about the service that runs underneath it.",
+  "author": {
+    "@type": "Person",
+    "name": "Vivek Nair"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "0b6a31ccbe2a028b6149ee05c69a1668bb388d92f193bcad71c1515fd5ce534d",
+  "word_count": 2268,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+  "last_checked_at": "2026-11-18T03:04:25+00:00",
+  "last_error": null,
+  "etag": "W/\"bcac4bf013503d81032d443085b518d5\"",
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Our newer frontier models are built for long-running work. Claude held all of our invariants across many compactions, and I never had to repeat them.",
+    "productivity": "The loop was a session in Claude Code that I left running: pick a scenario, run the harness, read the telemetry, propose a fix, ship it to staging, repeat."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-18T03:04:25+00:00",
+  "content_updated_at": "2026-11-18T03:04:25+00:00",
+  "path": "articles/anthropic/2026/ef13b517c919ea7685e4",
+  "classification_input_hash": "0759634dcd520cc3fd3c38a5a437adcdb90ee1dfb2c7913e91bcfd2e5418cb52"
+}

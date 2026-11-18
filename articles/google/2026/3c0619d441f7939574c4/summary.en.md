@@ -1,30 +1,29 @@
 ---
 article_id: 3c0619d441f7939574c4
-source_content_hash: 865ea6a4801a24fc69868fe0feea8b6b44f62755277cea8bb7daacdfa0567ccf
-source_summary_hash: 01c29ecc03cd87d96c821c8872a2e38d31c4f25252cb4e3db55e6b586095493d
-generated_at: '2026-11-16T07:19:23+00:00'
+source_content_hash: 37bb5e1431a1d0e51e370d0bb91e8de3f82925890d39fd1a1be7dc537382da1a
+source_summary_hash: 120026abd62430602d341e78818b17f1546235122296935ca4b6823b1b9e63d9
+generated_at: '2026-11-18T03:08:17+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: expanding availability to all Workspace users 18 years and older to
-  help
+model: k3.1-pro-highspeed
+source_anchor: these tools are now being brought to the core Workspace experience
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:20:14+00:00'
-  input_hash: a58dc5e81eb5f0d74cc00ba813d251e51bedb5d23f030605e41ecc8a534eda5b
+  checked_at: '2026-11-18T03:08:17+00:00'
+  input_hash: 23296a61c3c4d5c091a9a864910fc9dd66d9e43a3c1137cbdd96a19a3c94d52e
 ---
 
-# Expanding Gemini in Gmail to More Google Workspace Users
+# Gemini in Gmail expands to more Google Workspace users
 
-The blog announces that Google began expanding selected Gemini in Gmail features to all Workspace users aged 18 and older on November 10, 2026. These include AI Overview summaries at the top of long email threads and non-personalized email drafting with Help me write. The features are enabled by default, but users can turn them off and administrators can disable them.
+Google announced that two Gemini features in Gmail, previously available to consumer accounts and specific Workspace editions, would expand to all Workspace users aged 18 and older. AI Overview summarizes key points and replies in long email threads, while non-personalized Help me write generates complete email drafts or refines existing text from simple prompts. The features are on by default and can be disabled by users or admins; gradual rollout to Rapid Release and Scheduled Release domains began on November 10, 2026, with feature visibility taking up to 15 days.
 
 ## Practical use
 
-The post helps administrators understand the expansion's scope, default settings, and options for disabling the features, while helping users understand email thread summaries and drafting. The rollout covers Rapid Release and Scheduled Release domains, with features taking up to 15 days to become visible.
+Workspace administrators can use the notice to check eligibility by account type, age, and whether Gmail smart features are enabled, and to plan for rollout timing, user communication, and access controls.
 
 ## Evidence and limitations
 
-Eligibility is limited to Workspace customers, Workspace Individual subscribers, and personal account users aged 18 or older who have Gmail smart features enabled. Help me write is the non-personalized version.
+This is an official feature-release notice covering availability and controls, not an independent evaluation of summary quality, writing performance, or productivity gains. Gradual rollout means eligible users might not see the features on the initial rollout date.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html)

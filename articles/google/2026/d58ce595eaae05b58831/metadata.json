@@ -14,7 +14,7 @@
   "feed_updated_at": "2026-11-11T13:58:56.336-08:00",
   "feed_published_at": "2026-11-11",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:11:02+00:00",
+  "last_attempt_at": "2026-11-18T03:04:39+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
   "description": null,
@@ -28,17 +28,22 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html",
-  "last_checked_at": "2026-11-17T05:11:02+00:00",
+  "last_checked_at": "2026-11-18T03:04:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can publish a Sheets canvas directly to its own link, granting others read-only access to interact with the mini-app without sharing the full source spreadsheet."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:31+00:00",
   "content_updated_at": "2026-11-17T05:11:02+00:00",
   "path": "articles/google/2026/d58ce595eaae05b58831",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6081176763328823620",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "2ceda74084a001243e2a52e6e0d4fafa9c11074b7835c8c42fc2b1cffc468e98"
 }

@@ -28,14 +28,14 @@
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/anthropic.svg" width="56" height="56" alt="Anthropic" /></p>
 <h3 align="center">Anthropic</h3>
-<p align="center"><strong data-company="anthropic">1,234 篇博客</strong></p>
+<p align="center"><strong data-company="anthropic">1,236 篇博客</strong></p>
 <p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=anthropic">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=anthropic">按年份</a></p>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
-<p align="center"><strong data-company="google">6,779 篇博客</strong></p>
+<p align="center"><strong data-company="google">6,786 篇博客</strong></p>
 <p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=google">开始阅读&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=google">按年份</a></p>
 </td>
 </tr>

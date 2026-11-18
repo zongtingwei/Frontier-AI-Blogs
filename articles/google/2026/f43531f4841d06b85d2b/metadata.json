@@ -1,0 +1,47 @@
+{
+  "id": "f43531f4841d06b85d2b",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-18T03:03:34+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/schedule-more-easily-across-time-zones-with-time-zone-abbreviations-in-Google-Calendar-on-the-web.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Schedule more easily across time zones with time zone abbreviations in Google Calendar on the web",
+  "published_at": "2026-11-17",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6386668973275743197",
+  "aliases": [],
+  "feed_published_at": "2026-11-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-18T03:04:24+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/schedule-more-easily-across-time-zones-with-time-zone-abbreviations-in-Google-Calendar-on-the-web.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-17",
+  "content_hash": "910af5e063619597db2d9e87668d47aa6887f9994a80359e7be35956db39bc14",
+  "word_count": 519,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/schedule-more-easily-across-time-zones-with-time-zone-abbreviations-in-Google-Calendar-on-the-web.html",
+  "last_checked_at": "2026-11-18T03:04:24+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you’ll now see recognizable time zone abbreviations and detailed hover tooltips across Google Calendar on the web"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-18T03:04:24+00:00",
+  "content_updated_at": "2026-11-18T03:04:24+00:00",
+  "path": "articles/google/2026/f43531f4841d06b85d2b",
+  "classification_input_hash": "0ef4a90874c341678325e0c265ac9c345aaae7aafc943769db30f8bc55d53582"
+}

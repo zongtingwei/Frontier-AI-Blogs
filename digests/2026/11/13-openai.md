@@ -269,7 +269,7 @@
 | 2026&#8209;09&#8209;03 | [Legora 使用 GPT‑6 Astra 在数分钟内核对41份文件](../../../articles/openai/2026/9281d6906e8350b6fb5c/README.md) | [↗](https://openai.com/index/legora-financial-statement-review-with-astra) |
 | 2026&#8209;09&#8209;03 | [GPT‑6 Astra 安全概览](../../../articles/openai/2026/39210f987919e80e66f6/README.md) | [↗](https://openai.com/index/safety-overview-gpt-6-astra) |
 | 2026&#8209;09&#8209;03 | [Playco 使用 GPT‑6 Astra 制作游戏原型，人工修正减少50%](../../../articles/openai/2026/325e9dcd840a97e90ffb/README.md) | [↗](https://openai.com/index/playco-game-prototyping-with-astra) |
-| 2026&#8209;09&#8209;03 | [GPT-6 Astra：新一代智能](../../../articles/openai/2026/039a4975e102cb538c36/README.md) | [↗](https://openai.com/index/gpt-6-astra) |
+| 2026&#8209;09&#8209;03 | [GPT‑6 Astra 发布：OpenAI 官方博客介绍新一代模型的计算机使用、编程与网络安全能力](../../../articles/openai/2026/039a4975e102cb538c36/README.md) | [↗](https://openai.com/index/gpt-6-astra) |
 | 2026&#8209;09&#8209;02 | [ATV Big Air Tour 如何用 ChatGPT 将三天的工作缩短至三小时](../../../articles/openai/2026/3bda12e16fd31e0e48f8/README.md) | [↗](https://openai.com/index/atv-big-air-tour) |
 | 2026&#8209;09&#8209;01 | [迈向 Astra：关键能力与前沿安全防护](../../../articles/openai/2026/f2694bfa96c49e91da59/README.md) | [↗](https://openai.com/index/path-to-astra) |
 | 2026&#8209;09&#8209;01 | [医疗机构可将电子健康记录及更多行业数据接入ChatGPT](../../../articles/openai/2026/c0364833b41073ca7c0e/README.md) | [↗](https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources) |
@@ -383,7 +383,7 @@
 | 2026&#8209;07&#8209;30 | [GPT‑5.6 通过降价与快速模式提升性价比](../../../articles/openai/2026/dca7adc62d79fe1cd1f1/README.md) | [↗](https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6) |
 | 2026&#8209;07&#8209;30 | [avatarin 如何用 GPT‑Realtime 构建全天候零售购物智能体](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) | [↗](https://openai.com/index/avatarin) |
 | 2026&#8209;07&#8209;29 | [GPT‑5.6 如何兼顾前沿智能与运行效率](../../../articles/openai/2026/eb71f165025c2507b7b7/README.md) | [↗](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency) |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
+| 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers 学术研究者免费计划介绍](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;29 | [两项设置如何使 ARC-AGI-3 基准成绩提升至约三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;27 | [AI 如何扩展人们在工作中承担的任务](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |

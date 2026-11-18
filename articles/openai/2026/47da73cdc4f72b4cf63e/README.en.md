@@ -4,14 +4,14 @@
 
 Published: 2026-07-29
 
-The article introduces ChatGPT for Academic Researchers, a program offering free frontier models, Codex, research tools, and training support to researchers at designated academic institutions, starting with 10,000 people and planned to expand to 100,000 by 2027. Intended uses span code, data analysis, literature, and grant applications, and workspace data is not used for training by default. An August update in the article notes that new applicants go to a waitlist and first-batch seats are allotted by lottery among qualified applicants; the article also lists research cases and model benchmark scores.
+OpenAI announced a ChatGPT for Academic Researchers program for selected academic institutions, starting with 10,000 researchers in the summer and planned to expand to 100,000 by 2027. It offers free access to frontier models (including GPT-5.6 Sol Pro at launch), extended deep research, higher usage limits, and larger context windows, with workspaces defaulting to not training on participant data. Participants can invite up to four collaborators from the same institution and receive training, 75+ life-science skills, connectors linking literature and databases, as part of a $250+ million external research support commitment; OpenAI reports about 1.3 million people weekly use ChatGPT for advanced science and math work.
 
 ## Practical use
 
-It helps research teams understand the program's eligibility, collaborator seats, and support scope at the time, and to sort out which steps of their work AI can assist and which still require researcher verification.
+Explains eligibility (degree-granting institutions with recognized high research activity, verified institutional affiliation), covered models and tools, and reported researcher usage patterns, helping readers decide whether to apply or how to integrate AI tools into research workflows.
 
 ## Evidence and limitations
 
-The 100,000 figure is an expansion target, not the number of researchers already supported, and application status should follow the in-article update. Model benchmarks, usage levels, and individual research cases cannot prove a general productivity gain or experimental results.
+This is an official product and program announcement with expansion information updated through November 16, 2026. Beneficiary numbers, model benchmark scores (e.g., FrontierMath Tier 4), and usage statistics are OpenAI-reported, coverage is limited to specific institutions, and the actual effect on research acceleration is not independently verified.
 
 [Source](https://openai.com/index/chatgpt-for-academic-researchers)

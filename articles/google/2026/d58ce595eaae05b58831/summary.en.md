@@ -1,30 +1,29 @@
 ---
 article_id: d58ce595eaae05b58831
-source_content_hash: a2021945c4e9ed1b46103796dc0dfa410cf190581f6631984ea7eae1607d2df5
-source_summary_hash: 4dca471dc736b6916fdc6388568a6be8b7254cdcac0f9a571b4030d245f7b380
-generated_at: '2026-11-16T07:19:14+00:00'
+source_content_hash: b22a052334bf3f42f2022e106c8efc1d705cdb9202bb06cf57adcd057c324c2d
+source_summary_hash: 1a43afa5edc9b9583a0b721c40682ba4036eae5d46d2eb82c681b7f1b93a4327
+generated_at: '2026-11-18T03:09:20+00:00'
 language: en
 method: faithful_translation
-model: authorized logged-in Codex CLI
-source_anchor: Starting today, you can publish a Sheets canvas directly to its own
-  link, granting others read-only access
+model: k3.1-pro-highspeed
+source_anchor: The published link is separate from the spreadsheet URL
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:20:11+00:00'
-  input_hash: 18b68ee622cac555c8fadc2f5f76541559b08d2a0f24b23a6e19704d5cd8920e
+  checked_at: '2026-11-18T03:09:20+00:00'
+  input_hash: 0d0fa0252f5c80fe3c0903316904ac9210d7d843bcf809a09de9ad9da1e13762
 ---
 
-# Publish a Sheets canvas as a standalone link with separate access controls
+# Sheets Canvas Can Be Published as a Standalone Read-Only Link
 
-The blog explains that Sheets canvas uses Gemini to turn spreadsheet data into interactive mini-apps, and the new standalone publishing feature gives visitors read-only interaction without access to the source spreadsheet. A published link can have its own audience, allowing an entire organization to access the canvas while restricting the source file to a small team. Users with canvas editing permissions can choose automatic republishing when the source spreadsheet changes or publish a static view of the current data, and can change the audience or stop publishing.
+The blog explained that a Sheets canvas, such as a Gemini-generated dashboard, kanban board, or calendar, could be published at its own link for read-only interaction without sharing the full source spreadsheet. The link had a separate audience setting and could either republish automatically after source changes or remain a static view of current data; users with edit access could publish, copy the link, change its audience, or stop publishing from the canvas toolbar on the web.
 
 ## Practical use
 
-Teams can share meeting agendas, project milestones, or course calendars with a wider audience while designated maintainers manage the source spreadsheet. Automatic updates support ongoing tracking, while static publishing supports fixed-version presentations.
+It supports sharing conference schedules, project milestones, or course calendars with a broad audience while restricting source-spreadsheet editing to the responsible team.
 
 ## Evidence and limitations
 
-At the time of the post, publishing was available only on the web, subject to existing Drive publish-to-web administrator settings, and limited to the listed subscription editions and add-ons. The feature was rolling out in phases; canvas creation and editing also had per-user usage limits, but the article did not specify the allowances.
+At the time, publishing was available only in Sheets on the web, used the existing Publish to the web capability and Drive external-sharing setting, and added no admin control. Gradual rollout began November 11, 2026 for Rapid Release and December 2 for Scheduled Release, with eligibility limited to specified editions or AI subscriptions; canvas creation and editing were also subject to per-user usage limits.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-16T20:47:32.407Z",
+  "sitemap_lastmod": "2026-11-17T23:03:07.020Z",
   "title": "Better prompt caching for GPT‑6",
   "published_at": "2026-09-22",
-  "last_attempt_at": "2026-11-17T05:11:19+00:00",
+  "last_attempt_at": "2026-11-18T03:05:23+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/better-prompt-caching-for-gpt-6",

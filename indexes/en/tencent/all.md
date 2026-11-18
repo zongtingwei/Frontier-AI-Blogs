@@ -22,7 +22,7 @@ Expand a year, then a month to view blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;16 | [Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity](../../../articles/tencent/2026/b2aefc7235edebc9491a/original.md) | [↗](https://hunyuan.tencent.com/hy4-flash) | — |
+| 2026&#8209;11&#8209;16 | [Tencent Hy4 flash Optimizes Cost and Performance for Everyday Productivity](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.en.md) | [↗](https://hunyuan.tencent.com/hy4-flash) | [Chinese](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) |
 | 2026&#8209;11&#8209;04 | [Introducing Hy4](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.en.md) | [↗](https://hunyuan.tencent.com/hy4) | [Chinese](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0: The Next Step for Auto Research](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.en.md) | [↗](https://hunyuan.tencent.com/hyra2) | [Chinese](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) |
 

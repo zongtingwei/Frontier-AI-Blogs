@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/openai/README.md)
 
-**1,495 blog posts** · **1,490 English summaries**
+**1,495 blog posts** · **1,495 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,9 +12,9 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 803 |
-| [💼 Work & productivity](productivity.md) | 623 |
-| [🧬 Biomedicine & life sciences](life-sciences.md) | 68 |
+| [🧠 LLM research & capabilities](llm.md) | 807 |
+| [💼 Work & productivity](productivity.md) | 624 |
+| [🧬 Biomedicine & life sciences](life-sciences.md) | 71 |
 
 ## Browse by year
 
@@ -24,10 +24,10 @@
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;16 | [Our first phase of embedded assessments](../../../articles/openai/2026/9fe6d2ae73e55f52b807/original.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | — |
-| 2026&#8209;11&#8209;16 | [The King’s Trust and OpenAI launch £1m partnership](../../../articles/openai/2026/60f3c7381bc61eae5e3d/original.md) | [↗](https://openai.com/index/the-kings-trust-and-openai) | — |
-| 2026&#8209;11&#8209;16 | [More ways to move care forward with ChatGPT for Healthcare](../../../articles/openai/2026/21e886491b30cfff0403/original.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | — |
-| 2026&#8209;11&#8209;16 | [Advancing computer-use agents for healthcare teams](../../../articles/openai/2026/21b4758ab52123ac78ff/original.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) | — |
+| 2026&#8209;11&#8209;16 | [OpenAI Announces Its First Phase of Embedded Assessments](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | [Chinese](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) |
+| 2026&#8209;11&#8209;16 | [The King&#x27;s Trust and OpenAI launch £1m partnership](../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.en.md) | [↗](https://openai.com/index/the-kings-trust-and-openai) | [Chinese](../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.md) |
+| 2026&#8209;11&#8209;16 | [More Ways to Move Care Forward with ChatGPT for Healthcare](../../../articles/openai/2026/21e886491b30cfff0403/README.en.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [Chinese](../../../articles/openai/2026/21e886491b30cfff0403/README.md) |
+| 2026&#8209;11&#8209;16 | [Advancing computer-use agents for healthcare teams](../../../articles/openai/2026/21b4758ab52123ac78ff/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) | [Chinese](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) |
 | 2026&#8209;11&#8209;15 | [Introducing OpenAI’s new science blog](../../../articles/openai/2026/33b95c2112c46efd0955/README.en.md) | [↗](https://openai.com/index/our-new-blog-for-science) | [Chinese](../../../articles/openai/2026/33b95c2112c46efd0955/README.md) |
 | 2026&#8209;11&#8209;15 | [A step toward defining the Standard Model on a lattice](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) | [Chinese](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) |
 | 2026&#8209;11&#8209;13 | [Shield helps technicians hand off legacy portal work with OpenAI](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.en.md) | [↗](https://openai.com/business/customer-stories/shield) | [Chinese](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) |

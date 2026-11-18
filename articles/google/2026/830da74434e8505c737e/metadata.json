@@ -1,0 +1,50 @@
+{
+  "id": "830da74434e8505c737e",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-18T03:02:45+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-11-17",
+  "title": "Put Gemini to work for you",
+  "published_at": "2026-11-17",
+  "aliases": [],
+  "feed_published_at": "2026-11-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-18T03:04:24+00:00",
+  "modified_at": "2026-11-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+  "description": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.",
+  "author": {
+    "@type": "Person",
+    "name": "Josh Woodward"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-11-17",
+  "content_hash": "cfca2bdfd011cce07926e6c2ddcd7731837878d37b31dc10ea6678f146318385",
+  "word_count": 1561,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+  "last_checked_at": "2026-11-18T03:04:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Gemini did the job, found a time in my Google Calendar when I was free, and added the Friday early morning appointment in less than five minutes."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-18T03:04:26+00:00",
+  "content_updated_at": "2026-11-18T03:04:26+00:00",
+  "path": "articles/google/2026/830da74434e8505c737e",
+  "classification_input_hash": "15e7c408ea170f9eac293eee63041deb4535368a0229075e94a56b4050028507"
+}

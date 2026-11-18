@@ -1,0 +1,47 @@
+{
+  "id": "fc8988f3e7d340bc0f40",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-18T03:02:45+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-18T03:04:24+00:00",
+  "title": "How genome mapping can help researchers better understand disease",
+  "published_at": "2026-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research",
+  "description": "A Google DeepMind research scientist explains the potential behind our AlphaGenome and AlphaGenome Atlas tools.",
+  "author": {
+    "@type": "Person",
+    "name": "Lindsey Lanquist"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "edf90e8608b942339513c6d8191d91d8e345a928ee815f7d19c94915e48acbf1",
+  "word_count": 1058,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research",
+  "last_checked_at": "2026-11-18T03:04:25+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "life-sciences": "So we used AlphaGenome to predict the outcomes of all 9 billion single-letter changes, and we created a massive dataset — [AlphaGenome Atlas]"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-18T03:04:25+00:00",
+  "content_updated_at": "2026-11-18T03:04:25+00:00",
+  "path": "articles/google/2026/fc8988f3e7d340bc0f40",
+  "classification_input_hash": "878981b26316a2a6c3914db7b2f49a68d80b540c3cc6e8bf303684c09ba0202b"
+}

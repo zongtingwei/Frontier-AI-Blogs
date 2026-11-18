@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:50:49.944Z",
+  "sitemap_lastmod": "2026-11-17T23:48:24.793Z",
   "title": "1Password increases engineering productivity 21% with Codex",
   "published_at": "2026-09-08",
-  "last_attempt_at": "2026-11-13T05:10:12+00:00",
+  "last_attempt_at": "2026-11-18T03:05:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/1password",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/1password",
   "last_checked_at": "2026-11-13T05:10:15+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/1password",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:15+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/a1b72811dd254b5043b5",
   "feed_published_at": "2026-09-08",
   "classification_input_hash": "757ee9f4d561e7d2b9bab21fe838d129afefaf3c7ad8e36e3c1e6180ae75d08b",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

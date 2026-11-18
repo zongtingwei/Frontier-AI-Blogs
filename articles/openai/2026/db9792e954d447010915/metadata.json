@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-11T19:14:31.918Z",
+  "sitemap_lastmod": "2026-11-17T21:23:41.744Z",
   "title": "Merge builds product and business tools with OpenAI technology",
   "published_at": "2026-11-05",
-  "last_attempt_at": "2026-11-13T05:17:47+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:04:45+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/merge-builds-with-openai",
   "path": "articles/openai/2026/db9792e954d447010915",
   "feed_published_at": "2026-11-05",
   "date_source": "official_feed",
@@ -44,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:17:49+00:00",
   "content_updated_at": "2026-11-13T05:17:49+00:00",
   "classification_input_hash": "5556337d4d807bb66d6680f52dd2ce7bafa60f56a2666ec79827288831249c01",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

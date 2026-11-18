@@ -10,10 +10,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:13:55.511Z",
+  "sitemap_lastmod": "2026-11-18T00:36:48.730Z",
   "title": "Introducing Businesses in ChatGPT",
   "published_at": "2026-11-10",
-  "last_attempt_at": "2026-11-17T05:11:04+00:00",
+  "last_attempt_at": "2026-11-18T03:04:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-businesses-chatgpt",
@@ -47,5 +47,6 @@
   "page_published_at": "2026-11-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

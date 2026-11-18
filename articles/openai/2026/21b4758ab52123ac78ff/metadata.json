@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-17T04:39:32.332Z",
+  "sitemap_lastmod": "2026-11-18T02:52:31.423Z",
   "title": "Advancing computer-use agents for healthcare teams",
   "published_at": "2026-11-16",
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:10:54+00:00",
+  "last_attempt_at": "2026-11-18T03:04:32+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
   "description": null,
@@ -42,13 +42,21 @@
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
   "last_checked_at": "2026-11-17T05:10:57+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/advancing-computer-use-for-healthcare-teams",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "We evaluated GPT‑6 Astra on tasks clinicians handle in their EHR inboxes.",
+    "life-sciences": "Clinical safety was assessed by evaluating whether inaccuracies, omissions, or actions in the model’s work could plausibly lead to patient harm."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:57+00:00",
   "content_updated_at": "2026-11-17T05:10:57+00:00",
-  "path": "articles/openai/2026/21b4758ab52123ac78ff"
+  "path": "articles/openai/2026/21b4758ab52123ac78ff",
+  "needs_recheck": true,
+  "classification_input_hash": "871a495b4d43ff04797b7d5f2ae506b883622a457007b2d3dfe4e807f08f8da1"
 }

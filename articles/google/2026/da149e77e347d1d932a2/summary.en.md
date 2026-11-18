@@ -1,30 +1,29 @@
 ---
 article_id: da149e77e347d1d932a2
-source_content_hash: 5613ac8ca5fc2942f0d3cec9a47787fc785bc1f565f3c749da852c15420d7fd4
-source_summary_hash: a2f2613b3d6208e659040c1a66f3e6a3b72b45cbb047f539a19defd461b41ac6
-generated_at: '2026-11-16T07:19:01+00:00'
+source_content_hash: 690f02f4ddef584627cf0e0948d3b577e87604297e18dd74fa2f262d1f705676
+source_summary_hash: fd4ab605b57e6a0229b62cb826914016c38ae2b1262b02e638166acdca0f00fa
+generated_at: '2026-11-18T03:09:19+00:00'
 language: en
 method: faithful_translation
-model: glm-5.3-flash
-source_anchor: pause a flow at any point in its execution—including inside conditional
-  branches
+model: k3.1-pro-highspeed
+source_anchor: The announcements above were published on the Workspace Updates blog
 alignment_review:
-  model: glm-5.3-flash
+  model: k3.1-pro-highspeed
   verdict: pass
-  checked_at: '2026-11-16T07:20:12+00:00'
-  input_hash: 3705f46ee23fff7b028dd393919d7647a26d4fb7bcb8af3fb2765ecc480d735f
+  checked_at: '2026-11-18T03:09:19+00:00'
+  input_hash: 88817868ee909a0ba827837784f3ff69e9c67780d9838401918f1d560674495b
 ---
 
-# Google Workspace Weekly Recap - November 13, 2026
+# Google Workspace Weekly Recap for November 13, 2026
 
-This weekly recap covers seven Workspace updates. Single classification labels auto-applied in Drive, Docs, Sheets, and Slides can now be confirmed directly via Accept/Edit buttons in a top banner; Workspace Studio and Workspace apps gain reusable skills (custom instructions); and a new Wait until flow-control step lets automations pause inside conditional branches and loops, resuming at a specified time or after up to 14 days. Other updates: Gemini-powered one-click meeting scheduling in Google Chat, numbered and nested lists in Chat, publishing Sheets canvases as standalone read-only links, and extension of some Gmail Gemini features to all Workspace users aged 18 and over.
+The recap covered seven updates: direct acceptance or editing of a single automatic classification label in Drive, Docs, Sheets, and Slides; expansion of reusable skills across Workspace Studio and Workspace apps; and a Wait until step that pauses flows and resumes them at a specified time or after a duration of up to 14 days. It also covered Gemini-assisted one-click meeting scheduling in Chat, wider access to some Gmail Gemini features for all Workspace users aged 18 and older, numbered and nested Chat lists, and standalone read-only links for Sheets canvases.
 
 ## Practical use
 
-Helps Workspace admins and users quickly review the week's feature changes and decide whether to adopt the new label confirmation, automation scheduling, and permission-isolated canvas publishing in their workflows.
+It gives Workspace administrators and teams a topic-based index to the week's changes in label governance, automation, collaboration, communication, and publishing, with links to the original announcements.
 
 ## Evidence and limitations
 
-This is a weekly recap of official update announcements; the features are at different rollout stages, so actual availability and applicable editions require checking each original announcement. The recap does not provide pricing or completion-date details.
+The recap was only an overview and directed readers to the original posts for complete details. Admin controls, edition eligibility, language support, and rollout schedules varied, so the recap did not establish simultaneous universal availability.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html)

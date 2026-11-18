@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-16T20:47:37.575Z",
+  "sitemap_lastmod": "2026-11-18T01:53:39.527Z",
   "title": "Uber uses OpenAI to help people earn smarter and book faster",
   "published_at": "2026-05-06",
-  "last_attempt_at": "2026-11-17T05:11:31+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:06:08+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/uber",
   "path": "articles/openai/2026/0ef58dbb67f9059c580c",
   "feed_published_at": "2026-05-06",
   "date_source": "official_feed",
@@ -50,5 +50,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "needs_recheck": true
 }

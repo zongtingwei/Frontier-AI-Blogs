@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:49:14.519Z",
+  "sitemap_lastmod": "2026-11-17T23:56:17.794Z",
   "title": "How Wasmer used Codex to build a Node.js runtime for the edge",
   "published_at": "2026-06-03",
-  "last_attempt_at": "2026-11-13T05:03:44+00:00",
+  "last_attempt_at": "2026-11-18T03:05:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/wasmer",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/wasmer",
   "last_checked_at": "2026-11-13T05:03:46+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/wasmer",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:46+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/032a72a6e2127c3b4bf2",
   "feed_published_at": "2026-06-03",
   "classification_input_hash": "6c66bf4b919d7fe87f14f76be073ae473c0ed452d77878af482902ba97cdf39e",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

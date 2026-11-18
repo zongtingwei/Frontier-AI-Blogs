@@ -9,9 +9,9 @@
 | Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](#llm) | 263 |
-| [💼 Work & productivity](#productivity) | 304 |
+| [💼 Work & productivity](#productivity) | 305 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 25 |
-| [📁 Other blog posts](#other) | 7 |
+| [📁 Other blog posts](#other) | 6 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -379,7 +379,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 💼 Work & productivity
 
 <details>
-<summary><strong>Undated (1–25 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (1–25 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -412,7 +412,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (26–50 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (26–50 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -445,7 +445,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (51–75 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (51–75 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -478,7 +478,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (76–100 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (76–100 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -511,7 +511,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (101–125 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (101–125 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -544,7 +544,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (126–150 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (126–150 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -577,7 +577,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (151–175 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (151–175 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -610,7 +610,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (176–200 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (176–200 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -643,7 +643,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (201–225 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (201–225 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -676,7 +676,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (226–250 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (226–250 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -709,7 +709,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (251–275 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (251–275 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -742,13 +742,14 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 </details>
 
 <details>
-<summary><strong>Undated (276–300 / 304)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (276–300 / 305)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
 | — | [Reversia translates e-commerce stores across 110+ languages with Claude](../../../../articles/anthropic/undated/1a062c1f06a2c908795f/README.en.md) | [↗](https://claude.com/customers/reversia) | [Chinese](../../../../articles/anthropic/undated/1a062c1f06a2c908795f/README.md) |
 | — | [Solvely.ai transforms global learning with Claude](../../../../articles/anthropic/undated/19f05fcd3d983db6bbb2/README.en.md) | [↗](https://claude.com/customers/solvely) | [Chinese](../../../../articles/anthropic/undated/19f05fcd3d983db6bbb2/README.md) |
 | — | [Wedia Group advances digital asset management with Claude](../../../../articles/anthropic/undated/18987f82a415cf4ad867/README.en.md) | [↗](https://claude.com/customers/wedia-group) | [Chinese](../../../../articles/anthropic/undated/18987f82a415cf4ad867/README.md) |
+| — | [A conversation with Jaclyn Rice Nelson and Pooja Brown about scaling Tribe AI on Claude](../../../../articles/anthropic/undated/1741a709e35770e70101/README.en.md) | [↗](https://claude.com/customers/tribe-ai) | [Chinese](../../../../articles/anthropic/undated/1741a709e35770e70101/README.md) |
 | — | [Cox Communications on scaling Claude across largest privately-held telecom company in US](../../../../articles/anthropic/undated/167593b03d49d5542e33/README.en.md) | [↗](https://claude.com/customers/cox-communications-qa) | [Chinese](../../../../articles/anthropic/undated/167593b03d49d5542e33/README.md) |
 | — | [Brand.ai uses AI to make brands more human with Claude](../../../../articles/anthropic/undated/13c3a75b34ad3bd6b8af/README.en.md) | [↗](https://claude.com/customers/brand-ai) | [Chinese](../../../../articles/anthropic/undated/13c3a75b34ad3bd6b8af/README.md) |
 | — | [Emergent builds autonomous coding agents with Claude](../../../../articles/anthropic/undated/13a5c24dc72a4cad3eae/README.en.md) | [↗](https://claude.com/customers/emergent) | [Chinese](../../../../articles/anthropic/undated/13a5c24dc72a4cad3eae/README.md) |
@@ -770,15 +771,15 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [Greptile builds truly agentic code review with Claude Agent SDK](../../../../articles/anthropic/undated/05db8ce19b960411a866/README.en.md) | [↗](https://claude.com/customers/greptile) | [Chinese](../../../../articles/anthropic/undated/05db8ce19b960411a866/README.md) |
 | — | [Cove creates the future of visual AI collaboration with Claude](../../../../articles/anthropic/undated/05db6fa465718617e413/README.en.md) | [↗](https://claude.com/customers/cove) | [Chinese](../../../../articles/anthropic/undated/05db6fa465718617e413/README.md) |
 | — | [Anthropic proposes three measures of the pace of frontier AI development and releases internal data](../../../../articles/anthropic/undated/044e6af5229b55736c8e/README.en.md) | [↗](https://www.anthropic.com/institute/measuring-pace-of-ai-development) | [Chinese](../../../../articles/anthropic/undated/044e6af5229b55736c8e/README.md) |
-| — | [Super Teacher offers elementary schools a personalized AI Tutor with Claude](../../../../articles/anthropic/undated/037a4e1fe7f8db4ebd51/README.en.md) | [↗](https://claude.com/customers/super-teacher) | [Chinese](../../../../articles/anthropic/undated/037a4e1fe7f8db4ebd51/README.md) |
 
 </details>
 
 <details>
-<summary><strong>Undated (301–304 / 304)</strong> · 4 blog posts</summary>
+<summary><strong>Undated (301–305 / 305)</strong> · 5 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| — | [Super Teacher offers elementary schools a personalized AI Tutor with Claude](../../../../articles/anthropic/undated/037a4e1fe7f8db4ebd51/README.en.md) | [↗](https://claude.com/customers/super-teacher) | [Chinese](../../../../articles/anthropic/undated/037a4e1fe7f8db4ebd51/README.md) |
 | — | [ChatAndBuild democratizes AI development globally with Claude](../../../../articles/anthropic/undated/03363175290605090f85/README.en.md) | [↗](https://claude.com/customers/chatandbuild) | [Chinese](../../../../articles/anthropic/undated/03363175290605090f85/README.md) |
 | — | [Palo Alto Networks accelerates secure software development with Claude and Google Cloud](../../../../articles/anthropic/undated/031e7f69b785ecec7030/README.en.md) | [↗](https://claude.com/customers/palo-alto-networks) | [Chinese](../../../../articles/anthropic/undated/031e7f69b785ecec7030/README.md) |
 | — | [Lindy empowers teams to scale with AI Agents powered by Claude](../../../../articles/anthropic/undated/023e6549a80a8d2a0fbf/README.en.md) | [↗](https://claude.com/customers/lindy) | [Chinese](../../../../articles/anthropic/undated/023e6549a80a8d2a0fbf/README.md) |
@@ -836,7 +837,7 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated</strong> · 7 blog posts</summary>
+<summary><strong>Undated</strong> · 6 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -846,7 +847,6 @@ Expand a month to view blog posts. Blog posts can appear in more than one topic.
 | — | [Announcements](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.en.md) | [↗](https://www.anthropic.com/news/announcements) | [Chinese](../../../../articles/anthropic/undated/5232879038119e5daf1c/README.md) |
 | — | [Policy](../../../../articles/anthropic/undated/47324c7aa82a31984b94/README.en.md) | [↗](https://www.anthropic.com/news/policy) | [Chinese](../../../../articles/anthropic/undated/47324c7aa82a31984b94/README.md) |
 | — | [Policy on the AI Exponential](../../../../articles/anthropic/undated/34f8ef8be3ccfee9e80e/README.en.md) | [↗](https://www.anthropic.com/policy-on-the-ai-exponential) | [Chinese](../../../../articles/anthropic/undated/34f8ef8be3ccfee9e80e/README.md) |
-| — | [A conversation with Jaclyn Rice Nelson and Pooja Brown about scaling Tribe AI on Claude](../../../../articles/anthropic/undated/1741a709e35770e70101/original.md) | [↗](https://claude.com/customers/tribe-ai) | — |
 
 </details>
 

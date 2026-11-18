@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/publication/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:14:05.945Z",
+  "sitemap_lastmod": "2026-11-17T23:54:20.135Z",
   "title": "Measuring how AI agents handle everyday wet-lab science",
   "published_at": "2026-11-06",
-  "last_attempt_at": "2026-11-16T08:39:31+00:00",
+  "last_attempt_at": "2026-11-18T03:04:43+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "59682842d78392e0701d19e4a7f5f201ebc2cefd59fb630069a6a5471116285d",
-  "word_count": 2339,
+  "word_count": 2680,
   "tags": [
     "llm",
     "life-sciences"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-  "last_checked_at": "2026-11-16T08:39:34+00:00",
+  "last_checked_at": "2026-11-18T03:04:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:36.743Z",
+  "sitemap_lastmod": "2026-11-17T23:03:06.491Z",
   "title": "Previewing Ultrafast mode: GPT‑5.6 Sol at up to 14X the speed",
   "published_at": "2026-08-13",
-  "last_attempt_at": "2026-11-16T08:40:18+00:00",
+  "last_attempt_at": "2026-11-18T03:05:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/previewing-ultrafast",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "92c1c1915304e6fe14b20cd46c8d6f831e1627f78ed067f440d9d58ab1986738",
-  "word_count": 753,
+  "word_count": 822,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/previewing-ultrafast",
-  "last_checked_at": "2026-11-16T08:40:19+00:00",
+  "last_checked_at": "2026-11-18T03:05:45+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

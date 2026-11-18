@@ -1,20 +1,104 @@
 {
-  "generated_at": "2026-11-17T05:14:27+00:00",
+  "generated_at": "2026-11-18T03:18:20+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-17T05:09:27+00:00",
-    "finished_at": "2026-11-17T05:11:59+00:00",
+    "started_at": "2026-11-18T03:01:02+00:00",
+    "finished_at": "2026-11-18T03:07:17+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 10327,
-    "archived": 10319,
-    "pending": 59,
-    "new": 18,
-    "updated": 8,
-    "failures": 59
+    "discovered": 10343,
+    "archived": 10329,
+    "pending": 247,
+    "new": 9,
+    "updated": 4,
+    "failures": 247
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "ef13b517c919ea7685e4",
+      "source": "claude-developers",
+      "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+      "description": "Claude Docs is a doc editor that you, your teammates, and Claude all work in together. The interesting part is that a Claude session anywhere, from chat to Claude Code, can open the same doc and read, write, and comment in it live, right next to you. We released Docs on September 16, 2026. This post is about the service that runs underneath it.",
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-11-18T03:02:29+00:00",
+      "content_updated_at": "2026-11-18T03:04:25+00:00",
+      "canonical_url": "https://claude.dev/blog/chaos-loop-claude-docs-launch",
+      "content_hash": "0b6a31ccbe2a028b6149ee05c69a1668bb388d92f193bcad71c1515fd5ce534d",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/ef13b517c919ea7685e4",
+      "word_count": 2268,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.md",
+      "summary_en_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md"
+    },
+    {
+      "id": "9a0aa0e71b450c03e243",
+      "source": "claude-developers",
+      "title": "How the Claude Code team thinks about verification",
+      "description": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:57+00:00",
+      "content_updated_at": "2026-11-17T05:10:53+00:00",
+      "canonical_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+      "content_hash": "46df13025d4329ee1ddfa85a3351d966faf9d6b84d5918bd9b723299e4569546",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/9a0aa0e71b450c03e243",
+      "word_count": 2370,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9a0aa0e71b450c03e243/README.md",
+      "summary_en_path": "articles/anthropic/2026/9a0aa0e71b450c03e243/README.en.md"
+    },
+    {
+      "id": "4e6009943a7de781fd19",
+      "source": "anthropic",
+      "title": "Updating our coordinated vulnerability disclosure policy timelines",
+      "description": "We’re shortening our vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:54+00:00",
+      "content_updated_at": "2026-11-17T05:10:52+00:00",
+      "canonical_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+      "content_hash": "3f23861a3401ac5f1673992ffa08c6e49fdbb7a7d66b43e45d966af6fad34de6",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/4e6009943a7de781fd19",
+      "word_count": 685,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4e6009943a7de781fd19/README.md",
+      "summary_en_path": "articles/anthropic/2026/4e6009943a7de781fd19/README.en.md"
+    },
     {
       "id": "9e5e9682128d06c87f34",
       "source": "anthropic",
@@ -268,6 +352,31 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.md",
       "summary_en_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.en.md"
+    },
+    {
+      "id": "9434292048106a1c3b9a",
+      "source": "claude",
+      "title": "Linked billing on the Claude Platform",
+      "description": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-11-18T03:02:26+00:00",
+      "content_updated_at": "2026-11-18T03:04:30+00:00",
+      "canonical_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "content_hash": "1ef05ed617ea9626cf3b6fefee6a0723e236ab711c37c934288dd649041db5b6",
+      "tags": [],
+      "path": "articles/anthropic/2026/9434292048106a1c3b9a",
+      "word_count": 1268,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.md",
+      "summary_en_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.en.md"
     },
     {
       "id": "23e8ac3f97dad8c18289",
@@ -912,15 +1021,15 @@
       "description": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
       "published_at": "2026-10-22",
       "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-14T03:27:18+00:00",
+      "content_updated_at": "2026-11-18T03:05:09+00:00",
       "canonical_url": "https://www.anthropic.com/research/formal-verification",
-      "content_hash": "5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5",
+      "content_hash": "b0e1dbbba706b5cb304f4ebfcf3bb3f430bf34ccf1249bbb175e4055c0f3838d",
       "tags": [
         "llm",
         "productivity"
       ],
       "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
-      "word_count": 3834,
+      "word_count": 4294,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -986,112 +1095,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.md",
       "summary_en_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.en.md"
-    },
-    {
-      "id": "9234b3d489e90dac0d0d",
-      "source": "model-reports",
-      "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
-      "description": null,
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:59:49+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
-      "content_hash": "18933caa4ce97e88334fc45d0bd9f7ff2682d40f3e46467392e2e17ed968bae9",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/9234b3d489e90dac0d0d",
-      "word_count": 2200,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/5f6c6c3f4c086d6d7b7106e914af768bf27cadaad2267c8d11196662b5ff1f6a.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research/formal-verification"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/9234b3d489e90dac0d0d/README.md",
-      "summary_en_path": "articles/anthropic/2026/9234b3d489e90dac0d0d/README.en.md"
-    },
-    {
-      "id": "6950f6169e819866442d",
-      "source": "anthropic",
-      "title": "Open call for guest investigators in the life sciences",
-      "description": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:08:03+00:00",
-      "canonical_url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-      "content_hash": "a2e1d7c2eb88f348f4b2e19046712b107fc60ecd2117bd8a699024f14f542a4c",
-      "tags": [
-        "life-sciences"
-      ],
-      "path": "articles/anthropic/2026/6950f6169e819866442d",
-      "word_count": 416,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/6950f6169e819866442d/README.md",
-      "summary_en_path": "articles/anthropic/2026/6950f6169e819866442d/README.en.md"
-    },
-    {
-      "id": "584f400ef67c0f16658d",
-      "source": "alignment",
-      "title": "Red-Teaming Auto Mode: Improving Blocking Classifiers Against Malign Coding Agents",
-      "description": null,
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T05:03:21+00:00",
-      "content_updated_at": "2026-11-13T05:07:21+00:00",
-      "canonical_url": "https://alignment.anthropic.com/2026/red-teaming-auto-mode",
-      "content_hash": "27414d8e64343804249cf974e201823bcdd17426c97c6c0b803319902fa853af",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/584f400ef67c0f16658d",
-      "word_count": 2785,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.md",
-      "summary_en_path": "articles/anthropic/2026/584f400ef67c0f16658d/README.en.md"
-    },
-    {
-      "id": "13225fd2d35747347372",
-      "source": "claude",
-      "title": "Building agents: When to fold subagents into your main agent loop ",
-      "description": "When to consider using fewer subagents and how to migrate the into your main loop.",
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:04:28+00:00",
-      "canonical_url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "content_hash": "8b4f8048b3643caaf8bfa45f509fde5b5059eef322045b9640d3987c673a0804",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/13225fd2d35747347372",
-      "word_count": 2911,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/13225fd2d35747347372/README.md",
-      "summary_en_path": "articles/anthropic/2026/13225fd2d35747347372/README.en.md"
     }
   ],
   "report_candidates": [

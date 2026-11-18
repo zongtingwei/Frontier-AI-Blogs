@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/life-sciences.md)
 
-共 312 篇中文摘要。
+共 313 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 53 |
+| [2026](#2026) | 54 |
 | [2025](#2025) | 38 |
 | [2024](#2024) | 26 |
 | [2023](#2023) | 24 |
@@ -23,13 +23,14 @@
 ## 2026
 
 <details>
-<summary>查看 53 篇博客</summary>
+<summary>查看 54 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 6 篇</summary>
+<summary><strong>2026-11</strong> · 7 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [AlphaGenome以基因组预测辅助疾病研究](../../../articles/google/2026/fc8988f3e7d340bc0f40/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research) |
 | 2026&#8209;11&#8209;11 | [AlphaGenome 2：预测细胞类型与状态特异的 DNA 变异效应](../../../articles/google/2026/ba0fcf4e325b4115c73c/README.md) | [↗](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease) |
 | 2026&#8209;11&#8209;10 | [谷歌云发布Gemini for healthcare](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare) |
 | 2026&#8209;11&#8209;10 | [Gemini 4 Carbon 正式开放](../../../articles/google/2026/5b4c18faabadfb3802c4/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available) |

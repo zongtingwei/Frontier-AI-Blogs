@@ -13,7 +13,7 @@
   "sitemap_lastmod": "2026-11-16T14:32:08.228Z",
   "title": "Updating our coordinated vulnerability disclosure policy timelines",
   "aliases": [],
-  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_attempt_at": "2026-11-18T03:04:32+00:00",
   "published_at": "2026-11-16",
   "date_source": "structured_metadata",
   "modified_at": "2026-11-16",
@@ -32,14 +32,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-  "last_checked_at": "2026-11-17T05:10:52+00:00",
+  "last_checked_at": "2026-11-18T03:04:33+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "frontier models have become much better at discovering vulnerabilities"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:52+00:00",
   "content_updated_at": "2026-11-17T05:10:52+00:00",
-  "path": "articles/anthropic/2026/4e6009943a7de781fd19"
+  "path": "articles/anthropic/2026/4e6009943a7de781fd19",
+  "classification_input_hash": "1b0bc010767b3fb7e6fe0314ce757ea251fb99c97a7d308e4bf6bd0ba2ef82c5"
 }

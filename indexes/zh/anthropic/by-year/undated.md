@@ -4,12 +4,12 @@
 
 [Anthropic 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/anthropic/by-year/undated.md)
 
-**398 篇博客** · 中文摘要与原文链接
+**399 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
 | [🧠 大模型技术与能力](#llm) | 263 |
-| [💼 办公与生产力](#productivity) | 304 |
+| [💼 办公与生产力](#productivity) | 305 |
 | [🧬 生物医药与生命科学](#life-sciences) | 25 |
 | [📁 其他博客](#other) | 6 |
 
@@ -379,7 +379,7 @@
 ## 💼 办公与生产力
 
 <details>
-<summary><strong>未标注日期（1–25 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -412,7 +412,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（26–50 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（26–50 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -445,7 +445,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（51–75 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（51–75 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -478,7 +478,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（76–100 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（76–100 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -511,7 +511,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（101–125 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（101–125 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -544,7 +544,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（126–150 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（126–150 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -577,7 +577,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（151–175 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（151–175 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -610,7 +610,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（176–200 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（176–200 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -643,7 +643,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（201–225 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（201–225 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -676,7 +676,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（226–250 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（226–250 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -709,7 +709,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（251–275 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（251–275 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -742,13 +742,14 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（276–300 / 304）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（276–300 / 305）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | — | [Reversia 借助 Claude 为电商店铺提供逾百种语言翻译](../../../../articles/anthropic/undated/1a062c1f06a2c908795f/README.md) | [↗](https://claude.com/customers/reversia) |
 | — | [Solvely.ai 借助 Claude 提供个性化学习辅导](../../../../articles/anthropic/undated/19f05fcd3d983db6bbb2/README.md) | [↗](https://claude.com/customers/solvely) |
 | — | [Wedia Group 借助 Claude 改进数字资产管理](../../../../articles/anthropic/undated/18987f82a415cf4ad867/README.md) | [↗](https://claude.com/customers/wedia-group) |
+| — | [Tribe AI 如何用 Claude 扩张企业 AI 咨询业务访谈](../../../../articles/anthropic/undated/1741a709e35770e70101/README.md) | [↗](https://claude.com/customers/tribe-ai) |
 | — | [Cox Communications 如何在大型电信企业推广 Claude](../../../../articles/anthropic/undated/167593b03d49d5542e33/README.md) | [↗](https://claude.com/customers/cox-communications-qa) |
 | — | [Brand.ai 用 Claude 将静态品牌规范转为动态管理系统](../../../../articles/anthropic/undated/13c3a75b34ad3bd6b8af/README.md) | [↗](https://claude.com/customers/brand-ai) |
 | — | [Emergent 使用 Claude 构建自主编程代理](../../../../articles/anthropic/undated/13a5c24dc72a4cad3eae/README.md) | [↗](https://claude.com/customers/emergent) |
@@ -770,15 +771,15 @@
 | — | [Greptile 使用 Claude Agent SDK 构建自主调查式代码审查](../../../../articles/anthropic/undated/05db8ce19b960411a866/README.md) | [↗](https://claude.com/customers/greptile) |
 | — | [Cove 借助 Claude 构建可视化 AI 协作空间](../../../../articles/anthropic/undated/05db6fa465718617e413/README.md) | [↗](https://claude.com/customers/cove) |
 | — | [Anthropic提出三项度量前沿AI研发速度的指标并公布内部数据](../../../../articles/anthropic/undated/044e6af5229b55736c8e/README.md) | [↗](https://www.anthropic.com/institute/measuring-pace-of-ai-development) |
-| — | [Super Teacher 借助 Claude 开发面向小学教育的个性化 AI 辅导平台](../../../../articles/anthropic/undated/037a4e1fe7f8db4ebd51/README.md) | [↗](https://claude.com/customers/super-teacher) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（301–304 / 304）</strong> · 4 篇</summary>
+<summary><strong>未标注日期（301–305 / 305）</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Super Teacher 借助 Claude 开发面向小学教育的个性化 AI 辅导平台](../../../../articles/anthropic/undated/037a4e1fe7f8db4ebd51/README.md) | [↗](https://claude.com/customers/super-teacher) |
 | — | [ChatAndBuild 借助 Claude 推广多语言无代码 AI 开发](../../../../articles/anthropic/undated/03363175290605090f85/README.md) | [↗](https://claude.com/customers/chatandbuild) |
 | — | [Palo Alto Networks 通过 Claude 与 Google Cloud 加速安全软件开发](../../../../articles/anthropic/undated/031e7f69b785ecec7030/README.md) | [↗](https://claude.com/customers/palo-alto-networks) |
 | — | [Lindy 使用 Claude 驱动 AI 代理协助团队扩展工作能力](../../../../articles/anthropic/undated/023e6549a80a8d2a0fbf/README.md) | [↗](https://claude.com/customers/lindy) |

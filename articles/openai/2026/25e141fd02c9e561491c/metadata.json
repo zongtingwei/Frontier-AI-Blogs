@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:50:46.048Z",
+  "sitemap_lastmod": "2026-11-17T23:56:49.364Z",
   "title": "How Ramp engineers accelerate code review with Codex",
   "published_at": "2026-05-20",
-  "last_attempt_at": "2026-11-13T05:15:09+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:06:04+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/ramp",
   "path": "articles/openai/2026/25e141fd02c9e561491c",
   "feed_published_at": "2026-05-20",
   "date_source": "official_feed",
@@ -44,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:15:12+00:00",
   "content_updated_at": "2026-11-13T05:15:12+00:00",
   "classification_input_hash": "427dc0dfd84a8682675a6cfebf97b4abe30e709fe24f6b4bdba64d249d67d285",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

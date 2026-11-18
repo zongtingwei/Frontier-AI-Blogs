@@ -1,0 +1,21 @@
+{
+  "id": "3b3be741a87f5e2153e6",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-18T03:02:04+00:00",
+  "url": "https://openai.com/index/introducing-openai-for-chile",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-17T23:52:12.674Z",
+  "title": "Introducing OpenAI for Chile",
+  "published_at": "2026-11-17",
+  "aliases": [],
+  "feed_published_at": "2026-11-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-18T03:04:24+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/introducing-openai-for-chile",
+  "path": "articles/openai/2026/3b3be741a87f5e2153e6"
+}

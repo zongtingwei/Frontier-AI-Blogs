@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:49:09.260Z",
+  "sitemap_lastmod": "2026-11-17T23:48:35.089Z",
   "title": "ATV Big Air Tour turned 3 days of work into 3 hours with ChatGPT",
   "published_at": "2026-09-02",
-  "last_attempt_at": "2026-11-13T05:06:09+00:00",
+  "last_attempt_at": "2026-11-18T03:05:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/atv-big-air-tour",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "b8bf765160b5ce8ff0ad96a7798356d4f7a7d20d311ae38237a7b698cac38ca1",
-  "word_count": 952,
+  "word_count": 1041,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/atv-big-air-tour",
-  "last_checked_at": "2026-11-13T05:06:13+00:00",
+  "last_checked_at": "2026-11-18T03:05:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2026/3bda12e16fd31e0e48f8",
   "feed_published_at": "2026-09-02",
   "classification_input_hash": "fd4fb917dc2442d52fb143f428f8997d188bbfd16e08469a1cbcaa9d218a2dfb",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-02",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

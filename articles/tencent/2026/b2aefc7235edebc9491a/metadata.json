@@ -12,7 +12,7 @@
   ],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:10:56+00:00",
+  "last_attempt_at": "2026-11-18T03:04:31+00:00",
   "modified_at": null,
   "canonical_url": "https://hunyuan.tencent.com/hy4-flash",
   "description": null,
@@ -26,17 +26,24 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://hunyuan.tencent.com/hy4-flash",
-  "last_checked_at": "2026-11-17T05:10:56+00:00",
+  "last_checked_at": "2026-11-18T03:04:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture—reducing KV cache size to just 1/24 of Hy3 and 1/6 of Hy4",
+    "productivity": "We recommend Hy4 flash for most everyday productivity tasks—such as deep search, document processing, slide creation, simple frontend demos, and computer use"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:39+00:00",
   "content_updated_at": "2026-11-17T05:10:56+00:00",
   "path": "articles/tencent/2026/b2aefc7235edebc9491a",
   "aliases": [],
   "source_identity": "hunyuan:100145",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "0dc36ff281f1332ddb1a3c94c764ba1e4bdada68c6a808f8339386fdcce02b14"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:18.080Z",
+  "sitemap_lastmod": "2026-11-17T23:56:28.384Z",
   "title": "Boston Children’s uses AI to unlock new diagnoses",
   "published_at": "2026-05-29",
-  "last_attempt_at": "2026-11-13T05:12:51+00:00",
+  "last_attempt_at": "2026-11-18T03:06:01+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/boston-childrens-hospital",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "56e7fc863be94b3520cbad9c5d53fa9c92ed0fdbe6b971a48e35dc26d7be7142",
-  "word_count": 887,
+  "word_count": 911,
   "tags": [
     "productivity",
     "life-sciences"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/boston-childrens-hospital",
-  "last_checked_at": "2026-11-13T05:12:54+00:00",
+  "last_checked_at": "2026-11-18T03:06:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/e62972f402e43362a660",
   "feed_published_at": "2026-05-29",
   "classification_input_hash": "12d432e0e55d9f58692a729015acf902728c9907791fe259b10b13f13ce9b349",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-05-29",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

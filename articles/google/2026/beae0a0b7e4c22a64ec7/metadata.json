@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_attempt_at": "2026-11-18T03:04:31+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html",
   "description": null,
@@ -29,14 +29,21 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html",
-  "last_checked_at": "2026-11-17T05:10:52+00:00",
+  "last_checked_at": "2026-11-18T03:04:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "non-technical employees across any role, as well as experienced developers, can simply describe a repetitive task and let Gemini write the code",
+    "productivity": "Whether you want to automatically create Calendar events from urgent Gmail messages, pull and clean real-time data into your models, or turn Sheets tables into formatted Docs reports"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:52+00:00",
   "content_updated_at": "2026-11-17T05:10:52+00:00",
-  "path": "articles/google/2026/beae0a0b7e4c22a64ec7"
+  "path": "articles/google/2026/beae0a0b7e4c22a64ec7",
+  "classification_input_hash": "4c2843d13c8a1eaa7a14f8935f7160fc95b4ff994473eb1c0ec1ec13dcc5548b"
 }

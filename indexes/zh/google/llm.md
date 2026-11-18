@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/llm.md)
 
-共 902 篇中文摘要。
+共 914 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 297 |
+| [2026](#2026) | 309 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,14 +28,26 @@
 ## 2026
 
 <details>
-<summary>查看 297 篇博客</summary>
+<summary>查看 309 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 20 篇</summary>
+<summary><strong>2026-11（1–25 / 32）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [Gemini代理的五层纵深防御机制](../../../articles/google/2026/d5573ba16dbcad801d8c/README.md) | [↗](https://blog.google/security/how-geminis-defense-in-depth-approach-works) |
+| 2026&#8209;11&#8209;17 | [EmbeddingGemma 2技术报告介绍](../../../articles/google/2026/ac3cfd0cc9d0d9918b01/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report) |
+| 2026&#8209;11&#8209;17 | [五个开发者项目展示Gemini 4 Carbon用途](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) |
+| 2026&#8209;11&#8209;16 | [Google TPU与GPU的MLPerf Training v6.1训练基准结果](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) |
+| 2026&#8209;11&#8209;16 | [以Google AI Threat Defense应对自动化网络威胁](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) |
+| 2026&#8209;11&#8209;16 | [Google Pics升级Nano Banana 2.1图像生成与编辑模型](../../../articles/google/2026/c03bafb6e6b2e05d28f1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-pics-upgrades-to-nano-banana-21-for-higher-quality-image-generation-and-editing.html) |
+| 2026&#8209;11&#8209;16 | [Apps Script中的Gemini侧边栏正式可用](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) |
+| 2026&#8209;11&#8209;16 | [Gemini Notebook 新增将笔记与资料转为交互式网站功能](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) |
+| 2026&#8209;11&#8209;16 | [Gemini 应用更新聊天历史与模型训练控制](../../../articles/google/2026/6443b46ad984265b6caf/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) |
+| 2026&#8209;11&#8209;16 | [Gemini 技能支持分享及引用多款 Google 应用文件](../../../articles/google/2026/085949c6450273701021/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) |
+| 2026&#8209;11&#8209;16 | [Gemini 移动应用推出 66 个地区语音](../../../articles/google/2026/025d8baefe51f5051ea2/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) |
 | 2026&#8209;11&#8209;12 | [视觉艺术家为 Google Flow 设计的5个新工具](../../../articles/google/2026/f79c2c87924aeba19dcd/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools) |
+| 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen 发布：面向日常编程与代理工作流的高效模型](../../../articles/google/2026/d7c21c501eb23f12ba47/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
 | 2026&#8209;11&#8209;12 | [Google Search 的 Gemini 4 Hydrogen 升级](../../../articles/google/2026/d6d23163b98ddfa1ea7a/README.md) | [↗](https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade) |
 | 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen面向日常编程与智能体工作流](../../../articles/google/2026/7ed04b33e97e89aa07c0/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen) |
 | 2026&#8209;11&#8209;12 | [搭载 Gemini 的智能眼镜隐私设计说明](../../../articles/google/2026/5ed48d94baf2eb29cec8/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections) |
@@ -48,6 +60,14 @@
 | 2026&#8209;11&#8209;10 | [推出多模态知识代理基准MKA](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark) |
 | 2026&#8209;11&#8209;10 | [Gemini 4 Carbon面向开发者开放](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers) |
 | 2026&#8209;11&#8209;10 | [AlphaProof Code：对 Signal 密码协议代码的深度形式化验证](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.md) | [↗](https://deepmind.google/blog/introducing-alphaproof-code) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（26–32 / 32）</strong> · 7 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;09 | [新一代 TPU：8tx 与 8i Max，面向智能体时代](../../../articles/google/2026/a7b39cb0698327aa7f25/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx) |
 | 2026&#8209;11&#8209;09 | [Google Workspace skills 在 Workspace Studio 与各应用全面推出](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) |
 | 2026&#8209;11&#8209;05 | [Google Vids 接入 Gemini Omni 1.2 Flash：支持15秒生成](../../../articles/google/2026/6aa8935159471a507c5c/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) |

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:39:11.694Z",
+  "sitemap_lastmod": "2026-11-17T23:02:49.827Z",
   "title": "Memory and new controls for ChatGPT",
   "published_at": "2024-02-13",
-  "last_attempt_at": "2026-11-13T05:08:21+00:00",
+  "last_attempt_at": "2026-11-18T03:06:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
@@ -35,7 +35,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/memory-and-new-controls-for-chatgpt",
   "last_checked_at": "2026-11-13T05:08:23+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/memory-and-new-controls-for-chatgpt",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:23+00:00",
@@ -43,5 +43,6 @@
   "path": "articles/openai/2024/71e515eab71d5abb16c8",
   "feed_published_at": "2024-02-13",
   "classification_input_hash": "f385cd3affba23b3087c1aa7d40649fecaa88b025e30fa7e3ec0b3859a943ea6",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

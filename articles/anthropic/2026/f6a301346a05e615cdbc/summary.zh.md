@@ -1,28 +1,28 @@
 ---
 article_id: f6a301346a05e615cdbc
-source_content_hash: 5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5
-generated_at: '2026-11-16T06:29:32+00:00'
+source_content_hash: b0e1dbbba706b5cb304f4ebfcf3bb3f430bf34ccf1249bbb175e4055c0f3838d
+generated_at: '2026-11-18T03:10:37+00:00'
 language: zh-CN
 method: api_reading
 generator: glm-5.3-flash
-batch_id: 5b8186cfb4c8d933900d
+batch_id: b0e1dbbba706b5cb304f
 source_anchor: we proved security properties at the assembly code level (RISC-V) in
-  over 100 real-world
+  over 100 real-world open-source software libraries
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:29:32+00:00'
-  source_content_hash: 5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5
+  checked_at: '2026-11-18T03:10:37+00:00'
+  source_content_hash: b0e1dbbba706b5cb304f4ebfcf3bb3f430bf34ccf1249bbb175e4055c0f3838d
   reading_scope: full_text
 ---
 
-# LLM 使形式化软件验证在大规模上可行
+# Claude 将形式化验证扩展到大规模生产级软件
 
-Anthropic 与 Theorem 合作，用 Claude 将 Google OSS-Fuzz 的模糊测试自动转为形式化规范，在 RISC-V 汇编层面证明其永不崩溃。数周内为 123 个开源库的 239 个入口点完成证明，生成约 1.8 亿行 Rocq 证明；过程中发现并修复了数百个漏洞，包括模糊测试难以触达的大输入越界写、多年潜伏的逻辑漏洞，并重新发现 CVE-2026-56132。博客还介绍了 zlib 规范证明、Rust 版 Python 解释器验证等其他案例。
+Anthropic 与 Theorem 合作，用 Claude 将 OSS-Fuzz 的 fuzz 测试转为“任意输入（小于 64 MB）不崩溃”的规格，在 123 个开源库的 239 个入口点上生成 RISC-V 二进制级的不崩溃形式化证明，证明代码约 1.8 亿行 Rocq。过程中 Claude 发现并修复了数百个 fuzzer 难以触达的 bug（如约 20 MB 输入下的越界写），另做了 zlib 规格验证、Rust Python 解释器与 CPython 行为一致性（99.95%）等案例。证明由 Rocq 检查器机械验证，无需人工审查证明本身。
 
-**阅读价值：**了解如何把现有模糊测试转成可证明的规范、LLM 辅助形式化验证的流程与成本（如共享工作区节省 17% token）、以及“已证明不等于无漏洞”的信任边界分析；证明与语义模型已开源，可复用于自有项目验证。
+**阅读价值：**了解如何把现有 fuzz 测试自动转化为形式化规格并用 LLM 生成机器码级证明的完整工作流；官方公开了部分证明、RISC-V 与 Linux 语义及 Claude skill，开发者可复用或验证自己的代码；共享工作区复用证明可降低约 17% token 成本。
 
-**证据与限制：**证明仅覆盖特定假设：单线程静态 RISC-V 二进制、musl libc、64 MB 以内输入、Linux 固定内存预算；未覆盖全部入口点与死代码，ASan 也无法检测所有内存安全问题；规范或机器语义与现实的偏差处仍可能存在漏洞。模型效率对比（Opus 5.5 比 Opus 5 少约 40% token）基于 36 个小任务的官方自报数据。
+**证据与限制：**证明仅覆盖单线程、静态链接 musl libc 的 RISC-V 二进制，而多数实际部署在 x86/ARM 并动态链接 glibc；ASan 不检测所有内存安全问题，且未覆盖全部入口点，调用方误用库不在证明范围内。“已验证”不等于无 bug，剩余 bug 只可能在可信组件（Rocq、语义模型、定理陈述）或证明范围之外。token 消耗可达数亿级，成本效率仍是限制。
 
 [原文](https://www.anthropic.com/research/formal-verification)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-05T01:11:06.152Z",
+  "sitemap_lastmod": "2026-11-17T23:56:24.789Z",
   "title": "Match Group",
   "published_at": "2024-03-06",
-  "last_attempt_at": "2026-11-13T05:03:45+00:00",
+  "last_attempt_at": "2026-11-18T03:06:55+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/match-group",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "b79e7a2698b7a8ad362d3b3136210d5f268a6f157f183c8898ebde16a00073d8",
-  "word_count": 875,
+  "word_count": 968,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/match-group",
-  "last_checked_at": "2026-11-13T05:03:48+00:00",
+  "last_checked_at": "2026-11-18T03:07:03+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2024/03a24c4610632eb60df7",
   "feed_published_at": "2024-03-06",
   "classification_input_hash": "3da125ea668f438de4830615cb4ce672f584bbec70490f88882b6153ee80e534",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

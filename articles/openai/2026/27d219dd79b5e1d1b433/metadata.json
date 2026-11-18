@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-16T20:47:50.035Z",
+  "sitemap_lastmod": "2026-11-17T23:56:11.724Z",
   "title": "Datadog uses Codex for system-level code review",
   "published_at": "2026-01-09",
-  "last_attempt_at": "2026-11-17T05:11:34+00:00",
+  "last_attempt_at": "2026-11-18T03:06:20+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/datadog",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/datadog",
   "last_checked_at": "2026-11-17T05:11:37+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/datadog",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:19+00:00",
@@ -50,5 +50,6 @@
   ],
   "page_published_at": "2026-01-09",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "needs_recheck": true
 }

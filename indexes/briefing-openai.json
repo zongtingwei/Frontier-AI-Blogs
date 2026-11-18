@@ -1,20 +1,103 @@
 {
-  "generated_at": "2026-11-17T05:14:27+00:00",
+  "generated_at": "2026-11-18T03:18:20+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-17T05:09:27+00:00",
-    "finished_at": "2026-11-17T05:11:59+00:00",
+    "started_at": "2026-11-18T03:01:02+00:00",
+    "finished_at": "2026-11-18T03:07:17+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 10327,
-    "archived": 10319,
-    "pending": 59,
-    "new": 18,
-    "updated": 8,
-    "failures": 59
+    "discovered": 10343,
+    "archived": 10329,
+    "pending": 247,
+    "new": 9,
+    "updated": 4,
+    "failures": 247
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "9fe6d2ae73e55f52b807",
+      "source": "openai",
+      "title": "Our first phase of embedded assessments",
+      "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-17T05:10:54+00:00",
+      "canonical_url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "content_hash": "3cf638c9f37a787f77aee2cbebc1f8d11062631d6a1929012f49180ed847aef1",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/9fe6d2ae73e55f52b807",
+      "word_count": 1729,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.md",
+      "summary_en_path": "articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md"
+    },
+    {
+      "id": "21e886491b30cfff0403",
+      "source": "openai",
+      "title": "More ways to move care forward with ChatGPT for Healthcare",
+      "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-17T05:10:57+00:00",
+      "canonical_url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "content_hash": "04420eed0d8a0dcbb84dbf0734e5a89822119f6601778e60549b2d7c945675bb",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/21e886491b30cfff0403",
+      "word_count": 1750,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/21e886491b30cfff0403/README.md",
+      "summary_en_path": "articles/openai/2026/21e886491b30cfff0403/README.en.md"
+    },
+    {
+      "id": "21b4758ab52123ac78ff",
+      "source": "openai",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "description": null,
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-17T05:10:57+00:00",
+      "canonical_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "content_hash": "cbcb918d448e5a7147b143f1a9844d402f89bd6f25f32c35550a30dfa2d1f42a",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/21b4758ab52123ac78ff",
+      "word_count": 1379,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/21b4758ab52123ac78ff/README.md",
+      "summary_en_path": "articles/openai/2026/21b4758ab52123ac78ff/README.en.md"
+    },
     {
       "id": "2e8f421d2ee2a3dfd36b",
       "source": "openai",
@@ -237,6 +320,82 @@
       "summary_en_path": "articles/openai/2026/4922ca6fb0dd92994c34/README.en.md"
     },
     {
+      "id": "60f3c7381bc61eae5e3d",
+      "source": "openai",
+      "title": "The King’s Trust and OpenAI launch £1m partnership",
+      "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:49+00:00",
+      "content_updated_at": "2026-11-17T05:10:55+00:00",
+      "canonical_url": "https://openai.com/index/the-kings-trust-and-openai",
+      "content_hash": "4c9b6ce4159f56dc57b03288c8f766b41dc3510c1dc0deaff0beb0a6230e8044",
+      "tags": [],
+      "path": "articles/openai/2026/60f3c7381bc61eae5e3d",
+      "word_count": 562,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/60f3c7381bc61eae5e3d/README.md",
+      "summary_en_path": "articles/openai/2026/60f3c7381bc61eae5e3d/README.en.md"
+    },
+    {
+      "id": "33b95c2112c46efd0955",
+      "source": "openai",
+      "title": "Our new blog for science",
+      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+      "published_at": "2026-11-15",
+      "first_seen_at": "2026-11-16T00:05:59+00:00",
+      "content_updated_at": "2026-11-16T06:28:49+00:00",
+      "canonical_url": "https://openai.com/index/our-new-blog-for-science",
+      "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
+      "tags": [],
+      "path": "articles/openai/2026/33b95c2112c46efd0955",
+      "word_count": 553,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/science/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/33b95c2112c46efd0955/README.md",
+      "summary_en_path": "articles/openai/2026/33b95c2112c46efd0955/README.en.md"
+    },
+    {
+      "id": "d7c1da8cb7dc41da688b",
+      "source": "openai",
+      "title": "Supporting research on AI and children’s safety",
+      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
+      "published_at": "2026-11-12",
+      "first_seen_at": "2026-11-13T05:03:06+00:00",
+      "content_updated_at": "2026-11-13T05:12:15+00:00",
+      "canonical_url": "https://openai.com/index/children-first-declaration",
+      "content_hash": "71f7bd3f2b062b1cdd5ce2ea84000a8a13182884ccbd761b00f8a1ec7808e05d",
+      "tags": [],
+      "path": "articles/openai/2026/d7c1da8cb7dc41da688b",
+      "word_count": 317,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/global-affairs/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.md",
+      "summary_en_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.en.md"
+    },
+    {
       "id": "ac94b61a25ade5edbf71",
       "source": "openai",
       "title": "ChatGPT Plus for veterans and servicemembers",
@@ -291,57 +450,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/55ff14dc4213127df72a/README.md",
       "summary_en_path": "articles/openai/2026/55ff14dc4213127df72a/README.en.md"
-    },
-    {
-      "id": "33b95c2112c46efd0955",
-      "source": "openai",
-      "title": "Our new blog for science",
-      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "published_at": "2026-11-15",
-      "first_seen_at": "2026-11-16T00:05:59+00:00",
-      "content_updated_at": "2026-11-16T06:28:49+00:00",
-      "canonical_url": "https://openai.com/index/our-new-blog-for-science",
-      "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
-      "tags": [],
-      "path": "articles/openai/2026/33b95c2112c46efd0955",
-      "word_count": 553,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/33b95c2112c46efd0955/README.md",
-      "summary_en_path": "articles/openai/2026/33b95c2112c46efd0955/README.en.md"
-    },
-    {
-      "id": "d7c1da8cb7dc41da688b",
-      "source": "openai",
-      "title": "Supporting research on AI and children’s safety",
-      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "published_at": "2026-11-12",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:12:15+00:00",
-      "canonical_url": "https://openai.com/index/children-first-declaration",
-      "content_hash": "71f7bd3f2b062b1cdd5ce2ea84000a8a13182884ccbd761b00f8a1ec7808e05d",
-      "tags": [],
-      "path": "articles/openai/2026/d7c1da8cb7dc41da688b",
-      "word_count": 277,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/global-affairs/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.md",
-      "summary_en_path": "articles/openai/2026/d7c1da8cb7dc41da688b/README.en.md"
     },
     {
       "id": "9092d5eb66f29547408d",
@@ -505,6 +613,7 @@
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
+        "https://openai.com/news/rss.xml",
         "https://openai.com/sitemap.xml/page/"
       ],
       "previously_delivered": false,
@@ -1004,117 +1113,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/34e7d62615202d0de65f/README.md",
       "summary_en_path": "articles/openai/2026/34e7d62615202d0de65f/README.en.md"
-    },
-    {
-      "id": "5a014341bc3fc0f1d8b6",
-      "source": "openai",
-      "title": "LifeVal",
-      "description": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-      "published_at": "2026-11-02",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:07:27+00:00",
-      "canonical_url": "https://openai.com/index/lifeval",
-      "content_hash": "79ed59e27f614da17e5152507184d600fc30c7318aa794e5fa381b20b2a73c26",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/5a014341bc3fc0f1d8b6",
-      "word_count": 463,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/publication/",
-        "https://openai.com/sitemap.xml/research/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/5a014341bc3fc0f1d8b6/README.md",
-      "summary_en_path": "articles/openai/2026/5a014341bc3fc0f1d8b6/README.en.md"
-    },
-    {
-      "id": "4094d4340f9e66f9e2fc",
-      "source": "openai",
-      "title": "Qodo builds context into AI code review with Codex",
-      "description": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-      "published_at": "2026-11-02",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:06:25+00:00",
-      "canonical_url": "https://openai.com/index/qodo-codex-plugin",
-      "content_hash": "e25b1b10b0b8aac6db34cdad5ab92c7ba32318e865a50b3df8c4ff6be21cf38f",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/4094d4340f9e66f9e2fc",
-      "word_count": 742,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/startup/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4094d4340f9e66f9e2fc/README.md",
-      "summary_en_path": "articles/openai/2026/4094d4340f9e66f9e2fc/README.en.md"
-    },
-    {
-      "id": "277870ffc8d71544c046",
-      "source": "openai",
-      "title": "Scaling Git at OpenAI",
-      "description": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-      "published_at": "2026-11-02",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:05:17+00:00",
-      "canonical_url": "https://openai.com/index/scaling-git-at-openai",
-      "content_hash": "f1c03051900e9850022565b6b76892c6e59ea266ee0aaa8faa77e5be9c050127",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/277870ffc8d71544c046",
-      "word_count": 5224,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/engineering/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/277870ffc8d71544c046/README.md",
-      "summary_en_path": "articles/openai/2026/277870ffc8d71544c046/README.en.md"
-    },
-    {
-      "id": "0d297090385ad5a72451",
-      "source": "openai",
-      "title": "Preparing our next security sprint to harden OpenAI",
-      "description": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-      "published_at": "2026-11-02",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:04:13+00:00",
-      "canonical_url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-      "content_hash": "78cd43fb616647f909adb6a94d656d04333340e6c083f00dbb4592f263588dc0",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/0d297090385ad5a72451",
-      "word_count": 329,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/security/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0d297090385ad5a72451/README.md",
-      "summary_en_path": "articles/openai/2026/0d297090385ad5a72451/README.en.md"
     }
   ],
   "report_candidates": [

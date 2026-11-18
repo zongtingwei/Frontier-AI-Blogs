@@ -14,7 +14,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;16 | [Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity](https://hunyuan.tencent.com/hy4-flash) | [↗](https://hunyuan.tencent.com/hy4-flash) |
+| 2026&#8209;11&#8209;16 | [腾讯Hy4 flash面向日常办公的成本与性能优化](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
 
 </details>
 

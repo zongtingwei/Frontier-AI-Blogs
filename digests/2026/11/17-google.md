@@ -12,17 +12,17 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;16 | [Review edits across Microsoft Word and Google Docs without converting files](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) |
-| 2026&#8209;11&#8209;16 | [New AI training performance benchmarks for Google TPUs](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) |
-| 2026&#8209;11&#8209;16 | [The era of autonomous attacks has arrived.](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) |
-| 2026&#8209;11&#8209;16 | [Schedule meetings with a default 5-minute buffer in Google Calendar](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) |
-| 2026&#8209;11&#8209;16 | [More detail for Google Classroom log events in the Admin console](https://workspaceupdates.googleblog.com/2026/11/more-detail-google-classroom-log-events-admin.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/more-detail-google-classroom-log-events-admin.html) |
-| 2026&#8209;11&#8209;16 | [Google Pics upgrades to Nano Banana 2.1 for higher-quality image generation and editing](https://workspaceupdates.googleblog.com/2026/11/google-pics-upgrades-to-nano-banana-21-for-higher-quality-image-generation-and-editing.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-pics-upgrades-to-nano-banana-21-for-higher-quality-image-generation-and-editing.html) |
-| 2026&#8209;11&#8209;16 | [Easily customize and extend Google Workspace with Gemini in Apps Script](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) |
-| 2026&#8209;11&#8209;16 | [Transform notes, research, and sources into interactive sites with Gemini Notebook.](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) |
-| 2026&#8209;11&#8209;16 | [We’re updating controls in the Gemini app.](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) |
-| 2026&#8209;11&#8209;16 | [Share skills and add files from Google Drive, Gemini Notebook and Google Photos to your skills in the Gemini app](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) |
-| 2026&#8209;11&#8209;16 | [Regional voices are rolling out in the Gemini app.](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) |
+| 2026&#8209;11&#8209;16 | [Google Docs支持直接比较Word .docx文件](../../../articles/google/2026/f25395729d436f845a0e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html) |
+| 2026&#8209;11&#8209;16 | [Google TPU与GPU的MLPerf Training v6.1训练基准结果](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) |
+| 2026&#8209;11&#8209;16 | [以Google AI Threat Defense应对自动化网络威胁](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) |
+| 2026&#8209;11&#8209;16 | [Google Calendar支持按日历设置默认5分钟会议缓冲](../../../articles/google/2026/d98b84b5cf400fde2448/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html) |
+| 2026&#8209;11&#8209;16 | [Google Classroom管理日志新增应用与设备字段](../../../articles/google/2026/d42b19798345669fda70/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/more-detail-google-classroom-log-events-admin.html) |
+| 2026&#8209;11&#8209;16 | [Google Pics升级Nano Banana 2.1图像生成与编辑模型](../../../articles/google/2026/c03bafb6e6b2e05d28f1/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-pics-upgrades-to-nano-banana-21-for-higher-quality-image-generation-and-editing.html) |
+| 2026&#8209;11&#8209;16 | [Apps Script中的Gemini侧边栏正式可用](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) |
+| 2026&#8209;11&#8209;16 | [Gemini Notebook 新增将笔记与资料转为交互式网站功能](../../../articles/google/2026/674d89a4a76fb1d82d6d/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites) |
+| 2026&#8209;11&#8209;16 | [Gemini 应用更新聊天历史与模型训练控制](../../../articles/google/2026/6443b46ad984265b6caf/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls) |
+| 2026&#8209;11&#8209;16 | [Gemini 技能支持分享及引用多款 Google 应用文件](../../../articles/google/2026/085949c6450273701021/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html) |
+| 2026&#8209;11&#8209;16 | [Gemini 移动应用推出 66 个地区语音](../../../articles/google/2026/025d8baefe51f5051ea2/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/regional-voices) |
 
 </details>
 
@@ -36,12 +36,12 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;13 | [Google Workspace Weekly Recap - November 13, 2026](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html) |
-| 2026&#8209;11&#8209;12 | [Introducing Gemini 4 Hydrogen](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
-| 2026&#8209;11&#8209;11 | [Publish a Sheets canvas as a standalone link](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html) |
-| 2026&#8209;11&#8209;11 | [Organize and communicate complex information with numbered and nested lists in Google Chat](https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html) |
-| 2026&#8209;11&#8209;10 | [Schedule meetings in a single click from conversations in Google Chat](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html) |
-| 2026&#8209;11&#8209;10 | [Expanding Gemini in Gmail to more Google Workspace users](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html) | [↗](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html) |
+| 2026&#8209;11&#8209;13 | [Google Workspace 2026 年 11 月 13 日更新周报](../../../articles/google/2026/da149e77e347d1d932a2/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html) |
+| 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen 发布：面向日常编程与代理工作流的高效模型](../../../articles/google/2026/d7c21c501eb23f12ba47/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
+| 2026&#8209;11&#8209;11 | [Sheets canvas 可发布为独立只读链接](../../../articles/google/2026/d58ce595eaae05b58831/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html) |
+| 2026&#8209;11&#8209;11 | [Google Chat 新增编号和五层嵌套列表](../../../articles/google/2026/306142d7c7a272a23dae/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html) |
+| 2026&#8209;11&#8209;10 | [Gemini 支持从 Google Chat 对话一键安排会议](../../../articles/google/2026/db0753ae6e65ed2c64ef/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html) |
+| 2026&#8209;11&#8209;10 | [Gmail 的 Gemini 功能扩展至更多 Google Workspace 用户](../../../articles/google/2026/3c0619d441f7939574c4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html) |
 
 </details>
 

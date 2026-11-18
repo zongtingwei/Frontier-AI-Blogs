@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-05T01:13:25.814Z",
+  "sitemap_lastmod": "2026-11-17T23:56:25.707Z",
   "title": "Grab builds smarter maps for Southeast Asia with vision fine-tuning",
   "published_at": "2024-11-20",
-  "last_attempt_at": "2026-11-13T05:07:21+00:00",
+  "last_attempt_at": "2026-11-18T03:06:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/grab",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "36e1b514592cc2bf3f2c9b6550caded49b992f6a5f3d0a5759cc36bc8fc48fac",
-  "word_count": 619,
+  "word_count": 681,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/grab",
-  "last_checked_at": "2026-11-13T05:07:24+00:00",
+  "last_checked_at": "2026-11-18T03:06:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2024/5863ed7e543b2daf597c",
   "feed_published_at": "2024-11-20",
   "classification_input_hash": "3107080c1a925ec59acddb0e43a13d1905a5063980832ce236f2fa7d7128c43a",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:54.014Z",
+  "sitemap_lastmod": "2026-11-17T23:02:52.592Z",
   "title": "The next evolution of the Agents SDK",
   "published_at": "2026-04-15",
-  "last_attempt_at": "2026-11-16T08:40:45+00:00",
+  "last_attempt_at": "2026-11-18T03:06:09+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
@@ -35,7 +35,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-next-evolution-of-the-agents-sdk",
   "last_checked_at": "2026-11-16T08:40:49+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/the-next-evolution-of-the-agents-sdk",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:56+00:00",
@@ -52,5 +52,6 @@
   "page_published_at": "2026-04-15",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

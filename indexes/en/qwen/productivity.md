@@ -2,13 +2,13 @@
 
 [Alibaba Qwen blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/qwen/productivity.md)
 
-**20 blog posts** · English summaries and archived originals
+**21 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 9 |
+| [2026](#2026) | 10 |
 | [2025](#2025) | 2 |
 | [2024](#2024) | 8 |
 | [2022](#2022) | 1 |
@@ -16,7 +16,16 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 9 blog posts</summary>
+<summary>View 10 blog posts</summary>
+
+<details>
+<summary><strong>2026-11</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;16 | [Qwen4-Max: New Architecture, Long-Task Execution, and Scientific Research Case Studies](../../../articles/qwen/2026/756563a4144915c6b62a/README.en.md) | [↗](https://qwen.ai/blog?id=qwen4-max) | [Chinese](../../../articles/qwen/2026/756563a4144915c6b62a/README.md) |
+
+</details>
 
 <details>
 <summary><strong>2026-09</strong> · 3 blog posts</summary>

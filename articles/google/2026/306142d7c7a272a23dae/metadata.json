@@ -14,7 +14,7 @@
   "feed_updated_at": "2026-11-11T13:18:23.229-08:00",
   "feed_published_at": "2026-11-11",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:11:03+00:00",
+  "last_attempt_at": "2026-11-18T03:04:40+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
   "description": null,
@@ -28,17 +28,22 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/organize-and-communicate-complex-information-with-numbered-and-nested-lists-in-Google-Chat.html",
-  "last_checked_at": "2026-11-17T05:11:03+00:00",
+  "last_checked_at": "2026-11-18T03:04:40+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status updates."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:31+00:00",
   "content_updated_at": "2026-11-17T05:11:03+00:00",
   "path": "articles/google/2026/306142d7c7a272a23dae",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6140253877030161377",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "15991575c20938f27d3ee69e5a6fe407817fbb27329b54d578f56d0977434679"
 }

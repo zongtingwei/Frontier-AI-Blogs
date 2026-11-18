@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:22.276Z",
-  "last_attempt_at": "2026-11-16T08:41:05+00:00",
+  "sitemap_lastmod": "2026-11-17T23:52:44.715Z",
+  "last_attempt_at": "2026-11-18T03:06:20+00:00",
   "title": "OpenAI’s Raising Concerns Policy",
   "published_at": "2026-01-12",
   "date_source": "visible_article_header",
@@ -29,7 +29,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-raising-concerns-policy",
   "last_checked_at": "2026-11-16T08:41:07+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/openai-raising-concerns-policy",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:38+00:00",
@@ -48,5 +48,6 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

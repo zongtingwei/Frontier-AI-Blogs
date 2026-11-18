@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:07.347Z",
+  "sitemap_lastmod": "2026-11-17T23:56:28.957Z",
   "title": "Booking.com and OpenAI personalize travel at scale",
   "published_at": "2025-03-20",
-  "last_attempt_at": "2026-11-13T05:05:36+00:00",
+  "last_attempt_at": "2026-11-18T03:06:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/booking-com",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "e5910c78c09760c4fb6cc62ec6a5a837511eddf984b9d567081841740142c653",
-  "word_count": 1247,
+  "word_count": 1359,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/booking-com",
-  "last_checked_at": "2026-11-13T05:05:39+00:00",
+  "last_checked_at": "2026-11-18T03:06:50+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2025/2faaffb2fdc9e3f2d067",
   "feed_published_at": "2025-03-20",
   "classification_input_hash": "1a21d951da86dff368807447485aaf2fdbc742fce73cee401592ea83fd033ae9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

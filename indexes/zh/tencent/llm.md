@@ -2,26 +2,27 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/llm.md)
 
-共 16 篇中文摘要。
+共 17 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 14 |
+| [2026](#2026) | 15 |
 | [2025](#2025) | 1 |
 | [2023](#2023) | 1 |
 
 ## 2026
 
 <details>
-<summary>查看 14 篇博客</summary>
+<summary>查看 15 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 2 篇</summary>
+<summary><strong>2026-11</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;16 | [腾讯Hy4 flash面向日常办公的成本与性能优化](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
 | 2026&#8209;11&#8209;04 | [腾讯发布开源模型 Hy4：新增视觉与计算机操作能力](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) | [↗](https://hunyuan.tencent.com/hy4) |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0：从解题到造工具的自动化研究系统](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) | [↗](https://hunyuan.tencent.com/hyra2) |
 

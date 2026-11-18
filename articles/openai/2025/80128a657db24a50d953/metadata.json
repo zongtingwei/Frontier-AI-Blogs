@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:27.765Z",
+  "sitemap_lastmod": "2026-11-17T23:48:25.379Z",
   "title": "Steuerrecht.com delivers client-ready legal analysis with ChatGPT",
   "published_at": "2025-10-27",
-  "last_attempt_at": "2026-11-13T05:08:55+00:00",
+  "last_attempt_at": "2026-11-18T03:06:29+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/steuerrecht",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/steuerrecht",
   "last_checked_at": "2026-11-13T05:08:58+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/steuerrecht",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:58+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2025/80128a657db24a50d953",
   "feed_published_at": "2025-10-27",
   "classification_input_hash": "50515853e32da2b535c28c2c8cee4b203b3ab958fae842e0a13e63596d564bb8",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

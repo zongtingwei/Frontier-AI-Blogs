@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:49:47.091Z",
+  "sitemap_lastmod": "2026-11-17T23:56:27.568Z",
   "title": "How Cars24 scales conversations and builds faster with OpenAI",
   "published_at": "2026-07-16",
-  "last_attempt_at": "2026-11-13T05:13:26+00:00",
+  "last_attempt_at": "2026-11-18T03:05:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/cars24",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/cars24",
   "last_checked_at": "2026-11-13T05:13:29+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/cars24",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:29+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/f47e8f0dcf67a37eae93",
   "feed_published_at": "2026-07-16",
   "classification_input_hash": "bb9b658ac31894da0698c88e728ccb35adedaf221be5655d137e45c3733957b3",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

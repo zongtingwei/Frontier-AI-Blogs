@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-05T01:11:05.076Z",
+  "sitemap_lastmod": "2026-11-17T23:56:37.885Z",
   "title": "Accelerating the development of life-saving treatments",
   "published_at": "2024-04-24",
-  "last_attempt_at": "2026-11-13T05:10:42+00:00",
+  "last_attempt_at": "2026-11-18T03:06:52+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/moderna",
@@ -35,7 +35,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/moderna",
   "last_checked_at": "2026-11-13T05:10:46+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/moderna",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:46+00:00",
@@ -43,5 +43,6 @@
   "path": "articles/openai/2024/b05a89059af7b43ced55",
   "feed_published_at": "2024-04-24",
   "classification_input_hash": "42fbb9e552a0ec8b3bb92547294884c3a72cd8a74aebfcff38be15596698a90f",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

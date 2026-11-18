@@ -12,10 +12,10 @@
     "https://openai.com/sitemap.xml/release/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:21.906Z",
+  "sitemap_lastmod": "2026-11-17T23:59:51.152Z",
   "title": "GPT-6 Astra: A new generation of intelligence",
   "published_at": "2026-09-03",
-  "last_attempt_at": "2026-11-16T08:40:13+00:00",
+  "last_attempt_at": "2026-11-18T03:05:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-6-astra",
@@ -33,25 +33,24 @@
     "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf"
   ],
   "language": "en-US",
-  "content_hash": "799892ada3944fcea98aeaa6f936b64ca748beb858150ba210aa5d3ead1e8c6f",
-  "word_count": 3716,
+  "content_hash": "f5fc023544dbc51fe765080b90457a1bef25a26ee2c7df0d60629e9ed020c995",
+  "word_count": 4153,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Astra is our most aligned model, with substantial improvements in understanding user intent and model behavior—you can delegate tasks with greater confidence in Astra’s judgment."
+    "llm": "GPT‑6 Astra brings together years of research and big bets across pre-training, reinforcement learning, and alignment. Astra is state-of-the-art on computer use, browsing, software engineering, cybersecurity, science, and professional work."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-6-astra",
-  "last_checked_at": "2026-11-16T08:40:15+00:00",
+  "last_checked_at": "2026-11-18T03:05:41+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:48+00:00",
-  "content_updated_at": "2026-11-13T05:03:48+00:00",
+  "content_updated_at": "2026-11-18T03:05:41+00:00",
   "path": "articles/openai/2026/039a4975e102cb538c36",
   "feed_published_at": "2026-09-03",
-  "classification_input_hash": "e2e056ff33995027bdd2156bbe0b5e964187ee0e95d7f1b469599c2f91578765",
   "resource_links": [
     {
       "url": "https://www-cdn.anthropic.com/0339e6a7c5c7b87f5c07798616dc32c215d14235/Claude%20Fable%205.1%20&%20Claude%20Mythos%205.1%20System%20Card.pdf",
@@ -93,5 +92,6 @@
   "page_published_at": null,
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "a3d6f5cc0e7265d8e8d544bfaf2e14cb501737ca51810361e34585ae8f689fe1"
 }

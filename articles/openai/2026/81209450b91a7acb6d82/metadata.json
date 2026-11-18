@@ -6,12 +6,13 @@
   "first_seen_at": "2026-11-13T05:14:35+00:00",
   "url": "https://openai.com/ads/customers/vistaprint",
   "discovered_via": [
+    "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
   "last_attempt_at": "2026-11-16T08:39:29+00:00",
   "title": "How VistaPrint helps small businesses get the word out",
   "published_at": "2026-11-09",
-  "date_source": "visible_article_header",
+  "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/ads/customers/vistaprint",
   "description": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
@@ -46,5 +47,6 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "feed_published_at": "2026-11-09"
 }

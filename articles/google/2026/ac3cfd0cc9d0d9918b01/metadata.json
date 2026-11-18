@@ -1,0 +1,54 @@
+{
+  "id": "ac3cfd0cc9d0d9918b01",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-18T03:02:45+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-17",
+  "aliases": [],
+  "last_attempt_at": "2026-11-18T03:04:24+00:00",
+  "title": "Read the EmbeddingGemma 2 technical report.",
+  "published_at": "2026-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-17",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report",
+  "description": "The Google EmbeddingGemma 2 technical report details our new multimodal model, covering its unified vector space and compact design. Read the report.",
+  "author": {
+    "@type": "Person",
+    "name": "The EmbeddingGemma 2 team"
+  },
+  "resources": [
+    "https://arxiv.org/abs/2610.37364"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2610.37364",
+      "label": "official technical report"
+    }
+  ],
+  "language": "en-us",
+  "content_hash": "7f000fb2e572b770db6e08eaa4618720ad04d9a9eb6ed43938474c57ed34d02c",
+  "word_count": 136,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report",
+  "last_checked_at": "2026-11-18T03:04:26+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "It maps text, images, audio, and video, or any combination of them, into a single embedding space"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-18T03:04:26+00:00",
+  "content_updated_at": "2026-11-18T03:04:26+00:00",
+  "path": "articles/google/2026/ac3cfd0cc9d0d9918b01",
+  "classification_input_hash": "2f59b60c0407e0b4b4aaece1c88ca3d93c68f2cb5caf2b983e2bf63a1ecc02fe"
+}

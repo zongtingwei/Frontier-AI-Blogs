@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:22.263Z",
-  "last_attempt_at": "2026-11-16T08:39:21+00:00",
+  "sitemap_lastmod": "2026-11-17T20:01:02.506Z",
+  "last_attempt_at": "2026-11-18T03:04:29+00:00",
   "title": "Disrupting malicious uses of AI",
   "published_at": null,
   "date_source": null,
@@ -28,7 +28,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/disrupting-malicious-uses-of-ai",
   "last_checked_at": "2026-11-16T08:39:24+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/disrupting-malicious-uses-of-ai",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:56+00:00",
@@ -43,5 +43,6 @@
       "label": "(opens in a new window)"
     }
   ],
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

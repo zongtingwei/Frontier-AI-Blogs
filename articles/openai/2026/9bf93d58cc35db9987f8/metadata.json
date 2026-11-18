@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-16T21:37:42.749Z",
+  "sitemap_lastmod": "2026-11-17T23:56:09.862Z",
   "title": "Asana cuts model costs 76x in browser tests with GPT‑6.1 Sol",
   "published_at": "2026-10-09",
-  "last_attempt_at": "2026-11-17T05:11:17+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:05:12+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/asana-browser-agent",
   "path": "articles/openai/2026/9bf93d58cc35db9987f8",
   "feed_published_at": "2026-10-09",
   "date_source": "official_feed",
@@ -52,5 +52,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "needs_recheck": true
 }

@@ -13,7 +13,7 @@
   ],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:10:56+00:00",
+  "last_attempt_at": "2026-11-18T03:04:31+00:00",
   "modified_at": null,
   "canonical_url": "https://qwen.ai/blog?id=qwen4-max",
   "description": "QWEN STUDIO DISCORD\nToday, we are introducing Qwen4-Max, your new AI teammate for work, creativity, and discovery. Qwen4-Max is built on the new Qwen4 architecture, with a 2.4-trillion-parameter backbone, native vision capabilities, and a one-million-token context window.\nQwen4-Max advances real-world productivity through greater proficiency with professional tools, stronger long-horizon task execution, and higher-quality deliverables. It can take on a wide range of creative and professional work, spanning 3D modeling, game development, precision manufacturing, finance, law, healthcare, and frontier scientific discovery.",
@@ -47,17 +47,26 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://qwen.ai/blog?id=qwen4-max",
-  "last_checked_at": "2026-11-17T05:10:56+00:00",
+  "last_checked_at": "2026-11-18T03:04:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "Qwen4-Max is built on a **new architecture for the Qwen4 series**, with **2.4T backbone parameters, 71B activated per token, and an additional 328B N-gram Embedding parameters**.",
+    "productivity": "Qwen4-Max advances real-world productivity through greater proficiency with professional tools, stronger long-horizon task execution, and higher-quality deliverables.",
+    "life-sciences": "Focusing on this target, Qwen4-Max, working on DP Technology’s PharmMaster platform, demonstrates end-to-end capabilities spanning target research, molecular optimization and design, and computational evaluation."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:33+00:00",
   "content_updated_at": "2026-11-16T07:13:33+00:00",
   "path": "articles/qwen/2026/756563a4144915c6b62a",
   "aliases": [],
   "source_identity": "qwen:qwen4-max",
-  "source_language": "en-US"
+  "source_language": "en-US",
+  "classification_input_hash": "dcdd08484ed1ab2d5c609013c6432cc66bdd2f1d9e90a3fca4a472d1b9487422"
 }

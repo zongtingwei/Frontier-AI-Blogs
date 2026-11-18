@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-16T20:47:38.381Z",
+  "sitemap_lastmod": "2026-11-17T21:24:00.376Z",
   "title": "How Tolan builds voice-first AI with GPT‑5.1",
   "published_at": "2026-01-07",
-  "last_attempt_at": "2026-11-17T05:11:35+00:00",
+  "last_attempt_at": "2026-11-18T03:06:22+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/tolan",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/tolan",
   "last_checked_at": "2026-11-17T05:11:37+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/tolan",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:08:25+00:00",
@@ -50,5 +50,6 @@
   ],
   "page_published_at": "2026-01-07",
   "extractor_version": 2,
-  "content_quality": "extracted"
+  "content_quality": "extracted",
+  "needs_recheck": true
 }

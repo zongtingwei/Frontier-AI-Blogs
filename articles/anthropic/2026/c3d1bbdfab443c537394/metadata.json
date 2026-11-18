@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Operate Claude Managed Agents inside your security perimeter",
-  "last_attempt_at": "2026-11-17T05:10:59+00:00",
+  "last_attempt_at": "2026-11-18T03:04:36+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -31,7 +31,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-  "last_checked_at": "2026-11-17T05:11:01+00:00",
+  "last_checked_at": "2026-11-18T03:04:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-16T20:47:31.298Z",
+  "sitemap_lastmod": "2026-11-17T21:24:19.550Z",
   "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
   "published_at": "2026-09-25",
-  "last_attempt_at": "2026-11-17T05:11:18+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:05:21+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/proaction",
   "path": "articles/openai/2026/9de028fbe46cac8b155a",
   "feed_published_at": "2026-09-25",
   "date_source": "official_feed",
@@ -52,5 +52,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "needs_recheck": true
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-10T01:44:06.607Z",
+  "sitemap_lastmod": "2026-11-17T23:56:22.141Z",
   "title": "Franklin Templeton uses OpenAI to support investment research",
   "published_at": "2026-11-05",
-  "last_attempt_at": "2026-11-13T05:10:26+00:00",
+  "last_attempt_at": "2026-11-18T03:04:45+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/franklin-templeton",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/franklin-templeton",
   "last_checked_at": "2026-11-13T05:10:28+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/franklin-templeton",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:28+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/a8e215d1c3fca63aee0f",
   "feed_published_at": "2026-11-05",
   "classification_input_hash": "3d2c2088d69d2c9c5f0a87153a581eab441fae7b30c972c1ef6a4013a8895ffa",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

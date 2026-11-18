@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Up to three meeting times based on Google Calendar availability, with any conflicts clearly flagged."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:32+00:00",
   "content_updated_at": "2026-11-17T05:11:04+00:00",
   "path": "articles/google/2026/db0753ae6e65ed2c64ef",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-8309975094277083310",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "ee0c8c5663cfa495c6e2836c3c8317dda19c5d78d458538cc9784a8c189d432b"
 }

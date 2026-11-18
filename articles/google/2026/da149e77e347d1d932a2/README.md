@@ -1,17 +1,17 @@
-# Google Workspace 2026年11月13日每周更新汇总：分类标签确认、Workspace skills、Wait until 步骤等
+# Google Workspace 2026 年 11 月 13 日更新周报
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-13
 
-本周汇总介绍七项 Workspace 更新：Drive、Docs、Sheets 和 Slides 中自动应用的单个分类标签可在顶部横幅直接用 Accept/Edit 按钮确认；Workspace Studio 与 Workspace 应用推出可复用的 skills 自定义指令；新增 Wait until 流程控制步骤，可在条件分支和循环内暂停流程，按指定时间或最长14天恢复。其他更新包括 Google Chat 中借助 Gemini 一键安排会议、Chat 支持编号与嵌套列表、Sheets canvas 可发布为独立只读链接，以及部分 Gmail 中的 Gemini 功能扩展至所有18岁以上 Workspace 用户。
+本期汇总七项更新：Drive、Docs、Sheets 和 Slides 可直接接受或编辑单个自动分类标签；可复用技能扩展至 Workspace Studio 和应用；Studio 流程可用“Wait until”暂停并按时间或最长 14 天时长恢复。其余包括 Gemini 辅助 Chat 一键安排会议、部分 Gmail Gemini 功能扩至所有年满 18 岁的 Workspace 用户、Chat 编号与嵌套列表，以及 Sheets canvas 独立只读链接发布。
 
 ### 用途
 
-帮助 Workspace 管理员和用户快速了解一周功能变化，便于评估是否在工作流中采用新标签确认方式、自动化调度能力和权限隔离的 canvas 发布方式。
+便于 Workspace 管理员和团队按主题定位一周内涉及标签治理、自动化、协作、通信和信息发布的变更，再查阅原始公告。
 
 ### 证据与限制
 
-这是官方更新博客的一周汇总，各项功能处于不同推出阶段，实际可用性和适用版本需查看各原始公告；博客未提供具体定价或上线完成时间细节。
+周报仅提供概览，并明确要求以各原始博客为完整依据；各项功能的管理员设置、版本资格、语言和推出节奏并不相同，不能据此认定同时普遍可用。
 
 [原文](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html)

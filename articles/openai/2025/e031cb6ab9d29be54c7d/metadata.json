@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-04T23:27:57.760Z",
+  "sitemap_lastmod": "2026-11-17T23:56:24.012Z",
   "title": "Mercari enhances product listings and better supports sellers with GPT‑4o mini",
   "published_at": "2025-02-27",
-  "last_attempt_at": "2026-11-13T05:12:37+00:00",
+  "last_attempt_at": "2026-11-18T03:06:44+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/mercari",
@@ -35,7 +35,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/mercari",
   "last_checked_at": "2026-11-13T05:12:39+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/mercari",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:39+00:00",
@@ -43,5 +43,6 @@
   "path": "articles/openai/2025/e031cb6ab9d29be54c7d",
   "feed_published_at": "2025-02-27",
   "classification_input_hash": "633e2980e7cc233b0facf93be6503fd991a5bd09e74a8814f5d01bd1304d5d6d",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

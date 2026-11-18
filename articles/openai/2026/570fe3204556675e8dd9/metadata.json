@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:49:38.271Z",
+  "sitemap_lastmod": "2026-11-18T01:53:36.071Z",
   "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
   "published_at": "2026-10-09",
-  "last_attempt_at": "2026-11-13T05:07:15+00:00",
+  "last_attempt_at": "2026-11-18T03:05:12+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/sophos",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/sophos",
   "last_checked_at": "2026-11-13T05:07:17+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/sophos",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:17+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/570fe3204556675e8dd9",
   "feed_published_at": "2026-10-09",
   "classification_input_hash": "a91610c3ce0c21096be56ec7e104cc65d4d67a84f0fbc9ee2b6424d1eef63ada",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

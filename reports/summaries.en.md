@@ -2,24 +2,24 @@
 
 [Home](../README.en.md) · [Chinese page](summaries.md)
 
-**9,678 archived blog posts**.
+**9,687 archived blog posts**.
 
 | Company | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| [OpenAI](../indexes/en/openai/README.md) | 1,495 | 1,490 | 1,490 |
-| [Anthropic](../indexes/en/anthropic/README.md) | 1,234 | 1,231 | 1,231 |
-| [Google](../indexes/en/google/README.md) | 6,779 | 6,762 | 6,762 |
+| [OpenAI](../indexes/en/openai/README.md) | 1,495 | 1,495 | 1,495 |
+| [Anthropic](../indexes/en/anthropic/README.md) | 1,236 | 1,236 | 1,236 |
+| [Google](../indexes/en/google/README.md) | 6,786 | 6,786 | 6,786 |
 | [Alibaba Qwen](../indexes/en/qwen/README.md) | 85 | 85 | 85 |
-| [Tencent Hunyuan](../indexes/en/tencent/README.md) | 17 | 16 | 16 |
+| [Tencent Hunyuan](../indexes/en/tencent/README.md) | 17 | 17 | 17 |
 | [ByteDance Seed](../indexes/en/bytedance/README.md) | 68 | 68 | 68 |
 
 English and Chinese summaries cover the same content: a summary, practical use, and evidence and limitations.
 
 | Topic | Blog posts | English summaries | Chinese summaries |
 | :--- | ---: | ---: | ---: |
-| 🧠 LLM research & capabilities | 2,670 | 2,670 | 2,670 |
-| 💼 Work & productivity | 5,995 | 5,995 | 5,995 |
-| 🧬 Biomedicine & life sciences | 456 | 456 | 456 |
+| 🧠 LLM research & capabilities | 2,691 | 2,691 | 2,691 |
+| 💼 Work & productivity | 6,016 | 6,016 | 6,016 |
+| 🧬 Biomedicine & life sciences | 461 | 461 | 461 |
 
 A blog post may appear in more than one topic.
 

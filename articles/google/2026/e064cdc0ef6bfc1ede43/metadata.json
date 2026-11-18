@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-16",
+  "sitemap_lastmod": "2026-11-17",
   "aliases": [],
-  "last_attempt_at": "2026-11-17T05:10:52+00:00",
-  "title": "The era of autonomous attacks has arrived.",
+  "last_attempt_at": "2026-11-18T03:04:30+00:00",
+  "title": "Outpace automated cyber threats with security built for nonstop defense.",
   "published_at": "2026-11-16",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-16",
+  "modified_at": "2026-11-17",
   "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026",
   "description": "See how bad actors are shifting to autonomous attacks and how Google AI Threat Defense uses Gemini to defend against them.",
   "author": {
@@ -24,19 +24,24 @@
   "resources": [],
   "resource_links": [],
   "language": "en-us",
-  "content_hash": "610bc22b28ddffcd2bea4b7edf12ef62efe516ddbab8063fe73417a26d90f038",
-  "word_count": 164,
+  "content_hash": "39d493c1a7f0943e7e656ada1fd0aadf0a48e69c1343582a7ae5d63adb02604e",
+  "word_count": 167,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026",
-  "last_checked_at": "2026-11-17T05:10:53+00:00",
+  "last_checked_at": "2026-11-18T03:04:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "bad actors are now using autonomous LLM frameworks to continuously scan software updates, figure out what flaw was patched, and build an attack for it — all without human involvement"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:53+00:00",
-  "content_updated_at": "2026-11-17T05:10:53+00:00",
-  "path": "articles/google/2026/e064cdc0ef6bfc1ede43"
+  "content_updated_at": "2026-11-18T03:04:32+00:00",
+  "path": "articles/google/2026/e064cdc0ef6bfc1ede43",
+  "classification_input_hash": "9439d0ce41404792c5375815fe5128ff00a8c2257b071f8aa1db8d6395562d59"
 }

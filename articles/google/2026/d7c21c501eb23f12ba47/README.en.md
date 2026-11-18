@@ -1,17 +1,17 @@
-# Introducing Gemini 4 Hydrogen: a fast model for everyday coding and agentic workflows
+# Introducing Gemini 4 Hydrogen
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-12
 
-Google introduced Gemini 4 Hydrogen, a speed- and efficiency-focused model complementing the frontier Gemini 4 Carbon and Argon, rolling out across AI Studio, the Gemini API, the Gemini app, Google Search and more. At its default high thinking level it scores 51 on the Artificial Analysis Intelligence Index (54 at xhigh), with flat pricing of $1.50 per million input tokens and $7.50 per million output tokens across its 1 million-token context window. Compared with Gemini 3.8 Flash, it finishes tasks 2.5x faster at the default setting, more than triples Terminal-Bench 4.1 scores (57% vs. 18.2%), and cuts fabricated claims by more than 5x.
+Google's blog introduces Gemini 4 Hydrogen, positioned as a fast execution-focused model that complements the deep-reasoning Gemini 4 Carbon and Argon, usable standalone or as an execution engine in multi-model workflows. The blog reports a score of 51 on the Artificial Analysis Intelligence Index at the default high thinking level (54 at xhigh), and uniform pricing of $1.50 per million input tokens and $7.50 per million output tokens within a 1M-token context window. The accompanying Google Antigravity Orchestrator can dynamically switch between Carbon and Hydrogen within a session, achieving near-Carbon success rates on Terminal-Bench 4.0 while consuming 24% less quota on average and running 19% faster; compared with Gemini 3.8 Flash, the blog claims 2.5x faster task completion, more than triple the Terminal-Bench 4.1 score (57% vs 18.2%), and over 5x fewer fabricated statements.
 
 ## Practical use
 
-Developers can use this to understand Hydrogen's role as an execution engine in multi-model workflows (Antigravity's Orchestrator averaged 24% less quota and 19% faster completion on Terminal-Bench 4.0), its four thinking levels, and benchmark figures for model selection.
+Readers can learn Hydrogen's benchmark results, pricing, four thinking levels (low/medium/high/xhigh), and availability channels (AI Studio, Gemini API, Gemini app, Search, Antigravity, etc.) at the time of the blog post, plus the design rationale for the multi-model collaboration Orchestrator, useful for comparing and selecting among the model tiers as they stood then.
 
 ## Evidence and limitations
 
-Benchmark scores, honesty rates and injection resilience are Google-reported or third-party leaderboard results; partner-reported speedups (2x-2.8x) come from early testing and are not independently verified.
+All performance, safety, and cost figures are Google's own reported results or benchmarks it cites, not independently reproduced; partner-reported 2x–2.8x speedups come from early testing. The post is a product announcement reflecting information at publication time and does not represent the model's current availability.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen)

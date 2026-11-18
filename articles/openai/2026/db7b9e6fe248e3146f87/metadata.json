@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:53.679Z",
+  "sitemap_lastmod": "2026-11-17T23:56:14.363Z",
   "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
   "published_at": "2026-10-08",
-  "last_attempt_at": "2026-11-13T05:12:20+00:00",
+  "last_attempt_at": "2026-11-18T03:05:13+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/oracle",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/oracle",
   "last_checked_at": "2026-11-13T05:12:22+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/oracle",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:22+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/db7b9e6fe248e3146f87",
   "feed_published_at": "2026-10-08",
   "classification_input_hash": "546d8089de77bba05e81dc677924500bc0d79dc7cc318b246248fd2074cb88cb",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

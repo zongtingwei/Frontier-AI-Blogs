@@ -1,17 +1,17 @@
-# Expanding Gemini in Gmail to More Google Workspace Users
+# Gemini in Gmail expands to more Google Workspace users
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-10
 
-The blog announces that Google began expanding selected Gemini in Gmail features to all Workspace users aged 18 and older on November 10, 2026. These include AI Overview summaries at the top of long email threads and non-personalized email drafting with Help me write. The features are enabled by default, but users can turn them off and administrators can disable them.
+Google announced that two Gemini features in Gmail, previously available to consumer accounts and specific Workspace editions, would expand to all Workspace users aged 18 and older. AI Overview summarizes key points and replies in long email threads, while non-personalized Help me write generates complete email drafts or refines existing text from simple prompts. The features are on by default and can be disabled by users or admins; gradual rollout to Rapid Release and Scheduled Release domains began on November 10, 2026, with feature visibility taking up to 15 days.
 
 ## Practical use
 
-The post helps administrators understand the expansion's scope, default settings, and options for disabling the features, while helping users understand email thread summaries and drafting. The rollout covers Rapid Release and Scheduled Release domains, with features taking up to 15 days to become visible.
+Workspace administrators can use the notice to check eligibility by account type, age, and whether Gmail smart features are enabled, and to plan for rollout timing, user communication, and access controls.
 
 ## Evidence and limitations
 
-Eligibility is limited to Workspace customers, Workspace Individual subscribers, and personal account users aged 18 or older who have Gmail smart features enabled. Help me write is the non-personalized version.
+This is an official feature-release notice covering availability and controls, not an independent evaluation of summary quality, writing performance, or productivity gains. Gradual rollout means eligible users might not see the features on the initial rollout date.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html)

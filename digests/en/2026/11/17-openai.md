@@ -11,10 +11,10 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;16 | [Our first phase of embedded assessments](../../../../articles/openai/2026/9fe6d2ae73e55f52b807/original.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | — |
-| 2026&#8209;11&#8209;16 | [The King’s Trust and OpenAI launch £1m partnership](../../../../articles/openai/2026/60f3c7381bc61eae5e3d/original.md) | [↗](https://openai.com/index/the-kings-trust-and-openai) | — |
-| 2026&#8209;11&#8209;16 | [More ways to move care forward with ChatGPT for Healthcare](../../../../articles/openai/2026/21e886491b30cfff0403/original.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | — |
-| 2026&#8209;11&#8209;16 | [Advancing computer-use agents for healthcare teams](../../../../articles/openai/2026/21b4758ab52123ac78ff/original.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) | — |
+| 2026&#8209;11&#8209;16 | [OpenAI Announces Its First Phase of Embedded Assessments](../../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | [Chinese](../../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) |
+| 2026&#8209;11&#8209;16 | [The King&#x27;s Trust and OpenAI launch £1m partnership](../../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.en.md) | [↗](https://openai.com/index/the-kings-trust-and-openai) | [Chinese](../../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.md) |
+| 2026&#8209;11&#8209;16 | [More Ways to Move Care Forward with ChatGPT for Healthcare](../../../../articles/openai/2026/21e886491b30cfff0403/README.en.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [Chinese](../../../../articles/openai/2026/21e886491b30cfff0403/README.md) |
+| 2026&#8209;11&#8209;16 | [Advancing computer-use agents for healthcare teams](../../../../articles/openai/2026/21b4758ab52123ac78ff/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) | [Chinese](../../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) |
 
 </details>
 
@@ -25,6 +25,6 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/original.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | — |
+| 2026&#8209;07&#8209;29 | [Accelerating scientific discovery with ChatGPT for Academic Researchers](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.en.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) | [Chinese](../../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) |
 
 </details>

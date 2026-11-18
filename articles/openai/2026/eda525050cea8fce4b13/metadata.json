@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:30.933Z",
+  "sitemap_lastmod": "2026-11-17T23:52:28.524Z",
   "title": "Uber brings ChatGPT Work to all employees with OpenAI",
   "published_at": "2026-10-22",
-  "last_attempt_at": "2026-11-16T08:39:47+00:00",
+  "last_attempt_at": "2026-11-18T03:05:04+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/uber-chatgpt-work-rollout",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "8d6abe6f53f91da3fcb3cb0474e41845bfd7639d0d43eb9311953ce50cbafa34",
-  "word_count": 426,
+  "word_count": 466,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/uber-chatgpt-work-rollout",
-  "last_checked_at": "2026-11-16T08:39:50+00:00",
+  "last_checked_at": "2026-11-18T03:05:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

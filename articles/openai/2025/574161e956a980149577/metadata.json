@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:54.019Z",
+  "sitemap_lastmod": "2026-11-17T23:56:20.221Z",
   "title": "How Philips is scaling AI literacy across 70,000 employees",
   "published_at": "2025-11-13",
-  "last_attempt_at": "2026-11-13T05:15:20+00:00",
+  "last_attempt_at": "2026-11-18T03:06:27+00:00",
   "last_error": null,
   "path": "articles/openai/2025/574161e956a980149577",
   "feed_published_at": "2025-11-13",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2025-11-13",
   "content_hash": "936607408b74f7ea367a3333c07f7934018b2a880e3c81959912c40dd9e16f29",
-  "word_count": 637,
+  "word_count": 642,
   "tags": [
     "productivity"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/philips",
-  "last_checked_at": "2026-11-13T05:15:24+00:00",
+  "last_checked_at": "2026-11-18T03:06:35+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:15:24+00:00",
   "content_updated_at": "2026-11-13T05:15:24+00:00",
   "classification_input_hash": "3e5911d3f6f8e99954a3e0f3b6497e08647dd010f8a3426d3a37be372f6a2ed5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/product/",
     "https://openai.com/sitemap.xml/release/"
   ],
-  "sitemap_lastmod": "2026-11-12T22:33:29.939Z",
+  "sitemap_lastmod": "2026-11-18T00:10:23.792Z",
   "title": "GPT‑5.6: Frontier intelligence that scales with your ambition",
   "published_at": "2026-07-09",
-  "last_attempt_at": "2026-11-13T05:12:41+00:00",
+  "last_attempt_at": "2026-11-18T03:05:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-6",
@@ -37,7 +37,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-6",
   "last_checked_at": "2026-11-13T05:12:44+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/gpt-5-6",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:44+00:00",
@@ -45,5 +45,6 @@
   "path": "articles/openai/2026/e19fbb75eb44457e4dbe",
   "feed_published_at": "2026-07-09",
   "classification_input_hash": "915fddd9dac79dee3fe493021fbd98134d6c96e1006fb897a0502b4f37d18c59",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

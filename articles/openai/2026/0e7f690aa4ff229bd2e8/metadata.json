@@ -1,0 +1,21 @@
+{
+  "id": "0e7f690aa4ff229bd2e8",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-18T03:02:04+00:00",
+  "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/global-affairs/"
+  ],
+  "sitemap_lastmod": "2026-11-17T23:52:41.917Z",
+  "title": "Strengthening NATO and allied cyber defenses with AI",
+  "published_at": "2026-11-17",
+  "aliases": [],
+  "feed_published_at": "2026-11-17",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-18T03:04:24+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+  "path": "articles/openai/2026/0e7f690aa4ff229bd2e8"
+}

@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_attempt_at": "2026-11-18T03:04:29+00:00",
   "modified_at": null,
   "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html",
   "description": null,
@@ -24,19 +24,24 @@
   "resource_links": [],
   "language": "en",
   "page_published_at": "2026-11-16",
-  "content_hash": "4559cd159eef3b38b6344d2fa6764d31aa36ed5b64a5f987ffecd8983bc25893",
-  "word_count": 236,
+  "content_hash": "7a6c02c347754dc9a483ef4a28df2c9d1729dc7542cddd8fecd1b24defec3825",
+  "word_count": 238,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/review-edits-across-microsoft-word-docx-and-Google-Docs-files.html",
-  "last_checked_at": "2026-11-17T05:10:52+00:00",
+  "last_checked_at": "2026-11-18T03:04:29+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "You can now compare .docx files directly in Google Docs without converting them first. That means no more duplicate files cluttering your Drive, and a much smoother review process for teams"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:52+00:00",
-  "content_updated_at": "2026-11-17T05:10:52+00:00",
-  "path": "articles/google/2026/f25395729d436f845a0e"
+  "content_updated_at": "2026-11-18T03:04:29+00:00",
+  "path": "articles/google/2026/f25395729d436f845a0e",
+  "classification_input_hash": "78b9412fa0279627b97acb73a55f0f003cfa2235d815f4d36a31ad5a78a83a0c"
 }

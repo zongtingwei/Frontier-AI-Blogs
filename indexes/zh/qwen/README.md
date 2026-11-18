@@ -12,9 +12,9 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 78 |
-| [办公与生产力](productivity.md) | 20 |
-| [生物医药与生命科学](life-sciences.md) | 0 |
+| [大模型技术与能力](llm.md) | 79 |
+| [办公与生产力](productivity.md) | 21 |
+| [生物医药与生命科学](life-sciences.md) | 1 |
 
 ## 按年份浏览
 

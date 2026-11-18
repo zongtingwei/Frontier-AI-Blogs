@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:17.024Z",
+  "sitemap_lastmod": "2026-11-17T23:47:51.437Z",
   "title": "Stampli cuts launch hours by 68% using ChatGPT Work",
   "published_at": "2026-08-20",
-  "last_attempt_at": "2026-11-13T05:10:37+00:00",
+  "last_attempt_at": "2026-11-18T03:05:40+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/stampli",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/stampli",
   "last_checked_at": "2026-11-13T05:10:39+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/stampli",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:39+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/ad89fb510e3c78c26282",
   "feed_published_at": "2026-08-20",
   "classification_input_hash": "64a90c0ba77ec1d75650e145e2a0a9ede7ba32d10030f38960c7cb79cf0f4f41",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

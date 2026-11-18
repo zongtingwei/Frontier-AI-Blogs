@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/startup/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:39.052Z",
+  "sitemap_lastmod": "2026-11-17T23:08:28.896Z",
   "title": "V7 cuts costs 78% while boosting accuracy with GPT‑5.6 Luna",
   "published_at": "2026-09-21",
-  "last_attempt_at": "2026-11-13T05:12:02+00:00",
+  "last_attempt_at": "2026-11-18T03:05:24+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/v7",
@@ -35,7 +35,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/v7",
   "last_checked_at": "2026-11-13T05:12:04+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/v7",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:04+00:00",
@@ -43,5 +43,6 @@
   "path": "articles/openai/2026/d2871d486c61275aa183",
   "feed_published_at": "2026-09-21",
   "classification_input_hash": "f96cf5c55b75b106f86626c05478bdd53d3f82956f2a29e0689637c296e1ff3c",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

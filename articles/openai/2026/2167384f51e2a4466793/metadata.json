@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:14.666Z",
+  "sitemap_lastmod": "2026-11-17T23:47:50.567Z",
   "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
   "published_at": "2026-10-01",
-  "last_attempt_at": "2026-11-13T05:19:14+00:00",
+  "last_attempt_at": "2026-11-18T03:05:17+00:00",
   "last_error": null,
   "path": "articles/openai/2026/2167384f51e2a4466793",
   "feed_published_at": "2026-10-01",
@@ -27,7 +27,7 @@
   "language": "en-US",
   "page_published_at": "2026-10-01",
   "content_hash": "dc541d0ae6fe19d075cb93518615cd2a7b01d400f28db75816e3a29390b90467",
-  "word_count": 714,
+  "word_count": 807,
   "tags": [
     "productivity"
   ],
@@ -38,11 +38,17 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/the-den-family-social",
-  "last_checked_at": "2026-11-13T05:19:17+00:00",
+  "last_checked_at": "2026-11-18T03:05:24+00:00",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:19:17+00:00",
   "content_updated_at": "2026-11-13T05:19:17+00:00",
   "classification_input_hash": "f33c9382257c6768b50c30bdd8c4172e2f983027c24a2cc011ee83ba9674a4e9",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-05T01:11:12.126Z",
+  "sitemap_lastmod": "2026-11-17T23:56:29.972Z",
   "title": "Arizona State University personalizes learning and advances research with ChatGPT",
   "published_at": "2024-08-26",
-  "last_attempt_at": "2026-11-13T05:07:42+00:00",
+  "last_attempt_at": "2026-11-18T03:06:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/asu",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/asu",
   "last_checked_at": "2026-11-13T05:07:44+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/asu",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:44+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2024/6169e1317387fa82f4f6",
   "feed_published_at": "2024-08-26",
   "classification_input_hash": "3df46d31c19d5ae50317a7ac50234dbd39638657876f4cb867f5ef031c335846",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

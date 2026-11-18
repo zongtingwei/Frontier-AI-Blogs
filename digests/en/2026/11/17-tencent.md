@@ -15,6 +15,6 @@ No blog posts.
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;16 | [Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity](../../../../articles/tencent/2026/b2aefc7235edebc9491a/original.md) | [↗](https://hunyuan.tencent.com/hy4-flash) | — |
+| 2026&#8209;11&#8209;16 | [Tencent Hy4 flash Optimizes Cost and Performance for Everyday Productivity](../../../../articles/tencent/2026/b2aefc7235edebc9491a/README.en.md) | [↗](https://hunyuan.tencent.com/hy4-flash) | [Chinese](../../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) |
 
 </details>

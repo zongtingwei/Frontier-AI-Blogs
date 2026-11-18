@@ -32,13 +32,18 @@
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Generate complete email drafts or refine existing text based on simple prompts"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:32+00:00",
   "content_updated_at": "2026-11-17T05:11:06+00:00",
   "path": "articles/google/2026/3c0619d441f7939574c4",
   "aliases": [],
   "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6720281880122032262",
-  "source_language": "en"
+  "source_language": "en",
+  "classification_input_hash": "3dcf6bcd6cb9385b61d40806efbcbe5a2cbb589fdf1ffb6a26972787b0beb25e"
 }

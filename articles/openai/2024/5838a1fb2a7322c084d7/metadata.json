@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-05T01:11:07.747Z",
+  "sitemap_lastmod": "2026-11-17T23:56:54.283Z",
   "title": "Genmab launches “AI Everywhere”",
   "published_at": "2024-09-19",
-  "last_attempt_at": "2026-11-13T05:07:20+00:00",
+  "last_attempt_at": "2026-11-18T03:06:50+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/genmab",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "bf1c90b493844d098950aab07c300ac60882464d4c991c929531ce1cd1ea50d8",
-  "word_count": 794,
+  "word_count": 871,
   "tags": [
     "llm",
     "productivity",
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/genmab",
-  "last_checked_at": "2026-11-13T05:07:23+00:00",
+  "last_checked_at": "2026-11-18T03:06:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,14 @@
   "path": "articles/openai/2024/5838a1fb2a7322c084d7",
   "feed_published_at": "2024-09-19",
   "classification_input_hash": "731422a11255b3054ec1ce05faf9418f6a00607487174a970a9c07973dfe6b3e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": null,
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

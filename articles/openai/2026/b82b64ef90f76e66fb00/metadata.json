@@ -1,0 +1,21 @@
+{
+  "id": "b82b64ef90f76e66fb00",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "pending",
+  "first_seen_at": "2026-11-18T03:02:04+00:00",
+  "url": "https://openai.com/business/customer-stories/revolut",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-18T02:57:38.756Z",
+  "title": "How Revolut raises ambition without lowering the bar",
+  "published_at": "2026-11-16",
+  "aliases": [],
+  "feed_published_at": "2026-11-16",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-18T03:04:25+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/business/customer-stories/revolut",
+  "path": "articles/openai/2026/b82b64ef90f76e66fb00"
+}

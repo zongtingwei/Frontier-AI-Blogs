@@ -15,7 +15,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-17T05:10:52+00:00",
+  "last_attempt_at": "2026-11-18T03:04:31+00:00",
   "description": null,
   "author": null,
   "resources": [],
@@ -29,14 +29,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-with-default-buffer-google-calendar.html",
-  "last_checked_at": "2026-11-17T05:10:52+00:00",
+  "last_checked_at": "2026-11-18T03:04:31+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can configure default event durations and meeting buffers per calendar, and choose whether new meetings on that calendar automatically start 5 minutes later or end 5 minutes earlier"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:52+00:00",
   "content_updated_at": "2026-11-17T05:10:52+00:00",
-  "path": "articles/google/2026/d98b84b5cf400fde2448"
+  "path": "articles/google/2026/d98b84b5cf400fde2448",
+  "classification_input_hash": "d945333e486cf2c5a6ea2f459b0b0612d05b1f43fd9e6bd01f57d9f1f1f46215"
 }

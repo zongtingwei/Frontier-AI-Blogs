@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:48:31.867Z",
+  "sitemap_lastmod": "2026-11-17T23:58:09.850Z",
   "title": "How Virgin Atlantic ships faster with Codex",
   "published_at": "2026-05-22",
-  "last_attempt_at": "2026-11-13T05:16:15+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:06:02+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/virgin-atlantic",
   "path": "articles/openai/2026/fabc6ef2e876397360e6",
   "feed_published_at": "2026-05-22",
   "date_source": "official_feed",
@@ -44,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:16:18+00:00",
   "content_updated_at": "2026-11-13T05:16:18+00:00",
   "classification_input_hash": "7517d2807b7fb51922460e55286c147eb36f5976a44ef4c9c5baad71d4ea29c5",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

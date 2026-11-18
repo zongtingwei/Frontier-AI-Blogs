@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:47:02.581Z",
+  "sitemap_lastmod": "2026-11-17T23:56:39.430Z",
   "title": "Commonwealth Bank of Australia builds AI fluency at scale",
   "published_at": "2025-12-09",
-  "last_attempt_at": "2026-11-13T05:12:02+00:00",
+  "last_attempt_at": "2026-11-18T03:06:26+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/commonwealth-bank-of-australia",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "0297a2824664d480295bfdb65da92d79d4553f747567e19c7516b251091de04e",
-  "word_count": 194,
+  "word_count": 199,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/commonwealth-bank-of-australia",
-  "last_checked_at": "2026-11-13T05:12:05+00:00",
+  "last_checked_at": "2026-11-18T03:06:27+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,14 @@
   "path": "articles/openai/2025/d2a0da8324dcb2e58fb8",
   "feed_published_at": "2025-12-09",
   "classification_input_hash": "5897bd2c1ba5407d13e97e66fadd7824ddf165adc73f79b3655fa552f640a443",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-12-09",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

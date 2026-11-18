@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:55:06.300Z",
+  "sitemap_lastmod": "2026-11-17T23:52:52.000Z",
   "title": "Introducing the Grid Protectors Program",
   "published_at": "2026-11-02",
-  "last_attempt_at": "2026-11-13T05:07:32+00:00",
+  "last_attempt_at": "2026-11-18T03:04:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/grid-protectors-program",
@@ -30,7 +30,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/grid-protectors-program",
   "last_checked_at": "2026-11-13T05:07:34+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/grid-protectors-program",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:34+00:00",
@@ -38,5 +38,6 @@
   "path": "articles/openai/2026/5d33ed0c66ace544e65f",
   "feed_published_at": "2026-11-02",
   "classification_input_hash": "bc7e01d60cb5fbd4da8c15e0e863b6f4bd9b7790801114443d78fa01dcd05d2a",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

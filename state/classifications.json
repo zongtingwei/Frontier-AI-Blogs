@@ -4930,12 +4930,13 @@
     }
   },
   "47da73cdc4f72b4cf63e": {
-    "input_hash": "b955c574323e02f55a9f0bb9f5f39cdb3283a55d99a6d99c32e844fbac911f48",
-    "source_content_hash": "324e18ba83a85fd84e0ac7998297a72fc15e622680fee6cb9ac82884d6390239",
+    "input_hash": "f05aa5465f70cc62ea545daee113e34895ca12c96da659391282da67de681027",
+    "source_content_hash": "c4c54327633fd0855ecdc47a478416b63e2384b708727cdbf9fd0d0b3be96a03",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:37+00:00",
+    "checked_at": "2026-11-18T03:16:19+00:00",
     "result": {
       "article_id": "47da73cdc4f72b4cf63e",
       "tags": [
@@ -4944,11 +4945,11 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "On FrontierMath Tier 4, which measures research-level mathematical reasoning, GPT‑5.6 Sol scores 83%, compared with 72.5% for GPT‑5.5",
-        "productivity": "from preparing grant applications to testing hypotheses",
-        "life-sciences": "more than 75 life science skills spanning genetics, genomics, sequencing, single-cell analysis, protein modeling, and drug discovery"
+        "llm": "On FrontierMath Tier 4, which measures research-level mathematical reasoning, GPT‑5.6 Sol scores 83%, compared with 72.5% for GPT‑5.5.",
+        "productivity": "Researchers use ChatGPT and Codex across nearly every stage of scientific work. ChatGPT helps researchers interrogate ideas, acquire knowledge, generate hypotheses, and communicate their findings.",
+        "life-sciences": "Researchers can use more than 75 life science skills spanning genetics, genomics, sequencing, single-cell analysis, protein modeling, and drug discovery."
       },
-      "reason": "Article covers frontier model capabilities with benchmark detail (llm), concrete research workflows including grant writing, literature review, and Codex-based analysis (productivity), and substantial dedicated life-science content including GeneBench Pro evaluation and genomics/protein/drug-discovery skills (life-sciences)."
+      "reason": "Program granting researchers access to frontier models, with detailed benchmark/evaluation discussion (FrontierMath, GeneBench Pro), concrete research workflows (grant writing, literature review, coding via Codex), and a substantial standalone life-sciences component: 75 skills in genomics, protein modeling and drug discovery plus genomic/clinical database connectors and biological-data evaluation results."
     }
   },
   "6071f63e21f6425413eb": {
@@ -9824,21 +9825,22 @@
     }
   },
   "039a4975e102cb538c36": {
-    "input_hash": "e2e056ff33995027bdd2156bbe0b5e964187ee0e95d7f1b469599c2f91578765",
-    "source_content_hash": "799892ada3944fcea98aeaa6f936b64ca748beb858150ba210aa5d3ead1e8c6f",
+    "input_hash": "a3d6f5cc0e7265d8e8d544bfaf2e14cb501737ca51810361e34585ae8f689fe1",
+    "source_content_hash": "f5fc023544dbc51fe765080b90457a1bef25a26ee2c7df0d60629e9ed020c995",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:50+00:00",
+    "checked_at": "2026-11-18T03:16:19+00:00",
     "result": {
       "article_id": "039a4975e102cb538c36",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Astra is our most aligned model, with substantial improvements in understanding user intent and model behavior—you can delegate tasks with greater confidence in Astra’s judgment."
+        "llm": "GPT‑6 Astra brings together years of research and big bets across pre-training, reinforcement learning, and alignment. Astra is state-of-the-art on computer use, browsing, software engineering, cybersecurity, science, and professional work."
       },
-      "reason": "Confirmed: frontier model announcement with extensive benchmarks, coding/computer-use capabilities, cybersecurity evaluations, and alignment/safeguards discussion. The science section is about using the model for research, not biomedical content."
+      "reason": "Model launch article centered on capabilities, benchmark tables, alignment evaluations, monitorability, cybersecurity thresholds and safeguards. The professional-work and scientific-discovery sections describe model capabilities rather than concrete adoption workflows or biomedical content, so productivity and life-sciences do not qualify."
     }
   },
   "295354ff422b0d4db922": {
@@ -27425,13 +27427,13 @@
     }
   },
   "f6a301346a05e615cdbc": {
-    "input_hash": "a6d07fffc030bc4e40f8d26550aa39a13604a0b749e11254041917d0b1cca0c0",
-    "source_content_hash": "5b8186cfb4c8d933900d65a0f339fb0a8e48ba51f439ff1d0280d5b95ae560e5",
+    "input_hash": "2f12b46e63a749c4ee14a0f07139fa7950c58a52074541b61fec9c9ac8d8231d",
+    "source_content_hash": "b0e1dbbba706b5cb304f4ebfcf3bb3f430bf34ccf1249bbb175e4055c0f3838d",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T06:44:26+00:00",
+    "checked_at": "2026-11-18T03:16:19+00:00",
     "result": {
       "article_id": "f6a301346a05e615cdbc",
       "tags": [
@@ -27439,10 +27441,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously",
-        "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees"
+        "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously.",
+        "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
       },
-      "reason": "Substantive technical discussion of LLM-driven formal verification of compiled binaries, plus concrete new software development workflows (proof reuse, agent collaboration, bug finding/fixing); no biomedical content."
+      "reason": "Research on using Claude to autonomously generate Rocq proofs of security properties for RISC-V binaries across 123 OSS-Fuzz libraries, with substantial discussion of model capability, token efficiency, proof reuse, and resulting software-development workflows; no biomedical subject."
     }
   },
   "e94fc2f0f03f56919cc9": {
@@ -59674,60 +59676,60 @@
     }
   },
   "306142d7c7a272a23dae": {
-    "input_hash": "2b75780dba4bd87e47d1df4b114a13c66f61ea1d6f5b6245888d08fb811f9fc8",
-    "source_content_hash": "9ceb09a4e33e19db45e49207b1f710bb71367b31287d445302711bb644c8d8a2",
+    "input_hash": "15991575c20938f27d3ee69e5a6fe407817fbb27329b54d578f56d0977434679",
+    "source_content_hash": "be7d5367ca2e035ce0472ad3780186e8e54d7f98e8d14ad70676cb07d46842e8",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T07:22:47+00:00",
+    "checked_at": "2026-11-18T03:16:19+00:00",
     "result": {
       "article_id": "306142d7c7a272a23dae",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status updates."
+        "productivity": "Numbered lists work well for step-by-step instructions, rankings, and agendas. Nested lists let you break a main point into smaller details, which helps for meeting notes, project plans, and status updates."
       },
-      "reason": "A messaging-formatting feature for workplace communication like agendas and status updates. No model technology or biomedical content; classification unchanged."
+      "reason": "Google Chat message-formatting feature aimed at meeting notes, plans, and status updates; purely office productivity with no technical model discussion or biomedical content."
     }
   },
   "3c0619d441f7939574c4": {
-    "input_hash": "d9d1880c179fbaf4d995b5409cd41dd1b7a14fc324800eec60d47b997830913f",
-    "source_content_hash": "865ea6a4801a24fc69868fe0feea8b6b44f62755277cea8bb7daacdfa0567ccf",
+    "input_hash": "3dcf6bcd6cb9385b61d40806efbcbe5a2cbb589fdf1ffb6a26972787b0beb25e",
+    "source_content_hash": "37bb5e1431a1d0e51e370d0bb91e8de3f82925890d39fd1a1be7dc537382da1a",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T07:22:47+00:00",
+    "checked_at": "2026-11-18T03:16:08+00:00",
     "result": {
       "article_id": "3c0619d441f7939574c4",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "AI Overview at the top of long email threads synthesize key points and replies in the conversation."
+        "productivity": "Generate complete email drafts or refine existing text based on simple prompts"
       },
-      "reason": "Mostly an availability/rollout announcement, but it concretely describes email thread summarization and draft generation for managing communications. Gemini is used as a feature, not discussed technically, so no llm tag; no life-sciences content."
+      "reason": "Feature rollout for Gemini in Gmail covering thread summaries and email drafting—concrete workplace/school communication workflows. It describes features and admin controls, not model technology, so llm does not apply."
     }
   },
   "db0753ae6e65ed2c64ef": {
-    "input_hash": "d3eb18112b52657c36d56558913b518c47bc20b2538dd04f8313346e31eca03a",
-    "source_content_hash": "c64b0a6455f245ec5b85df2ca5bfe51bd57cbb3d3f51d498799b97db553e19dc",
+    "input_hash": "ee0c8c5663cfa495c6e2836c3c8317dda19c5d78d458538cc9784a8c189d432b",
+    "source_content_hash": "72c6498b7d1bcaf895cc83623fe66453cf2a863351edd0b5329dba1712989d9b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T07:22:47+00:00",
+    "checked_at": "2026-11-18T03:16:08+00:00",
     "result": {
       "article_id": "db0753ae6e65ed2c64ef",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Simply select a time and and click **Schedule** to create the meeting in a single click."
+        "productivity": "Up to three meeting times based on Google Calendar availability, with any conflicts clearly flagged."
       },
-      "reason": "A meeting-scheduling workflow using conversation context and Calendar availability; the emphasis is office task execution, not model capability discussion. No life-sciences content."
+      "reason": "Gemini-powered meeting scheduling in Google Chat streamlines a common office task with concrete workflow detail (suggested times, attendees, titles). No technical model discussion; it is a feature announcement, not a partnership or pricing piece."
     }
   },
   "5fa4783d27351b91a513": {
@@ -59851,41 +59853,41 @@
     }
   },
   "da149e77e347d1d932a2": {
-    "input_hash": "655e7ea154381cfac07480d5156e3dc4688e82c5d22cd508f983a053c15f9674",
-    "source_content_hash": "5613ac8ca5fc2942f0d3cec9a47787fc785bc1f565f3c749da852c15420d7fd4",
+    "input_hash": "535bf3979d65836df686d1cd573c54af0ee127aa3c62d5b2d96353d71758e578",
+    "source_content_hash": "690f02f4ddef584627cf0e0948d3b577e87604297e18dd74fa2f262d1f705676",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T07:22:49+00:00",
+    "checked_at": "2026-11-18T03:16:19+00:00",
     "result": {
       "article_id": "da149e77e347d1d932a2",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "reusable, custom instructions that guide Gemini to apply your team’s rules, templates, and reference files"
+        "productivity": "these tools are now being brought to the core Workspace experience by expanding availability to all Workspace users 18 years and older to help users with a school or work account manage their communications more efficiently."
       },
-      "reason": "Workspace weekly recap of office workflow, automation, email, and collaboration features; enterprise productivity focus with no biomedical content and no technical model research."
+      "reason": "Weekly roundup of Google Workspace feature updates for office work: AI classification labels, Gemini skills, workflow automation steps, meeting scheduling, Gmail tools, and Chat formatting. No substantive model-technology or biomedical discussion."
     }
   },
   "d58ce595eaae05b58831": {
-    "input_hash": "cce1b0fa875006f703954dd78d53567b25b92b20174de72894bbde7fb50bceed",
-    "source_content_hash": "a2021945c4e9ed1b46103796dc0dfa410cf190581f6631984ea7eae1607d2df5",
+    "input_hash": "2ceda74084a001243e2a52e6e0d4fafa9c11074b7835c8c42fc2b1cffc468e98",
+    "source_content_hash": "b22a052334bf3f42f2022e106c8efc1d705cdb9202bb06cf57adcd057c324c2d",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T07:22:49+00:00",
+    "checked_at": "2026-11-18T03:16:19+00:00",
     "result": {
       "article_id": "d58ce595eaae05b58831",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "uses Gemini to turn spreadsheet data into interactive mini-apps like dashboards, kanban boards, and calendars"
+        "productivity": "you can publish a Sheets canvas directly to its own link, granting others read-only access to interact with the mini-app without sharing the full source spreadsheet."
       },
-      "reason": "Sheets canvas publishing feature for sharing team dashboards; data/workflow productivity tooling with no model-technical or biomedical substance."
+      "reason": "Feature announcement about publishing Sheets canvas mini-apps (dashboards, schedules) for organizational sharing, with concrete workplace use cases and admin rollout details; no model-technology or biomedical subject."
     }
   },
   "28d12f157617e7da4a2c": {
@@ -60115,13 +60117,13 @@
     }
   },
   "756563a4144915c6b62a": {
-    "input_hash": "b06cc78603ae2b5ceda62792c7cb882e30b1ada444b151015df46d8ecaec7902",
+    "input_hash": "dcdd08484ed1ab2d5c609013c6432cc66bdd2f1d9e90a3fca4a472d1b9487422",
     "source_content_hash": "075a619f24a23fea5e36241da829a5add7ce4435249019dfe4d1ac0e093437f1",
-    "model": "authorized logged-in Codex CLI",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T07:23:07+00:00",
+    "checked_at": "2026-11-18T03:16:08+00:00",
     "result": {
       "article_id": "756563a4144915c6b62a",
       "tags": [
@@ -60130,11 +60132,11 @@
         "life-sciences"
       ],
       "evidence": {
-        "llm": "Four parallel residual branches use dynamic read and write gates to strengthen information flow across layers and improve training stability.",
-        "productivity": "It uses Blender to carry out geometry modeling, scene assembly, material setup, lighting, and rendering, progressively turning creative ideas into detailed 3D works with a distinct visual style.",
-        "life-sciences": "It then conducts multiple rounds of structural design, property prediction, and molecular docking, using evaluation feedback to refine its optimization strategy."
+        "llm": "Qwen4-Max is built on a **new architecture for the Qwen4 series**, with **2.4T backbone parameters, 71B activated per token, and an additional 328B N-gram Embedding parameters**.",
+        "productivity": "Qwen4-Max advances real-world productivity through greater proficiency with professional tools, stronger long-horizon task execution, and higher-quality deliverables.",
+        "life-sciences": "Focusing on this target, Qwen4-Max, working on DP Technology’s PharmMaster platform, demonstrates end-to-end capabilities spanning target research, molecular optimization and design, and computational evaluation."
       },
-      "reason": "Substantial sections explain model architecture, training, evaluations and agent execution; concrete design, manufacturing and office workflows; and critical-care analysis and Alzheimer’s drug discovery. Biomedical coverage includes detailed clinical and molecular workflows, although the drug candidate awaits wet-lab validation."
+      "reason": "Dedicated sections on model architecture, pre-training, benchmarks, and safety evaluations justify llm; extensive professional workflows (finance, legal, manufacturing, office work) justify productivity; substantial standalone sections on critical-care clinical decision support and autonomous Alzheimer's-target drug-discovery molecule design justify life-sciences."
     }
   },
   "58292849ad5172bdb3e1": {
@@ -60245,13 +60247,13 @@
     }
   },
   "b2aefc7235edebc9491a": {
-    "input_hash": "7714a74dc9a35bd03ce3ec288eb505958561c2e8368c613715ee2707d337c738",
-    "source_content_hash": "5c2fec271db6de25ed1104e47fc9997e7cf6703f4bc04204542b990b1c85e8f5",
-    "model": "authorized logged-in Codex CLI",
+    "input_hash": "0dc36ff281f1332ddb1a3c94c764ba1e4bdada68c6a808f8339386fdcce02b14",
+    "source_content_hash": "a379ca0fb2c09c2d8b4d3b5d2e67f316b45fde546ae33c52da67b659422a2cb5",
+    "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T07:23:08+00:00",
+    "checked_at": "2026-11-18T03:16:08+00:00",
     "result": {
       "article_id": "b2aefc7235edebc9491a",
       "tags": [
@@ -60259,10 +60261,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture",
-        "productivity": "Across enterprise search, data analysis, and document management, it autonomously plans tool calls and delivers end-to-end results."
+        "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture—reducing KV cache size to just 1/24 of Hy3 and 1/6 of Hy4",
+        "productivity": "We recommend Hy4 flash for most everyday productivity tasks—such as deep search, document processing, slide creation, simple frontend demos, and computer use"
       },
-      "reason": "Architecture, distillation, reinforcement learning, inference optimization, and agent evaluations substantively support llm. Office tasks, software testing, bug triage, and knowledge-management workflows receive detailed coverage supporting productivity. There is no substantive life-sciences content."
+      "reason": "Model release with substantive architecture, training, inference optimization, and benchmark detail (llm), explicitly framed and evaluated around office workflows—document processing, slides, enterprise search, bug triage (productivity). No biomedical content appears."
     }
   },
   "f85b577ab6aee0260a32": {
@@ -179160,13 +179162,13 @@
     }
   },
   "d7c21c501eb23f12ba47": {
-    "input_hash": "eb87e229e9bc6d82fc24a64aaf8535f8209761c6c80b720ce63ed6fcfd86de85",
-    "source_content_hash": "bf0d5129421cb359506450fec7aea52c44d78cf706fcb5d7b0aaaf8aa220ded7",
+    "input_hash": "bfc7fabbe2a191237bc632cdc2688e61173fcec0fbf8ddf1c885eda7534f8a3e",
+    "source_content_hash": "ad71afeeeaf97c20de3443ab619038f978f29219229f61393f9e538f494c8258",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-16T12:40:39+00:00",
+    "checked_at": "2026-11-18T03:16:08+00:00",
     "result": {
       "article_id": "d7c21c501eb23f12ba47",
       "tags": [
@@ -179174,10 +179176,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Hydrogen surpasses Argon on the Artificial Analysis Intelligence Index at its default high thinking level (51 vs. 50, and reaching 54 at its highest xhigh thinking setting)",
-        "productivity": "Iterative repository coding and debugging: Hydrogen handles issue resolution, debugging, rapid iteration, and codebase Q&A with focused, surgical edits"
+        "llm": "Hydrogen surpasses Argon on the [Artificial Analysis Intelligence Index](https://artificialanalysis.ai/) at its default high thinking level (51 vs. 50",
+        "productivity": "Hydrogen handles issue resolution, debugging, rapid iteration, and codebase Q&A with focused, surgical edits"
       },
-      "reason": "Model release with detailed benchmarks, thinking levels, and alignment/prompt-injection evaluations (llm); substantial sections on developer coding workflows, enterprise deployment, document/report synthesis, and everyday work tasks (productivity)."
+      "reason": "Detailed model release covering capabilities, evaluations, alignment, and prompt-injection safety (llm), plus concrete coding, enterprise knowledge-work, and everyday assistant workflows (productivity). The biosecurity/HealthBench mention is a brief safety note, not a substantive life-sciences subject."
     }
   },
   "f5dd89fa6dcbb4d821e9": {
@@ -191891,6 +191893,523 @@
         "llm": "DiG: Scalable and Efficient Diffusion Models with Gated Linear Attention"
       },
       "reason": "Local source-grounded classification using the report title and body."
+    }
+  },
+  "f43531f4841d06b85d2b": {
+    "input_hash": "0ef4a90874c341678325e0c265ac9c345aaae7aafc943769db30f8bc55d53582",
+    "source_content_hash": "910af5e063619597db2d9e87668d47aa6887f9994a80359e7be35956db39bc14",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:02+00:00",
+    "result": {
+      "article_id": "f43531f4841d06b85d2b",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "you’ll now see recognizable time zone abbreviations and detailed hover tooltips across Google Calendar on the web"
+      },
+      "reason": "The article is a Google Calendar feature update that improves cross-time-zone meeting scheduling, a concrete workplace/administrative task (coordinating schedules, checking attendee availability via 'Find a time'). It contains no AI model technology, so llm does not apply; no biomedical content, so life-sciences is excluded."
+    }
+  },
+  "60f3c7381bc61eae5e3d": {
+    "input_hash": "b536d173495e64e7719fc7373e4530441ca1e388d0aecaa6440bde0e70512875",
+    "source_content_hash": "4c9b6ce4159f56dc57b03288c8f766b41dc3510c1dc0deaff0beb0a6230e8044",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:08+00:00",
+    "result": {
+      "article_id": "60f3c7381bc61eae5e3d",
+      "tags": [],
+      "evidence": {},
+      "reason": "Charitable £1m partnership announcement funding AI-skills qualifications for young people. No concrete workflows, technical model content, or biomedical subject is discussed; a donation/qualification program alone does not meet the productivity bar."
+    }
+  },
+  "c03bafb6e6b2e05d28f1": {
+    "input_hash": "8221d38a15f7bb7a9e2bbb767e71c3e9477d8de70f86ecd396cc45b4be657579",
+    "source_content_hash": "ceec700db7edb3f5d6d4b2936415b3114ccb186cfc7e9bc82f9298ec20f7911c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:09+00:00",
+    "result": {
+      "article_id": "c03bafb6e6b2e05d28f1",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Improved visual quality and realism: Generate and refine images with high-definition details, more natural lighting, and more accurate physical textures."
+      },
+      "reason": "The article's subject is an upgraded generative image model (Nano Banana 2.1) and its quality/editing capabilities, which falls under generative models. Docs/Slides usage is a passing mention, so productivity is not central."
+    }
+  },
+  "d42b19798345669fda70": {
+    "input_hash": "2242f54964fefac6654d7f8e19e3862ed62f5feed7f2dca66ac4813c01f3b16c",
+    "source_content_hash": "fe5824161ad7a2d68e6ae4cb0188e89b0d34e4ea99471cde423a6fbfd6477b4a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:09+00:00",
+    "result": {
+      "article_id": "d42b19798345669fda70",
+      "tags": [],
+      "evidence": {},
+      "reason": "Purely administrative tooling news about new audit log columns in the Google Classroom Admin console; no AI/model technology and no substantive productivity workflow content."
+    }
+  },
+  "f25395729d436f845a0e": {
+    "input_hash": "78b9412fa0279627b97acb73a55f0f003cfa2235d815f4d36a31ad5a78a83a0c",
+    "source_content_hash": "7a6c02c347754dc9a483ef4a28df2c9d1729dc7542cddd8fecd1b24defec3825",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:09+00:00",
+    "result": {
+      "article_id": "f25395729d436f845a0e",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "You can now compare .docx files directly in Google Docs without converting them first. That means no more duplicate files cluttering your Drive, and a much smoother review process for teams"
+      },
+      "reason": "A concrete document-review workflow feature (cross-format document comparison in Google Docs) for work collaboration; no AI model content."
+    }
+  },
+  "beae0a0b7e4c22a64ec7": {
+    "input_hash": "4c2843d13c8a1eaa7a14f8935f7160fc95b4ff994473eb1c0ec1ec13dcc5548b",
+    "source_content_hash": "918d7821ddc70ebd4f543da6bf6b8b128406ccfcb34d751ada87d04412152a84",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:09+00:00",
+    "result": {
+      "article_id": "beae0a0b7e4c22a64ec7",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "non-technical employees across any role, as well as experienced developers, can simply describe a repetitive task and let Gemini write the code",
+        "productivity": "Whether you want to automatically create Calendar events from urgent Gmail messages, pull and clean real-time data into your models, or turn Sheets tables into formatted Docs reports"
+      },
+      "reason": "Substantively covers Gemini-assisted script generation, block-by-block code review, and one-click debugging (LLM capability use in a developer tool), plus concrete workplace automation and admin governance workflows. No life-sciences content."
+    }
+  },
+  "d98b84b5cf400fde2448": {
+    "input_hash": "d945333e486cf2c5a6ea2f459b0b0612d05b1f43fd9e6bd01f57d9f1f1f46215",
+    "source_content_hash": "57d5821c51d0239958f5a23467be54158e4a7b53fd9ca343a64d7834957c3227",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:09+00:00",
+    "result": {
+      "article_id": "d98b84b5cf400fde2448",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "you can configure default event durations and meeting buffers per calendar, and choose whether new meetings on that calendar automatically start 5 minutes later or end 5 minutes earlier"
+      },
+      "reason": "A concrete workplace scheduling/administrative feature in Google Calendar with detailed configuration guidance; no AI or biomedical content."
+    }
+  },
+  "9434292048106a1c3b9a": {
+    "input_hash": "ab917846ca35fcbe286f58279d8586c3894daefa3096cac1075c9ae901c1b935",
+    "source_content_hash": "1ef05ed617ea9626cf3b6fefee6a0723e236ab711c37c934288dd649041db5b6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:09+00:00",
+    "result": {
+      "article_id": "9434292048106a1c3b9a",
+      "tags": [],
+      "evidence": {},
+      "reason": "A billing and procurement announcement for the Claude API: API-key security mechanics, spend limits, and partner quotes. It contains no substantive model capability, training, or evaluation discussion, and no concrete end-user work workflows beyond avoiding key sharing, so neither llm nor productivity applies. No life-sciences content."
+    }
+  },
+  "025d8baefe51f5051ea2": {
+    "input_hash": "9fd702de807c6600203665c233c44b2e8779f1133bdd7ace93e43308092be70a",
+    "source_content_hash": "a60c9dc8cbce3c32f8e4c810bbbb75e3cad90556d9ae17ddf3eea079b395c0a0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:10+00:00",
+    "result": {
+      "article_id": "025d8baefe51f5051ea2",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Each voice is tuned for natural cadences and everyday clarity, rather than exaggerated accents. They capture familiar local rhythms, pitch, and inflection to make talking with Gemini feel more personal."
+      },
+      "reason": "Product announcement for Gemini speech output capability; describes voice/multimodal app features but is thin on technical depth. Still, it is about the assistant's speech capability, not a customer workflow, so llm is the only defensible tag; no productivity or life-sciences substance."
+    }
+  },
+  "6443b46ad984265b6caf": {
+    "input_hash": "c9c74361e901b7869c79e10441397dc62163aeada0b1abf277c4df10798fc7e6",
+    "source_content_hash": "a572a9275f8a3c8845b621096a21078de0e88d12abc438049e1913b0764a8fd6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:10+00:00",
+    "result": {
+      "article_id": "6443b46ad984265b6caf",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "New settings let you keep your Gemini chat history, while opting out of generative AI model training."
+      },
+      "reason": "Privacy controls governing whether chat history trains generative AI models; touches model training and safety practices. Short announcement, but training-data control is a model-related subject rather than a productivity workflow or biomedical topic."
+    }
+  },
+  "674d89a4a76fb1d82d6d": {
+    "input_hash": "cadf0068c9d69631271ff9aeaa57e1e515ad162d69fa1013d88ebdf6cf75f6ae",
+    "source_content_hash": "3513d4777634d74c9b54bf919c1bbe7d10be7fd095b5f188c4166267af9d0272",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:10+00:00",
+    "result": {
+      "article_id": "674d89a4a76fb1d82d6d",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "simply type “make me a site” in your Gemini Notebook chat along with a description of what you want to build for work or study",
+        "productivity": "Interactive dashboards to explore your data, such as quarterly sales performance."
+      },
+      "reason": "Feature release for Gemini Notebook generating interactive sites from user sources; generative capability plus concrete work/study use cases (dashboards, trackers, exam prep). No life-sciences content."
+    }
+  },
+  "e064cdc0ef6bfc1ede43": {
+    "input_hash": "9439d0ce41404792c5375815fe5128ff00a8c2257b071f8aa1db8d6395562d59",
+    "source_content_hash": "39d493c1a7f0943e7e656ada1fd0aadf0a48e69c1343582a7ae5d63adb02604e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:10+00:00",
+    "result": {
+      "article_id": "e064cdc0ef6bfc1ede43",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "bad actors are now using autonomous LLM frameworks to continuously scan software updates, figure out what flaw was patched, and build an attack for it — all without human involvement"
+      },
+      "reason": "Central subject is LLM-driven autonomous cyber attacks and a Gemini-based AI defense stack; substantive technical AI security discussion. No productivity workflows or biomedical content."
+    }
+  },
+  "e8b857e8ee7e26563438": {
+    "input_hash": "08121f71ac5a697a39245e45fd01b6c262581059601e580df896c9eb33c221e4",
+    "source_content_hash": "8adbf3daa3559285e3f90857f6a6b69020f2e49c6ddf2f07931250f9aab2015e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:10+00:00",
+    "result": {
+      "article_id": "e8b857e8ee7e26563438",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "640 Ironwood TPUs reached the target model’s coding benchmark target accuracy in 18.02 minutes (0.765 vs. the 0.69 goal), running code generation and learning simultaneously"
+      },
+      "reason": "MLPerf Training v6.1 results for frontier pre-training and agentic reinforcement learning on TPUs/GPUs; substantive model-training benchmark content. No productivity or life-sciences focus."
+    }
+  },
+  "085949c6450273701021": {
+    "input_hash": "bd2ce6b828084dfe2d6cfde067e2b7422f70495a10e755a919a872c28cccfa4c",
+    "source_content_hash": "48e0aada96970aeed32af9752cd7298130fae8459c4c5eb13d73aba51b5406db",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:10+00:00",
+    "result": {
+      "article_id": "085949c6450273701021",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "skills—reusable, custom instructions that guide Gemini—in the Gemini app, and we’re now introducing two additional capabilities",
+        "productivity": "A team lead can share an onboarding skill grounded in the team handbook."
+      },
+      "reason": "Detailed guide to configuring, grounding, and sharing Gemini skills (custom instructions, file grounding, permissions), i.e., agent/prompt engineering, with concrete workplace and classroom use cases. No life-sciences substance."
+    }
+  },
+  "21b4758ab52123ac78ff": {
+    "input_hash": "871a495b4d43ff04797b7d5f2ae506b883622a457007b2d3dfe4e807f08f8da1",
+    "source_content_hash": "cbcb918d448e5a7147b143f1a9844d402f89bd6f25f32c35550a30dfa2d1f42a",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "21b4758ab52123ac78ff",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "We evaluated GPT‑6 Astra on tasks clinicians handle in their EHR inboxes.",
+        "life-sciences": "Clinical safety was assessed by evaluating whether inaccuracies, omissions, or actions in the model’s work could plausibly lead to patient harm."
+      },
+      "reason": "Central subject is computer-use agent model capability and evaluation (clinical reasoning, benchmarks like HealthAdminBench, safety assessment) applied substantively to clinical and healthcare administrative workflows such as prior authorizations, referrals, and discharge planning."
+    }
+  },
+  "21e886491b30cfff0403": {
+    "input_hash": "05bb99a2e22de66b6b79543b0229613bf777994c8fc4c3849458b7c8ab00104b",
+    "source_content_hash": "04420eed0d8a0dcbb84dbf0734e5a89822119f6601778e60549b2d7c945675bb",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "21e886491b30cfff0403",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "Computer-use agents can help with these steps by navigating the software that teams already use: reading screens, clicking, typing, and moving between applications.",
+        "life-sciences": "physicians reviewed responses to real-world clinical questions across multiple specialties, including multi-turn conversations."
+      },
+      "reason": "Product launch describing agent technology and clinical search capability with physician evaluations, applied throughout to clinical care, medical evidence, EHR workflows, and care coordination — a substantial standalone healthcare focus, not a passing example."
+    }
+  },
+  "9fe6d2ae73e55f52b807": {
+    "input_hash": "4526d197e05ecd913f4456151cdebdad57a51a6a885dd2453a3a1797dfd688eb",
+    "source_content_hash": "3cf638c9f37a787f77aee2cbebc1f8d11062631d6a1929012f49180ed847aef1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "9fe6d2ae73e55f52b807",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "assess model alignment and the effectiveness of safeguards over an extended period of time, especially where relevant to our safety cases"
+      },
+      "reason": "Entirely about independent evaluation of model alignment, interpretability, monitoring, post-training evaluations, and safety of frontier models. No productivity workflows or biomedical content."
+    }
+  },
+  "4e6009943a7de781fd19": {
+    "input_hash": "1b0bc010767b3fb7e6fe0314ce757ea251fb99c97a7d308e4bf6bd0ba2ef82c5",
+    "source_content_hash": "3f23861a3401ac5f1673992ffa08c6e49fdbb7a7d66b43e45d966af6fad34de6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "4e6009943a7de781fd19",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "frontier models have become much better at discovering vulnerabilities"
+      },
+      "reason": "Technical AI security discussion: AI-enabled vulnerability discovery capabilities and rediscovery rates driving changes to coordinated disclosure timelines. No productivity workflows or biomedical content."
+    }
+  },
+  "1741a709e35770e70101": {
+    "input_hash": "7dcc92cec67e3c2d9393dd5283e44a065a2ff162ff2aac557a4645ce559107ee",
+    "source_content_hash": "a23fdc70b2273fa1b42f20871af09e043436899acf7f5c13bc17f87b0eb22b9b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "1741a709e35770e70101",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "New engineers who once took three to four months to onboard now ship code within five days. Customers get a production agent running in about a month instead of six."
+      },
+      "reason": "Customer story about concrete work applications: engineer onboarding via a Git-based knowledge system, prototype building, a go-to-market analyst agent, and enterprise deployment. No substantive model/agent technical discussion, so llm excluded; no biomedical content."
+    }
+  },
+  "9a0aa0e71b450c03e243": {
+    "input_hash": "94c8bf286f942f07ad27d3ee8d4b75bead01c71b1b2b0c42b9ac3964a36456d3",
+    "source_content_hash": "46df13025d4329ee1ddfa85a3351d966faf9d6b84d5918bd9b723299e4569546",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "9a0aa0e71b450c03e243",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "how we equip our agents to verify their work with evidence becomes extremely important",
+        "productivity": "here are the three types of tests I think are most worth investing in"
+      },
+      "reason": "Substantive discussion of coding-agent verification technology (verification loops, graders improving task success, agent behavior rules) plus detailed software development workflow practices (E2E/property/differential testing, code review, CI gates)."
+    }
+  },
+  "830da74434e8505c737e": {
+    "input_hash": "15e7c408ea170f9eac293eee63041deb4535368a0229075e94a56b4050028507",
+    "source_content_hash": "cfca2bdfd011cce07926e6c2ddcd7731837878d37b31dc10ea6678f146318385",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "830da74434e8505c737e",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Gemini did the job, found a time in my Google Calendar when I was free, and added the Friday early morning appointment in less than five minutes."
+      },
+      "reason": "Product announcement centered on Gemini Tasks handling scheduling, bill analysis, shopping, and errands; the security section is brief and secondary, with no substantive model-technology discussion, so llm is excluded."
+    }
+  },
+  "fc8988f3e7d340bc0f40": {
+    "input_hash": "878981b26316a2a6c3914db7b2f49a68d80b540c3cc6e8bf303684c09ba0202b",
+    "source_content_hash": "edf90e8608b942339513c6d8191d91d8e345a928ee815f7d19c94915e48acbf1",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "fc8988f3e7d340bc0f40",
+      "tags": [
+        "life-sciences"
+      ],
+      "evidence": {
+        "life-sciences": "So we used AlphaGenome to predict the outcomes of all 9 billion single-letter changes, and we created a massive dataset — [AlphaGenome Atlas]"
+      },
+      "reason": "Entire interview is about genomic variant prediction, disease research, cell-type specificity, and drug discovery; genomics/biomedical content is the central subject. The AI modeling serves biology rather than being discussed as model technology, so llm is excluded."
+    }
+  },
+  "ac3cfd0cc9d0d9918b01": {
+    "input_hash": "2f59b60c0407e0b4b4aaece1c88ca3d93c68f2cb5caf2b983e2bf63a1ecc02fe",
+    "source_content_hash": "7f000fb2e572b770db6e08eaa4618720ad04d9a9eb6ed43938474c57ed34d02c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "ac3cfd0cc9d0d9918b01",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "It maps text, images, audio, and video, or any combination of them, into a single embedding space"
+      },
+      "reason": "Short announcement of a multimodal embedding model technical report covering training strategy and evaluation; purely model technology, no productivity or life-sciences subject."
+    }
+  },
+  "73687e4d2d12cc3c627a": {
+    "input_hash": "4b31f41eb1466975638f6d62b9164eb55ae7eaa415ce30daf4e8eb65f0f2177f",
+    "source_content_hash": "4da3a60642055d44b9118179f86cfb3a630a6b2e57948881731f430a6ef0b526",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "73687e4d2d12cc3c627a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "the model’s ability to explore thoroughly, reason deeply, and run extended verification loops",
+        "productivity": "coded a meadow of 52,000 wildflowers and grass blades from scratch in CUDA and C++ with Carbon"
+      },
+      "reason": "Showcases a frontier model's reasoning/agent capabilities through concrete developer coding and simulation workflows; both the model capability framing and the concrete build tasks are substantive."
+    }
+  },
+  "d5573ba16dbcad801d8c": {
+    "input_hash": "a75c7b9c77311eddda07357dfc835f3d9bca47b8ca5af76a6d27514a49404c7a",
+    "source_content_hash": "023c537bb109f6c842ee93844c9b79b6f5a5a41b3629151826cb114b0cc8ce40",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "d5573ba16dbcad801d8c",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Policy Guardian pairs a deterministic, rule-based fast path outside the model with an LLM safety judge and session-state tracking."
+      },
+      "reason": "Detailed technical account of Gemini agent security architecture: sandboxing, prompt-injection defenses, LLM safety judges, pre-execution checks, and red-team testing. The billing example is illustrative, not a productivity workflow guide; no biomedical content."
+    }
+  },
+  "4cd3ebbc71211260b70b": {
+    "input_hash": "ee9ecc8f13f86cb6a80252359cd75a0fc36ae9c0e58951ca3590cf2aa1d4a27c",
+    "source_content_hash": "598f12cc73946b9228dfb6179362f1204247c19d20683ed04cca113b32509478",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:12+00:00",
+    "result": {
+      "article_id": "4cd3ebbc71211260b70b",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "By automating file identification and labeling across Drive, AI classification helps organizations enforce granular data loss prevention (DLP) policies at scale"
+      },
+      "reason": "Enterprise admin feature for automated file labeling and data governance; the focus is deployment and admin workflows. Gemini is invoked but no model technology, training, or capability research is discussed, so llm is excluded."
+    }
+  },
+  "ef13b517c919ea7685e4": {
+    "input_hash": "0759634dcd520cc3fd3c38a5a437adcdb90ee1dfb2c7913e91bcfd2e5418cb52",
+    "source_content_hash": "0b6a31ccbe2a028b6149ee05c69a1668bb388d92f193bcad71c1515fd5ce534d",
+    "model": "k3.1-pro-highspeed",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-18T03:16:33+00:00",
+    "result": {
+      "article_id": "ef13b517c919ea7685e4",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Our newer frontier models are built for long-running work. Claude held all of our invariants across many compactions, and I never had to repeat them.",
+        "productivity": "The loop was a session in Claude Code that I left running: pick a scenario, run the harness, read the telemetry, propose a fix, ship it to staging, repeat."
+      },
+      "reason": "The article substantively examines long-running Claude agents, sub-agent coordination, telemetry-driven iteration, and newer models’ ability to maintain goals across compactions. It also details a practical software-engineering workflow for load testing, diagnosing failures, implementing fixes, and hardening a production service."
     }
   }
 }

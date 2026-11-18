@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:46:59.968Z",
+  "sitemap_lastmod": "2026-11-17T23:56:30.540Z",
   "title": "Asana completed a years-long code migration in 2 weeks with Codex",
   "published_at": "2026-08-18",
-  "last_attempt_at": "2026-11-13T05:07:39+00:00",
+  "last_attempt_at": "2026-11-18T03:05:41+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/asana",
@@ -33,7 +33,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/asana",
   "last_checked_at": "2026-11-13T05:07:42+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/asana",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:42+00:00",
@@ -41,5 +41,6 @@
   "path": "articles/openai/2026/6023038a8912cd08a228",
   "feed_published_at": "2026-08-18",
   "classification_input_hash": "afd6088eb06bc1f057987450f7612537b250e90be894da03d4118976e497c1f6",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

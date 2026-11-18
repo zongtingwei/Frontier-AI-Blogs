@@ -1,17 +1,17 @@
-# Google Workspace Weekly Recap - November 13, 2026
+# Google Workspace Weekly Recap for November 13, 2026
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-13
 
-This weekly recap covers seven Workspace updates. Single classification labels auto-applied in Drive, Docs, Sheets, and Slides can now be confirmed directly via Accept/Edit buttons in a top banner; Workspace Studio and Workspace apps gain reusable skills (custom instructions); and a new Wait until flow-control step lets automations pause inside conditional branches and loops, resuming at a specified time or after up to 14 days. Other updates: Gemini-powered one-click meeting scheduling in Google Chat, numbered and nested lists in Chat, publishing Sheets canvases as standalone read-only links, and extension of some Gmail Gemini features to all Workspace users aged 18 and over.
+The recap covered seven updates: direct acceptance or editing of a single automatic classification label in Drive, Docs, Sheets, and Slides; expansion of reusable skills across Workspace Studio and Workspace apps; and a Wait until step that pauses flows and resumes them at a specified time or after a duration of up to 14 days. It also covered Gemini-assisted one-click meeting scheduling in Chat, wider access to some Gmail Gemini features for all Workspace users aged 18 and older, numbered and nested Chat lists, and standalone read-only links for Sheets canvases.
 
 ## Practical use
 
-Helps Workspace admins and users quickly review the week's feature changes and decide whether to adopt the new label confirmation, automation scheduling, and permission-isolated canvas publishing in their workflows.
+It gives Workspace administrators and teams a topic-based index to the week's changes in label governance, automation, collaboration, communication, and publishing, with links to the original announcements.
 
 ## Evidence and limitations
 
-This is a weekly recap of official update announcements; the features are at different rollout stages, so actual availability and applicable editions require checking each original announcement. The recap does not provide pricing or completion-date details.
+The recap was only an overview and directed readers to the original posts for complete details. Admin controls, edition eligibility, language support, and rollout schedules varied, so the recap did not establish simultaneous universal availability.
 
 [Source](https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-13-2026.html)

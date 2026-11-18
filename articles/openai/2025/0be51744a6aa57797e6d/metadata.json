@@ -9,11 +9,11 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-16T20:47:42.840Z",
+  "sitemap_lastmod": "2026-11-17T23:56:21.622Z",
   "title": "Nubank elevates customer experiences with OpenAI",
   "published_at": "2025-03-07",
-  "last_attempt_at": "2026-11-17T05:11:40+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:06:44+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/nubank",
   "path": "articles/openai/2025/0be51744a6aa57797e6d",
   "feed_published_at": "2025-03-07",
   "date_source": "official_feed",
@@ -52,5 +52,6 @@
       "url": "https://github.com/openai",
       "label": "(opens in a new window)"
     }
-  ]
+  ],
+  "needs_recheck": true
 }

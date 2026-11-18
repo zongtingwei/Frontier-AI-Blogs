@@ -11,8 +11,8 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;16 | [How the Claude Code team thinks about verification](../../../../articles/anthropic/2026/9a0aa0e71b450c03e243/original.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) | — |
-| 2026&#8209;11&#8209;16 | [Updating our coordinated vulnerability disclosure policy timelines](../../../../articles/anthropic/2026/4e6009943a7de781fd19/original.md) | [↗](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) | — |
+| 2026&#8209;11&#8209;16 | [How the Claude Code team thinks about verification](../../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.en.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) | [Chinese](../../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) |
+| 2026&#8209;11&#8209;16 | [Updating our coordinated vulnerability disclosure policy timelines](../../../../articles/anthropic/2026/4e6009943a7de781fd19/README.en.md) | [↗](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) | [Chinese](../../../../articles/anthropic/2026/4e6009943a7de781fd19/README.md) |
 
 </details>
 
@@ -21,7 +21,7 @@ English summaries and archived originals. Chinese summaries are linked separatel
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| — | [A conversation with Jaclyn Rice Nelson and Pooja Brown about scaling Tribe AI on Claude](../../../../articles/anthropic/undated/1741a709e35770e70101/original.md) | [↗](https://claude.com/customers/tribe-ai) | — |
+| — | [A conversation with Jaclyn Rice Nelson and Pooja Brown about scaling Tribe AI on Claude](../../../../articles/anthropic/undated/1741a709e35770e70101/README.en.md) | [↗](https://claude.com/customers/tribe-ai) | [Chinese](../../../../articles/anthropic/undated/1741a709e35770e70101/README.md) |
 
 </details>
 

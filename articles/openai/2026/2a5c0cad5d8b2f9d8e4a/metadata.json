@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:36.487Z",
+  "sitemap_lastmod": "2026-11-17T23:02:52.539Z",
   "title": "Premium seats are coming to ChatGPT Business",
   "published_at": "2026-08-10",
-  "last_attempt_at": "2026-11-16T08:40:18+00:00",
+  "last_attempt_at": "2026-11-18T03:05:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/premium-seats-chatgpt-business",
@@ -29,7 +29,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/premium-seats-chatgpt-business",
   "last_checked_at": "2026-11-16T08:40:21+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/premium-seats-chatgpt-business",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:24+00:00",
@@ -46,5 +46,6 @@
   "page_published_at": "2026-08-10",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

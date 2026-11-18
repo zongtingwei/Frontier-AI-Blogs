@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/page/"
   ],
-  "sitemap_lastmod": "2026-11-09T22:51:23.997Z",
+  "sitemap_lastmod": "2026-11-17T23:56:15.946Z",
   "title": "Virgin Atlantic sharpens customer journeys with ChatGPT Work",
   "published_at": "2026-08-10",
   "feed_published_at": "2026-08-10",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:17:33+00:00",
-  "last_error": null,
+  "last_attempt_at": "2026-11-18T03:05:42+00:00",
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/virgin-atlantic/chatgpt-work",
   "path": "articles/openai/2026/0e82d8998833621ad9c9",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/virgin-atlantic/chatgpt-work",
@@ -44,5 +44,6 @@
   "first_archived_at": "2026-11-13T05:17:38+00:00",
   "content_updated_at": "2026-11-13T05:17:38+00:00",
   "classification_input_hash": "9d0d14b8137d7a4709bd696c707488129a515a1f974ae036d5e63fbb526a82d0",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

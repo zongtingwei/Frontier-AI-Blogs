@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:13:11.940Z",
+  "sitemap_lastmod": "2026-11-17T23:02:43.236Z",
   "title": "Introducing ChatGPT Pulse",
   "published_at": "2025-09-25",
-  "last_attempt_at": "2026-11-16T08:41:24+00:00",
+  "last_attempt_at": "2026-11-18T03:06:35+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-chatgpt-pulse",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "c9150c29176ac17d5aafaa7a34915995bbc4d80ca159ee87e9527f9a1575eb1c",
-  "word_count": 958,
+  "word_count": 1038,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-chatgpt-pulse",
-  "last_checked_at": "2026-11-16T08:41:27+00:00",
+  "last_checked_at": "2026-11-18T03:06:39+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

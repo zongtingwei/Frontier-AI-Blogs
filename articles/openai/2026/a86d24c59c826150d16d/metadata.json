@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-14T12:44:21.484Z",
+  "sitemap_lastmod": "2026-11-17T23:52:22.715Z",
   "title": "Community safety report and new protections for teens",
   "published_at": "2026-10-30",
-  "last_attempt_at": "2026-11-16T08:39:39+00:00",
+  "last_attempt_at": "2026-11-18T03:04:54+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
@@ -29,7 +29,7 @@
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
   "last_checked_at": "2026-11-16T08:39:42+00:00",
-  "last_error": null,
+  "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/community-safety-report-and-new-protections-for-teens",
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:10:27+00:00",
@@ -46,5 +46,6 @@
   "page_published_at": "2026-10-30",
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "needs_recheck": true
 }

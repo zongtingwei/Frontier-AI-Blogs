@@ -2,7 +2,7 @@
 
 [返回仓库首页](../../../README.md) · [English](../../en/tencent/README.md)
 
-共 **16 篇中文摘要**。
+共 **17 篇中文摘要**。
 
 **[浏览全部博客](all.md)**
 
@@ -12,18 +12,19 @@
 
 | 专题 | 博客数 |
 |---|---:|
-| [大模型技术与能力](llm.md) | 16 |
-| [办公与生产力](productivity.md) | 9 |
+| [大模型技术与能力](llm.md) | 17 |
+| [办公与生产力](productivity.md) | 10 |
 | [生物医药与生命科学](life-sciences.md) | 2 |
 
 ## 按年份浏览
 
-[2026（14）](by-year/2026.md) · [2025（1）](by-year/2025.md) · [2023（1）](by-year/2023.md)
+[2026（15）](by-year/2026.md) · [2025（1）](by-year/2025.md) · [2023（1）](by-year/2023.md)
 
 ## 最近发布
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;16 | [腾讯Hy4 flash面向日常办公的成本与性能优化](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
 | 2026&#8209;11&#8209;04 | [腾讯发布开源模型 Hy4：新增视觉与计算机操作能力](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) | [↗](https://hunyuan.tencent.com/hy4) |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0：从解题到造工具的自动化研究系统](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) | [↗](https://hunyuan.tencent.com/hyra2) |
 | 2026&#8209;09&#8209;22 | [Hy Image3.5 preview 发布：文本渲染、真实感与编辑一致性提升的图像生成模型](../../../articles/tencent/2026/43a0eb705c4154f72bc9/README.md) | [↗](https://hunyuan.tencent.com/hy-image35-preview) |
@@ -35,4 +36,3 @@
 | 2026&#8209;07&#8209;06 | [腾讯混元正式发布 Hy3，强化智能体与产品集成](../../../articles/tencent/2026/fedb16d35a2d179f6c60/README.md) | [↗](https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration) |
 | 2026&#8209;05&#8209;21 | [Hy-MT2 多语言翻译模型系列：架构、训练方法与评测](../../../articles/tencent/2026/7ed04808de4d49a42647/README.md) | [↗](https://hunyuan.tencent.com/blog/100041) |
 | 2026&#8209;04&#8209;30 | [CL-bench Life：评测模型理解碎片化日常上下文的能力](../../../articles/tencent/2026/59bb9b4aa175664ad69a/README.md) | [↗](https://hunyuan.tencent.com/blog/100039) |
-| 2026&#8209;04&#8209;23 | [Hy3 preview 发布：腾讯混元295B参数MoE模型](../../../articles/tencent/2026/335ebbfbac3dfd4165fb/README.md) | [↗](https://hunyuan.tencent.com/hy3-preview) |

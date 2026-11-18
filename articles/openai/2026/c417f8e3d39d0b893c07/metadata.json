@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-13T22:12:51.785Z",
+  "sitemap_lastmod": "2026-11-17T23:52:30.059Z",
   "title": "OpenAI expands partnership with Oracle to bring its apps to ChatGPT",
   "published_at": "2026-10-27",
-  "last_attempt_at": "2026-11-16T08:39:43+00:00",
+  "last_attempt_at": "2026-11-18T03:04:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/oracle-apps-in-chatgpt",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "0cb1117784e2817e6e95373e8071088d015acaf55e9c107b0dc1e349eb74d578",
-  "word_count": 453,
+  "word_count": 494,
   "tags": [
     "productivity"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/oracle-apps-in-chatgpt",
-  "last_checked_at": "2026-11-16T08:39:46+00:00",
+  "last_checked_at": "2026-11-18T03:05:04+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
