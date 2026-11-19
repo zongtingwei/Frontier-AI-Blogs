@@ -154,6 +154,9 @@ sources:
   - https://www.tencent.net.cn/sitemap_index.xml
   paths:
   - (?i)^/(?:zh-(?:cn|hk)/)?[^/]*(?:hunyu[a]?n|hun-yuan|%e6%b7%b7%e5%85%83|(?<![a-z])hy[.-]?[0-9]+(?![a-z0-9])|tencent-hy(?:-|$))[^/]*/?$
+  # These newsroom stories have substantive, source-verified model announcements
+  # in their bodies but use broader company-news titles and slugs.
+  - ^/(?:zh-(?:cn|hk)/)?(?:generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit|tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions|tencent-announces-global-rollout-of-scenario-based-ai-capabilities-to-accelerate-industrial-efficiency|tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships)/?$
 - id: google-chinese
   publisher: google
   host: blog.google

@@ -53,6 +53,25 @@ def test_tracking_and_redirect_host_normalization():
     assert article_id('https://openai.com/index/test/?utm=x') == article_id('https://openai.com/index/test')
 
 
+def test_tencent_article_uses_its_published_domain_and_decodes_the_title(monkeypatch):
+    from archive import pipeline as p
+
+    original = 'https://www.tencent.com/tencent-launches-hy4'
+    fetch_url = 'https://www.tencent.net.cn/tencent-launches-hy4/'
+    response = Mock(url=fetch_url, status_code=200, text='article', headers={'Content-Type': 'text/html'})
+    client = Mock()
+    client.get.return_value = response
+    monkeypatch.setattr(p, 'extract', Mock(return_value=dict(
+        title='The World&#8217;s Model', body='Substantive details about model evaluation and limits. ' * 6,
+        resources=[], published_at='2026-11-04', canonical_url=original, description=None,
+    )))
+    rec, _, event = p.fetch_article(dict(id='test', source='tencent-news', url=original), client, {})
+    assert event == 'new'
+    assert rec['title'] == 'The World’s Model'
+    assert rec['canonical_url'] == original
+    client.get.assert_called_once_with(fetch_url, {})
+
+
 def test_scope_rejects_localized_and_navigation_pages():
     sources = yaml.safe_load(Path('config/sources.yaml').read_text())['sources']
     oa = sources[0]

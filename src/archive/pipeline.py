@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import hashlib
+from html import unescape
 import json
 import os
 from pathlib import Path
@@ -340,6 +341,8 @@ def fetch_article(record, client, topics):
                 if urlsplit(r.url).netloc != urlsplit(fetch_url).netloc:
                     raise ValueError('Tencent newsroom article redirected outside its published source')
             data = extract(r.text, r.url)
+            if rec.get('source') == 'tencent-news' and data['title']:
+                data['title'] = unescape(data['title'])
         body = data.pop('body')
         reading_words = len(re.findall(r'[A-Za-z0-9]+', body)) + len(re.findall(r'[\u3400-\u9fff]', body)) // 2
         reference_page = 10 <= reading_words < 30 and (bool(data['resources']) or
