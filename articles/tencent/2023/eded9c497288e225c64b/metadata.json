@@ -6,11 +6,15 @@
   "first_seen_at": "2026-11-16T11:02:16+00:00",
   "url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
   "discovered_via": [
-    "https://www.tencent.com/post-sitemap.xml"
+    "https://www.tencent.com/post-sitemap.xml",
+    "https://www.tencent.net.cn/post-sitemap.xml"
   ],
-  "sitemap_lastmod": "2024-01-09T15:01:35+00:00",
-  "aliases": [],
-  "last_attempt_at": "2026-11-16T11:10:22+00:00",
+  "sitemap_lastmod": "2024-01-15T09:44:02+00:00",
+  "aliases": [
+    "https://www.tencent.com/zh-cn/%e8%85%be%e8%ae%af%e8%87%aa%e7%a0%94%e6%b7%b7%e5%85%83%e5%a4%a7%e6%a8%a1%e5%9e%8b%e6%ad%a3%e5%bc%8f%e4%ba%ae%e7%9b%b8",
+    "https://www.tencent.com/zh-hk/%e9%a8%b0%e8%a8%8a%e8%87%aa%e7%a0%94%e6%b7%b7%e5%85%83%e5%a4%a7%e6%a8%a1%e5%9e%8b%e6%ad%a3%e5%bc%8f%e4%ba%ae%e7%9b%b8"
+  ],
+  "last_attempt_at": "2026-11-19T07:30:03+00:00",
   "title": "Tencent Unveils Hunyuan, its Proprietary Large Foundation Model on Tencent Cloud",
   "published_at": "2023-09-07",
   "date_source": "structured_metadata",
@@ -25,11 +29,11 @@
   "resource_links": [],
   "language": "en-US",
   "content_hash": "d2128db70c88e09e28ca7c505638a942172462aa34ef298578c04ec60c2840bf",
-  "word_count": 792,
+  "word_count": 837,
   "extractor_version": 2,
   "content_quality": "extracted",
-  "final_url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
-  "last_checked_at": "2026-11-16T11:10:25+00:00",
+  "final_url": "https://www.tencent.net.cn/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
+  "last_checked_at": "2026-11-19T07:30:08+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

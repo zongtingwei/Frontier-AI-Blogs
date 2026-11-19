@@ -1,0 +1,52 @@
+{
+  "id": "b537afdfa7640c368142",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T07:30:01+00:00",
+  "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+  "discovered_via": [
+    "https://www.tencent.net.cn/post-sitemap2.xml"
+  ],
+  "aliases": [
+    "https://www.tencent.com/zh-cn/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+    "https://www.tencent.com/zh-hk/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models"
+  ],
+  "sitemap_lastmod": "2026-11-06T07:36:54+00:00",
+  "last_attempt_at": "2026-11-19T07:32:10+00:00",
+  "title": "Tencent Launches Hy4, Joining the Ranks of the World’s Leading Open-Source AI Models",
+  "published_at": "2026-11-04",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-06",
+  "canonical_url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+  "description": "Tencent today announced the release of Tencent Hy4, its latest-generation large language model, marking a significant leap in performance and capabilities that now ranks it among the world’s leading open-source AI models. Tencent Hy plans to release model weights and system cards in the coming days, reinforcing its commitment to responsible open-source AI development, with […]",
+  "author": {
+    "name": "Amy",
+    "@id": "https://www.tencent.com/#/schema/person/267ce493cf836e96934ffeb518f00d7b"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "43650ff26690c59d5a78a9b7c8580328abfd0fdf85fe899ed6b702e4027393c6",
+  "word_count": 1220,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.net.cn/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+  "last_checked_at": "2026-11-19T07:32:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Tencent Hy4, its latest-generation large language model, marking a significant leap in performance and capabilities",
+    "productivity": "It identifies outstanding tasks, flags upcoming meetings that require preparation, and monitors approaching deadlines"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T07:30:03+00:00",
+  "content_updated_at": "2026-11-19T07:30:03+00:00",
+  "path": "articles/tencent/2026/b537afdfa7640c368142",
+  "classification_input_hash": "fc3d8f32db31ca9711fb8ea44ff47b88b01ed90a1888668fa8e2112b4fc1da86"
+}

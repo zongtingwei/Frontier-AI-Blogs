@@ -8,5 +8,5 @@
 | [Anthropic](anthropic/llm.md) | 816 篇 |
 | [Google](google/llm.md) | 918 篇 |
 | [阿里 Qwen](qwen/llm.md) | 79 篇 |
-| [腾讯混元](tencent/llm.md) | 17 篇 |
+| [腾讯混元](tencent/llm.md) | 26 篇 |
 | [字节豆包](bytedance/llm.md) | 59 篇 |

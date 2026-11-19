@@ -53,7 +53,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/tencent.svg" width="56" height="56" alt="Tencent Hunyuan" /></p>
 <h3 align="center">Tencent&nbsp;Hunyuan</h3>
-<p align="center"><strong data-company="tencent">17 blogs</strong></p>
+<p align="center"><strong data-company="tencent">26 blogs</strong></p>
 <p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=tencent">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=tencent">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">

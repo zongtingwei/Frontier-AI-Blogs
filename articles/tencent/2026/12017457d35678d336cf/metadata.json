@@ -1,0 +1,52 @@
+{
+  "id": "12017457d35678d336cf",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T07:32:10+00:00",
+  "url": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+  "discovered_via": [
+    "https://www.tencent.net.cn/post-sitemap2.xml"
+  ],
+  "aliases": [
+    "https://www.tencent.com/zh-cn/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+    "https://www.tencent.com/zh-hk/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships"
+  ],
+  "sitemap_lastmod": "2026-10-31T13:47:15+00:00",
+  "last_attempt_at": "2026-11-19T07:32:10+00:00",
+  "title": "Tencent Cloud Accelerates International Growth, Advances Enterprise AI, and Expands Global Partnerships",
+  "published_at": "2026-10-29",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-10-31",
+  "canonical_url": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+  "description": "Overseas customer base doubles amid triple-digit growth in demand for AI products and services. Tencent previews upcoming Hy4 model releases and expands its enterprise AI portfolio. Tencent today unveiled the enterprise capabilities of its AI office productivity agent, WorkBuddy, and previewed the upcoming general release of its Hy4 model and Hy4 Flash at the 2026 […]",
+  "author": {
+    "name": "Amy",
+    "@id": "https://www.tencent.com/#/schema/person/267ce493cf836e96934ffeb518f00d7b"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "5c2b1a453ecb614567cbe08c1a3f52635533ee3cc31d5af6176ee776ad0aba79",
+  "word_count": 910,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.net.cn/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+  "last_checked_at": "2026-11-19T07:32:10+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "the general release of Hy4 is coming soon, offering enhanced performance on long-horizon and real-world productivity tasks, improved reasoning efficiency, and visual understanding capabilities",
+    "productivity": "WorkBuddy has handled over nine billion task requests, with adoption spanning more than 50 industries and 50 percent of China’s top 500 enterprises."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T07:32:10+00:00",
+  "content_updated_at": "2026-11-19T07:32:10+00:00",
+  "path": "articles/tencent/2026/12017457d35678d336cf",
+  "classification_input_hash": "aed33c5f60fd893a1b49b01ffc4fd8b513eccda3c83711e5b251cc2b2a496e41"
+}

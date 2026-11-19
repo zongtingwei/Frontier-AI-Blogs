@@ -456315,11 +456315,15 @@
     "first_seen_at": "2026-11-16T11:02:16+00:00",
     "url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
     "discovered_via": [
-      "https://www.tencent.com/post-sitemap.xml"
+      "https://www.tencent.com/post-sitemap.xml",
+      "https://www.tencent.net.cn/post-sitemap.xml"
     ],
-    "sitemap_lastmod": "2024-01-09T15:01:35+00:00",
-    "aliases": [],
-    "last_attempt_at": "2026-11-16T11:10:22+00:00",
+    "sitemap_lastmod": "2024-01-15T09:44:02+00:00",
+    "aliases": [
+      "https://www.tencent.com/zh-cn/%e8%85%be%e8%ae%af%e8%87%aa%e7%a0%94%e6%b7%b7%e5%85%83%e5%a4%a7%e6%a8%a1%e5%9e%8b%e6%ad%a3%e5%bc%8f%e4%ba%ae%e7%9b%b8",
+      "https://www.tencent.com/zh-hk/%e9%a8%b0%e8%a8%8a%e8%87%aa%e7%a0%94%e6%b7%b7%e5%85%83%e5%a4%a7%e6%a8%a1%e5%9e%8b%e6%ad%a3%e5%bc%8f%e4%ba%ae%e7%9b%b8"
+    ],
+    "last_attempt_at": "2026-11-19T07:30:03+00:00",
     "title": "Tencent Unveils Hunyuan, its Proprietary Large Foundation Model on Tencent Cloud",
     "published_at": "2023-09-07",
     "date_source": "structured_metadata",
@@ -456334,11 +456338,11 @@
     "resource_links": [],
     "language": "en-US",
     "content_hash": "d2128db70c88e09e28ca7c505638a942172462aa34ef298578c04ec60c2840bf",
-    "word_count": 792,
+    "word_count": 837,
     "extractor_version": 2,
     "content_quality": "extracted",
-    "final_url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
-    "last_checked_at": "2026-11-16T11:10:25+00:00",
+    "final_url": "https://www.tencent.net.cn/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud",
+    "last_checked_at": "2026-11-19T07:30:08+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -456362,14 +456366,16 @@
     "first_seen_at": "2026-11-16T11:02:16+00:00",
     "url": "https://www.tencent.com/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
     "discovered_via": [
-      "https://www.tencent.com/post-sitemap2.xml"
+      "https://www.tencent.com/post-sitemap2.xml",
+      "https://www.tencent.net.cn/post-sitemap2.xml"
     ],
-    "sitemap_lastmod": "2025-11-27T04:05:50+00:00",
+    "sitemap_lastmod": "2025-11-27T06:32:05+00:00",
     "aliases": [
       "https://www.tencent.com/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
-      "https://www.tencent.com/zh-cn/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools"
+      "https://www.tencent.com/zh-cn/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
+      "https://www.tencent.com/zh-hk/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools"
     ],
-    "last_attempt_at": "2026-11-19T04:18:26+00:00",
+    "last_attempt_at": "2026-11-19T07:30:02+00:00",
     "title": "Tencent Announces Global Launch of Hunyuan 3D Engine to Empower Creators with Advanced Creation Tools",
     "published_at": "2025-11-26",
     "date_source": "structured_metadata",
@@ -456387,8 +456393,8 @@
     "word_count": 605,
     "extractor_version": 2,
     "content_quality": "extracted",
-    "final_url": "https://www.tencent.com/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
-    "last_checked_at": "2026-11-19T04:18:27+00:00",
+    "final_url": "https://www.tencent.net.cn/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
+    "last_checked_at": "2026-11-19T07:30:06+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -456412,12 +456418,14 @@
     "first_seen_at": "2026-11-16T11:02:16+00:00",
     "url": "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
     "discovered_via": [
-      "https://www.tencent.com/post-sitemap2.xml"
+      "https://www.tencent.com/post-sitemap2.xml",
+      "https://www.tencent.net.cn/post-sitemap2.xml"
     ],
     "sitemap_lastmod": "2026-07-20T04:28:26+00:00",
     "aliases": [
       "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
-      "https://www.tencent.com/zh-cn/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration"
+      "https://www.tencent.com/zh-cn/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
+      "https://www.tencent.com/zh-hk/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration"
     ],
     "last_attempt_at": "2026-11-19T04:18:25+00:00",
     "title": "Tencent Hunyuan Officially Releases Hy3, Advancing Agent Capabilities and Deeper Product Integration",
@@ -514318,5 +514326,483 @@
       "llm": "This paper introduces a framework for evaluating harmful AI manipulation"
     },
     "classification_input_hash": "efdddbb034d903403483abcb8a73795825c481356926569ed462262ba6bb60a7"
+  },
+  "753b1c06a8031619fd4e": {
+    "id": "753b1c06a8031619fd4e",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:30:01+00:00",
+    "url": "https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap2.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/%e8%85%be%e8%ae%af%e6%b7%b7%e5%85%83hy3-preview%e5%8f%91%e5%b8%83%ef%bc%9a%e4%b8%bb%e6%89%93%e5%ae%9e%e7%94%a8%ef%bc%8cagent%e8%83%bd%e5%8a%9b%e5%a4%a7%e5%b9%85%e6%8f%90%e5%8d%87",
+      "https://www.tencent.com/zh-hk/%e9%a8%b0%e8%a8%8a%e6%b7%b7%e5%85%83hy3-preview%e7%99%bc%e5%b8%83%ef%bc%9a%e4%b8%bb%e6%89%93%e5%af%a6%e7%94%a8%ef%bc%8cagent%e8%83%bd%e5%8a%9b%e5%a4%a7%e5%b9%85%e6%8f%90%e5%8d%87"
+    ],
+    "sitemap_lastmod": "2026-05-31T14:29:41+00:00",
+    "last_attempt_at": "2026-11-19T07:30:01+00:00",
+    "title": "Tencent Unveils Hy3 preview; Model Enhances Agent Capabilities and Real-World Usability",
+    "published_at": "2026-04-24",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-05-31",
+    "canonical_url": "https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability",
+    "description": "Tencent today launched and open sourced the Hy3 preview model. It is a Mixture-of-Experts (MoE) model that integrates both fast and slow thinking capabilities, with a total of 295 billion parameters, 21 billion activated parameters, and supports up to a 256K token context window. Hy3 preview is the most intelligent model in the Hy series […]",
+    "author": {
+      "name": "oscarlee",
+      "@id": "https://www.tencent.com/#/schema/person/96d4e701d3e1a7162e4a94652d44aa8e"
+    },
+    "resources": [
+      "https://github.com/Tencent-Hunyuan/Hy3-preview",
+      "https://huggingface.co/tencent/Hy3-preview"
+    ],
+    "resource_links": [
+      {
+        "url": "https://github.com/Tencent-Hunyuan/Hy3-preview",
+        "label": "GitHub"
+      },
+      {
+        "url": "https://huggingface.co/tencent/Hy3-preview",
+        "label": "Hugging Face"
+      }
+    ],
+    "language": "en-US",
+    "content_hash": "2c654be08598170e4b7fdf9cac6c982e977d9f47d21eb9efd904e016993a9559",
+    "word_count": 798,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability",
+    "last_checked_at": "2026-11-19T07:30:08+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "It is a Mixture-of-Experts (MoE) model that integrates both fast and slow thinking capabilities, with a total of 295 billion parameters",
+      "productivity": "supporting a wide range of use cases including document processing, data analysis, knowledge retrieval, and MCP (Model Context Protocol) toolchain orchestration"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:30:08+00:00",
+    "content_updated_at": "2026-11-19T07:30:08+00:00",
+    "path": "articles/tencent/2026/753b1c06a8031619fd4e",
+    "classification_input_hash": "7813129c67c38f6ba84c9085fe235b6e2dc13566d5b2d13fc5e53e390a90b62a"
+  },
+  "ede72157fc527b2a5966": {
+    "id": "ede72157fc527b2a5966",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:30:01+00:00",
+    "url": "https://www.tencent.com/tencent-hy3-now-available-globally-extending-practical-ai-across-products-workflows-and-cloud-services",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap2.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/tencent-hy3-now-available-globally-extending-practical-ai-across-products-workflows-and-cloud-services",
+      "https://www.tencent.com/zh-hk/tencent-hy3-now-available-globally-extending-practical-ai-across-products-workflows-and-cloud-services"
+    ],
+    "sitemap_lastmod": "2026-08-28T09:02:17+00:00",
+    "last_attempt_at": "2026-11-19T07:30:01+00:00",
+    "title": "Tencent Hy3 Now Available Globally, Extending Practical AI Across Products, Workflows and Cloud Services",
+    "published_at": "2026-08-05",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-08-28",
+    "canonical_url": "https://www.tencent.com/tencent-hy3-now-available-globally-extending-practical-ai-across-products-workflows-and-cloud-services",
+    "description": "Co-designed with Tencent products and strengthened through real-world use, Hy3 brings advanced reasoning and agent capabilities to global users through WorkBuddy, Miora and Tencent Cloud TokenHub. Try Hy3 on WorkBuddy free until 31 August 2026. Tencent today announced broader international access to Tencent Hy3 (Tencent Hy, formerly known as Tencent Hunyuan) following the model’s official […]",
+    "author": {
+      "name": "oscarlee",
+      "@id": "https://www.tencent.com/#/schema/person/96d4e701d3e1a7162e4a94652d44aa8e"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "36dffac5ad981096fb7da50c5588b76205e4d7a7219b9cafaf8815aaf4a05e36",
+    "word_count": 1009,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-hy3-now-available-globally-extending-practical-ai-across-products-workflows-and-cloud-services",
+    "last_checked_at": "2026-11-19T07:30:05+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Built on a hybrid fast-and-slow-thinking Mixture-of-Experts (MoE) architecture, Hy3 has 295 billion total parameters and 21 billion active parameters and supports a context length of up to 256K.",
+      "productivity": "perform tasks ranging from research and data analysis to creating documents, presentations and workplace communications"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:30:05+00:00",
+    "content_updated_at": "2026-11-19T07:30:05+00:00",
+    "path": "articles/tencent/2026/ede72157fc527b2a5966",
+    "classification_input_hash": "1bd690f3a5612b531b9c109bf5bf58a0d8412894951489dd1e8d9cfdc21775b1"
+  },
+  "f55004a573850a672386": {
+    "id": "f55004a573850a672386",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:30:01+00:00",
+    "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap2.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/tencent-releases-and-open-sources-tencent-hy4-preview",
+      "https://www.tencent.com/zh-hk/tencent-releases-and-open-sources-tencent-hy4-preview"
+    ],
+    "sitemap_lastmod": "2026-08-31T07:13:49+00:00",
+    "last_attempt_at": "2026-11-19T07:30:01+00:00",
+    "title": "Tencent Releases and Open-Sources Tencent Hy4 preview",
+    "published_at": "2026-08-28",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-08-31",
+    "canonical_url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview",
+    "description": "Tencent has released and open-sourced Tencent Hy4 preview, a next-generation large language model with 770B total parameters and 49B active parameters, and a context window exceeding 1M tokens.",
+    "author": {
+      "name": "Guang Yang",
+      "@id": "https://www.tencent.com/#/schema/person/0d4097707cea317b14d788a5115eed3f"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "bcf0befacd49e1cd8d8187ea916786422a7359c5fbc6ce738fa471da4e94906e",
+    "word_count": 715,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-releases-and-open-sources-tencent-hy4-preview",
+    "last_checked_at": "2026-11-19T07:30:02+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "a next-generation large language model with 770B total parameters and 49B active parameters, and a context window exceeding 1M tokens",
+      "productivity": "It has also been optimized for data analysis and cross-document collaboration, supporting the full workflow from information processing through to the creation of documents, spreadsheets, and presentations."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:30:02+00:00",
+    "content_updated_at": "2026-11-19T07:30:02+00:00",
+    "path": "articles/tencent/2026/f55004a573850a672386",
+    "classification_input_hash": "f62662db63d33cd9b9a07035fbbb95933a39d5020e5630860bcafb8bc4492939"
+  },
+  "b537afdfa7640c368142": {
+    "id": "b537afdfa7640c368142",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:30:01+00:00",
+    "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap2.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+      "https://www.tencent.com/zh-hk/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models"
+    ],
+    "sitemap_lastmod": "2026-11-06T07:36:54+00:00",
+    "last_attempt_at": "2026-11-19T07:32:10+00:00",
+    "title": "Tencent Launches Hy4, Joining the Ranks of the World’s Leading Open-Source AI Models",
+    "published_at": "2026-11-04",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-06",
+    "canonical_url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+    "description": "Tencent today announced the release of Tencent Hy4, its latest-generation large language model, marking a significant leap in performance and capabilities that now ranks it among the world’s leading open-source AI models. Tencent Hy plans to release model weights and system cards in the coming days, reinforcing its commitment to responsible open-source AI development, with […]",
+    "author": {
+      "name": "Amy",
+      "@id": "https://www.tencent.com/#/schema/person/267ce493cf836e96934ffeb518f00d7b"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "43650ff26690c59d5a78a9b7c8580328abfd0fdf85fe899ed6b702e4027393c6",
+    "word_count": 1220,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+    "last_checked_at": "2026-11-19T07:32:12+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Tencent Hy4, its latest-generation large language model, marking a significant leap in performance and capabilities",
+      "productivity": "It identifies outstanding tasks, flags upcoming meetings that require preparation, and monitors approaching deadlines"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:30:03+00:00",
+    "content_updated_at": "2026-11-19T07:30:03+00:00",
+    "path": "articles/tencent/2026/b537afdfa7640c368142",
+    "classification_input_hash": "fc3d8f32db31ca9711fb8ea44ff47b88b01ed90a1888668fa8e2112b4fc1da86"
+  },
+  "19db43d163782f109961": {
+    "id": "19db43d163782f109961",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:30:01+00:00",
+    "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap2.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+      "https://www.tencent.com/zh-hk/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows"
+    ],
+    "sitemap_lastmod": "2026-11-17T06:57:15+00:00",
+    "last_attempt_at": "2026-11-19T07:30:01+00:00",
+    "title": "Tencent Launches Hy4 flash to Power High-Speed, Cost-Efficient AI Deployment for Everyday Workflows",
+    "published_at": "2026-11-16",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-11-16",
+    "canonical_url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+    "description": "Tencent announced the release of Hy4 flash, the latest addition to its Hy model family. Hy4 flash has 224 billion total parameters (including 64 billion Engram parameters) with only 12 billion active parameters, and supports multimodal inputs and a context length of up to 1M tokens.",
+    "author": {
+      "name": "Guang Yang",
+      "@id": "https://www.tencent.com/#/schema/person/0d4097707cea317b14d788a5115eed3f"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "1a826704b53c5a24476987a1c33de8e20336779137dcc04a0326a1edafa246b2",
+    "word_count": 738,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+    "last_checked_at": "2026-11-19T07:30:01+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Hy4 flash has 224 billion total parameters (including 64 billion Engram parameters) with only 12 billion active parameters, and supports multimodal inputs",
+      "productivity": "Hy4 flash delivers a per-task cost of just 1/13 that of Hy4 Preview, 1/20 that of Hy4, and 1/8 that of DeepSeek-V4.1-Flash-1017"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:30:01+00:00",
+    "content_updated_at": "2026-11-19T07:30:01+00:00",
+    "path": "articles/tencent/2026/19db43d163782f109961",
+    "classification_input_hash": "0b66878030e211c68211bc034df5a040fca83bb01d90c79867464b19f1cbd905"
+  },
+  "2f51692a47d6dba39bd0": {
+    "id": "2f51692a47d6dba39bd0",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:32:10+00:00",
+    "url": "https://www.tencent.com/generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/%e7%94%9f%e6%88%90%e5%bc%8fai%e6%8a%80%e6%9c%af%e4%ba%ae%e7%9b%b8%e8%85%be%e8%ae%af%e5%85%a8%e7%90%83%e6%95%b0%e5%ad%97%e7%94%9f%e6%80%81%e5%a4%a7%e4%bc%9a",
+      "https://www.tencent.com/zh-hk/%e7%94%9f%e6%88%90%e5%bc%8fai%e6%8a%80%e8%a1%93%e4%ba%ae%e7%9b%b8%e9%a8%b0%e8%a8%8a%e5%85%a8%e7%90%83%e6%95%b8%e5%ad%97%e7%94%9f%e6%85%8b%e5%a4%a7%e6%9c%83"
+    ],
+    "sitemap_lastmod": "2024-01-15T08:58:12+00:00",
+    "last_attempt_at": "2026-11-19T07:32:10+00:00",
+    "title": "Generative AI for Business Center Stage at Flagship Tencent Global Digital Ecosystem Summit",
+    "published_at": "2023-09-21",
+    "date_source": "structured_metadata",
+    "modified_at": "2023-11-27",
+    "canonical_url": "https://www.tencent.com/generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit",
+    "description": "More than 4,000 technology-focused individuals from business, academia and the media are gathering in Shenzhen in early September for the Tencent Global Digital Ecosystem Summit (DES). The annual flagship event, now in its fifth year, showcases Tencent’s latest advances in technology coupled with its newest products and solutions. It is also a forum for attendees […]",
+    "author": {
+      "name": "monica",
+      "@id": "https://www.tencent.com/#/schema/person/1821284760f77ad32a76c18270506fed"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "37f0605d577ca4a201a164e77313d4296a4b7dda0d2d98781e3ad939a0549798",
+    "word_count": 744,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit",
+    "last_checked_at": "2026-11-19T07:32:12+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm"
+    ],
+    "tag_evidence": {
+      "llm": "Featuring strong capabilities in Chinese language processing, advanced logical reasoning, and reliable task execution, Hunyuan was developed specifically for business and industry"
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:32:12+00:00",
+    "content_updated_at": "2026-11-19T07:32:12+00:00",
+    "path": "articles/tencent/2023/2f51692a47d6dba39bd0",
+    "classification_input_hash": "c7f1caa874d5a52d632bf2dec35c1fe7a6ab54ea41d5fabb3897e33a2e2b0b17"
+  },
+  "7ff03b3db54cd7ec485b": {
+    "id": "7ff03b3db54cd7ec485b",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:32:10+00:00",
+    "url": "https://www.tencent.com/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+      "https://www.tencent.com/zh-hk/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions"
+    ],
+    "sitemap_lastmod": "2024-09-29T20:20:23+00:00",
+    "last_attempt_at": "2026-11-19T07:43:20+00:00",
+    "title": "Tencent Unveils New AI Upgrades, Proprietary Innovations, and Global Solutions",
+    "published_at": "2024-09-05",
+    "date_source": "structured_metadata",
+    "modified_at": "2024-09-29",
+    "canonical_url": "https://www.tencent.com/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+    "description": "Tencent Cloud reports strong international growth.",
+    "author": {
+      "name": "ruaa",
+      "@id": "https://www.tencent.com/#/schema/person/e48192fedaf6a6dc210cc156a39389f1"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "5cf678a374b54f24c80a9e34c4a62c00e5752d62512005452e6490349d55c0cc",
+    "word_count": 767,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+    "last_checked_at": "2026-11-19T07:43:21+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Tencent Hunyuan Turbo has doubled training efficiency and reduced inference costs by 50 percent.",
+      "productivity": "Tencent Cloud’s AI Coding Assistant, powered by the Hunyuan foundation model, is reportedly used by more than 50 percent of Tencent’s programmers, enhancing productivity by 40 percent."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:32:11+00:00",
+    "content_updated_at": "2026-11-19T07:32:11+00:00",
+    "path": "articles/tencent/2024/7ff03b3db54cd7ec485b",
+    "classification_input_hash": "0a21bf9dbcbd8042d7f1a2090d399547bcb4dd8a3e86f040bbd72e18c8a93021"
+  },
+  "512acdd219adb251b23a": {
+    "id": "512acdd219adb251b23a",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:32:10+00:00",
+    "url": "https://www.tencent.com/tencent-announces-global-rollout-of-scenario-based-ai-capabilities-to-accelerate-industrial-efficiency",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap2.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/tencent-announces-global-rollout-of-scenario-based-ai-capabilities-to-accelerate-industrial-efficiency",
+      "https://www.tencent.com/zh-hk/tencent-announces-global-rollout-of-scenario-based-ai-capabilities-to-accelerate-industrial-efficiency"
+    ],
+    "sitemap_lastmod": "2025-11-03T10:29:47+00:00",
+    "last_attempt_at": "2026-11-19T07:32:10+00:00",
+    "title": "Tencent Announces Global Rollout of Scenario-Based AI Capabilities to Accelerate Industrial Efficiency",
+    "published_at": "2025-09-16",
+    "date_source": "structured_metadata",
+    "modified_at": "2025-10-23",
+    "canonical_url": "https://www.tencent.com/tencent-announces-global-rollout-of-scenario-based-ai-capabilities-to-accelerate-industrial-efficiency",
+    "description": "Tencent Announces Global Rollout of Scenario-Based, AI Capabilities to Accelerate Industrial Efficiency",
+    "author": {
+      "name": "Guang Yang",
+      "@id": "https://www.tencent.com/#/schema/person/0d4097707cea317b14d788a5115eed3f"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "fccdaa275e511c15d520c1c3941dc047a6bab40bb0c9dd49f9976f70b334dd7d",
+    "word_count": 993,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-announces-global-rollout-of-scenario-based-ai-capabilities-to-accelerate-industrial-efficiency",
+    "last_checked_at": "2026-11-19T07:32:11+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "Hunyuan large model has released more than 30 new models and fully embraced open-source development. It has gradually open-sourced models such as the hybrid inference model Hunyuan-A13B",
+      "productivity": "CodeBuddy, an AI-powered AI coding tool for developers, reduces coding time by 40% and increases R&D efficiency by 16%."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:32:11+00:00",
+    "content_updated_at": "2026-11-19T07:32:11+00:00",
+    "path": "articles/tencent/2025/512acdd219adb251b23a",
+    "classification_input_hash": "0a6c4d6af9be1f8958ddff0cf2170f85b323d6a3d8ad01762f9de0b87828f54e"
+  },
+  "12017457d35678d336cf": {
+    "id": "12017457d35678d336cf",
+    "source": "tencent-news",
+    "publisher": "tencent",
+    "status": "archived",
+    "first_seen_at": "2026-11-19T07:32:10+00:00",
+    "url": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+    "discovered_via": [
+      "https://www.tencent.net.cn/post-sitemap2.xml"
+    ],
+    "aliases": [
+      "https://www.tencent.com/zh-cn/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+      "https://www.tencent.com/zh-hk/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships"
+    ],
+    "sitemap_lastmod": "2026-10-31T13:47:15+00:00",
+    "last_attempt_at": "2026-11-19T07:32:10+00:00",
+    "title": "Tencent Cloud Accelerates International Growth, Advances Enterprise AI, and Expands Global Partnerships",
+    "published_at": "2026-10-29",
+    "date_source": "structured_metadata",
+    "modified_at": "2026-10-31",
+    "canonical_url": "https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+    "description": "Overseas customer base doubles amid triple-digit growth in demand for AI products and services. Tencent previews upcoming Hy4 model releases and expands its enterprise AI portfolio. Tencent today unveiled the enterprise capabilities of its AI office productivity agent, WorkBuddy, and previewed the upcoming general release of its Hy4 model and Hy4 Flash at the 2026 […]",
+    "author": {
+      "name": "Amy",
+      "@id": "https://www.tencent.com/#/schema/person/267ce493cf836e96934ffeb518f00d7b"
+    },
+    "resources": [],
+    "resource_links": [],
+    "language": "en-US",
+    "content_hash": "5c2b1a453ecb614567cbe08c1a3f52635533ee3cc31d5af6176ee776ad0aba79",
+    "word_count": 910,
+    "extractor_version": 2,
+    "content_quality": "extracted",
+    "final_url": "https://www.tencent.net.cn/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships",
+    "last_checked_at": "2026-11-19T07:32:10+00:00",
+    "last_error": null,
+    "etag": null,
+    "http_last_modified": null,
+    "tags": [
+      "llm",
+      "productivity"
+    ],
+    "tag_evidence": {
+      "llm": "the general release of Hy4 is coming soon, offering enhanced performance on long-horizon and real-world productivity tasks, improved reasoning efficiency, and visual understanding capabilities",
+      "productivity": "WorkBuddy has handled over nine billion task requests, with adoption spanning more than 50 industries and 50 percent of China’s top 500 enterprises."
+    },
+    "classification_method": "semantic_topics_v2",
+    "first_archived_at": "2026-11-19T07:32:10+00:00",
+    "content_updated_at": "2026-11-19T07:32:10+00:00",
+    "path": "articles/tencent/2026/12017457d35678d336cf",
+    "classification_input_hash": "aed33c5f60fd893a1b49b01ffc4fd8b513eccda3c83711e5b251cc2b2a496e41"
   }
 }

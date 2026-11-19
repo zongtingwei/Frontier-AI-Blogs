@@ -2,29 +2,41 @@
 
 [腾讯混元 博客索引](README.md) · [全部博客](all.md) · [English](../../en/tencent/all.md)
 
-共 17 篇中文摘要。
+共 26 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 15 |
-| [2025](#2025) | 1 |
-| [2023](#2023) | 1 |
+| [2026](#2026) | 21 |
+| [2025](#2025) | 2 |
+| [2024](#2024) | 1 |
+| [2023](#2023) | 2 |
 
 ## 2026
 
 <details>
-<summary>查看 15 篇博客</summary>
+<summary>查看 21 篇博客</summary>
 
 <details>
-<summary><strong>2026-11</strong> · 3 篇</summary>
+<summary><strong>2026-11</strong> · 5 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;11&#8209;16 | [腾讯发布 Hy4 flash：面向日常任务的高性价比模型](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
+| 2026&#8209;11&#8209;16 | [腾讯发布 Hy4 flash：面向日常办公的高速低成本模型](../../../articles/tencent/2026/19db43d163782f109961/README.md) | [↗](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows) |
+| 2026&#8209;11&#8209;04 | [腾讯发布开源大模型 Tencent Hy4](../../../articles/tencent/2026/b537afdfa7640c368142/README.md) | [↗](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models) |
 | 2026&#8209;11&#8209;04 | [腾讯发布开源模型 Hy4：新增视觉与计算机操作能力](../../../articles/tencent/2026/28ee44f671f2b5ae5145/README.md) | [↗](https://hunyuan.tencent.com/hy4) |
 | 2026&#8209;11&#8209;02 | [Hyra 2.0：从解题到造工具的自动化研究系统](../../../articles/tencent/2026/236bac21cf22ca03adfe/README.md) | [↗](https://hunyuan.tencent.com/hyra2) |
+
+</details>
+
+<details>
+<summary><strong>2026-10</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2026&#8209;10&#8209;29 | [腾讯云公布 WorkBuddy 企业功能并预告 Hy4 模型发布](../../../articles/tencent/2026/12017457d35678d336cf/README.md) | [↗](https://www.tencent.com/tencent-cloud-accelerates-international-growth-advances-enterprise-ai-and-expands-global-partnerships) |
 
 </details>
 
@@ -39,12 +51,14 @@
 </details>
 
 <details>
-<summary><strong>2026-08</strong> · 2 篇</summary>
+<summary><strong>2026-08</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;08&#8209;28 | [腾讯开源 Tencent Hy4 preview：770B 总参数、49B 激活参数的大语言模型](../../../articles/tencent/2026/f55004a573850a672386/README.md) | [↗](https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview) |
 | 2026&#8209;08&#8209;28 | [Hy4 preview：面向软件工程、办公与科研的模型预览版](../../../articles/tencent/2026/3dc327a2f01772d1795c/README.md) | [↗](https://hunyuan.tencent.com/hy4-preview) |
 | 2026&#8209;08&#8209;06 | [从LR到ELR：用有效学习率控制预训练方向性更新](../../../articles/tencent/2026/bc4b4daa002645135c3a/README.md) | [↗](https://hunyuan.tencent.com/elr) |
+| 2026&#8209;08&#8209;05 | [腾讯 Hy3 模型面向全球开放：接入 WorkBuddy、Miora 与腾讯云 TokenHub](../../../articles/tencent/2026/ede72157fc527b2a5966/README.md) | [↗](https://www.tencent.com/tencent-hy3-now-available-globally-extending-practical-ai-across-products-workflows-and-cloud-services) |
 
 </details>
 
@@ -69,11 +83,12 @@
 </details>
 
 <details>
-<summary><strong>2026-04</strong> · 2 篇</summary>
+<summary><strong>2026-04</strong> · 3 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
 | 2026&#8209;04&#8209;30 | [CL-bench Life：评测模型理解碎片化日常上下文的能力](../../../articles/tencent/2026/59bb9b4aa175664ad69a/README.md) | [↗](https://hunyuan.tencent.com/blog/100039) |
+| 2026&#8209;04&#8209;24 | [腾讯发布并开源 Hy3 preview：混合专家模型强化智能体能力](../../../articles/tencent/2026/753b1c06a8031619fd4e/README.md) | [↗](https://www.tencent.com/tencent-unveils-hy3-preview-model-enhances-agent-capabilities-and-real-world-usability) |
 | 2026&#8209;04&#8209;23 | [Hy3 preview 发布：腾讯混元295B参数MoE模型](../../../articles/tencent/2026/335ebbfbac3dfd4165fb/README.md) | [↗](https://hunyuan.tencent.com/hy3-preview) |
 
 </details>
@@ -93,7 +108,7 @@
 ## 2025
 
 <details>
-<summary>查看 1 篇博客</summary>
+<summary>查看 2 篇博客</summary>
 
 <details>
 <summary><strong>2025-11</strong> · 1 篇</summary>
@@ -104,18 +119,44 @@
 
 </details>
 
+<details>
+<summary><strong>2025-09</strong> · 1 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2025&#8209;09&#8209;16 | [腾讯在2025全球数字生态大会宣布场景化AI能力全球发布](../../../articles/tencent/2025/512acdd219adb251b23a/README.md) | [↗](https://www.tencent.com/tencent-announces-global-rollout-of-scenario-based-ai-capabilities-to-accelerate-industrial-efficiency) |
+
 </details>
 
-## 2023
+</details>
+
+## 2024
 
 <details>
 <summary>查看 1 篇博客</summary>
 
 <details>
-<summary><strong>2023-09</strong> · 1 篇</summary>
+<summary><strong>2024-09</strong> · 1 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2024&#8209;09&#8209;05 | [腾讯全球数字生态大会发布AI升级与海外解决方案](../../../articles/tencent/2024/7ff03b3db54cd7ec485b/README.md) | [↗](https://www.tencent.com/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions) |
+
+</details>
+
+</details>
+
+## 2023
+
+<details>
+<summary>查看 2 篇博客</summary>
+
+<details>
+<summary><strong>2023-09</strong> · 2 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
+| 2023&#8209;09&#8209;21 | [腾讯全球数字生态大会发布自研大模型 Hunyuan](../../../articles/tencent/2023/2f51692a47d6dba39bd0/README.md) | [↗](https://www.tencent.com/generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit) |
 | 2023&#8209;09&#8209;07 | [腾讯在腾讯云发布自研大模型混元Hunyuan](../../../articles/tencent/2023/eded9c497288e225c64b/README.md) | [↗](https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud) |
 
 </details>

@@ -1,0 +1,52 @@
+{
+  "id": "f55004a573850a672386",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T07:30:01+00:00",
+  "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview",
+  "discovered_via": [
+    "https://www.tencent.net.cn/post-sitemap2.xml"
+  ],
+  "aliases": [
+    "https://www.tencent.com/zh-cn/tencent-releases-and-open-sources-tencent-hy4-preview",
+    "https://www.tencent.com/zh-hk/tencent-releases-and-open-sources-tencent-hy4-preview"
+  ],
+  "sitemap_lastmod": "2026-08-31T07:13:49+00:00",
+  "last_attempt_at": "2026-11-19T07:30:01+00:00",
+  "title": "Tencent Releases and Open-Sources Tencent Hy4 preview",
+  "published_at": "2026-08-28",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-08-31",
+  "canonical_url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview",
+  "description": "Tencent has released and open-sourced Tencent Hy4 preview, a next-generation large language model with 770B total parameters and 49B active parameters, and a context window exceeding 1M tokens.",
+  "author": {
+    "name": "Guang Yang",
+    "@id": "https://www.tencent.com/#/schema/person/0d4097707cea317b14d788a5115eed3f"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "bcf0befacd49e1cd8d8187ea916786422a7359c5fbc6ce738fa471da4e94906e",
+  "word_count": 715,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.net.cn/tencent-releases-and-open-sources-tencent-hy4-preview",
+  "last_checked_at": "2026-11-19T07:30:02+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a next-generation large language model with 770B total parameters and 49B active parameters, and a context window exceeding 1M tokens",
+    "productivity": "It has also been optimized for data analysis and cross-document collaboration, supporting the full workflow from information processing through to the creation of documents, spreadsheets, and presentations."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T07:30:02+00:00",
+  "content_updated_at": "2026-11-19T07:30:02+00:00",
+  "path": "articles/tencent/2026/f55004a573850a672386",
+  "classification_input_hash": "f62662db63d33cd9b9a07035fbbb95933a39d5020e5630860bcafb8bc4492939"
+}

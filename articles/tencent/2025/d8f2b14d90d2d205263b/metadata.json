@@ -6,14 +6,16 @@
   "first_seen_at": "2026-11-16T11:02:16+00:00",
   "url": "https://www.tencent.com/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
   "discovered_via": [
-    "https://www.tencent.com/post-sitemap2.xml"
+    "https://www.tencent.com/post-sitemap2.xml",
+    "https://www.tencent.net.cn/post-sitemap2.xml"
   ],
-  "sitemap_lastmod": "2025-11-27T04:05:50+00:00",
+  "sitemap_lastmod": "2025-11-27T06:32:05+00:00",
   "aliases": [
     "https://www.tencent.com/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
-    "https://www.tencent.com/zh-cn/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools"
+    "https://www.tencent.com/zh-cn/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
+    "https://www.tencent.com/zh-hk/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools"
   ],
-  "last_attempt_at": "2026-11-19T04:18:26+00:00",
+  "last_attempt_at": "2026-11-19T07:30:02+00:00",
   "title": "Tencent Announces Global Launch of Hunyuan 3D Engine to Empower Creators with Advanced Creation Tools",
   "published_at": "2025-11-26",
   "date_source": "structured_metadata",
@@ -31,8 +33,8 @@
   "word_count": 605,
   "extractor_version": 2,
   "content_quality": "extracted",
-  "final_url": "https://www.tencent.com/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
-  "last_checked_at": "2026-11-19T04:18:27+00:00",
+  "final_url": "https://www.tencent.net.cn/tencent-announces-global-launch-of-hunyuan-3d-engine-to-empower-creators-with-advanced-creation-tools",
+  "last_checked_at": "2026-11-19T07:30:06+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

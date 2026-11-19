@@ -8,5 +8,5 @@
 | [Anthropic](anthropic/productivity.md) | 710 篇 |
 | [Google](google/productivity.md) | 4,646 篇 |
 | [阿里 Qwen](qwen/productivity.md) | 21 篇 |
-| [腾讯混元](tencent/productivity.md) | 10 篇 |
+| [腾讯混元](tencent/productivity.md) | 18 篇 |
 | [字节豆包](bytedance/productivity.md) | 8 篇 |

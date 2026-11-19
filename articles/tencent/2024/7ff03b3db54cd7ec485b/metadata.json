@@ -1,0 +1,52 @@
+{
+  "id": "7ff03b3db54cd7ec485b",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T07:32:10+00:00",
+  "url": "https://www.tencent.com/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+  "discovered_via": [
+    "https://www.tencent.net.cn/post-sitemap.xml"
+  ],
+  "aliases": [
+    "https://www.tencent.com/zh-cn/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+    "https://www.tencent.com/zh-hk/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions"
+  ],
+  "sitemap_lastmod": "2024-09-29T20:20:23+00:00",
+  "last_attempt_at": "2026-11-19T07:43:20+00:00",
+  "title": "Tencent Unveils New AI Upgrades, Proprietary Innovations, and Global Solutions",
+  "published_at": "2024-09-05",
+  "date_source": "structured_metadata",
+  "modified_at": "2024-09-29",
+  "canonical_url": "https://www.tencent.com/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+  "description": "Tencent Cloud reports strong international growth.",
+  "author": {
+    "name": "ruaa",
+    "@id": "https://www.tencent.com/#/schema/person/e48192fedaf6a6dc210cc156a39389f1"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "5cf678a374b54f24c80a9e34c4a62c00e5752d62512005452e6490349d55c0cc",
+  "word_count": 767,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.net.cn/tencent-unveils-new-ai-upgrades-proprietary-innovations-and-global-solutions",
+  "last_checked_at": "2026-11-19T07:43:21+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Tencent Hunyuan Turbo has doubled training efficiency and reduced inference costs by 50 percent.",
+    "productivity": "Tencent Cloud’s AI Coding Assistant, powered by the Hunyuan foundation model, is reportedly used by more than 50 percent of Tencent’s programmers, enhancing productivity by 40 percent."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T07:32:11+00:00",
+  "content_updated_at": "2026-11-19T07:32:11+00:00",
+  "path": "articles/tencent/2024/7ff03b3db54cd7ec485b",
+  "classification_input_hash": "0a21bf9dbcbd8042d7f1a2090d399547bcb4dd8a3e86f040bbd72e18c8a93021"
+}

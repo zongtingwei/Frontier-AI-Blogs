@@ -8,5 +8,5 @@
 | [Anthropic](anthropic/README.md) | 1,238 篇 |
 | [Google](google/README.md) | 6,794 篇 |
 | [阿里 Qwen](qwen/README.md) | 85 篇 |
-| [腾讯混元](tencent/README.md) | 17 篇 |
+| [腾讯混元](tencent/README.md) | 26 篇 |
 | [字节豆包](bytedance/README.md) | 68 篇 |

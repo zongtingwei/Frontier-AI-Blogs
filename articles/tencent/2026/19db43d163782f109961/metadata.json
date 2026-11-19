@@ -1,0 +1,52 @@
+{
+  "id": "19db43d163782f109961",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T07:30:01+00:00",
+  "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+  "discovered_via": [
+    "https://www.tencent.net.cn/post-sitemap2.xml"
+  ],
+  "aliases": [
+    "https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+    "https://www.tencent.com/zh-hk/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows"
+  ],
+  "sitemap_lastmod": "2026-11-17T06:57:15+00:00",
+  "last_attempt_at": "2026-11-19T07:30:01+00:00",
+  "title": "Tencent Launches Hy4 flash to Power High-Speed, Cost-Efficient AI Deployment for Everyday Workflows",
+  "published_at": "2026-11-16",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-16",
+  "canonical_url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+  "description": "Tencent announced the release of Hy4 flash, the latest addition to its Hy model family. Hy4 flash has 224 billion total parameters (including 64 billion Engram parameters) with only 12 billion active parameters, and supports multimodal inputs and a context length of up to 1M tokens.",
+  "author": {
+    "name": "Guang Yang",
+    "@id": "https://www.tencent.com/#/schema/person/0d4097707cea317b14d788a5115eed3f"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "1a826704b53c5a24476987a1c33de8e20336779137dcc04a0326a1edafa246b2",
+  "word_count": 738,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.net.cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
+  "last_checked_at": "2026-11-19T07:30:01+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Hy4 flash has 224 billion total parameters (including 64 billion Engram parameters) with only 12 billion active parameters, and supports multimodal inputs",
+    "productivity": "Hy4 flash delivers a per-task cost of just 1/13 that of Hy4 Preview, 1/20 that of Hy4, and 1/8 that of DeepSeek-V4.1-Flash-1017"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T07:30:01+00:00",
+  "content_updated_at": "2026-11-19T07:30:01+00:00",
+  "path": "articles/tencent/2026/19db43d163782f109961",
+  "classification_input_hash": "0b66878030e211c68211bc034df5a040fca83bb01d90c79867464b19f1cbd905"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2f51692a47d6dba39bd0",
+  "source": "tencent-news",
+  "publisher": "tencent",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T07:32:10+00:00",
+  "url": "https://www.tencent.com/generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit",
+  "discovered_via": [
+    "https://www.tencent.net.cn/post-sitemap.xml"
+  ],
+  "aliases": [
+    "https://www.tencent.com/zh-cn/%e7%94%9f%e6%88%90%e5%bc%8fai%e6%8a%80%e6%9c%af%e4%ba%ae%e7%9b%b8%e8%85%be%e8%ae%af%e5%85%a8%e7%90%83%e6%95%b0%e5%ad%97%e7%94%9f%e6%80%81%e5%a4%a7%e4%bc%9a",
+    "https://www.tencent.com/zh-hk/%e7%94%9f%e6%88%90%e5%bc%8fai%e6%8a%80%e8%a1%93%e4%ba%ae%e7%9b%b8%e9%a8%b0%e8%a8%8a%e5%85%a8%e7%90%83%e6%95%b8%e5%ad%97%e7%94%9f%e6%85%8b%e5%a4%a7%e6%9c%83"
+  ],
+  "sitemap_lastmod": "2024-01-15T08:58:12+00:00",
+  "last_attempt_at": "2026-11-19T07:32:10+00:00",
+  "title": "Generative AI for Business Center Stage at Flagship Tencent Global Digital Ecosystem Summit",
+  "published_at": "2023-09-21",
+  "date_source": "structured_metadata",
+  "modified_at": "2023-11-27",
+  "canonical_url": "https://www.tencent.com/generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit",
+  "description": "More than 4,000 technology-focused individuals from business, academia and the media are gathering in Shenzhen in early September for the Tencent Global Digital Ecosystem Summit (DES). The annual flagship event, now in its fifth year, showcases Tencent’s latest advances in technology coupled with its newest products and solutions. It is also a forum for attendees […]",
+  "author": {
+    "name": "monica",
+    "@id": "https://www.tencent.com/#/schema/person/1821284760f77ad32a76c18270506fed"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-US",
+  "content_hash": "37f0605d577ca4a201a164e77313d4296a4b7dda0d2d98781e3ad939a0549798",
+  "word_count": 744,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.tencent.net.cn/generative-ai-for-business-center-stage-at-flagship-tencent-global-digital-ecosystem-summit",
+  "last_checked_at": "2026-11-19T07:32:12+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Featuring strong capabilities in Chinese language processing, advanced logical reasoning, and reliable task execution, Hunyuan was developed specifically for business and industry"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T07:32:12+00:00",
+  "content_updated_at": "2026-11-19T07:32:12+00:00",
+  "path": "articles/tencent/2023/2f51692a47d6dba39bd0",
+  "classification_input_hash": "c7f1caa874d5a52d632bf2dec35c1fe7a6ab54ea41d5fabb3897e33a2e2b0b17"
+}

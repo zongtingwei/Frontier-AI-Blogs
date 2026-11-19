@@ -1,27 +1,19 @@
 {
-  "checked_at": "2026-11-19T05:59:06+00:00",
+  "checked_at": "2026-11-19T07:40:11+00:00",
   "scope": "all",
-  "total": 10402,
-  "reviewed": 10402,
+  "total": 10411,
+  "reviewed": 10411,
   "pending": 0,
-  "changed": 6,
+  "changed": 9,
   "topics": {
-    "llm": 3204,
-    "productivity": 6126,
+    "llm": 3213,
+    "productivity": 6134,
     "life-sciences": 516
   },
   "changes": [
     {
-      "article_id": "b8c7c31876db4bb3a5ac",
-      "title": "General-purpose, long-context autoregressive modeling with Perceiver AR",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "13dfc58a917cd0543351",
-      "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+      "article_id": "753b1c06a8031619fd4e",
+      "title": "Tencent Unveils Hy3 preview; Model Enhances Agent Capabilities and Real-World Usability",
       "before": [],
       "after": [
         "llm",
@@ -29,24 +21,8 @@
       ]
     },
     {
-      "article_id": "dc38574c9239e754dbb3",
-      "title": "Perceiver IO: A General Architecture for Structured Inputs & Outputs",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "6ede005f29e10a8a0ab8",
-      "title": "Gemini 2.5 Flash Preview Model Card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "02858fb05f70b1fe4e60",
-      "title": "LearnLM technical evaluation in Sierra Leone",
+      "article_id": "ede72157fc527b2a5966",
+      "title": "Tencent Hy3 Now Available Globally, Extending Practical AI Across Products, Workflows and Cloud Services",
       "before": [],
       "after": [
         "llm",
@@ -54,11 +30,65 @@
       ]
     },
     {
-      "article_id": "32c91fc906feac783fdd",
-      "title": "Evaluating Language Models for Harmful Manipulation",
+      "article_id": "f55004a573850a672386",
+      "title": "Tencent Releases and Open-Sources Tencent Hy4 preview",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "b537afdfa7640c368142",
+      "title": "Tencent Launches Hy4, Joining the Ranks of the World’s Leading Open-Source AI Models",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "19db43d163782f109961",
+      "title": "Tencent Launches Hy4 flash to Power High-Speed, Cost-Efficient AI Deployment for Everyday Workflows",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "2f51692a47d6dba39bd0",
+      "title": "Generative AI for Business Center Stage at Flagship Tencent Global Digital Ecosystem Summit",
       "before": [],
       "after": [
         "llm"
+      ]
+    },
+    {
+      "article_id": "7ff03b3db54cd7ec485b",
+      "title": "Tencent Unveils New AI Upgrades, Proprietary Innovations, and Global Solutions",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "512acdd219adb251b23a",
+      "title": "Tencent Announces Global Rollout of Scenario-Based AI Capabilities to Accelerate Industrial Efficiency",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "12017457d35678d336cf",
+      "title": "Tencent Cloud Accelerates International Growth, Advances Enterprise AI, and Expands Global Partnerships",
+      "before": [],
+      "after": [
+        "llm",
+        "productivity"
       ]
     }
   ]

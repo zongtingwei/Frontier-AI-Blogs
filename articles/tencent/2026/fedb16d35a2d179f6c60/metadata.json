@@ -6,12 +6,14 @@
   "first_seen_at": "2026-11-16T11:02:16+00:00",
   "url": "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
   "discovered_via": [
-    "https://www.tencent.com/post-sitemap2.xml"
+    "https://www.tencent.com/post-sitemap2.xml",
+    "https://www.tencent.net.cn/post-sitemap2.xml"
   ],
   "sitemap_lastmod": "2026-07-20T04:28:26+00:00",
   "aliases": [
     "https://www.tencent.com/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
-    "https://www.tencent.com/zh-cn/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration"
+    "https://www.tencent.com/zh-cn/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration",
+    "https://www.tencent.com/zh-hk/tencent-hunyuan-officially-releases-hy3-advancing-agent-capabilities-and-deeper-product-integration"
   ],
   "last_attempt_at": "2026-11-19T04:18:25+00:00",
   "title": "Tencent Hunyuan Officially Releases Hy3, Advancing Agent Capabilities and Deeper Product Integration",

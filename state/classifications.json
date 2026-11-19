@@ -193742,5 +193742,192 @@
       },
       "reason": "The report centrally evaluates LLM-based software agents, compares agent methods and models, analyzes capabilities and failures, and proposes reinforcement-learning data for issue resolving. It also substantively addresses coding workflows through repository-level bug fixing, feature implementation, optimization, testing, and patch generation. It contains no life-sciences subject."
     }
+  },
+  "7ff03b3db54cd7ec485b": {
+    "input_hash": "0a21bf9dbcbd8042d7f1a2090d399547bcb4dd8a3e86f040bbd72e18c8a93021",
+    "source_content_hash": "5cf678a374b54f24c80a9e34c4a62c00e5752d62512005452e6490349d55c0cc",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:44+00:00",
+    "result": {
+      "article_id": "7ff03b3db54cd7ec485b",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Tencent Hunyuan Turbo has doubled training efficiency and reduced inference costs by 50 percent.",
+        "productivity": "Tencent Cloud’s AI Coding Assistant, powered by the Hunyuan foundation model, is reportedly used by more than 50 percent of Tencent’s programmers, enhancing productivity by 40 percent."
+      },
+      "reason": "Confirmed after re-read: substantive Hunyuan Turbo model architecture/training/inference details support llm; concrete coding-assistant and meeting AI workflows support productivity. The rest is cloud business expansion and partnerships, which are not tagged."
+    }
+  },
+  "512acdd219adb251b23a": {
+    "input_hash": "0a6c4d6af9be1f8958ddff0cf2170f85b323d6a3d8ad01762f9de0b87828f54e",
+    "source_content_hash": "fccdaa275e511c15d520c1c3941dc047a6bab40bb0c9dd49f9976f70b334dd7d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:44+00:00",
+    "result": {
+      "article_id": "512acdd219adb251b23a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Hunyuan large model has released more than 30 new models and fully embraced open-source development. It has gradually open-sourced models such as the hybrid inference model Hunyuan-A13B",
+        "productivity": "CodeBuddy, an AI-powered AI coding tool for developers, reduces coding time by 40% and increases R&D efficiency by 16%."
+      },
+      "reason": "Re-read confirms detailed coverage of Hunyuan model releases, 3D generation models, and agent frameworks like LLM+RAG and Multi-Agent (llm), plus concrete coding and office-collaboration workflows (productivity). Partnership and data-center expansion content is excluded."
+    }
+  },
+  "12017457d35678d336cf": {
+    "input_hash": "aed33c5f60fd893a1b49b01ffc4fd8b513eccda3c83711e5b251cc2b2a496e41",
+    "source_content_hash": "5c2b1a453ecb614567cbe08c1a3f52635533ee3cc31d5af6176ee776ad0aba79",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:44+00:00",
+    "result": {
+      "article_id": "12017457d35678d336cf",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "the general release of Hy4 is coming soon, offering enhanced performance on long-horizon and real-world productivity tasks, improved reasoning efficiency, and visual understanding capabilities",
+        "productivity": "WorkBuddy has handled over nine billion task requests, with adoption spanning more than 50 industries and 50 percent of China’s top 500 enterprises."
+      },
+      "reason": "Re-read confirms substantive Hy4/Hy4 Flash model capability discussion (llm) and a substantial WorkBuddy section on concrete enterprise office workflows (productivity). Customer growth, partnerships, and infrastructure expansion are not tagged."
+    }
+  },
+  "753b1c06a8031619fd4e": {
+    "input_hash": "7813129c67c38f6ba84c9085fe235b6e2dc13566d5b2d13fc5e53e390a90b62a",
+    "source_content_hash": "2c654be08598170e4b7fdf9cac6c982e977d9f47d21eb9efd904e016993a9559",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:46+00:00",
+    "result": {
+      "article_id": "753b1c06a8031619fd4e",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "It is a Mixture-of-Experts (MoE) model that integrates both fast and slow thinking capabilities, with a total of 295 billion parameters",
+        "productivity": "supporting a wide range of use cases including document processing, data analysis, knowledge retrieval, and MCP (Model Context Protocol) toolchain orchestration"
+      },
+      "reason": "Central subjects are the technical capabilities of the new MoE model (architecture, benchmarks, inference optimization) and its practical use in workplace workflows such as document processing, coding, and data analysis. No life-sciences content."
+    }
+  },
+  "b537afdfa7640c368142": {
+    "input_hash": "fc3d8f32db31ca9711fb8ea44ff47b88b01ed90a1888668fa8e2112b4fc1da86",
+    "source_content_hash": "43650ff26690c59d5a78a9b7c8580328abfd0fdf85fe899ed6b702e4027393c6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:49+00:00",
+    "result": {
+      "article_id": "b537afdfa7640c368142",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Tencent Hy4, its latest-generation large language model, marking a significant leap in performance and capabilities",
+        "productivity": "It identifies outstanding tasks, flags upcoming meetings that require preparation, and monitors approaching deadlines"
+      },
+      "reason": "A detailed model release covering training, evaluations, multimodal and agentic capabilities (llm), with substantial sections on office collaboration, financial analysis workflows, and frontend/game development (productivity). The biosafety paragraph is a brief safety note, not a substantive life-sciences subject."
+    }
+  },
+  "ede72157fc527b2a5966": {
+    "input_hash": "1bd690f3a5612b531b9c109bf5bf58a0d8412894951489dd1e8d9cfdc21775b1",
+    "source_content_hash": "36dffac5ad981096fb7da50c5588b76205e4d7a7219b9cafaf8815aaf4a05e36",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:50+00:00",
+    "result": {
+      "article_id": "ede72157fc527b2a5966",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Built on a hybrid fast-and-slow-thinking Mixture-of-Experts (MoE) architecture, Hy3 has 295 billion total parameters and 21 billion active parameters and supports a context length of up to 256K.",
+        "productivity": "perform tasks ranging from research and data analysis to creating documents, presentations and workplace communications"
+      },
+      "reason": "Model release announcement with substantial technical detail (MoE architecture, parameter counts, context length, benchmarks) qualifies for llm; concrete workplace workflow use via WorkBuddy (documents, analysis, multi-agent office tasks) supports productivity. No biomedical content."
+    }
+  },
+  "19db43d163782f109961": {
+    "input_hash": "0b66878030e211c68211bc034df5a040fca83bb01d90c79867464b19f1cbd905",
+    "source_content_hash": "1a826704b53c5a24476987a1c33de8e20336779137dcc04a0326a1edafa246b2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:51+00:00",
+    "result": {
+      "article_id": "19db43d163782f109961",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Hy4 flash has 224 billion total parameters (including 64 billion Engram parameters) with only 12 billion active parameters, and supports multimodal inputs",
+        "productivity": "Hy4 flash delivers a per-task cost of just 1/13 that of Hy4 Preview, 1/20 that of Hy4, and 1/8 that of DeepSeek-V4.1-Flash-1017"
+      },
+      "reason": "Substantive model release article: architecture (Engram, hybrid attention, LatentMoE), pre-training, post-training RL, quantization/inference optimization, and evaluation benchmarks are discussed in depth. WorkIndex evaluates concrete office productivity tasks like slide creation, document editing, and spreadsheet repair, and the model is positioned for everyday work workflows. No biomedical content, so life-sciences is excluded."
+    }
+  },
+  "2f51692a47d6dba39bd0": {
+    "input_hash": "c7f1caa874d5a52d632bf2dec35c1fe7a6ab54ea41d5fabb3897e33a2e2b0b17",
+    "source_content_hash": "37f0605d577ca4a201a164e77313d4296a4b7dda0d2d98781e3ad939a0549798",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:53+00:00",
+    "result": {
+      "article_id": "2f51692a47d6dba39bd0",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Featuring strong capabilities in Chinese language processing, advanced logical reasoning, and reliable task execution, Hunyuan was developed specifically for business and industry"
+      },
+      "reason": "The article's central subject is Tencent's launch of the Hunyuan large language model and its Model-as-a-Service offering, including capabilities, finetuning on proprietary data, and industry-optimized pre-trained models. The productivity examples (meeting summaries) are brief, and there is no biomedical content, so those tags are excluded. The model discussion is promotional but substantive enough to qualify for llm."
+    }
+  },
+  "f55004a573850a672386": {
+    "input_hash": "f62662db63d33cd9b9a07035fbbb95933a39d5020e5630860bcafb8bc4492939",
+    "source_content_hash": "bcf0befacd49e1cd8d8187ea916786422a7359c5fbc6ce738fa471da4e94906e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-19T07:39:54+00:00",
+    "result": {
+      "article_id": "f55004a573850a672386",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "a next-generation large language model with 770B total parameters and 49B active parameters, and a context window exceeding 1M tokens",
+        "productivity": "It has also been optimized for data analysis and cross-document collaboration, supporting the full workflow from information processing through to the creation of documents, spreadsheets, and presentations."
+      },
+      "reason": "Model release with substantial technical detail (parameters, pre/post-training, recursive self-improvement, inference optimization) and a central productivity focus across coding, office, and analytical workflows. Molecular dynamics and physics are research examples, not biomedical content, so life-sciences is excluded."
+    }
   }
 }
