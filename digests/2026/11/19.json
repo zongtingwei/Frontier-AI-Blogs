@@ -91,7 +91,8 @@
       "pending": 0,
       "new": 5,
       "updated": 0,
-      "failures": 0
+      "failures": 0,
+      "full_scan": false
     },
     {
       "started_at": "2026-11-19T07:30:54+00:00",
@@ -103,7 +104,8 @@
       "pending": 0,
       "new": 0,
       "updated": 0,
-      "failures": 0
+      "failures": 0,
+      "full_scan": false
     },
     {
       "started_at": "2026-11-19T07:32:08+00:00",
@@ -115,7 +117,8 @@
       "pending": 0,
       "new": 4,
       "updated": 0,
-      "failures": 0
+      "failures": 0,
+      "full_scan": false
     },
     {
       "started_at": "2026-11-19T07:32:53+00:00",
@@ -127,7 +130,8 @@
       "pending": 0,
       "new": 0,
       "updated": 0,
-      "failures": 0
+      "failures": 0,
+      "full_scan": false
     },
     {
       "started_at": "2026-11-19T07:43:20+00:00",
@@ -139,7 +143,8 @@
       "pending": 0,
       "new": 0,
       "updated": 0,
-      "failures": 0
+      "failures": 0,
+      "full_scan": false
     }
   ]
 }

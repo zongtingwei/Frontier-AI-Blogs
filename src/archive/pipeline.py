@@ -523,7 +523,7 @@ def write_topic_directories():
                         ' · '.join(f'[{company}](../zh/{publisher}/{name}.md)' for publisher,company in LABELS.items())+'\n')
 
 
-def publish(records, source_states, events, started, mode):
+def publish(records, source_states, events, started, mode, *, full_scan=True):
     rows = sorted(records.values(), key=lambda x: (x.get('published_at') or '', x['id']), reverse=True)
     write_public_catalog(records)
     pending = [r for r in rows if r['status'] == 'pending' or r.get('last_error')]
@@ -537,6 +537,8 @@ def publish(records, source_states, events, started, mode):
     result = dict(started_at=started, finished_at=now(), mode=mode, status='partial' if partial else 'success',
                   discovered=len(rows), archived=sum(r['status']=='archived' for r in rows), pending=len(pending),
                   new=len(events['new']), updated=len(events['updated']), failures=len(events['failed']))
+    if not full_scan:
+        result['full_scan'] = False
     write_json(ROOT / 'reports/latest-run.json', result)
     day = datetime.now(ZoneInfo('Asia/Shanghai')).strftime('%Y/%m/%d')
     digest = ROOT / 'digests' / (day + '.json')
@@ -689,7 +691,8 @@ def main():
         if rec.get('kind') != 'model_report':
             write_article(rec, None)
     write_json(ROOT / 'state/catalog.json', records)
-    publish(records, source_states, events, started, args.mode)
+    publish(records, source_states, events, started, args.mode,
+            full_scan=not (args.source or args.limit or args.skip_discovery))
 
 
 if __name__ == '__main__':

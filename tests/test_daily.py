@@ -237,6 +237,8 @@ def test_freshness_missing_old_and_current(tmp_path):
     assert daily.stale_archive(tmp_path, at)
     write_json(tmp_path / 'reports/latest-run.json', {'finished_at':at.isoformat()})
     assert not daily.stale_archive(tmp_path, at)
+    write_json(tmp_path / 'reports/latest-run.json', {'finished_at':at.isoformat(), 'full_scan':False})
+    assert daily.stale_archive(tmp_path, at)
 
 
 def test_report_runs_through_bilingual_classification_and_briefing_pipeline(tmp_path, monkeypatch):

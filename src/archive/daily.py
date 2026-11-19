@@ -42,7 +42,7 @@ def stale_archive(root, at=None):
     at = at or datetime.now(timezone.utc)
     result = read_json(root / 'reports/latest-run.json', {})
     try:
-        return (result.get('status') == 'partial' or
+        return (result.get('status') == 'partial' or result.get('full_scan') is False or
                 at - datetime.fromisoformat(result['finished_at']) > timedelta(hours=18))
     except (KeyError, TypeError, ValueError):
         return True
