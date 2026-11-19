@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/mapping-the-misuse-of-generative-ai"
   ],
   "content_updated_at": "2026-11-16T15:23:06+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:06+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:06+00:00",
+  "tag_evidence": {
+    "llm": "we present a taxonomy of GenAI misuse tactics, informed by existing academic literature and a qualitative analysis of approximately 200 observed incidents of misuse"
+  },
+  "classification_input_hash": "d9abb7344930c94dc9bce378610d3511916bc21f5489f5732170ec662a6bf046"
 }

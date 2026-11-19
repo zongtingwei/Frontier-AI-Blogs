@@ -48,7 +48,13 @@
     "https://deepmind.google/blog/2023-a-year-of-groundbreaking-advances-in-ai-and-computing"
   ],
   "content_updated_at": "2026-11-16T15:22:19+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:22:19+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:22:19+00:00",
+  "tag_evidence": {
+    "llm": "AlphaCode 2 relies on the combination of powerful language models and a bespoke search and reranking mechanism."
+  },
+  "classification_input_hash": "f59d1e23e1435a7e1598f8fd04f37a667bd8a03e168685c005d1a607eba0032f"
 }

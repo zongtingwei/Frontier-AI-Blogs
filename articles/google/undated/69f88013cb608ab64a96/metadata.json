@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/decoupled-diloco"
   ],
   "content_updated_at": "2026-11-16T15:31:39+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:39+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:39+00:00",
+  "tag_evidence": {
+    "llm": "Modern large-scale language model pre-training relies heavily on the single program multiple data (SPMD) paradigm"
+  },
+  "classification_input_hash": "bea4b7c51e7a5b3b385a186230e62db38d35b0e129f28802b1a7207636829b92"
 }

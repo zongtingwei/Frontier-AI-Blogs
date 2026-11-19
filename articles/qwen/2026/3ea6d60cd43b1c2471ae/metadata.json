@@ -1,0 +1,58 @@
+{
+  "id": "3ea6d60cd43b1c2471ae",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen3-ASR Technical Report",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen3-ASR/blob/main/assets/Qwen3_ASR.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-ASR/main/assets/Qwen3_ASR.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-ASR/main/assets/Qwen3_ASR.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen3-ASR/blob/main/assets/Qwen3_ASR.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen3-ASR/main/assets/Qwen3_ASR.pdf"
+  ],
+  "published_at": "2026-01-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/3ea6d60cd43b1c2471ae",
+  "content_hash": "b5f5b19d191bf2e0297c9a3ff627cfb5d73c67ec34ddda07260a786f312818ad",
+  "file_hash": "492996412f932d854ac928d55e0dabe0c7740c030ade79659ae6088b0e278661",
+  "file_path": "files/492996412f932d854ac928d55e0dabe0c7740c030ade79659ae6088b0e278661.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "492996412f932d854ac928d55e0dabe0c7740c030ade79659ae6088b0e278661",
+      "content_hash": "b5f5b19d191bf2e0297c9a3ff627cfb5d73c67ec34ddda07260a786f312818ad",
+      "path": "files/492996412f932d854ac928d55e0dabe0c7740c030ade79659ae6088b0e278661.pdf",
+      "archived_at": "2026-11-19T05:27:37+00:00"
+    }
+  ],
+  "word_count": 7398,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:37+00:00",
+  "last_checked_at": "2026-11-19T05:27:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen3asr"
+  ],
+  "content_updated_at": "2026-11-19T05:27:37+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:37+00:00",
+  "tag_evidence": {
+    "llm": "we introduce Qwen3-ASR family, which includes two powerful all-in-one speech recognition models and a novel non-autoregressive speech forced alignment model"
+  },
+  "classification_input_hash": "1d078b15022e7a25377c759929b88e9a705e0a266b73798c83863f5337c4e759"
+}

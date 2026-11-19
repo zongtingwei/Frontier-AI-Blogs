@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/learning-to-write-programs-that-generate-images"
   ],
   "content_updated_at": "2026-11-16T15:25:37+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:37+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:37+00:00",
+  "tag_evidence": {
+    "llm": "We present sketch-rnn, a recurrent neural network (RNN) able to construct stroke-based drawings of common objects. The model is trained on a dataset of human-drawn images"
+  },
+  "classification_input_hash": "98a41066d4ecac39628b78f8d78dbe5c22a1076fb763126139475557dcee3e99"
 }

@@ -1,0 +1,58 @@
+{
+  "id": "64fc1108c8f652992139",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "PaLM 2 Technical Report",
+  "description": null,
+  "url": "https://ai.google/static/documents/palm2techreport.pdf",
+  "canonical_url": "https://arxiv.org/pdf/2305.10403",
+  "final_url": "https://arxiv.org/pdf/2305.10403",
+  "aliases": [
+    "https://ai.google/static/documents/palm2techreport.pdf",
+    "https://arxiv.org/pdf/2305.10403"
+  ],
+  "published_at": "2023-09-13",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2023/64fc1108c8f652992139",
+  "content_hash": "c3a1d7820a0e044515171d35473d543a7ce9cec77507d7ee0e4176735de35552",
+  "file_hash": "485141e0b2073dc11b3926eb8e7736789f87faba85219a311bd6fa20a462f120",
+  "file_path": "files/485141e0b2073dc11b3926eb8e7736789f87faba85219a311bd6fa20a462f120.pdf",
+  "pages": 93,
+  "extraction_quality": {
+    "pages": 93,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "485141e0b2073dc11b3926eb8e7736789f87faba85219a311bd6fa20a462f120",
+      "content_hash": "c3a1d7820a0e044515171d35473d543a7ce9cec77507d7ee0e4176735de35552",
+      "path": "files/485141e0b2073dc11b3926eb8e7736789f87faba85219a311bd6fa20a462f120.pdf",
+      "archived_at": "2026-11-19T05:28:16+00:00"
+    }
+  ],
+  "word_count": 40635,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:28:16+00:00",
+  "last_checked_at": "2026-11-19T05:28:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/google-responsible-generative-ai-best-practices"
+  ],
+  "content_updated_at": "2026-11-19T05:28:16+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:16+00:00",
+  "tag_evidence": {
+    "llm": "We introduce PaLM 2, a new state-of-the-art language model that has better multilingual and reasoning capabilities"
+  },
+  "classification_input_hash": "bba1e232537f7765dfd00d78b4e605bc6b44ea43bea3759f0c15564d5257781b"
+}

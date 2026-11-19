@@ -48,7 +48,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:44+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:44+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:44+00:00",
+  "tag_evidence": {
+    "llm": "Veo 3 is a video generation system capable of synthesizing high-quality, high-resolution video with audio from a text prompt or input image."
+  },
+  "classification_input_hash": "2ee3cf26e56c7232564aabc4c53a4769e1e9718646192175c0f320369557a323"
 }

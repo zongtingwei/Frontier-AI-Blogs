@@ -1,0 +1,57 @@
+{
+  "id": "dc38574c9239e754dbb3",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Perceiver IO: A General Architecture for Structured Inputs & Outputs",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2107.14795",
+  "canonical_url": "https://arxiv.org/pdf/2107.14795",
+  "final_url": "https://arxiv.org/pdf/2107.14795",
+  "aliases": [
+    "https://arxiv.org/pdf/2107.14795"
+  ],
+  "published_at": "2021-07-30",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/dc38574c9239e754dbb3",
+  "content_hash": "5a51a272fa9fd0e09a959f566e20009586b726eef993b2b8e762197f34c59ee8",
+  "file_hash": "3b5a8223a5a78ab149fec1b6411f7351f9f957017983ddc0a5d687f80c0bcbc3",
+  "file_path": "files/3b5a8223a5a78ab149fec1b6411f7351f9f957017983ddc0a5d687f80c0bcbc3.pdf",
+  "pages": 29,
+  "extraction_quality": {
+    "pages": 29,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "3b5a8223a5a78ab149fec1b6411f7351f9f957017983ddc0a5d687f80c0bcbc3",
+      "content_hash": "5a51a272fa9fd0e09a959f566e20009586b726eef993b2b8e762197f34c59ee8",
+      "path": "files/3b5a8223a5a78ab149fec1b6411f7351f9f957017983ddc0a5d687f80c0bcbc3.pdf",
+      "archived_at": "2026-11-19T05:49:02+00:00"
+    }
+  ],
+  "word_count": 17868,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:02+00:00",
+  "last_checked_at": "2026-11-19T05:49:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data"
+  ],
+  "content_updated_at": "2026-11-19T05:49:02+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:02+00:00",
+  "tag_evidence": {
+    "llm": "Perceiver IO outperforms a Transformer-based BERT baseline on the GLUE language benchmark despite removing input tokenization"
+  },
+  "classification_input_hash": "8008aaa394a4c9eed2ea92b181c04e3c0d9ffd907b6ba6c9479aa7cb51b06431"
+}

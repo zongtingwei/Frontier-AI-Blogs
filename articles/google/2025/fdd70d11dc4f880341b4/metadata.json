@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad"
   ],
   "content_updated_at": "2026-11-16T15:31:14+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:14+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:14+00:00",
+  "tag_evidence": {
+    "llm": "We also showed that autograders built with Gemini reasoning correlate well with human evaluations and construct IMO-GradingBench"
+  },
+  "classification_input_hash": "b107bf2d25b2255aee28cf3efb77414dc266b24525a54575f7dc7a96846dd879"
 }

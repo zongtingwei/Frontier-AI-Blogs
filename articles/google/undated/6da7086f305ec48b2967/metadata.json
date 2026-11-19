@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/protecting-people-from-harmful-manipulation"
   ],
   "content_updated_at": "2026-11-16T15:31:38+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:38+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:38+00:00",
+  "tag_evidence": {
+    "llm": "We ran our full suite of early warning evaluations on Gemini 3 Pro. We found that Gemini 3 Pro did not reach any of our FSF CCLs"
+  },
+  "classification_input_hash": "94461aacdc6369848f31af650f519dc6ac8a09af3863930baa6a9d98d018f22e"
 }

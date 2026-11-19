@@ -44,7 +44,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:50+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:50+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:50+00:00",
+  "tag_evidence": {
+    "llm": "FunctionGemma has been trained specifically for function calling. The model has the same architecture as Gemma 3, but uses a different chat format."
+  },
+  "classification_input_hash": "cc9c701e06dc89c8e725617dc3c3711d74a0fbe1aff4e120d72cfbc9b2ded665"
 }

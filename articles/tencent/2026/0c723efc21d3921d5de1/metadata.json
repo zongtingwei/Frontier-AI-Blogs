@@ -1,0 +1,58 @@
+{
+  "id": "0c723efc21d3921d5de1",
+  "publisher": "tencent",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "CL-bench Life: Can Language Models Learn from Real-Life Context?",
+  "description": null,
+  "url": "https://github.com/Tencent-Hunyuan/CL-bench/blob/main/clbench-life-paper.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/CL-bench/main/clbench-life-paper.pdf",
+  "final_url": "https://raw.githubusercontent.com/Tencent-Hunyuan/CL-bench/main/clbench-life-paper.pdf",
+  "aliases": [
+    "https://github.com/Tencent-Hunyuan/CL-bench/blob/main/clbench-life-paper.pdf",
+    "https://raw.githubusercontent.com/Tencent-Hunyuan/CL-bench/main/clbench-life-paper.pdf"
+  ],
+  "published_at": "2026-04-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/tencent/2026/0c723efc21d3921d5de1",
+  "content_hash": "ad591b3beca7b545f2513d96ac559769b4b0254a9c38c6d1431bfccd98a82fbf",
+  "file_hash": "4089eb2eab7c5ca6405eea67c6a84099dd6daa25dd7acc8b88b79bc5b7bfbd52",
+  "file_path": "files/4089eb2eab7c5ca6405eea67c6a84099dd6daa25dd7acc8b88b79bc5b7bfbd52.pdf",
+  "pages": 50,
+  "extraction_quality": {
+    "pages": 50,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4089eb2eab7c5ca6405eea67c6a84099dd6daa25dd7acc8b88b79bc5b7bfbd52",
+      "content_hash": "ad591b3beca7b545f2513d96ac559769b4b0254a9c38c6d1431bfccd98a82fbf",
+      "path": "files/4089eb2eab7c5ca6405eea67c6a84099dd6daa25dd7acc8b88b79bc5b7bfbd52.pdf",
+      "archived_at": "2026-11-19T05:27:40+00:00"
+    }
+  ],
+  "word_count": 31099,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:40+00:00",
+  "last_checked_at": "2026-11-19T05:27:40+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://hunyuan.tencent.com/blog/100039"
+  ],
+  "content_updated_at": "2026-11-19T05:27:40+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:40+00:00",
+  "tag_evidence": {
+    "llm": "we introduce CL-bench Life, a fully human-curated benchmark comprising 405 context-task pairs and 5,348 verification rubrics"
+  },
+  "classification_input_hash": "e2e8663b65053d34a90fe874f73ceacbd83875bb88645bb4b18a54c1aa7f509b"
+}

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
   ],
   "content_updated_at": "2026-11-16T15:25:51+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:51+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:51+00:00",
+  "tag_evidence": {
+    "llm": "we train neural agents to simultaneously develop visual perception from raw image pixels, and learn to communicate with a sequence of discrete symbols"
+  },
+  "classification_input_hash": "cb3f75e9e06306fb3f91464b18f07d4e196cba7f180ae4bf6d355b90186b3172"
 }

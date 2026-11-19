@@ -46,7 +46,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:37+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:37+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:37+00:00",
+  "tag_evidence": {
+    "llm": "featuring algorithmic improvements to its core reasoning foundation and support for agentic video understanding."
+  },
+  "classification_input_hash": "a978f7363ae18da762c3a87d9cfb7ebe978eb150add75e6aba785a5380e7dfb2"
 }

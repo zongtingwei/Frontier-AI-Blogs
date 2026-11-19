@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available"
   ],
   "content_updated_at": "2026-11-16T15:36:33+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:36:33+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:36:33+00:00",
+  "tag_evidence": {
+    "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini 4 Carbon, the next model in our Gemini 4 series."
+  },
+  "classification_input_hash": "c63a9cf644929ae31a87b3bca4a38e8dfb8cb8e6fcf9ef7706342a5c17e9a523"
 }

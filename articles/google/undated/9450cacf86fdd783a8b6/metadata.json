@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/ai/minimizing-carbon-footprint"
   ],
   "content_updated_at": "2026-11-16T15:33:14+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:33:14+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:33:14+00:00",
+  "tag_evidence": {
+    "llm": "We calculate the energy use and carbon footprint of several recent large models—T5, Meena, GShard, Switch Transformer, and GPT-3"
+  },
+  "classification_input_hash": "a2bdf187206f9efc751207f1aecc9ef69415abf968c44902851a02f8edca40f3"
 }

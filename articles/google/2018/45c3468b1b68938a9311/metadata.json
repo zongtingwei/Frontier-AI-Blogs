@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
   ],
   "content_updated_at": "2026-11-16T15:25:44+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:44+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:44+00:00",
+  "tag_evidence": {
+    "llm": "Generative adversarial networks (GANs) are a family of generative models that do not minimize a single training criterion."
+  },
+  "classification_input_hash": "fdb5c79090c86f88bf27203746163eec7bace35214abf0e23b9f60193d6b0f7c"
 }

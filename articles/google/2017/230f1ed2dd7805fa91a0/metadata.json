@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/high-fidelity-speech-synthesis-with-wavenet"
   ],
   "content_updated_at": "2026-11-16T15:26:49+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:26:49+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:26:49+00:00",
+  "tag_evidence": {
+    "llm": "The resulting system is capable of generating high-fidelity speech samples at more than 20 times faster than real-time, and is deployed online by Google Assistant"
+  },
+  "classification_input_hash": "d6075966ddf19496178346b08f1b7d7ae6e01d696835d050227758ed939b3f7c"
 }

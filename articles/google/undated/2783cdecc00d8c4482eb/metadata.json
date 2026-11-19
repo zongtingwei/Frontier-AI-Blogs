@@ -46,7 +46,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:33+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:33+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:33+00:00",
+  "tag_evidence": {
+    "llm": "Nano Banana 2.1 is a member of the Gemini 3 series of models, a suite of highly-capable, natively multimodal reasoning models."
+  },
+  "classification_input_hash": "e7c9e28b0b3050030ae2b66af7f36e02d6303661445d9983907007f766ee8fa7"
 }

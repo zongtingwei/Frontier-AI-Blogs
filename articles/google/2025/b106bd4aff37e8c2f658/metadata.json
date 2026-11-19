@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepening-our-partnership-with-the-uk-ai-security-institute"
   ],
   "content_updated_at": "2026-11-16T15:31:37+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:37+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:37+00:00",
+  "tag_evidence": {
+    "llm": "We conclude that, while not infallible, CoT monitoring offers a substantial layer of defense that requires active protection and continued stress-testing."
+  },
+  "classification_input_hash": "bc376124a2e0a9c537874f5138de260a05bfd50f4ac49fc9b06d28f1ac8fd1a5"
 }

@@ -46,7 +46,13 @@
     "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_05_gemini-ai"
   ],
   "content_updated_at": "2026-11-16T15:32:57+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:32:57+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:32:57+00:00",
+  "tag_evidence": {
+    "llm": "This paper presents PaLI-3, a smaller, faster, and stronger vision language model (VLM) that compares favorably to similar models that are 10x larger."
+  },
+  "classification_input_hash": "9857c4e05b6445d2e95b5903997198a95d37e0a1c7a36da93ea31a210d84a052"
 }

@@ -44,7 +44,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:50+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:50+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:50+00:00",
+  "tag_evidence": {
+    "llm": "CodeGemma is a family of lightweight open code models built on top of Gemma."
+  },
+  "classification_input_hash": "8e2a739c176198257e7efa2b2ba11de9614d35dfa0981cb883a5b45dd2b9d070"
 }

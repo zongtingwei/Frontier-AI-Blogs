@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
   ],
   "content_updated_at": "2026-11-16T15:26:42+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:26:42+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:26:42+00:00",
+  "tag_evidence": {
+    "llm": "We tested RN-augmented networks on three tasks: visual question answering using a challenging dataset called CLEVR, on which we achieve state-of-the-art, super-human performance"
+  },
+  "classification_input_hash": "063da3218c6d52bbfa99791ab564fe059824bd9e0d0928ff3e2f451adeeb3450"
 }

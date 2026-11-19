@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/learning-through-human-feedback"
   ],
   "content_updated_at": "2026-11-16T15:26:29+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:26:29+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:26:29+00:00",
+  "tag_evidence": {
+    "llm": "misalignment between our values and the objectives of our RL systems"
+  },
+  "classification_input_hash": "990019e9bdf31bbdb46c820c2510180c161dc811ff9b38857a5537c8211187b4"
 }

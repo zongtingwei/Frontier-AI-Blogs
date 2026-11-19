@@ -1,0 +1,57 @@
+{
+  "id": "b8c7c31876db4bb3a5ac",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "General-purpose, long-context autoregressive modeling with Perceiver AR",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2202.07765",
+  "canonical_url": "https://arxiv.org/pdf/2202.07765",
+  "final_url": "https://arxiv.org/pdf/2202.07765",
+  "aliases": [
+    "https://arxiv.org/pdf/2202.07765"
+  ],
+  "published_at": "2022-02-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2022/b8c7c31876db4bb3a5ac",
+  "content_hash": "5166762b95b7eeefc277f6564a0173e27a51ff7f1b9a72d7bc6c32ea54460d8e",
+  "file_hash": "dff1ac245e60743f88070788c9de0c86d64368e74a4856d96dbcd621ec215a5a",
+  "file_path": "files/dff1ac245e60743f88070788c9de0c86d64368e74a4856d96dbcd621ec215a5a.pdf",
+  "pages": 24,
+  "extraction_quality": {
+    "pages": 24,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "dff1ac245e60743f88070788c9de0c86d64368e74a4856d96dbcd621ec215a5a",
+      "content_hash": "5166762b95b7eeefc277f6564a0173e27a51ff7f1b9a72d7bc6c32ea54460d8e",
+      "path": "files/dff1ac245e60743f88070788c9de0c86d64368e74a4856d96dbcd621ec215a5a.pdf",
+      "archived_at": "2026-11-19T05:49:00+00:00"
+    }
+  ],
+  "word_count": 14521,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:00+00:00",
+  "last_checked_at": "2026-11-19T05:49:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/perceiver-ar-general-purpose-long-context-autoregressive-generation"
+  ],
+  "content_updated_at": "2026-11-19T05:49:00+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:00+00:00",
+  "tag_evidence": {
+    "llm": "long-context autoregressive modeling. Perceiver AR scales"
+  },
+  "classification_input_hash": "85d2e15ef65c09ce2c95fefb4ee52d47e500fab86b6535bdb6609fbfa54ca100"
+}

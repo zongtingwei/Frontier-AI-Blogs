@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/multi-token-prediction-gemma-4"
   ],
   "content_updated_at": "2026-11-16T15:33:41+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:33:41+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:33:41+00:00",
+  "tag_evidence": {
+    "llm": "Fast Inference from Transformers via Speculative Decoding"
+  },
+  "classification_input_hash": "7f6723a764df8f7f13a7d210fe961687928344dbbd4cb5523a380af1847acc75"
 }

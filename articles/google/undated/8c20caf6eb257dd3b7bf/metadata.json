@@ -47,7 +47,13 @@
     "https://www.anthropic.com/news/responsible-scaling-policy-v3"
   ],
   "content_updated_at": "2026-11-16T15:21:01+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:01+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:01+00:00",
+  "tag_evidence": {
+    "llm": "In the Framework, we specify protocols for the detection of capability levels at which models may pose severe risks (which we call \"Critical Capability Levels (CCLs)\")"
+  },
+  "classification_input_hash": "a4ad7920b6b67e7ab98510ddaab9ae2194740c4d119e737dac0f66cee4f68d26"
 }

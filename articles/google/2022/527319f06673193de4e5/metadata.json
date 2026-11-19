@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/technology/health/ai-llm-medpalm-research-thecheckup"
   ],
   "content_updated_at": "2026-11-16T15:35:42+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:42+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:42+00:00",
+  "tag_evidence": {
+    "llm": "Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset",
+    "life-sciences": "we present MultiMedQA, a benchmark combining six existing open question answering datasets spanning professional medical exams, research, and consumer queries"
+  },
+  "classification_input_hash": "78845884a3885623d971f6c12f1906b682f8be09bd5abcec4ba6add27769e1f3"
 }

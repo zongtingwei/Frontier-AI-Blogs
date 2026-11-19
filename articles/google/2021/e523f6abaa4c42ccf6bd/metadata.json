@@ -1,0 +1,57 @@
+{
+  "id": "e523f6abaa4c42ccf6bd",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Measuring and Improving Model-Moderator Collaboration using Uncertainty Estimation",
+  "description": null,
+  "url": "https://aclanthology.org/2021.woah-1.5.pdf",
+  "canonical_url": "https://aclanthology.org/2021.woah-1.5.pdf",
+  "final_url": "https://aclanthology.org/2021.woah-1.5.pdf",
+  "aliases": [
+    "https://aclanthology.org/2021.woah-1.5.pdf"
+  ],
+  "published_at": "2021-08-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/e523f6abaa4c42ccf6bd",
+  "content_hash": "e6d34854cfe938aff97cc2e48e5b21f29b89ad544530c979cd3c2dc9ccf88df7",
+  "file_hash": "03bcbd57b4475aa6bf20fcb0564bf5b22bb26e4ce1c24ca7d4ec59f1542f71a8",
+  "file_path": "files/03bcbd57b4475aa6bf20fcb0564bf5b22bb26e4ce1c24ca7d4ec59f1542f71a8.pdf",
+  "pages": 18,
+  "extraction_quality": {
+    "pages": 18,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "03bcbd57b4475aa6bf20fcb0564bf5b22bb26e4ce1c24ca7d4ec59f1542f71a8",
+      "content_hash": "e6d34854cfe938aff97cc2e48e5b21f29b89ad544530c979cd3c2dc9ccf88df7",
+      "path": "files/03bcbd57b4475aa6bf20fcb0564bf5b22bb26e4ce1c24ca7d4ec59f1542f71a8.pdf",
+      "archived_at": "2026-11-19T05:27:56+00:00"
+    }
+  ],
+  "word_count": 10566,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:56+00:00",
+  "last_checked_at": "2026-11-19T05:27:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/health/ask-a-techspert-what-does-ai-do-when-it-doesnt-know"
+  ],
+  "content_updated_at": "2026-11-19T05:27:56+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:56+00:00",
+  "tag_evidence": {
+    "llm": "Measuring and Improving Model-Moderator Collaboration using Uncertainty Estimation"
+  },
+  "classification_input_hash": "7f86bfd5bc5d767f933e4084047a837e4616de1c5ac63bab09ad097caa3ed122"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "82f9ea5d2cbc5245897a",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen3-Coder-Next Technical Report",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen3-Coder/blob/main/qwen3_coder_next_tech_report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-Coder/main/qwen3_coder_next_tech_report.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-Coder/main/qwen3_coder_next_tech_report.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen3-Coder/blob/main/qwen3_coder_next_tech_report.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen3-Coder/main/qwen3_coder_next_tech_report.pdf"
+  ],
+  "published_at": "2026-02-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/82f9ea5d2cbc5245897a",
+  "content_hash": "77046410d0baf51c08f49b30c2c433aac5bd45342a560fc4f5404940492db1da",
+  "file_hash": "a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252",
+  "file_path": "files/a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252.pdf",
+  "pages": 23,
+  "extraction_quality": {
+    "pages": 23,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252",
+      "content_hash": "77046410d0baf51c08f49b30c2c433aac5bd45342a560fc4f5404940492db1da",
+      "path": "files/a0a957439a2f069556b8f50b2e48630368014b507a6a8f9f8b6f233461efd252.pdf",
+      "archived_at": "2026-11-19T05:27:56+00:00"
+    }
+  ],
+  "word_count": 12025,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:56+00:00",
+  "last_checked_at": "2026-11-19T05:27:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen3-coder-next"
+  ],
+  "content_updated_at": "2026-11-19T05:27:56+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:56+00:00",
+  "tag_evidence": {
+    "llm": "We present Qwen3-Coder-Next, an open-weight language model specialized for coding agents.",
+    "productivity": "delivers strong performance across a wide range of coding benchmarks and real-world developer workflows"
+  },
+  "classification_input_hash": "61bafdadaed3bf41cc805224c5f967d5439594a387aaab9634c4fc3f6818d8fc"
+}

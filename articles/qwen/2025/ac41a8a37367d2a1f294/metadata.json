@@ -45,7 +45,13 @@
     "https://qwen.ai/blog?id=sapo"
   ],
   "content_updated_at": "2026-11-16T15:21:59+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:59+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:59+00:00",
+  "tag_evidence": {
+    "llm": "We propose Soft Adaptive Policy Optimization (SAPO), which replaces hard clipping with a smooth, temperature-controlled gate"
+  },
+  "classification_input_hash": "9c719e7d6eb44dab409a4fc19249f5d9653eb7a056f2ddb76820a0a6d44b1c71"
 }

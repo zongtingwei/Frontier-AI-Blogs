@@ -1,0 +1,53 @@
+{
+  "id": "0e6ab39b984011e021fd",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "StarCraft II: A New Challenge for Reinforcement Learning",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepMind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment/sc2le.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepMind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment/sc2le.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepMind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment/sc2le.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/deepMind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment/sc2le.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/0e6ab39b984011e021fd",
+  "content_hash": "0c8717793d67dbe22f1eae54c09d36bdd67334e68a3519aed9b2ab37b9453b21",
+  "file_hash": "59ae9aac4ba8a6243e36ca5b86bc6cb5e03d74b910bd40cf1b3cc38d97e9ddf9",
+  "file_path": "files/59ae9aac4ba8a6243e36ca5b86bc6cb5e03d74b910bd40cf1b3cc38d97e9ddf9.pdf",
+  "pages": 19,
+  "extraction_quality": {
+    "pages": 19,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "59ae9aac4ba8a6243e36ca5b86bc6cb5e03d74b910bd40cf1b3cc38d97e9ddf9",
+      "content_hash": "0c8717793d67dbe22f1eae54c09d36bdd67334e68a3519aed9b2ab37b9453b21",
+      "path": "files/59ae9aac4ba8a6243e36ca5b86bc6cb5e03d74b910bd40cf1b3cc38d97e9ddf9.pdf",
+      "archived_at": "2026-11-19T05:27:15+00:00"
+    }
+  ],
+  "word_count": 10432,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:15+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-and-blizzard-open-starcraft-ii-as-an-ai-research-environment"
+  ],
+  "content_updated_at": "2026-11-19T05:27:15+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:15+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "cc22bd7493f428b3f3d37ca2ccd0a50e931718df5b5cbbf118968b78afcc760f"
+}

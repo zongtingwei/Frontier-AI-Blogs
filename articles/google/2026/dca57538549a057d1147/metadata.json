@@ -45,7 +45,15 @@
     "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think"
   ],
   "content_updated_at": "2026-11-16T15:31:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:46+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:46+00:00",
+  "tag_evidence": {
+    "llm": "Recent advances in large language models (LLMs) have opened new avenues for accelerating\nscientific research.",
+    "productivity": "Based on these experiences, we extract common techniques\nfor effective human-AI collaboration in theoretical research, such as iterative refinement, problem\ndecomposition, and cross-disciplinary knowledge transfer."
+  },
+  "classification_input_hash": "42527d7c1e20db4c2a0f25d09db2c5ab9d335935830f9edc0f00c06b009ab614"
 }

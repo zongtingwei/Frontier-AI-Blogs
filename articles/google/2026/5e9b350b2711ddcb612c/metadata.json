@@ -48,7 +48,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:46+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:46+00:00",
+  "tag_evidence": {
+    "llm": "Lyria 3 utilizes latent diffusion, applied to temporal audio latents."
+  },
+  "classification_input_hash": "6727e870a6ac350e84f40af7c03929a79efbcc127ca6d0fabfaf2b40a8aa7031"
 }

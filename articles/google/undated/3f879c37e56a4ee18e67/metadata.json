@@ -46,7 +46,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:40+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:40+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:40+00:00",
+  "tag_evidence": {
+    "llm": "Gemini 3.1 Flash Image is a member of the Gemini series of models, a suite of highly-capable, natively multimodal reasoning models."
+  },
+  "classification_input_hash": "6d3c51bc9d53399467909b7454b02f269b896717f67daca0d58751151870ea8f"
 }

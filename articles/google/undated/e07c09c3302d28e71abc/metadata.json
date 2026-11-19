@@ -46,7 +46,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-19T04:20:16+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-19T04:20:16+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T04:20:16+00:00",
+  "tag_evidence": {
+    "llm": "Genie 4 is a transformer-based system with native multimodal support for text, user action and image inputs for real-time interactive generation."
+  },
+  "classification_input_hash": "112cffe6803e54efba5cd4fb41f16d46d8322586e52ee29c9514a9caf0da50c1"
 }

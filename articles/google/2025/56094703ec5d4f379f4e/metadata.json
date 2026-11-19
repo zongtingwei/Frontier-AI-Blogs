@@ -48,7 +48,13 @@
     "https://deepmind.google/blog/advancing-geminis-security-safeguards"
   ],
   "content_updated_at": "2026-11-16T15:23:21+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:21+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:21+00:00",
+  "tag_evidence": {
+    "llm": "we set out Google DeepMind's approach to evaluating the adversarial robustness of Gemini models and describe the main lessons learned from the process"
+  },
+  "classification_input_hash": "fd7c261b49b16d7ac359e58f8ae7e8e4bffd8d732497dec762b508a12e7f579c"
 }

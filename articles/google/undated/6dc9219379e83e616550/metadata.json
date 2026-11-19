@@ -44,7 +44,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:50+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:50+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:50+00:00",
+  "tag_evidence": {
+    "llm": "PaliGemma is a versatile and lightweight vision-language model (VLM) inspired by PaLI-3 and based on open components such as the SigLIP vision model and the Gemma language model."
+  },
+  "classification_input_hash": "ed0bd9fe07c5ba4422cf019a4549c13746f1fb5189ec7085dd571e0825a31777"
 }

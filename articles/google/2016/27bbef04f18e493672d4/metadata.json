@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/deepmind-papers-nips-part-2"
   ],
   "content_updated_at": "2026-11-16T15:24:29+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:24:29+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:24:29+00:00",
+  "tag_evidence": {
+    "llm": "Sequence-to-sequence models have achieved impressive results on various tasks. However, they are unsuitable for tasks that require incremental predictions"
+  },
+  "classification_input_hash": "436ebdb24bfc660bac17a861dce88d6add3f9ec2a739cf907e1cf7f981f1c8f9"
 }

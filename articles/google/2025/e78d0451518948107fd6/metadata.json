@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-computer-use-model"
   ],
   "content_updated_at": "2026-11-16T15:36:52+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:36:52+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:36:52+00:00",
+  "tag_evidence": {
+    "llm": "this document provides details on how we evaluated the Gemini 2.5 Computer Use model, including environments, prompts, and methodologies"
+  },
+  "classification_input_hash": "c9938afa56615d9e59a1f2d6729101eaef877081a4229ce55364f8de3bc4df8b"
 }

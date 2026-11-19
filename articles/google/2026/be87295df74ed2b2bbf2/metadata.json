@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/securing-the-future-of-ai-agents"
   ],
   "content_updated_at": "2026-11-16T15:31:52+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:52+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:52+00:00",
+  "tag_evidence": {
+    "llm": "We present the GDM AI Control Roadmap (v0.1) – our plan for implementing and adopting internal guardrails designed to catch potential adversarial behaviour by AI agents"
+  },
+  "classification_input_hash": "d8452137ba3f16d38dcd89becb005c2bf7630b5f1b8970b86075a8bdbdb8275f"
 }

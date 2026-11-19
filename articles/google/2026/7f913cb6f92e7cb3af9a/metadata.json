@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/translategemma"
   ],
   "content_updated_at": "2026-11-16T15:33:45+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:33:45+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:33:45+00:00",
+  "tag_evidence": {
+    "llm": "We present TranslateGemma, a suite of open machine translation models based on the Gemma 3 foundation models. To enhance the inherent multilingual capabilities of Gemma 3 for the translation task, we employ a two-stage fine-tuning process."
+  },
+  "classification_input_hash": "07a0c6e8fe60e79439e92f4149e8e9efd3c9a901e9cd5c451493ab32eb562093"
 }

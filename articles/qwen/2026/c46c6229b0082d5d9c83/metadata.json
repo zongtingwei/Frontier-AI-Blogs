@@ -1,0 +1,58 @@
+{
+  "id": "c46c6229b0082d5d9c83",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen3.8-Flash-Next/blob/main/tech_report.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen3.8-Flash-Next/main/tech_report.pdf"
+  ],
+  "published_at": "2026-08-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2026/c46c6229b0082d5d9c83",
+  "content_hash": "2976559c3ce53db72bb963b0f4259472f6c370e45e6cdcd8b01014689f619fc5",
+  "file_hash": "04f263446d74a35cb7cea368574e0c561f3b05c133be2c777ac884404063655d",
+  "file_path": "files/04f263446d74a35cb7cea368574e0c561f3b05c133be2c777ac884404063655d.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "04f263446d74a35cb7cea368574e0c561f3b05c133be2c777ac884404063655d",
+      "content_hash": "2976559c3ce53db72bb963b0f4259472f6c370e45e6cdcd8b01014689f619fc5",
+      "path": "files/04f263446d74a35cb7cea368574e0c561f3b05c133be2c777ac884404063655d.pdf",
+      "archived_at": "2026-11-19T05:27:47+00:00"
+    }
+  ],
+  "word_count": 17075,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:47+00:00",
+  "last_checked_at": "2026-11-19T05:27:47+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwen.ai/blog?id=qwen3.8-flash-next"
+  ],
+  "content_updated_at": "2026-11-19T05:27:47+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:47+00:00",
+  "tag_evidence": {
+    "llm": "Token mixing uses a layer-wise hybrid of Gated DeltaNet (GDN) and global attention, with one full-attention layer in every four"
+  },
+  "classification_input_hash": "cef7a0ea5ecef3dd818e6dcd00681976136cd117dd54c69677d1e06c6cb52e56"
+}

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-19T04:21:11+00:00",
+  "generated_at": "2026-11-19T06:00:42+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-19T04:17:06+00:00",
-    "finished_at": "2026-11-19T04:18:45+00:00",
+    "started_at": "2026-11-19T05:26:18+00:00",
+    "finished_at": "2026-11-19T05:26:31+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 10361,
-    "archived": 10358,
-    "pending": 3,
+    "discovered": 10360,
+    "archived": 10360,
+    "pending": 0,
     "new": 0,
     "updated": 0,
-    "failures": 3
+    "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -215,6 +215,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md",
       "summary_en_path": "articles/openai/2026/8f6af8c44a4a1bfb5de3/README.en.md"
+    },
+    {
+      "id": "7ebd05a029938b05305c",
+      "source": "model-reports",
+      "title": "GPT-6.2 System Card",
+      "description": null,
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-11-18T04:37:12+00:00",
+      "content_updated_at": "2026-11-18T04:37:54+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+      "content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/7ebd05a029938b05305c",
+      "word_count": 35426,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7ebd05a029938b05305c/README.md",
+      "summary_en_path": "articles/openai/2026/7ebd05a029938b05305c/README.en.md"
     },
     {
       "id": "3047d7657748ea760feb",
@@ -524,6 +551,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/21b4758ab52123ac78ff/README.md",
       "summary_en_path": "articles/openai/2026/21b4758ab52123ac78ff/README.en.md"
+    },
+    {
+      "id": "0998a08dbbc122aacc34",
+      "source": "model-reports",
+      "title": "OpenAI CSAM Image Classifier Model Card",
+      "description": null,
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:12:52+00:00",
+      "content_updated_at": "2026-11-17T05:13:25+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/csam-image-classifier/csam-image-classifier.pdf",
+      "content_hash": "5026ed802937909bc3728b69fa87cd89a3835e05a73d1ef8a70eef1231efac35",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/0998a08dbbc122aacc34",
+      "word_count": 4664,
+      "kind": "model_report",
+      "report_kind": "model_card",
+      "file_path": "files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/0998a08dbbc122aacc34/README.md",
+      "summary_en_path": "articles/openai/2026/0998a08dbbc122aacc34/README.en.md"
     },
     {
       "id": "2e8f421d2ee2a3dfd36b",
@@ -1070,64 +1124,63 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md",
       "summary_en_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md"
-    },
-    {
-      "id": "81209450b91a7acb6d82",
-      "source": "openai",
-      "title": "How VistaPrint helps small businesses get the word out",
-      "description": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:14:35+00:00",
-      "content_updated_at": "2026-11-13T05:15:37+00:00",
-      "canonical_url": "https://openai.com/ads/customers/vistaprint",
-      "content_hash": "3796a800c868d4db9579e4f9bca265d4adf9adb5aa607b46f0d2a2cf909c1c61",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/81209450b91a7acb6d82",
-      "word_count": 781,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/81209450b91a7acb6d82/README.md",
-      "summary_en_path": "articles/openai/2026/81209450b91a7acb6d82/README.en.md"
-    },
-    {
-      "id": "69e94d3b69ad0a468545",
-      "source": "openai-developers",
-      "title": "Building a retro handheld game with Codex and ModRetro Chromatic",
-      "description": "Using the ModRetro Chromatic plugin for Codex, you can build any game you can imagine and play it on a ModRetro Chromatic.",
-      "published_at": "2026-11-09",
-      "first_seen_at": "2026-11-13T05:03:09+00:00",
-      "content_updated_at": "2026-11-13T05:08:04+00:00",
-      "canonical_url": "https://developers.openai.com/blog/build-a-game-with-modretro-chromatic",
-      "content_hash": "fad36f884b37f71fb41ffef3ed7a9a886403f29c1c75516f6b0fabb10d0e0ce8",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/69e94d3b69ad0a468545",
-      "word_count": 1155,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/69e94d3b69ad0a468545/README.md",
-      "summary_en_path": "articles/openai/2026/69e94d3b69ad0a468545/README.en.md"
     }
   ],
   "report_candidates": [
+    {
+      "id": "7ebd05a029938b05305c",
+      "source": "model-reports",
+      "title": "GPT-6.2 System Card",
+      "description": null,
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-11-18T04:37:12+00:00",
+      "content_updated_at": "2026-11-18T04:37:54+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf",
+      "content_hash": "03f236f5ec1b0ee1c4a03597756717a0501b6a349dbacb225fa0557bf1930cd5",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/7ebd05a029938b05305c",
+      "word_count": 35426,
+      "kind": "model_report",
+      "report_kind": "system_card",
+      "file_path": "files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7ebd05a029938b05305c/README.md",
+      "summary_en_path": "articles/openai/2026/7ebd05a029938b05305c/README.en.md"
+    },
+    {
+      "id": "0998a08dbbc122aacc34",
+      "source": "model-reports",
+      "title": "OpenAI CSAM Image Classifier Model Card",
+      "description": null,
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:12:52+00:00",
+      "content_updated_at": "2026-11-17T05:13:25+00:00",
+      "canonical_url": "https://deploymentsafety.openai.com/csam-image-classifier/csam-image-classifier.pdf",
+      "content_hash": "5026ed802937909bc3728b69fa87cd89a3835e05a73d1ef8a70eef1231efac35",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/0998a08dbbc122aacc34",
+      "word_count": 4664,
+      "kind": "model_report",
+      "report_kind": "model_card",
+      "file_path": "files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://deploymentsafety.openai.com/",
+        "https://deploymentsafety.openai.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/0998a08dbbc122aacc34/README.md",
+      "summary_en_path": "articles/openai/2026/0998a08dbbc122aacc34/README.en.md"
+    },
     {
       "id": "fcd2fb82d694530d891b",
       "source": "model-reports",
@@ -2073,6 +2126,32 @@
       "summary_en_path": "articles/openai/2026/0294688d48baf8e6ff81/README.en.md"
     },
     {
+      "id": "950c18796bb736c13418",
+      "source": "model-reports",
+      "title": "Reasoning Models Struggle to Control their Chains of Thought",
+      "description": null,
+      "published_at": "2026-03-05",
+      "first_seen_at": "2026-11-16T15:17:49+00:00",
+      "content_updated_at": "2026-11-16T15:21:08+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2603.05706",
+      "content_hash": "920219441b8143f45dce0caa6ee745ff73004d1b856603abf7831d2bcfe28313",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/950c18796bb736c13418",
+      "word_count": 20984,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/reasoning-models-chain-of-thought-controllability"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/950c18796bb736c13418/README.md",
+      "summary_en_path": "articles/openai/2026/950c18796bb736c13418/README.en.md"
+    },
+    {
       "id": "9132f50381d1e71efd5a",
       "source": "model-reports",
       "title": "GPT-5.4 Thinking System Card",
@@ -2125,86 +2204,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/e5553c7f30a92455f670/README.md",
       "summary_en_path": "articles/openai/2026/e5553c7f30a92455f670/README.en.md"
-    },
-    {
-      "id": "faf8941320fa365806aa",
-      "source": "model-reports",
-      "title": "GPT-5.3-Codex System Card",
-      "description": null,
-      "published_at": "2026-02-05",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:52:00+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-5-3-codex/gpt-5-3-codex.pdf",
-      "content_hash": "da4db611ca3b67a629294704da33a11dbe90211374acbcb231928585d4d314b6",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/faf8941320fa365806aa",
-      "word_count": 11018,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/320635949a1e8b127af026167c4e991bb73a7e1f2ab824ee07fd764a92708107.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/faf8941320fa365806aa/README.md",
-      "summary_en_path": "articles/openai/2026/faf8941320fa365806aa/README.en.md"
-    },
-    {
-      "id": "36500b3d385d4b810ff8",
-      "source": "model-reports",
-      "title": "Training LLMs for Honesty via Confessions",
-      "description": null,
-      "published_at": "2025-12-22",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:57:54+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2512.08093",
-      "content_hash": "5a75e496d555271dcc2db182bcbdf4bdf67d4248a116bf76c5d128c62eefac2e",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2025/36500b3d385d4b810ff8",
-      "word_count": 22013,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/976a8522770fc407295972a6cf18fa07588d17f53913f697c193c9394074949d.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/index/how-confessions-can-keep-language-models-honest"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2025/36500b3d385d4b810ff8/README.md",
-      "summary_en_path": "articles/openai/2025/36500b3d385d4b810ff8/README.en.md"
-    },
-    {
-      "id": "f82a8d34e2f57b05c8ba",
-      "source": "model-reports",
-      "title": "Addendum to GPT-5.2 System Card: GPT-5.2-Codex",
-      "description": null,
-      "published_at": "2025-12-18",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:52:03+00:00",
-      "canonical_url": "https://cdn.openai.com/pdf/ac7c37ae-7f4c-4442-b741-2eabdeaf77e0/oai_5_2_Codex.pdf",
-      "content_hash": "6d8e0011ccd34102965f513258d42f79741485f08a96a358f60fedb09c37960a",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2025/f82a8d34e2f57b05c8ba",
-      "word_count": 6235,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/5fe918b740727770d0571684fd8c168190172649d2b2e8b7ca4cacad23b3e027.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2025/f82a8d34e2f57b05c8ba/README.md",
-      "summary_en_path": "articles/openai/2025/f82a8d34e2f57b05c8ba/README.en.md"
     }
   ]
 }

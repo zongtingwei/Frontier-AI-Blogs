@@ -1,0 +1,17 @@
+# Facade: High-Precision Insider Threat Detection Using Deep Contextual Anomaly Detection
+
+[Google reports](../../../../indexes/en/google/reports.md) · [Archived PDF](files/800dfde617914a7641f74cffa0396bc2e27bfc2763448ebd24e805585cfc90e6.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
+
+Report date:  Date not specified
+
+This technical report describes Facade, Google's insider threat system serving as a last line of defense since 2018. The system uses a multimodal model resembling a two-tower recommender, with a context tower and multiple action towers that featurize document access, SQL table access, and HTTP/RPC request logs, using cosine distance as an anomaly score. To address the lack of labeled attack data, it introduces a 'positive sampling' contrastive learning strategy—randomly mismatching actions and contexts across subjects to create synthetic positive samples—trained only on benign historical data and theoretically shown to be equivalent to learning lift. The system also includes co-occurring event filtering and cluster-aggregation-based per-subject multi-event scoring. Evaluation in Google's real environment (over 100,000 employees, roughly ten billion events per year) had 15 volunteers run simulated attacks over two weeks following four attack playbooks (media platform, hardware product, AI research, security research), producing about 980 attack-related events. Results: overall false positive rate below 0.01% (event-level as low as 0.0003%), the cluster aggregator detected 3–4 of the 15 attackers under a budget of 10 audits per day, the model showed no significant performance decline a year after training and tolerated some label noise and poisoning. Deployed since 2018, the report says it surfaced previously unknown reconnaissance activity early on.
+
+## Practical use
+
+It provides a reference design and training paradigm for large-scale enterprise insider threat detection: self-supervised training on benign logs via positive sampling, featurization of open resources based on access history, aggregation scoring with monotonicity-style properties, and event-vs-subject detection trade-offs at low false positive rates. Reference implementations of the model and featurization pipeline are open-sourced for building similar systems or baselines. The report also documents simulated-attack evaluation methodology (quiet periods, temporal/spatial split validation, noise and poisoning experiments) and quantified false positive budget analysis.
+
+## Evidence and limitations
+
+Evaluation relies on Google's internal environment and self-built simulated attacks; data is not public, there is no public benchmark comparison, and there is no direct comparison to prior work. The system is contextual detection and cannot identify access indistinguishable from an employee's normal work; HTTP/RPC detection underperforms documents and SQL due to a poorly designed historical key; featurization assumes subjects are human employees with colleagues, so it does not apply to non-human identities like service accounts or AI agents; the aggregator does not fully satisfy monotonicity and idempotency. The model has some exposure to adversarial context manipulation (e.g., scheduling anomalous meetings), and the false positive/recall trade-off depends on organizational budget and risk tolerance.
+
+[Source](https://arxiv.org/pdf/2412.06700)

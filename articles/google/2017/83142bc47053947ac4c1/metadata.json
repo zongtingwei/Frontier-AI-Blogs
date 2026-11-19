@@ -1,0 +1,57 @@
+{
+  "id": "83142bc47053947ac4c1",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Parallel Multiscale Autoregressive Density Estimation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.03664",
+  "canonical_url": "https://arxiv.org/pdf/1703.03664",
+  "final_url": "https://arxiv.org/pdf/1703.03664",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.03664"
+  ],
+  "published_at": "2017-03-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/83142bc47053947ac4c1",
+  "content_hash": "cdbc0be53f07d941691ad70986b90d87794e96f2b41c5ffff48ed5cf61daa17f",
+  "file_hash": "26d17587fa382262cc26416f4768f7752045b76f489d17d9f5ce1307fd6c8e5e",
+  "file_path": "files/26d17587fa382262cc26416f4768f7752045b76f489d17d9f5ce1307fd6c8e5e.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "26d17587fa382262cc26416f4768f7752045b76f489d17d9f5ce1307fd6c8e5e",
+      "content_hash": "cdbc0be53f07d941691ad70986b90d87794e96f2b41c5ffff48ed5cf61daa17f",
+      "path": "files/26d17587fa382262cc26416f4768f7752045b76f489d17d9f5ce1307fd6c8e5e.pdf",
+      "archived_at": "2026-11-19T05:27:37+00:00"
+    }
+  ],
+  "word_count": 6927,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:37+00:00",
+  "last_checked_at": "2026-11-19T05:27:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one"
+  ],
+  "content_updated_at": "2026-11-19T05:27:37+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:37+00:00",
+  "tag_evidence": {
+    "llm": "The training objective is to maximize log P(x; θ)."
+  },
+  "classification_input_hash": "c301df3468d6e7cbd9464c42e691c2db5c8e46e7041c52d47a5f13c1f1477a0e"
+}

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/a-new-model-and-dataset-for-long-range-memory"
   ],
   "content_updated_at": "2026-11-16T15:28:58+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:28:58+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:28:58+00:00",
+  "tag_evidence": {
+    "llm": "We present the Compressive Transformer, an attentive sequence model which compresses past memories for long-range sequence learning."
+  },
+  "classification_input_hash": "f9b83ebb0a044bfeff11449b57bf99ae04ae61d6a78c29b22f5e0ea8b8070f52"
 }

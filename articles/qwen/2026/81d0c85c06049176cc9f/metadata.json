@@ -45,7 +45,13 @@
     "https://qwen.ai/blog?id=qwen-robotworld"
   ],
   "content_updated_at": "2026-11-16T15:22:27+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:22:27+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:22:27+00:00",
+  "tag_evidence": {
+    "llm": "a 60-layer double-stream diffusion transformer couples frozen Qwen2.5-VL semantics with video-VAE latents through layer-wise joint attention"
+  },
+  "classification_input_hash": "ee9f7e67679b300920fd145efa996d9285b37a01e8ca9965c595068c69fdc7cb"
 }

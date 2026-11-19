@@ -45,7 +45,13 @@
     "https://seed.bytedance.com/en/blog/edgebench-measuring-real-world-environment-learning-and-discovering-a-new-scaling-law"
   ],
   "content_updated_at": "2026-11-16T15:21:56+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:56+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:56+00:00",
+  "tag_evidence": {
+    "llm": "Analyz- ing roughly 38,000 hours of agent interaction with the environment across 134 real world tasks, we nd, to the best of our knowledge, the rst evidence that overall performance during environment learning follows a log-sigmoid scaling law"
+  },
+  "classification_input_hash": "07f67f41797348c5b6dd900cc05ca26b7db8724956320b9f477eef8f63ce638e"
 }

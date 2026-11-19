@@ -1,0 +1,57 @@
+{
+  "id": "09b3ce89e03799a27daf",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Emerging Properties in Unified Multimodal Pretraining",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2505.14683",
+  "canonical_url": "https://arxiv.org/pdf/2505.14683",
+  "final_url": "https://arxiv.org/pdf/2505.14683",
+  "aliases": [
+    "https://arxiv.org/pdf/2505.14683"
+  ],
+  "published_at": "2025-07-29",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/09b3ce89e03799a27daf",
+  "content_hash": "0b8325cff84051a8fde4ae8600b43a1e1226efbe135d94c5c3c630c56f15cf81",
+  "file_hash": "f3bfc2f750c5426b2f50fdef42d39794d54a466daa2f21af657140e1605c6733",
+  "file_path": "files/f3bfc2f750c5426b2f50fdef42d39794d54a466daa2f21af657140e1605c6733.pdf",
+  "pages": 37,
+  "extraction_quality": {
+    "pages": 37,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f3bfc2f750c5426b2f50fdef42d39794d54a466daa2f21af657140e1605c6733",
+      "content_hash": "0b8325cff84051a8fde4ae8600b43a1e1226efbe135d94c5c3c630c56f15cf81",
+      "path": "files/f3bfc2f750c5426b2f50fdef42d39794d54a466daa2f21af657140e1605c6733.pdf",
+      "archived_at": "2026-11-19T05:27:15+00:00"
+    }
+  ],
+  "word_count": 18820,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:15+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/seed-research-bagel-the-open-source-unified-multimodal-model-an-all-in-one-model"
+  ],
+  "content_updated_at": "2026-11-19T05:27:15+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:15+00:00",
+  "tag_evidence": {
+    "llm": "BAGEL is a unified, decoder-only model pretrained on trillions of tokens curated from large-scale interleaved text, image, video, and web data."
+  },
+  "classification_input_hash": "0d432dbc3214c2e7dc4c707257bd283582e138a1d66ae4fd2601d8b04748d484"
+}

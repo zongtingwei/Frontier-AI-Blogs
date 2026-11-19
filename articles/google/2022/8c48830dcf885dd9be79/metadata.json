@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/research/how-ai-creates-photorealistic-images-from-text"
   ],
   "content_updated_at": "2026-11-16T15:34:16+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:34:16+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:34:16+00:00",
+  "tag_evidence": {
+    "llm": "We present Imagen, a text-to-image diffusion model with an unprecedented degree of photorealism and a deep level of language understanding."
+  },
+  "classification_input_hash": "469a12507c3dd13b4cce0aaa08c60a50f8e833d2b2c12afd0459e6a1d2e1274a"
 }

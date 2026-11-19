@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world"
   ],
   "content_updated_at": "2026-11-16T15:30:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:30:46+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:30:46+00:00",
+  "tag_evidence": {
+    "llm": "We present our latest family of natively multimodal models with advanced reasoning through thinking, long context and tool-use capabilities"
+  },
+  "classification_input_hash": "145acaf92f096c1ebad12fde5425c9c4aac271cdf6e93b71f2f9f1128ac4e733"
 }

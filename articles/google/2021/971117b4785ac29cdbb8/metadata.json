@@ -49,7 +49,13 @@
     "https://deepmind.google/blog/using-ai-to-plan-head-and-neck-cancer-treatments"
   ],
   "content_updated_at": "2026-11-16T15:28:37+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:28:37+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:28:37+00:00",
+  "tag_evidence": {
+    "life-sciences": "we demonstrate that deep learning can achieve human expert level performance in the\nsegmentation of head and neck OARs in radiotherapy planning CT scans, using a clinically applicable\nperformance metric designed for this clinical scenario."
+  },
+  "classification_input_hash": "e7beae8c22b407cfc460178cdb8d7c09808ea16d10abafc916083f8674c87ffd"
 }

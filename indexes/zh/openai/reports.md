@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/openai/reports.md)
 
-**214 份报告** · PDF、原文与中英文摘要
+**215 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deploymentsafety.openai.com/)
 
@@ -17,7 +17,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-11-17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 系统卡：能力评估、安全防护与对齐监测](../../../articles/openai/2026/7ebd05a029938b05305c/README.md) | 其他 | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
+| 2026-11-17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 系统卡：能力评估、安全防护与对齐监测](../../../articles/openai/2026/7ebd05a029938b05305c/README.md) | 大模型 | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card：网络安全特化模型的安全评测报告](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.md) | 大模型 | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
 | 2026-11-04 | [ChatGPT Images 2.6 系统卡：Sunburst 与 Flare 图像模型安全评估](../../../articles/openai/2026/908cdd2f363a7c16989b/README.md) | 大模型 | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum：生命科学前沿推理模型的生物能力评估与部署防护报告](../../../articles/openai/2026/5192656040346573963c/README.md) | 大模型 · 生命科学 | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |
@@ -110,7 +110,7 @@
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
-| 2026-11-16 | [OpenAI CSAM 图像分类器模型卡](../../../articles/openai/2026/0998a08dbbc122aacc34/README.md) | 其他 | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
+| 2026-11-16 | [OpenAI CSAM 图像分类器模型卡](../../../articles/openai/2026/0998a08dbbc122aacc34/README.md) | 大模型 | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
 | 2026-04-22 | [OpenAI Privacy Filter 模型卡：双向 PII 检测与脱敏](../../../articles/openai/2026/810156873e44dc3ac30e/README.md) | 大模型 · 生产力 | [PDF](../../../articles/openai/2026/810156873e44dc3ac30e/files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf?raw=1) |
 
 </details>
@@ -150,7 +150,7 @@
 | 2026-04-30 | [HealthBench Professional：基于医生实际对话任务的医疗大模型评测](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf?raw=1) |
 | 2026-04-23 | [GeneBench：基因组学多阶段推断智能体基准报告](../../../articles/openai/2026/76f06c4ec53655180f9d/README.md) | 大模型 · 生产力 · 生命科学 | [PDF](../../../articles/openai/2026/76f06c4ec53655180f9d/files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf?raw=1) |
 | 2026-03-16 | [AI智能体对间接提示注入的脆弱性：大规模公开竞赛评估报告](../../../articles/openai/2026/0294688d48baf8e6ff81/README.md) | 大模型 | [PDF](../../../articles/openai/2026/0294688d48baf8e6ff81/files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf?raw=1) |
-| 2026-03-05 | [CoT-Control评测报告：推理模型难以控制自己的思维链](../../../articles/openai/2026/950c18796bb736c13418/README.md) | 其他 | [PDF](../../../articles/openai/2026/950c18796bb736c13418/files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf?raw=1) |
+| 2026-03-05 | [CoT-Control评测报告：推理模型难以控制自己的思维链](../../../articles/openai/2026/950c18796bb736c13418/README.md) | 大模型 | [PDF](../../../articles/openai/2026/950c18796bb736c13418/files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf?raw=1) |
 
 </details>
 
@@ -334,7 +334,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 47 份报告</summary>
+<summary><strong>未标注日期</strong> · 48 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -375,6 +375,7 @@
 | 未标注日期 | [利用示范缓解强化学习中的稀疏奖励探索难题](../../../articles/openai/undated/46490f478447a99f8aad/README.md) | 其他 | [PDF](../../../articles/openai/undated/46490f478447a99f8aad/files/d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1.pdf?raw=1) |
 | 未标注日期 | [弱到强泛化：弱监督能否激发强模型能力](../../../articles/openai/undated/429b485cb82e3bfdc250/README.md) | 大模型 | [PDF](../../../articles/openai/undated/429b485cb82e3bfdc250/files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf?raw=1) |
 | 未标注日期 | [OpenAI外部红队测试方法白皮书：设计流程与实践经验](../../../articles/openai/undated/4108575ec872080ed1d7/README.md) | 大模型 | [PDF](../../../articles/openai/undated/4108575ec872080ed1d7/files/74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858.pdf?raw=1) |
+| 未标注日期 | [OpenAI内部部署灾难性风险评估季度报告（2026年6月4日至9月4日）](../../../articles/openai/undated/3c7212bcbffa8d3e3c0d/README.md) | 大模型 | [PDF](../../../articles/openai/undated/3c7212bcbffa8d3e3c0d/files/12d14ae95ef84f19b5090c16d0cf26a506637065f00eafe200841e86068c20b4.pdf?raw=1) |
 | 未标注日期 | [GPT-2 报告：语言建模中的无监督多任务学习](../../../articles/openai/undated/3c62359064baa28a7743/README.md) | 大模型 | [PDF](../../../articles/openai/undated/3c62359064baa28a7743/files/d9d852e2894556e73f53cb22b7c605a9643d6f0b19bf604b429ed6192fa24f4e.pdf?raw=1) |
 | 未标注日期 | [像素生成式预训练：iGPT的图像表征学习与评测](../../../articles/openai/undated/37b1c9a41d5c3da582c2/README.md) | 大模型 | [PDF](../../../articles/openai/undated/37b1c9a41d5c3da582c2/files/8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90.pdf?raw=1) |
 | 未标注日期 | [GPT-Red：通过大规模自博弈训练自动红队与提升提示注入防御](../../../articles/openai/undated/2debdd27b31ac729dfc7/README.md) | 大模型 | [PDF](../../../articles/openai/undated/2debdd27b31ac729dfc7/files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf?raw=1) |

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/gemma-scope-2-helping-the-ai-safety-community-deepen-understanding-of-complex-language-model-behavior"
   ],
   "content_updated_at": "2026-11-16T15:31:22+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:22+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:22+00:00",
+  "tag_evidence": {
+    "llm": "we train and release an open suite of JumpReLU sparse autoencoders (SAEs) and skip-transcoders on all layers and sub-layers of Gemma 3 models"
+  },
+  "classification_input_hash": "57a3170c9d661c4adf079b7cb8f561737fdaf594d3473c74485f2a803df37449"
 }

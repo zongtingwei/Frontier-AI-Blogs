@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds"
   ],
   "content_updated_at": "2026-11-16T15:21:29+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:29+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:29+00:00",
+  "tag_evidence": {
+    "llm": "the SIMA 2 agent architecture is a Gemini Flash-Lite model that is trained using a mixture of gameplay and Gemini pretraining (non-gameplay) data. We found this mixture crucial to maintain the original capabilities of the base model"
+  },
+  "classification_input_hash": "0bc1d41ccd61e3354aa95c4bb5546dacbce40ea2e9e5ec0798cfca3f38f55124"
 }

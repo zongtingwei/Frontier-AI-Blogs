@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/how-undesired-goals-can-arise-with-correct-rewards"
   ],
   "content_updated_at": "2026-11-16T15:31:06+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:06+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:06+00:00",
+  "tag_evidence": {
+    "llm": "We prompt the 280B parameter Gopher model [45] to evaluate linear expressions"
+  },
+  "classification_input_hash": "49e1b37c57153ccab34926838593fc2ecaf4f413d2a30b43b5f86580553b5482"
 }

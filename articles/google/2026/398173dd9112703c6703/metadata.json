@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/technology/health/google-earth-ai"
   ],
   "content_updated_at": "2026-11-16T15:35:50+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:50+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:50+00:00",
+  "tag_evidence": {
+    "llm": "The model is pre-trained using a self-supervised learning (SSL) framework.",
+    "life-sciences": "we present independent global health case studies of Google Earth AI’s Population Dynamics Foundation Model (PDFM)"
+  },
+  "classification_input_hash": "7bb1317d7d265246b9ae11d5cb9ca55c059cfb46b11ca7daf6812694ba1c3d4a"
 }

@@ -1,0 +1,53 @@
+{
+  "id": "a9c30dff87be72928f7b",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Why is Posterior Sampling Better than Optimism for Reinforcement Learning?",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1607.00215",
+  "canonical_url": "https://arxiv.org/pdf/1607.00215",
+  "final_url": "https://arxiv.org/pdf/1607.00215",
+  "aliases": [
+    "https://arxiv.org/pdf/1607.00215"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/a9c30dff87be72928f7b",
+  "content_hash": "d90b3333824438adb56b41f20108a7cb5af07fb950c07d9a84517a11b8de16bc",
+  "file_hash": "1515da519279c1a6e25411d77fa82e61fa109d50b28aa5903bf85d205c373c05",
+  "file_path": "files/1515da519279c1a6e25411d77fa82e61fa109d50b28aa5903bf85d205c373c05.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1515da519279c1a6e25411d77fa82e61fa109d50b28aa5903bf85d205c373c05",
+      "content_hash": "d90b3333824438adb56b41f20108a7cb5af07fb950c07d9a84517a11b8de16bc",
+      "path": "files/1515da519279c1a6e25411d77fa82e61fa109d50b28aa5903bf85d205c373c05.pdf",
+      "archived_at": "2026-11-19T05:49:00+00:00"
+    }
+  ],
+  "word_count": 9201,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:00+00:00",
+  "last_checked_at": "2026-11-19T05:49:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
+  ],
+  "content_updated_at": "2026-11-19T05:49:00+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:00+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "e8434bb77153ae9513e3c5184a6b2eb71cda655ef59814d1734bdcb070b55f04"
+}

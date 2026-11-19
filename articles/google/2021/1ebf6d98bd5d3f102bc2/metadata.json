@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/products/lift-as-you-lead-meet-2-women-defining-responsible-ai"
   ],
   "content_updated_at": "2026-11-16T15:32:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:32:46+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:32:46+00:00",
+  "tag_evidence": {
+    "llm": "The Translated Wikipedia Biographies dataset has been designed to evaluate gender accuracy in long text translations"
+  },
+  "classification_input_hash": "87681b5692e6aeb7147afb249e910cfe80858392079df5402ad7cd5b0504957a"
 }

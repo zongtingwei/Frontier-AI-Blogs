@@ -1,0 +1,59 @@
+{
+  "id": "d522c7a52cee1fb6e86d",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "system_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini 4 Hydrogen Safety & Security Report",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_hydrogen_safety_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/d522c7a52cee1fb6e86d",
+  "content_hash": "3d5f21cd40a427d4c7deb3c1812019614e895e34f0dfa6810a7244f99c2a3c5e",
+  "file_hash": "531e8ff0603a0013117e17887df14a08ea1994bf81b70c3c3e8a46654881ab7b",
+  "file_path": "files/531e8ff0603a0013117e17887df14a08ea1994bf81b70c3c3e8a46654881ab7b.pdf",
+  "pages": 78,
+  "extraction_quality": {
+    "pages": 78,
+    "low_text_pages": [
+      47
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "531e8ff0603a0013117e17887df14a08ea1994bf81b70c3c3e8a46654881ab7b",
+      "content_hash": "3d5f21cd40a427d4c7deb3c1812019614e895e34f0dfa6810a7244f99c2a3c5e",
+      "path": "files/531e8ff0603a0013117e17887df14a08ea1994bf81b70c3c3e8a46654881ab7b.pdf",
+      "archived_at": "2026-11-19T05:28:10+00:00"
+    }
+  ],
+  "word_count": 17731,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-17T05:12:55+00:00",
+  "first_archived_at": "2026-11-19T05:28:10+00:00",
+  "last_checked_at": "2026-11-19T05:28:10+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen"
+  ],
+  "content_updated_at": "2026-11-19T05:28:10+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:10+00:00",
+  "tag_evidence": {
+    "llm": "This report describes the results of safety, security, and alignment testing conducted on Gemini 4 Hydrogen, the next model in our Gemini 4 series."
+  },
+  "classification_input_hash": "67067076f980c5f7332e1f841179282e482dcf849b8830cc1a111f430c7a8ab2"
+}

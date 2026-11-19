@@ -47,7 +47,15 @@
     "https://deepmind.google/blog/the-ethics-of-advanced-ai-assistants"
   ],
   "content_updated_at": "2026-11-16T15:23:01+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:01+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:01+00:00",
+  "tag_evidence": {
+    "llm": "We define advanced AI assistants as artificial agents with natural language interfaces, whose function is to plan and execute sequences of actions on behalf of a user",
+    "productivity": "we supplement the analysis with a discussion of two case studies: educational assistants and programming assistants"
+  },
+  "classification_input_hash": "6f17d09997f067a1ed0c2513cec72954383533f4192a8f353323b4321ab10ca2"
 }

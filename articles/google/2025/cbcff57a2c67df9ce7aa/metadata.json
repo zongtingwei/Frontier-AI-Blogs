@@ -1,0 +1,53 @@
+{
+  "id": "cbcff57a2c67df9ce7aa",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2310.08864",
+  "canonical_url": "https://arxiv.org/pdf/2310.08864",
+  "final_url": "https://arxiv.org/pdf/2310.08864",
+  "aliases": [
+    "https://arxiv.org/pdf/2310.08864"
+  ],
+  "published_at": "2025-05-14",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/cbcff57a2c67df9ce7aa",
+  "content_hash": "5bd68f3302287b67878c4494cae80bf01be8cc3b6ac6decf3ae5f45333850189",
+  "file_hash": "13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246",
+  "file_path": "files/13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246",
+      "content_hash": "5bd68f3302287b67878c4494cae80bf01be8cc3b6ac6decf3ae5f45333850189",
+      "path": "files/13f16aff5afdee583dc25b3c570e9bb0cf6baefb59b539928d919588cd8d9246.pdf",
+      "archived_at": "2026-11-19T05:27:46+00:00"
+    }
+  ],
+  "word_count": 10137,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:46+00:00",
+  "last_checked_at": "2026-11-19T05:27:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/scaling-up-learning-across-many-different-robot-types"
+  ],
+  "content_updated_at": "2026-11-19T05:27:46+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:46+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "8eaeed440ac8337514cc092965b32e95bf3240268e90d198c046fbb82cc75b49"
+}

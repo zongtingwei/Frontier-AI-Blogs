@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/advanced-machine-learning-helps-play-store-users-discover-personalised-apps"
   ],
   "content_updated_at": "2026-11-16T15:28:28+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:28:28+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:28:28+00:00",
+  "tag_evidence": {
+    "llm": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+  },
+  "classification_input_hash": "b9a017c33c578280f62dc7636e7e00eb6a54d5fdd8280529849439b4fb0f46b8"
 }

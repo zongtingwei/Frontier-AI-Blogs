@@ -1,0 +1,53 @@
+{
+  "id": "e41e4e0ab9df5f373cd4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1704.01279",
+  "canonical_url": "https://arxiv.org/pdf/1704.01279",
+  "final_url": "https://arxiv.org/pdf/1704.01279",
+  "aliases": [
+    "https://arxiv.org/pdf/1704.01279"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/e41e4e0ab9df5f373cd4",
+  "content_hash": "0f7ba1485851a1e441325ae30fb124f86e2e92455b6b6cc6d80a9455b80c38db",
+  "file_hash": "7e8099df8ed6d326f5dff3592fa9228c6b3470811f06931c0c9187d2cd3a2a72",
+  "file_path": "files/7e8099df8ed6d326f5dff3592fa9228c6b3470811f06931c0c9187d2cd3a2a72.pdf",
+  "pages": 16,
+  "extraction_quality": {
+    "pages": 16,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "7e8099df8ed6d326f5dff3592fa9228c6b3470811f06931c0c9187d2cd3a2a72",
+      "content_hash": "0f7ba1485851a1e441325ae30fb124f86e2e92455b6b6cc6d80a9455b80c38db",
+      "path": "files/7e8099df8ed6d326f5dff3592fa9228c6b3470811f06931c0c9187d2cd3a2a72.pdf",
+      "archived_at": "2026-11-19T05:49:00+00:00"
+    }
+  ],
+  "word_count": 7241,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:00+00:00",
+  "last_checked_at": "2026-11-19T05:49:00+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
+  ],
+  "content_updated_at": "2026-11-19T05:49:00+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:00+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "650e6f286ae43eeb6d27b227a82cb3c3aeba420f4ea49c64f9386c9794edfd48"
+}

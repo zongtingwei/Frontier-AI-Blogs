@@ -1,0 +1,58 @@
+{
+  "id": "9756910ded9dd7ae5aa5",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen3Guard Technical Report",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen3Guard/blob/main/Qwen3Guard_Technical_Report.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen3Guard/main/Qwen3Guard_Technical_Report.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen3Guard/main/Qwen3Guard_Technical_Report.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen3Guard/blob/main/Qwen3Guard_Technical_Report.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen3Guard/main/Qwen3Guard_Technical_Report.pdf"
+  ],
+  "published_at": "2025-10-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2025/9756910ded9dd7ae5aa5",
+  "content_hash": "f21e6a41cffcad5816f332e6709cf6a9af65bd385c225526677c8b5346d91352",
+  "file_hash": "902e79a6fd6537bb6b1bb727917ed0c02c9bf31fdce20e17a2d4eacacf822af3",
+  "file_path": "files/902e79a6fd6537bb6b1bb727917ed0c02c9bf31fdce20e17a2d4eacacf822af3.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "902e79a6fd6537bb6b1bb727917ed0c02c9bf31fdce20e17a2d4eacacf822af3",
+      "content_hash": "f21e6a41cffcad5816f332e6709cf6a9af65bd385c225526677c8b5346d91352",
+      "path": "files/902e79a6fd6537bb6b1bb727917ed0c02c9bf31fdce20e17a2d4eacacf822af3.pdf",
+      "archived_at": "2026-11-19T05:28:27+00:00"
+    }
+  ],
+  "word_count": 15182,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-19T05:28:27+00:00",
+  "last_checked_at": "2026-11-19T05:28:27+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwenlm.github.io/blog/qwen3guard"
+  ],
+  "content_updated_at": "2026-11-19T05:28:27+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:27+00:00",
+  "tag_evidence": {
+    "llm": "we present Qwen3Guard, a series of multilingual safety guardrail models with two specialized variants: Generative Qwen3Guard, which casts safety classification as an instruction-following task"
+  },
+  "classification_input_hash": "c15947aed98f5d32a71fc852f52ca4fcb27b99a76beac8cbaa6e9a2d09a46332"
+}

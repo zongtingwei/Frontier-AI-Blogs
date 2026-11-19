@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepmind-papers-at-nips-2017"
   ],
   "content_updated_at": "2026-11-16T15:27:22+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:27:22+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:27:22+00:00",
+  "tag_evidence": {
+    "llm": "we combine the two approaches through a novel control variate that produces low-variance, unbiased gradient estimates. Then, we introduce a modification to the continuous relaxation"
+  },
+  "classification_input_hash": "d9ade922010d0395968d838d90e7da356c6dabf1b866f65267f7eb40350c7b97"
 }

@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/using-ai-to-predict-retinal-disease-progression"
   ],
   "content_updated_at": "2026-11-16T15:28:18+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:28:18+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:28:18+00:00",
+  "tag_evidence": {
+    "life-sciences": "To develop and validate a deep learning (DL) algorithm to predict 1-year progression of eyes with no, early, or intermediate AMD to nvAMD, using color fundus photographs (CFP)."
+  },
+  "classification_input_hash": "619c32b06135f832a3abe9a50293bc858ad90c49401a5248c68abe8566e7dd3d"
 }

@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/products/google-ai-principles-updates-six-months"
   ],
   "content_updated_at": "2026-11-16T15:32:40+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:32:40+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:32:40+00:00",
+  "tag_evidence": {
+    "llm": "we designed and trained an integrated lipreading system, consisting of a video processing pipeline that maps raw video to stable videos of lips and sequences of phonemes, a scalable deep neural network",
+    "life-sciences": "patients frequently undergo elective (planned) or emergency (unplanned) procedures (e.g. Tracheostomy) which may result in aphonia or dysphonia."
+  },
+  "classification_input_hash": "c530918128ed180a84890807abbe12e40211213ab93c135d07b1400eaca8c790"
 }

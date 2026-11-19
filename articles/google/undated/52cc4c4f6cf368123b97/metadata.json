@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025"
   ],
   "content_updated_at": "2026-11-16T15:37:02+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:37:02+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:37:02+00:00",
+  "tag_evidence": {
+    "llm": "We explore how generating a chain of thought—a series of intermediate reasoning steps—significantly improves the ability of large language models to perform complex reasoning."
+  },
+  "classification_input_hash": "aaa2c941f46ec16393c1d5bfdfd9455d36252ca8383c5d9b1875fb3b91c5f733"
 }

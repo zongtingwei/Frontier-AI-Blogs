@@ -1,0 +1,57 @@
+{
+  "id": "3c7212bcbffa8d3e3c0d",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "OpenAI: Periodic Summary of Internal Use Catastrophic-Risk Assessments",
+  "description": null,
+  "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+  "canonical_url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+  "final_url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+  "aliases": [
+    "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/openai/undated/3c7212bcbffa8d3e3c0d",
+  "content_hash": "4e81f3931f5cbcf9aea7a962ebb6e19451ad825743ec87de3fdd79df7660e311",
+  "file_hash": "12d14ae95ef84f19b5090c16d0cf26a506637065f00eafe200841e86068c20b4",
+  "file_path": "files/12d14ae95ef84f19b5090c16d0cf26a506637065f00eafe200841e86068c20b4.pdf",
+  "pages": 22,
+  "extraction_quality": {
+    "pages": 22,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "12d14ae95ef84f19b5090c16d0cf26a506637065f00eafe200841e86068c20b4",
+      "content_hash": "4e81f3931f5cbcf9aea7a962ebb6e19451ad825743ec87de3fdd79df7660e311",
+      "path": "files/12d14ae95ef84f19b5090c16d0cf26a506637065f00eafe200841e86068c20b4.pdf",
+      "archived_at": "2026-11-19T05:28:12+00:00"
+    }
+  ],
+  "word_count": 8885,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-19T04:19:36+00:00",
+  "first_archived_at": "2026-11-19T05:28:12+00:00",
+  "last_checked_at": "2026-11-19T05:28:12+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/managing-frontier-ai-risk"
+  ],
+  "content_updated_at": "2026-11-19T05:28:12+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:12+00:00",
+  "tag_evidence": {
+    "llm": "we assessed that model misalignment—rather than deliberate misuse by an internal user—was the primary source of risk of severe harm"
+  },
+  "classification_input_hash": "bed7daca607ca3f9893d8ebf1d6bcaef24bb1ffe047e0612ba2dd5f42caf2a02"
+}

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/tackling-multiple-tasks-with-a-single-visual-language-model"
   ],
   "content_updated_at": "2026-11-16T15:29:42+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:29:42+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:29:42+00:00",
+  "tag_evidence": {
+    "llm": "Flamingo models fuse large LMs with powerful visual embeddings – each separately pretrained and\nfrozen – by adding novel architecture components in between."
+  },
+  "classification_input_hash": "a654cf77d64b0eab2ef62aa4aa966d5570c6cc6e5e5320017ef02583b38b2eaf"
 }

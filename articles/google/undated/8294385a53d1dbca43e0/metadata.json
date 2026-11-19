@@ -46,6 +46,8 @@
   ],
   "content_updated_at": "2026-11-16T15:26:27+00:00",
   "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:26:27+00:00"
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:26:27+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "e9dcb172c9e86a42ab170ea3b5f10d4ca5b423a376cad3be8df57d9f034fbb5f"
 }

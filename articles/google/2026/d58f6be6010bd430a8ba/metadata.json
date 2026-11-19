@@ -1,0 +1,57 @@
+{
+  "id": "d58f6be6010bd430a8ba",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "EmbeddingGemma 2: Unified and Efficient Multimodal Representations",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2610.37364",
+  "canonical_url": "https://arxiv.org/pdf/2610.37364",
+  "final_url": "https://arxiv.org/pdf/2610.37364",
+  "aliases": [
+    "https://arxiv.org/pdf/2610.37364"
+  ],
+  "published_at": "2026-11-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/d58f6be6010bd430a8ba",
+  "content_hash": "cc43932582a1f3b4c0c9eed2cb51cbc2d92ebbad5f97621f76bf7076ca90f566",
+  "file_hash": "4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20",
+  "file_path": "files/4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20.pdf",
+  "pages": 28,
+  "extraction_quality": {
+    "pages": 28,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20",
+      "content_hash": "cc43932582a1f3b4c0c9eed2cb51cbc2d92ebbad5f97621f76bf7076ca90f566",
+      "path": "files/4f1e6516b8a5e496b1ea7814e035d920a70c212e5aa8bf9146cd17c55db3cf20.pdf",
+      "archived_at": "2026-11-19T05:28:12+00:00"
+    }
+  ],
+  "word_count": 12479,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-18T04:37:15+00:00",
+  "first_archived_at": "2026-11-19T05:28:12+00:00",
+  "last_checked_at": "2026-11-19T05:28:12+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
+  ],
+  "content_updated_at": "2026-11-19T05:28:12+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:12+00:00",
+  "tag_evidence": {
+    "llm": "We present EmbeddingGemma 2, an open multimodal embedding model which natively represents text, images, audio, video, and combinations thereof in a unified space."
+  },
+  "classification_input_hash": "c3926d40d3b677ed61f652718e8fe693d08fa7ea3153607329cf61b95b066ccc"
+}

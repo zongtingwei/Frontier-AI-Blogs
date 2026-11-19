@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/looking-ahead-to-the-ai-seoul-summit"
   ],
   "content_updated_at": "2026-11-16T15:22:57+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:22:57+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:22:57+00:00",
+  "tag_evidence": {
+    "llm": "We do not find evidence of strong dangerous capabilities in the models we evaluated, but we flag early warning signs."
+  },
+  "classification_input_hash": "fbfd04145652ce88840cf8e8d803bbbe63a3783a226deb34dd86f8e9eca1d34f"
 }

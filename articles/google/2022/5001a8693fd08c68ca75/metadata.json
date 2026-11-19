@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/unlocking-high-accuracy-differentially-private-image-classification-through-scale"
   ],
   "content_updated_at": "2026-11-16T15:30:42+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:30:42+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:30:42+00:00",
+  "tag_evidence": {
+    "llm": "For more general models (e.g. neural networks), we propose an attack strategy based on training a reconstructor network that receives as input the weights of the model under attack and produces as output the target data point."
+  },
+  "classification_input_hash": "d0c41d6ebd664d13a4b53a29142cee7c531b15a76daa830b0f697660da6cc465"
 }

@@ -49,7 +49,13 @@
     "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence"
   ],
   "content_updated_at": "2026-11-16T15:21:18+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:18+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:18+00:00",
+  "tag_evidence": {
+    "llm": "This report describes the safety, security, and alignment testing for Gemini 4 Argon, the first model in our next-generation Gemini 4 series"
+  },
+  "classification_input_hash": "6acdebf3f8a25fe99a77ec05cd211056120fb4c4ee746b29e0295a7e0d38ba13"
 }

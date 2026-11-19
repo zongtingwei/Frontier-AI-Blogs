@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data"
   ],
   "content_updated_at": "2026-11-16T15:30:05+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:30:05+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:30:05+00:00",
+  "tag_evidence": {
+    "llm": "The Perceiver is an architecture based on attentional principles that scales to high-dimensional inputs such as images, videos,\naudio, point-clouds, and multimodal combinations without making domain-specific assumptions."
+  },
+  "classification_input_hash": "0f494f8559cd9661b3be80ea394689979c61b35bdb381e9d35973a3d50c27247"
 }

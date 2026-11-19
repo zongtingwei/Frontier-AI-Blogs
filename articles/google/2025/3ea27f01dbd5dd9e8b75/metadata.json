@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/facts-benchmark-suite-systematically-evaluating-the-factuality-of-large-language-models"
   ],
   "content_updated_at": "2026-11-16T15:31:20+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:20+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:20+00:00",
+  "tag_evidence": {
+    "llm": "We introduce The FACTS Leaderboard, an online leaderboard suite and associated set of benchmarks that comprehensively evaluates the ability of language models to generate factually accurate text"
+  },
+  "classification_input_hash": "fd50e04eead33a19df16810d857cf9a73b7a966bd593395dc4c02fba915f3c56"
 }

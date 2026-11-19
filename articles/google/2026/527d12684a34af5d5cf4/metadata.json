@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts"
   ],
   "content_updated_at": "2026-11-16T15:36:39+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:36:39+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:36:39+00:00",
+  "tag_evidence": {
+    "llm": "using Large Language Model-guided tree search to iteratively generate, evaluate, and optimize executable forecasting software",
+    "life-sciences": "ERA generated methodologically diverse models for influenza, COVID-19, and respiratory syncytial virus (RSV)"
+  },
+  "classification_input_hash": "8c8f3ed1bab7964c4160cfa1f4430355de8e0e514f1257c42f73a6c84f183100"
 }

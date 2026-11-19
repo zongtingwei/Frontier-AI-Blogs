@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026"
   ],
   "content_updated_at": "2026-11-16T15:33:35+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:33:35+00:00"
+  "tags": [
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:33:35+00:00",
+  "tag_evidence": {
+    "productivity": "a rapid randomised controlled trial (RCT) in Sierra Leone (LearnLM Team, Google and Fab AI, 2026) measuring the impact of an in-classroom AI intervention on students’ learning outcomes"
+  },
+  "classification_input_hash": "258e536c639d47b9acee1dfc38344ca97962415cf9dabb3473e0099c16247d28"
 }

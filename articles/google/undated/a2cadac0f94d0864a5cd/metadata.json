@@ -47,7 +47,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:30+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:30+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:30+00:00",
+  "tag_evidence": {
+    "llm": "Gemini Omni Flash is a transformer-based model (Vaswani et al., 2017) with native multimodal support for text, vision, video and audio inputs."
+  },
+  "classification_input_hash": "1c0a8aca5b148d6100e5b675e3245aac767fdb7ad3cc4aa23ee371ad5cbe0361"
 }

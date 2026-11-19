@@ -1,0 +1,53 @@
+{
+  "id": "b734c8c607c0e7df67ca",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Facade: High-Precision Insider Threat Detection Using Deep Contextual Anomaly Detection",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2412.06700",
+  "canonical_url": "https://arxiv.org/pdf/2412.06700",
+  "final_url": "https://arxiv.org/pdf/2412.06700",
+  "aliases": [
+    "https://arxiv.org/pdf/2412.06700"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/b734c8c607c0e7df67ca",
+  "content_hash": "77327532d06af96e1c1514b5b58c8bcbdaf3b8d06cab3047940a8a432d3df8c3",
+  "file_hash": "800dfde617914a7641f74cffa0396bc2e27bfc2763448ebd24e805585cfc90e6",
+  "file_path": "files/800dfde617914a7641f74cffa0396bc2e27bfc2763448ebd24e805585cfc90e6.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "800dfde617914a7641f74cffa0396bc2e27bfc2763448ebd24e805585cfc90e6",
+      "content_hash": "77327532d06af96e1c1514b5b58c8bcbdaf3b8d06cab3047940a8a432d3df8c3",
+      "path": "files/800dfde617914a7641f74cffa0396bc2e27bfc2763448ebd24e805585cfc90e6.pdf",
+      "archived_at": "2026-11-19T05:28:08+00:00"
+    }
+  ],
+  "word_count": 15390,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:28:08+00:00",
+  "last_checked_at": "2026-11-19T05:28:08+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-updates-summer-2025"
+  ],
+  "content_updated_at": "2026-11-19T05:28:08+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:08+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "c3737b67ea12e80cb95963d6d4e3319b108374e100aa45f5c8987c9a5a35c951"
+}

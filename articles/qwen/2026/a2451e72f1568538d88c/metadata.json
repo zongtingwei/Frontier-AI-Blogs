@@ -45,7 +45,13 @@
     "https://qwen.ai/blog?id=qwen-scope"
   ],
   "content_updated_at": "2026-11-16T15:21:44+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:44+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:44+00:00",
+  "tag_evidence": {
+    "llm": "Sparse autoencoders (SAEs) have emerged as a promising tool for mechanistic interpretability in LLMs"
+  },
+  "classification_input_hash": "24d33ef3e77f91f3f1c8cd5701d4b7d09dae48e7150e4f6e79b6ff7d0ae023d8"
 }

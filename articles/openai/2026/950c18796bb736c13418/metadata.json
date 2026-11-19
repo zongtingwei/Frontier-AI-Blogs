@@ -45,7 +45,13 @@
     "https://openai.com/index/reasoning-models-chain-of-thought-controllability"
   ],
   "content_updated_at": "2026-11-16T15:21:08+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:08+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:08+00:00",
+  "tag_evidence": {
+    "llm": "we introduce the CoT-Control evaluation suite, which includes tasks that require models to solve problems while adhering to CoT instructions"
+  },
+  "classification_input_hash": "d62ff232046379d495c96ce89c7e31c92af7e8e4dca2d565c9ab269a3be62282"
 }

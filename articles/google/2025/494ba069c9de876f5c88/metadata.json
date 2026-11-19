@@ -45,7 +45,15 @@
     "https://deepmind.google/blog/strengthening-our-partnership-with-the-uk-government-to-support-prosperity-and-security-in-the-ai-era"
   ],
   "content_updated_at": "2026-11-16T15:31:49+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:49+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:49+00:00",
+  "tag_evidence": {
+    "llm": "LearnLM—a generative AI model fine-tuned for pedagogy—into chat-based tutoring sessions",
+    "productivity": "students guided by LearnLM performed at least as well as students chatting with human tutors"
+  },
+  "classification_input_hash": "17c3d0335ff72b090a52ebeb6c1a435c31b2c63e2333502473b10245ee6ac88d"
 }

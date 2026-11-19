@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/technology/health/google-research-healthcare-ai"
   ],
   "content_updated_at": "2026-11-16T15:35:34+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:34+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:34+00:00",
+  "tag_evidence": {
+    "llm": "we introduce Med-Gemini, a family of highly capable multimodal models that are specialized in medicine",
+    "life-sciences": "We evaluate Med-Gemini on 14 medical benchmarks spanning text, multimodal and long-context applications, establishing new state-of-the-art (SoTA) performance on 10 of them"
+  },
+  "classification_input_hash": "f8f944885cb342fa0ad68b07e72fc44837bfdb2f6cdb00e216de44f05144f694"
 }

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail"
   ],
   "content_updated_at": "2026-11-16T15:21:10+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:10+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:10+00:00",
+  "tag_evidence": {
+    "llm": "Here we introduce AlphaEarth Foundations, an embedding field model yielding a highly general, geospatial representation that assimilates spatial, temporal, and measurement contexts across multiple sources"
+  },
+  "classification_input_hash": "6d76ded8cc4bb56e4dd8c732b1b2e06b1413ba49fd6992cb99cf3badbb4d984b"
 }

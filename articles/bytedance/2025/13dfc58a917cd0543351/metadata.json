@@ -1,0 +1,59 @@
+{
+  "id": "13dfc58a917cd0543351",
+  "publisher": "bytedance",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2504.02605",
+  "canonical_url": "https://arxiv.org/pdf/2504.02605",
+  "final_url": "https://arxiv.org/pdf/2504.02605",
+  "aliases": [
+    "https://arxiv.org/pdf/2504.02605"
+  ],
+  "published_at": "2025-04-03",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/bytedance/2025/13dfc58a917cd0543351",
+  "content_hash": "df397a078e1cb476402f6819bfdc3926d3da5f399a0932348e7e22c354153dba",
+  "file_hash": "4de921d8d88a016762ad1680ec8f5b24381c8c69442e96a4265a50f1bce31d92",
+  "file_path": "files/4de921d8d88a016762ad1680ec8f5b24381c8c69442e96a4265a50f1bce31d92.pdf",
+  "pages": 32,
+  "extraction_quality": {
+    "pages": 32,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "4de921d8d88a016762ad1680ec8f5b24381c8c69442e96a4265a50f1bce31d92",
+      "content_hash": "df397a078e1cb476402f6819bfdc3926d3da5f399a0932348e7e22c354153dba",
+      "path": "files/4de921d8d88a016762ad1680ec8f5b24381c8c69442e96a4265a50f1bce31d92.pdf",
+      "archived_at": "2026-11-19T05:49:01+00:00"
+    }
+  ],
+  "word_count": 14463,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:01+00:00",
+  "last_checked_at": "2026-11-19T05:49:01+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://seed.bytedance.com/en/blog/multi-swe-bench-first-multilingual-code-fix-benchmark-open-source"
+  ],
+  "content_updated_at": "2026-11-19T05:49:01+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:01+00:00",
+  "tag_evidence": {
+    "llm": "To answer this question, we introduce Multi-SWE-bench, a multilingual benchmark for\nissue resolving, consisting of 1, 632 issues across 7 widely used programming languages: Java,\nTypeScript, JavaScript, Go, Rust, C, and C++.",
+    "productivity": "issue resolving tasks, including bug fixing, new feature requests, and optimization"
+  },
+  "classification_input_hash": "988af6b64d4b50747bf93d93bc3da35d31871015f24c26c7938eb38ac28f7bdd"
+}

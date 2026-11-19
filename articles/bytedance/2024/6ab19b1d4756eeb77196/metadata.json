@@ -45,7 +45,13 @@
     "https://seed.bytedance.com/en/blog/meet-seed-at-icml-2025-25-papers-accepted"
   ],
   "content_updated_at": "2026-11-16T15:37:29+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:37:29+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:37:29+00:00",
+  "tag_evidence": {
+    "llm": "FlowAR: Scale-wise Autoregressive Image Generation Meets Flow Matching"
+  },
+  "classification_input_hash": "42c6ab2bc693c72edbcf688791e0730b15993212c65e7b1f52019b721dfc608f"
 }

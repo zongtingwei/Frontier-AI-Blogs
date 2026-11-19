@@ -1,0 +1,53 @@
+{
+  "id": "097954ff25f0833fadfc",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Is Curiosity All You Need? On the Utility of Emergent Behaviours from Curious Exploration",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2109.08603",
+  "canonical_url": "https://arxiv.org/pdf/2109.08603",
+  "final_url": "https://arxiv.org/pdf/2109.08603",
+  "aliases": [
+    "https://arxiv.org/pdf/2109.08603"
+  ],
+  "published_at": "2021-09-17",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2021/097954ff25f0833fadfc",
+  "content_hash": "93fb518dbe4289995ceda15b8cb59ad5d005aa9af6e750450e736074d248528f",
+  "file_hash": "1f5ff59f5092c46163eaa757aa44c5f106aaf851cf66b86689d39ff92a97d9a5",
+  "file_path": "files/1f5ff59f5092c46163eaa757aa44c5f106aaf851cf66b86689d39ff92a97d9a5.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1f5ff59f5092c46163eaa757aa44c5f106aaf851cf66b86689d39ff92a97d9a5",
+      "content_hash": "93fb518dbe4289995ceda15b8cb59ad5d005aa9af6e750450e736074d248528f",
+      "path": "files/1f5ff59f5092c46163eaa757aa44c5f106aaf851cf66b86689d39ff92a97d9a5.pdf",
+      "archived_at": "2026-11-19T05:27:42+00:00"
+    }
+  ],
+  "word_count": 7706,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:42+00:00",
+  "last_checked_at": "2026-11-19T05:27:42+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/is-curiosity-all-you-need-on-the-utility-of-emergent-behaviours-from-curious-exploration"
+  ],
+  "content_updated_at": "2026-11-19T05:27:42+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:42+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "c1f53397ef97691be8035664b7ca24a4e6ae2d87b54be2623c77619309cde640"
+}

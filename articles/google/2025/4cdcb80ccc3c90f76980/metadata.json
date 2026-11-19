@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/research/google-research-scientific-discovery"
   ],
   "content_updated_at": "2026-11-16T15:34:15+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:34:15+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:34:15+00:00",
+  "tag_evidence": {
+    "life-sciences": "Zebrafish Activity Prediction Benchmark (ZAPBench) to measure progress on the problem of predicting cellular-resolution neural activity throughout an entire vertebrate brain"
+  },
+  "classification_input_hash": "61002515e5f9729b2eb36b1d492334134e4c43204277060a6e6eb2da713022a9"
 }

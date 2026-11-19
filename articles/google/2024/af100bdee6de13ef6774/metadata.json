@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/products/sweetwater-film"
   ],
   "content_updated_at": "2026-11-16T15:33:37+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:33:37+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:33:37+00:00",
+  "tag_evidence": {
+    "llm": "We introduce the notion of a generative ghost, an agentic, AI-powered representation of a deceased individual."
+  },
+  "classification_input_hash": "9e101b92cf569c72ae2ea09156b05c75416340ca1b8b0d177ef294a62b46657d"
 }

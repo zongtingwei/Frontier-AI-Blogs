@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations"
   ],
   "content_updated_at": "2026-11-16T15:32:31+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:32:31+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:32:31+00:00",
+  "tag_evidence": {
+    "llm": "we use secure enclaves that encrypt data in RAM at the hardware level. In a world-first pilot, we test this approach by evaluating a proprietary Google DeepMind model (Gemini 2.5 Flash Lite)"
+  },
+  "classification_input_hash": "e6c3826e8af16a8e6c2de4f5ba662bc719c77832b3f911a244242ffff15a24b9"
 }

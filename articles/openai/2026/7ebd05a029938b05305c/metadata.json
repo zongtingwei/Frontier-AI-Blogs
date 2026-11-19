@@ -47,7 +47,13 @@
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
   "content_updated_at": "2026-11-18T04:37:54+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-18T04:37:54+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-18T04:37:54+00:00",
+  "tag_evidence": {
+    "llm": "Today, we are releasing GPT-6.2 Astra and GPT-6.2 Sol, the most capable models we have deployed externally to date."
+  },
+  "classification_input_hash": "71b69e784b94d7d697e0ce5da77e9d77822edb4e0618f92f807031bd40816599"
 }

@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/deepmind-papers-nips-part-2"
   ],
   "content_updated_at": "2026-11-16T15:24:30+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:24:30+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:24:30+00:00",
+  "tag_evidence": {
+    "llm": "We introduce convolutional DRAW, a homogeneous deep generative model achiev- ing state-of-the-art performance in latent variable image modeling."
+  },
+  "classification_input_hash": "f0828f451dddcfd52228b55418ce5dfcf523175f4d152e93c1c8f7aaa516f558"
 }

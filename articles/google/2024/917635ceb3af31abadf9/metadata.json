@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/products/google-responsible-ai-commitment-update"
   ],
   "content_updated_at": "2026-11-16T15:33:03+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:33:03+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:33:03+00:00",
+  "tag_evidence": {
+    "llm": "Building upon Gemini’s multimodal models, we develop several models within the new Med-Gemini family that inherit core capabilities of Gemini and are optimized for medical use via fine-tuning",
+    "life-sciences": "fine-tuned from Gemini, capable of performing a diverse set of medical tasks including medical image classification, VQA, report generation, and genomic risk prediction"
+  },
+  "classification_input_hash": "7759e6667e5d22a07b5ab9733a3fc79b579622d7fc0c73f7091d160b80cf1cb2"
 }

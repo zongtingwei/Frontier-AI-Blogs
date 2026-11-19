@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/gemini-robotics-on-device-brings-ai-to-local-robotic-devices"
   ],
   "content_updated_at": "2026-11-16T15:23:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:46+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:46+00:00",
+  "tag_evidence": {
+    "llm": "we introduce the Gemini Robotics family of embodied AI models, built on top of Gemini 2.0, our most advanced multimodal foundation model"
+  },
+  "classification_input_hash": "01d23bffe4843ab5fe61c69fe78028e6a756eefa24b65a51f8d314fe7d5e404c"
 }

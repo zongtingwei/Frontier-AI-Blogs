@@ -48,7 +48,13 @@
     "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome"
   ],
   "content_updated_at": "2026-11-16T15:23:58+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:58+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:58+00:00",
+  "tag_evidence": {
+    "life-sciences": "takes as input 1 megabase of DNA sequence and predicts thousands of functional genomic tracks up to single base pair resolution across diverse modalities – including gene expression, transcription initiation, chromatin accessibility"
+  },
+  "classification_input_hash": "f3e107988fe38cf81f2ed5edcec658adddc8f39e7450194417c0d896854b5b9c"
 }

@@ -46,7 +46,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:45+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:45+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:45+00:00",
+  "tag_evidence": {
+    "llm": "Veo 3.1 Lite is an addition to the Veo 3 series of video generation systems capable of synthesizing high-quality, high-resolution video with audio from a text prompt or input image."
+  },
+  "classification_input_hash": "f96da2ba886e0988c001de86da7d9ff0982311dba8c23367e60cb7068353408e"
 }

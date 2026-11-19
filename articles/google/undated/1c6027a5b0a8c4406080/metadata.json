@@ -47,7 +47,13 @@
     "https://blog.google/innovation-and-ai/technology/health/check-up-ai-developments-2022"
   ],
   "content_updated_at": "2026-11-16T15:35:17+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:17+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:17+00:00",
+  "tag_evidence": {
+    "life-sciences": "uses novice-acquired “blind sweep” ultrasound videos to estimate gestational age (GA) and fetal malpresentation"
+  },
+  "classification_input_hash": "bfbbad9f5fb0598e72945440b7f966fcc9ff761941d65f43a2547804765298e0"
 }

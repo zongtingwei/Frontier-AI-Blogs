@@ -46,7 +46,15 @@
     "https://blog.google/innovation-and-ai/technology/health/ai-model-cough-disease-detection"
   ],
   "content_updated_at": "2026-11-16T15:33:28+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:33:28+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:33:28+00:00",
+  "tag_evidence": {
+    "llm": "we develop HeAR, a scalable self-supervised learning-based deep learning system using masked autoencoders trained on a large dataset of 313 million two-second long audio clips",
+    "life-sciences": "Through linear probes, we establish HeAR as a state-of-the-art health audio embedding model on a benchmark of 33 health acoustic tasks across 6 datasets."
+  },
+  "classification_input_hash": "429833c307ad94fc8819a588ca525938bdf90414e3bc26b46158af1185a337e5"
 }

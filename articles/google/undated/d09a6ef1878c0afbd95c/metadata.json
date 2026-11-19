@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/alphafold-using-ai-for-scientific-discovery"
   ],
   "content_updated_at": "2026-11-16T15:29:13+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:29:13+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:29:13+00:00",
+  "tag_evidence": {
+    "life-sciences": "a very deep residual convolutional neural network was trained on a non­redundant database of proteins selected from the Protein Data Bank (PDB) to predict the distances between C­beta atoms of different residues"
+  },
+  "classification_input_hash": "7eda5b74fae5995a9b9a85d35a9b9cb90457fc928f5f97005b04236c5806f6d0"
 }

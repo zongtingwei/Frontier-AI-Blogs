@@ -44,7 +44,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:48+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:48+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:48+00:00",
+  "tag_evidence": {
+    "llm": "DiffusionGemma generates tokens using discrete diffusion. This open-weights model is multimodal, handling text, image, and video inputs to generate text output."
+  },
+  "classification_input_hash": "682d522f8ad74c0013f4b689f2bc16975cb1bd6a222f675e80bfa0bcbbe36643"
 }

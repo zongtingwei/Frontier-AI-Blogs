@@ -45,7 +45,13 @@
     "https://hunyuan.tencent.com/blog/100015"
   ],
   "content_updated_at": "2026-11-16T15:21:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:46+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:46+00:00",
+  "tag_evidence": {
+    "llm": "The o1 model series is trained with large-scale reinforcement learning to reason using chain of thought."
+  },
+  "classification_input_hash": "ca4ce6baaed94b25d782f8042e3bb9aa5e8e48b7bab4f52ed73a874bd82732fb"
 }

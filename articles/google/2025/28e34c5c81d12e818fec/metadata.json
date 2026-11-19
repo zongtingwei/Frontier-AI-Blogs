@@ -47,7 +47,15 @@
     "https://blog.google/products-and-platforms/products/gemini/guided-learning-google-gemini"
   ],
   "content_updated_at": "2026-11-16T15:35:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:46+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:46+00:00",
+  "tag_evidence": {
+    "llm": "The arena evaluated a slate of state-of-the-art models: Gemini 2.5 Pro, Claude 3.7 Sonnet, GPT-4o, and OpenAI o3.",
+    "productivity": "our goal is to develop AI for learning that is pedagogically sound and demonstrably effective"
+  },
+  "classification_input_hash": "2e24532762dcc071cf87693fcde336dff1317fc47f0cf9341b578f91c5b91195"
 }

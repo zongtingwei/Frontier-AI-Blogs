@@ -45,7 +45,15 @@
     "https://deepmind.google/blog/introducing-alphaproof-code"
   ],
   "content_updated_at": "2026-11-16T15:21:17+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:17+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:17+00:00",
+  "tag_evidence": {
+    "llm": "AlphaProof Code consists of a human-guided agent for writing Lean specifications of code, a formal semantics of AArch64 machine code, and a team of autonomous prover agents",
+    "productivity": "a framework in which a human user and AI agents collaboratively write Lean [45] specifications of real-world code, and, once the user has vetted a specification, a team of autonomous agents proves that the code satisfies it"
+  },
+  "classification_input_hash": "ea6804157a46ff53fbf5920a35a922bad6cf7e3b3bd591d3e21d28ffd01855c1"
 }

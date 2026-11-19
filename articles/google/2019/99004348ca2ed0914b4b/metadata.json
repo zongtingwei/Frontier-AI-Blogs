@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/using-wavenet-technology-to-reunite-speech-impaired-users-with-their-original-voices"
   ],
   "content_updated_at": "2026-11-16T15:28:46+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:28:46+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:28:46+00:00",
+  "tag_evidence": {
+    "llm": "WaveNet is an autoregressive model that factorizes the joint probability distribution of a waveform"
+  },
+  "classification_input_hash": "2b986088408223cdddedcbb5683041c0564bea36d30180300fddb6612830246c"
 }

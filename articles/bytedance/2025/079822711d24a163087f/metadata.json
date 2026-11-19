@@ -45,7 +45,13 @@
     "https://seed.bytedance.com/en/blog/bytedance-seed-open-sources-veomni-unlocking-any-modality-model-training"
   ],
   "content_updated_at": "2026-11-16T15:36:59+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:36:59+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:36:59+00:00",
+  "tag_evidence": {
+    "llm": "We present VeOmni, a modular and efficient training framework to accelerate the development of omni-modal LLMs."
+  },
+  "classification_input_hash": "d866b6bb3cbb5222a4643c0a2a9fdc762e606e8c8d866793928ae560aea04aac"
 }

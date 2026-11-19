@@ -46,7 +46,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:41+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:41+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:41+00:00",
+  "tag_evidence": {
+    "llm": "The model has primarily been optimized for understanding and interacting with web browsers."
+  },
+  "classification_input_hash": "8f74a6434915f55c0cabbd3187451bf69425abcdf51cfcdd2a38adb7f42a917e"
 }

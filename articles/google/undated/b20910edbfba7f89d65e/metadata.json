@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/products/making-robots-more-helpful-with-language"
   ],
   "content_updated_at": "2026-11-16T15:32:41+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:32:41+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:32:41+00:00",
+  "tag_evidence": {
+    "llm": "we trained a 540-billion parameter, densely activated, Transformer language model, which we call Pathways Language Model (PaLM)."
+  },
+  "classification_input_hash": "3819956476c99b53d5738f280bbc9509e612dc2f953317388986d354c36e9768"
 }

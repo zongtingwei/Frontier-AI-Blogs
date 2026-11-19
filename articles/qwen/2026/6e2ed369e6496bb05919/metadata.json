@@ -45,7 +45,13 @@
     "https://qwen.ai/blog?id=qwen-scope"
   ],
   "content_updated_at": "2026-11-16T15:21:58+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:58+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:58+00:00",
+  "tag_evidence": {
+    "llm": "sparse autoencoders (SAEs) emerging as one of the most promising tools for decomposing model activations into sparse, interpretable feature representations"
+  },
+  "classification_input_hash": "4f9270e805d0a271199a7bdecefcc235b26b9776471ff82a1706ea39b9c800df"
 }

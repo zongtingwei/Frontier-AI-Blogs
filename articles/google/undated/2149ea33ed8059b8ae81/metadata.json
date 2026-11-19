@@ -47,7 +47,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:42+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:42+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:42+00:00",
+  "tag_evidence": {
+    "llm": "Gemini 3 Pro is the next generation in the Gemini series, a suite of highly-capable, natively multimodal, reasoning models."
+  },
+  "classification_input_hash": "819229aad934a66d7cf9c1d651587400bf77d9d2875eb62f9a29b319e4c8cf55"
 }

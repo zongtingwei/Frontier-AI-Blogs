@@ -1,0 +1,57 @@
+{
+  "id": "e3d9e8655d5cd6708308",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemma: Open Models Based on Gemini Research and Technology",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/gemma/gemma-report.pdf"
+  ],
+  "published_at": "2024-02-21",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/e3d9e8655d5cd6708308",
+  "content_hash": "7247ef854a7c73c9bbc75c044db03fc318fce00b3421e5e59fb423fa1754db84",
+  "file_hash": "f8910d5657c8b26d8e3ce98ddbfe798d6f96be236b1e9598cad65736f5578a18",
+  "file_path": "files/f8910d5657c8b26d8e3ce98ddbfe798d6f96be236b1e9598cad65736f5578a18.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "f8910d5657c8b26d8e3ce98ddbfe798d6f96be236b1e9598cad65736f5578a18",
+      "content_hash": "7247ef854a7c73c9bbc75c044db03fc318fce00b3421e5e59fb423fa1754db84",
+      "path": "files/f8910d5657c8b26d8e3ce98ddbfe798d6f96be236b1e9598cad65736f5578a18.pdf",
+      "archived_at": "2026-11-19T05:27:49+00:00"
+    }
+  ],
+  "word_count": 8368,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:49+00:00",
+  "last_checked_at": "2026-11-19T05:27:49+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/2024-ai-extraordinary-progress-advancement"
+  ],
+  "content_updated_at": "2026-11-19T05:27:49+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:49+00:00",
+  "tag_evidence": {
+    "llm": "Gemma outperforms similarly sized open models on 11 out of 18 text-based tasks, and we present comprehensive evaluations of safety and responsibility aspects of the models, alongside a detailed description of model development."
+  },
+  "classification_input_hash": "788334ad63df5d8cab14b74286d4257d398391f732dc80f9e34485069f6f9f72"
+}

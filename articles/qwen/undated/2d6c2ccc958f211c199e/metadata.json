@@ -45,7 +45,13 @@
     "https://qwenlm.github.io/blog/ofa"
   ],
   "content_updated_at": "2026-11-16T15:36:05+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:36:05+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:36:05+00:00",
+  "tag_evidence": {
+    "llm": "We formulate both pretraining and finetuning tasks in a unified sequence-to-sequence abstraction via handcrafted instructions [9, 10] to achieve Task-Agnostic."
+  },
+  "classification_input_hash": "2f759190bce63d0db8c0434c1c8cc25ccc3d5bd3f0dccbbfe0f7ea2f9143206f"
 }

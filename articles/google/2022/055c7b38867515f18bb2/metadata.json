@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/building-interactive-agents-in-video-game-worlds"
   ],
   "content_updated_at": "2026-11-16T15:30:45+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:30:45+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:30:45+00:00",
+  "tag_evidence": {
+    "llm": "language was tokenized and embedded. A multi-modal Transformer combined these inputs and its output was fed to an LSTM memory."
+  },
+  "classification_input_hash": "6f2d1e4e7c65c071504469e59851dc67ebd5c00c18d1c61c1c59b76cef37c738"
 }

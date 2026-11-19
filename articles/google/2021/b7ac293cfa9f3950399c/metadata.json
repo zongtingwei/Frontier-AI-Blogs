@@ -49,7 +49,13 @@
     "https://deepmind.google/blog/unlocking-high-accuracy-differentially-private-image-classification-through-scale"
   ],
   "content_updated_at": "2026-11-16T15:29:55+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:29:55+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:29:55+00:00",
+  "tag_evidence": {
+    "llm": "This paper aims to help structure the risk landscape associated with large-scale Language Models (LMs)."
+  },
+  "classification_input_hash": "2fc765ec5074c9e05bc9d3c8820a9aafb7e84afb6bc95b9d9968f78f23e9fbdb"
 }

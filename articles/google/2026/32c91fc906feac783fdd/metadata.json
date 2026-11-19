@@ -1,0 +1,57 @@
+{
+  "id": "32c91fc906feac783fdd",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Evaluating Language Models for Harmful Manipulation",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2603.25326",
+  "canonical_url": "https://arxiv.org/pdf/2603.25326",
+  "final_url": "https://arxiv.org/pdf/2603.25326",
+  "aliases": [
+    "https://arxiv.org/pdf/2603.25326"
+  ],
+  "published_at": "2026-03-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2026/32c91fc906feac783fdd",
+  "content_hash": "1e5f4c26a9d8ef130cb14d1d336a43927e3a2740e45b4368a2232ef776f67ce4",
+  "file_hash": "652bc508f3020a93ba50a9d9eb6afde18462cea2dc5d358afbfe1072fe088c2c",
+  "file_path": "files/652bc508f3020a93ba50a9d9eb6afde18462cea2dc5d358afbfe1072fe088c2c.pdf",
+  "pages": 66,
+  "extraction_quality": {
+    "pages": 66,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "652bc508f3020a93ba50a9d9eb6afde18462cea2dc5d358afbfe1072fe088c2c",
+      "content_hash": "1e5f4c26a9d8ef130cb14d1d336a43927e3a2740e45b4368a2232ef776f67ce4",
+      "path": "files/652bc508f3020a93ba50a9d9eb6afde18462cea2dc5d358afbfe1072fe088c2c.pdf",
+      "archived_at": "2026-11-19T05:49:26+00:00"
+    }
+  ],
+  "word_count": 24206,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:26+00:00",
+  "last_checked_at": "2026-11-19T05:49:26+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/protecting-people-from-harmful-manipulation"
+  ],
+  "content_updated_at": "2026-11-19T05:49:26+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:26+00:00",
+  "tag_evidence": {
+    "llm": "This paper introduces a framework for evaluating harmful AI manipulation"
+  },
+  "classification_input_hash": "efdddbb034d903403483abcb8a73795825c481356926569ed462262ba6bb60a7"
+}

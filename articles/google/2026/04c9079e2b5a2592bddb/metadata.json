@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models"
   ],
   "content_updated_at": "2026-11-16T15:21:18+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:18+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:18+00:00",
+  "tag_evidence": {
+    "llm": "PARDIG, an artificial intelligence framework based on a spherical graph-mesh transformer architecture that produces near-real-time global precipitation estimates"
+  },
+  "classification_input_hash": "1ec68bc12aa5809815c161545403bfd1ccc84ff9341b6f103f5b55e0ee81fa97"
 }

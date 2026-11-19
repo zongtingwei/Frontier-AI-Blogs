@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think"
   ],
   "content_updated_at": "2026-11-16T15:31:28+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:28+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:28+00:00",
+  "tag_evidence": {
+    "llm": "we introduce Aletheia, a math research agent that iteratively generates, verifies, and revises solutions end-to-end in natural language, leveraging a novel inference-time scaling law based upon Gemini Deep Think"
+  },
+  "classification_input_hash": "a6c507418b644b381c5cfcb8fbed75306afa58ec6a63c4b23f7714609c25d7f4"
 }

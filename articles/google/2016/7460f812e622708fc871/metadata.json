@@ -1,0 +1,53 @@
+{
+  "id": "7460f812e622708fc871",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Memory-Efficient Backpropagation Through Time",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1606.03401",
+  "canonical_url": "https://arxiv.org/pdf/1606.03401",
+  "final_url": "https://arxiv.org/pdf/1606.03401",
+  "aliases": [
+    "https://arxiv.org/pdf/1606.03401"
+  ],
+  "published_at": "2016-06-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2016/7460f812e622708fc871",
+  "content_hash": "7ad490494ec6189eb156e07b45e6f87ce134b659632d4ea72c36936e1292661b",
+  "file_hash": "1e3860b8d62c615f591e767045b428949e33aa6f16d2a058f3f1ecaf2e14e3a9",
+  "file_path": "files/1e3860b8d62c615f591e767045b428949e33aa6f16d2a058f3f1ecaf2e14e3a9.pdf",
+  "pages": 14,
+  "extraction_quality": {
+    "pages": 14,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "1e3860b8d62c615f591e767045b428949e33aa6f16d2a058f3f1ecaf2e14e3a9",
+      "content_hash": "7ad490494ec6189eb156e07b45e6f87ce134b659632d4ea72c36936e1292661b",
+      "path": "files/1e3860b8d62c615f591e767045b428949e33aa6f16d2a058f3f1ecaf2e14e3a9.pdf",
+      "archived_at": "2026-11-19T05:27:15+00:00"
+    }
+  ],
+  "word_count": 7687,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:15+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-nips-part-2"
+  ],
+  "content_updated_at": "2026-11-19T05:27:15+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:15+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "30a3179c820b7e1a36bc5baeb1512c7854e0154a14e705e877408c33c80fedc4"
+}

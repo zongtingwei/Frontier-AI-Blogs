@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/imagine-this-creating-new-visual-concepts-by-recombining-familiar-ones"
   ],
   "content_updated_at": "2026-11-16T15:25:35+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:35+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:35+00:00",
+  "tag_evidence": {
+    "llm": "Once trained, SCAN is capable of multimodal bi-directional inference, generating a diverse set of image samples from symbolic descriptions and vice versa."
+  },
+  "classification_input_hash": "953bd5f28d5522e3e6ed7eb467dd16578523b98dca714aeeee07d1e31f0eb111"
 }

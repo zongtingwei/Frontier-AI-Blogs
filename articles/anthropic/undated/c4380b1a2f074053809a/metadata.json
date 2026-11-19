@@ -10,8 +10,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
-  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
+  "final_url": "https://assets.claude.com/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
   "aliases": [
+    "https://assets.claude.com/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf",
     "https://www-cdn.anthropic.com/files/4zrzovbb/website/097c63b5fe7dd8b14866e1f15bb1910ec713658a.pdf"
   ],
   "published_at": null,
@@ -41,7 +42,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:18:24+00:00",
-  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/claude-fable-5-mythos-5"

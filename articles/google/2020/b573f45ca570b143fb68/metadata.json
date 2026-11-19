@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/health/using-symptoms-search-trends-inform-covid-19-research"
   ],
   "content_updated_at": "2026-11-16T15:35:11+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:11+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:11+00:00",
+  "tag_evidence": {
+    "life-sciences": "Its goal is to help researchers, public health experts and data analysts better understand the impact of COVID-19"
+  },
+  "classification_input_hash": "c909b9156c5aee3fdf790c2743244a0a26aad78d765d3efbcb0c6cd77b6040d4"
 }

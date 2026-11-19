@@ -1,0 +1,58 @@
+{
+  "id": "6ede005f29e10a8a0ab8",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Gemini 2.5 Flash Preview Model Card",
+  "description": null,
+  "url": "https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf",
+  "canonical_url": "https://web.archive.org/web/20250614173040id_/https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf",
+  "final_url": "https://web.archive.org/web/20250614173040id_/https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf",
+    "https://web.archive.org/web/20250614173040id_/https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf"
+  ],
+  "published_at": "2025-06-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/6ede005f29e10a8a0ab8",
+  "content_hash": "a6cad45fe149911bdd1bc2260e3e6971a3d9fbd05f1787497ab7ce5f29c955e4",
+  "file_hash": "e0a339de833714e7a397010f3fae565d23b109ee79e485f98f431b8699e376d7",
+  "file_path": "files/e0a339de833714e7a397010f3fae565d23b109ee79e485f98f431b8699e376d7.pdf",
+  "pages": 9,
+  "extraction_quality": {
+    "pages": 9,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e0a339de833714e7a397010f3fae565d23b109ee79e485f98f431b8699e376d7",
+      "content_hash": "a6cad45fe149911bdd1bc2260e3e6971a3d9fbd05f1787497ab7ce5f29c955e4",
+      "path": "files/e0a339de833714e7a397010f3fae565d23b109ee79e485f98f431b8699e376d7.pdf",
+      "archived_at": "2026-11-19T05:49:02+00:00"
+    }
+  ],
+  "word_count": 2356,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-19T05:49:02+00:00",
+  "last_checked_at": "2026-11-19T05:49:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025"
+  ],
+  "content_updated_at": "2026-11-19T05:49:02+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:02+00:00",
+  "tag_evidence": {
+    "llm": "Gemini 2.5 Flash Preview is the next iteration in the Gemini 2.0 series of models, a suite of highly-capable, natively multimodal, reasoning models"
+  },
+  "classification_input_hash": "605daee8b344acbce2a7eccf5247dd813b4b58d025f727cb992d499a60288a9d"
+}

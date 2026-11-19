@@ -2,7 +2,7 @@
 
 [Blog index](README.md) · [中文](../../zh/openai/reports.md)
 
-**214 reports** · PDFs, original text and bilingual summaries
+**215 reports** · PDFs, original text and bilingual summaries
 
 [Official system cards](https://deploymentsafety.openai.com/)
 
@@ -17,7 +17,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/README.en.md) | Other | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
+| 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card: Safety Evaluation Report for a Cybersecurity-Specialized Model](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
 | 2026-11-04 | [ChatGPT Images 2.6 System Card: Safety Evaluations of Sunburst and Flare](../../../articles/openai/2026/908cdd2f363a7c16989b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum: Biological Capability Evaluations and Deployment Safeguards for a Frontier Life Sciences Reasoning Model](../../../articles/openai/2026/5192656040346573963c/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |
@@ -110,7 +110,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-11-16 | [OpenAI CSAM Image Classifier Model Card](../../../articles/openai/2026/0998a08dbbc122aacc34/README.en.md) | Other | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
+| 2026-11-16 | [OpenAI CSAM Image Classifier Model Card](../../../articles/openai/2026/0998a08dbbc122aacc34/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
 | 2026-04-22 | [OpenAI Privacy Filter Model Card: Bidirectional PII Detection and Redaction](../../../articles/openai/2026/810156873e44dc3ac30e/README.en.md) | LLMs · Productivity | [PDF](../../../articles/openai/2026/810156873e44dc3ac30e/files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf?raw=1) |
 
 </details>
@@ -150,7 +150,7 @@
 | 2026-04-30 | [HealthBench Professional: Evaluating Medical Language Models on Real Clinician Conversations](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/openai/2026/9e8fa1a69e9ead62f7d3/files/ac61ef9d93b93e827e6543e7449d51381539a4bd37dbfa90e7e48b5fd235a628.pdf?raw=1) |
 | 2026-04-23 | [GeneBench: A Benchmark for Multi-Stage Genomics Inference Agents](../../../articles/openai/2026/76f06c4ec53655180f9d/README.en.md) | LLMs · Productivity · Life sciences | [PDF](../../../articles/openai/2026/76f06c4ec53655180f9d/files/85b64c95d938cbe54ff9d6c2279fa88a0421f908b953d9a245c88d083e6b9bdb.pdf?raw=1) |
 | 2026-03-16 | [AI Agents' Vulnerability to Indirect Prompt Injection: A Large-Scale Public Competition](../../../articles/openai/2026/0294688d48baf8e6ff81/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/0294688d48baf8e6ff81/files/98a028477662b0410c6740f47ce940be6c6045ba8a879b659e91967cbf56f44d.pdf?raw=1) |
-| 2026-03-05 | [Reasoning Models Struggle to Control their Chains of Thought](../../../articles/openai/2026/950c18796bb736c13418/README.en.md) | Other | [PDF](../../../articles/openai/2026/950c18796bb736c13418/files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf?raw=1) |
+| 2026-03-05 | [Reasoning Models Struggle to Control their Chains of Thought](../../../articles/openai/2026/950c18796bb736c13418/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/950c18796bb736c13418/files/0739b5d4b8da2d1b9956216e7111ceaa1625d232ec137cc6cd3cf8658eaafb0f.pdf?raw=1) |
 
 </details>
 
@@ -334,7 +334,7 @@
 </details>
 
 <details>
-<summary><strong>Undated</strong> · 47 reports</summary>
+<summary><strong>Undated</strong> · 48 reports</summary>
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
@@ -375,6 +375,7 @@
 | Undated | [Using Demonstrations to Ease Sparse-Reward Exploration in Reinforcement Learning](../../../articles/openai/undated/46490f478447a99f8aad/README.en.md) | Other | [PDF](../../../articles/openai/undated/46490f478447a99f8aad/files/d28ea1cd0d2644378a576d825d9e1ca9af1d23714bc5cde1f5b5ff8ff2fe09a1.pdf?raw=1) |
 | Undated | [Weak-to-Strong Generalization: Can Weak Supervision Elicit Strong Model Capabilities?](../../../articles/openai/undated/429b485cb82e3bfdc250/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/429b485cb82e3bfdc250/files/1f655c3d9a5cfaab535e2c0b1901b56dd9260c15a79ac6b237ef548c03041098.pdf?raw=1) |
 | Undated | [OpenAI's Approach to External Red Teaming: Process Design and Practical Lessons](../../../articles/openai/undated/4108575ec872080ed1d7/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/4108575ec872080ed1d7/files/74c90c81680caee9b808369d0001318a3d7f936b6c6adecec1560d2aefa1c858.pdf?raw=1) |
+| Undated | [OpenAI: Periodic Summary of Internal-Use Catastrophic-Risk Assessments](../../../articles/openai/undated/3c7212bcbffa8d3e3c0d/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/3c7212bcbffa8d3e3c0d/files/12d14ae95ef84f19b5090c16d0cf26a506637065f00eafe200841e86068c20b4.pdf?raw=1) |
 | Undated | [The GPT-2 Report: Unsupervised Multitask Learning Through Language Modeling](../../../articles/openai/undated/3c62359064baa28a7743/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/3c62359064baa28a7743/files/d9d852e2894556e73f53cb22b7c605a9643d6f0b19bf604b429ed6192fa24f4e.pdf?raw=1) |
 | Undated | [Generative Pretraining from Pixels: Learning and Evaluating iGPT Image Representations](../../../articles/openai/undated/37b1c9a41d5c3da582c2/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/37b1c9a41d5c3da582c2/files/8e3de687b931a494f8b0289dd8d267373df30a04a947ce0aca3c4b69c4a49c90.pdf?raw=1) |
 | Undated | [GPT-Red: Automated Red Teaming and Stronger Prompt-Injection Defenses Through Large-Scale Self-Play](../../../articles/openai/undated/2debdd27b31ac729dfc7/README.en.md) | LLMs | [PDF](../../../articles/openai/undated/2debdd27b31ac729dfc7/files/0213c92bfaff5d0f745e02d6131af51675aae89c3383bc2d2ad87835cf282498.pdf?raw=1) |

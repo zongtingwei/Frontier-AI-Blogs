@@ -45,7 +45,13 @@
     "https://seed.bytedance.com/en/blog/23-papers-featured-2-interactive-sessions-bytedance-seed-invites-you-to-iclr-2025"
   ],
   "content_updated_at": "2026-11-16T15:38:01+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:38:01+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:38:01+00:00",
+  "tag_evidence": {
+    "llm": "an empirical and systematic examination of VQGANs, leading to a modernized VQGAN"
+  },
+  "classification_input_hash": "32189d7a5c7b2b3a9a5c66396664f1be35183b55e2098b916fd8cf625f2a89c9"
 }

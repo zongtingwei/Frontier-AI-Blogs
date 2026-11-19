@@ -45,7 +45,13 @@
     "https://seed.bytedance.com/en/blog/bytedance-released-image-editing-model-seededit-3-0-enhanced-image-consistency-and-usability-rate"
   ],
   "content_updated_at": "2026-11-16T15:22:06+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:22:06+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:22:06+00:00",
+  "tag_evidence": {
+    "llm": "we introduce a joint learning pipeline for computing a diffusion loss and a reward loss"
+  },
+  "classification_input_hash": "a2a99a5cf2552e819d4402d52c601843acef46a5d9f1ad33d0d454cacd5daeda"
 }

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/updating-the-frontier-safety-framework"
   ],
   "content_updated_at": "2026-11-16T15:23:38+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:38+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:38+00:00",
+  "tag_evidence": {
+    "llm": "The Frontier Safety Framework is a set of protocols that aims to address severe risks that may arise from powerful capabilities of foundation models."
+  },
+  "classification_input_hash": "371f441c62e81be48ec4829af4f1c7299388198538c2493109393ba9ad0f32c0"
 }

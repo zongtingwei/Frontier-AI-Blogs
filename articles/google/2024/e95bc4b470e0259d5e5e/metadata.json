@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/technology/health/google-ai-health-equity"
   ],
   "content_updated_at": "2026-11-16T15:35:49+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:49+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:49+00:00",
+  "tag_evidence": {
+    "llm": "conduct a large-scale empirical case study with the Med-PaLM 2 LLM",
+    "life-sciences": "EquityMedQA, a collection of seven datasets enriched for adversarial queries"
+  },
+  "classification_input_hash": "7257063c5b954bd5dad13dbaec53ec7309410077f80106fc85315749d311d1a6"
 }

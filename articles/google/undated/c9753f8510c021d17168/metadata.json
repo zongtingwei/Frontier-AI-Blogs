@@ -47,7 +47,13 @@
     "https://blog.google/innovation-and-ai/technology/health/tuberculosis-screening-ai-io-2021"
   ],
   "content_updated_at": "2026-11-16T15:35:16+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:16+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:16+00:00",
+  "tag_evidence": {
+    "life-sciences": "We developed a DLS to detect active pulmonary TB on CXRs, which generalized to patient populations from 5 different regions of the world"
+  },
+  "classification_input_hash": "c2b0ff5d0204013d766ca26fcaf428b53a8381b879c36b867f987f0f50b28253"
 }

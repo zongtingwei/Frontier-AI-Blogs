@@ -1,0 +1,57 @@
+{
+  "id": "8bab9955d6f741026f73",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents",
+  "description": null,
+  "url": "https://auto-rt.github.io/static/pdf/AutoRT.pdf",
+  "canonical_url": "https://auto-rt.github.io/static/pdf/AutoRT.pdf",
+  "final_url": "https://auto-rt.github.io/static/pdf/AutoRT.pdf",
+  "aliases": [
+    "https://auto-rt.github.io/static/pdf/AutoRT.pdf"
+  ],
+  "published_at": "2024-07-02",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2024/8bab9955d6f741026f73",
+  "content_hash": "23744acd3d6c41c0aec92d8718b45b06ebe9aed0f86d6f23ca46c45b3bda8083",
+  "file_hash": "68bb452c8142363433f26c8eaa495638b30cb2dcb2a53ec9ebbe797ff835ddc2",
+  "file_path": "files/68bb452c8142363433f26c8eaa495638b30cb2dcb2a53ec9ebbe797ff835ddc2.pdf",
+  "pages": 26,
+  "extraction_quality": {
+    "pages": 26,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "68bb452c8142363433f26c8eaa495638b30cb2dcb2a53ec9ebbe797ff835ddc2",
+      "content_hash": "23744acd3d6c41c0aec92d8718b45b06ebe9aed0f86d6f23ca46c45b3bda8083",
+      "path": "files/68bb452c8142363433f26c8eaa495638b30cb2dcb2a53ec9ebbe797ff835ddc2.pdf",
+      "archived_at": "2026-11-19T05:27:15+00:00"
+    }
+  ],
+  "word_count": 12252,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:15+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/shaping-the-future-of-advanced-robotics"
+  ],
+  "content_updated_at": "2026-11-19T05:27:15+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:15+00:00",
+  "tag_evidence": {
+    "llm": "AutoRT leverages vision-language models (VLMs) for scene understanding and grounding, and further uses large language models (LLMs) for proposing diverse and novel instructions to be performed by a fleet of robots."
+  },
+  "classification_input_hash": "3c7ddb98f05e184c84df62750672366847d96b749179e45e46aa03b1d0223cd3"
+}

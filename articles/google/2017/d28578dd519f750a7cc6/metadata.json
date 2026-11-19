@@ -1,0 +1,53 @@
+{
+  "id": "d28578dd519f750a7cc6",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "FeUdal Networks for Hierarchical Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1703.01161",
+  "canonical_url": "https://arxiv.org/pdf/1703.01161",
+  "final_url": "https://arxiv.org/pdf/1703.01161",
+  "aliases": [
+    "https://arxiv.org/pdf/1703.01161"
+  ],
+  "published_at": "2017-03-06",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/d28578dd519f750a7cc6",
+  "content_hash": "9b42b06b5e189215fef6e0a26e6120d0b3430875524800ae9bceb7f21f4a3218",
+  "file_hash": "edba899be9381aaba69f71467e83fe64aac5bc4a61a779a8ecbaafa270c60e48",
+  "file_path": "files/edba899be9381aaba69f71467e83fe64aac5bc4a61a779a8ecbaafa270c60e48.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "edba899be9381aaba69f71467e83fe64aac5bc4a61a779a8ecbaafa270c60e48",
+      "content_hash": "9b42b06b5e189215fef6e0a26e6120d0b3430875524800ae9bceb7f21f4a3218",
+      "path": "files/edba899be9381aaba69f71467e83fe64aac5bc4a61a779a8ecbaafa270c60e48.pdf",
+      "archived_at": "2026-11-19T05:27:46+00:00"
+    }
+  ],
+  "word_count": 8736,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:46+00:00",
+  "last_checked_at": "2026-11-19T05:27:46+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
+  ],
+  "content_updated_at": "2026-11-19T05:27:46+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:46+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "436aac3d45d05985b2ec20d4b72b603071df6964437d947a75e67b1b204e036a"
+}

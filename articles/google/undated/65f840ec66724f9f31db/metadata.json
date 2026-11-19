@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference"
   ],
   "content_updated_at": "2026-11-16T15:36:12+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:36:12+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:36:12+00:00",
+  "tag_evidence": {
+    "llm": "We demonstrate that PATHWAYS can achieve performance parity (∼ 100% accelerator utilization) with state-of-the-art systems when running SPMD computations over 2048 TPUs"
+  },
+  "classification_input_hash": "6471457211e906f1f41251b0e2528b2f6724046df507f0d1acdc4cb198d4f5ee"
 }

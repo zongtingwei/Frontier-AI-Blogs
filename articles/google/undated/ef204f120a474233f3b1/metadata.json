@@ -50,7 +50,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:32+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:32+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:32+00:00",
+  "tag_evidence": {
+    "llm": "Gemini 4 Argon was evaluated across a range of benchmarks, including agentic coding,\nML engineering, computer use, knowledge work, science and math, multimodal\ncapabilities, long-context and cybersecurity."
+  },
+  "classification_input_hash": "7278238dba8b80d3e12767ed922f02cdca90b408c8564839ecfa6f240a542e86"
 }

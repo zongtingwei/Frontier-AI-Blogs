@@ -46,7 +46,15 @@
     "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms"
   ],
   "content_updated_at": "2026-11-16T15:21:18+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:18+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:18+00:00",
+  "tag_evidence": {
+    "llm": "an evolutionary coding agent that substantially enhances capabilities of state-of-the-art LLMs on highly challenging tasks",
+    "productivity": "AlphaEvolve developed a more efficient scheduling algorithm for data centers, found a functionally equivalent simplification in the circuit design of hardware accelerators"
+  },
+  "classification_input_hash": "4cd3493225b808fe7c3ce52e3f4c113ef693b1e4d91d98a38b66fece4eb26e6a"
 }

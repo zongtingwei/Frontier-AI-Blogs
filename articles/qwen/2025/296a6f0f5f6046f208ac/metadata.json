@@ -1,0 +1,58 @@
+{
+  "id": "296a6f0f5f6046f208ac",
+  "publisher": "qwen",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Qwen2.5-Omni Technical Report",
+  "description": null,
+  "url": "https://github.com/QwenLM/Qwen2.5-Omni/blob/main/assets/Qwen2.5_Omni.pdf",
+  "canonical_url": "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/assets/Qwen2.5_Omni.pdf",
+  "final_url": "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/assets/Qwen2.5_Omni.pdf",
+  "aliases": [
+    "https://github.com/QwenLM/Qwen2.5-Omni/blob/main/assets/Qwen2.5_Omni.pdf",
+    "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/assets/Qwen2.5_Omni.pdf"
+  ],
+  "published_at": "2025-03-26",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/qwen/2025/296a6f0f5f6046f208ac",
+  "content_hash": "6a20560c3786685b747a2d61b4350061c9800a964108455d456d38cbcb3954ab",
+  "file_hash": "e0c9e0042ad20bc0c95cbbfc96f63f4ff1f28727c5b32973e7fd597557b6b15f",
+  "file_path": "files/e0c9e0042ad20bc0c95cbbfc96f63f4ff1f28727c5b32973e7fd597557b6b15f.pdf",
+  "pages": 20,
+  "extraction_quality": {
+    "pages": 20,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "e0c9e0042ad20bc0c95cbbfc96f63f4ff1f28727c5b32973e7fd597557b6b15f",
+      "content_hash": "6a20560c3786685b747a2d61b4350061c9800a964108455d456d38cbcb3954ab",
+      "path": "files/e0c9e0042ad20bc0c95cbbfc96f63f4ff1f28727c5b32973e7fd597557b6b15f.pdf",
+      "archived_at": "2026-11-19T05:28:21+00:00"
+    }
+  ],
+  "word_count": 10396,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:50+00:00",
+  "first_archived_at": "2026-11-19T05:28:21+00:00",
+  "last_checked_at": "2026-11-19T05:28:21+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://qwenlm.github.io/blog/qwen2.5-omni"
+  ],
+  "content_updated_at": "2026-11-19T05:28:21+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:21+00:00",
+  "tag_evidence": {
+    "llm": "we present Qwen2.5-Omni, an end-to-end multimodal model designed to perceive diverse modalities, including text, images, audio, and video"
+  },
+  "classification_input_hash": "0f696977aadb9501e6157a8e20cb04bd35cf632ae3ea9dade418446f71b91adb"
+}

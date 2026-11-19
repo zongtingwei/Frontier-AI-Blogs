@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/population-based-training-of-neural-networks"
   ],
   "content_updated_at": "2026-11-16T15:27:00+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:27:00+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:27:00+00:00",
+  "tag_evidence": {
+    "llm": "we apply PBT to optimising state-of-the-art language models, transformer networks (Vaswani et al., 2017), for machine translation task"
+  },
+  "classification_input_hash": "e1856f671e599083311098e0480afcd46c160c45e239f52ad2b1e1bb8eb0d997"
 }

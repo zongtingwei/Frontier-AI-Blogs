@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepmind-papers-nips-part-3"
   ],
   "content_updated_at": "2026-11-16T15:23:54+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:54+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:54+00:00",
+  "tag_evidence": {
+    "llm": "These models appear promising for applications such as language modeling and machine translation. However, they scale poorly in both space and time as the amount of memory grows"
+  },
+  "classification_input_hash": "321cd7dd32676905d8566fbe50592a9be72bf11b2d7998748a284f71a00b11c7"
 }

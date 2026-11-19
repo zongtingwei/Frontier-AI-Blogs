@@ -45,7 +45,13 @@
     "https://alignment.anthropic.com/2026/homeopathic-learning"
   ],
   "content_updated_at": "2026-11-16T15:20:34+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:34+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:34+00:00",
+  "tag_evidence": {
+    "llm": "We study homeopathic learning, a phenomenon where poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added."
+  },
+  "classification_input_hash": "d673cde9b9caa54691ac60b36a8641409c1e32180082651ba68f542a0763575e"
 }

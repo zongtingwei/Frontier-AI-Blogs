@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/technology/health/improving-breast-cancer-screening"
   ],
   "content_updated_at": "2026-11-16T15:35:20+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:20+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:20+00:00",
+  "tag_evidence": {
+    "life-sciences": "Given a gigapixel pathology image (slide 1 ), the goal is to classify if the image contains tumor and localize the tumors for a pathologist’s review."
+  },
+  "classification_input_hash": "2318c1aec5aaa8e303687dfda7bb0976af0cb9a3ed60505ebd2b12831bb7831e"
 }

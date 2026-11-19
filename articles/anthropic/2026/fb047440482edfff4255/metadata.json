@@ -45,7 +45,15 @@
     "https://www.anthropic.com/research/Claude-accelerates-protein-design"
   ],
   "content_updated_at": "2026-11-16T15:19:26+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:19:26+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:19:26+00:00",
+  "tag_evidence": {
+    "llm": "Claude Science was given the raw files and prompts of one to three short sentences.",
+    "productivity": "That processing recurs with every sample, stands between each experiment and subsequent iteration, and carries a cost that grows with the number of samples."
+  },
+  "classification_input_hash": "54499468f7cd8720e24e9b77e4e207802d04ea4af6d00fe8029c8706a61859c3"
 }

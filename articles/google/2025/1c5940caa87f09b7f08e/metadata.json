@@ -1,0 +1,53 @@
+{
+  "id": "1c5940caa87f09b7f08e",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.08924",
+  "canonical_url": "https://arxiv.org/pdf/2512.08924",
+  "final_url": "https://arxiv.org/pdf/2512.08924",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.08924"
+  ],
+  "published_at": "2025-12-10",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/1c5940caa87f09b7f08e",
+  "content_hash": "290cad86c659e0ee8d43aa0053cdc90908fd5bcd432d282d35b3723cd987ec9b",
+  "file_hash": "b8bb0a667a7c4e6d4206585adaca6711e1d900678e8fa0a80061e4c2535bc452",
+  "file_path": "files/b8bb0a667a7c4e6d4206585adaca6711e1d900678e8fa0a80061e4c2535bc452.pdf",
+  "pages": 17,
+  "extraction_quality": {
+    "pages": 17,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "b8bb0a667a7c4e6d4206585adaca6711e1d900678e8fa0a80061e4c2535bc452",
+      "content_hash": "290cad86c659e0ee8d43aa0053cdc90908fd5bcd432d282d35b3723cd987ec9b",
+      "path": "files/b8bb0a667a7c4e6d4206585adaca6711e1d900678e8fa0a80061e4c2535bc452.pdf",
+      "archived_at": "2026-11-19T05:27:47+00:00"
+    }
+  ],
+  "word_count": 9189,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:47+00:00",
+  "last_checked_at": "2026-11-19T05:27:47+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/d4rt-teaching-ai-to-see-the-world-in-four-dimensions"
+  ],
+  "content_updated_at": "2026-11-19T05:27:47+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:47+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "8a7ede60ca9cf42162eff9e56d9de7feef52c81aa1ab686c2b4ebeda5f61adee"
+}

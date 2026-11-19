@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3"
   ],
   "content_updated_at": "2026-11-16T15:37:20+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:37:20+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:37:20+00:00",
+  "tag_evidence": {
+    "llm": "State-of-the-art AI weather models have shown impressive medium-range forecast skill and computational efficiency"
+  },
+  "classification_input_hash": "e74eabe2d7d113e53b81e305cd1fafbe0d2eac54a089bad23e4d159d813e8c7f"
 }

@@ -475,5 +475,62 @@
     "last_error": "incomplete extraction: 0 words",
     "path": "articles/google/2020/8385b176c5b7c9a52330",
     "exclusion_reason": "Media-only feed asset with no blog text"
+  },
+  "dbc8e9cacc7f3ff00257": {
+    "id": "dbc8e9cacc7f3ff00257",
+    "source": "openai",
+    "publisher": "openai",
+    "status": "pending",
+    "first_seen_at": "2026-11-13T05:03:06+00:00",
+    "url": "https://openai.com/index/inworld-ai-DO-NOT-PUBLISH",
+    "discovered_via": [
+      "https://openai.com/news/rss.xml",
+      "https://openai.com/sitemap.xml/startup/"
+    ],
+    "sitemap_lastmod": "2025-09-11T00:24:58.121Z",
+    "title": "Creating next-gen characters",
+    "published_at": "2023-01-01",
+    "last_attempt_at": "2026-11-19T04:18:24+00:00",
+    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/inworld-ai-DO-NOT-PUBLISH",
+    "path": "articles/openai/2023/dbc8e9cacc7f3ff00257",
+    "feed_published_at": "2023-01-01",
+    "date_source": "official_feed",
+    "aliases": [],
+    "exclusion_reason": "Unpublished placeholder URL; the official route returns 404."
+  },
+  "b522b06b102381ec85d5": {
+    "id": "b522b06b102381ec85d5",
+    "source": "anthropic",
+    "publisher": "anthropic",
+    "status": "pending",
+    "first_seen_at": "2026-11-13T05:03:14+00:00",
+    "url": "https://www.anthropic.com/path-to-hope",
+    "discovered_via": [
+      "https://www.anthropic.com/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-10-10T17:15:14.000Z",
+    "last_attempt_at": "2026-11-19T04:18:24+00:00",
+    "last_error": "incomplete extraction: 11 words",
+    "path": "articles/anthropic/undated/b522b06b102381ec85d5",
+    "date_needs_recheck": true,
+    "aliases": [],
+    "exclusion_reason": "Official campaign landing page that links to published work."
+  },
+  "051f8d0d704769a5016d": {
+    "id": "051f8d0d704769a5016d",
+    "source": "google-gemini",
+    "publisher": "google",
+    "status": "pending",
+    "first_seen_at": "2026-11-17T05:10:04+00:00",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/ask-a-scientist",
+    "discovered_via": [
+      "https://blog.google/en-us/sitemap.xml"
+    ],
+    "sitemap_lastmod": "2026-11-16",
+    "aliases": [],
+    "last_attempt_at": "2026-11-19T04:18:24+00:00",
+    "last_error": "incomplete extraction: 25 words",
+    "path": "articles/google/undated/051f8d0d704769a5016d",
+    "exclusion_reason": "Official series landing page without article text or a publication date."
   }
 }

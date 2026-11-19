@@ -47,7 +47,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:26+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:26+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:26+00:00",
+  "tag_evidence": {
+    "llm": "Gemini 4 Hydrogen did not show a material increase in general capability under our MCC assessment compared with Gemini 4 Argon"
+  },
+  "classification_input_hash": "57778c2a8e94fbab08266168632f54acdc19094d7f2b55db947bac5cf9a12c1f"
 }

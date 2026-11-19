@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepminds-work-in-2016-a-round-up"
   ],
   "content_updated_at": "2026-11-16T15:24:07+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:24:07+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:24:07+00:00",
+  "tag_evidence": {
+    "llm": "This work explores conditional image generation with a new image density model based on the PixelCNN architecture."
+  },
+  "classification_input_hash": "b292404386247b28d900bca9088b5afa5fdf7d90f8ef240d65e652d1f75f2200"
 }

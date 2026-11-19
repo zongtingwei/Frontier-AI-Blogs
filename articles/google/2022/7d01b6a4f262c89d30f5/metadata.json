@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/building-safer-dialogue-agents"
   ],
   "content_updated_at": "2026-11-16T15:31:09+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:09+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:09+00:00",
+  "tag_evidence": {
+    "llm": "Improving alignment of dialogue agents via targeted human judgements"
+  },
+  "classification_input_hash": "a642b1822deaaa074c8ca5d5cd5d4a8f416a42dde60790c91d46a146b22d8610"
 }

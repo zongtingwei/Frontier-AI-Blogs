@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots"
   ],
   "content_updated_at": "2026-11-16T15:32:04+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:32:04+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:32:04+00:00",
+  "tag_evidence": {
+    "llm": "We report evaluations of our latest Gemini Robotics Embodied Reasoning (ER-2) model on this benchmark."
+  },
+  "classification_input_hash": "5020cc1c8d08d9afc6770d62c2a9c0a7484bb48f33e0d63db649cae177466eb5"
 }

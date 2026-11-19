@@ -1,0 +1,57 @@
+{
+  "id": "9d6af6cae33a93b6249b",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Mathematical discoveries from program search with large language models",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/Mathematical-discoveries-from-program-search-with-large-language-models.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/Mathematical-discoveries-from-program-search-with-large-language-models.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/Mathematical-discoveries-from-program-search-with-large-language-models.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/Mathematical-discoveries-from-program-search-with-large-language-models.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/9d6af6cae33a93b6249b",
+  "content_hash": "fb5edb76a563d151bf4d97a79460b2b5929ac609f37f6b240001990caf3a5ec5",
+  "file_hash": "bfb903bf99a6ad6633e2f12869ddd9fb2abcb8babfa83783b6aaa41f62b91fd0",
+  "file_path": "files/bfb903bf99a6ad6633e2f12869ddd9fb2abcb8babfa83783b6aaa41f62b91fd0.pdf",
+  "pages": 64,
+  "extraction_quality": {
+    "pages": 64,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "bfb903bf99a6ad6633e2f12869ddd9fb2abcb8babfa83783b6aaa41f62b91fd0",
+      "content_hash": "fb5edb76a563d151bf4d97a79460b2b5929ac609f37f6b240001990caf3a5ec5",
+      "path": "files/bfb903bf99a6ad6633e2f12869ddd9fb2abcb8babfa83783b6aaa41f62b91fd0.pdf",
+      "archived_at": "2026-11-19T05:27:15+00:00"
+    }
+  ],
+  "word_count": 28372,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:15+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models"
+  ],
+  "content_updated_at": "2026-11-19T05:27:15+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:15+00:00",
+  "tag_evidence": {
+    "llm": "New prompts are created by “best-shot prompting” from the programs database, and are then fed to the LLM to generate a new program."
+  },
+  "classification_input_hash": "793036f7c0e693552d853cc3df8bca9199a3d60df928e9fbb0d0487e99dda369"
+}

@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark"
   ],
   "content_updated_at": "2026-11-16T15:36:55+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:36:55+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:36:55+00:00",
+  "tag_evidence": {
+    "llm": "We introduce the Multimodal Knowledge Agent (MKA) benchmark, which measures how well autonomous agents perform end-to-end professional knowledge work that depends on visual understanding.",
+    "productivity": "Each task requires an agent to extract and combine information from multiple visually dense files, such as CAD blueprints, electronics schematics, radiographs, complex charts and geospatial maps, and to produce a standalone deliverable"
+  },
+  "classification_input_hash": "fe2c3925620e3c5435e309b4196c90e4e290cd87237550d357a2c6c27b5ab316"
 }

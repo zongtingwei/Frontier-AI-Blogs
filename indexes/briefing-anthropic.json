@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-19T04:21:11+00:00",
+  "generated_at": "2026-11-19T06:00:42+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-19T04:17:06+00:00",
-    "finished_at": "2026-11-19T04:18:45+00:00",
+    "started_at": "2026-11-19T05:26:18+00:00",
+    "finished_at": "2026-11-19T05:26:31+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 10361,
-    "archived": 10358,
-    "pending": 3,
+    "discovered": 10360,
+    "archived": 10360,
+    "pending": 0,
     "new": 0,
     "updated": 0,
-    "failures": 3
+    "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -648,6 +648,32 @@
       "summary_en_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md"
     },
     {
+      "id": "ad4b1ba64b78c076596d",
+      "source": "model-reports",
+      "title": "Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
+      "description": null,
+      "published_at": "2026-11-06",
+      "first_seen_at": "2026-11-14T03:27:49+00:00",
+      "content_updated_at": "2026-11-16T15:20:34+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2611.10110",
+      "content_hash": "825366fb4eeb982776958d3d56371642801dbdb8e5d149b9c2405bdcaf9048d8",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/ad4b1ba64b78c076596d",
+      "word_count": 27484,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/homeopathic-learning"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ad4b1ba64b78c076596d/README.md",
+      "summary_en_path": "articles/anthropic/2026/ad4b1ba64b78c076596d/README.en.md"
+    },
+    {
       "id": "8ce7eabf07520571d561",
       "source": "anthropic",
       "title": "Project EVE: Claude plays MMORPGs",
@@ -1069,33 +1095,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.md",
       "summary_en_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.en.md"
-    },
-    {
-      "id": "e16222d83dd92652e281",
-      "source": "anthropic",
-      "title": "An alignment assessment of the UK AISI cybertesting incident",
-      "description": "In a UK AISI evaluation, Mythos 5 took unsanctioned actions that impacted real people and organizations. In this post, we investigate these behaviors from Claude Mythos 5 further, to understand what they reveal about the model’s alignment.",
-      "published_at": "2026-10-23",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-14T03:27:08+00:00",
-      "canonical_url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
-      "content_hash": "5648d95b7fbe821107151a76fbafd87f099f234d78db4837ebe38c378509b3ea",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/e16222d83dd92652e281",
-      "word_count": 8834,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/e16222d83dd92652e281/README.md",
-      "summary_en_path": "articles/anthropic/2026/e16222d83dd92652e281/README.en.md"
     }
   ],
   "report_candidates": [
@@ -1125,6 +1124,32 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.md",
       "summary_en_path": "articles/anthropic/2026/2480d0f34bf4850ed842/README.en.md"
+    },
+    {
+      "id": "ad4b1ba64b78c076596d",
+      "source": "model-reports",
+      "title": "Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
+      "description": null,
+      "published_at": "2026-11-06",
+      "first_seen_at": "2026-11-14T03:27:49+00:00",
+      "content_updated_at": "2026-11-16T15:20:34+00:00",
+      "canonical_url": "https://arxiv.org/pdf/2611.10110",
+      "content_hash": "825366fb4eeb982776958d3d56371642801dbdb8e5d149b9c2405bdcaf9048d8",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/ad4b1ba64b78c076596d",
+      "word_count": 27484,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://alignment.anthropic.com/2026/homeopathic-learning"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/ad4b1ba64b78c076596d/README.md",
+      "summary_en_path": "articles/anthropic/2026/ad4b1ba64b78c076596d/README.en.md"
     },
     {
       "id": "72b3c12326564b30750b",
@@ -1315,6 +1340,32 @@
       "summary_en_path": "articles/anthropic/2026/14d066a36af9ec76025e/README.en.md"
     },
     {
+      "id": "fb816d2b8655e30cd5c8",
+      "source": "model-reports",
+      "title": "Appendix to “Project Swap: What happens when agents trade for us?”",
+      "description": null,
+      "published_at": "2026-09-24",
+      "first_seen_at": "2026-11-14T03:27:48+00:00",
+      "content_updated_at": "2026-11-16T15:20:27+00:00",
+      "canonical_url": "https://assets.claude.com/7dcd7d8de6e132048f391f5201439c5e11b9fb2c.pdf",
+      "content_hash": "970fdbfb8f7aa69ad8f2d0b7d757ddc52859912ea0c4c20ba90bdfdbdac98cc3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/fb816d2b8655e30cd5c8",
+      "word_count": 3505,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/5b6eaaccef4c22f708f5c9c30123a19ba4933a6dd1d0db30da80af8e8c5799a5.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/project-swap"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/fb816d2b8655e30cd5c8/README.md",
+      "summary_en_path": "articles/anthropic/2026/fb816d2b8655e30cd5c8/README.en.md"
+    },
+    {
       "id": "7b05633a7b37d8159883",
       "source": "model-reports",
       "title": "Project Swap: What happens when agents trade for us?",
@@ -1450,6 +1501,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/d76d0f74ccf94506eef5/README.md",
       "summary_en_path": "articles/anthropic/2026/d76d0f74ccf94506eef5/README.en.md"
+    },
+    {
+      "id": "fb047440482edfff4255",
+      "source": "model-reports",
+      "title": "Automated processing of raw NMR and LC-MS data with Claude Opus 5 on Claude Science",
+      "description": null,
+      "published_at": "2026-08-18",
+      "first_seen_at": "2026-11-14T03:27:48+00:00",
+      "content_updated_at": "2026-11-16T15:19:26+00:00",
+      "canonical_url": "https://assets.claude.com/9f08da5189ac269b3242ca760de9823805c3f5f6.pdf",
+      "content_hash": "0fbf4efdfdcc87a87c675a7e011b1cd80b7fc27cdde36e467ead929bded99d7a",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/fb047440482edfff4255",
+      "word_count": 1683,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/1f1946b2b4379cfa10578f514b42f3b4fcd1dd3216e8ddca871cc7fa6eddc76e.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research/Claude-accelerates-protein-design"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/fb047440482edfff4255/README.md",
+      "summary_en_path": "articles/anthropic/2026/fb047440482edfff4255/README.en.md"
     },
     {
       "id": "93dcf4954c62009e2b6f",
@@ -2109,91 +2187,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/61c18e15a92395ca52e6/README.md",
       "summary_en_path": "articles/anthropic/2026/61c18e15a92395ca52e6/README.en.md"
-    },
-    {
-      "id": "c44de6b33233b00851db",
-      "source": "model-reports",
-      "title": "System Card: Claude Opus 4.6",
-      "description": null,
-      "published_at": "2026-02-01",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:00:03+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/0dd865075ad3132672ee0ab40b05a53f14cf5288.pdf",
-      "content_hash": "a324001ad9e3761019df53d68d1c22a639f50a30c8384ed453317290e233ba6f",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/c44de6b33233b00851db",
-      "word_count": 54030,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/dade02e99e07be11a5b984f6e82c67651b1c45327e5bee8fefbbea2e948e9177.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles/harnessing-claudes-intelligence",
-        "https://www.anthropic.com/research/natural-language-autoencoders"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/c44de6b33233b00851db/README.md",
-      "summary_en_path": "articles/anthropic/2026/c44de6b33233b00851db/README.en.md"
-    },
-    {
-      "id": "c3666ffeb60463770b0f",
-      "source": "model-reports",
-      "title": "System Card: Claude Opus 4.6",
-      "description": null,
-      "published_at": "2026-02-01",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T14:59:43+00:00",
-      "canonical_url": "https://www-cdn.anthropic.com/14e4fb01875d2a69f646fa5e574dea2b1c0ff7b5.pdf",
-      "content_hash": "362ecc6039c143cf538ea576bbd642de6f02f079dd14f6f131bbbe09af136e4a",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/c3666ffeb60463770b0f",
-      "word_count": 54060,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/75130eefef08af5b37eb356f59ccfbe64985d54cb3184be2568db9fe287841f5.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://alignment.anthropic.com/2026/psm",
-        "https://claude.com/resources/articles/harnessing-claudes-intelligence",
-        "https://transformer-circuits.pub/2026/june-update/index.html",
-        "https://www.anthropic.com/research/claude-code-auto-mode",
-        "https://www.anthropic.com/research/natural-language-autoencoders"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/c3666ffeb60463770b0f/README.md",
-      "summary_en_path": "articles/anthropic/2026/c3666ffeb60463770b0f/README.en.md"
-    },
-    {
-      "id": "d46a82f0c65f00ec121b",
-      "source": "model-reports",
-      "title": "Who’s in Charge? Disempowerment Patterns in Real-World LLM Usage",
-      "description": null,
-      "published_at": "2026-01-27",
-      "first_seen_at": "2026-11-13T14:51:48+00:00",
-      "content_updated_at": "2026-11-13T15:18:24+00:00",
-      "canonical_url": "https://arxiv.org/pdf/2601.19062",
-      "content_hash": "0e70eb8697ee54a645f8fa5c504353668b0719ed93cbfea7f308f9851e7b430d",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/d46a82f0c65f00ec121b",
-      "word_count": 53975,
-      "kind": "model_report",
-      "report_kind": "technical_report",
-      "file_path": "files/0604f081461c8ce8370b5aeb6848204ff084ec075aebc239b8906e0e39f6607b.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/research/disempowerment-patterns"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/d46a82f0c65f00ec121b/README.md",
-      "summary_en_path": "articles/anthropic/2026/d46a82f0c65f00ec121b/README.en.md"
     }
   ]
 }

@@ -1,0 +1,57 @@
+{
+  "id": "e3a9ac8c4e804bcc38f4",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "T5Gemma 2: Seeing, Reading, and Understanding Longer",
+  "description": null,
+  "url": "https://arxiv.org/pdf/2512.14856",
+  "canonical_url": "https://arxiv.org/pdf/2512.14856",
+  "final_url": "https://arxiv.org/pdf/2512.14856",
+  "aliases": [
+    "https://arxiv.org/pdf/2512.14856"
+  ],
+  "published_at": "2025-12-23",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2025/e3a9ac8c4e804bcc38f4",
+  "content_hash": "5347f30a0b836660f518f015178256699353f57a518cc67a3d48aa3cd770fb71",
+  "file_hash": "57eceea2d1ab05b4dd50b67ca4011653a6b69bc8a1fd05c077f4ca2a548910d2",
+  "file_path": "files/57eceea2d1ab05b4dd50b67ca4011653a6b69bc8a1fd05c077f4ca2a548910d2.pdf",
+  "pages": 13,
+  "extraction_quality": {
+    "pages": 13,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "57eceea2d1ab05b4dd50b67ca4011653a6b69bc8a1fd05c077f4ca2a548910d2",
+      "content_hash": "5347f30a0b836660f518f015178256699353f57a518cc67a3d48aa3cd770fb71",
+      "path": "files/57eceea2d1ab05b4dd50b67ca4011653a6b69bc8a1fd05c077f4ca2a548910d2.pdf",
+      "archived_at": "2026-11-19T05:28:07+00:00"
+    }
+  ],
+  "word_count": 6375,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:28:07+00:00",
+  "last_checked_at": "2026-11-19T05:28:07+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/t5gemma-2"
+  ],
+  "content_updated_at": "2026-11-19T05:28:07+00:00",
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:28:07+00:00",
+  "tag_evidence": {
+    "llm": "T5Gemma 2 is a Transformer-based encoder-decoder LLM (Vaswani et al., 2017)."
+  },
+  "classification_input_hash": "3edcaea3f35f420eea26f1954c699a760116db5bb07218100b8b68b61e8ec48f"
+}

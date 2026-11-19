@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/technology/research/new-updates-and-more-access-to-google-earth-ai"
   ],
   "content_updated_at": "2026-11-16T15:34:32+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:34:32+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:34:32+00:00",
+  "tag_evidence": {
+    "llm": "This paper introduces Earth AI, a family of geospatial AI models and agentic reasoning",
+    "life-sciences": "we evaluate a sub-national forecasting model for cholera cases in the DRC"
+  },
+  "classification_input_hash": "94a81c855ef90256b80a16ce4b459078bb7563ac791c1e6667a7dc4ec2cf84b3"
 }

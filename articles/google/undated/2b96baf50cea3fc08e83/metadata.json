@@ -45,7 +45,13 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:50+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:50+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:50+00:00",
+  "tag_evidence": {
+    "llm": "Gemma is a family of lightweight, state-of-the-art open models from Google, built from the same research and technology used to create the Gemini models."
+  },
+  "classification_input_hash": "4c45b4270b2d0a71beace4ae5ebe8f5dcc44630ef4389d1c55f7829db6822c2f"
 }

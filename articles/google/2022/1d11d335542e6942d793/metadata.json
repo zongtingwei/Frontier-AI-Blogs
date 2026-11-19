@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/creating-interactive-agents-with-imitation-learning"
   ],
   "content_updated_at": "2026-11-16T15:29:38+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:29:38+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:29:38+00:00",
+  "tag_evidence": {
+    "llm": "the agent must predict whether vision and language embeddings match (i.e., they are produced from a trajectory from the dataset as normal), or they do not match"
+  },
+  "classification_input_hash": "e385ca707501e24b71096e48385ac753c72e4f08ee7d99d83b5359bebb4a52a2"
 }

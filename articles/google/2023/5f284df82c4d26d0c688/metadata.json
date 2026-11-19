@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/evaluating-social-and-ethical-risks-from-generative-ai"
   ],
   "content_updated_at": "2026-11-16T15:25:23+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:23+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:23+00:00",
+  "tag_evidence": {
+    "llm": "we propose a three-layered framework that takes a structured, sociotechnical approach to evaluating these risks. This framework encompasses capability evaluations, which are the main current approach to safety evaluation."
+  },
+  "classification_input_hash": "9144cf56b9ae0609675dcd27f407cc6f5b9c4d9e01b46256c7005dd9491b82fe"
 }

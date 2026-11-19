@@ -45,7 +45,13 @@
     "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-august-2024"
   ],
   "content_updated_at": "2026-11-16T15:35:38+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:38+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:38+00:00",
+  "tag_evidence": {
+    "llm": "We introduce Imagen 3, a latent diffusion model that generates high quality images from text prompts. We describe our quality and responsibility evaluations."
+  },
+  "classification_input_hash": "d8a69dab9dd991c58de05d056b1c1f8e003c155a104f19cb777f66d7ac0d5e31"
 }

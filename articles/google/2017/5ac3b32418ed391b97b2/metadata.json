@@ -1,0 +1,53 @@
+{
+  "id": "5ac3b32418ed391b97b2",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "The Predictron: End-To-End Learning and Planning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1612.08810",
+  "canonical_url": "https://arxiv.org/pdf/1612.08810",
+  "final_url": "https://arxiv.org/pdf/1612.08810",
+  "aliases": [
+    "https://arxiv.org/pdf/1612.08810"
+  ],
+  "published_at": "2017-07-20",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2017/5ac3b32418ed391b97b2",
+  "content_hash": "68716b17f318920a1a63db3e008d0a26c97ace2736f3cad0f1b7a237e317d875",
+  "file_hash": "03aa55a138305a9fa169bae016c01d73c8734217dddfcc9f831d8a0e304fcf3e",
+  "file_path": "files/03aa55a138305a9fa169bae016c01d73c8734217dddfcc9f831d8a0e304fcf3e.pdf",
+  "pages": 12,
+  "extraction_quality": {
+    "pages": 12,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "03aa55a138305a9fa169bae016c01d73c8734217dddfcc9f831d8a0e304fcf3e",
+      "content_hash": "68716b17f318920a1a63db3e008d0a26c97ace2736f3cad0f1b7a237e317d875",
+      "path": "files/03aa55a138305a9fa169bae016c01d73c8734217dddfcc9f831d8a0e304fcf3e.pdf",
+      "archived_at": "2026-11-19T05:27:15+00:00"
+    }
+  ],
+  "word_count": 8193,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:15+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-three"
+  ],
+  "content_updated_at": "2026-11-19T05:27:15+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:15+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "b20946cd4599bc0c38b3eff711cf850e73be28c1b8bd8724919d442a42add901"
+}

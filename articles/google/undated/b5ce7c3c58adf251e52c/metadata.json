@@ -46,7 +46,13 @@
     "https://deepmind.google/blog/taking-a-responsible-path-to-agi"
   ],
   "content_updated_at": "2026-11-16T15:23:43+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:43+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:43+00:00",
+  "tag_evidence": {
+    "llm": "We develop an approach to address the risk of harms consequential enough to significantly harm humanity. We identify four areas of risk: misuse, misalignment, mistakes, and structural risks."
+  },
+  "classification_input_hash": "3d3528f385890aaf3cda7ae977398b6863af529067465e13e4d1795faf891052"
 }

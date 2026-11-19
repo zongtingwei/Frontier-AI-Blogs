@@ -1,0 +1,54 @@
+{
+  "id": "bc6693b4abde719987aa",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Neural scene representation and rendering",
+  "description": null,
+  "url": "https://science.sciencemag.org/content/sci/360/6394/1204.full.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/papers/Neural_Scene_Representation_and_Rendering_preprint.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/papers/Neural_Scene_Representation_and_Rendering_preprint.pdf",
+  "aliases": [
+    "https://science.sciencemag.org/content/sci/360/6394/1204.full.pdf",
+    "https://storage.googleapis.com/deepmind-media/papers/Neural_Scene_Representation_and_Rendering_preprint.pdf"
+  ],
+  "published_at": "2018-06-15",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/google/2018/bc6693b4abde719987aa",
+  "content_hash": "9551934d44cab8efcb75f19ffc87fd97651060ce5002efc57ce4fa480c8aba2c",
+  "file_hash": "c2a36522973e336dc5e066f478c9ae705486ae6f747f56c1e64d270965fce767",
+  "file_path": "files/c2a36522973e336dc5e066f478c9ae705486ae6f747f56c1e64d270965fce767.pdf",
+  "pages": 57,
+  "extraction_quality": {
+    "pages": 57,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c2a36522973e336dc5e066f478c9ae705486ae6f747f56c1e64d270965fce767",
+      "content_hash": "9551934d44cab8efcb75f19ffc87fd97651060ce5002efc57ce4fa480c8aba2c",
+      "path": "files/c2a36522973e336dc5e066f478c9ae705486ae6f747f56c1e64d270965fce767.pdf",
+      "archived_at": "2026-11-19T05:49:25+00:00"
+    }
+  ],
+  "word_count": 15078,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:25+00:00",
+  "last_checked_at": "2026-11-19T05:49:25+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/neural-scene-representation-and-rendering"
+  ],
+  "content_updated_at": "2026-11-19T05:49:25+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:25+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "559966ed499d0d2271c7f59ce6cc22cc1b5c5746f4c2e08ae74bf311b69286b7"
+}

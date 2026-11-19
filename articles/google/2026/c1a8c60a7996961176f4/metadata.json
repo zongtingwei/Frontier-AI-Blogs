@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research"
   ],
   "content_updated_at": "2026-11-16T15:31:57+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:57+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:57+00:00",
+  "tag_evidence": {
+    "llm": "We therefore propose a framework for distributional AGI safety that moves beyond evaluating and aligning individual agents."
+  },
+  "classification_input_hash": "f12ab35e65e0002c539ddefec067299b97b35c6a73c2b117827333cb4bca49c9"
 }

@@ -45,7 +45,13 @@
     "https://seed.bytedance.com/en/blog/first-release-of-seed-vlm-tech-report-comprehensive-solutions-for-image-video-gui-and-game"
   ],
   "content_updated_at": "2026-11-16T15:22:04+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:22:04+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:22:04+00:00",
+  "tag_evidence": {
+    "llm": "We present Seed1.5-VL, a vision-language foundation model designed to advance general-purpose multimodal understanding and reasoning."
+  },
+  "classification_input_hash": "679a6e9f16ae744395d576d10c092fae4f90a5eea3d0dc9d75d6fdf3727a05de"
 }

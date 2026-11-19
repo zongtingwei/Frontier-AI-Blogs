@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species"
   ],
   "content_updated_at": "2026-11-16T15:31:22+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:22+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:22+00:00",
+  "tag_evidence": {
+    "life-sciences": "Bioacoustics is an important tool in the fields of biology and ecology with vital applications in conservation and biodiversity monitoring"
+  },
+  "classification_input_hash": "f797deaec9fbda5779557559e5aa861d45b4eb43a3bbd5796a1d4c3341828bbc"
 }

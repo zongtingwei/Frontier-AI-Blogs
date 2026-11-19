@@ -1,0 +1,59 @@
+{
+  "id": "02858fb05f70b1fe4e60",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "LearnLM technical evaluation in Sierra Leone",
+  "description": null,
+  "url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf",
+  "aliases": [
+    "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/02858fb05f70b1fe4e60",
+  "content_hash": "647e942c67658eece92827b9332508a1966b01b7678fba672200ae5f4ec32ee7",
+  "file_hash": "d93cfeab0f388f39e09bab3832b51e1c07ce77c62b3034bd8cfb4c70e04371d3",
+  "file_path": "files/d93cfeab0f388f39e09bab3832b51e1c07ce77c62b3034bd8cfb4c70e04371d3.pdf",
+  "pages": 46,
+  "extraction_quality": {
+    "pages": 46,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d93cfeab0f388f39e09bab3832b51e1c07ce77c62b3034bd8cfb4c70e04371d3",
+      "content_hash": "647e942c67658eece92827b9332508a1966b01b7678fba672200ae5f4ec32ee7",
+      "path": "files/d93cfeab0f388f39e09bab3832b51e1c07ce77c62b3034bd8cfb4c70e04371d3.pdf",
+      "archived_at": "2026-11-19T05:49:02+00:00"
+    }
+  ],
+  "word_count": 15607,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:02+00:00",
+  "last_checked_at": "2026-11-19T05:49:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond"
+  ],
+  "content_updated_at": "2026-11-19T05:49:02+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:02+00:00",
+  "tag_evidence": {
+    "llm": "In turn, Gemini supported students by posing scaffolding questions (76.4% of its messages) far more frequently than providing direct solutions (2.1%).",
+    "productivity": "Use of the Guided Learning feature in Gemini significantly improved students’ learning outcomes, yielding a gain of +0.258 standard deviations across the Guided Learning classrooms"
+  },
+  "classification_input_hash": "48c09c948c6fdc673a65038cb76580116c01df3192e51b1174170da99430d74a"
+}

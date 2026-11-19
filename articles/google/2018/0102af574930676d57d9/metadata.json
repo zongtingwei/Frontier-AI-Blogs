@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepmind-papers-at-iclr-2018"
   ],
   "content_updated_at": "2026-11-16T15:25:28+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:28+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:28+00:00",
+  "tag_evidence": {
+    "llm": "We pre-trained an LSTM and apply MbPA to the weights and biases of the output softmax layer."
+  },
+  "classification_input_hash": "591290a0f233a3506602933c2b278dcd372123789cc9b1e2c466bdd475bb15e7"
 }

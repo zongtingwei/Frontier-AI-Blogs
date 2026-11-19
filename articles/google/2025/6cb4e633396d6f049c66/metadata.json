@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species"
   ],
   "content_updated_at": "2026-11-16T15:31:22+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:22+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:22+00:00",
+  "tag_evidence": {
+    "life-sciences": "Ecologists employed our system in three novel case studies: analyzing coral reef health through unidentified sounds; identifying juvenile bird calls in Hawai‘i to quantify breeding success and improve endangered species monitoring"
+  },
+  "classification_input_hash": "2a78397503f8a57d485a9d2211fdea925ee4e67753155caaf79226ee5e3f2b1c"
 }

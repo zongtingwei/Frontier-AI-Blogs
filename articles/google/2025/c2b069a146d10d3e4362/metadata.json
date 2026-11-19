@@ -46,7 +46,13 @@
     "https://claude.com/resources/articles/improved-web-search-with-dynamic-filtering"
   ],
   "content_updated_at": "2026-11-16T15:21:02+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:02+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:02+00:00",
+  "tag_evidence": {
+    "llm": "a 900-prompt benchmark for evaluating agents on difficult multi-step information-seeking tasks across 17 different fields"
+  },
+  "classification_input_hash": "d0f88132d5de036f8a8c5e004e1a09d9a20585ac00b3b0e87fb7f8bf79f99f63"
 }

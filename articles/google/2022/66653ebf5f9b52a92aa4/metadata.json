@@ -45,7 +45,13 @@
     "https://www.anthropic.com/news/claudes-constitution"
   ],
   "content_updated_at": "2026-11-16T15:21:02+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:02+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:02+00:00",
+  "tag_evidence": {
+    "llm": "We present Sparrow, an information-seeking dialogue agent trained to be more helpful, correct, and harmless compared to prompted language model baselines."
+  },
+  "classification_input_hash": "1ba0e27e212e3ee6c856dca55e64317ce3135347abeb9ecdbf96314b0b093434"
 }

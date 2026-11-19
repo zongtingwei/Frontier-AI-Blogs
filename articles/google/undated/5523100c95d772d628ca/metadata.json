@@ -45,7 +45,15 @@
     "https://deepmind.google/models/model-cards/"
   ],
   "content_updated_at": "2026-11-16T15:20:45+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:45+00:00"
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:45+00:00",
+  "tag_evidence": {
+    "llm": "we introduce the Gemini 1.5 family of models, representing the next generation of highly compute-efficient multimodal models capable of recalling and reasoning over fine-grained information from millions of tokens of context",
+    "productivity": "Overall, raters estimated a 56.4% time saving for our prompt set with the 1.5 Pro model"
+  },
+  "classification_input_hash": "192c046aa52f72c4c7ec391af7a935f249ac5178adafcfb85aba0022a6ce1c4e"
 }

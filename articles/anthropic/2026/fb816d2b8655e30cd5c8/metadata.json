@@ -45,7 +45,13 @@
     "https://www.anthropic.com/research/project-swap"
   ],
   "content_updated_at": "2026-11-16T15:20:27+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:20:27+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:20:27+00:00",
+  "tag_evidence": {
+    "llm": "An agent waking up triggered a fresh call to the model with the prompt shown in Appendix C."
+  },
+  "classification_input_hash": "30223ef0c16a894f9c394e47c7e51715ba81815b5d6421e66d565009870ead82"
 }

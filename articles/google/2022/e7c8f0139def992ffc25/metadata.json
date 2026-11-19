@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/language-modelling-at-scale-gopher-ethical-considerations-and-retrieval"
   ],
   "content_updated_at": "2026-11-16T15:25:04+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:04+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:04+00:00",
+  "tag_evidence": {
+    "llm": "We enhance auto-regressive language models by conditioning on document chunks retrieved from a large corpus"
+  },
+  "classification_input_hash": "68e0f9fb537f0442ebb0efd57adb70ade28ec66a6ccad0ad5f6ea7d2789f83f7"
 }

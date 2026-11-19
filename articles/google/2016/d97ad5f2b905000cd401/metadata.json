@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepmind-papers-nips-part-2"
   ],
   "content_updated_at": "2026-11-16T15:24:21+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:24:21+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:24:21+00:00",
+  "tag_evidence": {
+    "llm": "This paper introduces stochastic recurrent neural networks which glue a deterministic recurrent neural network and a state space model together to form a stochastic and sequential neural generative model."
+  },
+  "classification_input_hash": "a0c163db7d239fb16c925ee012ed25b97eafce829a1072c477ab3c3ba95e32b3"
 }

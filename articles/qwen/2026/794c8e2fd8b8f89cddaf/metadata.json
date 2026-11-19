@@ -45,7 +45,13 @@
     "https://qwen.ai/blog?id=qwen-drive-1.0"
   ],
   "content_updated_at": "2026-11-16T15:21:25+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:25+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:25+00:00",
+  "tag_evidence": {
+    "llm": "We present Qwen-Drive-1.0, an initial step towards a vision-language foundation model\nfor autonomous driving."
+  },
+  "classification_input_hash": "39400a37e2108500e3c1207e81e163e34552712b45659c61b2763d8fa8ecf7aa"
 }

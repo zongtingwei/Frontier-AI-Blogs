@@ -1,0 +1,53 @@
+{
+  "id": "277eef8cc57f40ab7506",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Understanding Deep Learning Requires Rethinking Generalization",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1611.03530",
+  "canonical_url": "https://arxiv.org/pdf/1611.03530",
+  "final_url": "https://arxiv.org/pdf/1611.03530",
+  "aliases": [
+    "https://arxiv.org/pdf/1611.03530"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/277eef8cc57f40ab7506",
+  "content_hash": "c8a27b9877f5c218ad293ad0eb335b92399d6cefb1144c05e7121ccac2457750",
+  "file_hash": "a71f1294a021cebc6939ec977fc073b6d7b4f183950eba761ec55364d30b729f",
+  "file_path": "files/a71f1294a021cebc6939ec977fc073b6d7b4f183950eba761ec55364d30b729f.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "a71f1294a021cebc6939ec977fc073b6d7b4f183950eba761ec55364d30b729f",
+      "content_hash": "c8a27b9877f5c218ad293ad0eb335b92399d6cefb1144c05e7121ccac2457750",
+      "path": "files/a71f1294a021cebc6939ec977fc073b6d7b4f183950eba761ec55364d30b729f.pdf",
+      "archived_at": "2026-11-19T05:27:15+00:00"
+    }
+  ],
+  "word_count": 8277,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:15+00:00",
+  "last_checked_at": "2026-11-19T05:27:15+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/understanding-deep-learning-through-neuron-deletion"
+  ],
+  "content_updated_at": "2026-11-19T05:27:15+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:15+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "2eb309d9ff0f1058f6eb1d4126c92de9ca152e4c7f61f970fbcda36c68581286"
+}

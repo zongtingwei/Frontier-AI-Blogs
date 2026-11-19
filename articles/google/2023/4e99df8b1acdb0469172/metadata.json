@@ -45,7 +45,15 @@
     "https://blog.google/innovation-and-ai/technology/health/hlth-2023-bringing-ai-to-health-responsibly"
   ],
   "content_updated_at": "2026-11-16T15:35:24+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:35:24+00:00"
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:35:24+00:00",
+  "tag_evidence": {
+    "llm": "Med-PaLM 2 scored up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19% and setting a new state-of-the-art.",
+    "life-sciences": "physicians preferred Med-PaLM 2 answers to those produced by physicians on eight of nine axes pertaining to clinical utility"
+  },
+  "classification_input_hash": "40a42b5907245f585170e383f6587dbc9409b0a613baa724b9f0e602c20f9f5f"
 }

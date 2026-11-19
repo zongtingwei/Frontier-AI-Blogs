@@ -47,7 +47,13 @@
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
   "content_updated_at": "2026-11-17T05:13:25+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-17T05:13:25+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-17T05:13:25+00:00",
+  "tag_evidence": {
+    "llm": "The classifier provides risk scores that can help platforms route or prioritize images for trained human review and support other safety actions."
+  },
+  "classification_input_hash": "9d189eef90775f750a05ef6e01f9979726f1a526af5a8397c365b60ea41a5da0"
 }

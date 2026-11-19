@@ -45,7 +45,13 @@
     "https://qwen.ai/blog?id=qwen-agentworld"
   ],
   "content_updated_at": "2026-11-16T15:21:58+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:58+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:58+00:00",
+  "tag_evidence": {
+    "llm": "we develop Qwen-AgentWorld through a three-stage training pipeline: CPT injects general-purpose world modeling capabilities from the state transition dynamics and augmented professional corpora, SFT activates next-state-prediction reasoning, and RL sharpens simulation fidelity"
+  },
+  "classification_input_hash": "136bdbede0561a86eb2b1b324061c914e4afb1bbbe3e6b89c19df5e132b59fc6"
 }

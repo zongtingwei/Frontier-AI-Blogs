@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/gemma-scope-helping-the-safety-community-shed-light-on-the-inner-workings-of-language-models"
   ],
   "content_updated_at": "2026-11-16T15:23:08+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:23:08+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:23:08+00:00",
+  "tag_evidence": {
+    "llm": "we introduce Gemma Scope, an open suite of JumpReLU SAEs trained on all layers and sub-layers of Gemma 2 2B and 9B and select layers of Gemma 2 27B"
+  },
+  "classification_input_hash": "a59cc58f9f79f6365c3f37a6c99a6324cd9e56ded4544827282edde8c714277f"
 }

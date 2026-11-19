@@ -45,7 +45,13 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/measuring-agi-cognitive-framework"
   ],
   "content_updated_at": "2026-11-16T15:37:13+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:37:13+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:37:13+00:00",
+  "tag_evidence": {
+    "llm": "we introduce a Cognitive Taxonomy that deconstructs general intelligence into 10 key cognitive faculties"
+  },
+  "classification_input_hash": "430e61ec10c074a12d038bff5835ef4b6cd26cad22a4179cdb4433a4544f915a"
 }

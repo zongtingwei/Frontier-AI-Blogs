@@ -1,0 +1,55 @@
+{
+  "id": "ca9b93a5d8ab8aaaed01",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Fog of War: How the Ukraine Conflict Transformed the Cyber Threat Landscape",
+  "description": null,
+  "url": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+  "canonical_url": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+  "final_url": "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf",
+  "aliases": [
+    "https://services.google.com/fh/files/blogs/google_fog_of_war_research_report.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/ca9b93a5d8ab8aaaed01",
+  "content_hash": "0151f675e3fd80ec551e194985bf255d88592db2694ce3f12dce7c65957e4771",
+  "file_hash": "9d5686230a1d60271888ee57411c49253bda3e94075d867ae62e70a4979f3d4c",
+  "file_path": "files/9d5686230a1d60271888ee57411c49253bda3e94075d867ae62e70a4979f3d4c.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": [
+      27
+    ]
+  },
+  "revisions": [
+    {
+      "file_hash": "9d5686230a1d60271888ee57411c49253bda3e94075d867ae62e70a4979f3d4c",
+      "content_hash": "0151f675e3fd80ec551e194985bf255d88592db2694ce3f12dce7c65957e4771",
+      "path": "files/9d5686230a1d60271888ee57411c49253bda3e94075d867ae62e70a4979f3d4c.pdf",
+      "archived_at": "2026-11-19T05:27:56+00:00"
+    }
+  ],
+  "word_count": 11958,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:27:56+00:00",
+  "last_checked_at": "2026-11-19T05:27:56+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/tool-of-first-resort-israel-hamas-war-in-cyber"
+  ],
+  "content_updated_at": "2026-11-19T05:27:56+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:27:56+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "013771d06e2f14a8b9d496b978c9faf66dedd3b5cc00afab12e3aa0279fa8cac"
+}

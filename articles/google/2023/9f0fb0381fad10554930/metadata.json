@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/an-early-warning-system-for-novel-ai-risks"
   ],
   "content_updated_at": "2026-11-16T15:31:22+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:31:22+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:31:22+00:00",
+  "tag_evidence": {
+    "llm": "Developers must be able to identify dangerous capabilities (through \"dangerous capability evaluations\") and the propensity of models to apply their capabilities for harm (through \"alignment evaluations\")"
+  },
+  "classification_input_hash": "1006273019f836032121d8a4284a29fa3f8885c9311ba5354330641977b33ad9"
 }

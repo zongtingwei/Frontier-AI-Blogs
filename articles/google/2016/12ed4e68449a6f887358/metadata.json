@@ -47,7 +47,13 @@
     "https://deepmind.google/blog/wavenet-launches-in-the-google-assistant"
   ],
   "content_updated_at": "2026-11-16T15:24:57+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:24:57+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:24:57+00:00",
+  "tag_evidence": {
+    "llm": "This paper introduces WaveNet, a deep neural network for generating raw audio waveforms. The model is fully probabilistic and autoregressive"
+  },
+  "classification_input_hash": "888576934493762b84282b8e20aa416042bc3b978fb98ff5d50d834b68e42db1"
 }

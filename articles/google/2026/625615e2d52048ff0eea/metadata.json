@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/securing-the-future-of-ai-agents"
   ],
   "content_updated_at": "2026-11-16T15:32:04+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:32:04+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:32:04+00:00",
+  "tag_evidence": {
+    "llm": "We introduce Gram, an automated alignment auditing framework to assess the propensity of AI agents to engage in sabotage."
+  },
+  "classification_input_hash": "e3fac49fb41682aebec05c2fbc3599b6182125479d19724dffce5ab334076edd"
 }

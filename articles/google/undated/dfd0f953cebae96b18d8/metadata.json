@@ -1,0 +1,53 @@
+{
+  "id": "dfd0f953cebae96b18d8",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "DARLA: Improving Zero-Shot Transfer in Reinforcement Learning",
+  "description": null,
+  "url": "https://arxiv.org/pdf/1707.08475",
+  "canonical_url": "https://arxiv.org/pdf/1707.08475",
+  "final_url": "https://arxiv.org/pdf/1707.08475",
+  "aliases": [
+    "https://arxiv.org/pdf/1707.08475"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/dfd0f953cebae96b18d8",
+  "content_hash": "e2597f9268a1c6b0d0d86603b72a1f799196014eedaa344cbd8d57f9c4eaccba",
+  "file_hash": "c5c28ee1672e6d59dd84cfacf33f07d64b59e26aba556c0435de206aa42f2ae7",
+  "file_path": "files/c5c28ee1672e6d59dd84cfacf33f07d64b59e26aba556c0435de206aa42f2ae7.pdf",
+  "pages": 15,
+  "extraction_quality": {
+    "pages": 15,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "c5c28ee1672e6d59dd84cfacf33f07d64b59e26aba556c0435de206aa42f2ae7",
+      "content_hash": "e2597f9268a1c6b0d0d86603b72a1f799196014eedaa344cbd8d57f9c4eaccba",
+      "path": "files/c5c28ee1672e6d59dd84cfacf33f07d64b59e26aba556c0435de206aa42f2ae7.pdf",
+      "archived_at": "2026-11-19T05:49:02+00:00"
+    }
+  ],
+  "word_count": 12913,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:02+00:00",
+  "last_checked_at": "2026-11-19T05:49:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two"
+  ],
+  "content_updated_at": "2026-11-19T05:49:02+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:02+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "4ab32be4aca245402361c493e789e973bbd958a048ef758f8d5b2e2c3fb9e55b"
+}

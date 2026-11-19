@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome"
   ],
   "content_updated_at": "2026-11-16T15:21:52+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:52+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:52+00:00",
+  "tag_evidence": {
+    "life-sciences": "A major challenge in genomics is deciphering the functional consequences of non-coding genetic variation."
+  },
+  "classification_input_hash": "c59e3a98e3c1f390d17b43966c635b6247519f172a91637179b025054b5cb8dd"
 }

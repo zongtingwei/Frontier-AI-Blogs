@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai"
   ],
   "content_updated_at": "2026-11-16T15:25:09+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:25:09+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:25:09+00:00",
+  "tag_evidence": {
+    "life-sciences": "Density functional theory describes matter at the quantum level, but all pop- ular approximations suffer from systematic errors that arise due to the vio- lation of mathematical properties of the exact functional."
+  },
+  "classification_input_hash": "39ac0d4b2e09ed6f3553e0ecf15588ebc3a1a91fce7b092d4c288cd1afcc1784"
 }

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-one"
   ],
   "content_updated_at": "2026-11-16T15:28:03+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:28:03+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:28:03+00:00",
+  "tag_evidence": {
+    "llm": "We propose a probabilistic video model, the Video Pixel Network (VPN), that estimates the discrete joint distribution of the raw pixel values in a video."
+  },
+  "classification_input_hash": "6ae2150a275f0d07fa91830125c510ffc6beffd0895533ef7fe3e1a005511bf4"
 }

@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/measuring-perception-in-ai-models"
   ],
   "content_updated_at": "2026-11-16T15:30:31+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:30:31+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:30:31+00:00",
+  "tag_evidence": {
+    "llm": "We propose a novel multimodal video benchmark – the Perception Test – to evaluate the perception and reasoning skills of pre-trained multimodal models (e.g. Flamingo, BEiT-3, or GPT-4)."
+  },
+  "classification_input_hash": "054359cd8df3ff1fba5a88c65c48686c358656e2751e51c60e9daa29fbb10a68"
 }

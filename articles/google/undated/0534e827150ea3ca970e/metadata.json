@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease"
   ],
   "content_updated_at": "2026-11-16T15:21:36+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:21:36+00:00"
+  "tags": [
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:21:36+00:00",
+  "tag_evidence": {
+    "life-sciences": "AlphaGenome 2 predicts regulatory activity and variant effects across cell states"
+  },
+  "classification_input_hash": "001d64ac28ca0be418b2665a2512df7b9cdb153371709d80809028ffc21e34a9"
 }

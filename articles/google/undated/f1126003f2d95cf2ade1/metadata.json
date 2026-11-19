@@ -1,0 +1,54 @@
+{
+  "id": "f1126003f2d95cf2ade1",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Building High-level Features Using Large Scale Unsupervised Learning",
+  "description": null,
+  "url": "https://research.google.com/archive/unsupervised_icml2012.pdf",
+  "canonical_url": "https://static.googleusercontent.com/media/research.google.com/en//archive/unsupervised_icml2012.pdf",
+  "final_url": "https://static.googleusercontent.com/media/research.google.com/en//archive/unsupervised_icml2012.pdf",
+  "aliases": [
+    "https://research.google.com/archive/unsupervised_icml2012.pdf",
+    "https://static.googleusercontent.com/media/research.google.com/en//archive/unsupervised_icml2012.pdf"
+  ],
+  "published_at": null,
+  "publication_label": null,
+  "date_source": null,
+  "path": "articles/google/undated/f1126003f2d95cf2ade1",
+  "content_hash": "590aa486a428c510432154cc42564e267cfc7f3f9f0d8ea25109ac3a417699b1",
+  "file_hash": "ea38de471ff8fb9bdf5a36a57cecea924b353a0f2394cbcd419bfa72f052aabb",
+  "file_path": "files/ea38de471ff8fb9bdf5a36a57cecea924b353a0f2394cbcd419bfa72f052aabb.pdf",
+  "pages": 11,
+  "extraction_quality": {
+    "pages": 11,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "ea38de471ff8fb9bdf5a36a57cecea924b353a0f2394cbcd419bfa72f052aabb",
+      "content_hash": "590aa486a428c510432154cc42564e267cfc7f3f9f0d8ea25109ac3a417699b1",
+      "path": "files/ea38de471ff8fb9bdf5a36a57cecea924b353a0f2394cbcd419bfa72f052aabb.pdf",
+      "archived_at": "2026-11-19T05:49:02+00:00"
+    }
+  ],
+  "word_count": 6796,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-16T15:17:49+00:00",
+  "first_archived_at": "2026-11-19T05:49:02+00:00",
+  "last_checked_at": "2026-11-19T05:49:02+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://blog.google/innovation-and-ai/products/using-large-scale-brain-simulations-for"
+  ],
+  "content_updated_at": "2026-11-19T05:49:02+00:00",
+  "tags": [],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-19T05:49:02+00:00",
+  "tag_evidence": {},
+  "classification_input_hash": "471c70082739f9e574c7f85d31f0f79c2892c466c7daa933d55150f1c65bbf97"
+}

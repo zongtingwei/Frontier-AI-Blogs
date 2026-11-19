@@ -45,7 +45,13 @@
     "https://deepmind.google/blog/tf-replicator-distributed-machine-learning-for-researchers"
   ],
   "content_updated_at": "2026-11-16T15:28:51+00:00",
-  "tags": [],
-  "classification_method": "pending_semantic_review",
-  "file_updated_at": "2026-11-16T15:28:51+00:00"
+  "tags": [
+    "llm"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-16T15:28:51+00:00",
+  "tag_evidence": {
+    "llm": "we implement and benchmark three very different models: (1) A ResNet-50 for ImageNet classification, (2) a SN-GAN for class-conditional ImageNet image generation"
+  },
+  "classification_input_hash": "8984be501a5ad7f7b93744ebed500b8b7fe7002c146a494d27e04f359ecf413a"
 }
