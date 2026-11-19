@@ -159,6 +159,11 @@ def han_count(text):
     return len(re.findall(r'[\u3400-\u9fff]', text))
 
 
+def substantive_anchor(anchor):
+    normalized = words(anchor)
+    return (len(normalized.split()) >= 6 or han_count(normalized) >= 12) and len(anchor.split()) <= 25 and han_count(normalized) <= 120
+
+
 def original(rec):
     return (ROOT / rec['path'] / 'original.md').read_text()
 
@@ -176,8 +181,7 @@ def validate_summary(item, rec, text):
         errors.append('summary too short or not Chinese')
     if han_count(item['value']) < 8 or han_count(item['limitations']) < 8:
         errors.append('value or limitations missing')
-    anchor = words(item['source_anchor'])
-    if ((len(anchor.split()) < 6 and han_count(anchor) < 12) or len(item['source_anchor'].split()) > 25 or han_count(anchor) > 120):
+    if not substantive_anchor(item['source_anchor']):
         errors.append('source anchor must be a short substantive excerpt')
     if not anchor_present(item['source_anchor'], text):
         errors.append('source anchor not found verbatim in original')

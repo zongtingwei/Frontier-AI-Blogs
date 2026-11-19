@@ -16,6 +16,17 @@ GROUNDING = '''You are a source-grounding editor. Compare the proposed Chinese s
 Reject invented or wrong numbers, units, dates, names, misleading translations, missing material qualifications, unsupported causality or clinical evidence, and current-availability claims drawn from historical announcements. Practical-use suggestions are allowed if clearly framed as suggestions, not established outcomes. Check Chinese units carefully: million is 百万, not percent (%); 40 million is 4000万. Do not request stylistic changes or unrelated extra details. Return JSON only: {"faithful": true or false, "issues": [specific factual problems]}. A true verdict must have an empty issues list. A false verdict must explain concrete corrections.'''
 
 
+def repair_pdf_anchor(item, original):
+    anchor = item.get('source_anchor')
+    if isinstance(anchor, str) and zh.substantive_anchor(anchor) and zh.anchor_present(anchor, original):
+        return
+    for line in original.split('\n\n', 2)[-1].splitlines():
+        line = line.strip()
+        if not line.startswith('#') and zh.substantive_anchor(line):
+            item['source_anchor'] = line
+            return
+
+
 def chinese(rec, key, provider, stop):
     """One full original per request; reject wrong IDs, invented anchors and stale sources."""
     text = zh.original(rec)
@@ -57,13 +68,8 @@ def chinese(rec, key, provider, stop):
             if rec.get('kind') == 'model_report':
                 item = items[0]
                 item['article_id'] = rec['id']
-                body = text.split('\n\n', 2)[2]
-                candidates = [line.strip() for line in body.splitlines()
-                              if line.strip() and not line.startswith('## Page')]
-                anchor = next((line for line in candidates
-                               if len(line.split()) >= 6 and len(line.split()) <= 25), None)
-                if anchor:
-                    item['source_anchor'] = anchor
+                if rec.get('format') == 'pdf':
+                    repair_pdf_anchor(item, text)
             errors = zh.validate_summary(items[0], rec, text)
             if errors:
                 issues = errors
@@ -122,7 +128,7 @@ def parallel(rows, function, workers):
             yield future.result()
 
 
-def complete(docx=None, workers=6, allow_pending_reports=False):
+def complete(docx=None, workers=6, allow_pending_reports=False, allow_pending_report_candidates=False):
     from archive.translations import complete as deduplicate_translations
     deduplicate_translations(docx, workers, root=ROOT)
     records = read_json(ROOT / 'state/catalog.json', {})
@@ -196,7 +202,8 @@ def complete(docx=None, workers=6, allow_pending_reports=False):
     report_sync = read_json(ROOT / 'reports/model-report-sync.json', {})
     result.update(report_pending=report_sync.get('pending', 0), report_source_errors=report_sync.get('source_errors', 0))
     write_json(ROOT / 'reports/bilingual-sync.json', result)
-    if not allow_pending_reports and (result['report_pending'] or result['report_source_errors']):
+    if not allow_pending_reports and (result['report_source_errors'] or
+                                      (result['report_pending'] and not allow_pending_report_candidates)):
         raise RuntimeError('Report discovery/archive incomplete; saved work will resume next run')
     return result
 
@@ -207,10 +214,13 @@ def main():
     parser.add_argument('--workers', type=int, default=6)
     parser.add_argument('--allow-pending-reports', action='store_true',
                         help='Publish verified reading pages while PDF discovery remains pending')
+    parser.add_argument('--allow-pending-report-candidates', action='store_true',
+                        help='Finish audited reports while unresolved inventory candidates remain queued')
     args = parser.parse_args()
     if args.workers < 1:
         parser.error('workers must be positive')
-    print(json.dumps(complete(args.credentials_docx, args.workers, args.allow_pending_reports)), flush=True)
+    print(json.dumps(complete(args.credentials_docx, args.workers, args.allow_pending_reports,
+                              args.allow_pending_report_candidates)), flush=True)
 
 
 if __name__ == '__main__':

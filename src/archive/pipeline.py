@@ -74,6 +74,7 @@ def summary_current(rec):
 def accepted(url, source):
     p = urlsplit(url)
     return (p.netloc == source['host'] and
+            canonical(url) not in source.get('non_blog_urls', {}) and
             any(re.search(x, p.path) for x in source['paths']) and
             not any(re.search(x, p.path) for x in source.get('exclude', [])))
 
@@ -558,7 +559,8 @@ def main():
     source_map = {s['id']: s for s in sources}
     for rid, rec in list(records.items()):
         if rec['source'] in source_map and not accepted(rec['url'], source_map[rec['source']]):
-            excluded[rid] = dict(rec, exclusion_reason='URL outside configured article scope')
+            reason = source_map[rec['source']].get('non_blog_urls', {}).get(rec['url'])
+            excluded[rid] = dict(rec, exclusion_reason=reason or 'URL outside configured article scope')
             if rec.get('path') and (ROOT / rec['path']).exists():
                 dest = ROOT / '.cache/excluded' / rid
                 dest.parent.mkdir(parents=True, exist_ok=True)

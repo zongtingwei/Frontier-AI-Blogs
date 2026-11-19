@@ -219,6 +219,17 @@ def test_readme_counts_refresh_without_losing_design(tmp_path):
             assert f'({site}#browse?publisher={publisher}&kind=report)' in text
 
 
+def test_pdf_anchor_repair_preserves_grounded_excerpt_and_skips_title():
+    text = '# Example\n\nSource: https://example.org/model.pdf\n\n## Page 1\n\nGemini 4 Neon — Model Card\n\nWe evaluate the model using a collection of carefully reviewed tasks.\n'
+    valid = 'a collection of carefully reviewed tasks'
+    item = {'source_anchor': valid}
+    enrich.repair_pdf_anchor(item, text)
+    assert item['source_anchor'] == valid
+    item = {'source_anchor': 'This sentence does not appear in the original.'}
+    enrich.repair_pdf_anchor(item, text)
+    assert item['source_anchor'] == 'We evaluate the model using a collection of carefully reviewed tasks.'
+
+
 def test_freshness_missing_old_and_current(tmp_path):
     assert daily.stale_archive(tmp_path)
     at = datetime.now(timezone.utc)

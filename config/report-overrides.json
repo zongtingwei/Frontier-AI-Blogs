@@ -317,5 +317,514 @@
     "title": "ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents",
     "reason": "Third-party benchmark paper by Carnegie Mellon University and Bugcrowd, as confirmed on the paper title page and official ExploitBench website. Vendor API credits and model evaluations do not make it a vendor-authored report.",
     "evidence": "https://exploitbench.ai/"
+  },
+  "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/bringing-streams-to-yeovil-district-hospital-nhs-foundation-trust/Yeovil_DMH_Signed%20Contract_FINAL%20REDACTIONS_A.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Yeovil hospital legal agreement",
+    "reason": "The official source identifies this file as the hospital legal agreement.",
+    "evidence": [
+      {
+        "article_id": "240f2f3ae04cc3dad751",
+        "title": "Bringing Streams to Yeovil District Hospital NHS Foundation Trust",
+        "label": "our legal agreement with Yeovil"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/DeepMind%20Health%20Independent%20Review%20Annual%20Report%202017.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "DeepMind Health Independent Review Annual Report 2017",
+    "reason": "Independent oversight report on DeepMind Health governance.",
+    "evidence": [
+      {
+        "article_id": "f6afa69ecaa3acf5f4d3",
+        "title": "Independent Reviewers release first annual report on DeepMind Health",
+        "label": "first annual report"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/independent-reviewers-release-first-annual-report-on-deepmind-health/DeepMind%20Health%20Independent%20Review%20Annual%20Report%202017%20(1).pdf": {
+    "include": false,
+    "kind": null,
+    "title": "DeepMind Health Independent Review Annual Report 2017",
+    "reason": "Independent oversight report on DeepMind Health governance.",
+    "evidence": [
+      {
+        "article_id": "f6afa69ecaa3acf5f4d3",
+        "title": "Independent Reviewers release first annual report on DeepMind Health",
+        "label": "read their full report here"
+      }
+    ]
+  },
+  "https://www.fhi.ox.ac.uk/wp-content/uploads/GovAIAgenda.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "AI Governance: A Research Agenda",
+    "reason": "A cited Future of Humanity Institute research agenda on governance.",
+    "evidence": [
+      {
+        "article_id": "a784670f29a27c0000e2",
+        "title": "The Podcast: Episode 6: AI for everyone",
+        "label": "Future of Humanity Institute: AI Governance:A Research Agenda"
+      }
+    ]
+  },
+  "https://partnershiponai.org/wp-content/uploads/2022/11/case-study_deepmind.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Implementing Responsible Data Enrichment Practices at an AI Developer",
+    "reason": "A Partnership on AI case study on workplace data enrichment practices.",
+    "evidence": [
+      {
+        "article_id": "0804c31f01e2ba8d0883",
+        "title": "Best practices for data enrichment",
+        "label": "Implementing Responsible Data Enrichment Practices at an AI Developer: The Example of DeepMind"
+      }
+    ]
+  },
+  "https://ai.google/static/documents/perspectives-on-issues-in-ai-governance.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Perspectives on Issues in AI Governance",
+    "reason": "The source links to a policy paper on AI governance.",
+    "evidence": [
+      {
+        "article_id": "c86018f9333212a182c3",
+        "title": "Responsible AI: Putting our principles into action",
+        "label": "this white paper"
+      }
+    ]
+  },
+  "https://ai.google/static/documents/ai-principles-1-year-progress-update-september-2019.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "AI Principles one-year progress update",
+    "reason": "The official source identifies this as a responsible innovation principles progress report.",
+    "evidence": [
+      {
+        "article_id": "609f067e759dcd6254a1",
+        "title": "An update on our work on AI and responsible innovation",
+        "label": "report"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AI_Policy_Agenda_PDF_PhdPQIB.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "A policy agenda for responsible AI progress",
+    "reason": "The source identifies this file as a public policy agenda.",
+    "evidence": [
+      {
+        "article_id": "cb3a48fd2500cf07e0b5",
+        "title": "A policy agenda for responsible AI progress: Opportunity, Responsibility, Security",
+        "label": "white paper"
+      }
+    ]
+  },
+  "https://www.informationpolicycentre.com/uploads/5/7/1/0/57104281/cipl_public_first_impact_of_digital_ads_european_competitiveness_mar25.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Impact of digital ads on European competitiveness",
+    "reason": "Advertising and economic competitiveness report by external authors.",
+    "evidence": [
+      {
+        "article_id": "c26dc92f118778a03309",
+        "title": "Personalized advertising fuels growth and drives competitiveness for European businesses",
+        "label": "report"
+      }
+    ]
+  },
+  "https://www.fireeye.com/content/dam/fireeye-www/blog/pdfs/rpt-FireEye-Iranian-IO.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "FireEye report on Iranian information operations",
+    "reason": "The source attributes this report to FireEye.",
+    "evidence": [
+      {
+        "article_id": "e569a1fcf4699961c6e6",
+        "title": "An update on state-sponsored activity",
+        "label": "FireEye’s full report"
+      }
+    ]
+  },
+  "https://www.ftc.gov/system/files/attachments/coronavirus-covid-19-consumer-complaint-data/covid-19-daily-public-complaints.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "FTC COVID-19 consumer complaints",
+    "reason": "The source attributes the consumer complaint data to the FTC.",
+    "evidence": [
+      {
+        "article_id": "697d9ee2f3efde2aa5fc",
+        "title": "Spot the scam, stop the scammers",
+        "label": "$40 million in fraud losses have been reported to the FTC related to a myriad of COVID-19 complaints"
+      }
+    ]
+  },
+  "https://pigeontransit.com/static/pdf/Pigeon_Summer2019_Insights_Report.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Pigeon NYC Subway Insights Report",
+    "reason": "The official source links to public transit insights.",
+    "evidence": [
+      {
+        "article_id": "4942b86e09a6fa0fb3fb",
+        "title": "Commute better with Pigeon, the crowdsourced transit app",
+        "label": "NYC Subway Insights Report"
+      }
+    ]
+  },
+  "https://health.gov/paguidelines/second-edition/report/pdf/PAG_Advisory_Committee_Report.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Physical Activity Guidelines Advisory Committee Report",
+    "reason": "The linked file is an external physical activity guideline advisory report.",
+    "evidence": [
+      {
+        "article_id": "f5640645c6c48c306d2e",
+        "title": "How tech can make health science accessible to everyone",
+        "label": "The scientific report from the World Health Organization (WHO) and American Heart Association (AHA)"
+      }
+    ]
+  },
+  "https://lp.google-mkto.com/rs/248-TPC-286/images/EIU_Trust_in_Cloud_Technology_FINAL.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Economist Intelligence Unit cloud trust report",
+    "reason": "The official source attributes this market report to the Economist Intelligence Unit.",
+    "evidence": [
+      {
+        "article_id": "bb424785d5187af9d099",
+        "title": "In the cloud: Have trust, will profit",
+        "label": "read the EIU report"
+      }
+    ]
+  },
+  "https://ec.europa.eu/justice/data-protection/article-29/documentation/opinion-recommendation/files/2014/wp226_en.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Working Paper (WP) 226",
+    "reason": "EU data protection authority working paper on transfer compliance.",
+    "evidence": [
+      {
+        "article_id": "cf31cb491fa3c7b568b7",
+        "title": "EU data protection authorities confirm compliance of Google Cloud commitments for international data flows",
+        "label": "Working Paper (WP) 226"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_Strengthens_Alabama_Presence.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Strengthens Alabama Presence",
+    "reason": "Corporate investment and community announcement.",
+    "evidence": [
+      {
+        "article_id": "b5689f5df3fd2b9593eb",
+        "title": "We’re strengthening our presence in Alabama through new investments and community support.",
+        "label": "Read our full announcement."
+      }
+    ]
+  },
+  "https://github.com/QwenLM/Qwen2.5-Omni/assets/Qwen2.5_Omni.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Qwen2.5-Omni report link with missing repository path",
+    "reason": "Malformed old link. The same blog links to this PDF at the verified repository assets path.",
+    "evidence": [
+      {
+        "article_id": "7d620e492d990b3c0dc3",
+        "title": "Qwen2.5 Omni: See, Hear, Talk, Write, Do It All!",
+        "label": "Paper"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/coding-competitions-staging.appspot.com/HC/2017/hashcode2017_qualification_task.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Hash Code competition task",
+    "reason": "The official source links to a programming contest problem statement.",
+    "evidence": [
+      {
+        "article_id": "626d2131d1d91940bcef",
+        "title": "Three reasons to participate in Hash Code this year",
+        "label": "optimize video serving on YouTube"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/coding-competitions-staging.appspot.com/HC/2015/hashcode2015_final_task.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Hash Code competition task",
+    "reason": "The official source links to a programming contest problem statement.",
+    "evidence": [
+      {
+        "article_id": "626d2131d1d91940bcef",
+        "title": "Three reasons to participate in Hash Code this year",
+        "label": "route Loon balloons to provide Internet coverage"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2014/hashcode2014_final_task.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Hash Code competition task",
+    "reason": "The official source links to a programming contest problem statement.",
+    "evidence": [
+      {
+        "article_id": "ba4ed5b3aeb832e0eb1b",
+        "title": "Google’s Hash Code competition is back",
+        "label": "first ever Hash Code challenge"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2015/hashcode2015_qualification_task.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Hash Code competition task",
+    "reason": "The official source links to a programming contest problem statement.",
+    "evidence": [
+      {
+        "article_id": "ba4ed5b3aeb832e0eb1b",
+        "title": "Google’s Hash Code competition is back",
+        "label": "design the layout of a Google data center"
+      },
+      {
+        "article_id": "f31f1c6867c9ce202560",
+        "title": "Hash Code 2021 is going virtual",
+        "label": "designing the layout of a Google data center"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2017/hashcode2017_qualification_task.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Hash Code competition task",
+    "reason": "The official source links to a programming contest problem statement.",
+    "evidence": [
+      {
+        "article_id": "ba4ed5b3aeb832e0eb1b",
+        "title": "Google’s Hash Code competition is back",
+        "label": "perfect video streaming on YouTube"
+      }
+    ]
+  },
+  "https://storage.googleapis.com/coding-competitions.appspot.com/HC/2019/hashcode2019_final_task.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Hash Code competition task",
+    "reason": "The official source links to a programming contest problem statement.",
+    "evidence": [
+      {
+        "article_id": "ba4ed5b3aeb832e0eb1b",
+        "title": "Google’s Hash Code competition is back",
+        "label": "compile code at Google scale"
+      },
+      {
+        "article_id": "f31f1c6867c9ce202560",
+        "title": "Hash Code 2021 is going virtual",
+        "label": "automating smartphone assembly"
+      }
+    ]
+  },
+  "https://ai.google/static/documents/palm2techreport.pdf": {
+    "fetch_url": "https://arxiv.org/pdf/2305.10403"
+  },
+  "https://storage.googleapis.com/deepmind-data/assets/papers/DeepMindNature14236Paper.pdf": {
+    "fetch_url": "https://deepmind-media.storage.googleapis.com/dqn/DQNNaturePaper.pdf"
+  },
+  "https://arxiv.org/pdf/2504.02605": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Multi-SWE-bench: A Multilingual Benchmark for Issue Resolving",
+    "published_at": "2025-04-03",
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://seed.bytedance.com/en/public_papers/multi-swe-bench-a-multilingual-benchmark-for-issue-resolving",
+      "https://arxiv.org/pdf/2504.02605"
+    ]
+  },
+  "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/learning-to-write-programs-that-generate-images/SPIRAL.pdf": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Synthesizing Programs for Images using Reinforced Adversarial Learning",
+    "published_at": null,
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://deepmind.google/blog/deepmind-papers-at-icml-2018/",
+      "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/learning-to-write-programs-that-generate-images/SPIRAL.pdf"
+    ]
+  },
+  "https://arxiv.org/pdf/1607.00215": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Why is Posterior Sampling Better than Optimism for Reinforcement Learning?",
+    "published_at": null,
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two/",
+      "https://arxiv.org/pdf/1607.00215"
+    ]
+  },
+  "https://arxiv.org/pdf/1707.08475": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "DARLA: Improving Zero-Shot Transfer in Reinforcement Learning",
+    "published_at": null,
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two/",
+      "https://arxiv.org/pdf/1707.08475"
+    ]
+  },
+  "https://arxiv.org/pdf/1704.01279": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Neural Audio Synthesis of Musical Notes with WaveNet Autoencoders",
+    "published_at": null,
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://deepmind.google/blog/deepmind-papers-at-icml-2017-part-two/",
+      "https://arxiv.org/pdf/1704.01279"
+    ]
+  },
+  "https://arxiv.org/pdf/2202.07765": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "General-purpose, long-context autoregressive modeling with Perceiver AR",
+    "published_at": "2022-02-15",
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://deepmind.google/blog/perceiver-ar-general-purpose-long-context-autoregressive-generation/",
+      "https://arxiv.org/pdf/2202.07765"
+    ]
+  },
+  "https://arxiv.org/pdf/2107.14795": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Perceiver IO: A General Architecture for Structured Inputs & Outputs",
+    "published_at": "2021-07-30",
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://deepmind.google/blog/building-architectures-that-can-handle-the-worlds-data/",
+      "https://arxiv.org/pdf/2107.14795"
+    ]
+  },
+  "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "LearnLM technical evaluation in Sierra Leone",
+    "published_at": null,
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
+      "https://storage.googleapis.com/deepmind-media/LearnLM/learnLM_sierraleone_may26.pdf"
+    ]
+  },
+  "https://research.google.com/archive/unsupervised_icml2012.pdf": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Building High-level Features Using Large Scale Unsupervised Learning",
+    "published_at": null,
+    "reason": "Verified as the publisher’s own technical research in the official source.",
+    "evidence": [
+      "https://research.google.com/archive/unsupervised_icml2012.pdf",
+      "https://research.google.com/archive/unsupervised_icml2012.pdf"
+    ]
+  },
+  "https://assets.claude.com/e2ae0c997653dfd8a7cf23d06f5f06fd84ccfd58.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Mapping the Mind of a Large Language Model: Policy Memo",
+    "reason": "Anthropic labels this PDF a policy memo and separately links the full research paper.",
+    "evidence": [
+      "https://www.anthropic.com/research/mapping-mind-language-model"
+    ]
+  },
+  "https://arxiv.org/pdf/2405.13554": {
+    "include": false,
+    "kind": null,
+    "title": "The Influencer Next Door: How Misinformation Creators Use GenAI",
+    "reason": "Ethnographic study of creator behavior and policy implications rather than a model, system, or technical evaluation.",
+    "evidence": [
+      "https://arxiv.org/abs/2405.13554"
+    ]
+  },
+  "https://cms.implementconsultinggroup.com/media/uploads/articles/2025/The-Discovery-Accelerator/The-Discovery-Accelerator_Science-and-AI_Whitepaper.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "The Discovery Accelerator",
+    "reason": "Google attributes the commissioned science productivity report to Implement Consulting Group.",
+    "evidence": [
+      "https://blog.google/innovation-and-ai/technology/health/ai-health-fund-eu/"
+    ]
+  },
+  "https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Science at the frontier",
+    "reason": "The publisher describes this as an Economic Research study of usage and survey responses, outside the technical report scope.",
+    "evidence": [
+      "https://openai.com/index/science-at-the-frontier/"
+    ]
+  },
+  "https://cloud.google.com/security/security-design/resources/google_infrastructure_whitepaper_fa.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Google Infrastructure Security Design Overview",
+    "reason": "General cloud infrastructure security design; the citing post is about Meltdown and Spectre, with no AI technical evaluation.",
+    "evidence": [
+      "https://cloud.google.com/security/security-design"
+    ]
+  },
+  "https://storage.googleapis.com/pub-tools-public-publication-data/pdf/43438.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Large-scale cluster management at Google with Borg",
+    "reason": "The linked paper describes the Borg cluster manager; the Google blog cites it as infrastructure background.",
+    "evidence": [
+      "https://research.google/pubs/large-scale-cluster-management-at-google-with-borg/"
+    ]
+  },
+  "https://research.google/static/documents/datasets/open-images-extended-crowdsourced.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Open Images Extended data card",
+    "reason": "The official article labels the link a data card. It documents a dataset rather than an AI model or system.",
+    "evidence": [
+      "https://blog.google/innovation-and-ai/products/sharing-open-data/"
+    ]
+  },
+  "https://arxiv.org/pdf/2101.09995": {
+    "include": false,
+    "kind": null,
+    "title": "Re-imagining Algorithmic Fairness in India and Beyond",
+    "reason": "A qualitative interview and discourse study on AI deployment and fairness, outside the model and technical-evaluation collection.",
+    "evidence": [
+      "https://arxiv.org/abs/2101.09995"
+    ]
+  },
+  "https://storage.googleapis.com/pub-tools-public-publication-data/pdf/0d556e45afc54afeb2eb6b51a9bc1827b9961ff4.pdf": {
+    "include": false,
+    "kind": null,
+    "title": "Everyone Wants to Do the Model Work, Not the Data Work: Data Cascades in High-Stakes AI",
+    "reason": "Google identifies the linked project as a qualitative study of data practices. The publication describes interviews with 53 practitioners, outside the model and technical-evaluation collection.",
+    "evidence": [
+      "https://blog.google/innovation-and-ai/technology/research/what-drives-nithya-sambasivans-fight-for-fairness/",
+      "https://research.google/pubs/everyone-wants-to-do-the-model-work-not-the-data-work-data-cascades-in-high-stakes-ai/"
+    ]
+  },
+  "https://science.sciencemag.org/content/sci/360/6394/1204.full.pdf": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Neural scene representation and rendering",
+    "published_at": "2018-06-15",
+    "reason": "Official DeepMind research identified by DOI 10.1126/science.aar6170. The lead author provides a public preprint.",
+    "evidence": [
+      "https://deepmind.google/blog/neural-scene-representation-and-rendering/",
+      "https://pubmed.ncbi.nlm.nih.gov/29903970/",
+      "https://arkitus.com/research/"
+    ],
+    "fetch_url": "https://arkitus.com/files/science-18-gqn-preprint.pdf"
   }
 }

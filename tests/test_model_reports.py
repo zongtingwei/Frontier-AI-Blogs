@@ -50,6 +50,22 @@ def test_pdf_validator_rejects_html_and_image_only_documents():
         m.extract_pdf(output.getvalue())
 
 
+def test_github_report_uses_raw_bytes_without_changing_source(monkeypatch, tmp_path):
+    from types import SimpleNamespace
+    entry = dict(id='report', url='https://github.com/QwenLM/Model/blob/main/assets/report.pdf')
+    raw = 'https://github.com/QwenLM/Model/raw/main/assets/report.pdf'
+    content = b'%PDF-test fixture'
+    def request(url):
+        assert url == raw
+        return SimpleNamespace(content=content, url='https://raw.githubusercontent.com/QwenLM/Model/main/assets/report.pdf')
+    monkeypatch.setattr(m, 'request', request)
+    monkeypatch.setattr(m, 'extract_pdf', lambda data: ('Verified PDF body', {'pages': 1}))
+    result = m.fetch(entry, tmp_path)
+    assert result['format'] == 'pdf'
+    assert result['file_hash'] == m.sha(content)
+    assert '/blob/' in entry['url']
+
+
 def seed_cache(root,entry,data,body):
     folder=root/'.cache/model-reports'/entry['id'];folder.mkdir(parents=True,exist_ok=True)
     (folder/'original.pdf').write_bytes(data)

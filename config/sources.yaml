@@ -8,6 +8,8 @@ sources:
   - https://openai.com/news/rss.xml
   listings:
   - https://openai.com/news/
+  non_blog_urls:
+    https://openai.com/index/inworld-ai-DO-NOT-PUBLISH: Unpublished placeholder URL; the official route returns 404.
   paths:
   - ^/index/.+
   - ^/blog/[^/]+/?$
@@ -36,6 +38,8 @@ sources:
   - https://www.anthropic.com/research
   - https://www.anthropic.com/engineering
   - https://www.anthropic.com/institute
+  non_blog_urls:
+    https://www.anthropic.com/path-to-hope: Official campaign landing page that links to published work.
   paths:
   - ^/(news|research|engineering|institute)/[^/]+/?$
   - ^/claude-(fable-and-mythos|haiku|opus|sonnet)-[0-9][^/]*$
@@ -100,6 +104,8 @@ sources:
   - (?i)^/(?:[^/]+/)*[^/]*(?:gemini|bard|workspace|deepmind|gemma|notebooklm|duet-ai)[^/]*/?$
   sitemaps:
   - https://blog.google/en-us/sitemap.xml
+  non_blog_urls:
+    https://blog.google/innovation-and-ai/models-and-research/ask-a-scientist: Official series landing page without article text or a publication date.
   leaf_only: true
 - id: google-workspace
   publisher: google
