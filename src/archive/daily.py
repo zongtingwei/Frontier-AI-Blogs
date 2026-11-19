@@ -238,7 +238,7 @@ def execute(args):
                     run_module(work, 'briefing')
                     run_module(work, 'validate')
                 if publish(work, 'archive: synchronize bilingual reading and briefings'):
-                    if args.command == 'sync':
+                    if args.command == 'sync' and not getattr(args, 'reports_only', False):
                         failed_sources = failed_blog_sources(work)
                         if failed_sources:
                             raise RuntimeError('Blog discovery coverage lost: ' + ', '.join(failed_sources))

@@ -348,6 +348,13 @@ def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tm
     assert daily.git(Path(result['worktree']), 'show', 'HEAD:README.md').stdout == 'Committed\n'
     repeated = daily.execute(SimpleNamespace(command='sync', credentials_docx=None, workers=1, remote=str(remote)))
     assert repeated['worktree'] == result['worktree']  # Daily runs do not accumulate successful clones.
+    work = Path(repeated['worktree'])
+    write_json(work / 'state/sources.json', {'tencent-news': {'discovery_health': 'failed'}})
+    assert real_publish(work, 'record blog source outage')
+    reports = daily.execute(SimpleNamespace(command='sync', credentials_docx=None, workers=1,
+                                             remote=str(remote), reports_only=True))
+    assert reports['status'] == 'success'
+    assert daily.failed_blog_sources(Path(reports['worktree'])) == ['tencent-news']
 
 
 def test_writer_lock_excludes_a_second_process(tmp_path):
