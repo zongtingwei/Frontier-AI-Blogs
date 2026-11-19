@@ -254,7 +254,18 @@ def extract(html, url):
     structured = objects[0] if objects else {}
     h1 = soup.find('h1')
     title = structured.get('headline') or (h1.get_text(' ', strip=True) if h1 else None) or meta('og:title') or (soup.title.get_text(' ', strip=True) if soup.title else None)
-    published = date_value(structured.get('datePublished') or meta('article:published_time', 'date', 'citation_publication_date'))
+    published_time = structured.get('datePublished') or meta('article:published_time', 'date', 'citation_publication_date')
+    published = date_value(published_time)
+    if urlsplit(url).netloc == 'www.tencent.net.cn' and isinstance(published_time, str):
+        # The newsroom displays its local calendar day, while WordPress
+        # serializes the publication timestamp in UTC.
+        try:
+            timestamp = datetime.fromisoformat(published_time)
+        except ValueError:
+            pass
+        else:
+            if timestamp.tzinfo is not None:
+                published = timestamp.astimezone(ZoneInfo('Asia/Shanghai')).date().isoformat()
     modified = date_value(structured.get('dateModified') or meta('article:modified_time'))
     date_source = 'structured_metadata' if published else None
     if not published:

@@ -72,6 +72,14 @@ def test_tencent_article_uses_its_published_domain_and_decodes_the_title(monkeyp
     client.get.assert_called_once_with(fetch_url, {})
 
 
+def test_tencent_newsroom_uses_the_local_publication_day():
+    html = '''<html><head><meta property="article:published_time"
+              content="2024-09-04T20:14:54+00:00"></head>
+              <body><article><h1>Tencent launch news</h1></article></body></html>'''
+    item = extract(html, 'https://www.tencent.net.cn/tencent-launch-news/')
+    assert item['published_at'] == '2024-09-05'
+
+
 def test_scope_rejects_localized_and_navigation_pages():
     sources = yaml.safe_load(Path('config/sources.yaml').read_text())['sources']
     oa = sources[0]
