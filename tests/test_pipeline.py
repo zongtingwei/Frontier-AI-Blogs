@@ -34,6 +34,20 @@ def test_browser_transport_cannot_bypass_robots(monkeypatch):
     browser.assert_not_called()
 
 
+def test_html_robots_challenge_does_not_allow_discovery(monkeypatch):
+    from archive import pipeline as p
+    import pytest
+    challenge = Mock(status_code=200, text='\n<script>challenge</script>', encoding='utf-8')
+    request = Mock(return_value=challenge)
+    monkeypatch.setattr(p.requests, 'get', request)
+
+    with pytest.raises(RuntimeError, match='robots.txt returned markup'):
+        p.Client().get('https://www.tencent.com/post-sitemap.xml')
+
+    request.assert_called_once()
+    assert request.call_args.args == ('https://www.tencent.com/robots.txt',)
+
+
 def test_tracking_and_redirect_host_normalization():
     assert canonical('http://anthropic.com/news/test/?utm_source=x#part') == 'https://www.anthropic.com/news/test'
     assert article_id('https://openai.com/index/test/?utm=x') == article_id('https://openai.com/index/test')

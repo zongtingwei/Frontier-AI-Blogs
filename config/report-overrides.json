@@ -814,17 +814,40 @@
       "https://research.google/pubs/everyone-wants-to-do-the-model-work-not-the-data-work-data-cascades-in-high-stakes-ai/"
     ]
   },
+  "https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf": {
+    "include": true,
+    "kind": "model_card",
+    "title": "Gemini 2.5 Flash Preview Model Card",
+    "published_at": "2025-06-06",
+    "reason": "Google links this exact PDF from its official Gemini update. The preserved June revision matches the Internet Archive capture digest and gives June 6, 2025 on its cover.",
+    "evidence": [
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-updates-io-2025/",
+      "https://web.archive.org/web/20250614173040id_/https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf"
+    ],
+    "fetch_url": "https://web.archive.org/web/20250614173040id_/https://storage.googleapis.com/model-cards/documents/gemini-2.5-flash-preview.pdf"
+  },
   "https://science.sciencemag.org/content/sci/360/6394/1204.full.pdf": {
     "include": true,
     "kind": "technical_report",
     "title": "Neural scene representation and rendering",
     "published_at": "2018-06-15",
-    "reason": "Official DeepMind research identified by DOI 10.1126/science.aar6170. The lead author provides a public preprint.",
+    "reason": "Official DeepMind research identified by DOI 10.1126/science.aar6170. DeepMind's announcement links directly to its open-access PDF.",
     "evidence": [
       "https://deepmind.google/blog/neural-scene-representation-and-rendering/",
       "https://pubmed.ncbi.nlm.nih.gov/29903970/",
-      "https://arkitus.com/research/"
+      "https://storage.googleapis.com/deepmind-media/papers/Neural_Scene_Representation_and_Rendering_preprint.pdf"
     ],
-    "fetch_url": "https://arkitus.com/files/science-18-gqn-preprint.pdf"
+    "fetch_url": "https://storage.googleapis.com/deepmind-media/papers/Neural_Scene_Representation_and_Rendering_preprint.pdf"
+  },
+  "https://arxiv.org/pdf/2603.25326": {
+    "include": true,
+    "kind": "technical_report",
+    "title": "Evaluating Language Models for Harmful Manipulation",
+    "published_at": "2026-03-26",
+    "reason": "Google DeepMind identifies this publication as its original model-safety evaluation research.",
+    "evidence": [
+      "https://arxiv.org/abs/2603.25326",
+      "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
+    ]
   }
 }

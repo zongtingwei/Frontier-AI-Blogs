@@ -117,6 +117,8 @@ class Client:
                     rp.parse(['User-agent: *', 'Allow: /'])
                 else:
                     response.raise_for_status()
+                    if response.text.lstrip('\ufeff \t\r\n').startswith('<'):
+                        raise RuntimeError('robots.txt returned markup instead of crawl directives')
                     rp.parse(response.text.splitlines())
                 self.robots[host] = rp
             if not self.robots[host].can_fetch(UA, url):
