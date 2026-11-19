@@ -47,6 +47,44 @@ def test_workspace_repeated_page_cannot_claim_complete(monkeypatch):
   inventory({'adapter':'workspace-history','host':'workspaceupdates.googleblog.com'},Client())
 
 
+def test_tencent_news_reads_all_post_sitemaps_and_groups_official_translations():
+    base = 'https://www.tencent.net.cn'
+    main = 'https://www.tencent.com'
+    english = main + '/tencent-launches-hy4/'
+    chinese = main + '/zh-cn/%e6%b7%b7%e5%85%83hy4/'
+    article = f'''<url>
+        <loc>{chinese}</loc><lastmod>2026-11-16T01:00:00+00:00</lastmod>
+        <link rel="alternate" hreflang="en" href="{english}"/>
+        <link rel="alternate" hreflang="zh-cn" href="{chinese}"/>
+        <link rel="alternate" hreflang="zh-hk" href="https://example.net/unrelated/"/>
+        </url>'''
+    pages = {
+        '/sitemap_index.xml': f'''<sitemapindex>
+            <sitemap><loc>{main}/post-sitemap.xml</loc></sitemap>
+            <sitemap><loc>{main}/post-sitemap3.xml</loc></sitemap>
+            <sitemap><loc>{main}/page-sitemap.xml</loc></sitemap>
+            </sitemapindex>''',
+        '/post-sitemap.xml': f'<urlset>{article}<url><loc>{main}/ordinary-company-news/</loc></url></urlset>',
+        '/post-sitemap3.xml': f'<urlset>{article}<url><loc>{main}/hunyuan-first-release/</loc></url></urlset>',
+    }
+
+    class Client:
+        def get(self, url):
+            assert url.startswith(base)
+            page = pages.pop(url.removeprefix(base))
+            response = Response({})
+            response.content = page.encode()
+            response.url = url
+            return response
+
+    rows, errors = inventory(dict(adapter='tencent-news-history', host='www.tencent.com',
+                                  sitemaps=[base + '/sitemap_index.xml'], paths=[r'hunyuan|hy4']), Client())
+    assert not errors and not pages
+    assert set(rows) == {canonical(english), main + '/hunyuan-first-release'}
+    assert rows[canonical(english)]['aliases'] == [canonical(chinese)]
+    assert rows[canonical(english)]['sitemap_lastmod'] == '2026-11-16T01:00:00+00:00'
+
+
 def test_historical_pending_blog_is_a_daily_failure(tmp_path):
  from archive.pipeline import write_json
  from archive.daily import recent_blog_gaps

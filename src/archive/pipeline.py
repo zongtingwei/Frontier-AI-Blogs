@@ -323,7 +323,13 @@ def fetch_article(record, client, topics):
             else:
                 r = SimpleNamespace(url=rec['url'], headers={})
         else:
-            r = client.get(rec['url'], headers)
+            fetch_url = rec['url']
+            if rec.get('source') == 'tencent-news':
+                from archive.history_sources import tencent_news_url
+                fetch_url = tencent_news_url(fetch_url)
+                if urlsplit(rec.get('final_url') or '').netloc != urlsplit(fetch_url).netloc:
+                    headers = {}
+            r = client.get(fetch_url, headers)
             if r.status_code == 304:
                 rec.update(last_checked_at=now(), last_error=None)
                 return rec, None, 'unchanged'
@@ -331,13 +337,8 @@ def fetch_article(record, client, topics):
             if 'html' not in r.headers.get('Content-Type', ''):
                 raise ValueError('non-HTML response')
             if rec.get('source') == 'tencent-news':
-                soup = BeautifulSoup(r.text, 'lxml')
-                english = next((canonical(urljoin(r.url, a['href'])) for a in soup.select('a[hreflang="en"][href], link[hreflang="en"][href]')
-                                if urlsplit(urljoin(r.url, a['href'])).netloc == 'www.tencent.com'
-                                and len(urlsplit(urljoin(r.url, a['href'])).path.strip('/')) > 10), None)
-                if english and english != canonical(r.url):
-                    rec['aliases'] = sorted(set(rec.get('aliases', []) + [rec['url'], english]))
-                    r = client.get(english); r.raise_for_status()
+                if urlsplit(r.url).netloc != urlsplit(fetch_url).netloc:
+                    raise ValueError('Tencent newsroom article redirected outside its published source')
             data = extract(r.text, r.url)
         body = data.pop('body')
         reading_words = len(re.findall(r'[A-Za-z0-9]+', body)) + len(re.findall(r'[\u3400-\u9fff]', body)) // 2

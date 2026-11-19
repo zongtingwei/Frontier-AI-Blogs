@@ -149,12 +149,11 @@ sources:
 - id: tencent-news
   publisher: tencent
   host: www.tencent.com
+  adapter: tencent-news-history
   sitemaps:
-  - https://www.tencent.com/post-sitemap.xml
-  - https://www.tencent.com/post-sitemap2.xml
+  - https://www.tencent.net.cn/sitemap_index.xml
   paths:
-  - (?i)^/[^/]*hunyu[a]?n[^/]*/?$
-  - (?i)^/zh-cn/[^/]*hunyu[a]?n[^/]*/?$
+  - (?i)^/(?:zh-(?:cn|hk)/)?[^/]*(?:hunyu[a]?n|hun-yuan|%e6%b7%b7%e5%85%83|(?<![a-z])hy[.-]?[0-9]+(?![a-z0-9])|tencent-hy(?:-|$))[^/]*/?$
 - id: google-chinese
   publisher: google
   host: blog.google

@@ -2,9 +2,64 @@
 import hashlib
 import re
 import xml.etree.ElementTree as ET
-from urllib.parse import urlsplit, urlencode
-from archive.pipeline import ROOT, canonical, write_json, read_json
+from urllib.parse import urlsplit, urlunsplit, urlencode
+from archive.pipeline import ROOT, accepted, canonical, write_json, read_json
 from archive.frontier_sources import public_date, clean_custom_markdown
+
+TENCENT_NEWS_HOST = 'www.tencent.com'
+TENCENT_NEWS_FETCH_HOST = 'www.tencent.net.cn'
+
+
+def tencent_news_url(url):
+    """Map a Tencent newsroom URL to Tencent's documented mainland domain."""
+    parts = urlsplit(url)
+    if parts.netloc not in (TENCENT_NEWS_HOST, TENCENT_NEWS_FETCH_HOST):
+        raise ValueError('Unexpected Tencent newsroom host')
+    path = parts.path
+    if not path.endswith(('/', '.xml', '.html')):
+        path += '/'
+    return urlunsplit(('https', TENCENT_NEWS_FETCH_HOST, path, '', ''))
+
+
+def tencent_news_items(source, client):
+    def xml(url, tag):
+        response = client.get(url)
+        response.raise_for_status()
+        if urlsplit(response.url).netloc != TENCENT_NEWS_FETCH_HOST:
+            raise ValueError('Tencent sitemap redirected outside its published source')
+        root = ET.fromstring(response.content)
+        if root.tag.rsplit('}', 1)[-1] != tag:
+            raise ValueError(f'Tencent sitemap did not contain a {tag}')
+        return root
+
+    index = xml(source['sitemaps'][0], 'sitemapindex')
+    sitemaps = {
+        tencent_news_url(loc) for entry in index
+        if (loc := entry.findtext('{*}loc', '')) and
+        urlsplit(loc).netloc in (TENCENT_NEWS_HOST, TENCENT_NEWS_FETCH_HOST) and
+        re.fullmatch(r'/post-sitemap[0-9]*\.xml', urlsplit(loc).path)
+    }
+    if not sitemaps:
+        raise ValueError('Tencent sitemap index has no post maps')
+    for sitemap in sorted(sitemaps):
+        entries = xml(sitemap, 'urlset')
+        if not len(entries):
+            raise ValueError('Tencent post sitemap is empty')
+        for entry in entries:
+            url = canonical(entry.findtext('{*}loc', ''))
+            if urlsplit(url).netloc != TENCENT_NEWS_HOST:
+                continue
+            variants = {
+                a.get('hreflang'): canonical(href)
+                for a in entry.findall('{*}link')
+                if a.get('rel') == 'alternate' and (href := a.get('href')) and
+                urlsplit(href).netloc == TENCENT_NEWS_HOST
+            }
+            choices = [variants.get(lang) for lang in ('en', 'zh-cn', 'zh-hk')]
+            preferred = next((candidate for candidate in [*choices, url]
+                              if candidate and accepted(candidate, source)), None)
+            if preferred:
+                yield preferred, {url, *variants.values()}, entry.findtext('{*}lastmod', ''), sitemap
 
 
 def content_path(url):
@@ -58,6 +113,11 @@ def inventory(source, client):
             lang='en' if 'en' in versions else 'zh';x=versions[lang]
             add('https://hunyuan.tencent.com/'+(x.get('customUrl') or 'blog/'+key),x['title'],x.get('displayPublishTime') or x.get('publishedAt'),endpoint,
                 language=lang,identity='hunyuan:'+key,content=clean_custom_markdown(x['content']))
+    elif adapter=='tencent-news-history':
+        for url, variants, lastmod, sitemap in tencent_news_items(source, client):
+            row = add(url, origin=sitemap, aliases=variants)
+            if lastmod or 'sitemap_lastmod' in row:
+                row['sitemap_lastmod'] = max(lastmod, row.get('sitemap_lastmod', ''))
     elif adapter=='seed-history':
         for locale in ('zh','en'):
             token='0';seen=set()
