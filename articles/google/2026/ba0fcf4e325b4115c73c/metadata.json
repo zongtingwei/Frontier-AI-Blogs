@@ -10,10 +10,10 @@
     "https://deepmind.google/sitemap.xml"
   ],
   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-  "last_attempt_at": "2026-11-18T03:04:39+00:00",
+  "last_attempt_at": "2026-11-19T03:42:18+00:00",
   "published_at": "2026-11-11",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-16",
+  "modified_at": "2026-11-18",
   "canonical_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
   "description": "AlphaGenome 2 is our next-generation DNA sequence model that bridges single-cell biology and human genetics, predicting how variants affect human cell types.",
   "author": [
@@ -36,19 +36,19 @@
   ],
   "resources": [
     "https://github.com/google-deepmind",
-    "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf"
+    "https://www.biorxiv.org/content/10.64898/2026.11.11.765857"
   ],
   "resource_links": [
     {
-      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765857",
       "label": "Read the paper"
     },
     {
-      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765857",
       "label": "AlphaGenome 2"
     },
     {
-      "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.11.765857",
       "label": "Read the paper"
     },
     {
@@ -57,26 +57,26 @@
     }
   ],
   "language": "en",
-  "content_hash": "29c36f463151cc6bcc4fcb0fe015ab762a387234fc5e6c007e38c54759735a2c",
-  "word_count": 2105,
+  "content_hash": "29ecf9aabcfda8f2c5f3599139cb4651705ddec9919ce3770b76fb59ec159536",
+  "word_count": 2093,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
-  "last_checked_at": "2026-11-18T03:04:40+00:00",
+  "last_checked_at": "2026-11-19T03:42:20+00:00",
   "last_error": null,
-  "etag": "\"BCefCA\"",
+  "etag": "\"Rt54sA\"",
   "http_last_modified": null,
   "tags": [
     "life-sciences"
   ],
   "tag_evidence": {
-    "life-sciences": "our next-generation model that predicts how DNA sequences and their variations impact specific human cell types"
+    "life-sciences": "AlphaGenome 2 reliably identified nearly twice as many causal variants (30% vs. 16%) and directional gene effects (43% vs. 23%)"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:28+00:00",
-  "content_updated_at": "2026-11-16T07:13:28+00:00",
+  "content_updated_at": "2026-11-19T03:42:20+00:00",
   "path": "articles/google/2026/ba0fcf4e325b4115c73c",
-  "classification_input_hash": "9b238d484cd00362cc620f8a066a01469e85fce103f7ece35694a97b66a49836",
   "aliases": [],
-  "sitemap_lastmod": "2026-11-16"
+  "sitemap_lastmod": "2026-11-18",
+  "classification_input_hash": "2314b8e14052a48f4ced04bf656d7a02e5745c816e10e38b83b294ef4828a426"
 }

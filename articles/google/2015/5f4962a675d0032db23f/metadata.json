@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2015/11/updated-version-v111320-of-google-drive.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3151",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=3301"
   ],
   "title": "Updated version (v1.1.132.0) of the Google Drive plug-in for Microsoft Office",
   "published_at": "2015-11-19",

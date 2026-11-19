@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**807 blog posts** · English summaries and archived originals
+**815 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 335 |
+| [2026](#2026) | 343 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,19 +24,27 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 335 blog posts</summary>
+<summary>View 343 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 27)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 35)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;18 | [Managing Frontier AI Risk: From Training to Deployment](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.en.md) | [↗](https://openai.com/index/managing-frontier-ai-risk) | [Chinese](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.md) |
+| 2026&#8209;11&#8209;18 | [Advancing chip design with OpenAI models](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.en.md) | [↗](https://openai.com/index/advancing-chip-design-with-our-models) | [Chinese](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.md) |
+| 2026&#8209;11&#8209;18 | [Inside the Codex sandbox](../../../articles/openai/2026/67952d9a918d2536a7bf/README.en.md) | [↗](https://openai.com/index/inside-the-codex-sandbox) | [Chinese](../../../articles/openai/2026/67952d9a918d2536a7bf/README.md) |
+| 2026&#8209;11&#8209;18 | [Research acceleration: The jagged frontier](../../../articles/openai/2026/58da586369f33999eb92/README.en.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) | [Chinese](../../../articles/openai/2026/58da586369f33999eb92/README.md) |
+| 2026&#8209;11&#8209;17 | [OpenAI releases updated Astra for Law, leading on legal intelligence benchmarks](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.en.md) | [↗](https://openai.com/index/astra-law-6-2) | [Chinese](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) |
 | 2026&#8209;11&#8209;17 | [Introducing GPT-6.2 Astra and Sol: Positioning, Benchmarks, and Pricing](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) | [Chinese](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) |
+| 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.en.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | [Chinese](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) |
+| 2026&#8209;11&#8209;16 | [Strengthening the Fight Against Online Child Sexual Abuse with New Tools and Support](../../../articles/openai/2026/dd659f011024f04f24b0/README.en.md) | [↗](https://openai.com/index/strengthening-online-child-safety) | [Chinese](../../../articles/openai/2026/dd659f011024f04f24b0/README.md) |
 | 2026&#8209;11&#8209;16 | [OpenAI Announces Its First Phase of Embedded Assessments](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | [Chinese](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) |
 | 2026&#8209;11&#8209;16 | [More Ways to Move Care Forward with ChatGPT for Healthcare](../../../articles/openai/2026/21e886491b30cfff0403/README.en.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [Chinese](../../../articles/openai/2026/21e886491b30cfff0403/README.md) |
 | 2026&#8209;11&#8209;16 | [Advancing computer-use agents for healthcare teams](../../../articles/openai/2026/21b4758ab52123ac78ff/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) | [Chinese](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) |
 | 2026&#8209;11&#8209;15 | [A step toward defining the Standard Model on a lattice](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) | [Chinese](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) |
 | 2026&#8209;11&#8209;13 | [Shield helps technicians hand off legacy portal work with OpenAI](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.en.md) | [↗](https://openai.com/business/customer-stories/shield) | [Chinese](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) |
+| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](../../../articles/openai/2026/7d4d71d056da02862d0b/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) | [Chinese](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) |
 | 2026&#8209;11&#8209;12 | [Securing persistent agents like OpenClaw at OpenAI](../../../articles/openai/2026/d7726fc963b246408ee1/README.en.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) | [Chinese](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) |
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../articles/openai/2026/67672a694e389b29af55/README.md) |
 | 2026&#8209;11&#8209;11 | [JioStar&#x27;s chief architect on AI discovery at 500M-user scale](../../../articles/openai/2026/55ff14dc4213127df72a/README.en.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) | [Chinese](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) |
@@ -48,6 +56,14 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;09 | [CodeRabbit scales agentic software development and ships 20x more](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.en.md) | [↗](https://openai.com/index/coderabbit-codex-daybreak) | [Chinese](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.md) |
 | 2026&#8209;11&#8209;06 | [Measuring how AI agents handle everyday wet-lab science](../../../articles/openai/2026/5f721228af3682c2417b/README.en.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) | [Chinese](../../../articles/openai/2026/5f721228af3682c2417b/README.md) |
 | 2026&#8209;11&#8209;05 | [Cult.fit builds operational muscle with Codex](../../../articles/openai/2026/bbd492caba72ca544b8b/README.en.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) | [Chinese](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11 (26–35 / 35)</strong> · 10 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;05 | [GPT-6 Cyber: Advancing the frontier of aligned cybersecurity agents](../../../articles/openai/2026/14e90e72d3401ddf817f/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-cyber) | [Chinese](../../../articles/openai/2026/14e90e72d3401ddf817f/README.md) |
 | 2026&#8209;11&#8209;04 | [A thousand fewer paths to root](../../../articles/openai/2026/fbaa86a829ad59fd10c5/README.en.md) | [↗](https://openai.com/index/a-thousand-fewer-paths-to-root) | [Chinese](../../../articles/openai/2026/fbaa86a829ad59fd10c5/README.md) |
 | 2026&#8209;11&#8209;04 | [Daybreak Red was available to approved customers in AWS GovCloud (US-East) at the time](../../../articles/openai/2026/a3433e936d2c04bfa772/README.en.md) | [↗](https://openai.com/index/daybreak-red-aws-govcloud) | [Chinese](../../../articles/openai/2026/a3433e936d2c04bfa772/README.md) |
@@ -56,14 +72,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;03 | [How Cisco defends at machine speed with OpenAI](../../../articles/openai/2026/34e7d62615202d0de65f/README.en.md) | [↗](https://openai.com/index/cisco-cyber) | [Chinese](../../../articles/openai/2026/34e7d62615202d0de65f/README.md) |
 | 2026&#8209;11&#8209;03 | [Accelerating engineering for the physical world](../../../articles/openai/2026/25493a43cba550c7fe81/README.en.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) | [Chinese](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) |
 | 2026&#8209;11&#8209;02 | [LifeVal: Measuring AI Progress on Everyday Life Tasks](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.en.md) | [↗](https://openai.com/index/lifeval) | [Chinese](../../../articles/openai/2026/5a014341bc3fc0f1d8b6/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-11 (26–27 / 27)</strong> · 2 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;02 | [Qodo Builds Organizational Context into AI Code Review with Codex](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.en.md) | [↗](https://openai.com/index/qodo-codex-plugin) | [Chinese](../../../articles/openai/2026/4094d4340f9e66f9e2fc/README.md) |
 | 2026&#8209;11&#8209;02 | [Preparing our next security sprint to harden OpenAI](../../../articles/openai/2026/0d297090385ad5a72451/README.en.md) | [↗](https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai) | [Chinese](../../../articles/openai/2026/0d297090385ad5a72451/README.md) |
 

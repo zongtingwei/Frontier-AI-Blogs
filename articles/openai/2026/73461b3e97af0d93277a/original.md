@@ -6,7 +6,13 @@ Source: https://openai.com/index/introducing-gpt-6-sol-and-luna
 
 More ways to bring frontier intelligence into the work you do every day.
 
-**Update on September 29, 2026:** *Learn about OpenAI's latest model: GPT‑6 .1 Sol**.*
+**Update on November 17, 2026***: Learn about OpenAI's newest models for professional work: GPT‑6.2 Astra and Sol***. Update on September 29, 2026:** 
+
+*Learn about OpenAI's latest model:*
+
+[*GPT‑6 .1 Sol*](https://openai.com/index/introducing-gpt-6-1-sol/)
+
+*.*
 
 Earlier this month, we introduced [GPT‑6 Astra](https://openai.com/index/gpt-6-astra/), the most intelligent and aligned model in the world. While the most demanding and important projects still call for Astra’s full depth, work happens at different scales, rhythms, and budgets.
 

@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**914 blog posts** · English summaries and archived originals
+**918 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 309 |
+| [2026](#2026) | 313 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,17 +28,21 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 309 blog posts</summary>
+<summary>View 313 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 32)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;18 | [Introducing Gemini 4 Neon](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) | [Chinese](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) |
+| 2026&#8209;11&#8209;18 | [Genie 4 is now available](../../../articles/google/2026/a261d2eee241a886eda0/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie) | [Chinese](../../../articles/google/2026/a261d2eee241a886eda0/README.md) |
+| 2026&#8209;11&#8209;18 | [Introducing Stitch Loop: A new way to build and evolve products](../../../articles/google/2026/93cf5219423968c027a9/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop) | [Chinese](../../../articles/google/2026/93cf5219423968c027a9/README.md) |
+| 2026&#8209;11&#8209;18 | [Google Chat Apps Gain App Descriptions and Starter Prompts](../../../articles/google/2026/85b6d1eb20f40205feb6/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/starter-prompts-and-descriptions-for-Google-Chat-apps-and-agents.html) | [Chinese](../../../articles/google/2026/85b6d1eb20f40205feb6/README.md) |
 | 2026&#8209;11&#8209;17 | [Gemini&#x27;s Five-Layer Defense-in-Depth Architecture for Agents](../../../articles/google/2026/d5573ba16dbcad801d8c/README.en.md) | [↗](https://blog.google/security/how-geminis-defense-in-depth-approach-works) | [Chinese](../../../articles/google/2026/d5573ba16dbcad801d8c/README.md) |
 | 2026&#8209;11&#8209;17 | [Introduction to the EmbeddingGemma 2 Technical Report](../../../articles/google/2026/ac3cfd0cc9d0d9918b01/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report) | [Chinese](../../../articles/google/2026/ac3cfd0cc9d0d9918b01/README.md) |
 | 2026&#8209;11&#8209;17 | [Five Developer Projects Demonstrating Uses of Gemini 4 Carbon](../../../articles/google/2026/73687e4d2d12cc3c627a/README.en.md) | [↗](https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders) | [Chinese](../../../articles/google/2026/73687e4d2d12cc3c627a/README.md) |
-| 2026&#8209;11&#8209;16 | [MLPerf Training v6.1 Results for Google TPUs and GPUs](../../../articles/google/2026/e8b857e8ee7e26563438/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) | [Chinese](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) |
+| 2026&#8209;11&#8209;16 | [Google Cloud Publishes MLPerf Training v6.1 Results for TPUs and GPUs](../../../articles/google/2026/e8b857e8ee7e26563438/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus) | [Chinese](../../../articles/google/2026/e8b857e8ee7e26563438/README.md) |
 | 2026&#8209;11&#8209;16 | [Using Google AI Threat Defense Against Automated Cyber Threats](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gtig-ai-threat-tracker-q4-2026) | [Chinese](../../../articles/google/2026/e064cdc0ef6bfc1ede43/README.md) |
 | 2026&#8209;11&#8209;16 | [Google Pics Upgrades to Nano Banana 2.1 for Image Generation and Editing](../../../articles/google/2026/c03bafb6e6b2e05d28f1/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/google-pics-upgrades-to-nano-banana-21-for-higher-quality-image-generation-and-editing.html) | [Chinese](../../../articles/google/2026/c03bafb6e6b2e05d28f1/README.md) |
 | 2026&#8209;11&#8209;16 | [Gemini Side Panel in Apps Script Becomes Generally Available](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/customize-and-extend-workspace-with-apps-script.html) | [Chinese](../../../articles/google/2026/beae0a0b7e4c22a64ec7/README.md) |
@@ -56,18 +60,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;11 | [Google Cloud Leaders’ Cybersecurity Outlook for 2027](../../../articles/google/2026/3b68526628cdc83a5fc6/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027) | [Chinese](../../../articles/google/2026/3b68526628cdc83a5fc6/README.md) |
 | 2026&#8209;11&#8209;11 | [Gemini Decisions API: Fast, Calibrated Multimodal Decisions](../../../articles/google/2026/02bfed5e7aa817ea9dcb/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api) | [Chinese](../../../articles/google/2026/02bfed5e7aa817ea9dcb/README.md) |
 | 2026&#8209;11&#8209;10 | [Google Cloud Launches Gemini for Healthcare](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare) | [Chinese](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.md) |
-| 2026&#8209;11&#8209;10 | [Gemini 4 Carbon Is Now Available](../../../articles/google/2026/5b4c18faabadfb3802c4/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available) | [Chinese](../../../articles/google/2026/5b4c18faabadfb3802c4/README.md) |
-| 2026&#8209;11&#8209;10 | [Introducing the Multimodal Knowledge Agent Benchmark](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark) | [Chinese](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.md) |
-| 2026&#8209;11&#8209;10 | [Gemini 4 Carbon Made Available to Developers](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers) | [Chinese](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.md) |
-| 2026&#8209;11&#8209;10 | [Introducing AlphaProof Code: a breakthrough in verifying complex software at depth](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.en.md) | [↗](https://deepmind.google/blog/introducing-alphaproof-code) | [Chinese](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–32 / 32)</strong> · 7 blog posts</summary>
+<summary><strong>2026-11 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;10 | [Gemini 4 Carbon Is Now Available](../../../articles/google/2026/5b4c18faabadfb3802c4/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available) | [Chinese](../../../articles/google/2026/5b4c18faabadfb3802c4/README.md) |
+| 2026&#8209;11&#8209;10 | [Introducing the Multimodal Knowledge Agent Benchmark](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark) | [Chinese](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.md) |
+| 2026&#8209;11&#8209;10 | [Gemini 4 Carbon Made Available to Developers](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers) | [Chinese](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.md) |
+| 2026&#8209;11&#8209;10 | [Introducing AlphaProof Code: a breakthrough in verifying complex software at depth](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.en.md) | [↗](https://deepmind.google/blog/introducing-alphaproof-code) | [Chinese](../../../articles/google/2026/0e9fb0eb84f13acffdc5/README.md) |
 | 2026&#8209;11&#8209;09 | [Google&#x27;s Newest TPUs: 8tx and 8i Max, Built for the Agentic Era](../../../articles/google/2026/a7b39cb0698327aa7f25/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx) | [Chinese](../../../articles/google/2026/a7b39cb0698327aa7f25/README.md) |
 | 2026&#8209;11&#8209;09 | [Scale customized AI across your team with skills in Google Workspace and Workspace Studio](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html) | [Chinese](../../../articles/google/2026/8633c1064be4e4bf4d2a/README.md) |
 | 2026&#8209;11&#8209;05 | [Gemini Omni 1.2 Flash now in Vids with 15-second generations and improved quality](../../../articles/google/2026/6aa8935159471a507c5c/README.en.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/gemini-omni-12-flash-now-in-vids-with-15second-generations-and-improved-quality.html) | [Chinese](../../../articles/google/2026/6aa8935159471a507c5c/README.md) |

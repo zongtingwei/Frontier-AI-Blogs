@@ -12,10 +12,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:05:54.026Z",
+  "sitemap_lastmod": "2026-11-18T19:25:21.368Z",
   "title": "The Hugging Face incident and the road ahead",
   "published_at": "2026-08-26",
-  "last_attempt_at": "2026-11-16T08:40:15+00:00",
+  "last_attempt_at": "2026-11-19T03:42:48+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
@@ -27,7 +27,7 @@
   ],
   "language": "en-US",
   "content_hash": "44af38163d438f4b8604ea7c42b4f234feec24acb0ddd7450298b459ebcd1a66",
-  "word_count": 4336,
+  "word_count": 4704,
   "tags": [
     "llm"
   ],
@@ -36,7 +36,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
-  "last_checked_at": "2026-11-16T08:40:18+00:00",
+  "last_checked_at": "2026-11-19T03:42:53+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

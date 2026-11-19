@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-13T22:37:05.620Z",
-  "last_attempt_at": "2026-11-14T03:26:58+00:00",
+  "sitemap_lastmod": "2026-11-18T17:12:33.282Z",
+  "last_attempt_at": "2026-11-19T03:43:11+00:00",
   "title": "How people use Claude for support, advice, and companionship ",
   "published_at": "2025-06-27",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-13",
+  "modified_at": "2026-11-18",
   "canonical_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
   "description": "Only 2.9% of Claude conversations involve emotional support, advice, or companionship. We share research on affective use and how we're building safeguards.",
   "author": {
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "ddaae35e5e8a37c66afc4e9d4632dcdbf045fdd4ecc14a4e7c45286325159bc1",
-  "word_count": 2894,
+  "word_count": 3296,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/how-people-use-claude-for-support-advice-and-companionship",
-  "last_checked_at": "2026-11-14T03:26:58+00:00",
+  "last_checked_at": "2026-11-19T03:43:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

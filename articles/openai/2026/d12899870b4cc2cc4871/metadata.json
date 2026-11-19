@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:06:02.930Z",
+  "sitemap_lastmod": "2026-11-18T19:25:44.304Z",
   "title": "Introducing Trusted Access for Cyber",
   "published_at": "2026-02-05",
-  "last_attempt_at": "2026-11-16T08:40:58+00:00",
+  "last_attempt_at": "2026-11-19T03:43:06+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/trusted-access-for-cyber",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "9564bbaee282f12b0a88170eee59cda3d8815b207ff6aa944df31d1d38705b1d",
-  "word_count": 623,
+  "word_count": 716,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/trusted-access-for-cyber",
-  "last_checked_at": "2026-11-16T08:41:02+00:00",
+  "last_checked_at": "2026-11-19T03:43:11+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

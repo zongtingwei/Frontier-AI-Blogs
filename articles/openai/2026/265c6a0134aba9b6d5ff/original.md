@@ -70,7 +70,7 @@ We are grateful to ARC for their years of creative work on AGI evaluation, and f
 
 If you want to test your own mettle against frontier models, try the public games yourself at [arcprize.org/tasks(opens in a new window)](https://arcprize.org/tasks).
 
-## Authors
+## Author
 
 ## Keep reading
 

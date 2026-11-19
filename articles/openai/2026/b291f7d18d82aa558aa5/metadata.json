@@ -9,12 +9,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/learn-guides/"
   ],
-  "sitemap_lastmod": "2026-11-10T21:24:20.344Z",
+  "sitemap_lastmod": "2026-11-18T19:26:21.801Z",
   "title": "How OpenAI uses Codex",
   "published_at": "2026-01-14",
   "feed_published_at": "2026-01-14",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-13T05:15:53+00:00",
+  "last_attempt_at": "2026-11-19T03:43:07+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/business/learn/how-openai-uses-codex",
   "description": "A detailed look at how OpenAI teams use Codex to understand code, refactor systems, improve performance, boost velocity, and enhance engineering workflows.",
@@ -25,7 +25,7 @@
   "language": "en-US",
   "page_published_at": "2026-01-14",
   "content_hash": "809d19dcbee3199644d87118e9dcaf4f052d3f22c04aeab71626f8e016ad9efa",
-  "word_count": 1350,
+  "word_count": 1372,
   "tags": [
     "llm",
     "productivity"
@@ -38,7 +38,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/how-openai-uses-codex",
-  "last_checked_at": "2026-11-13T05:15:57+00:00",
+  "last_checked_at": "2026-11-19T03:43:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -46,5 +46,11 @@
   "content_updated_at": "2026-11-13T05:15:57+00:00",
   "path": "articles/openai/2026/b291f7d18d82aa558aa5",
   "classification_input_hash": "d5eb9bfd41c65eeb0b01f64327e50d4fef462f77a406acd1d9347ff6244668c4",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

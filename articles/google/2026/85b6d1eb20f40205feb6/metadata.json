@@ -1,0 +1,47 @@
+{
+  "id": "85b6d1eb20f40205feb6",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:41:11+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/starter-prompts-and-descriptions-for-Google-Chat-apps-and-agents.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Starter prompts and descriptions for Google Chat apps and agents",
+  "published_at": "2026-11-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4374432183144686003",
+  "aliases": [],
+  "feed_published_at": "2026-11-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/starter-prompts-and-descriptions-for-Google-Chat-apps-and-agents.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-18",
+  "content_hash": "9e1f4ab2ee1b8d1861269d2e23490d570a4357169aeafdf64507ce853f1a702e",
+  "word_count": 435,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/starter-prompts-and-descriptions-for-Google-Chat-apps-and-agents.html",
+  "last_checked_at": "2026-11-19T03:42:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Developers can now add starter prompts and descriptions to their Google Chat apps, helping users understand what an app or AI agent can do from their very first conversation."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:04+00:00",
+  "content_updated_at": "2026-11-19T03:42:04+00:00",
+  "path": "articles/google/2026/85b6d1eb20f40205feb6",
+  "classification_input_hash": "534f5f15258dc82c3c92d441a8447116b6de54a5f3cf936dc92731856d6b9c4e"
+}

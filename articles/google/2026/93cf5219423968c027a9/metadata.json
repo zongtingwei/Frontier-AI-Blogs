@@ -1,0 +1,49 @@
+{
+  "id": "93cf5219423968c027a9",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:40:21+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-18",
+  "aliases": [],
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "title": "Introducing Stitch Loop: A new way to build and evolve products",
+  "published_at": "2026-11-18",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop",
+  "description": "Stitch Loop from Google Labs is an always-on product agent that continuously optimizes your codebase and live metrics. Join the waitlist to get started.",
+  "author": {
+    "@type": "Person",
+    "name": "Justin Toupin"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "9b32d3cfb1b0988027f410b9d75de969cc42997691bb26fdfdf13b1f5a422655",
+  "word_count": 699,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop",
+  "last_checked_at": "2026-11-19T03:42:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "a long-running product agent from Google Labs that connects to your codebase and live metrics, finds what needs fixing, and keeps working 24/7",
+    "productivity": "Stitch Loop writes the code in an isolated cloud sandbox and opens a GitHub pull request for your approval."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:06+00:00",
+  "content_updated_at": "2026-11-19T03:42:06+00:00",
+  "path": "articles/google/2026/93cf5219423968c027a9",
+  "classification_input_hash": "08963b6508fd032567bd7d881d7ad38045f60a80ffad37ca92a10d70a90e1262"
+}

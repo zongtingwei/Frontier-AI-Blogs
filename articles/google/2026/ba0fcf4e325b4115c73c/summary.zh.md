@@ -1,28 +1,28 @@
 ---
 article_id: ba0fcf4e325b4115c73c
-source_content_hash: 29c36f463151cc6bcc4fcb0fe015ab762a387234fc5e6c007e38c54759735a2c
-generated_at: '2026-11-16T07:17:30+00:00'
+source_content_hash: 29ecf9aabcfda8f2c5f3599139cb4651705ddec9919ce3770b76fb59ec159536
+generated_at: '2026-11-19T03:45:35+00:00'
 language: zh-CN
 method: api_reading
-generator: authorized logged-in Codex CLI
-batch_id: 29c36f463151cc6bcc4f
-source_anchor: Alongside the million-letter DNA sequence, it uses the target biological
-  condition as input
+generator: glm-5.3-flash
+batch_id: 29ecf9aabcfda8f2c5f3
+source_anchor: AlphaGenome 2 identifies nearly twice as many variants that change
+  gene expression in cells
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T07:17:30+00:00'
-  source_content_hash: 29c36f463151cc6bcc4fcb0fe015ab762a387234fc5e6c007e38c54759735a2c
+  checked_at: '2026-11-19T03:45:35+00:00'
+  source_content_hash: 29ecf9aabcfda8f2c5f3599139cb4651705ddec9919ce3770b76fb59ec159536
   reading_scope: full_text
 ---
 
-# AlphaGenome 2：预测细胞类型与状态特异的 DNA 变异效应
+# AlphaGenome 2：预测 DNA 变异如何影响特定人类细胞类型
 
-博客介绍的 AlphaGenome 2 将百万碱基 DNA 序列与组织、细胞类型或状态共同作为输入，基于人和小鼠的整体及单细胞数据训练，涵盖逾1.07亿个细胞档案，预测基因表达、染色质可及性及 DNA 甲基化等读出。官方报告，在涵盖28种原代免疫细胞类型的 TenK10K 评测中，其因果变异识别率为30%，对照为16%；基因效应方向识别率为43%，对照为23%。模型还可利用新单细胞表达数据表征细胞状态，无需重新训练即可预测。
+DeepMind 发布下一代 DNA 序列模型 AlphaGenome 2，采用条件式架构，以 DNA 序列加上组织、细胞类型或状态作为输入，预测变异对基因表达、组蛋白修饰、染色质可及性和 DNA 甲基化的影响。模型基于超过 1.07 亿个细胞档案、覆盖 68 种组织训练，在 TenK10K 数据集上识别的因果变异约为上一代模型的近两倍（30% vs 16%）。它还能无需重训练直接适配新的单细胞 RNA-seq 数据，例如在 COVID-19 mRNA 疫苗研究中区分激活与静息 T 细胞的变异效应。
 
-**阅读价值：**可为 GWAS 候选变异、靶基因及作用细胞的筛选提供参考；利用跨模态预测补充未测量的分子读出，辅助安排后续验证实验。
+**阅读价值：**研究者可用该模型按特定细胞类型预测变异效应、弥合 GWAS 关联信号与靶基因及作用细胞的差距，并用预计算的变异分数缩小候选致病变异范围，辅助优先安排湿实验。非商业研究可通过 AlphaGenome API 使用，商业研究处于 Google Cloud 私测阶段。
 
-**证据与限制：**上述数字属于官方报告的模型评测结果，适用范围受评测数据与条件限制；IBD 相关 ETS2 案例是对既有研究发现的计算复现，不是新增湿实验或临床验证。模型仅用于研究，未经临床或诊断用途验证或批准。
+**证据与限制：**模型性能基于 TenK10K 免疫细胞数据集和 IBD、COVID-19 等案例的计算复现，属计算预测而非湿实验验证；官方明确说明该工具仅限研究用途，未经临床或诊断验证与批准。
 
 [原文](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease)

@@ -4,14 +4,14 @@
 
 Published: 2026-11-12
 
-The article positions Opus 5.5 at the time as a daily-driver model for knowledge work and compares Haiku, Sonnet, and Fable by task complexity, speed, and cost. In official internal testing, 16 of 18 reports restricted to web-snapshot sources passed item-by-item number and citation checks, and a fictional M&A analysis demonstrated efficiency improvements. Practical advice includes starting at Medium reasoning effort, stating the goal, deliverable, and conditions for pausing to ask in one pass, supplying raw files, charts, and organizational style guides, then adjusting the model or effort based on performance.
+Claude Opus 5.5 is now the default model for Pro, Max, Ultra, and Team plans, and Anthropic recommends it as the daily workhorse for research, analysis, and writing. The article compares the four models on pricing, speed, and suitable use cases, and cites internal test results: 16 of 18 quarterly earnings reports passed a zero-hallucination check, and a fictional M&A analysis task took 63 minutes versus 93 minutes for Opus 5 at half the cost. It also suggests prompt habit changes, such as stating completion criteria in the first message, starting at the Medium effort level, and attaching charts directly rather than transcribing values.
 
 ## Practical use
 
-It provides an executable method for trials: test the model with complete deliverables rather than fragmented Q&A, and compare settings on source accuracy, editing burden, task time, and cost.
+Helps users choose among Claude models by task type and cost, and complete knowledge work like reports, slides, and spreadsheets more efficiently by adjusting prompting habits (describing the final output, connecting work files, and dropping instructions like 'think hard').
 
 ## Evidence and limitations
 
-Model positioning, plans, and pricing reflect the article's publication date, and the results come from internal tests, early user feedback, and a fictional project demo. They do not extend to all tasks and do not guarantee that the financial analysis conclusions are correct.
+The test data is Anthropic's self-reported internal testing and early user feedback, and the tasks were demos or fictional scenarios. Pricing and plan limits may change over time, and results vary by task.
 
 [Source](https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work)

@@ -206,7 +206,7 @@
 | 2026&#8209;09&#8209;23 | [Sam Altman 在联合国安全理事会的讲话](../../../articles/openai/2026/347b65ce144a221e189c/README.md) | [↗](https://openai.com/index/sam-altman-un-security-council-remarks) |
 | 2026&#8209;09&#8209;23 | [Airbnb 扩大团队对 GPT‑6 Astra 及 OpenAI 前沿模型的访问](../../../articles/openai/2026/0765deb144589280c16b/README.md) | [↗](https://openai.com/index/airbnb-gpt-6-astra) |
 | 2026&#8209;09&#8209;22 | [GPT‑6提示缓存改进](../../../articles/openai/2026/f9027d80e820682e90d7/README.md) | [↗](https://openai.com/index/better-prompt-caching-for-gpt-6) |
-| 2026&#8209;09&#8209;22 | [推出 GPT‑6 Sol 与 Luna](../../../articles/openai/2026/73461b3e97af0d93277a/README.md) | [↗](https://openai.com/index/introducing-gpt-6-sol-and-luna) |
+| 2026&#8209;09&#8209;22 | [OpenAI 发布 GPT-6 Sol 与 Luna：更低成本的模型](../../../articles/openai/2026/73461b3e97af0d93277a/README.md) | [↗](https://openai.com/index/introducing-gpt-6-sol-and-luna) |
 
 </details>
 
@@ -384,7 +384,7 @@
 | 2026&#8209;07&#8209;30 | [avatarin 如何用 GPT‑Realtime 构建全天候零售购物智能体](../../../articles/openai/2026/da425c76a8c018d071b2/README.md) | [↗](https://openai.com/index/avatarin) |
 | 2026&#8209;07&#8209;29 | [GPT‑5.6 如何兼顾前沿智能与运行效率](../../../articles/openai/2026/eb71f165025c2507b7b7/README.md) | [↗](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency) |
 | 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers 学术研究者免费计划介绍](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
-| 2026&#8209;07&#8209;29 | [两项设置如何使 ARC-AGI-3 基准成绩提升至约三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
+| 2026&#8209;07&#8209;29 | [两项设置使 OpenAI 模型在 ARC-AGI-3 基准上得分提升约三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
 | 2026&#8209;07&#8209;28 | [代理式 AI 时代的科学计算](../../../articles/openai/2026/824b5ba22f1e74f57103/README.md) | [↗](https://openai.com/index/scientific-computing-agentic-ai) |
 | 2026&#8209;07&#8209;27 | [AI 如何扩展人们在工作中承担的任务](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |
 | 2026&#8209;07&#8209;23 | [ChatGPT 推出 Health 健康功能](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |
@@ -2675,7 +2675,7 @@
 | — | [AI 基础知识](../../../articles/openai/undated/921456099702a7322cb0/README.md) | [↗](https://openai.com/academy/ai-fundamentals) |
 | — | [企业中的智能体安全](../../../articles/openai/undated/8b8ed54d911296c1c0a2/README.md) | [↗](https://openai.com/business/learn/agent-security-enterprise) |
 | — | [ChatGPT 教育应用培训](../../../articles/openai/undated/88f88d7d69fda281830b/README.md) | [↗](https://openai.com/academy/chatgpt-for-education) |
-| — | [Chip Ganassi Racing 与 OpenAI 的赛车数据合作](../../../articles/openai/undated/83e2fe829b885a768448/README.md) | [↗](https://openai.com/index/chip-ganassi-racing) |
+| — | [Chip Ganassi Racing × OpenAI 合作介绍页](../../../articles/openai/undated/83e2fe829b885a768448/README.md) | [↗](https://openai.com/index/chip-ganassi-racing) |
 | — | [借助 ChatGPT 准备南极骑行探险](../../../articles/openai/undated/831c3913d17e57a41189/README.md) | [↗](https://openai.com/index/cycling-across-antarctica) |
 | — | [ChatGPT Work 工作应用学习入口](../../../articles/openai/undated/80c168f090a1b911256d/README.md) | [↗](https://openai.com/academy/chatgpt-work) |
 | — | [Codex 获评 Gartner 企业 AI 编码智能体领导者](../../../articles/openai/undated/6e968c485124fa5ad91d/README.md) | [↗](https://openai.com/business/learn/gartner-2026-agentic-coding-leader) |

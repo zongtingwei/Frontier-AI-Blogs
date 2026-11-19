@@ -17,7 +17,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/original.md) | Other | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
+| 2026-11-17 | [GPT-6.2 System Card](../../../articles/openai/2026/7ebd05a029938b05305c/README.en.md) | Other | [PDF](../../../articles/openai/2026/7ebd05a029938b05305c/files/1cef57a5c59e9b5871b3417410a8c147aac58e4fee10046910ed1f3741b1d400.pdf?raw=1) |
 | 2026-11-05 | [GPT-6 Cyber System Card: Safety Evaluation Report for a Cybersecurity-Specialized Model](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/eddbb96dadcf8bf2caa1/files/5f00c755943a8ab5771f6901ff636396fe200202a957ca310564edd05ab52967.pdf?raw=1) |
 | 2026-11-04 | [ChatGPT Images 2.6 System Card: Safety Evaluations of Sunburst and Flare](../../../articles/openai/2026/908cdd2f363a7c16989b/README.en.md) | LLMs | [PDF](../../../articles/openai/2026/908cdd2f363a7c16989b/files/eb679132e3adc769866fa701176ee57c302d8033eeec0ecaccceea461570902c.pdf?raw=1) |
 | 2026-10-30 | [GPT-Rosalind-6 System Card Addendum: Biological Capability Evaluations and Deployment Safeguards for a Frontier Life Sciences Reasoning Model](../../../articles/openai/2026/5192656040346573963c/README.en.md) | LLMs · Life sciences | [PDF](../../../articles/openai/2026/5192656040346573963c/files/4d1dc966a6db061ff2fa7f815b08287d8fb37a66416c16cb78bc6d62ead62ebe.pdf?raw=1) |
@@ -110,7 +110,7 @@
 
 | Date | Report & summary | Topics | Archive |
 | :--- | :--- | :--- | :---: |
-| 2026-11-16 | [OpenAI CSAM Image Classifier Model Card](../../../articles/openai/2026/0998a08dbbc122aacc34/original.md) | Other | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
+| 2026-11-16 | [OpenAI CSAM Image Classifier Model Card](../../../articles/openai/2026/0998a08dbbc122aacc34/README.en.md) | Other | [PDF](../../../articles/openai/2026/0998a08dbbc122aacc34/files/011873c8c0b3cef47753af563816f9c07617bdb9df50aad05418f88585dccfcc.pdf?raw=1) |
 | 2026-04-22 | [OpenAI Privacy Filter Model Card: Bidirectional PII Detection and Redaction](../../../articles/openai/2026/810156873e44dc3ac30e/README.en.md) | LLMs · Productivity | [PDF](../../../articles/openai/2026/810156873e44dc3ac30e/files/841e379b593cbb08e13cbce8b242b85261cfbbe13953dd45c9828d3eda9a5c96.pdf?raw=1) |
 
 </details>

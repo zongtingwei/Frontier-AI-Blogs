@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-18T02:50:57.417Z",
+  "sitemap_lastmod": "2026-11-18T21:20:31.941Z",
   "title": "Astra for Law leads in legal intelligence",
   "published_at": "2026-11-17",
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_attempt_at": "2026-11-19T03:42:07+00:00",
   "last_error": null,
   "path": "articles/openai/2026/b43ef08ac3ed4f7af6f4",
   "modified_at": null,
@@ -39,12 +39,19 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/astra-law-6-2",
-  "last_checked_at": "2026-11-18T04:34:08+00:00",
+  "last_checked_at": "2026-11-19T03:42:10+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Today’s configuration earned full credit on the LAB-AA tests nearly 40% more often than did the runner-up, GPT‑6.2 Astra.",
+    "productivity": "A legal program manager used Astra for Law to turn regulatory procedures and company policy into a workflow"
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:08+00:00",
-  "content_updated_at": "2026-11-18T04:34:08+00:00"
+  "content_updated_at": "2026-11-18T04:34:08+00:00",
+  "classification_input_hash": "11991eff3dd48afd802fffbc750530f92f7f58f82161b15d163dcb1178c65adb"
 }

@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:05:59.667Z",
+  "sitemap_lastmod": "2026-11-18T19:25:39.878Z",
   "title": "Running Codex safely at OpenAI",
   "published_at": "2026-05-08",
-  "last_attempt_at": "2026-11-16T08:40:39+00:00",
+  "last_attempt_at": "2026-11-19T03:42:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/running-codex-safely",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "c226a878455b770fcd89aa25b6386abd19e4b796bcb105abafe69f33f96257de",
-  "word_count": 916,
+  "word_count": 978,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/running-codex-safely",
-  "last_checked_at": "2026-11-16T08:40:42+00:00",
+  "last_checked_at": "2026-11-19T03:43:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -6,15 +6,17 @@ OpenAI
 
 # Chip Ganassi Racing × OpenAI
 
-Chip Ganassi Racing and OpenAI have teamed up to explore how AI can transform racing. Together, we’re turning the smallest details into an advantage on the track.
+Chip Ganassi Racing and OpenAI are bringing racing expertise and frontier AI together to help the team learn faster, prepare smarter, and find an edge. In 2027, the collaboration continues—on and off the track.
+
+OpenAI joins Alex Palou and the No. 10 team as full-season primary partner for 2027.
 
 ## When racing met research
 
-Chip Ganassi Racing has long pursued performance at the highest level, with 17 championships and five wins in the last six seasons. In a sport driven by innovation, they set out to be the first team to harness the power of AI for a competitive edge.
+The collaboration began when OpenAI researcher and motorsports enthusiast Joyce Ruffell met CGR’s John Olguin at a Women in Motorsports event in Indianapolis. A conversation about racing and engineering grew into hands-on work with the team’s data, tools, and workflows.
 
-That ambition led to an unexpected connection. OpenAI researcher Joyce Ruffell, a lifelong motorsports fan, met CGR’s EVP of Business Operations, John Olguin, at a Women in Motorsports event in Indianapolis. What began as a serendipitous introduction quickly evolved into a partnership.
+Today, OpenAI researchers and engineers work alongside CGR specialists to connect information from across race operations and make it easier to use. The goal is practical: less time searching through data, more time applying the experience and judgment that racing demands.
 
-In its first year, the focus was using AI to make sense of the team’s vast data—from car sensors to race and pit crew performance. Now, it’s about connecting those insights and freeing engineers to think strategically, where gains of just tenths of a second can decide a race.
+In 2027, the teams will continue building on that foundation, finding new ways to support the people preparing the car, making the calls, and competing on track.
 
 ![Monochrome close-up of an IndyCar’s front wheel and bodywork.](https://images.ctfassets.net/kftzwdyauwt9/5lHNNvg1P5uQkvMxMTXr4T/ee9399e34d3e6338acca1ec2a7b50e8e/chip-ganassi-racing-research-car-figma-crop.webp?w=3840&q=90&fm=webp)
 
@@ -24,15 +26,11 @@ In its first year, the focus was using AI to make sense of the team’s vast dat
 
 ![A smiling researcher wears a headset with a microphone.](https://images.ctfassets.net/kftzwdyauwt9/2Ysv0dipjCkV8Ml92ZZiyA/2ea3b29818ba751c292a7213f6943357/chip-ganassi-racing-research-headset-figma-crop.webp?w=3840&q=90&fm=webp)
 
-## R&D: The series
-
-Follow the journey of OAI researcher Joyce Ruffell and the CGR team as they search for a competitive edge in every piece of data in their pursuit of a historic 18th IndyCar title.
-
 ## Driven by data
 
-Racing is intensely data-driven, with inputs from historical records, every test and race session, car sensors, and even pit crew performance. OpenAI is helping Ganassi Racing collect and connect that data—freeing engineers to think strategically and uncover efficiencies that, in tenths of a second, can decide a race.
+Every race weekend adds to the team’s knowledge: car setup records, sensor readings, driver feedback, simulator runs, and pit crew performance. The challenge is finding the information that matters when time is limited.
 
-Over 200 sensors are on a Ganassi IndyCar, generating nearly one billion data points per hour during a race.
+OpenAI and Chip Ganassi Racing are developing tools to help engineers connect those sources and narrow down what’s worth testing before a race. Engineers, strategists, and drivers use their experience to interpret the results and decide what to do next.
 
 ![Thermal view of an IndyCar and pit crew during a pit stop.](https://images.ctfassets.net/kftzwdyauwt9/2JaFQzwODkLhL3DVV4E8o1/c9b7a147030c5d4d89f56669e3f6ea6e/chip-ganassi-racing-thermal-pit-stop-design-crop.webp?w=3840&q=90&fm=webp)
 
@@ -46,17 +44,21 @@ Over 200 sensors are on a Ganassi IndyCar, generating nearly one billion data po
 
 ## The core team
 
-OpenAI researchers and engineers and Chip Ganassi Racing are working together to redefine how research is applied on and off the track.
+OpenAI researchers and engineers are working with Chip Ganassi Racing to redefine how research is applied on and off the track.
 
 ## Limited-edition merch
 
-Our partnership went beyond the lab and the track. In celebration of our shared culture, we collaborated with Chip Ganassi Racing on a drop that explored where performance meets research.
+Explore the 2026 OpenAI × Chip Ganassi Racing collection, inspired by the people, tools, and shared curiosity behind the collaboration.
 
 ![An orange R&D Co. OpenAI pin on blue racing merchandise.](https://images.ctfassets.net/kftzwdyauwt9/5V1cziPDHgltMfrxGHl0S6/e8c46291dccdbc76e3957f814c9c2d51/chip-ganassi-racing-merch-pin.webp?w=3840&q=90&fm=webp)
 
 ![An OpenAI-branded model IndyCar on a red tray beside workshop tools.](https://images.ctfassets.net/kftzwdyauwt9/6W8u9ivwgJIdfNtkuQyAOs/24eae7957d42842cc75433f1ad8287c6/chip-ganassi-racing-merch-car.webp?w=3840&q=90&fm=webp)
 
 ![An OpenAI racing suit-shaped accessory hangs beside a racing circuit.](https://images.ctfassets.net/kftzwdyauwt9/1TJSceqjnAv7j9d8Mgxxjx/d45155e21ce556867613b685f129fddb/chip-ganassi-racing-merch-suit.webp?w=3840&q=90&fm=webp)
+
+## R&D: Inside the collaboration
+
+Follow the 2026 journey of *OpenAI* researcher Joyce Ruffell and the CGR team as they search for a competitive edge in every piece of data in their pursuit of their historic 18th IndyCar title.
 
 “Ganassi is bringing its racing knowledge. OpenAI is bringing its frontier intelligence. And we’re putting that together to make decisions and go faster.”
 

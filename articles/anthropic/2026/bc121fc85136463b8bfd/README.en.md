@@ -4,14 +4,14 @@
 
 Published: 2026-11-12
 
-The article introduces the Claude for Manufacturing add-on, which at the time included seventeen skills and four connectors for drafting quotes from enterprise records, investigating quality issues, analyzing equipment failure leads, comparing suppliers, and summarizing production reports. Workflows are built to end with an owner's review and remain traceable to the data used; the Infor connector within the add-on only queries records, whereas Infor's own plugin can modify orders and production schedules with user approval and within permissions.
+Anthropic released the Claude for Manufacturing plugin, which includes 17 skills covering workflows such as quoting, quality reports, fault diagnosis, supplier sourcing, design variant comparison, and production reporting, plus connectors to Autodesk Fusion, Infor, Microsoft 365, and Oracle NetSuite. Skills are designed to end at human review points, and Claude can trace numbers and conclusions back to source documents; the plugin does not operate equipment. It cites a 2025 Manufacturing Leadership Council survey stating 79% of manufacturers still enter data manually.
 
 ## Practical use
 
-Offers a checklist for manufacturers screening deployable assistive workflows, and explains how to integrate via exported files when connectors are missing as well as the distinction between query and business-write capabilities.
+Readers can learn the specific skill list, the purposes of the four connectors, and how to enable them (install on a Team or Enterprise plan and say "Set us up"). Infor separately offers its own plugin with executable write operations, whose access follows the user's Infor permissions.
 
 ## Evidence and limitations
 
-This is a product capability description with no accuracy, efficiency, or field validation results; fault-cause rankings need technical staff confirmation, the add-on does not directly operate equipment, and actual capability depends on connectors, data, and permissions.
+This is a product announcement; effectiveness claims come from official example scenarios without third-party verification. The Infor write capability belongs to Infor's own plugin rather than this one, and the cited survey data is manufacturer self-reported, not measured by Anthropic.
 
 [Source](https://claude.com/resources/articles/claude-for-manufacturing)

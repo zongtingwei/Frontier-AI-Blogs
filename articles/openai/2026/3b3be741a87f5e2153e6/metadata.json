@@ -9,13 +9,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-17T23:52:12.674Z",
+  "sitemap_lastmod": "2026-11-19T03:10:03.715Z",
   "title": "Introducing OpenAI for Chile",
   "published_at": "2026-11-17",
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_attempt_at": "2026-11-19T03:42:08+00:00",
   "last_error": null,
   "path": "articles/openai/2026/3b3be741a87f5e2153e6",
   "modified_at": null,
@@ -38,12 +38,13 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-openai-for-chile",
-  "last_checked_at": "2026-11-18T04:34:08+00:00",
+  "last_checked_at": "2026-11-19T03:42:11+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [],
   "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:08+00:00",
-  "content_updated_at": "2026-11-18T04:34:08+00:00"
+  "content_updated_at": "2026-11-18T04:34:08+00:00",
+  "classification_input_hash": "9ff691ee86135ddd3e45fc812ea2a73ed5e39ae19faaf703c27c7c1abeff9c16"
 }

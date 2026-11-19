@@ -1,0 +1,142 @@
+{
+  "id": "67952d9a918d2536a7bf",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:39:53+00:00",
+  "url": "https://openai.com/index/inside-the-codex-sandbox",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-18T21:03:35.974Z",
+  "title": "Inside the Codex sandbox",
+  "published_at": "2026-11-18",
+  "aliases": [],
+  "feed_published_at": "2026-11-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/inside-the-codex-sandbox",
+  "description": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
+  "author": null,
+  "resources": [
+    "https://github.com/containers/bubblewrap",
+    "https://github.com/microsoft/mxc",
+    "https://github.com/microsoft/mxc/blob/main/docs/schema.md",
+    "https://github.com/openai",
+    "https://github.com/openai/codex",
+    "https://github.com/openai/codex/blob/60947e234156ac12bdb7fba2477d3965f166bd34/codex-rs/core/src/tools/handlers/unified_exec/exec_command.rs#L483-L512",
+    "https://github.com/openai/codex/blob/b6130e72f3e4b360f7a3bf97ea62d0eeeb39ffca/codex-rs/network-proxy/Cargo.toml#L12-L14",
+    "https://github.com/openai/codex/blob/ba0dfd38979033f514a28d9514215bad46957a18/codex-rs/linux-sandbox/src/seccomp.rs#L68-L76",
+    "https://github.com/openai/codex/blob/bd274564e1b1b3febb3886d274e6d97c2a3d275e/codex-rs/network-proxy/src/proxy.rs#L790-L813",
+    "https://github.com/openai/codex/blob/bee28e8a061c38c781c74299f2c1d90e3732da18/codex-rs/sandboxing/src/seatbelt.rs#L871",
+    "https://github.com/openai/codex/blob/bee28e8a061c38c781c74299f2c1d90e3732da18/codex-rs/sandboxing/src/seatbelt_base_policy.sbpl",
+    "https://github.com/openai/codex/blob/d93071fae87f73ba1d251ebb3808773f18f0b77a/codex-rs/linux-sandbox/src/proxy_routing.rs#L200-L202",
+    "https://github.com/openai/codex/blob/ff2346f33f851bd4e90c8e42ae60abcc7e7f293b/codex-rs/linux-sandbox/src/seccomp.rs#L177-L302",
+    "https://github.com/openai/codex/blob/main/codex-rs/network-proxy/README.md",
+    "https://github.com/openai/codex/pull/14963",
+    "https://github.com/openai/codex/pull/15791"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/codex",
+      "label": "Codex ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/60947e234156ac12bdb7fba2477d3965f166bd34/codex-rs/core/src/tools/handlers/unified_exec/exec_command.rs#L483-L512",
+      "label": "one-shot ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/60947e234156ac12bdb7fba2477d3965f166bd34/codex-rs/core/src/tools/handlers/unified_exec/exec_command.rs#L483-L512",
+      "label": "exec_command ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/60947e234156ac12bdb7fba2477d3965f166bd34/codex-rs/core/src/tools/handlers/unified_exec/exec_command.rs#L483-L512",
+      "label": "shell tool ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/main/codex-rs/network-proxy/README.md",
+      "label": "codex-network-proxy ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/b6130e72f3e4b360f7a3bf97ea62d0eeeb39ffca/codex-rs/network-proxy/Cargo.toml#L12-L14",
+      "label": "standalone CLI ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/bd274564e1b1b3febb3886d274e6d97c2a3d275e/codex-rs/network-proxy/src/proxy.rs#L790-L813",
+      "label": "application-specific environment variables ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/bee28e8a061c38c781c74299f2c1d90e3732da18/codex-rs/sandboxing/src/seatbelt.rs#L871",
+      "label": "builds up the list of arguments ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/bee28e8a061c38c781c74299f2c1d90e3732da18/codex-rs/sandboxing/src/seatbelt_base_policy.sbpl",
+      "label": "base policy ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/containers/bubblewrap",
+      "label": "bubblewrap ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/15791",
+      "label": "prefers a compatible installation of ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/15791",
+      "label": "bwrap ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/pull/14963",
+      "label": "some Linux distributions disable access to user namespaces by default ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/ff2346f33f851bd4e90c8e42ae60abcc7e7f293b/codex-rs/linux-sandbox/src/seccomp.rs#L177-L302",
+      "label": "dynamically compile a BPF program based on the desired filters ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/ba0dfd38979033f514a28d9514215bad46957a18/codex-rs/linux-sandbox/src/seccomp.rs#L68-L76",
+      "label": "the launcher sets Linux’s no_new_privs flag ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai/codex/blob/d93071fae87f73ba1d251ebb3808773f18f0b77a/codex-rs/linux-sandbox/src/proxy_routing.rs#L200-L202",
+      "label": "sets the appropriate value for HTTP_PROXY ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/microsoft/mxc",
+      "label": "sandboxed code execution system ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/microsoft/mxc/blob/main/docs/schema.md",
+      "label": "JSON configuration schema ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-18",
+  "content_hash": "aee139ba002dccce7a27d45f9ba36ebf3bf7270892996ce8f77336c2ae6293f1",
+  "word_count": 5003,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/inside-the-codex-sandbox",
+  "last_checked_at": "2026-11-19T03:42:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the sandbox limits what commands can access, while training and alignment help the model use that access in accordance with the user's intent"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:07+00:00",
+  "content_updated_at": "2026-11-19T03:42:07+00:00",
+  "path": "articles/openai/2026/67952d9a918d2536a7bf",
+  "classification_input_hash": "99705c4cea30c663272d2e0e42501afbc94271a47ab05d53ff927b20273cf665"
+}

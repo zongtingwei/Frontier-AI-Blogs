@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-16T09:06:33.075Z",
+  "sitemap_lastmod": "2026-11-18T23:09:11.679Z",
   "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
   "published_at": "2026-11-16",
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_attempt_at": "2026-11-19T03:42:09+00:00",
   "last_error": null,
   "path": "articles/openai/2026/ff7833693fa2a06713dc",
   "modified_at": null,
@@ -39,12 +39,17 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/lvmh-media-division-partnership",
-  "last_checked_at": "2026-11-18T04:34:09+00:00",
+  "last_checked_at": "2026-11-19T03:42:15+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Teams will be able to explore applications such as document research, document comparison and preliminary translation."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:09+00:00",
-  "content_updated_at": "2026-11-18T04:34:09+00:00"
+  "content_updated_at": "2026-11-18T04:34:09+00:00",
+  "classification_input_hash": "b0f82470109d9160a0aa428d4b7e468963c8bcd5c6896aa5184702a580d7e705"
 }

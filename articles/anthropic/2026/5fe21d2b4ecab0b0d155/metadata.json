@@ -1,0 +1,81 @@
+{
+  "id": "5fe21d2b4ecab0b0d155",
+  "source": "anthropic",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:40:02+00:00",
+  "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+  "discovered_via": [
+    "https://www.anthropic.com/research",
+    "https://www.anthropic.com/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-18T21:42:44.116Z",
+  "title": "Claude solves two open problems in the physics of black holes",
+  "aliases": [],
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "published_at": "2026-11-17",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-18",
+  "canonical_url": "https://www.anthropic.com/research/claude-black-hole-physics",
+  "description": "Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
+  "author": {
+    "@type": "Organization",
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com"
+  },
+  "resources": [
+    "https://arxiv.org/abs/0902.2790",
+    "https://arxiv.org/abs/1203.6064",
+    "https://arxiv.org/abs/1903.06272",
+    "https://arxiv.org/abs/1905.01319",
+    "https://arxiv.org/abs/hep-th/0310285",
+    "https://cdn.openai.com/pdf/ten-proofs-oai.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/hep-th/0310285",
+      "label": "set out the calculation that would settle the question"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/ten-proofs-oai.pdf",
+      "label": "recently proved by an OpenAI model"
+    },
+    {
+      "url": "https://arxiv.org/abs/1203.6064",
+      "label": "3D critical Ising model"
+    },
+    {
+      "url": "https://arxiv.org/abs/0902.2790",
+      "label": "modular bootstrap"
+    },
+    {
+      "url": "https://arxiv.org/abs/1903.06272",
+      "label": "results"
+    },
+    {
+      "url": "https://arxiv.org/abs/1905.01319",
+      "label": "ceiling"
+    }
+  ],
+  "language": "en",
+  "content_hash": "df9ada9614566186bfd3c0cb508f5e46fedb7fbbda6e301a4bd9c3c1aeeda9bd",
+  "word_count": 5088,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://www.anthropic.com/research/claude-black-hole-physics",
+  "last_checked_at": "2026-11-19T03:42:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "To solve the problem, Claude ran a small research group of agents, all copies of itself. Almost every piece of the calculation was done twice, by agents acting independently."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:05+00:00",
+  "content_updated_at": "2026-11-19T03:42:05+00:00",
+  "path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155",
+  "classification_input_hash": "40694b1bed102e092b155b3eafb50c2d7522acd3c3594a7bf0597c1b81104245"
+}

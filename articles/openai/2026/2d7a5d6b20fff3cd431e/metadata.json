@@ -12,13 +12,13 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/science/"
   ],
-  "sitemap_lastmod": "2026-11-18T00:48:10.000Z",
+  "sitemap_lastmod": "2026-11-18T21:10:25.296Z",
   "title": "Broadening access to AI for scientists",
   "published_at": "2026-11-16",
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:09+00:00",
+  "last_attempt_at": "2026-11-19T03:42:12+00:00",
   "last_error": null,
   "path": "articles/openai/2026/2d7a5d6b20fff3cd431e",
   "modified_at": null,
@@ -41,12 +41,17 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-  "last_checked_at": "2026-11-18T04:34:12+00:00",
+  "last_checked_at": "2026-11-19T03:42:15+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Participants can use OpenAI’s frontier models and get training on how to use ChatGPT in their research."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:12+00:00",
-  "content_updated_at": "2026-11-18T04:34:12+00:00"
+  "content_updated_at": "2026-11-18T04:34:12+00:00",
+  "classification_input_hash": "be47c67835cc5ba49d74b027057b0e87ece1a6ba5c0f8b5ab9831f60cf2e898a"
 }

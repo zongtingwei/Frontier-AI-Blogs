@@ -1,30 +1,30 @@
 ---
 article_id: 2bd8707fdab8226a9f67
-source_content_hash: 74c09ed3a7877d01d02d6404f8a3b17eeec10f0b9e45cfc3e86ddad2801de0db
-source_summary_hash: eb9f9e5af391426b5e3cea6eaf6d213bc55c081de1a0d83b4729a6c8032ac56d
-generated_at: '2026-11-13T10:41:09+00:00'
+source_content_hash: 678ecedf94d8210876e2b998a893cc4e3b627f966028cd89e06f7bf074ac21b3
+source_summary_hash: 921e92332e22e6ec37a8a42f7a922906d97ab0943ec2ca6f5e2a791e5a40ea09
+generated_at: '2026-11-19T03:46:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The program now consists of three access tiers, which allow security
-  teams to apply
+source_anchor: In the Red Team Access tier, no blocks occurred, and Claude Opus 5.5
+  successfully completed 34
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:53:13+00:00'
-  input_hash: 5a0ccbad950242a88ec18c039e5733dd1f08f5e5c2fd958e66ea340b5812f8f0
+  checked_at: '2026-11-19T03:47:01+00:00'
+  input_hash: bd4cdcb07454f8dd87f2d4d9e2c06e9cb3343840066c6ca6c28f310876f3b763
 ---
 
 # Expanding the Cyber Verification Program
 
-The article describes the expanded Cyber Verification Program, which consolidates the earlier trusted-access program into three tiers — defense, red team, and specialized access — with vetting requirements, security controls, and interception scope set by task risk. On CyScenarioBench with 50 trials per tier, officials report that general access was intercepted at the first prompt in all cases, 46 of 50 were intercepted at the defense tier, and the red-team tier saw no interceptions with 34 completions. The program also sets data retention requirements and describes planned privacy safeguards and current exceptions.
+Anthropic is merging Project Glasswing into an expanded Cyber Verification Program with three access tiers—Defense, Red Team, and Specialized—offering vetted security teams stronger models and reduced classifier blocking. On 50 CyScenarioBench tasks in the Red Team Access tier, Claude Opus 5.5 had no blocks and completed 34, close to the 67.6% success rate without protections. Glasswing partners reported at least 129,000 verified vulnerabilities between April and July 2026.
 
 ## Practical use
 
-Helps security teams match access tiers to defensive analysis, authorized penetration testing, or high-risk system testing, and understand application eligibility, data governance, and human-authorization boundaries.
+Helps security teams understand eligibility, review timelines, data retention, and application channels for each tier to decide which fits defensive, penetration testing, or critical infrastructure red team work; also notes general models remain usable for code review, patching, and alert triage.
 
 ## Evidence and limitations
 
-Benchmark results cannot prove misuse or mis-interception is absent in real environments. Vulnerability counts include partner self-reporting, and the claim of 'at least five times higher actual impact' is an official estimate, not a verified figure or causal effect.
+Vulnerability counts are based on survey data from a subset of Glasswing partners and Anthropic acknowledges likely undercounting; CyScenarioBench results are self-reported with only five attempts per task; Specialized Access requires deep review with the US government and at the time required an Enterprise or API plan.
 
 [Source](https://www.anthropic.com/news/cyber-verification-program)

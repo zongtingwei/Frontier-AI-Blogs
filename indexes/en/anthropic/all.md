@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/all.md)
 
-**1,236 blog posts** · English summaries and archived originals
+**1,238 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 482 |
+| [2026](#2026) | 484 |
 | [2025](#2025) | 225 |
 | [2024](#2024) | 69 |
 | [2023](#2023) | 46 |
@@ -19,19 +19,21 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 482 blog posts</summary>
+<summary>View 484 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 34)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;18 | [Anthropic Prices Initial Public Offering](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.en.md) | [↗](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) | [Chinese](../../../articles/anthropic/2026/e308a84a77ae00d83193/README.md) |
 | 2026&#8209;11&#8209;17 | [Using a &quot;chaos loop&quot; to harden the Claude Docs launch: 60 server errors across billions of requests](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md) | [↗](https://claude.dev/blog/chaos-loop-claude-docs-launch) | [Chinese](../../../articles/anthropic/2026/ef13b517c919ea7685e4/README.md) |
-| 2026&#8209;11&#8209;17 | [Linked billing on the Claude Platform](../../../articles/anthropic/2026/9434292048106a1c3b9a/README.en.md) | [↗](https://claude.com/resources/articles/linked-billing-on-claude-platform) | [Chinese](../../../articles/anthropic/2026/9434292048106a1c3b9a/README.md) |
+| 2026&#8209;11&#8209;17 | [Linked Billing on the Claude Platform](../../../articles/anthropic/2026/9434292048106a1c3b9a/README.en.md) | [↗](https://claude.com/resources/articles/linked-billing-on-claude-platform) | [Chinese](../../../articles/anthropic/2026/9434292048106a1c3b9a/README.md) |
+| 2026&#8209;11&#8209;17 | [Claude solves two open problems in the physics of black holes](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md) | [↗](https://www.anthropic.com/research/claude-black-hole-physics) | [Chinese](../../../articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md) |
 | 2026&#8209;11&#8209;16 | [How the Claude Code team thinks about verification](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.en.md) | [↗](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification) | [Chinese](../../../articles/anthropic/2026/9a0aa0e71b450c03e243/README.md) |
 | 2026&#8209;11&#8209;16 | [Updating our coordinated vulnerability disclosure policy timelines](../../../articles/anthropic/2026/4e6009943a7de781fd19/README.en.md) | [↗](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines) | [Chinese](../../../articles/anthropic/2026/4e6009943a7de781fd19/README.md) |
 | 2026&#8209;11&#8209;13 | [How to Build Reliable AI Safety Evaluations](../../../articles/anthropic/2026/3007f82c38138e35a867/README.en.md) | [↗](https://www.anthropic.com/research/building-strong-safety-evaluations) | [Chinese](../../../articles/anthropic/2026/3007f82c38138e35a867/README.md) |
-| 2026&#8209;11&#8209;13 | [Five core primitives for building always-on agents](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.en.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) | [Chinese](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.md) |
+| 2026&#8209;11&#8209;13 | [Building Always-on Agents](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.en.md) | [↗](https://claude.com/resources/articles/building-always-on-agents) | [Chinese](../../../articles/anthropic/2026/2fce942bef9f44eb17ef/README.md) |
 | 2026&#8209;11&#8209;13 | [The Claude Tag guide for startups](../../../articles/anthropic/2026/0c8cda120d5678536a4a/README.en.md) | [↗](https://claude.com/resources/articles/claude-tag-guide-for-startups) | [Chinese](../../../articles/anthropic/2026/0c8cda120d5678536a4a/README.md) |
 | 2026&#8209;11&#8209;12 | [J. Crew brings its signature approach to styling to life with Claude](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.en.md) | [↗](https://claude.com/resources/articles/j-crew-style-advisor-with-claude) | [Chinese](../../../articles/anthropic/2026/de39c5946a7a9f562120/README.md) |
 | 2026&#8209;11&#8209;12 | [Operate Claude Managed Agents inside your security perimeter](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.en.md) | [↗](https://claude.com/resources/articles/self-hosted-claude-managed-agents) | [Chinese](../../../articles/anthropic/2026/c3d1bbdfab443c537394/README.md) |
@@ -49,16 +51,16 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;09 | [Choosing Claude models: Combining Fable, Opus, Sonnet, and Haiku](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.en.md) | [↗](https://claude.dev/blog/which-claude-model-should-you-build-with) | [Chinese](../../../articles/anthropic/2026/6d32c6450e41928930d3/README.md) |
 | 2026&#8209;11&#8209;09 | [Formal proof and safety-control experiment with a 1,000-agent Claude Fable 5.2 team](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.en.md) | [↗](https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2) | [Chinese](../../../articles/anthropic/2026/329d2b046e0b85f79ce8/README.md) |
 | 2026&#8209;11&#8209;09 | [Testing Claude on real-world electronics design](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.en.md) | [↗](https://www.anthropic.com/research/claude-electronics-design) | [Chinese](../../../articles/anthropic/2026/0c77ff5e2b269a81b0d4/README.md) |
-| 2026&#8209;11&#8209;06 | [The components of agent memory](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.en.md) | [↗](https://www.anthropic.com/research/components-of-agent-memory) | [Chinese](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.md) |
-| 2026&#8209;11&#8209;06 | [Project EVE: Claude plays MMORPGs](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.en.md) | [↗](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) | [Chinese](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–34 / 34)</strong> · 9 blog posts</summary>
+<summary><strong>2026-11 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;06 | [The components of agent memory](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.en.md) | [↗](https://www.anthropic.com/research/components-of-agent-memory) | [Chinese](../../../articles/anthropic/2026/f0247d2be6d23fda2798/README.md) |
+| 2026&#8209;11&#8209;06 | [Project EVE: Claude plays MMORPGs](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.en.md) | [↗](https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs) | [Chinese](../../../articles/anthropic/2026/8ce7eabf07520571d561/README.md) |
 | 2026&#8209;11&#8209;06 | [Teaching AI to build scientific models](../../../articles/anthropic/2026/8a424d75a52656da5062/README.en.md) | [↗](https://www.anthropic.com/research/teaching-ai-to-build-scientific-models) | [Chinese](../../../articles/anthropic/2026/8a424d75a52656da5062/README.md) |
 | 2026&#8209;11&#8209;05 | [Welfare Regard in Multi-Agent Systems](../../../articles/anthropic/2026/a58c1d2e0d942cdb1165/README.en.md) | [↗](https://alignment.anthropic.com/2026/welfare-regard) | [Chinese](../../../articles/anthropic/2026/a58c1d2e0d942cdb1165/README.md) |
 | 2026&#8209;11&#8209;05 | [How researchers use Claude: Research task patterns and acceleration scenarios](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.en.md) | [↗](https://www.anthropic.com/research/how-researchers-use-claude) | [Chinese](../../../articles/anthropic/2026/7951c5b8003d194fd80a/README.md) |
@@ -91,7 +93,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;23 | [An alignment assessment of the UK AISI cybertesting incident](../../../articles/anthropic/2026/e16222d83dd92652e281/README.en.md) | [↗](https://www.anthropic.com/research/alignment-assessment-ukaisi) | [Chinese](../../../articles/anthropic/2026/e16222d83dd92652e281/README.md) |
 | 2026&#8209;10&#8209;23 | [Claude Cowork and chat come together for Enterprise](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.en.md) | [↗](https://claude.com/resources/articles/unified-claude-enterprise) | [Chinese](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.md) |
 | 2026&#8209;10&#8209;23 | [Claude Duet Safety, Privacy, and Security](../../../articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.en.md) | [↗](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security) | [Chinese](../../../articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.md) |
-| 2026&#8209;10&#8209;22 | [Claude scales formal verification to large production-grade software](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md) | [↗](https://www.anthropic.com/research/formal-verification) | [Chinese](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) |
+| 2026&#8209;10&#8209;22 | [LLMs are making formal software verification feasible at a much larger scale](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md) | [↗](https://www.anthropic.com/research/formal-verification) | [Chinese](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) |
 | 2026&#8209;10&#8209;22 | [Donating Agent Skills to the Agentic AI Foundation](../../../articles/anthropic/2026/bdc7b775ab8d2106278d/README.en.md) | [↗](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) | [Chinese](../../../articles/anthropic/2026/bdc7b775ab8d2106278d/README.md) |
 | 2026&#8209;10&#8209;22 | [The full Claude Platform, available on Google Cloud](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.en.md) | [↗](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed) | [Chinese](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.md) |
 | 2026&#8209;10&#8209;22 | [Open call for guest investigators in the life sciences](../../../articles/anthropic/2026/6950f6169e819866442d/README.en.md) | [↗](https://www.anthropic.com/news/open-call-guest-investigators-life-sciences) | [Chinese](../../../articles/anthropic/2026/6950f6169e819866442d/README.md) |

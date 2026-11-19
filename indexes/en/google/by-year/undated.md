@@ -4,14 +4,14 @@
 
 [Google blogs](../README.md) · [Browse by year](README.md) · [Chinese index](../../../zh/google/by-year/undated.md)
 
-**35 blog posts** · English summaries and archived originals
+**36 blog posts** · English summaries and archived originals
 
 | Topic | Blog posts |
 | :--- | ---: |
 | [🧠 LLM research & capabilities](#llm) | 6 |
 | [💼 Work & productivity](#productivity) | 2 |
 | [🧬 Biomedicine & life sciences](#life-sciences) | 0 |
-| [📁 Other blog posts](#other) | 28 |
+| [📁 Other blog posts](#other) | 29 |
 
 Expand a month to view blog posts. Blog posts can appear in more than one topic.
 
@@ -70,7 +70,7 @@ No blog posts.
 ## 📁 Other blog posts
 
 <details>
-<summary><strong>Undated (1–25 / 28)</strong> · 25 blog posts</summary>
+<summary><strong>Undated (1–25 / 29)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -95,18 +95,19 @@ No blog posts.
 | — | [An introduction to TensorFlow and its open-source machine learning applications](../../../../articles/google/undated/6a5b3a0b7f2b29fe6063/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/powered-by-tensorflow) | [Chinese](../../../../articles/google/undated/6a5b3a0b7f2b29fe6063/README.md) |
 | — | [Safer Internet Week: an introduction to Google&#x27;s safety collection](../../../../articles/google/undated/592f2f91f6b068b8fd69/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-week-2019) | [Chinese](../../../../articles/google/undated/592f2f91f6b068b8fd69/README.md) |
 | — | [An introduction to AI security: User protection and national security](../../../../articles/google/undated/36baf6deeb6e7e41d534/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/ai-and-security-safeguarding-users-and-strengthening-national-security) | [Chinese](../../../../articles/google/undated/36baf6deeb6e7e41d534/README.md) |
+| — | [Cybersecurity tips and tools to keep you safe online](../../../../articles/google/undated/2d2cd508468985b323a3/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-tips) | [Chinese](../../../../articles/google/undated/2d2cd508468985b323a3/README.md) |
 | — | [Research@ 2025: An Overview of Foundational Research and Quantum Computing Directions](../../../../articles/google/undated/23752f682f2e220882bd/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/research/research-to-reality-2025) | [Chinese](../../../../articles/google/undated/23752f682f2e220882bd/README.md) |
 | — | [Google&#x27;s holiday help guide: Tasks, local recommendations and shopping prices](../../../../articles/google/undated/1bdb6b4eee055f5a65a3/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/holiday-planning-ai-gemini-tips) | [Chinese](../../../../articles/google/undated/1bdb6b4eee055f5a65a3/README.md) |
 | — | [Google I/O 2021: A Free Online Event and Product Update Overview](../../../../articles/google/undated/19c680e6e48d2a3122cb/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/io-2021) | [Chinese](../../../../articles/google/undated/19c680e6e48d2a3122cb/README.md) |
-| — | [The Next Era of Google Home: Gemini, App, Devices, and Subscription](../../../../articles/google/undated/13960df4a2f5eb55fd3c/README.en.md) | [↗](https://blog.google/products-and-platforms/devices/google-nest/next-era-gemini-google-home-launch) | [Chinese](../../../../articles/google/undated/13960df4a2f5eb55fd3c/README.md) |
 
 </details>
 
 <details>
-<summary><strong>Undated (26–28 / 28)</strong> · 3 blog posts</summary>
+<summary><strong>Undated (26–29 / 29)</strong> · 4 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| — | [The Next Era of Google Home: Gemini, App, Devices, and Subscription](../../../../articles/google/undated/13960df4a2f5eb55fd3c/README.en.md) | [↗](https://blog.google/products-and-platforms/devices/google-nest/next-era-gemini-google-home-launch) | [Chinese](../../../../articles/google/undated/13960df4a2f5eb55fd3c/README.md) |
 | — | [Google I/O 2019 Developer Conference Coverage Collection](../../../../articles/google/undated/0ff7f5f2e688d3860d7e/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/io-2019) | [Chinese](../../../../articles/google/undated/0ff7f5f2e688d3860d7e/README.md) |
 | — | [Google I/O 2025: an overview of Gemini 2.5 and Search AI Mode updates](../../../../articles/google/undated/06f57d3a388e1ece1210/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2025-collection) | [Chinese](../../../../articles/google/undated/06f57d3a388e1ece1210/README.md) |
 | — | [Google Cloud Next 2024](../../../../articles/google/undated/03b791870e811e004113/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024) | [Chinese](../../../../articles/google/undated/03b791870e811e004113/README.md) |

@@ -1,28 +1,28 @@
 ---
 article_id: 7d4d71d056da02862d0b
-source_content_hash: e7229bd1a774a8995f589c81e1776c032e751c453f64f6c1a6a94b99437117b2
-generated_at: '2026-11-16T06:30:51+00:00'
+source_content_hash: 567265cab4ace01f8bc47743e67b042fff56ff3f3e5933b3ace44a9ed161240e
+generated_at: '2026-11-19T03:45:25+00:00'
 language: zh-CN
 method: api_reading
-generator: authorized logged-in Codex CLI
-batch_id: e7229bd1a774a8995f58
-source_anchor: ChatGPT Wallet begins rolling out today in dots, enabling users to
-  have their dot complete purchases
+generator: glm-5.3-flash
+batch_id: 567265cab4ace01f8bc4
+source_anchor: It’s the first wallet that lets agents pay without access to users’
+  actual card details
 validation: schema, Chinese text, exact source anchor, source version
 source_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T06:30:51+00:00'
-  source_content_hash: e7229bd1a774a8995f589c81e1776c032e751c453f64f6c1a6a94b99437117b2
+  checked_at: '2026-11-19T03:45:25+00:00'
+  source_content_hash: 567265cab4ace01f8bc47743e67b042fff56ff3f3e5933b3ace44a9ed161240e
   reading_scope: full_text
 ---
 
-# ChatGPT Wallet：通过支付令牌与逐笔授权支持智能体购物
+# ChatGPT Wallet 介绍：代理支付钱包
 
-博客介绍了与 American Express、Mastercard 和 Visa 合作构建的 ChatGPT Wallet：用户逐笔核对商品、总额和卡片并通过安全检查后，支付网络提供令牌，使智能体和商家无需接触真实卡片信息。文章发布时已开始通过 dots 逐步推出，初期限于美国年满18岁、持有符合条件的美国发行卡片的 ChatGPT Pro 订阅用户。配套商家指南涵盖商品信息、智能体网站访问及支付风控适配。
+博客介绍 ChatGPT Wallet，一个让 AI 代理在不接触用户真实卡号的情况下完成支付的钱包。用户添加一次卡片后，每次购买需通过 Face ID 或指纹等安全检查批准，支付网络随后提供替代卡号的支付令牌。产品与美国运通、Chase、Mastercard、Visa 合作，初期仅向美国 18 岁以上的 ChatGPT Pro 订阅用户通过 dots 开放，并同步发布 Commerce Partner Playbook 指导商家适配代理访问与支付。
 
-**阅读价值：**可供商家梳理智能体购物的接入要求，包括通过 Web Bot Auth 识别签名请求、检查 CDN 或防火墙拦截，以及与支付和风控服务商排查合法交易被拒的问题。
+**阅读价值：**了解代理支付的技术实现方式（支付令牌、逐笔审批、保留卡奖励与争议保护），以及商家侧的具体适配建议：认领企业信息、配置 CDN/防火墙识别 Web Bot Auth 签名请求、与风控服务商合作减少误拒、通过插件或 WebMCP 工具扩展代理能力。
 
-**证据与限制：**这是官方产品介绍，未提供独立安全评估或交易成功率数据；原文承认部分网站和风控系统仍可能阻断合法购买。按预算、品类或时段预授权并完全委托智能体购买属于未来设想，当时流程仍要求逐笔批准。
+**证据与限制：**博客为官方发布文章，产品当时仅面向美国 ChatGPT Pro 订阅用户且限符合条件的美国发卡；博客自述部分网站可能误拦截代理购买，代理商业仍处早期。后续可用性与功能以官方最新信息为准。
 
 [原文](https://openai.com/index/introducing-chatgpt-wallet)

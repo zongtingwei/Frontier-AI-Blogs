@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-20T15:26:46.000Z",
-  "last_attempt_at": "2026-11-13T05:04:17+00:00",
+  "sitemap_lastmod": "2026-11-18T17:12:33.285Z",
+  "last_attempt_at": "2026-11-19T03:43:06+00:00",
   "title": "How AI assistance impacts the formation of coding skills",
   "published_at": "2026-01-29",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-20",
+  "modified_at": "2026-11-18",
   "canonical_url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
   "description": "A randomized trial with 52 developers found AI assistance lowered comprehension scores, except when used for explanations rather than delegation.",
   "author": {
@@ -29,7 +29,7 @@
   ],
   "language": "en",
   "content_hash": "660e95388f314495626951144414dc3634888017c33ffa4bb3f00e1375137614",
-  "word_count": 2184,
+  "word_count": 2376,
   "tags": [
     "llm",
     "productivity"
@@ -40,7 +40,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
-  "last_checked_at": "2026-11-13T05:04:18+00:00",
+  "last_checked_at": "2026-11-19T03:43:07+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -48,5 +48,29 @@
   "content_updated_at": "2026-11-13T05:04:18+00:00",
   "path": "articles/anthropic/2026/0fdcee56178e3cbc065f",
   "classification_input_hash": "4db1df06916ba1470f61b9ea79db1740069abf0f962c4041961b4cfd5c7c464d",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://arxiv.org/abs/2601.20245",
+      "label": "Read the paper"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2025/01/lee_2025_ai_critical_thinking_survey.pdf",
+      "label": "reduce"
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.06590",
+      "label": "helps"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.09089",
+      "label": "hinders"
+    },
+    {
+      "url": "https://arxiv.org/abs/2601.20245",
+      "label": "full paper"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

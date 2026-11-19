@@ -1,20 +1,103 @@
 {
-  "generated_at": "2026-11-18T04:38:59+00:00",
+  "generated_at": "2026-11-19T03:52:50+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-18T04:32:42+00:00",
-    "finished_at": "2026-11-18T04:36:14+00:00",
+    "started_at": "2026-11-19T03:39:10+00:00",
+    "finished_at": "2026-11-19T03:43:28+00:00",
     "mode": "daily",
     "status": "partial",
-    "discovered": 10343,
-    "archived": 10340,
-    "pending": 11,
-    "new": 10,
-    "updated": 1,
-    "failures": 11
+    "discovered": 10361,
+    "archived": 10358,
+    "pending": 3,
+    "new": 17,
+    "updated": 14,
+    "failures": 3
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "21c1ce1eda763bf0a9ff",
+      "source": "claude",
+      "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+      "description": "Here's Opus 5.5 compares with Anthropic's other models for daily work.",
+      "published_at": "2026-11-12",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-19T03:42:21+00:00",
+      "canonical_url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+      "content_hash": "3c1ca03da74de01fd6d3874ac6c6297ba3689a2bd1435cfcb59497ca0a042f43",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/21c1ce1eda763bf0a9ff",
+      "word_count": 2258,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.md",
+      "summary_en_path": "articles/anthropic/2026/21c1ce1eda763bf0a9ff/README.en.md"
+    },
+    {
+      "id": "bc121fc85136463b8bfd",
+      "source": "claude",
+      "title": "Introducing Claude for Manufacturing",
+      "description": "Claude for Manufacturing drafts quotes, quality reports, and supplier requests from your plant’s own records, for your team to review and approve.",
+      "published_at": "2026-11-12",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-19T03:42:19+00:00",
+      "canonical_url": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "content_hash": "e8281954da7ce8092fea0445376521f5e2e399d1310238f5194dfeabeeda0ca1",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/bc121fc85136463b8bfd",
+      "word_count": 936,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/bc121fc85136463b8bfd/README.md",
+      "summary_en_path": "articles/anthropic/2026/bc121fc85136463b8bfd/README.en.md"
+    },
+    {
+      "id": "c3d1bbdfab443c537394",
+      "source": "claude",
+      "title": "Operate Claude Managed Agents inside your security perimeter",
+      "description": "Introducing self-hosted Claude Managed Agents in private beta. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise.",
+      "published_at": "2026-11-12",
+      "first_seen_at": "2026-11-13T05:03:17+00:00",
+      "content_updated_at": "2026-11-19T03:42:18+00:00",
+      "canonical_url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "content_hash": "9787f60b50ebb185d78ae98457c28a100b001e70f8865d9c91e5bc68dc1797cf",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/c3d1bbdfab443c537394",
+      "word_count": 818,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": true,
+      "summary_zh_path": "articles/anthropic/2026/c3d1bbdfab443c537394/README.md",
+      "summary_en_path": "articles/anthropic/2026/c3d1bbdfab443c537394/README.en.md"
+    },
     {
       "id": "ef13b517c919ea7685e4",
       "source": "claude-developers",
@@ -42,6 +125,33 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.md",
       "summary_en_path": "articles/anthropic/2026/ef13b517c919ea7685e4/README.en.md"
+    },
+    {
+      "id": "5fe21d2b4ecab0b0d155",
+      "source": "anthropic",
+      "title": "Claude solves two open problems in the physics of black holes",
+      "description": "Claude Fable 5.2 has solved two open problems in theoretical physics. Both concern black holes and the search for a theory of quantum gravity.",
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-11-19T03:40:02+00:00",
+      "content_updated_at": "2026-11-19T03:42:05+00:00",
+      "canonical_url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "content_hash": "df9ada9614566186bfd3c0cb508f5e46fedb7fbbda6e301a4bd9c3c1aeeda9bd",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155",
+      "word_count": 5088,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.md",
+      "summary_en_path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md"
     },
     {
       "id": "9a0aa0e71b450c03e243",
@@ -305,14 +415,14 @@
       "description": "Always-on agents run indefinitely, deciding how and when to act across many sessions. This guide walks through their core primitives and how they fit together.",
       "published_at": "2026-11-13",
       "first_seen_at": "2026-11-14T03:25:15+00:00",
-      "content_updated_at": "2026-11-14T03:25:19+00:00",
+      "content_updated_at": "2026-11-19T03:42:17+00:00",
       "canonical_url": "https://claude.com/resources/articles/building-always-on-agents",
-      "content_hash": "68c5a4671693d60eb0e4dd678b6115f2bf03ae4e44e6b675d7de071a2295587e",
+      "content_hash": "34510faba3c7ea6933ecc2f006c1030254946fc8dda4255f122ac2c28e0e3eba",
       "tags": [
         "llm"
       ],
       "path": "articles/anthropic/2026/2fce942bef9f44eb17ef",
-      "word_count": 2794,
+      "word_count": 2820,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -324,6 +434,56 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/2fce942bef9f44eb17ef/README.md",
       "summary_en_path": "articles/anthropic/2026/2fce942bef9f44eb17ef/README.en.md"
+    },
+    {
+      "id": "e308a84a77ae00d83193",
+      "source": "anthropic",
+      "title": "Anthropic prices initial public offering ",
+      "description": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+      "published_at": "2026-11-18",
+      "first_seen_at": "2026-11-19T03:40:02+00:00",
+      "content_updated_at": "2026-11-19T03:42:05+00:00",
+      "canonical_url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "content_hash": "846ba22f561d4eda632896f2a3c940aed11f48f2886c4e4d7bd91720397a2a6b",
+      "tags": [],
+      "path": "articles/anthropic/2026/e308a84a77ae00d83193",
+      "word_count": 291,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/e308a84a77ae00d83193/README.md",
+      "summary_en_path": "articles/anthropic/2026/e308a84a77ae00d83193/README.en.md"
+    },
+    {
+      "id": "9434292048106a1c3b9a",
+      "source": "claude",
+      "title": "Linked billing on the Claude Platform",
+      "description": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
+      "published_at": "2026-11-17",
+      "first_seen_at": "2026-11-18T03:02:26+00:00",
+      "content_updated_at": "2026-11-19T03:42:09+00:00",
+      "canonical_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "content_hash": "c54d9cb45c72802eca4ec9159c0c97e427da6ab23e4a1b8e698f6f9c8623b325",
+      "tags": [],
+      "path": "articles/anthropic/2026/9434292048106a1c3b9a",
+      "word_count": 1310,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.com/resources/articles",
+        "https://claude.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.md",
+      "summary_en_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.en.md"
     },
     {
       "id": "de39c5946a7a9f562120",
@@ -352,31 +512,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.md",
       "summary_en_path": "articles/anthropic/2026/de39c5946a7a9f562120/README.en.md"
-    },
-    {
-      "id": "9434292048106a1c3b9a",
-      "source": "claude",
-      "title": "Linked billing on the Claude Platform",
-      "description": "Linked billing is now in beta on the Claude Platform. Third-party platforms can let customers pay for Claude API usage without sharing an API key.",
-      "published_at": "2026-11-17",
-      "first_seen_at": "2026-11-18T03:02:26+00:00",
-      "content_updated_at": "2026-11-18T03:04:30+00:00",
-      "canonical_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-      "content_hash": "1ef05ed617ea9626cf3b6fefee6a0723e236ab711c37c934288dd649041db5b6",
-      "tags": [],
-      "path": "articles/anthropic/2026/9434292048106a1c3b9a",
-      "word_count": 1268,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/resources/articles",
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.md",
-      "summary_en_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.en.md"
     },
     {
       "id": "23e8ac3f97dad8c18289",
@@ -961,140 +1096,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/e16222d83dd92652e281/README.md",
       "summary_en_path": "articles/anthropic/2026/e16222d83dd92652e281/README.en.md"
-    },
-    {
-      "id": "970f67a75a07d0df0726",
-      "source": "claude",
-      "title": "Claude Cowork and chat come together for Enterprise",
-      "description": "Chat and Cowork first came together for Pro and Max plans in September. The same unified experience is now generally available for Claude Enterprise plans.",
-      "published_at": "2026-10-23",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:09:49+00:00",
-      "canonical_url": "https://claude.com/resources/articles/unified-claude-enterprise",
-      "content_hash": "dc4a2b0f4d4bc85347a6488aebe7233917ad19c18badaffe3897e63899c5687b",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/970f67a75a07d0df0726",
-      "word_count": 760,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/970f67a75a07d0df0726/README.md",
-      "summary_en_path": "articles/anthropic/2026/970f67a75a07d0df0726/README.en.md"
-    },
-    {
-      "id": "0c0b4fb70cfc16f629bc",
-      "source": "claude",
-      "title": "Claude Duet Safety, Privacy, and Security",
-      "description": "These are the protections we built into Claude Duet for working across your accounts and acting on your behalf. ",
-      "published_at": "2026-10-23",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:04:10+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
-      "content_hash": "9084609fc4df2959a3c18417c146c06d46cf60620540f50443bccba5da3214e0",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc",
-      "word_count": 1963,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.md",
-      "summary_en_path": "articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.en.md"
-    },
-    {
-      "id": "f6a301346a05e615cdbc",
-      "source": "anthropic",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "description": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-18T03:05:09+00:00",
-      "canonical_url": "https://www.anthropic.com/research/formal-verification",
-      "content_hash": "b0e1dbbba706b5cb304f4ebfcf3bb3f430bf34ccf1249bbb175e4055c0f3838d",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
-      "word_count": 4294,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.md",
-      "summary_en_path": "articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md"
-    },
-    {
-      "id": "bdc7b775ab8d2106278d",
-      "source": "anthropic",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T05:03:14+00:00",
-      "content_updated_at": "2026-11-13T05:11:19+00:00",
-      "canonical_url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "content_hash": "8886da6bdaba21c3a51bbc98e18c4dd71be876c5ad3832236dc12bd24b640f95",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/bdc7b775ab8d2106278d",
-      "word_count": 379,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/news",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/bdc7b775ab8d2106278d/README.md",
-      "summary_en_path": "articles/anthropic/2026/bdc7b775ab8d2106278d/README.en.md"
-    },
-    {
-      "id": "b9843ad88f05a84c240b",
-      "source": "claude",
-      "title": "The full Claude Platform, available on Google Cloud",
-      "description": "Use Claude Models on Google Cloud (Anthropic managed) to access Claude Platform features with Google Cloud authentication, billing, and commitment retirement.",
-      "published_at": "2026-10-22",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:11:06+00:00",
-      "canonical_url": "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
-      "content_hash": "cf174b5d3f8fb6f6e7472928bffe5c2e2cbf17863372a301677e5d71db62d0e7",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/b9843ad88f05a84c240b",
-      "word_count": 855,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.md",
-      "summary_en_path": "articles/anthropic/2026/b9843ad88f05a84c240b/README.en.md"
     }
   ],
   "report_candidates": [

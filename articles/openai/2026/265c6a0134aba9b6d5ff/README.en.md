@@ -4,14 +4,14 @@
 
 Published: 2026-07-29
 
-The article analyzes why GPT-5.6 Sol scored low on ARC-AGI-3, finding the official general harness discards private reasoning and removes earlier records via rolling truncation, hindering continual learning. Switching to the Responses API harness that preserves reasoning and compresses context raised public task set scores from 13.3% to 38.3% while cutting output token usage to about one-sixth. Results underscore that agent benchmark scores reflect both model capability and harness, context management, and API settings.
+OpenAI found GPT-5.6 Sol scored low (13.3% on the public set under the official harness) on ARC-AGI-3, a 2D puzzle-game benchmark, and traced the problem to the test harness: it discarded private reasoning after each action and used rolling truncation that dropped early history. Switching to the Responses API to retain reasoning and using compaction instead of truncation raised the score to 38.3% while cutting output tokens roughly 6x. OpenAI reports that combining the two settings improved scores about 3x.
 
 ## Practical use
 
-Useful for debugging repeated reasoning and memory loss in long tasks, and a reminder for benchmark designers to clearly disclose context-retention policies and harness configurations.
+Helps API developers understand how retained reasoning and compaction affect long-horizon interactive tasks, and that benchmark scores can reflect harness design rather than model capability. It gives practical recommendations: use the Responses API, retain reasoning, and enable compaction.
 
 ## Evidence and limitations
 
-The gains come from official experiments on the public task set and cannot be conflated with a separate 7.8% score mentioned elsewhere; the metric is relative human action efficiency, not simple pass rates. The two implementations also used different units for context thresholds, and conclusions do not automatically generalize to other models or tasks.
+The data is OpenAI self-reported, based on its own harness and a human baseline (~48%) estimated from official play logs. Results apply to the ARC-AGI-3 public task set and GPT-5.6 Sol and may not generalize to other benchmarks or models; this is company-reported efficiency, not an independent third-party replication.
 
 [Source](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores)

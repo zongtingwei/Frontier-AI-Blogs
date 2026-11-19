@@ -1,30 +1,30 @@
 ---
 article_id: ba0fcf4e325b4115c73c
-source_content_hash: 29c36f463151cc6bcc4fcb0fe015ab762a387234fc5e6c007e38c54759735a2c
-source_summary_hash: 07de2a9c6a274ba9f939b0b2136cf153a73b67a2ccfe088a9977bc47c7d7dafc
-generated_at: '2026-11-16T07:19:00+00:00'
+source_content_hash: 29ecf9aabcfda8f2c5f3599139cb4651705ddec9919ce3770b76fb59ec159536
+source_summary_hash: 2355376a47c4008c62573dcf177ec7c4d7d2b475456eb0beff12991396d91bf9
+generated_at: '2026-11-19T03:46:15+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Alongside the million-letter DNA sequence, it uses the target biological
-  condition as input
+source_anchor: AlphaGenome 2 identifies nearly twice as many variants that change
+  gene expression in cells
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T07:20:06+00:00'
-  input_hash: 21b7632e47c06a19627a475860fd1e134c9e8fff149e18640d5defc4dc9eb735
+  checked_at: '2026-11-19T03:47:00+00:00'
+  input_hash: 73db3fd31d8936f0b9d49ee8241e3a96f4b36c50886e1947120f09fe4e3bf9c2
 ---
 
 # AlphaGenome 2: Deciphering how cells read DNA to better understand disease
 
-AlphaGenome 2 takes megabase DNA sequences together with a tissue, cell type, or cell state as input and is trained on bulk and single-cell data from human and mouse, covering over 107 million cell profiles. It predicts gene expression, chromatin accessibility, and DNA methylation. According to the blog, on the TenK10K evaluation spanning 28 primary immune cell types it identified causal variants at 30% versus a 16% baseline, and gene effect direction at 43% versus 23%; the model can also characterize cell states from new single-cell expression data without retraining.
+DeepMind released AlphaGenome 2, a next-generation DNA sequence model with a conditional architecture that takes DNA sequence plus tissue, cell type, or state as input to predict variant effects on gene expression, histone modifications, chromatin accessibility, and DNA methylation. It was trained on over 107 million cell profiles spanning 68 tissues and identified nearly twice as many causal variants as the previous generation on the TenK10K dataset (30% vs 16%). The model can also adapt directly to new single-cell RNA-seq data without retraining, for example distinguishing variant effects between activated and resting T cells in a COVID-19 mRNA vaccine study.
 
 ## Practical use
 
-Can support prioritization of GWAS candidate variants, target genes, and relevant cell types, and use cross-modal prediction to fill in unmeasured molecular readouts when planning follow-up validation experiments.
+Researchers can use the model to predict variant effects by specific cell type, bridge the gap between GWAS association signals and target genes and acting cells, and narrow candidate pathogenic variants with precomputed variant scores to help prioritize wet-lab experiments. Non-commercial research is available via the AlphaGenome API; commercial use is in private preview on Google Cloud.
 
 ## Evidence and limitations
 
-The reported numbers are officially reported model evaluation results, with scope limited to the evaluation data and conditions; the IBD-related ETS2 case is a computational reproduction of prior findings, not new wet-lab or clinical validation. The model is research-only and not validated or approved for clinical or diagnostic use.
+Performance is based on computational reproductions using the TenK10K immune-cell dataset and cases such as IBD and COVID-19, i.e., computational predictions rather than wet-lab validation. The tool is explicitly research-use only and has not been clinically or diagnostically validated or approved.
 
 [Source](https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease)

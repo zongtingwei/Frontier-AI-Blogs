@@ -62,7 +62,7 @@
 | — | [ChatGPT 使用学习入口](../../../../articles/openai/undated/97d98abde24ba742b168/README.md) | [↗](https://openai.com/academy/using-chatgpt) |
 | — | [AI 基础知识](../../../../articles/openai/undated/921456099702a7322cb0/README.md) | [↗](https://openai.com/academy/ai-fundamentals) |
 | — | [ChatGPT 教育应用培训](../../../../articles/openai/undated/88f88d7d69fda281830b/README.md) | [↗](https://openai.com/academy/chatgpt-for-education) |
-| — | [Chip Ganassi Racing 与 OpenAI 的赛车数据合作](../../../../articles/openai/undated/83e2fe829b885a768448/README.md) | [↗](https://openai.com/index/chip-ganassi-racing) |
+| — | [Chip Ganassi Racing × OpenAI 合作介绍页](../../../../articles/openai/undated/83e2fe829b885a768448/README.md) | [↗](https://openai.com/index/chip-ganassi-racing) |
 | — | [借助 ChatGPT 准备南极骑行探险](../../../../articles/openai/undated/831c3913d17e57a41189/README.md) | [↗](https://openai.com/index/cycling-across-antarctica) |
 | — | [ChatGPT Work 工作应用学习入口](../../../../articles/openai/undated/80c168f090a1b911256d/README.md) | [↗](https://openai.com/academy/chatgpt-work) |
 | — | [下载面向数据团队的 ChatGPT Work 指南](../../../../articles/openai/undated/681b4eeb117e135e38de/README.md) | [↗](https://openai.com/business/learn/download-the-chatgpt-work-guide-for-data-teams) |

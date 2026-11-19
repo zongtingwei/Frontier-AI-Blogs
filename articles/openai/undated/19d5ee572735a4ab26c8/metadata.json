@@ -8,8 +8,8 @@
   "discovered_via": [
     "https://openai.com/sitemap.xml/learn-webinars/"
   ],
-  "sitemap_lastmod": "2026-10-25T19:36:14.236Z",
-  "last_attempt_at": "2026-11-13T05:15:02+00:00",
+  "sitemap_lastmod": "2026-11-18T09:04:00.777Z",
+  "last_attempt_at": "2026-11-19T03:42:06+00:00",
   "title": "Intelligence at Work: Financial Services",
   "published_at": null,
   "date_source": null,
@@ -22,7 +22,7 @@
   ],
   "language": "en-US",
   "content_hash": "01293cf454c9c78857d56f54968fffa2bce6ddf413f97a19bfdef90833ea6cc2",
-  "word_count": 56,
+  "word_count": 57,
   "tags": [
     "productivity"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/business/learn/intelligence-at-work-financial-services",
-  "last_checked_at": "2026-11-13T05:15:05+00:00",
+  "last_checked_at": "2026-11-19T03:42:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,11 @@
   "content_updated_at": "2026-11-13T05:15:05+00:00",
   "path": "articles/openai/undated/19d5ee572735a4ab26c8",
   "classification_input_hash": "0864d434e2995f376c294fec92fbf77a00b4ff8a62cbb55654ef1cbc49b343b2",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ]
 }

@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/safety/"
   ],
-  "sitemap_lastmod": "2026-11-18T03:01:37.920Z",
+  "sitemap_lastmod": "2026-11-19T01:39:43.016Z",
   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
   "published_at": "2026-11-16",
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_attempt_at": "2026-11-19T03:42:09+00:00",
   "last_error": null,
   "path": "articles/openai/2026/dd659f011024f04f24b0",
   "modified_at": null,
@@ -44,12 +44,17 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/strengthening-online-child-safety",
-  "last_checked_at": "2026-11-18T04:34:10+00:00",
+  "last_checked_at": "2026-11-19T03:42:13+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "This new classifier looks for visual signs of abuse, helping teams identify novel images that may not have been seen before. It returns scores that help reviewers decide which images may need attention first."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:10+00:00",
-  "content_updated_at": "2026-11-18T04:34:10+00:00"
+  "content_updated_at": "2026-11-18T04:34:10+00:00",
+  "classification_input_hash": "306e556f53c02a35481e67429af35d7331b126c09e0d8b5ec548bce84815c380"
 }

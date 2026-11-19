@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/all.md)
 
-**1,506 blog posts** · English summaries and archived originals
+**1,513 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 628 |
+| [2026](#2026) | 635 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,46 +25,53 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 628 blog posts</summary>
+<summary>View 635 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 65)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 72)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;17 | [Astra for Law leads in legal intelligence](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/original.md) | [↗](https://openai.com/index/astra-law-6-2) | — |
+| 2026&#8209;11&#8209;18 | [Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT](../../../articles/openai/2026/a1de396d3910fa2e0f79/README.en.md) | [↗](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership) | [Chinese](../../../articles/openai/2026/a1de396d3910fa2e0f79/README.md) |
+| 2026&#8209;11&#8209;18 | [Managing Frontier AI Risk: From Training to Deployment](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.en.md) | [↗](https://openai.com/index/managing-frontier-ai-risk) | [Chinese](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.md) |
+| 2026&#8209;11&#8209;18 | [Advancing chip design with OpenAI models](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.en.md) | [↗](https://openai.com/index/advancing-chip-design-with-our-models) | [Chinese](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.md) |
+| 2026&#8209;11&#8209;18 | [Inside the Codex sandbox](../../../articles/openai/2026/67952d9a918d2536a7bf/README.en.md) | [↗](https://openai.com/index/inside-the-codex-sandbox) | [Chinese](../../../articles/openai/2026/67952d9a918d2536a7bf/README.md) |
+| 2026&#8209;11&#8209;18 | [Research acceleration: The jagged frontier](../../../articles/openai/2026/58da586369f33999eb92/README.en.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) | [Chinese](../../../articles/openai/2026/58da586369f33999eb92/README.md) |
+| 2026&#8209;11&#8209;18 | [How Sumitomo Life&#x27;s leaders helped teams adopt ChatGPT Enterprise](../../../articles/openai/2026/53d809d7420a3923e8ba/README.en.md) | [↗](https://openai.com/business/customer-stories/sumitomo-life) | [Chinese](../../../articles/openai/2026/53d809d7420a3923e8ba/README.md) |
+| 2026&#8209;11&#8209;18 | [The Silent Consensus](../../../articles/openai/2026/184d931227f2504de1a3/README.en.md) | [↗](https://openai.com/index/the-silent-consensus) | [Chinese](../../../articles/openai/2026/184d931227f2504de1a3/README.md) |
+| 2026&#8209;11&#8209;17 | [OpenAI releases updated Astra for Law, leading on legal intelligence benchmarks](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.en.md) | [↗](https://openai.com/index/astra-law-6-2) | [Chinese](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) |
 | 2026&#8209;11&#8209;17 | [Introducing GPT-6.2 Astra and Sol: Positioning, Benchmarks, and Pricing](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) | [Chinese](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) |
-| 2026&#8209;11&#8209;17 | [Introducing OpenAI for Chile](../../../articles/openai/2026/3b3be741a87f5e2153e6/original.md) | [↗](https://openai.com/index/introducing-openai-for-chile) | — |
-| 2026&#8209;11&#8209;17 | [Introducing ChatGPT for Sales](../../../articles/openai/2026/3047d7657748ea760feb/original.md) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) | — |
-| 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/original.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | — |
-| 2026&#8209;11&#8209;16 | [LVMH’s Media Division announces strategic partnership with OpenAI](../../../articles/openai/2026/ff7833693fa2a06713dc/original.md) | [↗](https://openai.com/index/lvmh-media-division-partnership) | — |
-| 2026&#8209;11&#8209;16 | [Strengthening the fight against online child sexual abuse with new tools and support](../../../articles/openai/2026/dd659f011024f04f24b0/original.md) | [↗](https://openai.com/index/strengthening-online-child-safety) | — |
-| 2026&#8209;11&#8209;16 | [Science at the frontier](../../../articles/openai/2026/d91fd06de7b8771ee8ad/original.md) | [↗](https://openai.com/index/science-at-the-frontier) | — |
-| 2026&#8209;11&#8209;16 | [How Revolut raises ambition without lowering the bar](../../../articles/openai/2026/b82b64ef90f76e66fb00/original.md) | [↗](https://openai.com/business/customer-stories/revolut) | — |
+| 2026&#8209;11&#8209;17 | [Introducing OpenAI for Chile](../../../articles/openai/2026/3b3be741a87f5e2153e6/README.en.md) | [↗](https://openai.com/index/introducing-openai-for-chile) | [Chinese](../../../articles/openai/2026/3b3be741a87f5e2153e6/README.md) |
+| 2026&#8209;11&#8209;17 | [Introducing ChatGPT for Sales](../../../articles/openai/2026/3047d7657748ea760feb/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) | [Chinese](../../../articles/openai/2026/3047d7657748ea760feb/README.md) |
+| 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.en.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | [Chinese](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) |
+| 2026&#8209;11&#8209;16 | [LVMH&#x27;s Media Division Announces Strategic Partnership with OpenAI](../../../articles/openai/2026/ff7833693fa2a06713dc/README.en.md) | [↗](https://openai.com/index/lvmh-media-division-partnership) | [Chinese](../../../articles/openai/2026/ff7833693fa2a06713dc/README.md) |
+| 2026&#8209;11&#8209;16 | [Strengthening the Fight Against Online Child Sexual Abuse with New Tools and Support](../../../articles/openai/2026/dd659f011024f04f24b0/README.en.md) | [↗](https://openai.com/index/strengthening-online-child-safety) | [Chinese](../../../articles/openai/2026/dd659f011024f04f24b0/README.md) |
+| 2026&#8209;11&#8209;16 | [Science at the frontier: Survey report on 1,819 scientists using ChatGPT](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.en.md) | [↗](https://openai.com/index/science-at-the-frontier) | [Chinese](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) |
+| 2026&#8209;11&#8209;16 | [How Revolut raises ambition without lowering the bar](../../../articles/openai/2026/b82b64ef90f76e66fb00/README.en.md) | [↗](https://openai.com/business/customer-stories/revolut) | [Chinese](../../../articles/openai/2026/b82b64ef90f76e66fb00/README.md) |
 | 2026&#8209;11&#8209;16 | [OpenAI Announces Its First Phase of Embedded Assessments](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.en.md) | [↗](https://openai.com/index/our-first-phase-of-embedded-assessments) | [Chinese](../../../articles/openai/2026/9fe6d2ae73e55f52b807/README.md) |
 | 2026&#8209;11&#8209;16 | [The King&#x27;s Trust and OpenAI launch £1m partnership](../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.en.md) | [↗](https://openai.com/index/the-kings-trust-and-openai) | [Chinese](../../../articles/openai/2026/60f3c7381bc61eae5e3d/README.md) |
-| 2026&#8209;11&#8209;16 | [At Holiday Extras, dots get to work before anyone asks](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/original.md) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) | — |
-| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/original.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | — |
+| 2026&#8209;11&#8209;16 | [Customer story: Holiday Extras employees use OpenAI dots as proactive assistants](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/README.en.md) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) | [Chinese](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/README.md) |
+| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.en.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | [Chinese](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) |
 | 2026&#8209;11&#8209;16 | [More Ways to Move Care Forward with ChatGPT for Healthcare](../../../articles/openai/2026/21e886491b30cfff0403/README.en.md) | [↗](https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare) | [Chinese](../../../articles/openai/2026/21e886491b30cfff0403/README.md) |
 | 2026&#8209;11&#8209;16 | [Advancing computer-use agents for healthcare teams](../../../articles/openai/2026/21b4758ab52123ac78ff/README.en.md) | [↗](https://openai.com/index/advancing-computer-use-for-healthcare-teams) | [Chinese](../../../articles/openai/2026/21b4758ab52123ac78ff/README.md) |
 | 2026&#8209;11&#8209;15 | [Introducing OpenAI’s new science blog](../../../articles/openai/2026/33b95c2112c46efd0955/README.en.md) | [↗](https://openai.com/index/our-new-blog-for-science) | [Chinese](../../../articles/openai/2026/33b95c2112c46efd0955/README.md) |
 | 2026&#8209;11&#8209;15 | [A step toward defining the Standard Model on a lattice](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md) | [↗](https://openai.com/index/step-toward-defining-the-standard-model) | [Chinese](../../../articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md) |
 | 2026&#8209;11&#8209;13 | [Shield helps technicians hand off legacy portal work with OpenAI](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.en.md) | [↗](https://openai.com/business/customer-stories/shield) | [Chinese](../../../articles/openai/2026/a99dfdd20d85acbbb850/README.md) |
-| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](../../../articles/openai/2026/7d4d71d056da02862d0b/original.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) | — |
+
+</details>
+
+<details>
+<summary><strong>2026-11 (26–50 / 72)</strong> · 25 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](../../../articles/openai/2026/7d4d71d056da02862d0b/README.en.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) | [Chinese](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) |
 | 2026&#8209;11&#8209;12 | [Supporting research on AI and children&#x27;s safety](../../../articles/openai/2026/d7c1da8cb7dc41da688b/README.en.md) | [↗](https://openai.com/index/children-first-declaration) | [Chinese](../../../articles/openai/2026/d7c1da8cb7dc41da688b/README.md) |
 | 2026&#8209;11&#8209;12 | [Securing persistent agents like OpenClaw at OpenAI](../../../articles/openai/2026/d7726fc963b246408ee1/README.en.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) | [Chinese](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) |
 | 2026&#8209;11&#8209;12 | [Gondola doubles revenue as its team builds more with Codex](../../../articles/openai/2026/b9840fd67063a36a400d/README.en.md) | [↗](https://openai.com/business/customer-stories/gondola) | [Chinese](../../../articles/openai/2026/b9840fd67063a36a400d/README.md) |
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../articles/openai/2026/67672a694e389b29af55/README.md) |
 | 2026&#8209;11&#8209;12 | [Gilbert + Tobin rethinks the business of law with AI](../../../articles/openai/2026/65b96c238445cdedc96b/README.en.md) | [↗](https://openai.com/index/gilbert-tobin-sam-nickless) | [Chinese](../../../articles/openai/2026/65b96c238445cdedc96b/README.md) |
 | 2026&#8209;11&#8209;12 | [Holiday Extras is rethinking what it can build with Codex](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.en.md) | [↗](https://openai.com/business/customer-stories/holidays-extras-codex) | [Chinese](../../../articles/openai/2026/4922ca6fb0dd92994c34/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-11 (26–50 / 65)</strong> · 25 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;11 | [ChatGPT Plus for veterans and servicemembers](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.en.md) | [↗](https://openai.com/index/chatgpt-plus-for-veterans) | [Chinese](../../../articles/openai/2026/ac94b61a25ade5edbf71/README.md) |
 | 2026&#8209;11&#8209;11 | [JioStar&#x27;s chief architect on AI discovery at 500M-user scale](../../../articles/openai/2026/55ff14dc4213127df72a/README.en.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) | [Chinese](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) |
 | 2026&#8209;11&#8209;10 | [Work at the Frontier: AI&#x27;s effect on freelance work](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.en.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) | [Chinese](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) |
@@ -83,6 +90,14 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;06 | [Partnering with Hacktron to find vulnerabilities in OpenAI&#x27;s systems](../../../articles/openai/2026/a0a44ed09dc9a1089b4e/README.en.md) | [↗](https://openai.com/index/partnering-with-hacktron) | [Chinese](../../../articles/openai/2026/a0a44ed09dc9a1089b4e/README.md) |
 | 2026&#8209;11&#8209;06 | [Measuring how AI agents handle everyday wet-lab science](../../../articles/openai/2026/5f721228af3682c2417b/README.en.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) | [Chinese](../../../articles/openai/2026/5f721228af3682c2417b/README.md) |
 | 2026&#8209;11&#8209;05 | [Merge builds product and business tools with OpenAI technology](../../../articles/openai/2026/db9792e954d447010915/README.en.md) | [↗](https://openai.com/index/merge-builds-with-openai) | [Chinese](../../../articles/openai/2026/db9792e954d447010915/README.md) |
+
+</details>
+
+<details>
+<summary><strong>2026-11 (51–72 / 72)</strong> · 22 blog posts</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;05 | [Cult.fit builds operational muscle with Codex](../../../articles/openai/2026/bbd492caba72ca544b8b/README.en.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) | [Chinese](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) |
 | 2026&#8209;11&#8209;05 | [Franklin Templeton uses OpenAI to support investment research](../../../articles/openai/2026/a8e215d1c3fca63aee0f/README.en.md) | [↗](https://openai.com/index/franklin-templeton) | [Chinese](../../../articles/openai/2026/a8e215d1c3fca63aee0f/README.md) |
 | 2026&#8209;11&#8209;05 | [Australian universities are creating AI-native graduates](../../../articles/openai/2026/616c68177b707eae60eb/README.en.md) | [↗](https://openai.com/index/australian-universities-ai-native-graduates) | [Chinese](../../../articles/openai/2026/616c68177b707eae60eb/README.md) |
@@ -90,14 +105,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;05 | [Setting a new standard for responsible AI infrastructure](../../../articles/openai/2026/25fa4dd18ec78a48a923/README.en.md) | [↗](https://openai.com/index/setting-new-standard-responsible-ai-infrastructure) | [Chinese](../../../articles/openai/2026/25fa4dd18ec78a48a923/README.md) |
 | 2026&#8209;11&#8209;05 | [GPT-6 Cyber: Advancing the frontier of aligned cybersecurity agents](../../../articles/openai/2026/14e90e72d3401ddf817f/README.en.md) | [↗](https://openai.com/index/introducing-gpt-6-cyber) | [Chinese](../../../articles/openai/2026/14e90e72d3401ddf817f/README.md) |
 | 2026&#8209;11&#8209;04 | [A thousand fewer paths to root](../../../articles/openai/2026/fbaa86a829ad59fd10c5/README.en.md) | [↗](https://openai.com/index/a-thousand-fewer-paths-to-root) | [Chinese](../../../articles/openai/2026/fbaa86a829ad59fd10c5/README.md) |
-
-</details>
-
-<details>
-<summary><strong>2026-11 (51–65 / 65)</strong> · 15 blog posts</summary>
-
-| Date | Blog post | Source | Chinese summary |
-| :--- | :--- | :---: | :---: |
 | 2026&#8209;11&#8209;04 | [Daybreak Red was available to approved customers in AWS GovCloud (US-East) at the time](../../../articles/openai/2026/a3433e936d2c04bfa772/README.en.md) | [↗](https://openai.com/index/daybreak-red-aws-govcloud) | [Chinese](../../../articles/openai/2026/a3433e936d2c04bfa772/README.md) |
 | 2026&#8209;11&#8209;04 | [DevRev delivers autonomous self-service with GPT-6.1 Sol](../../../articles/openai/2026/981785a01550309d0739/README.en.md) | [↗](https://openai.com/index/devrev-enterprise-self-service) | [Chinese](../../../articles/openai/2026/981785a01550309d0739/README.md) |
 | 2026&#8209;11&#8209;04 | [Introducing Images 2.6](../../../articles/openai/2026/295354ff422b0d4db922/README.en.md) | [↗](https://openai.com/index/introducing-images-2-6) | [Chinese](../../../articles/openai/2026/295354ff422b0d4db922/README.md) |

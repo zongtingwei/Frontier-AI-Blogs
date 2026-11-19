@@ -1,0 +1,47 @@
+{
+  "id": "3691cfcea0d135948c2d",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:41:11+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/add-inline-captions-cross-references-and-tables-of-captions-in-Google-Docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Add inline captions, cross-references, and tables of captions in Google Docs",
+  "published_at": "2026-11-18",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6385593141781364473",
+  "aliases": [],
+  "feed_published_at": "2026-11-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/add-inline-captions-cross-references-and-tables-of-captions-in-Google-Docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-18",
+  "content_hash": "b6ca4160f6f12ec906ce6bdc132d8fe53261a44169ff2bee40b2495c4cb88ddc",
+  "word_count": 432,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/add-inline-captions-cross-references-and-tables-of-captions-in-Google-Docs.html",
+  "last_checked_at": "2026-11-19T03:42:04+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "to help you more easily organize, reference, and navigate figures, tables, equations, and other items in your documents"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:04+00:00",
+  "content_updated_at": "2026-11-19T03:42:04+00:00",
+  "path": "articles/google/2026/3691cfcea0d135948c2d",
+  "classification_input_hash": "7295f788bbc10cc0e52d2b96bf148bfdbd3ed9cf477d913c5c2a45228d48941d"
+}

@@ -1,17 +1,17 @@
-# MLPerf Training v6.1 Results for Google TPUs and GPUs
+# Google Cloud Publishes MLPerf Training v6.1 Results for TPUs and GPUs
 
 [Google blogs](../../../../indexes/en/google/README.md) · [Browse by year](../../../../indexes/en/google/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-16
 
-Google Cloud reported 10 MLPerf Training v6.1 submissions covering seventh-generation Ironwood TPUs, NVIDIA Grace Blackwell GPUs, frontier pre-training, and the first agentic reinforcement learning benchmark. A total of 8,192 Ironwood TPUs reached the pre-training target quality in 1.70 minutes, with 96% scaling efficiency at 4,096 chips; 640 Ironwood TPUs reached the coding target accuracy in 18.02 minutes, scoring 0.765 against a 0.69 goal while training chips waited less than 3% of the time. Separately, 256 GB300 GPUs reached the pre-training target quality in 31.96 minutes, alongside five A4X and A4X Max agentic reinforcement learning submissions.
+Google Cloud submitted 10 MLPerf Training v6.1 results covering 7th-generation Ironwood TPUs and NVIDIA Blackwell and Blackwell Ultra GPUs, including the newly added agentic RL benchmark. 8,192 Ironwood TPUs reached the pretraining target model quality in 1.70 minutes with 96% scaling efficiency at 4,096 chips; 640 Ironwood TPUs hit the coding benchmark's target accuracy of 0.765 (target 0.69) in 18.02 minutes; and 256 Blackwell Ultra GPUs on A4X Max Instances completed the pretraining benchmark in 31.96 minutes.
 
 ## Practical use
 
-Provides concrete reference points for comparing time to target, scaling efficiency, and training idle time across chips, scales, and workloads on the AI Hypercomputer architecture.
+Allows comparison of Google Cloud's officially reported performance across accelerator generations for large-scale pretraining and agentic RL, and illustrates scaling efficiency from the co-design of chips, networking, and software in its AI Hypercomputer architecture.
 
 ## Evidence and limitations
 
-The results apply only to the specified MLPerf Training v6.1 models, quality or accuracy targets, and configurations at the time. They do not establish performance or cost for other models or production workloads, and the article provides no independent replication.
+Results are vendor-submitted MLPerf figures tied to specific benchmark configurations (fixed target models and quality metrics) and do not represent general performance across all workloads. Efficiency and speedup numbers are Google's official reports and should be checked against MLCommons' full published results.
 
 [Source](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus)

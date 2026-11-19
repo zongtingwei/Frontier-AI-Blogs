@@ -1,0 +1,56 @@
+{
+  "id": "a1de396d3910fa2e0f79",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:39:53+00:00",
+  "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/company/"
+  ],
+  "sitemap_lastmod": "2026-11-19T00:09:55.734Z",
+  "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+  "published_at": "2026-11-18",
+  "aliases": [],
+  "feed_published_at": "2026-11-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+  "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai",
+    "https://www.groupefigaro.com/uploads/a014d3b4-4841-4a25-bee0-82f5360c1f77.pdf"
+  ],
+  "resource_links": [
+    {
+      "url": "https://www.groupefigaro.com/uploads/a014d3b4-4841-4a25-bee0-82f5360c1f77.pdf",
+      "label": "announced a strategic partnership ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-18",
+  "content_hash": "b469cd39b2cc4f307144db61d9480c308e536ba50cb482c143b03d5ab40ad125",
+  "word_count": 317,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+  "last_checked_at": "2026-11-19T03:42:05+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:05+00:00",
+  "content_updated_at": "2026-11-19T03:42:05+00:00",
+  "path": "articles/openai/2026/a1de396d3910fa2e0f79",
+  "classification_input_hash": "bb7eba51afa5f5b8594d23d7b8879034f06e79104de4e31daa44426a4b2781b2"
+}

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:05:51.880Z",
+  "sitemap_lastmod": "2026-11-18T19:25:19.087Z",
   "title": "Understanding prompt injections: a frontier security challenge",
   "published_at": "2025-11-07",
-  "last_attempt_at": "2026-11-16T08:41:16+00:00",
+  "last_attempt_at": "2026-11-19T03:43:10+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/prompt-injections",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "9e781d79094682973f443f88b18f592b42878a708d760a8faecd58acc3f8466a",
-  "word_count": 1711,
+  "word_count": 1791,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/prompt-injections",
-  "last_checked_at": "2026-11-16T08:41:19+00:00",
+  "last_checked_at": "2026-11-19T03:43:15+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

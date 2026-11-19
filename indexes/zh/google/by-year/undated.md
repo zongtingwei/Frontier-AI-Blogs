@@ -4,14 +4,14 @@
 
 [Google 博客索引](../README.md) · [全部博客](../all.md) · [English](../../../en/google/by-year/undated.md)
 
-**35 篇博客** · 中文摘要与原文链接
+**36 篇博客** · 中文摘要与原文链接
 
 | 分类 | 博客数 |
 | :--- | ---: |
 | [🧠 大模型技术与能力](#llm) | 6 |
 | [💼 办公与生产力](#productivity) | 2 |
 | [🧬 生物医药与生命科学](#life-sciences) | 0 |
-| [📁 其他博客](#other) | 28 |
+| [📁 其他博客](#other) | 29 |
 
 点击月份展开列表，点击标题查看中文摘要。多专题博客会在对应分类中重复出现。
 
@@ -70,7 +70,7 @@
 ## 📁 其他博客
 
 <details>
-<summary><strong>未标注日期（1–25 / 28）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 29）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -95,18 +95,19 @@
 | — | [TensorFlow 开源机器学习应用介绍入口](../../../../articles/google/undated/6a5b3a0b7f2b29fe6063/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/powered-by-tensorflow) |
 | — | [网络安全周：Google 安全工作专题合集介绍](../../../../articles/google/undated/592f2f91f6b068b8fd69/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/safer-internet-week-2019) |
 | — | [AI 安全专题导读：用户保护与国家安全](../../../../articles/google/undated/36baf6deeb6e7e41d534/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/ai-and-security-safeguarding-users-and-strengthening-national-security) |
+| — | [Google网络安全提示与工具简介](../../../../articles/google/undated/2d2cd508468985b323a3/README.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/cybersecurity-tips) |
 | — | [Research@ 2025：基础研究与量子计算方向概览](../../../../articles/google/undated/23752f682f2e220882bd/README.md) | [↗](https://blog.google/innovation-and-ai/technology/research/research-to-reality-2025) |
 | — | [Google 节日助手指南：任务处理、地点推荐与购物价格](../../../../articles/google/undated/1bdb6b4eee055f5a65a3/README.md) | [↗](https://blog.google/innovation-and-ai/technology/ai/holiday-planning-ai-gemini-tips) |
 | — | [Google I/O 2021：免费线上大会与产品更新概览](../../../../articles/google/undated/19c680e6e48d2a3122cb/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/io-2021) |
-| — | [Google Home 新时代：Gemini、应用、设备与订阅](../../../../articles/google/undated/13960df4a2f5eb55fd3c/README.md) | [↗](https://blog.google/products-and-platforms/devices/google-nest/next-era-gemini-google-home-launch) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（26–28 / 28）</strong> · 3 篇</summary>
+<summary><strong>未标注日期（26–29 / 29）</strong> · 4 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Google Home 新时代：Gemini、应用、设备与订阅](../../../../articles/google/undated/13960df4a2f5eb55fd3c/README.md) | [↗](https://blog.google/products-and-platforms/devices/google-nest/next-era-gemini-google-home-launch) |
 | — | [Google I/O 2019 开发者大会报道合集](../../../../articles/google/undated/0ff7f5f2e688d3860d7e/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/io-2019) |
 | — | [Google I/O 2025：Gemini 2.5 与搜索 AI Mode 更新导览](../../../../articles/google/undated/06f57d3a388e1ece1210/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2025-collection) |
 | — | [Google Cloud Next 2024 活动介绍页](../../../../articles/google/undated/03b791870e811e004113/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/google-cloud-next-2024) |

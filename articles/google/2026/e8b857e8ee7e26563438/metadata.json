@@ -8,25 +8,25 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-16",
+  "sitemap_lastmod": "2026-11-19",
   "aliases": [],
-  "last_attempt_at": "2026-11-18T03:04:29+00:00",
-  "title": "New AI training performance benchmarks for Google TPUs",
+  "last_attempt_at": "2026-11-19T03:42:09+00:00",
+  "title": "New AI training performance benchmarks for Google TPUs and NVIDIA GPUs on Google Cloud",
   "published_at": "2026-11-16",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-16",
+  "modified_at": "2026-11-19",
   "canonical_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus",
-  "description": "In the latest MLPerf Training v6.1 benchmark round, Google Cloud published 10 results across seventh-generation Ironwood TPUs and NVIDIA Grace Blackwell GPUs, spanning f…",
+  "description": "Last updated on November 18, 2026In the latest MLPerf Training v6.1 benchmark round, Google Cloud published 10 results across seventh-generation Ironwood TPUs, NVIDIA Bl…",
   "author": null,
   "resources": [],
   "resource_links": [],
   "language": "en-us",
-  "content_hash": "8adbf3daa3559285e3f90857f6a6b69020f2e49c6ddf2f07931250f9aab2015e",
-  "word_count": 205,
+  "content_hash": "c855872781e0ef645f9a08091db12c041d5df5a89e2b1bcc3b8a8663e6d4fd52",
+  "word_count": 216,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/training-performance-benchmarks-tpus",
-  "last_checked_at": "2026-11-18T03:04:31+00:00",
+  "last_checked_at": "2026-11-19T03:42:10+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -34,11 +34,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "640 Ironwood TPUs reached the target model’s coding benchmark target accuracy in 18.02 minutes (0.765 vs. the 0.69 goal), running code generation and learning simultaneously"
+    "llm": "8,192 Ironwood TPUs reached the target model's benchmark target quality in 1.70 minutes"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-17T05:10:53+00:00",
-  "content_updated_at": "2026-11-17T05:10:53+00:00",
+  "content_updated_at": "2026-11-19T03:42:10+00:00",
   "path": "articles/google/2026/e8b857e8ee7e26563438",
-  "classification_input_hash": "08121f71ac5a697a39245e45fd01b6c262581059601e580df896c9eb33c221e4"
+  "classification_input_hash": "98e4f17a5281852bf10d62acc20155b91251820f80542485c01bc650d36c7458"
 }

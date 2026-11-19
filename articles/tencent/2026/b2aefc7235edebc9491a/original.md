@@ -15,6 +15,13 @@ WorkBuddy
 
 Yuanbao
 
+GitHub
+
+HuggingFace
+
+ModelScope
+
+AtomGit
 
 
 We’re introducing Hy4 flash, our most cost-effective Hy model to date—featuring 224B total parameters (including 64B Engram parameters) with just 12B active parameters per token. Like Hy4, it is natively multimodal with a 1M-token context window, while offering significantly lower API pricing.
@@ -291,7 +298,7 @@ In a blind evaluation with 85 internal WorkBuddy users across 259 tasks spanning
 
 Hy4 flash is now available across Tencent Cloud TokenHub, WorkBuddy, Yuanbao, WeCom, QQ, ima, Marvis, and more, and will launch on OpenRouter soon. Through November 30, users can access it for free in WorkBuddy and get 50% off API pricing via Tencent Cloud TokenHub. 
 
-We recommend Hy4 flash for most everyday productivity tasks—such as deep search, document processing, slide creation, simple frontend demos, and computer use—while continuing to recommend Hy4 for complex workloads like long-horizon software engineering for its higher intelligence ceiling. We also plan to release Hy4 flash as an open-weight model and ship frequent updates to continuously improve its utility and efficiency across real-world workflows.
+We recommend Hy4 flash for most everyday productivity tasks—such as deep search, document processing, slide creation, simple frontend demos, and computer use—while continuing to recommend Hy4 for complex workloads like long-horizon software engineering for its higher intelligence ceiling. Hy4 flash is now open-weight on GitHub, Hugging Face, ModelScope, and AtomGit. We plan to ship frequent updates to continuously improve its utility and efficiency across real-world workflows.We will also release open weights for Hy4 soon.
 
 
 

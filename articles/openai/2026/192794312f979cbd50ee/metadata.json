@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-12T23:54:50.929Z",
+  "sitemap_lastmod": "2026-11-18T16:17:08.014Z",
   "title": "Introducing Astra for Law",
   "published_at": "2026-09-17",
-  "last_attempt_at": "2026-11-13T05:04:39+00:00",
+  "last_attempt_at": "2026-11-19T03:42:42+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/astra-for-law",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "a12f29fe1841153b8728c57db7f92e28b56ea2d05e28ac4ab56dd6dbf25f4351",
-  "word_count": 1469,
+  "word_count": 1540,
   "tags": [
     "llm",
     "productivity"
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/astra-for-law",
-  "last_checked_at": "2026-11-13T05:04:43+00:00",
+  "last_checked_at": "2026-11-19T03:42:48+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -43,5 +43,14 @@
   "path": "articles/openai/2026/192794312f979cbd50ee",
   "feed_published_at": "2026-09-17",
   "classification_input_hash": "e895518373cd17f7a614b428cd089f9748cc7a18d8758383c150a415f822f0f5",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-09-17",
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

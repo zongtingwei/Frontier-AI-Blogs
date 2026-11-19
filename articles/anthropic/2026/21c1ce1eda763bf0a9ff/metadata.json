@@ -10,7 +10,7 @@
     "https://claude.com/sitemap.xml"
   ],
   "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
-  "last_attempt_at": "2026-11-18T03:04:38+00:00",
+  "last_attempt_at": "2026-11-19T03:42:18+00:00",
   "published_at": "2026-11-12",
   "date_source": "structured_metadata",
   "modified_at": null,
@@ -24,28 +24,28 @@
   ],
   "resources": [],
   "language": "en",
-  "content_hash": "790f648c31c6fca34c1b6d6e3001dbf24de9a1c8986915341e3cc5eb05b2736c",
-  "word_count": 2231,
+  "content_hash": "3c1ca03da74de01fd6d3874ac6c6297ba3689a2bd1435cfcb59497ca0a042f43",
+  "word_count": 2258,
   "tags": [
     "llm",
     "productivity"
   ],
   "tag_evidence": {
     "llm": "on our coding and knowledge-work evaluations, Opus 5.5 at Medium matched or beat Opus 5 at High",
-    "productivity": "the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks"
+    "productivity": "the model you leave selected when you work with Claude on research, analysis, and writing or producing memos, reports, spreadsheets, and decks."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
-  "last_checked_at": "2026-11-18T03:04:40+00:00",
+  "last_checked_at": "2026-11-19T03:42:21+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:03+00:00",
-  "content_updated_at": "2026-11-13T05:05:03+00:00",
+  "content_updated_at": "2026-11-19T03:42:21+00:00",
   "path": "articles/anthropic/2026/21c1ce1eda763bf0a9ff",
-  "classification_input_hash": "eb568eb14055f295d0d7b4c0c7e16bcd25500e3c268dd2f3d027fd2148e4be30",
   "resource_links": [],
   "extractor_version": 2,
   "content_quality": "extracted",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "76e394b5ad89d101f5c6797061955498c3cc3539ed9fb37dea21e7cd4abb9e19"
 }

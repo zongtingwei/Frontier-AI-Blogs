@@ -9,12 +9,12 @@
     "https://www.anthropic.com/institute",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-13T22:37:05.584Z",
-  "last_attempt_at": "2026-11-14T03:25:26+00:00",
+  "sitemap_lastmod": "2026-11-18T17:12:33.278Z",
+  "last_attempt_at": "2026-11-19T03:43:00+00:00",
   "title": "Focus areas for The Anthropic Institute",
   "published_at": "2026-05-07",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-13",
+  "modified_at": "2026-11-18",
   "canonical_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
   "description": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab. Here are the questions driving its agenda.",
   "author": {
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "4a8a120baec5bf2d4cb22dea5f7058aa0cab66c95ff615f9f32428fc6fc635ed",
-  "word_count": 2659,
+  "word_count": 2809,
   "tags": [
     "llm"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/news/anthropic-institute-agenda",
-  "last_checked_at": "2026-11-14T03:25:26+00:00",
+  "last_checked_at": "2026-11-19T03:43:01+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

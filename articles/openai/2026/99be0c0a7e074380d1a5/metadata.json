@@ -1,0 +1,64 @@
+{
+  "id": "99be0c0a7e074380d1a5",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:39:53+00:00",
+  "url": "https://openai.com/index/managing-frontier-ai-risk",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-19T03:29:16.776Z",
+  "title": "Managing frontier AI risk: From training to deployment",
+  "published_at": "2026-11-18",
+  "aliases": [],
+  "feed_published_at": "2026-11-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/managing-frontier-ai-risk",
+  "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+      "label": "risk reports ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/trust-and-transparency/oai_internal-use-catastrophic-risk-assessments_2026_2.pdf",
+      "label": "Periodic Summary of Internal Use Catastrophic-Risk Assessments ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": null,
+  "content_hash": "e8f819925266e7f07ffdfe48815353b6365a23b930e7dd333a3bbc179ef66c6f",
+  "word_count": 2975,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/managing-frontier-ai-risk",
+  "last_checked_at": "2026-11-19T03:42:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We rely on different layers at different stages. During training, when alignment is less certain, we depend more heavily on sandboxing and monitoring."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:06+00:00",
+  "content_updated_at": "2026-11-19T03:42:06+00:00",
+  "path": "articles/openai/2026/99be0c0a7e074380d1a5",
+  "classification_input_hash": "30a0afe6ac2d098dcfdc47e51a46eef2cb111b4393efe228fc8e78d918dbf3d3"
+}

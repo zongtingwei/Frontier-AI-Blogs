@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-08T12:36:28.818Z",
+  "sitemap_lastmod": "2026-11-18T17:22:04.528Z",
   "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark",
   "published_at": "2026-07-29",
-  "last_attempt_at": "2026-11-13T05:05:13+00:00",
+  "last_attempt_at": "2026-11-19T03:42:53+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
@@ -25,24 +25,41 @@
     "https://huggingface.co/datasets/magic-sword/arc_agi_3_public_demo_human_testing"
   ],
   "language": "en-US",
-  "content_hash": "1f4794870e4111cfd6ec27b560a951c42cd1c3f7129b24d701681d12ca4a2aae",
-  "word_count": 1232,
+  "content_hash": "d1f9b75444988703b3cfd58d48ed1c829fff8952171639d7391e789732827702",
+  "word_count": 1447,
   "tags": [
     "llm"
   ],
   "tag_evidence": {
-    "llm": "turning on two API settings we use in ChatGPT and Codex—retained reasoning and compaction—tripled scores and cut output tokens by 6x"
+    "llm": "turning on two API settings we use in ChatGPT and Codex—retained reasoning and compaction—tripled scores and cut output tokens by 6x on the public task set"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores",
-  "last_checked_at": "2026-11-13T05:05:16+00:00",
+  "last_checked_at": "2026-11-19T03:42:58+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:05:16+00:00",
-  "content_updated_at": "2026-11-13T05:05:16+00:00",
+  "content_updated_at": "2026-11-19T03:42:58+00:00",
   "path": "articles/openai/2026/265c6a0134aba9b6d5ff",
   "feed_published_at": "2026-07-29",
-  "classification_input_hash": "4f5d1139ab63c160f882fe2778872bf9993dfcd553fa229565c43585e64b8d71",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf",
+      "label": "cycle double cover conjecture ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://huggingface.co/datasets/magic-sword/arc_agi_3_public_demo_human_testing",
+      "label": "official gameplay logs ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-07-29",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "e59437e0244eae00fee574d004afe1d213238dc91ad16099526213d0fc5557d4"
 }

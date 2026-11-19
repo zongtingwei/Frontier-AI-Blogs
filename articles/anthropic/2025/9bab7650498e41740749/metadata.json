@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:19.000Z",
-  "last_attempt_at": "2026-11-13T05:09:58+00:00",
+  "sitemap_lastmod": "2026-11-18T17:12:33.280Z",
+  "last_attempt_at": "2026-11-19T03:43:13+00:00",
   "title": "The Anthropic Economic Index",
   "published_at": "2025-02-10",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-18",
   "canonical_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
   "description": "Announcement of the new Anthropic Economic Index and description of the new data on AI use in occupations",
   "author": {
@@ -28,7 +28,7 @@
   ],
   "language": "en",
   "content_hash": "afc8dd805e6f5290a11f1709afdc2fc4fb457ed54dfa16f5a209bd2b70784369",
-  "word_count": 2062,
+  "word_count": 2332,
   "tags": [
     "productivity"
   ],
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/the-anthropic-economic-index",
-  "last_checked_at": "2026-11-13T05:09:59+00:00",
+  "last_checked_at": "2026-11-19T03:43:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -45,5 +45,33 @@
   "content_updated_at": "2026-11-13T05:09:59+00:00",
   "path": "articles/anthropic/2025/9bab7650498e41740749",
   "classification_input_hash": "2d9ebb9b452db5ec30b7a513505279df78b99d0c8a05ed90481c4f9b0c3faa80",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "http://arxiv.org/abs/2503.04761",
+      "label": "Read the paper"
+    },
+    {
+      "url": "http://arxiv.org/abs/2503.04761",
+      "label": "initial report"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex/",
+      "label": "open sourcing the dataset"
+    },
+    {
+      "url": "http://arxiv.org/abs/2503.04761",
+      "label": "new paper"
+    },
+    {
+      "url": "http://arxiv.org/abs/2503.04761",
+      "label": "the full paper"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+      "label": "here"
+    }
+  ],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

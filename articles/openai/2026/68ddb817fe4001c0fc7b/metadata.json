@@ -1,0 +1,56 @@
+{
+  "id": "68ddb817fe4001c0fc7b",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:39:53+00:00",
+  "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/publication/",
+    "https://openai.com/sitemap.xml/research/"
+  ],
+  "sitemap_lastmod": "2026-11-19T03:34:00.123Z",
+  "title": "Advancing chip design with OpenAI models",
+  "published_at": "2026-11-18",
+  "aliases": [],
+  "feed_published_at": "2026-11-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/advancing-chip-design-with-our-models",
+  "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-18",
+  "content_hash": "b538b12c0248249668ace163735301eef1270737c69ff4b4c22bc9e6c25bbf85",
+  "word_count": 1237,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/advancing-chip-design-with-our-models",
+  "last_checked_at": "2026-11-19T03:42:06+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "We've observed the model reason about RTL at the level of an expert microarchitect."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:06+00:00",
+  "content_updated_at": "2026-11-19T03:42:06+00:00",
+  "path": "articles/openai/2026/68ddb817fe4001c0fc7b",
+  "classification_input_hash": "64423b0c34ffb5a239d2339e52e27ee97dd5ba0a9a1237e3046797d577484a22"
+}

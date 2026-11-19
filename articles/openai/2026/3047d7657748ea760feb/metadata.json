@@ -10,13 +10,13 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-18T04:24:37.514Z",
+  "sitemap_lastmod": "2026-11-19T01:37:35.457Z",
   "title": "Introducing ChatGPT for Sales",
   "published_at": "2026-11-17",
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:07+00:00",
+  "last_attempt_at": "2026-11-19T03:42:08+00:00",
   "last_error": null,
   "path": "articles/openai/2026/3047d7657748ea760feb",
   "modified_at": null,
@@ -34,17 +34,22 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-17",
-  "content_hash": "e1e1f170fee4565cf55bd1305b1c343f8e0227581a58a060c50828d2a376d920",
-  "word_count": 1008,
+  "content_hash": "6862e0ef196808a76e1074338761ab93bbd94db7541116f313e7b8eca86b1fde",
+  "word_count": 1009,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-chatgpt-for-sales",
-  "last_checked_at": "2026-11-18T04:34:09+00:00",
+  "last_checked_at": "2026-11-19T03:42:12+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Before a meeting, ask for a briefing that brings together account history, previous calls, and the buyer’s priorities."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:09+00:00",
-  "content_updated_at": "2026-11-18T04:34:09+00:00"
+  "content_updated_at": "2026-11-19T03:42:12+00:00",
+  "classification_input_hash": "1e91a1ab1369c6e740bb2498aa00c76fa46a2ce89946a49ea311f13b535bc6ec"
 }

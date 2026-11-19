@@ -12,16 +12,16 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;17 | [Astra for Law leads in legal intelligence](https://openai.com/index/astra-law-6-2) | [↗](https://openai.com/index/astra-law-6-2) |
-| 2026&#8209;11&#8209;17 | [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile) | [↗](https://openai.com/index/introducing-openai-for-chile) |
-| 2026&#8209;11&#8209;17 | [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) |
-| 2026&#8209;11&#8209;17 | [Strengthening NATO and allied cyber defenses with AI](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
-| 2026&#8209;11&#8209;16 | [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership) | [↗](https://openai.com/index/lvmh-media-division-partnership) |
-| 2026&#8209;11&#8209;16 | [Strengthening the fight against online child sexual abuse with new tools and support](https://openai.com/index/strengthening-online-child-safety) | [↗](https://openai.com/index/strengthening-online-child-safety) |
-| 2026&#8209;11&#8209;16 | [Science at the frontier](https://openai.com/index/science-at-the-frontier) | [↗](https://openai.com/index/science-at-the-frontier) |
-| 2026&#8209;11&#8209;16 | [How Revolut raises ambition without lowering the bar](https://openai.com/business/customer-stories/revolut) | [↗](https://openai.com/business/customer-stories/revolut) |
-| 2026&#8209;11&#8209;16 | [At Holiday Extras, dots get to work before anyone asks](https://openai.com/business/customer-stories/holiday-extras-dots) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) |
-| 2026&#8209;11&#8209;16 | [Broadening access to AI for scientists](https://openai.com/index/expanding-chatgpt-for-academic-researchers) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
+| 2026&#8209;11&#8209;17 | [OpenAI 发布更新版 Astra for Law：法律智能基准领先](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
+| 2026&#8209;11&#8209;17 | [OpenAI for Chile：与智利政府的AI合作计划介绍](../../../articles/openai/2026/3b3be741a87f5e2153e6/README.md) | [↗](https://openai.com/index/introducing-openai-for-chile) |
+| 2026&#8209;11&#8209;17 | [OpenAI 介绍 ChatGPT for Sales：Sales 插件与 30 多个合作伙伴插件](../../../articles/openai/2026/3047d7657748ea760feb/README.md) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) |
+| 2026&#8209;11&#8209;17 | [OpenAI 通过 Daybreak 与 NATO NCIA 加强联盟网络防御](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
+| 2026&#8209;11&#8209;16 | [LVMH媒体部门与OpenAI达成战略合作：ChatGPT进入新闻编辑室](../../../articles/openai/2026/ff7833693fa2a06713dc/README.md) | [↗](https://openai.com/index/lvmh-media-division-partnership) |
+| 2026&#8209;11&#8209;16 | [OpenAI 发布 CSAM 检测分类器与儿童安全新举措](../../../articles/openai/2026/dd659f011024f04f24b0/README.md) | [↗](https://openai.com/index/strengthening-online-child-safety) |
+| 2026&#8209;11&#8209;16 | [Science at the frontier：1819名科学家使用ChatGPT的调研报告](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) | [↗](https://openai.com/index/science-at-the-frontier) |
+| 2026&#8209;11&#8209;16 | [Revolut 应用 OpenAI 模型与 Codex 提升工程与金融犯罪调查效率的实践](../../../articles/openai/2026/b82b64ef90f76e66fb00/README.md) | [↗](https://openai.com/business/customer-stories/revolut) |
+| 2026&#8209;11&#8209;16 | [Holiday Extras 员工使用 OpenAI dots 作为主动助理的客户案例](../../../articles/openai/2026/3d4aeac88b69acfaa9cd/README.md) | [↗](https://openai.com/business/customer-stories/holiday-extras-dots) |
+| 2026&#8209;11&#8209;16 | [OpenAI 扩展 ChatGPT for Academic Researchers 计划至20万研究者](../../../articles/openai/2026/2d7a5d6b20fff3cd431e/README.md) | [↗](https://openai.com/index/expanding-chatgpt-for-academic-researchers) |
 
 </details>
 
@@ -35,7 +35,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;13 | [Introducing ChatGPT Wallet](https://openai.com/index/introducing-chatgpt-wallet) | [↗](https://openai.com/index/introducing-chatgpt-wallet) |
+| 2026&#8209;11&#8209;13 | [ChatGPT Wallet 介绍：代理支付钱包](../../../articles/openai/2026/7d4d71d056da02862d0b/README.md) | [↗](https://openai.com/index/introducing-chatgpt-wallet) |
 
 </details>
 

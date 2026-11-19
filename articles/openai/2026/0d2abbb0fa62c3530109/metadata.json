@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/safety/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:05:52.689Z",
+  "sitemap_lastmod": "2026-11-18T19:25:20.265Z",
   "title": "Keeping your data safe when an AI agent clicks a link",
   "published_at": "2026-01-28",
-  "last_attempt_at": "2026-11-16T08:41:01+00:00",
+  "last_attempt_at": "2026-11-19T03:43:07+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-agent-link-safety",
@@ -25,7 +25,7 @@
   ],
   "language": "en-US",
   "content_hash": "4cb0a44cb2252e564c8be0e1936f83100648c563e7db9340d4bac8403306da4c",
-  "word_count": 1016,
+  "word_count": 1083,
   "tags": [
     "llm"
   ],
@@ -34,7 +34,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-agent-link-safety",
-  "last_checked_at": "2026-11-16T08:41:04+00:00",
+  "last_checked_at": "2026-11-19T03:43:12+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

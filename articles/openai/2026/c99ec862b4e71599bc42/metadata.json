@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:06:16.921Z",
+  "sitemap_lastmod": "2026-11-18T19:25:44.206Z",
   "title": "Third-party cyber evaluations involving OpenAI models",
   "published_at": "2026-08-04",
-  "last_attempt_at": "2026-11-16T08:40:20+00:00",
+  "last_attempt_at": "2026-11-19T03:42:51+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "8b7c20837ac227a0faf1eca1a2e22e374a61013a9574e2782ddd84da28a8085a",
-  "word_count": 1216,
+  "word_count": 1273,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
-  "last_checked_at": "2026-11-16T08:40:22+00:00",
+  "last_checked_at": "2026-11-19T03:42:56+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

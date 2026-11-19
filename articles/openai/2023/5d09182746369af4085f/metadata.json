@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:05:54.749Z",
+  "sitemap_lastmod": "2026-11-18T19:25:21.325Z",
   "title": "OpenAI Cybersecurity Grant Program",
   "published_at": "2023-06-01",
-  "last_attempt_at": "2026-11-16T08:41:48+00:00",
+  "last_attempt_at": "2026-11-19T03:43:14+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/openai-cybersecurity-grant-program",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "4f73256b8032fd0ca27f564ad3b171e881345346c993e5ca86c222c06f1885f8",
-  "word_count": 577,
+  "word_count": 627,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/openai-cybersecurity-grant-program",
-  "last_checked_at": "2026-11-16T08:41:51+00:00",
+  "last_checked_at": "2026-11-19T03:43:17+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

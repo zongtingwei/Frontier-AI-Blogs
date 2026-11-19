@@ -4,14 +4,14 @@
 
 Published: 2026-09-22
 
-The article introduces GPT-6 Sol and Luna, positioned as models trained with methods similar to GPT-6 Astra that balance capability and cost, with API pricing and availability details at the time. The company reported cost-efficiency gains on evaluations of business processes, software engineering, and computer use, alongside improvements in factual reliability, communication style, and alignment. It also describes prompt-caching optimizations, cache diagnostics, and reasoning-effort adjustment aimed at lowering costs for continuously running agents.
+OpenAI released GPT-6 Sol and Luna, trained with methods similar to GPT-6 Astra, with API prices 50% lower than GPT-5.6 promotional pricing (Sol input $2 per million tokens, Luna input $0.10). Official evaluations show Sol scoring 33.2% on AutomationBench and 68.8% on DeepSWE v1.1 at significantly lower cost than the compared Claude models; Luna at higher effort has roughly one-hundredth the cost level of GPT-5.6 Sol for factual errors. Both models are available to Plus, Pro, Business, Enterprise, and Edu users, with improved prompt caching.
 
 ## Practical use
 
-Serves as a historical reference for choosing models by task difficulty, reasoning effort, and budget, and for understanding how cache hit rate and per-task cost should be evaluated together.
+Provides the pricing, benchmark scores, and eligibility tiers for two new models at the time, helping users choose Sol, Luna, or Astra by budget and task complexity; developers can use the caching discount and optimization tools to reduce API costs.
 
 ## Evidence and limitations
 
-Results come from the company's research environment or API, with competitor data from public reports and imperfectly matched reasoning effort and versions; factuality tests favor previously error-prone conversations. Pricing and availability reflect only the time of writing, and Luna's output price cuts in the table do not fully match the stated uniform 50% figure.
+All evaluation data is OpenAI self-reported, with competitor scores taken from public reports; evaluations ran in research environments or APIs and may differ from production ChatGPT output. Factual evaluations were based on user-flagged erroneous conversations and do not reflect typical usage; difficulty benchmarks do not represent everyday failure rates.
 
 [Source](https://openai.com/index/introducing-gpt-6-sol-and-luna)

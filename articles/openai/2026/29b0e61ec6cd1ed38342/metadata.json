@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/company/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:06:01.988Z",
+  "sitemap_lastmod": "2026-11-18T19:25:17.150Z",
   "title": "Putting frontier cyber models in more trusted hands",
   "published_at": "2026-08-10",
-  "last_attempt_at": "2026-11-16T08:40:18+00:00",
+  "last_attempt_at": "2026-11-19T03:42:49+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "32181c8a37b7f315739942420c762b3cdaabae526285e558531d2027328d67e2",
-  "word_count": 701,
+  "word_count": 858,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/putting-frontier-cyber-models-in-more-trusted-hands",
-  "last_checked_at": "2026-11-16T08:40:21+00:00",
+  "last_checked_at": "2026-11-19T03:42:54+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

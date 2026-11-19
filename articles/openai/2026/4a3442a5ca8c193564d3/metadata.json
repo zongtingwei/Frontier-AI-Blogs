@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/engineering/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:05:52.123Z",
+  "sitemap_lastmod": "2026-11-18T19:25:35.729Z",
   "title": "Building a safe, effective sandbox to enable Codex on Windows",
   "published_at": "2026-05-13",
-  "last_attempt_at": "2026-11-16T08:40:38+00:00",
+  "last_attempt_at": "2026-11-19T03:42:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/building-codex-windows-sandbox",
@@ -24,7 +24,7 @@
   ],
   "language": "en-US",
   "content_hash": "0a8342b22266f6152213bd16b91e80f57b2fd67984a1b5a78c3c420245766fa5",
-  "word_count": 3280,
+  "word_count": 3439,
   "tags": [
     "llm",
     "productivity"
@@ -35,7 +35,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/building-codex-windows-sandbox",
-  "last_checked_at": "2026-11-16T08:40:41+00:00",
+  "last_checked_at": "2026-11-19T03:43:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-10-23T20:56:30.000Z",
-  "last_attempt_at": "2026-11-13T05:08:43+00:00",
+  "sitemap_lastmod": "2026-11-18T17:12:33.283Z",
+  "last_attempt_at": "2026-11-19T03:43:14+00:00",
   "title": "Challenges in evaluating AI systems",
   "published_at": "2023-10-04",
   "date_source": "structured_metadata",
-  "modified_at": "2026-10-23",
+  "modified_at": "2026-11-18",
   "canonical_url": "https://www.anthropic.com/research/evaluating-ai-systems",
   "description": "Insights from the red teaming approaches we've used to test our AI systems.",
   "author": {
@@ -24,7 +24,7 @@
   "resources": [],
   "language": "en",
   "content_hash": "75da0ad71870d9acdd74e2e11c9df2e5017473931205784b56b66e2f11c4aebd",
-  "word_count": 3173,
+  "word_count": 3349,
   "tags": [
     "llm"
   ],
@@ -33,7 +33,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/evaluating-ai-systems",
-  "last_checked_at": "2026-11-13T05:08:44+00:00",
+  "last_checked_at": "2026-11-19T03:43:14+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -41,5 +41,8 @@
   "content_updated_at": "2026-11-13T05:08:44+00:00",
   "path": "articles/anthropic/2023/7c2cc3d7e8ae53dcce00",
   "classification_input_hash": "df025d985ccd40a8b2672568bad898d7487908a050a17866d9584f72023f0fbf",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [],
+  "extractor_version": 2,
+  "content_quality": "extracted"
 }

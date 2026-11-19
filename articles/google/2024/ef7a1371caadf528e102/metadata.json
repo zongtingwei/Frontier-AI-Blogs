@@ -6,6 +6,7 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2024/06/release-notes-06-14-2024.html",
   "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1051",
     "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=901"
   ],
   "title": "Google Workspace Updates Weekly Recap -  June 14, 2024",

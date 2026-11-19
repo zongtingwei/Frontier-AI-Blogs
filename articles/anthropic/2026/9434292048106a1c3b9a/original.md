@@ -76,13 +76,14 @@ Linked billing is available today in beta on the Claude Platform. Third-party pl
 “Niteshift orchestrates cloud coding agents with full-stack dev environments. As agent usage grows in volume and scope, our customers are increasingly focused on both cost control and security. Linked billing allows them to set a monthly spend limit and keep their billing relationship with Anthropic, without sharing long-lived API keys.”
 
 
+“Claude is a core model in OpenArt’s agentic layer. With linked billing, our customers can link their Claude Platform organization to OpenArt with no API key to share, and Claude API usage in OpenArt is billed directly to that organization. That makes OpenArt simpler to adopt across their teams.”
+
+
 “Linked billing with Claude Platform lets customers link their Claude organization to Omni without sharing an API key. Alongside Omni’s own usage tracking, they can trace Claude token usage back to Omni for better auditability.”
 
 
 “Runlayer works with enterprises at the frontier of AI, and we’re excited to be supporting linked billing on the Claude Platform. No API key to share means one less attack vector.”
 
-
-![Tessera AI](https://assets.claude.com/8cb0551037cd1c3784d431277d71c4870e8eb5de.png)
 
 “Our customers include some of the largest companies in the world. Linked billing lets them use their own Claude organization in Tessera, with no new keys to manage”
 

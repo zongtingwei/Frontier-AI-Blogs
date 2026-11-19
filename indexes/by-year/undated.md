@@ -8,4 +8,4 @@
 | :--- | ---: |
 | [OpenAI](../zh/openai/by-year/undated.md) | 42 |
 | [Anthropic](../zh/anthropic/by-year/undated.md) | 399 |
-| [Google](../zh/google/by-year/undated.md) | 35 |
+| [Google](../zh/google/by-year/undated.md) | 36 |

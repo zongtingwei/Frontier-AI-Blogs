@@ -4,14 +4,14 @@
 
 Published: 2026-10-06
 
-The article describes the expanded Cyber Verification Program, which consolidates the earlier trusted-access program into three tiers — defense, red team, and specialized access — with vetting requirements, security controls, and interception scope set by task risk. On CyScenarioBench with 50 trials per tier, officials report that general access was intercepted at the first prompt in all cases, 46 of 50 were intercepted at the defense tier, and the red-team tier saw no interceptions with 34 completions. The program also sets data retention requirements and describes planned privacy safeguards and current exceptions.
+Anthropic is merging Project Glasswing into an expanded Cyber Verification Program with three access tiers—Defense, Red Team, and Specialized—offering vetted security teams stronger models and reduced classifier blocking. On 50 CyScenarioBench tasks in the Red Team Access tier, Claude Opus 5.5 had no blocks and completed 34, close to the 67.6% success rate without protections. Glasswing partners reported at least 129,000 verified vulnerabilities between April and July 2026.
 
 ## Practical use
 
-Helps security teams match access tiers to defensive analysis, authorized penetration testing, or high-risk system testing, and understand application eligibility, data governance, and human-authorization boundaries.
+Helps security teams understand eligibility, review timelines, data retention, and application channels for each tier to decide which fits defensive, penetration testing, or critical infrastructure red team work; also notes general models remain usable for code review, patching, and alert triage.
 
 ## Evidence and limitations
 
-Benchmark results cannot prove misuse or mis-interception is absent in real environments. Vulnerability counts include partner self-reporting, and the claim of 'at least five times higher actual impact' is an official estimate, not a verified figure or causal effect.
+Vulnerability counts are based on survey data from a subset of Glasswing partners and Anthropic acknowledges likely undercounting; CyScenarioBench results are self-reported with only five attempts per task; Specialized Access requires deep review with the US government and at the time required an Enterprise or API plan.
 
 [Source](https://www.anthropic.com/news/cyber-verification-program)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:06:14.392Z",
+  "sitemap_lastmod": "2026-11-18T19:25:45.866Z",
   "title": "Scaling Trusted Access for Cyber with GPT‑5.5 and GPT‑5.5‑Cyber",
   "published_at": "2026-05-07",
-  "last_attempt_at": "2026-11-16T08:40:40+00:00",
+  "last_attempt_at": "2026-11-19T03:42:59+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
@@ -23,7 +23,7 @@
   ],
   "language": "en-US",
   "content_hash": "052389aa5b1ec143d4ec59c654dcf6995de2584e4244f69e87aca62a17a2223d",
-  "word_count": 1718,
+  "word_count": 1935,
   "tags": [
     "llm"
   ],
@@ -32,7 +32,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber",
-  "last_checked_at": "2026-11-16T08:40:43+00:00",
+  "last_checked_at": "2026-11-19T03:43:05+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

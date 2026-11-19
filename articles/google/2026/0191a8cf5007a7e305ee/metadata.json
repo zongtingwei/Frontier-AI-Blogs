@@ -1,0 +1,50 @@
+{
+  "id": "0191a8cf5007a7e305ee",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-19T03:40:21+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-11-18",
+  "title": "The Gemini app is now available on lower-memory Android devices.",
+  "published_at": "2026-11-18",
+  "aliases": [],
+  "feed_published_at": "2026-11-18",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-19T03:42:05+00:00",
+  "modified_at": "2026-11-18",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+  "description": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+  "author": {
+    "@type": "Person",
+    "name": "Angus Logan"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-11-18",
+  "content_hash": "bd3e0aacbf890de5f81aa327abc1c3de73f09a8ec4bd10f877228053f0513fd8",
+  "word_count": 186,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+  "last_checked_at": "2026-11-19T03:42:07+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "you can talk things through or practice for an interview out loud in more than 45 languages with Gemini Live, point your camera at notes or forms to learn and translate"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-19T03:42:07+00:00",
+  "content_updated_at": "2026-11-19T03:42:07+00:00",
+  "path": "articles/google/2026/0191a8cf5007a7e305ee",
+  "classification_input_hash": "af14023581af40a74a9c20a00f02e9888c13d8d01e639341fdf138aaee75446a"
+}

@@ -8,12 +8,12 @@
   "discovered_via": [
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-13T17:02:43.420Z",
-  "last_attempt_at": "2026-11-14T03:27:14+00:00",
+  "sitemap_lastmod": "2026-11-18T17:12:33.279Z",
+  "last_attempt_at": "2026-11-19T03:42:58+00:00",
   "title": "Coding agents in the social sciences",
   "published_at": "2026-05-27",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-13",
+  "modified_at": "2026-11-18",
   "canonical_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
   "description": "Results from a survey of 1,260 social scientists about AI and coding agent use.",
   "author": [
@@ -35,7 +35,7 @@
   ],
   "language": "en",
   "content_hash": "a2240a5bb88ebdbfe8df8aa324d9f1cccd231f43a056c37adeae795151cd093e",
-  "word_count": 2614,
+  "word_count": 2775,
   "tags": [
     "productivity"
   ],
@@ -44,7 +44,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/coding-agents-social-sciences",
-  "last_checked_at": "2026-11-14T03:27:14+00:00",
+  "last_checked_at": "2026-11-19T03:42:59+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

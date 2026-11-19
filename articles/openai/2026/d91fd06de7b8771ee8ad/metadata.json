@@ -11,13 +11,13 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/science/"
   ],
-  "sitemap_lastmod": "2026-11-18T04:02:21.692Z",
+  "sitemap_lastmod": "2026-11-18T20:41:27.684Z",
   "title": "Science at the frontier",
   "published_at": "2026-11-16",
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:08+00:00",
+  "last_attempt_at": "2026-11-19T03:42:10+00:00",
   "last_error": null,
   "path": "articles/openai/2026/d91fd06de7b8771ee8ad",
   "modified_at": null,
@@ -62,12 +62,17 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/science-at-the-frontier",
-  "last_checked_at": "2026-11-18T04:34:11+00:00",
+  "last_checked_at": "2026-11-19T03:42:13+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Scientists used ChatGPT across the research process, from reviewing literature to analyzing evidence and developing ideas."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-18T04:34:11+00:00",
-  "content_updated_at": "2026-11-18T04:34:11+00:00"
+  "content_updated_at": "2026-11-18T04:34:11+00:00",
+  "classification_input_hash": "d67e003ff49a0fd2e4ac72dd2822d1fc91f865785d85dfe3caf89870bb275da1"
 }

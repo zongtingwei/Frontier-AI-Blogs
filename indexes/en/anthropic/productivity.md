@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/productivity.md)
 
-**711 blog posts** · English summaries and archived originals
+**710 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 284 |
+| [2026](#2026) | 283 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,7 +17,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 284 blog posts</summary>
+<summary>View 283 blog posts</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 21 blog posts</summary>
@@ -49,7 +49,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10 (1–25 / 38)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (1–25 / 37)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -64,7 +64,7 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;27 | [Manage costs and demonstrate ROI for Claude Code on Google Cloud](../../../articles/anthropic/2026/3043e32bee1c77986969/README.en.md) | [↗](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud) | [Chinese](../../../articles/anthropic/2026/3043e32bee1c77986969/README.md) |
 | 2026&#8209;10&#8209;26 | [Expanding Claude for Nonprofits](../../../articles/anthropic/2026/97442d8e30b73df323fc/README.en.md) | [↗](https://claude.com/resources/articles/expanding-claude-for-nonprofits) | [Chinese](../../../articles/anthropic/2026/97442d8e30b73df323fc/README.md) |
 | 2026&#8209;10&#8209;23 | [Claude Cowork and chat come together for Enterprise](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.en.md) | [↗](https://claude.com/resources/articles/unified-claude-enterprise) | [Chinese](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.md) |
-| 2026&#8209;10&#8209;22 | [Claude scales formal verification to large production-grade software](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md) | [↗](https://www.anthropic.com/research/formal-verification) | [Chinese](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) |
+| 2026&#8209;10&#8209;22 | [LLMs are making formal software verification feasible at a much larger scale](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md) | [↗](https://www.anthropic.com/research/formal-verification) | [Chinese](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) |
 | 2026&#8209;10&#8209;22 | [The full Claude Platform, available on Google Cloud](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.en.md) | [↗](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed) | [Chinese](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.md) |
 | 2026&#8209;10&#8209;21 | [Introducing Claude Duet](../../../articles/anthropic/2026/f5220dab8f55b741ff6e/README.en.md) | [↗](https://claude.com/resources/articles/claude-duet) | [Chinese](../../../articles/anthropic/2026/f5220dab8f55b741ff6e/README.md) |
 | 2026&#8209;10&#8209;21 | [Claude Security now scans continuously and tracks fixes](../../../articles/anthropic/2026/9c2e899d121755363e2a/README.en.md) | [↗](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) | [Chinese](../../../articles/anthropic/2026/9c2e899d121755363e2a/README.md) |
@@ -82,7 +82,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10 (26–38 / 38)</strong> · 13 blog posts</summary>
+<summary><strong>2026-10 (26–37 / 37)</strong> · 12 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -92,7 +92,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;08 | [Building effective agent automations](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.en.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) | [Chinese](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) |
 | 2026&#8209;10&#8209;08 | [Build live dashboards and animate explainers with Claude](../../../articles/anthropic/2026/2eea8542a0bf0fd1619f/README.en.md) | [↗](https://claude.com/resources/articles/dashboards-and-motion) | [Chinese](../../../articles/anthropic/2026/2eea8542a0bf0fd1619f/README.md) |
 | 2026&#8209;10&#8209;06 | [Claude now works with Google Docs, Sheets, and Slides](../../../articles/anthropic/2026/c115ce57a51e58c9dac6/README.en.md) | [↗](https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides) | [Chinese](../../../articles/anthropic/2026/c115ce57a51e58c9dac6/README.md) |
-| 2026&#8209;10&#8209;06 | [Expanding the Cyber Verification Program](../../../articles/anthropic/2026/2bd8707fdab8226a9f67/README.en.md) | [↗](https://www.anthropic.com/news/cyber-verification-program) | [Chinese](../../../articles/anthropic/2026/2bd8707fdab8226a9f67/README.md) |
 | 2026&#8209;10&#8209;06 | [Claude Code in the cloud: a field guide to cloud sessions](../../../articles/anthropic/2026/0ed96e1536caec1ae1c1/README.en.md) | [↗](https://claude.dev/blog/claude-code-in-the-cloud) | [Chinese](../../../articles/anthropic/2026/0ed96e1536caec1ae1c1/README.md) |
 | 2026&#8209;10&#8209;05 | [How Cresta turned CX expertise into an agent builder on the Claude Agent SDK](../../../articles/anthropic/2026/1c3eebc30a31c62872e9/README.en.md) | [↗](https://claude.com/resources/articles/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk) | [Chinese](../../../articles/anthropic/2026/1c3eebc30a31c62872e9/README.md) |
 | 2026&#8209;10&#8209;02 | [Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap](../../../articles/anthropic/2026/bfc4355d370530a85bd8/README.en.md) | [↗](https://www.anthropic.com/news/claude-frontier-academy) | [Chinese](../../../articles/anthropic/2026/bfc4355d370530a85bd8/README.md) |

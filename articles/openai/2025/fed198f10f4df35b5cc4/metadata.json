@@ -12,10 +12,10 @@
     "https://openai.com/sitemap.xml/research/",
     "https://openai.com/sitemap.xml/security/"
   ],
-  "sitemap_lastmod": "2026-11-15T10:06:11.594Z",
+  "sitemap_lastmod": "2026-11-18T19:25:17.782Z",
   "title": "Introducing Aardvark: OpenAI’s agentic security researcher",
   "published_at": "2025-10-30",
-  "last_attempt_at": "2026-11-16T08:41:17+00:00",
+  "last_attempt_at": "2026-11-19T03:43:11+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/introducing-aardvark",
@@ -26,7 +26,7 @@
   ],
   "language": "en-US",
   "content_hash": "da04e95384c9d6e2474c04b6a6ffbca75514db55841069ddce06c0b64f0b099f",
-  "word_count": 838,
+  "word_count": 902,
   "tags": [
     "llm",
     "productivity"
@@ -37,7 +37,7 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/introducing-aardvark",
-  "last_checked_at": "2026-11-16T08:41:20+00:00",
+  "last_checked_at": "2026-11-19T03:43:16+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,

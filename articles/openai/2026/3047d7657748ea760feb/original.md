@@ -12,7 +12,7 @@ The new Sales plugin from OpenAI gives you ready-to-use workflows for everyday s
 
 ChatGPT for Sales brings your tools, customer context, and sales workflows into one place. It also gives your team access to partner plugins, so ChatGPT can use customer context from your existing tools to help move opportunities forward. Choose the partner plugins that fit your sales process.
 
-![Sales tools grouped by workflow: content and enablement, accounts and deals, prospecting, customer conversations, performance and risk, and quotes and agreements.](https://images.ctfassets.net/kftzwdyauwt9/48BvXASnmKpi0EzXrUaWyG/5dc54e82256fe60ad4fe6431d3a6412e/introducing-chatgpt-for-sales-connected-tools.png?w=3840&q=90&fm=webp)
+![Sales tools grouped by workflow: content and enablement, accounts and deals, prospecting, customer conversations, performance and risk, and quotes and agreements.](https://images.ctfassets.net/kftzwdyauwt9/6mmoQk1sZ7T7wZ4TZfFzA7/bc50a51cdc4d80288d4ce9fd50d1d0e6/introducing-chatgpt-for-sales-connected-tools-overview.png?w=3840&q=90&fm=webp)
 
 - **Create content and equip sellers**. Learn your sales process and the latest product updates with Confluence, Guru, and Seismic. Rehearse pitches and practice handling objections with ChatGPT Voice. Build tailored presentations with ChatGPT Slides, Gamma, Figma, or Canva, or create an interactive demo or ROI calculator with ChatGPT Sites.
 - **Manage accounts and advance deals**. Bring together account context from Salesforce, HubSpot, Close CRM, or monday CRM to prepare for calls, review customer commitments, and plan next steps.

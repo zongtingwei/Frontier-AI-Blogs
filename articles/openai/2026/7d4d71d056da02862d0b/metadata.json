@@ -10,12 +10,12 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/product/"
   ],
-  "sitemap_lastmod": "2026-11-18T04:13:06.445Z",
+  "sitemap_lastmod": "2026-11-18T15:32:04.905Z",
   "title": "Introducing ChatGPT Wallet",
   "published_at": "2026-11-13",
   "feed_published_at": "2026-11-13",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-18T04:34:14+00:00",
+  "last_attempt_at": "2026-11-19T03:42:14+00:00",
   "last_error": null,
   "path": "articles/openai/2026/7d4d71d056da02862d0b",
   "modified_at": null,
@@ -38,13 +38,18 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-chatgpt-wallet",
-  "last_checked_at": "2026-11-18T04:34:17+00:00",
+  "last_checked_at": "2026-11-19T03:42:18+00:00",
   "etag": null,
   "http_last_modified": null,
-  "tags": [],
-  "tag_evidence": {},
-  "classification_method": "pending_semantic_review",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "the payment network provides a payment token—a substitute for the user’s actual card details—with a card number, security code, and expiration date."
+  },
+  "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T06:28:48+00:00",
   "content_updated_at": "2026-11-18T04:34:17+00:00",
-  "aliases": []
+  "aliases": [],
+  "classification_input_hash": "b4c3bdb0207b9d17a44b6b52fb38dbf4d13dcc3f65728383319ff3dd96d6adcd"
 }
