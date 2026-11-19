@@ -2,7 +2,7 @@
 
 [博客索引](README.md) · [English](../../en/google/reports.md)
 
-**269 份报告** · PDF、原文与中英文摘要
+**271 份报告** · PDF、原文与中英文摘要
 
 [官方 System Cards 目录](https://deepmind.google/models/model-cards/)
 
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期</strong> · 53 份报告</summary>
+<summary><strong>未标注日期</strong> · 55 份报告</summary>
 
 | 日期 | 报告与摘要 | 专题 | 原文归档 |
 | :--- | :--- | :--- | :---: |
@@ -61,6 +61,7 @@
 | 未标注日期 | [CodeGemma 模型卡：基于 Gemma 的开放代码模型](../../../articles/google/undated/eb36e05ed6a1a63bd854/README.md) | 其他 | [HTML](../../../articles/google/undated/eb36e05ed6a1a63bd854/files/9c08278b6d57ebd22c870e06c23293f803b7953557a5e9bf66cdf3e0df3fb2f4.html?raw=1) |
 | 未标注日期 | [Gemini 4 Carbon 模型卡：面向长程智能体工作流的模型信息与安全评估](../../../articles/google/undated/e9a194686567e1779632/README.md) | 其他 | [PDF](../../../articles/google/undated/e9a194686567e1779632/files/256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67.pdf?raw=1) |
 | 未标注日期 | [Gemini 3.8 Audio（Live、Live Extended Thinking、Flash TTS、Flash-Lite TTS）模型卡报告](../../../articles/google/undated/e4e253e22a5b6884ed2c/README.md) | 其他 | [PDF](../../../articles/google/undated/e4e253e22a5b6884ed2c/files/03eec576c3550abe25951f1181c73e25c4223c3ca258c31a0cbaf265aca73cd5.pdf?raw=1) |
+| 未标注日期 | [Genie 4 Model Card](../../../articles/google/undated/e07c09c3302d28e71abc/original.md) | 其他 | [PDF](../../../articles/google/undated/e07c09c3302d28e71abc/files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf?raw=1) |
 | 未标注日期 | [Gemini 3.5 Flash 模型卡报告](../../../articles/google/undated/de99f7704bbf5e48b93f/README.md) | 其他 | [PDF](../../../articles/google/undated/de99f7704bbf5e48b93f/files/eed86d38a5f69732eea4ef3dd5662e526496a77d1cdf61679319d45461a2c195.pdf?raw=1) |
 | 未标注日期 | [ShieldGemma 1 模型卡：基于 Gemma 2 的安全内容审核模型](../../../articles/google/undated/d6ce42d6bf7f0926831e/README.md) | 其他 | [HTML](../../../articles/google/undated/d6ce42d6bf7f0926831e/files/7bb33027e2fd0de2fcad66adf86c18b61e3aca83ca119c346e889af68acea84d.html?raw=1) |
 | 未标注日期 | [Gemma 3n 模型卡：面向低资源设备的多模态开源模型技术报告](../../../articles/google/undated/d0b367511c91a878ccaa/README.md) | 其他 | [HTML](../../../articles/google/undated/d0b367511c91a878ccaa/files/8b764d18695e57b040f70538215d3d4d2ea45dfc76fceadfc623954d365f48a1.html?raw=1) |
@@ -71,6 +72,7 @@
 | 未标注日期 | [Gemini Robotics-ER 2 模型卡（技术报告）](../../../articles/google/undated/9cd355fb6d311b7ebb7d/README.md) | 其他 | [PDF](../../../articles/google/undated/9cd355fb6d311b7ebb7d/files/ee70c1f2fed8ff9f57327eff04a6c252adee215e564524de5fd7dd018751c63b.pdf?raw=1) |
 | 未标注日期 | [Gemini Robotics 1.5 技术报告：多本体 VLA 模型与具身推理模型](../../../articles/google/undated/9bb01a080bbc888cf2e7/README.md) | 其他 | [PDF](../../../articles/google/undated/9bb01a080bbc888cf2e7/files/b41a2f732f4755c7564b973bcc6ff8aebf3bb9a9f163328437e89533d372b2f4.pdf?raw=1) |
 | 未标注日期 | [Gemini 2.5 Computer Use 模型卡：浏览器与移动端 UI 操作能力报告](../../../articles/google/undated/998b1f1de55c2b30aff6/README.md) | 其他 | [PDF](../../../articles/google/undated/998b1f1de55c2b30aff6/files/b3f56bc303fcffdc7eb76903843f273565a8eb3a686686cd55195fa2816cc39d.pdf?raw=1) |
+| 未标注日期 | [Gemini 4 Neon Model Card](../../../articles/google/undated/93dc5dee213209423c58/original.md) | 其他 | [PDF](../../../articles/google/undated/93dc5dee213209423c58/files/f5e183ac3a940deb5f9443ee3bee1cb3e80dbe953cfd53e3c501c76a4cdac97b.pdf?raw=1) |
 | 未标注日期 | [DiffusionGemma 26B A4B 模型卡：离散扩散多模态语言模型技术报告](../../../articles/google/undated/8b42bdc1f225b14bec5b/README.md) | 其他 | [HTML](../../../articles/google/undated/8b42bdc1f225b14bec5b/files/0e542d77292d2c7c59bb45c63c86435ea4d1fe910af72f0075584d867a64c59b.html?raw=1) |
 | 未标注日期 | [Gemini 3.1 Flash-Lite 模型卡：轻量多模态推理模型的技术报告](../../../articles/google/undated/860b9e6fd6c347264e95/README.md) | 其他 | [PDF](../../../articles/google/undated/860b9e6fd6c347264e95/files/72730fbcf1b1864afa8245f53644173da025a6f192a77cd6f9fcb33353982d56.pdf?raw=1) |
 | 未标注日期 | [Gemini Robotics-ER 1.6 模型卡：具身推理机器人模型说明](../../../articles/google/undated/85fe63d3f9a08f16bf46/README.md) | 其他 | [PDF](../../../articles/google/undated/85fe63d3f9a08f16bf46/files/a8e5bd114c0fee3cd25d518a3168579c9e649a39b4f8fe348fb01e82abc29b43.pdf?raw=1) |

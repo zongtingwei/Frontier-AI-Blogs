@@ -1,0 +1,52 @@
+{
+  "id": "e07c09c3302d28e71abc",
+  "publisher": "google",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "model_card",
+  "report_authority": "official_hub",
+  "format": "pdf",
+  "title": "Genie 4 Model Card",
+  "description": null,
+  "url": "https://deepmind.google/models/model-cards/genie-4",
+  "canonical_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Genie-4-Model-Card.pdf",
+  "final_url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Genie-4-Model-Card.pdf",
+  "aliases": [
+    "https://deepmind.google/models/model-cards/genie-4",
+    "https://storage.googleapis.com/deepmind-media/Model-Cards/Genie-4-Model-Card.pdf"
+  ],
+  "published_at": null,
+  "publication_label": "Updated 18 November 2026",
+  "date_source": null,
+  "path": "articles/google/undated/e07c09c3302d28e71abc",
+  "content_hash": "56523dfb9a6fc0cefc6ba342b6853c7538c4621815ef48a7fd1c04e454bc3047",
+  "file_hash": "d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc",
+  "file_path": "files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc",
+      "content_hash": "56523dfb9a6fc0cefc6ba342b6853c7538c4621815ef48a7fd1c04e454bc3047",
+      "path": "files/d774538803d32931647bdeee3b70ddf755e649ad5df24864d4c0fb722d94dbbc.pdf",
+      "archived_at": "2026-11-19T04:20:16+00:00"
+    }
+  ],
+  "word_count": 1044,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-19T04:19:34+00:00",
+  "first_archived_at": "2026-11-19T04:20:16+00:00",
+  "last_checked_at": "2026-11-19T04:20:16+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://deepmind.google/models/model-cards/"
+  ],
+  "content_updated_at": "2026-11-19T04:20:16+00:00",
+  "tags": [],
+  "classification_method": "pending_semantic_review",
+  "file_updated_at": "2026-11-19T04:20:16+00:00"
+}
