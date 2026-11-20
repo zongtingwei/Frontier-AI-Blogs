@@ -41843,10 +41843,10 @@
       "https://openai.com/sitemap.xml/product/",
       "https://openai.com/sitemap.xml/release/"
     ],
-    "sitemap_lastmod": "2026-11-12T22:33:27.488Z",
+    "sitemap_lastmod": "2026-11-20T03:11:05.444Z",
     "title": "Introducing 4o Image Generation",
     "published_at": "2025-03-25",
-    "last_attempt_at": "2026-11-13T05:06:01+00:00",
+    "last_attempt_at": "2026-11-20T04:05:58+00:00",
     "date_source": "official_feed",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/introducing-4o-image-generation",
@@ -41857,7 +41857,7 @@
     ],
     "language": "en-US",
     "content_hash": "b2c864ee5e80a6d27e5d9b30afc831462a677df8e89f96b2bc09087557ac2ccf",
-    "word_count": 1438,
+    "word_count": 1526,
     "tags": [
       "llm"
     ],
@@ -41866,7 +41866,7 @@
     },
     "classification_method": "semantic_topics_v2",
     "final_url": "https://openai.com/index/introducing-4o-image-generation",
-    "last_checked_at": "2026-11-13T05:06:05+00:00",
+    "last_checked_at": "2026-11-20T04:05:59+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -41875,7 +41875,16 @@
     "path": "articles/openai/2025/389ab448b1904bc0f03b",
     "feed_published_at": "2025-03-25",
     "classification_input_hash": "8a4895e37490f18729d05e033641fad263703497f1a7362f67d1b53ec2360bf3",
-    "aliases": []
+    "aliases": [],
+    "resource_links": [
+      {
+        "url": "https://github.com/openai",
+        "label": "(opens in a new window)"
+      }
+    ],
+    "page_published_at": "2025-03-25",
+    "extractor_version": 2,
+    "content_quality": "extracted"
   },
   "402e4cf4a0dd101e5edb": {
     "id": "402e4cf4a0dd101e5edb",
@@ -195567,7 +195576,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/2023_03_ai-developers-google-cloud-workspace"
     ],
-    "last_attempt_at": "2026-11-20T00:34:58+00:00",
+    "last_attempt_at": "2026-11-20T04:05:59+00:00",
     "title": "The next generation of AI for developers and Google Workspace",
     "published_at": "2023-03-14",
     "date_source": "structured_metadata",
@@ -195586,7 +195595,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/ai-developers-google-cloud-workspace",
-    "last_checked_at": "2026-11-20T00:35:01+00:00",
+    "last_checked_at": "2026-11-20T04:06:02+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -196103,7 +196112,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_05_google-bard-updates-io-2023"
     ],
-    "last_attempt_at": "2026-11-20T00:34:58+00:00",
+    "last_attempt_at": "2026-11-20T04:05:59+00:00",
     "title": "What’s ahead for Bard: More global, more visual, more integrated",
     "published_at": "2023-05-10",
     "date_source": "structured_metadata",
@@ -196129,7 +196138,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023",
-    "last_checked_at": "2026-11-20T00:35:01+00:00",
+    "last_checked_at": "2026-11-20T04:06:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -213381,7 +213390,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/cloud/gemini-3-developers"
     ],
-    "last_attempt_at": "2026-11-20T00:34:55+00:00",
+    "last_attempt_at": "2026-11-20T04:05:57+00:00",
     "title": "Start building with Gemini 3",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -213400,7 +213409,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers",
-    "last_checked_at": "2026-11-20T00:34:57+00:00",
+    "last_checked_at": "2026-11-20T04:05:58+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -242083,7 +242092,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2023_12_google-bard-try-gemini-ai"
     ],
-    "last_attempt_at": "2026-11-20T00:34:58+00:00",
+    "last_attempt_at": "2026-11-20T04:05:59+00:00",
     "title": "Bard gets its biggest upgrade yet with Gemini",
     "published_at": "2023-12-06",
     "date_source": "structured_metadata",
@@ -242109,7 +242118,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-try-gemini-ai",
-    "last_checked_at": "2026-11-20T00:35:00+00:00",
+    "last_checked_at": "2026-11-20T04:06:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -242148,7 +242157,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/2024_02_google-bard-gemini-pro-image-generation"
     ],
-    "last_attempt_at": "2026-11-20T00:34:57+00:00",
+    "last_attempt_at": "2026-11-20T04:05:58+00:00",
     "title": "Bard’s latest updates: Access Gemini Pro globally and generate images",
     "published_at": "2024-02-01",
     "date_source": "structured_metadata",
@@ -242174,7 +242183,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/google-bard-gemini-pro-image-generation",
-    "last_checked_at": "2026-11-20T00:35:00+00:00",
+    "last_checked_at": "2026-11-20T04:06:01+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243150,7 +243159,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-collaboration-features"
     ],
-    "last_attempt_at": "2026-11-20T00:34:56+00:00",
+    "last_attempt_at": "2026-11-20T04:05:58+00:00",
     "title": "New ways to collaborate and get creative with Gemini",
     "published_at": "2025-03-18",
     "date_source": "structured_metadata",
@@ -243169,7 +243178,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-collaboration-features",
-    "last_checked_at": "2026-11-20T00:34:59+00:00",
+    "last_checked_at": "2026-11-20T04:06:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243398,7 +243407,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-live-android-tips"
     ],
-    "last_attempt_at": "2026-11-20T00:34:56+00:00",
+    "last_attempt_at": "2026-11-20T04:05:57+00:00",
     "title": "5 ways to use Gemini Live with camera and screen sharing",
     "published_at": "2025-04-07",
     "date_source": "structured_metadata",
@@ -243417,7 +243426,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-live-android-tips",
-    "last_checked_at": "2026-11-20T00:34:58+00:00",
+    "last_checked_at": "2026-11-20T04:05:59+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -243741,7 +243750,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-app-updates-io-2025"
     ],
-    "last_attempt_at": "2026-11-20T00:34:56+00:00",
+    "last_attempt_at": "2026-11-20T04:05:57+00:00",
     "title": "Gemini gets more personal, proactive and powerful",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -243760,7 +243769,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/gemini/gemini-app-updates-io-2025",
-    "last_checked_at": "2026-11-20T00:34:58+00:00",
+    "last_checked_at": "2026-11-20T04:05:59+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -472506,7 +472515,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-omni"
     ],
-    "last_attempt_at": "2026-11-20T00:34:55+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "title": "Introducing Gemini Omni",
     "published_at": "2026-05-19",
     "date_source": "structured_metadata",
@@ -472525,7 +472534,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni",
-    "last_checked_at": "2026-11-20T00:34:56+00:00",
+    "last_checked_at": "2026-11-20T04:05:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -473451,7 +473460,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-4-argon"
     ],
-    "last_attempt_at": "2026-11-20T00:34:53+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "title": "Gemini 4 Argon: our next era of frontier intelligence",
     "published_at": "2026-09-30",
     "date_source": "structured_metadata",
@@ -473477,7 +473486,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-    "last_checked_at": "2026-11-20T00:34:55+00:00",
+    "last_checked_at": "2026-11-20T04:05:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -473518,7 +473527,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/introducing-gemini-4-argon"
     ],
-    "last_attempt_at": "2026-11-20T00:34:53+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "title": "Gemini 4 Argon: Built to solve your hardest problems",
     "published_at": "2026-10-13",
     "date_source": "structured_metadata",
@@ -473584,7 +473593,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-    "last_checked_at": "2026-11-20T00:34:55+00:00",
+    "last_checked_at": "2026-11-20T04:05:56+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -477783,7 +477792,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/google-gemini-ai-update-december-2024"
     ],
-    "last_attempt_at": "2026-11-20T00:34:57+00:00",
+    "last_attempt_at": "2026-11-20T04:05:58+00:00",
     "title": "Introducing Gemini 2.0: our new AI model for the agentic era",
     "published_at": "2024-12-11",
     "date_source": "structured_metadata",
@@ -477809,7 +477818,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/google-gemini-ai-update-december-2024",
-    "last_checked_at": "2026-11-20T00:35:00+00:00",
+    "last_checked_at": "2026-11-20T04:06:00+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -478108,7 +478117,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/products/explore-get-answers/gemini-universal-ai-assistant"
     ],
-    "last_attempt_at": "2026-11-20T00:34:56+00:00",
+    "last_attempt_at": "2026-11-20T04:05:57+00:00",
     "title": "Our vision for building a universal AI assistant",
     "published_at": "2025-05-20",
     "date_source": "structured_metadata",
@@ -478127,7 +478136,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-universal-ai-assistant",
-    "last_checked_at": "2026-11-20T00:34:58+00:00",
+    "last_checked_at": "2026-11-20T04:05:58+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -488440,7 +488449,7 @@
     "aliases": [
       "https://blog.google/intl/zh-tw/gemini-3-search-ai-mode"
     ],
-    "last_attempt_at": "2026-11-20T00:34:55+00:00",
+    "last_attempt_at": "2026-11-20T04:05:57+00:00",
     "title": "Google Search with Gemini 3: Our most intelligent search yet",
     "published_at": "2025-11-18",
     "date_source": "structured_metadata",
@@ -488466,7 +488475,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://blog.google/products-and-platforms/products/search/gemini-3-search-ai-mode",
-    "last_checked_at": "2026-11-20T00:34:57+00:00",
+    "last_checked_at": "2026-11-20T04:05:58+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -510273,13 +510282,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/company/"
     ],
-    "sitemap_lastmod": "2026-11-19T17:23:21.350Z",
+    "sitemap_lastmod": "2026-11-20T01:34:05.136Z",
     "title": "Astra for Law leads in legal intelligence",
     "published_at": "2026-11-17",
     "aliases": [],
     "feed_published_at": "2026-11-17",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-20T00:34:43+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "last_error": null,
     "path": "articles/openai/2026/b43ef08ac3ed4f7af6f4",
     "modified_at": null,
@@ -510302,7 +510311,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/astra-law-6-2",
-    "last_checked_at": "2026-11-20T00:34:47+00:00",
+    "last_checked_at": "2026-11-20T04:05:58+00:00",
     "etag": null,
     "http_last_modified": null,
     "tags": [
@@ -511101,13 +511110,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/company/"
     ],
-    "sitemap_lastmod": "2026-11-19T18:43:59.097Z",
+    "sitemap_lastmod": "2026-11-20T00:59:42.000Z",
     "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "published_at": "2026-11-18",
     "aliases": [],
     "feed_published_at": "2026-11-18",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-20T00:34:41+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
@@ -511134,7 +511143,7 @@
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "last_checked_at": "2026-11-20T00:34:42+00:00",
-    "last_error": null,
+    "last_error": "403 Client Error: Forbidden for url: https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "etag": null,
     "http_last_modified": null,
     "tags": [],
@@ -511143,7 +511152,8 @@
     "first_archived_at": "2026-11-19T03:42:05+00:00",
     "content_updated_at": "2026-11-19T03:42:05+00:00",
     "path": "articles/openai/2026/a1de396d3910fa2e0f79",
-    "classification_input_hash": "bb7eba51afa5f5b8594d23d7b8879034f06e79104de4e31daa44426a4b2781b2"
+    "classification_input_hash": "bb7eba51afa5f5b8594d23d7b8879034f06e79104de4e31daa44426a4b2781b2",
+    "needs_recheck": true
   },
   "67952d9a918d2536a7bf": {
     "id": "67952d9a918d2536a7bf",
@@ -512073,7 +512083,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-19T04:19:34+00:00",
     "first_archived_at": "2026-11-19T04:20:15+00:00",
-    "last_checked_at": "2026-11-19T05:49:26+00:00",
+    "last_checked_at": "2026-11-20T04:07:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
@@ -513578,7 +513588,7 @@
     "last_error": null,
     "first_seen_at": "2026-11-18T04:37:15+00:00",
     "first_archived_at": "2026-11-19T05:28:12+00:00",
-    "last_checked_at": "2026-11-19T05:28:12+00:00",
+    "last_checked_at": "2026-11-20T04:07:20+00:00",
     "resources": [],
     "discovered_via": [
       "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report"
@@ -515074,13 +515084,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/engineering/"
     ],
-    "sitemap_lastmod": "2026-11-19T23:06:47.042Z",
+    "sitemap_lastmod": "2026-11-20T02:55:27.056Z",
     "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
     "published_at": "2026-11-19",
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-20T00:34:37+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
     "description": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
@@ -515101,7 +515111,7 @@
     "extractor_version": 2,
     "content_quality": "extracted",
     "final_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "last_checked_at": "2026-11-20T00:34:40+00:00",
+    "last_checked_at": "2026-11-20T04:05:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -515238,13 +515248,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/learn-demos/"
     ],
-    "sitemap_lastmod": "2026-11-19T23:22:19.523Z",
+    "sitemap_lastmod": "2026-11-20T01:24:09.549Z",
     "title": "Get started with Daybreak Blue",
     "published_at": "2026-11-19",
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-20T00:34:37+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
@@ -515265,7 +515275,7 @@
     "extractor_version": 2,
     "content_quality": "reference_page",
     "final_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "last_checked_at": "2026-11-20T00:34:39+00:00",
+    "last_checked_at": "2026-11-20T04:05:56+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
@@ -515292,13 +515302,13 @@
       "https://openai.com/news/rss.xml",
       "https://openai.com/sitemap.xml/learn-guides/"
     ],
-    "sitemap_lastmod": "2026-11-19T23:46:09.808Z",
+    "sitemap_lastmod": "2026-11-20T01:25:47.586Z",
     "title": "Deploying Daybreak Red",
     "published_at": "2026-11-19",
     "aliases": [],
     "feed_published_at": "2026-11-19",
     "date_source": "official_feed",
-    "last_attempt_at": "2026-11-20T00:34:37+00:00",
+    "last_attempt_at": "2026-11-20T04:05:56+00:00",
     "modified_at": null,
     "canonical_url": "https://openai.com/business/learn/deploying-daybreak-red",
     "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
@@ -515328,7 +515338,7 @@
     "extractor_version": 2,
     "content_quality": "short_page",
     "final_url": "https://openai.com/business/learn/deploying-daybreak-red",
-    "last_checked_at": "2026-11-20T00:34:39+00:00",
+    "last_checked_at": "2026-11-20T04:05:57+00:00",
     "last_error": null,
     "etag": null,
     "http_last_modified": null,
