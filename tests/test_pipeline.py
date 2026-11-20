@@ -3,6 +3,7 @@ from pathlib import Path
 from unittest.mock import Mock
 
 import requests
+import pytest
 import yaml
 
 from archive.pipeline import canonical, article_id, accepted, extract, classify, fetch_article, date_value, summary_current, discovery_health
@@ -46,6 +47,58 @@ def test_html_robots_challenge_does_not_allow_discovery(monkeypatch):
 
     request.assert_called_once()
     assert request.call_args.args == ('https://www.tencent.com/robots.txt',)
+
+
+def test_qwen_default_homepage_redirect_does_not_block_public_blog(monkeypatch):
+    from archive import pipeline as p
+
+    robots = Mock(status_code=200, url='https://qwen.ai/', encoding='utf-8',
+                  headers={'Content-Type': 'text/html; charset=utf-8'},
+                  history=[Mock(status_code=302, url='https://qwen.ai/robots.txt',
+                                headers={'Location': '/'})],
+                  text='<html><head><title>Qwen</title><meta property="og:title" content="Qwen"></head></html>')
+    article = Mock(status_code=200, encoding='utf-8')
+    request = Mock(side_effect=[robots, article])
+    monkeypatch.setattr(p.requests, 'get', request)
+
+    client = p.Client()
+    assert client.get('https://qwen.ai/api/v2/article/retrieval?language=en-US') is article
+    with pytest.raises(RuntimeError, match='robots.txt'):
+        client.get('https://qwen.ai/private')
+    assert request.call_count == 2
+
+
+@pytest.mark.parametrize(('markup', 'location', 'final_url'), [
+    ('<title>Access Denied</title>', '/', 'https://qwen.ai/'),
+    ('<title>Qwen</title>', '/blocked', 'https://qwen.ai/blocked'),
+    ('<title>Qwen</title>', 'https://example.org/', 'https://example.org/'),
+])
+def test_unrecognized_qwen_robots_markup_blocks_requests(monkeypatch, markup, location, final_url):
+    from archive import pipeline as p
+
+    response = Mock(status_code=200, url=final_url, encoding='utf-8', text=markup,
+                    headers={'Content-Type': 'text/html'},
+                    history=[Mock(status_code=302, url='https://qwen.ai/robots.txt',
+                                  headers={'Location': location})])
+    request = Mock(return_value=response)
+    monkeypatch.setattr(p.requests, 'get', request)
+
+    with pytest.raises(RuntimeError, match='robots.txt returned markup'):
+        p.Client().get('https://qwen.ai/blog?id=sample')
+    request.assert_called_once()
+
+
+def test_qwen_uses_robot_directives_when_available(monkeypatch):
+    from archive import pipeline as p
+
+    response = Mock(status_code=200, encoding='utf-8',
+                    text='User-agent: *\nDisallow: /api/v2/article/')
+    request = Mock(return_value=response)
+    monkeypatch.setattr(p.requests, 'get', request)
+
+    with pytest.raises(RuntimeError, match='robots.txt disallows URL'):
+        p.Client().get('https://qwen.ai/api/v2/article/retrieval')
+    request.assert_called_once()
 
 
 def test_tracking_and_redirect_host_normalization():

@@ -90,18 +90,13 @@
     "last_usable_discovery_at": "2026-11-20T00:33:48+00:00"
   },
   "qwen": {
-    "last_attempt_at": "2026-11-20T00:33:50+00:00",
-    "last_success_at": "2026-11-19T04:18:04+00:00",
-    "discovered_this_run": 0,
-    "errors": [
-      {
-        "url": "qwen.ai",
-        "error": "robots.txt returned markup instead of crawl directives"
-      }
-    ],
-    "discovery_health": "failed",
+    "last_attempt_at": "2026-11-20T01:32:53+00:00",
+    "last_success_at": "2026-11-20T01:32:53+00:00",
+    "discovered_this_run": 85,
+    "errors": [],
+    "discovery_health": "healthy",
     "last_healthy_discovered_count": 85,
-    "last_usable_discovery_at": "2026-11-19T04:18:04+00:00"
+    "last_usable_discovery_at": "2026-11-20T01:32:53+00:00"
   },
   "hunyuan": {
     "last_attempt_at": "2026-11-20T00:33:57+00:00",

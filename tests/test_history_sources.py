@@ -47,6 +47,35 @@ def test_workspace_repeated_page_cannot_claim_complete(monkeypatch):
   inventory({'adapter':'workspace-history','host':'workspaceupdates.googleblog.com'},Client())
 
 
+def test_qwen_keeps_legacy_and_readable_locale_when_other_requests_fail(monkeypatch):
+    monkeypatch.setattr('archive.history_sources.write_json', lambda *args: None)
+    legacy = 'https://qwenlm.github.io/blog/old-release'
+
+    class Client:
+        def get(self, url):
+            if url.endswith('language=en-US'):
+                raise RuntimeError('robots.txt returned markup')
+            if url.endswith('language=zh-CN'):
+                return Response({'success': True, 'data': {'articles': [
+                    {'path': 'new-release', 'title': '新发布', 'content': '正文',
+                     'extra': {'date': '2026-11-16T12:00:00+08:00'}},
+                ]}})
+            if url.endswith('/zh/sitemap.xml'):
+                raise RuntimeError('sitemap unavailable')
+            response = Response({})
+            response.content = f'<urlset><url><loc>{legacy}</loc></url></urlset>'.encode()
+            return response
+
+    rows, errors = inventory(dict(adapter='qwen-history', host='qwen.ai'), Client())
+    modern = rows['https://qwen.ai/blog?id=new-release']
+    assert modern['source_language'] == 'zh-CN'
+    assert modern['discovered_via'][0].endswith('language=zh-CN')
+    assert rows[legacy]['source_identity'] == 'qwen:old-release'
+    assert [e['url'].rsplit('/', 1)[-1] for e in errors] == [
+        'retrieval?type=qwen_ai&language=en-US', 'sitemap.xml',
+    ]
+
+
 def test_tencent_news_reads_all_post_sitemaps_and_groups_official_translations():
     base = 'https://www.tencent.net.cn'
     main = 'https://www.tencent.com'

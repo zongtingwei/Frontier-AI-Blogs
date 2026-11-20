@@ -66,8 +66,58 @@ def content_path(url):
     return ROOT / '.cache/source-content' / (hashlib.sha256(canonical(url).encode()).hexdigest()+'.json')
 
 
+def qwen_items(client, add, errors):
+    versions = {}
+    for language in ('en-US', 'zh-CN'):
+        endpoint = 'https://qwen.ai/api/v2/article/retrieval?' + urlencode(
+            {'type': 'qwen_ai', 'language': language}
+        )
+        try:
+            response = client.get(endpoint)
+            response.raise_for_status()
+            payload = response.json()
+            articles = payload['data']['articles']
+            if payload.get('success') is not True or not articles:
+                raise ValueError('Qwen public index returned no articles')
+            for article in articles:
+                versions.setdefault(article['path'], (article, language, endpoint))
+        except Exception as exc:
+            errors.append({'url': endpoint, 'error': str(exc)[:300]})
+
+    modern = set()
+    for slug, (article, language, endpoint) in versions.items():
+        url = 'https://qwen.ai/blog?' + urlencode({'id': slug})
+        modern.add(url)
+        add(url, article['title'], (article.get('extra') or {}).get('date'), endpoint,
+            language=language, identity='qwen:' + slug,
+            content=article.get('content') or article.get('markdown'))
+
+    for language in ('en', 'zh'):
+        sitemap = f'https://qwenlm.github.io/{language}/sitemap.xml'
+        try:
+            response = client.get(sitemap)
+            response.raise_for_status()
+            root = ET.fromstring(response.content)
+            if root.tag.rsplit('}', 1)[-1] != 'urlset' or not len(root):
+                raise ValueError('Qwen legacy sitemap has no URLs')
+        except Exception as exc:
+            errors.append({'url': sitemap, 'error': str(exc)[:300]})
+            continue
+        for entry in root:
+            url = entry.findtext('{*}loc', '')
+            if not re.search(r'^/(?:zh/)?blog/[^/]+/?$', urlsplit(url).path):
+                continue
+            alternates = {el.get('hreflang'): href for el in entry
+                          if el.get('rel') == 'alternate' and (href := el.get('href'))}
+            preferred = alternates.get('en') or url
+            slug = urlsplit(preferred).path.rstrip('/').rsplit('/', 1)[-1]
+            new_url = 'https://qwen.ai/blog?' + urlencode({'id': slug})
+            add(new_url if new_url in modern else preferred, origin=sitemap,
+                aliases=[url, *alternates.values()], identity='qwen:' + slug)
+
+
 def inventory(source, client):
-    found = {}
+    found, errors = {}, []
     def add(url, title=None, date=None, origin=None, aliases=(), language=None, identity=None, content=None):
         url=canonical(url); row=found.setdefault(url, dict(url=url, discovered_via=[]))
         row.update({k:v for k,v in dict(title=title,published_at=public_date(date),source_language=language,source_identity=identity).items() if v is not None})
@@ -77,24 +127,7 @@ def inventory(source, client):
         return row
     adapter=source['adapter']
     if adapter=='qwen-history':
-        groups={}
-        for lang in ('en-US','zh-CN'):
-            endpoint='https://qwen.ai/api/v2/article/retrieval?'+urlencode(dict(type='qwen_ai',language=lang))
-            r=client.get(endpoint);r.raise_for_status()
-            for x in r.json()['data']['articles']:groups.setdefault(x['path'],{})[lang]=x
-        for slug,versions in groups.items():
-            lang='en-US' if 'en-US' in versions else 'zh-CN';x=versions[lang]
-            add('https://qwen.ai/blog?'+urlencode({'id':slug}),x['title'],(x.get('extra') or {}).get('date'),endpoint,
-                language=lang,identity='qwen:'+slug,content=x.get('content') or x.get('markdown'))
-        for lang in ('en','zh'):
-            origin=f'https://qwenlm.github.io/{lang}/sitemap.xml';r=client.get(origin);r.raise_for_status()
-            for entry in ET.fromstring(r.content):
-                loc=entry.find('{*}loc');url=loc.text if loc is not None else ''
-                if not re.search(r'^/(?:zh/)?blog/[^/]+/?$',urlsplit(url).path):continue
-                versions={el.get('hreflang'):el.get('href') for el in entry if el.get('rel')=='alternate'}
-                preferred=versions.get('en') or url;slug=urlsplit(preferred).path.rstrip('/').rsplit('/',1)[-1]
-                modern=canonical('https://qwen.ai/blog?'+urlencode({'id':slug}))
-                add(modern if modern in found else preferred,origin=origin,aliases=[url,*versions.values()],identity='qwen:'+slug)
+        qwen_items(client, add, errors)
     elif adapter=='hunyuan-history':
         groups={};endpoint='https://api.hunyuan.tencent.com/api/blog/publicList'
         for lang in ('en','zh'):
@@ -158,7 +191,9 @@ def inventory(source, client):
             seen.update(ids);start+=len(batch)
             if len(seen)>=total:break
     else:raise ValueError('Unknown history adapter')
-    return found, [] if found else [{'url':source['host'],'error':'Empty historical inventory'}]
+    if not found and not errors:
+        errors.append({'url': source['host'], 'error': 'Empty historical inventory'})
+    return found, errors
 
 
 def fetch_cached(record, client):

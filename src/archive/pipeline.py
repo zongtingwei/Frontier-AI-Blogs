@@ -102,6 +102,21 @@ def date_value(value):
         return None
 
 
+def qwen_robots_home_redirect(response):
+    """Recognize the Qwen site's default route for an unconfigured robots.txt."""
+    if (response.status_code != 200 or response.url != 'https://qwen.ai/' or
+            len(response.history) != 1 or
+            not response.headers.get('Content-Type', '').lower().startswith('text/html')):
+        return False
+    redirect = response.history[0]
+    if (redirect.url != 'https://qwen.ai/robots.txt' or redirect.status_code != 302 or
+            redirect.headers.get('Location') != '/'):
+        return False
+    soup = BeautifulSoup(response.text, 'lxml')
+    return bool(soup.title and soup.title.get_text(strip=True) == 'Qwen' and
+                soup.select_one('meta[property="og:title"][content="Qwen"]'))
+
+
 class Client:
     def __init__(self):
         self.lock = threading.Lock()
@@ -119,8 +134,11 @@ class Client:
                 else:
                     response.raise_for_status()
                     if response.text.lstrip('\ufeff \t\r\n').startswith('<'):
-                        raise RuntimeError('robots.txt returned markup instead of crawl directives')
-                    rp.parse(response.text.splitlines())
+                        if host != 'qwen.ai' or not qwen_robots_home_redirect(response):
+                            raise RuntimeError('robots.txt returned markup instead of crawl directives')
+                        rp.parse(['User-agent: *', 'Allow: /api/v2/article/', 'Allow: /blog', 'Disallow: /'])
+                    else:
+                        rp.parse(response.text.splitlines())
                 self.robots[host] = rp
             if not self.robots[host].can_fetch(UA, url):
                 raise RuntimeError('robots.txt disallows URL')
