@@ -26,7 +26,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6 Cyber System Card"
     },
-    "last_checked_at": "2026-11-19T04:19:39+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -68,7 +68,7 @@
       "low_text_pages": [],
       "pdf_title": "ChatGPT Images 2.6 System Card"
     },
-    "last_checked_at": "2026-11-19T04:19:38+00:00",
+    "last_checked_at": "2026-11-20T00:51:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -110,7 +110,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-Rosalind-6 System Card Addendum"
     },
-    "last_checked_at": "2026-11-19T04:19:39+00:00",
+    "last_checked_at": "2026-11-20T00:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -152,7 +152,7 @@
       "low_text_pages": [],
       "pdf_title": "Addendum to GPT-6 Luna System Card: October 29, 2026 Update"
     },
-    "last_checked_at": "2026-11-19T04:19:39+00:00",
+    "last_checked_at": "2026-11-20T00:51:37+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -194,7 +194,7 @@
       "low_text_pages": [],
       "pdf_title": "Addendum to GPT-6 Astra System Card: GPT-6.1 Terra"
     },
-    "last_checked_at": "2026-11-19T04:19:41+00:00",
+    "last_checked_at": "2026-11-20T00:51:41+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1484,7 +1484,7 @@
       ],
       "pdf_title": "Claude Fable 5.2 & Claude Mythos 5.2 System Card"
     },
-    "last_checked_at": "2026-11-19T04:19:41+00:00",
+    "last_checked_at": "2026-11-20T00:51:44+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -1527,7 +1527,7 @@
       ],
       "pdf_title": "Claude Haiku 5.5 System Card"
     },
-    "last_checked_at": "2026-11-19T04:19:41+00:00",
+    "last_checked_at": "2026-11-20T00:51:42+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -4352,6 +4352,11 @@
         "article_id": "8f309e2a6858057e2234",
         "title": "Introducing the Teen Safety Blueprint",
         "label": "Teen Safety Blueprint ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "b90e074e514a25d9b3e8",
+        "title": "OpenAI public policy agenda",
+        "label": "safe and trustworthy AI ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -6276,7 +6281,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -6312,7 +6317,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -7247,6 +7252,11 @@
         "article_id": "b0caa1ec272460929a17",
         "title": "Introducing Advanced Account Security",
         "label": "cybersecurity action plan ⁠ (opens in a new window)"
+      },
+      {
+        "article_id": "b90e074e514a25d9b3e8",
+        "title": "OpenAI public policy agenda",
+        "label": "cybersecurity ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -7402,6 +7412,11 @@
         "article_id": "b90e074e514a25d9b3e8",
         "title": "OpenAI public policy agenda",
         "label": "<u>ambitious workforce and economic transition agenda</u>(opens in a new window)"
+      },
+      {
+        "article_id": "b90e074e514a25d9b3e8",
+        "title": "OpenAI public policy agenda",
+        "label": "ambitious workforce and economic transition agenda ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -7509,6 +7524,11 @@
         "article_id": "b68785e0ad8b53a8b766",
         "title": "A free version of ChatGPT built for teachers",
         "label": "AI Literacy Blueprint(opens in a new window)"
+      },
+      {
+        "article_id": "b90e074e514a25d9b3e8",
+        "title": "OpenAI public policy agenda",
+        "label": "AI literacy ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -7551,6 +7571,11 @@
         "article_id": "b90e074e514a25d9b3e8",
         "title": "OpenAI public policy agenda",
         "label": "<u>new opportunities that AI creates</u>(opens in a new window)"
+      },
+      {
+        "article_id": "b90e074e514a25d9b3e8",
+        "title": "OpenAI public policy agenda",
+        "label": "new opportunities that AI creates ⁠ (opens in a new window)"
       }
     ],
     "fetched": {
@@ -8902,7 +8927,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -9181,7 +9206,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -13996,7 +14021,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -14584,7 +14609,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -15968,7 +15993,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16114,7 +16139,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -16620,7 +16645,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17401,7 +17426,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17558,7 +17583,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17593,7 +17618,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -17753,7 +17778,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -17789,7 +17814,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -20303,7 +20328,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -20350,7 +20375,7 @@
       "low_text_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-11-19T04:19:44+00:00",
+    "last_checked_at": "2026-11-20T00:51:41+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -20980,7 +21005,7 @@
       "low_text_pages": [],
       "pdf_title": "Appendix: LLMs are making formal software verification feasible at a much larger scale "
     },
-    "last_checked_at": "2026-11-19T04:19:40+00:00",
+    "last_checked_at": "2026-11-20T00:51:31+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -21554,7 +21579,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23612,7 +23637,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -23701,7 +23726,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -24359,7 +24384,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -25603,7 +25628,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -25699,7 +25724,7 @@
       "low_text_pages": [],
       "pdf_title": "Diffuse AI Control on Fuzzy Tasks"
     },
-    "last_checked_at": "2026-11-19T04:19:44+00:00",
+    "last_checked_at": "2026-11-20T00:51:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -26880,7 +26905,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -28428,7 +28453,7 @@
       "low_text_pages": [],
       "pdf_title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks"
     },
-    "last_checked_at": "2026-11-19T04:19:42+00:00",
+    "last_checked_at": "2026-11-20T00:51:31+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -32469,7 +32494,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -33288,7 +33313,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:29+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -34586,7 +34611,7 @@
       "low_text_pages": [],
       "pdf_title": "AI Organizations are More Effective but Less Aligned than Individual Agents"
     },
-    "last_checked_at": "2026-11-19T04:19:43+00:00",
+    "last_checked_at": "2026-11-20T00:51:32+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -38447,19 +38472,16 @@
       "low_text_pages": [],
       "pdf_title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy"
     },
-    "last_checked_at": "2026-11-19T04:19:47+00:00",
+    "last_checked_at": "2026-11-20T00:51:43+00:00",
     "last_error": null,
     "scope": {
       "include": true,
       "kind": "technical_report",
       "title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy",
       "published_at": "2026-10-26",
-      "reason": "Official Anthropic technical report on AI-assisted drug development research: preclinical characterization of bispecific bridging antibodies by an Anthropic-affiliated author and Mithril Medicine, explicitly labeled a technical report and describing how Claude is used on the program",
-      "evidence": "TECHNICAL REPORT                                                                                        26 October 2026 · Not peer reviewed",
-      "publisher": "anthropic",
-      "url": "https://assets.claude.com/52e1f5d50c47ca3818f56704c27cf19e59b62e77.pdf",
-      "authors": "Cody Tranbarger and Mithril Medicine",
-      "method": "glm-5.3-flash",
+      "reason": "An Anthropic-authored technical report presenting original antibody engineering, in vitro characterization, and mouse studies, with a section on using Claude in the research program; this is in-scope technical biomedical AI research rather than a third-party or marketing document.",
+      "evidence": "TECHNICAL REPORT",
+      "method": "k3.1-pro-highspeed",
       "reading_scope": "source_sections",
       "scope_version": 1,
       "reviewed": true,
@@ -38467,7 +38489,7 @@
         "include": true,
         "kind": "technical_report",
         "title": "Preclinical Characterization of a Bispecific Bridging Antibody for the Treatment of LAMA2-Related Congenital Muscular Dystrophy",
-        "reason": "Official Anthropic technical report presenting original biomedical research by an Anthropic author and Mithril Medicine on a bispecific antibody program, describing preclinical evaluations and the use of Claude in the program"
+        "reason": "An official Anthropic technical report presenting original preclinical antibody engineering and animal-study results, including work conducted with Claude; it falls within the included technical biomedical AI research category."
       }
     },
     "record_id": "bb53142f1c3f54e0bea9"
@@ -38943,16 +38965,16 @@
       "low_text_pages": [],
       "pdf_title": "Appendix: LLMs are making formal software verification feasible at a much larger scale "
     },
-    "last_checked_at": "2026-11-19T04:19:44+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": true,
       "kind": "technical_report",
       "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
       "published_at": "2026-10-22",
-      "reason": "Official Anthropic technical appendix detailing Claude-generated formal verification methods, proofs, and evaluations with substantive technical analysis; note the document is an appendix to the main report, but it independently contains methods, results, and expert analysis",
-      "evidence": "We asked Claude to develop an interpreter for a realistic fragment of Python in safe Rust, and to prove it using formal semantics",
-      "method": "glm-5.3-flash",
+      "reason": "Official Anthropic research appendix documenting Claude formal verification methods, experiments, benchmark construction, results, and limitations. It qualifies as a technical report addendum because it analyzes the AI verification approach rather than merely supplying generated proofs.",
+      "evidence": "To compare what tests and proofs catch, we deliberately injected seven bugs into an early version of the interpreter. Five survived the random tests, while all seven broke the proof.",
+      "method": "authorized logged-in Codex CLI",
       "reading_scope": "source_sections",
       "scope_version": 1,
       "reviewed": true,
@@ -38960,7 +38982,7 @@
         "include": true,
         "kind": "technical_report",
         "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
-        "reason": "Official Anthropic technical appendix detailing Claude-generated formal verification proofs, methods, and evaluations"
+        "reason": "Official Anthropic technical research appendix describing its Claude formal verification experiments, proof methods, evaluation tasks, results, and limitations; qualifies as a report addendum."
       }
     },
     "record_id": "9234b3d489e90dac0d0d"
@@ -39342,7 +39364,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-19T05:48:59+00:00"
+    "last_checked_at": "2026-11-20T00:51:32+00:00"
   },
   "a068addc8f201576eb1f": {
     "id": "a068addc8f201576eb1f",
@@ -40213,21 +40235,21 @@
       "final_url": "https://arxiv.org/pdf/2611.10110",
       "landing_url": null,
       "file_hash": "53a5efabc3f920ec13b6d8d45b9028805494b2dc9650d807d58365e5afa2d54a",
-      "content_hash": "09e959c0b52b513fcbecfa7310fa63a1a3b71e15a9c837bbc4e649d785d74f31",
+      "content_hash": "825366fb4eeb982776958d3d56371642801dbdb8e5d149b9c2405bdcaf9048d8",
       "pages": 46,
       "low_text_pages": [],
       "pdf_title": "Homeopathic Learning: Diluting poisoned fine-tuning data can strengthen its effect"
     },
-    "last_checked_at": "2026-11-19T04:19:46+00:00",
+    "last_checked_at": "2026-11-20T00:51:34+00:00",
     "last_error": null,
     "scope": {
       "include": true,
       "kind": "technical_report",
       "title": "Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
       "published_at": "2026-11-06",
-      "reason": "Original empirical AI-safety research report on data poisoning and backdoors, authored by Anthropic-affiliated researchers (Alex Cloud, Matt Clarke, Anthropic Fellows Program) with experiments on the publisher's own fine-tuned models; it is a research paper itself, not a cited third-party work, and not a governance or marketing document. The date is supported by the arXiv stamp in the document.",
-      "evidence": "We study homeopathic learning, a phenomenon where poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added.",
-      "method": "glm-5.3-flash",
+      "reason": "Joint original technical safety research with Anthropic-affiliated authors, linked as the publisher's research. It presents controlled experiments on fine-tuning, data poisoning and conditional misalignment, plus an explanatory regression model; the transcripts and mathematical appendix support that research rather than constituting standalone artifacts.",
+      "evidence": "We propose a simple regression model as an explanation.",
+      "method": "authorized logged-in Codex CLI",
       "reading_scope": "source_sections",
       "scope_version": 1,
       "reviewed": true,
@@ -40235,7 +40257,7 @@
         "include": true,
         "kind": "technical_report",
         "title": "Homeopathic Learning: Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
-        "reason": "Original research paper by Anthropic-affiliated authors studying data poisoning, backdoors, and model misalignment—AI safety research on the publisher's own models and methods, not a third-party citation or policy report."
+        "reason": "Original technical safety research coauthored by Anthropic-affiliated researchers, presenting controlled fine-tuning experiments on data poisoning, backdoors and conditional misalignment, with a regression model explaining the observed effect."
       }
     },
     "record_id": "ad4b1ba64b78c076596d"
@@ -43045,7 +43067,7 @@
       "low_text_pages": [],
       "pdf_title": "PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations"
     },
-    "last_checked_at": "2026-11-19T04:19:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:40+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -43225,7 +43247,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-19T04:19:48+00:00",
+    "last_checked_at": "2026-11-20T00:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -45418,7 +45440,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:48:59+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -45463,7 +45485,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-19T05:48:59+00:00"
+    "last_checked_at": "2026-11-20T00:51:33+00:00"
   },
   "a245276a46f4b45b7856": {
     "id": "a245276a46f4b45b7856",
@@ -49823,7 +49845,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:15+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -50951,7 +50973,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:37+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51036,7 +51058,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:37+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -51608,7 +51630,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:37+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -53556,7 +53578,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:42+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -55820,7 +55842,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-19T05:49:00+00:00"
+    "last_checked_at": "2026-11-20T00:51:33+00:00"
   },
   "89ce21cf5537153437ac": {
     "id": "89ce21cf5537153437ac",
@@ -55840,7 +55862,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:47+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -55876,7 +55898,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:47+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -56463,7 +56485,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:47+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57264,7 +57286,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57680,7 +57702,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57716,7 +57738,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57752,7 +57774,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57794,7 +57816,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57835,7 +57857,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -57877,7 +57899,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:49+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -58375,7 +58397,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:49:00+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -58421,7 +58443,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-19T05:49:01+00:00"
+    "last_checked_at": "2026-11-20T00:51:33+00:00"
   },
   "ac8dce5bcc26079004f1": {
     "id": "ac8dce5bcc26079004f1",
@@ -58989,7 +59011,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:56+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -59178,7 +59200,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:56+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60386,7 +60408,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:56+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -60874,7 +60896,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:27:56+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61121,7 +61143,7 @@
       "scope_version": 1,
       "method": "source_checked_override"
     },
-    "last_checked_at": "2026-11-19T05:49:01+00:00"
+    "last_checked_at": "2026-11-20T00:51:33+00:00"
   },
   "0edc52c3a21b12f48430": {
     "id": "0edc52c3a21b12f48430",
@@ -61551,7 +61573,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:28:07+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -61980,7 +62002,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:28:07+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62065,7 +62087,7 @@
     ],
     "last_error": null,
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:28:07+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "scope": {
       "include": false,
       "kind": null,
@@ -62150,7 +62172,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:49:01+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62477,7 +62499,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:28:08+00:00",
+    "last_checked_at": "2026-11-20T00:51:33+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -62791,7 +62813,7 @@
       "low_text_pages": [],
       "pdf_title": ""
     },
-    "last_checked_at": "2026-11-19T04:20:12+00:00",
+    "last_checked_at": "2026-11-20T00:51:40+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64683,7 +64705,7 @@
       "low_text_pages": [],
       "pdf_title": "OpenAI CSAM Image Classifier Model Card"
     },
-    "last_checked_at": "2026-11-19T04:20:13+00:00",
+    "last_checked_at": "2026-11-20T00:51:37+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64777,7 +64799,7 @@
       "low_text_pages": [],
       "pdf_title": "GPT-6.2 Astra and Sol system card"
     },
-    "last_checked_at": "2026-11-19T04:20:16+00:00",
+    "last_checked_at": "2026-11-20T00:51:40+00:00",
     "last_error": null,
     "scope": {
       "include": true,
@@ -64809,7 +64831,7 @@
       }
     ],
     "fetched": {},
-    "last_checked_at": "2026-11-19T05:49:01+00:00",
+    "last_checked_at": "2026-11-20T00:51:35+00:00",
     "last_error": null,
     "scope": {
       "include": false,
@@ -65202,5 +65224,54 @@
       }
     },
     "record_id": "93dc5dee213209423c58"
+  },
+  "b00497a05c24e291a105": {
+    "id": "b00497a05c24e291a105",
+    "url": "https://cdn.openai.com/pdf/49112a33-7dc9-4fa7-89ea-095a57552ed2/supervised-investigations-with-daybreak-red-a-reference-architecture.pdf",
+    "publisher": "openai",
+    "first_seen_at": "2026-11-20T00:51:29+00:00",
+    "status": "excluded",
+    "discovered_via": [
+      "https://openai.com/business/learn/deploying-daybreak-red"
+    ],
+    "contexts": [
+      {
+        "article_id": "a890a236270cc5e31862",
+        "title": "Deploying Daybreak Red",
+        "label": "Read the full guide (PDF). ⁠ (opens in a new window)"
+      }
+    ],
+    "fetched": {
+      "title": null,
+      "published_at": null,
+      "format": "pdf",
+      "final_url": "https://cdn.openai.com/pdf/49112a33-7dc9-4fa7-89ea-095a57552ed2/supervised-investigations-with-daybreak-red-a-reference-architecture.pdf",
+      "landing_url": null,
+      "file_hash": "9d13a8769bd882c532b1d0cf95fd1353cb72a74e0eb3ff020cd4c5e9bc3ac39a",
+      "content_hash": "2c2ea4bd95580fe5944e2f3edfdcfc84513a36072698313527221b29626c56a3",
+      "pages": 11,
+      "low_text_pages": [],
+      "pdf_title": "Supervised Investigations with Daybreak Red: A Reference Architecture"
+    },
+    "last_checked_at": "2026-11-20T00:51:49+00:00",
+    "last_error": null,
+    "scope": {
+      "include": false,
+      "kind": null,
+      "title": "Deploying Daybreak Red: A reference architecture for supervised security investigations",
+      "published_at": "2026-11-09",
+      "reason": "This is a product deployment/usage guide for customers, not a technical research report, system card, or model card. It provides step-by-step setup instructions for configuring a Codex environment (VMs, SSH, config.toml, firewalls) rather than presenting OpenAI's own models, methods, training, evaluations, or research findings.",
+      "evidence": "This reference architecture is intended to be a starting point. The most important output is understanding the controls so you are able to safely implement OpenAI cyber models in your environment.",
+      "method": "glm-5.3-flash",
+      "reading_scope": "source_sections",
+      "scope_version": 1,
+      "reviewed": true,
+      "initial_decision": {
+        "include": false,
+        "kind": null,
+        "title": "Deploying Daybreak Red: A reference architecture for supervised security investigations",
+        "reason": "This is a deployment/usage guide with product setup instructions, not an official technical research report, system card, or model card; it describes how customers should configure Codex environments rather than presenting OpenAI's own models, methods, training, or evaluations."
+      }
+    }
   }
 }
