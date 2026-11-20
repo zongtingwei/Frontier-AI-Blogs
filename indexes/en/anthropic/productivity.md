@@ -2,13 +2,13 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/productivity.md)
 
-**710 blog posts** · English summaries and archived originals
+**709 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 283 |
+| [2026](#2026) | 282 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,7 +17,7 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 283 blog posts</summary>
+<summary>View 282 blog posts</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 21 blog posts</summary>
@@ -49,7 +49,7 @@ Expand a year, then a month to view blog posts.
 </details>
 
 <details>
-<summary><strong>2026-10 (1–25 / 37)</strong> · 25 blog posts</summary>
+<summary><strong>2026-10 (1–25 / 36)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -64,7 +64,6 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;27 | [Manage costs and demonstrate ROI for Claude Code on Google Cloud](../../../articles/anthropic/2026/3043e32bee1c77986969/README.en.md) | [↗](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud) | [Chinese](../../../articles/anthropic/2026/3043e32bee1c77986969/README.md) |
 | 2026&#8209;10&#8209;26 | [Expanding Claude for Nonprofits](../../../articles/anthropic/2026/97442d8e30b73df323fc/README.en.md) | [↗](https://claude.com/resources/articles/expanding-claude-for-nonprofits) | [Chinese](../../../articles/anthropic/2026/97442d8e30b73df323fc/README.md) |
 | 2026&#8209;10&#8209;23 | [Claude Cowork and chat come together for Enterprise](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.en.md) | [↗](https://claude.com/resources/articles/unified-claude-enterprise) | [Chinese](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.md) |
-| 2026&#8209;10&#8209;22 | [LLMs are making formal software verification feasible at a much larger scale](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.en.md) | [↗](https://www.anthropic.com/research/formal-verification) | [Chinese](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) |
 | 2026&#8209;10&#8209;22 | [The full Claude Platform, available on Google Cloud](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.en.md) | [↗](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed) | [Chinese](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.md) |
 | 2026&#8209;10&#8209;21 | [Introducing Claude Duet](../../../articles/anthropic/2026/f5220dab8f55b741ff6e/README.en.md) | [↗](https://claude.com/resources/articles/claude-duet) | [Chinese](../../../articles/anthropic/2026/f5220dab8f55b741ff6e/README.md) |
 | 2026&#8209;10&#8209;21 | [Claude Security now scans continuously and tracks fixes](../../../articles/anthropic/2026/9c2e899d121755363e2a/README.en.md) | [↗](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) | [Chinese](../../../articles/anthropic/2026/9c2e899d121755363e2a/README.md) |
@@ -78,15 +77,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;10&#8209;15 | [Code Review is now generally available](../../../articles/anthropic/2026/67e0e2ca251faa5910ae/README.en.md) | [↗](https://claude.com/resources/articles/code-review-is-now-generally-available) | [Chinese](../../../articles/anthropic/2026/67e0e2ca251faa5910ae/README.md) |
 | 2026&#8209;10&#8209;14 | [Anthropic opens Singapore office and signs MOU with the Government of Singapore](../../../articles/anthropic/2026/241a0eb7150b75c2c4dd/README.en.md) | [↗](https://www.anthropic.com/news/singapore-office-opening) | [Chinese](../../../articles/anthropic/2026/241a0eb7150b75c2c4dd/README.md) |
 | 2026&#8209;10&#8209;13 | [Redesigning source control at Anthropic](../../../articles/anthropic/2026/ff44501d216cdf266561/README.en.md) | [↗](https://www.anthropic.com/research/redesigning-source-control) | [Chinese](../../../articles/anthropic/2026/ff44501d216cdf266561/README.md) |
+| 2026&#8209;10&#8209;13 | [Uber&#x27;s CISO on building an insider threat program for AI](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.en.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) | [Chinese](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-10 (26–37 / 37)</strong> · 12 blog posts</summary>
+<summary><strong>2026-10 (26–36 / 36)</strong> · 11 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;10&#8209;13 | [Uber&#x27;s CISO on building an insider threat program for AI](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.en.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) | [Chinese](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) |
 | 2026&#8209;10&#8209;08 | [How Block orchestrates Claude Fable across thousands of pull requests](../../../articles/anthropic/2026/eab494be28572104b531/README.en.md) | [↗](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests) | [Chinese](../../../articles/anthropic/2026/eab494be28572104b531/README.md) |
 | 2026&#8209;10&#8209;08 | [The missing map of the sky](../../../articles/anthropic/2026/4d1871c0e2f96e266ba7/README.en.md) | [↗](https://www.anthropic.com/research/the-missing-map-of-the-sky) | [Chinese](../../../articles/anthropic/2026/4d1871c0e2f96e266ba7/README.md) |
 | 2026&#8209;10&#8209;08 | [Building effective agent automations](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.en.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) | [Chinese](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) |

@@ -4,14 +4,14 @@
 
 Published: 2023-11-09
 
-The article introduces OpenAI's data partnerships program, which aims to build public and private training datasets with organizations to improve models' understanding of different languages, cultures, and industries. OpenAI is especially seeking large-scale multimodal data that expresses human intention and is not yet easily publicly available, and offers help with digitization, structuring, and cleaning. Partnerships are split into public training archives and private datasets used for proprietary models, with a stated exclusion of sensitive, personal, or third-party-owned information.
+The blog introduces OpenAI Data Partnerships, a program to work with organizations to produce public or private datasets for AI model training. At the time, OpenAI reported collaborations with the Icelandic government and Miðeind ehf to improve GPT-4's Icelandic, and with Free Law Project to incorporate legal documents. The program covered open-source and private datasets, supported multiple modalities (text, images, audio, video), and stated it would not accept datasets containing sensitive or personal information or third-party data.
 
 ## Practical use
 
-Helps data-holding organizations understand the data types being solicited, the preprocessing support offered, and the public versus private collaboration paths, providing a checklist of questions for evaluating a data partnership.
+Useful for understanding the program's data collaboration models, existing partnerships, and requirements on data types and formats, as a reference for organizations considering training-data collaborations with AI companies.
 
 ## Evidence and limitations
 
-The article does not disclose specific licensing contracts, access-control implementation, or quantitative evaluation of model benefits. Private data is still used for model training, so this should not be read as a storage option that keeps data out of training.
+An editor's note stated the program was no longer accepting submissions, so the described arrangements reflect only the blog's publication time. The Icelandic and legal-document outcomes are company-reported, with no independent evaluations attached.
 
 [Source](https://openai.com/index/data-partnerships)

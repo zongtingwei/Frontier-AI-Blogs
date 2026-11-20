@@ -1,17 +1,17 @@
-# Gemini 4 Neon 发布：面向代码、分析与网络安全的高效前沿模型
+# Gemini 4 Neon 发布：官方介绍博客
 
 [Google 博客索引](../../../../indexes/zh/google/README.md) · [按年份浏览](../../../../indexes/zh/google/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-18
 
-博客介绍 Google 发布 Gemini 4 Neon，定位在 Carbon 与 Hydrogen 之间，平衡推理深度与效率，支持 100 万 token 上下文和四级思考档位，定价为每百万输入 token 3 美元、输出 15 美元。官方报告其在 Artificial Analysis Intelligence Index 得 61 分、Vals Index 排第 2，在 Terminal-Bench 4.1（65.2%）、SEC-bench Pro（90.5%）等多个基准上名列前茅，并展示 Antigravity 中长时程 agent 编排与多个演示案例。安全方面称其抵制间接提示注入、降低捏造与越界行为。
+博客介绍 Gemini 4 Neon，定位为兼顾智能与速度的前沿模型，覆盖软件工程、知识工作与科学工作流。官方报告其在 Artificial Analysis Intelligence Index 得分 61（排名第 3）、Vals Index 排名第 2，定价为每百万输入 token 3 美元、输出 15 美元，含 1 百万 token 上下文窗口。模型提供四档 thinking level，在网络安全基准（如 SEC-bench Pro 90.5%）、编程任务及安全评测（如 Gray Swan IPI 基准 0% 攻击成功率）上均有成绩。
 
 ### 用途
 
-了解该模型的基准成绩、定价、可用渠道（AI Studio、Gemini 应用、Antigravity、企业版）及网络安全 Fairwind Program 申请方式，可用于选型与成本估算参考。
+了解该模型当时的基准成绩、定价、上下文窗口与可用渠道（Gemini API、Google AI Studio、Gemini for business、Antigravity、Gemini app），可用于选型对比或评估其适用于长时程编程、企业分析与安全防御任务。
 
 ### 证据与限制
 
-所有评测分数与效率对比均为官方自报或第三方基准结果，演示为宣传性案例；安全指标来自内部测试，实际表现可能因场景而异。
+所有基准成绩与成本对比均为官方报告或第三方评测，实际表现随任务与配置变化；cyber 功能通过 Fairwind Program 分批开放；示范案例（如 WebGL 滑雪模拟器）为官方展示，不保证普遍复现。
 
 [原文](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon)

@@ -6,7 +6,8 @@
   "first_seen_at": "2026-11-16T11:01:44+00:00",
   "url": "https://workspaceupdates.googleblog.com/2023/07/sync-azure-active-directory-users-groups-using-directory-sync.html",
   "discovered_via": [
-    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201"
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1201",
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1351"
   ],
   "title": "Sync users and groups from an Azure Active Directory using Directory Sync",
   "published_at": "2023-07-26",

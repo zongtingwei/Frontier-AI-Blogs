@@ -4,14 +4,14 @@
 
 Published: 2026-10-22
 
-The blog describes a collaboration between Anthropic and Theorem that converts OSS-Fuzz fuzz testing into RISC-V binary-level specifications, with Claude generating Rocq formal proofs. After Claude patched the vulnerabilities found over several weeks, they proved that 123 open-source libraries with 239 entry points cannot crash on any input within 64 MB, producing roughly 180 million lines of Rocq. The process surfaced long-undetected bugs such as out-of-bounds reads/writes, including an underflow requiring about 20 MB of input and the rediscovery of CVE-2026-56132.
+Anthropic and Theorem converted OSS-Fuzz fuzz testing into specifications and used Claude to prove, at the RISC-V binary level, that 239 entry points across 123 open-source libraries crash on no input under 64MB, producing about 180 million lines of Rocq proofs and fixing hundreds of bugs found along the way, including an out-of-bounds write triggered only by a specific ~20MB input and a reproduction of CVE-2026-56132. Other cases include proving Linux kernel zlib conforms to RFC 1950 using a self-built x86 semantics, and verifying a Rust Python interpreter with Verus, which matched CPython behavior on 99.95% of 1.7 million random programs. The post also reports that a shared workspace cut agent token consumption by 17%, and Opus 5.5 completed half of 36 verification tasks with about 40% fewer tokens than Opus 5.
 
 ## Practical use
 
-Shows how existing fuzz testing can be turned into provable specifications with automated proof generation, and provides proof scripts, RISC-V/Linux semantics, a Claude skill, and an expert-review PDF for developers to reuse or verify against their own code. It also reports measured data on proof reuse across programs (a shared workspace saving 17% of tokens) and declining token consumption in newer models.
+Developers can adopt the fuzz-testing-to-specification verification workflow and reuse the published Rocq proofs, RISC-V and Linux semantics, and Claude skills to verify their own code; security teams can learn a viable path to memory-safety proofs at the binary level and the boundaries of trusted components.
 
 ## Evidence and limitations
 
-The proofs rest on assumptions limited to single-threaded static RISC-V binaries, musl libc, and Linux; ASan does not detect all memory-safety issues, not all entry points were covered, and caller misuse is out of scope. A 'no-crash proof' does not mean bug-free, since residual errors could lie in the Rocq checker, the RISC-V/Linux semantics, or the specifications themselves; other cases (a zlib specification proof, a Rust Python interpreter at 99.95% conformance, PDF reader vulnerability counts) are blog self-reported figures.
+The proofs cover only single-threaded static RISC-V binaries, musl libc, inputs under 64MB, and the verified entry points, which does not mean the code is bug-free; trusted components like Rocq, the ISA, and OS semantics may still be wrong, ASan cannot detect all memory-safety issues, caller misuse of libraries is out of scope, and token costs are high. The zlib cases involve only a few libraries, and corner-case bugs found have not all been fixed upstream.
 
 [Source](https://www.anthropic.com/research/formal-verification)

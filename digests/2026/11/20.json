@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-20",
+  "new": [
+    "a2da8d25362e3937e6e0",
+    "906671e11908f59891dc",
+    "57620a6fd9354007040a",
+    "efdbd6c83627cffee94d",
+    "e5ce7f7c8c7deb12d1d5",
+    "a890a236270cc5e31862",
+    "07567b301e5cfaa39a5e",
+    "da30645137037f0052cd",
+    "dc88cc571d8c777142e5",
+    "82fe289fe466dcc1d4f7",
+    "a89c20fefc5a11322a22",
+    "9342dbf934e428aa00c1",
+    "a2352d09abdc412c3d01",
+    "ae9f706a66d5f1b1e44c",
+    "9d9675420d9516dbe7fe",
+    "63610b904de29506452a",
+    "17b7a2b39f098895a220",
+    "27ae1332ad7c6e4f55bd",
+    "5021ba6085ca6193f056",
+    "a8014e408667ce2605c3",
+    "2f5da7a01f727a3319a2",
+    "056cf0b58a3dbace6833"
+  ],
+  "updated": [
+    "be0aed2f51056a6d6c6f",
+    "f6a301346a05e615cdbc",
+    "192794312f979cbd50ee",
+    "a20bb63f4b1e2e3c6aaf"
+  ],
+  "runs": [
+    {
+      "started_at": "2026-11-20T00:31:39+00:00",
+      "finished_at": "2026-11-20T00:35:11+00:00",
+      "mode": "daily",
+      "status": "partial",
+      "discovered": 10433,
+      "archived": 10433,
+      "pending": 1,
+      "new": 22,
+      "updated": 4,
+      "failures": 1
+    }
+  ]
+}

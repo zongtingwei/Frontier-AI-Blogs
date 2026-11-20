@@ -23,7 +23,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/openai.svg" width="56" height="56" alt="OpenAI" /></p>
 <h3 align="center">OpenAI</h3>
-<p align="center"><strong data-company="openai">1,513 blogs</strong></p>
+<p align="center"><strong data-company="openai">1,521 blogs</strong></p>
 <p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=openai">By&nbsp;year</a></p>
 </td>
 <td width="33%" align="center" valign="top">
@@ -37,7 +37,7 @@ Search · Bilingual summaries · Topic trends · Bookmarks
 <img src="assets/card-width.svg" width="1200" height="1" alt="" />
 <p align="center"><img src="assets/logos/cards/google.svg" width="56" height="56" alt="Google" /></p>
 <h3 align="center">Google</h3>
-<p align="center"><strong data-company="google">6,794 blogs</strong></p>
+<p align="center"><strong data-company="google">6,808 blogs</strong></p>
 <p align="center"><a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=google">Read&nbsp;blogs&nbsp;→</a>&nbsp;·&nbsp;<a href="https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#trends?publisher=google">By&nbsp;year</a></p>
 </td>
 </tr>

@@ -1,20 +1,184 @@
 {
-  "generated_at": "2026-11-19T07:41:54+00:00",
+  "generated_at": "2026-11-20T00:43:59+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-19T07:32:53+00:00",
-    "finished_at": "2026-11-19T07:33:05+00:00",
+    "started_at": "2026-11-20T00:31:39+00:00",
+    "finished_at": "2026-11-20T00:35:11+00:00",
     "mode": "daily",
-    "status": "success",
-    "discovered": 10411,
-    "archived": 10411,
-    "pending": 0,
-    "new": 0,
-    "updated": 0,
-    "failures": 0
+    "status": "partial",
+    "discovered": 10433,
+    "archived": 10433,
+    "pending": 1,
+    "new": 22,
+    "updated": 4,
+    "failures": 1
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "da30645137037f0052cd",
+      "source": "openai",
+      "title": "Get started with Daybreak Blue",
+      "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:39+00:00",
+      "canonical_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "content_hash": "c058179e8ff613bdc3061a6d860798cfdf94a2bcf298d543bac18fecce6e5e32",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/da30645137037f0052cd",
+      "word_count": 29,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/learn-demos/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/da30645137037f0052cd/README.md",
+      "summary_en_path": "articles/openai/2026/da30645137037f0052cd/README.en.md"
+    },
+    {
+      "id": "ae9f706a66d5f1b1e44c",
+      "source": "openai-developers",
+      "title": "Prompting GPT-Live for languages and regional accents",
+      "description": "Design a regional voice, test pronunciation and local conventions, and customize prompts for multilingual voice agents.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:30+00:00",
+      "content_updated_at": "2026-11-20T00:34:41+00:00",
+      "canonical_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
+      "content_hash": "2efe521964cddc64655509a72907524737d379cf3b3d1b2bca26143764d93eb6",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/ae9f706a66d5f1b1e44c",
+      "word_count": 1882,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://developers.openai.com/blog/",
+        "https://developers.openai.com/sitemap-0.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/ae9f706a66d5f1b1e44c/README.md",
+      "summary_en_path": "articles/openai/2026/ae9f706a66d5f1b1e44c/README.en.md"
+    },
+    {
+      "id": "a890a236270cc5e31862",
+      "source": "openai",
+      "title": "Deploying Daybreak Red",
+      "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:39+00:00",
+      "canonical_url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "content_hash": "95f90653dc338ece263bd052d42ee6e92e34ebc65f81c9c049cb4a8e74a8faf2",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a890a236270cc5e31862",
+      "word_count": 51,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/learn-guides/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a890a236270cc5e31862/README.md",
+      "summary_en_path": "articles/openai/2026/a890a236270cc5e31862/README.en.md"
+    },
+    {
+      "id": "9342dbf934e428aa00c1",
+      "source": "openai",
+      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+      "description": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:40+00:00",
+      "canonical_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "content_hash": "8d004c92cfea886fcedd74b5cefe27342521f00001638f905f96e54b1138599f",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/9342dbf934e428aa00c1",
+      "word_count": 3317,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/engineering/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/9342dbf934e428aa00c1/README.md",
+      "summary_en_path": "articles/openai/2026/9342dbf934e428aa00c1/README.en.md"
+    },
+    {
+      "id": "82fe289fe466dcc1d4f7",
+      "source": "openai",
+      "title": "Explore the Codex Security Plugin",
+      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:40+00:00",
+      "canonical_url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "content_hash": "71cbcf9d8f92db5689147b9d772b3e5e755ce6c81b8748dc45a36180c9bb5d36",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/82fe289fe466dcc1d4f7",
+      "word_count": 33,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/learn-demos/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/82fe289fe466dcc1d4f7/README.md",
+      "summary_en_path": "articles/openai/2026/82fe289fe466dcc1d4f7/README.en.md"
+    },
+    {
+      "id": "17b7a2b39f098895a220",
+      "source": "openai",
+      "title": "See PR scans in action",
+      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:41+00:00",
+      "canonical_url": "https://openai.com/business/learn/pr-scans-demo",
+      "content_hash": "316e55f069683ea5498325bb47c4e259bbaeb564a6963bc2a90d2c1df327a24e",
+      "tags": [
+        "productivity"
+      ],
+      "path": "articles/openai/2026/17b7a2b39f098895a220",
+      "word_count": 27,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/learn-demos/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/17b7a2b39f098895a220/README.md",
+      "summary_en_path": "articles/openai/2026/17b7a2b39f098895a220/README.en.md"
+    },
     {
       "id": "99be0c0a7e074380d1a5",
       "source": "openai",
@@ -608,60 +772,52 @@
       "summary_en_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md"
     },
     {
-      "id": "a99dfdd20d85acbbb850",
+      "id": "a8014e408667ce2605c3",
       "source": "openai",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-      "published_at": "2026-11-13",
-      "first_seen_at": "2026-11-14T03:25:09+00:00",
-      "content_updated_at": "2026-11-16T06:28:47+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/shield",
-      "content_hash": "f9f712e5e271d3d66f381379d5620b1e999c4460dae460a6f1e8cee040135630",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/a99dfdd20d85acbbb850",
-      "word_count": 646,
+      "title": "WeightWatchers grows membership signups with ChatGPT Ads",
+      "description": "WeightWatchers turned to ChatGPT Ads to explore a new path to membership growth. As the team refined its campaigns and evaluated performance through DV Rockerbox, early improvements in signup efficiency gave it confidence to keep investing in the channel.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:42+00:00",
+      "canonical_url": "https://openai.com/ads/customers/weightwatchers",
+      "content_hash": "e0112bde6a07b770dfedd997da973478e87f189d09603ce83b089b856b510762",
+      "tags": [],
+      "path": "articles/openai/2026/a8014e408667ce2605c3",
+      "word_count": 686,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
-        "https://openai.com/news/rss.xml",
         "https://openai.com/sitemap.xml/page/"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.md",
-      "summary_en_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.en.md"
+      "summary_zh_path": "articles/openai/2026/a8014e408667ce2605c3/README.md",
+      "summary_en_path": "articles/openai/2026/a8014e408667ce2605c3/README.en.md"
     },
     {
-      "id": "7d4d71d056da02862d0b",
+      "id": "27ae1332ad7c6e4f55bd",
       "source": "openai",
-      "title": "Introducing ChatGPT Wallet",
-      "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-      "published_at": "2026-11-13",
-      "first_seen_at": "2026-11-14T03:25:09+00:00",
-      "content_updated_at": "2026-11-18T04:34:17+00:00",
-      "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "content_hash": "567265cab4ace01f8bc47743e67b042fff56ff3f3e5933b3ace44a9ed161240e",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/7d4d71d056da02862d0b",
-      "word_count": 848,
+      "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
+      "description": "Portland Leather tested ChatGPT Ads to reach people researching their next bag and found that many who clicked through were visiting its website for the first time.",
+      "published_at": "2026-11-19",
+      "first_seen_at": "2026-11-20T00:32:25+00:00",
+      "content_updated_at": "2026-11-20T00:34:41+00:00",
+      "canonical_url": "https://openai.com/ads/customers/portland-leather",
+      "content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
+      "tags": [],
+      "path": "articles/openai/2026/27ae1332ad7c6e4f55bd",
+      "word_count": 609,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
       "publication_label": null,
       "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
+        "https://openai.com/sitemap.xml/page/"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/7d4d71d056da02862d0b/README.md",
-      "summary_en_path": "articles/openai/2026/7d4d71d056da02862d0b/README.en.md"
+      "summary_zh_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.md",
+      "summary_en_path": "articles/openai/2026/27ae1332ad7c6e4f55bd/README.en.md"
     },
     {
       "id": "a1de396d3910fa2e0f79",
@@ -792,6 +948,62 @@
       "summary_en_path": "articles/openai/2026/33b95c2112c46efd0955/README.en.md"
     },
     {
+      "id": "a99dfdd20d85acbbb850",
+      "source": "openai",
+      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
+      "published_at": "2026-11-13",
+      "first_seen_at": "2026-11-14T03:25:09+00:00",
+      "content_updated_at": "2026-11-16T06:28:47+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/shield",
+      "content_hash": "f9f712e5e271d3d66f381379d5620b1e999c4460dae460a6f1e8cee040135630",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a99dfdd20d85acbbb850",
+      "word_count": 646,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.md",
+      "summary_en_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.en.md"
+    },
+    {
+      "id": "7d4d71d056da02862d0b",
+      "source": "openai",
+      "title": "Introducing ChatGPT Wallet",
+      "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+      "published_at": "2026-11-13",
+      "first_seen_at": "2026-11-14T03:25:09+00:00",
+      "content_updated_at": "2026-11-18T04:34:17+00:00",
+      "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "content_hash": "567265cab4ace01f8bc47743e67b042fff56ff3f3e5933b3ace44a9ed161240e",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/7d4d71d056da02862d0b",
+      "word_count": 848,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/product/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/7d4d71d056da02862d0b/README.md",
+      "summary_en_path": "articles/openai/2026/7d4d71d056da02862d0b/README.en.md"
+    },
+    {
       "id": "d7726fc963b246408ee1",
       "source": "openai-developers",
       "title": "Securing persistent agents like OpenClaw at OpenAI",
@@ -899,231 +1111,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/65b96c238445cdedc96b/README.md",
       "summary_en_path": "articles/openai/2026/65b96c238445cdedc96b/README.en.md"
-    },
-    {
-      "id": "4922ca6fb0dd92994c34",
-      "source": "openai",
-      "title": "Holiday Extras is rethinking what it can build with Codex",
-      "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
-      "published_at": "2026-11-12",
-      "first_seen_at": "2026-11-13T05:14:35+00:00",
-      "content_updated_at": "2026-11-13T05:15:22+00:00",
-      "canonical_url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "content_hash": "98e0336e731fe8f97a6d5131326a8c5ca0edb0579489bb66704a6ebc2548bcb3",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/4922ca6fb0dd92994c34",
-      "word_count": 875,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/4922ca6fb0dd92994c34/README.md",
-      "summary_en_path": "articles/openai/2026/4922ca6fb0dd92994c34/README.en.md"
-    },
-    {
-      "id": "ac94b61a25ade5edbf71",
-      "source": "openai",
-      "title": "ChatGPT Plus for veterans and servicemembers",
-      "description": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-      "published_at": "2026-11-11",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:10:37+00:00",
-      "canonical_url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "content_hash": "1631cddc8c0f76eb0a7c76f262efd171d5e6ae09f145312bb1c5c38358569399",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/ac94b61a25ade5edbf71",
-      "word_count": 1041,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/ac94b61a25ade5edbf71/README.md",
-      "summary_en_path": "articles/openai/2026/ac94b61a25ade5edbf71/README.en.md"
-    },
-    {
-      "id": "55ff14dc4213127df72a",
-      "source": "openai",
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "description": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-      "published_at": "2026-11-11",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:07:15+00:00",
-      "canonical_url": "https://openai.com/index/jiostar-vijay-seshadri",
-      "content_hash": "9fc86156c549f17ee2099f130fbb93271f71b4ea4ef90d5cb1540bfb014d4c51",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/55ff14dc4213127df72a",
-      "word_count": 918,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/55ff14dc4213127df72a/README.md",
-      "summary_en_path": "articles/openai/2026/55ff14dc4213127df72a/README.en.md"
-    },
-    {
-      "id": "9092d5eb66f29547408d",
-      "source": "openai",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "description": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:09:35+00:00",
-      "canonical_url": "https://openai.com/index/singapore-airlines-travel-work",
-      "content_hash": "ba7f984e1bb390aa8a3b42fd7536894d18fd2078eb8d6eae9e0451acd978754d",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/9092d5eb66f29547408d",
-      "word_count": 1171,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/page/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/9092d5eb66f29547408d/README.md",
-      "summary_en_path": "articles/openai/2026/9092d5eb66f29547408d/README.en.md"
-    },
-    {
-      "id": "69d4d9d74efa01629a6c",
-      "source": "openai",
-      "title": "Closing the AI guidance gap in education",
-      "description": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:08:04+00:00",
-      "canonical_url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "content_hash": "2a3df27b3d784e5cd54fca5b4aaa2a1d18ee91be09e199a3b9b78406eb590677",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/openai/2026/69d4d9d74efa01629a6c",
-      "word_count": 728,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/69d4d9d74efa01629a6c/README.md",
-      "summary_en_path": "articles/openai/2026/69d4d9d74efa01629a6c/README.en.md"
-    },
-    {
-      "id": "37e4452e64c861cffe83",
-      "source": "openai",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "description": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-16T08:39:30+00:00",
-      "canonical_url": "https://openai.com/index/cogent-security",
-      "content_hash": "19bb11f82e6404eab5c9428502457da71ccb84d85d0a3a3c14508cb3f2143518",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/openai/2026/37e4452e64c861cffe83",
-      "word_count": 1073,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/startup/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/37e4452e64c861cffe83/README.md",
-      "summary_en_path": "articles/openai/2026/37e4452e64c861cffe83/README.en.md"
-    },
-    {
-      "id": "0f0020abcf733229d29f",
-      "source": "openai",
-      "title": "Helping caregivers use AI in everyday life",
-      "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:06+00:00",
-      "content_updated_at": "2026-11-13T05:04:18+00:00",
-      "canonical_url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "content_hash": "e6f9595a38e61f1d81f579bccb117d095702e3cf8e283faaa7688f66f87b36ce",
-      "tags": [
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/0f0020abcf733229d29f",
-      "word_count": 467,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/company/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0f0020abcf733229d29f/README.md",
-      "summary_en_path": "articles/openai/2026/0f0020abcf733229d29f/README.en.md"
-    },
-    {
-      "id": "0d3aedc15fd9cfcfdd01",
-      "source": "openai-developers",
-      "title": "Pushing voice agents further: inside four GPT-Live builds",
-      "description": "A startup showcase on how teams delegate work, prompt for voice, and evaluate what happens in real conversations.",
-      "published_at": "2026-11-10",
-      "first_seen_at": "2026-11-13T05:03:09+00:00",
-      "content_updated_at": "2026-11-13T05:04:13+00:00",
-      "canonical_url": "https://developers.openai.com/blog/pushing-voice-agents-further",
-      "content_hash": "fabea7eb0ba77d135897393b1adfc25e4cd61756e6dd9945e73763fbc2726bad",
-      "tags": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ],
-      "path": "articles/openai/2026/0d3aedc15fd9cfcfdd01",
-      "word_count": 5633,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://developers.openai.com/blog/",
-        "https://developers.openai.com/sitemap-0.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md",
-      "summary_en_path": "articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md"
     }
   ],
   "report_candidates": [

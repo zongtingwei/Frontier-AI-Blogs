@@ -1,0 +1,11 @@
+# Walter Isaacson on curiosity and creativity in the AI age.
+
+Source: https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson
+
+# Walter Isaacson on curiosity and creativity in the AI age.
+
+What do Leonardo da Vinci, Benjamin Franklin, and Ada Lovelace have to teach us about creativity in the age of AI?
+
+On our newest episode of Dialogues on Technology and Society, Kent Walker sits down with biographer and historian Walter Isaacson to talk about why history's biggest breakthroughs have always been a team sport. They look at why curiosity and human judgment matter more than ever when information is right in your pocket.
+
+Watch the latest episode.

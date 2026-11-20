@@ -1,0 +1,63 @@
+{
+  "id": "a890a236270cc5e31862",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:25+00:00",
+  "url": "https://openai.com/business/learn/deploying-daybreak-red",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/learn-guides/"
+  ],
+  "sitemap_lastmod": "2026-11-19T23:46:09.808Z",
+  "title": "Deploying Daybreak Red",
+  "published_at": "2026-11-19",
+  "aliases": [],
+  "feed_published_at": "2026-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-20T00:34:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/learn/deploying-daybreak-red",
+  "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/49112a33-7dc9-4fa7-89ea-095a57552ed2/supervised-investigations-with-daybreak-red-a-reference-architecture.pdf",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/49112a33-7dc9-4fa7-89ea-095a57552ed2/supervised-investigations-with-daybreak-red-a-reference-architecture.pdf",
+      "label": "Read the guide (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/49112a33-7dc9-4fa7-89ea-095a57552ed2/supervised-investigations-with-daybreak-red-a-reference-architecture.pdf",
+      "label": "Read the full guide (PDF). ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-19",
+  "content_hash": "95f90653dc338ece263bd052d42ee6e92e34ebc65f81c9c049cb4a8e74a8faf2",
+  "word_count": 51,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://openai.com/business/learn/deploying-daybreak-red",
+  "last_checked_at": "2026-11-20T00:34:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Learn how to set up an isolated environment for supervised security investigations with Daybreak Red. This guide covers architecture, safety controls, environment configuration, and how to run and monitor an investigation"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:39+00:00",
+  "content_updated_at": "2026-11-20T00:34:39+00:00",
+  "path": "articles/openai/2026/a890a236270cc5e31862",
+  "classification_input_hash": "b00630dbc752187b19af8823ee31d5d221c2d5e4dfbdd25f14d8f1fb50a685df"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "e5ce7f7c8c7deb12d1d5",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-20T00:34:37+00:00",
+  "title": "We’re partnering with Blue Origin on our first heavy-lift Project Suncatcher launch.",
+  "published_at": "2026-11-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership",
+  "description": "We’re partnering with Blue Origin on the first heavy-lift launch for Project Suncatcher, our long-term moonshot to scale AI infrastructure in space by tapping into the a…",
+  "author": {
+    "@type": "Person",
+    "name": "Travis Beals"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "5d1838976fc8feb3fad59dc95f652220350bf4eff5834500b371318e10438573",
+  "word_count": 128,
+  "extractor_version": 2,
+  "content_quality": "short_page",
+  "final_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership",
+  "last_checked_at": "2026-11-20T00:34:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:39+00:00",
+  "content_updated_at": "2026-11-20T00:34:39+00:00",
+  "path": "articles/google/2026/e5ce7f7c8c7deb12d1d5",
+  "classification_input_hash": "82813dd9d413f27c359869a46429d86b35aef33686ef5d9a57e9a5718807012e"
+}

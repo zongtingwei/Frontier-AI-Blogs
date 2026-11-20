@@ -1,0 +1,47 @@
+{
+  "id": "9d9675420d9516dbe7fe",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:59+00:00",
+  "url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-20T00:34:37+00:00",
+  "title": "Small businesses, big results: How teams scale with AI",
+  "published_at": "2026-11-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-19",
+  "canonical_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories",
+  "description": "See how small businesses scale using Google Workspace with Gemini to automate tasks and boost revenue. Get the details on these AI-driven results.",
+  "author": {
+    "@type": "Person",
+    "name": "Yulie Kwon Kim"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "57d7568ee0318e60bbac083f3d40e8f9e4cf0773001b8f60131d349ed336cf53",
+  "word_count": 688,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories",
+  "last_checked_at": "2026-11-20T00:34:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "she uses Gemini in Gmail to help her be more efficient. She gets a daily brief of to-dos, pulls pricing from past files, and replies to inquiries in minutes"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:41+00:00",
+  "content_updated_at": "2026-11-20T00:34:41+00:00",
+  "path": "articles/google/2026/9d9675420d9516dbe7fe",
+  "classification_input_hash": "1244c022deca17d1268e119175e72c1a112062b991110da4cb0987a9bc8bfa82"
+}

@@ -1,8 +1,8 @@
 ---
 article_id: be0aed2f51056a6d6c6f
-source_content_hash: 89e84459dbd153ccc70dded3206607f6c2d3ac35a443f47a434f5054d2621358
-source_summary_hash: aaa57d886388ccaf302e2ffb1a3c6f3b51d2add9b460f470ed6f6f5660a2c705
-generated_at: '2026-11-19T03:46:01+00:00'
+source_content_hash: c7588ba5f4b786f98e790347c422facbadeb2f3990785d6b832104f7a03b739f
+source_summary_hash: d1e9828953619bbfe377c847b6ed83be87ea0d70f5cb28d72f97dcff2571cd14
+generated_at: '2026-11-20T00:37:30+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: bringing frontier-level intelligence with fast end-to-end task co
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:05+00:00'
-  input_hash: 3b7d9890e08e9081398014b3f83813ea9e5d5d3b0b891685897b83e3e51c7b81
+  checked_at: '2026-11-20T00:38:14+00:00'
+  input_hash: 7125250650fa74fbd9f29c6d18c53c24854a81515f68b3633b7f4e15e39473a8
 ---
 
 # Introducing Gemini 4 Neon
 
-Google released Gemini 4 Neon, positioned between Carbon and Hydrogen to balance reasoning depth and efficiency. It supports a 1 million token context window and four thinking levels, priced at $3 per million input tokens and $15 per million output tokens. The company reports a score of 61 on the Artificial Analysis Intelligence Index, rank 2 on the Vals Index, top results on benchmarks including Terminal-Bench 4.1 (65.2%) and SEC-bench Pro (90.5%), and demonstrates long-horizon agent orchestration in Antigravity with several demo cases; it also claims resistance to indirect prompt injection and reduced fabrication and out-of-scope behavior.
+Google's blog introduces Gemini 4 Neon, a frontier model positioned to balance intelligence and speed for software engineering, knowledge work, and scientific workflows. The company reports a score of 61 on the Artificial Analysis Intelligence Index (ranked 3rd), 2nd place on the Vals Index, pricing of $3 per million input tokens and $15 per million output tokens, and a 1 million token context window. The model offers four thinking levels and has reported results on cybersecurity benchmarks (e.g., 90.5% on SEC-bench Pro), coding tasks, and safety evaluations (e.g., 0% attack success rate on the Gray Swan IPI benchmark).
 
 ## Practical use
 
-Useful for model selection and cost estimation, covering benchmark scores, pricing, availability (AI Studio, Gemini app, Antigravity, enterprise), and how to apply to the security-focused Fairwind Program.
+Readers can review the model's benchmark scores, pricing, context window, and availability channels (Gemini API, Google AI Studio, Gemini for business, Antigravity, and the Gemini app) for selection comparisons or to assess its fit for long-horizon coding, enterprise analysis, and security defense tasks.
 
 ## Evidence and limitations
 
-All evaluation scores and efficiency comparisons are company-reported or third-party benchmark results, and demos are promotional cases. Security metrics come from internal testing, and real-world performance may vary by scenario.
+All benchmark results and cost comparisons are company-reported or third-party evaluations, and actual performance varies by task and configuration. Cyber capabilities are being rolled out gradually via the Fairwind Program, and demo cases (such as a WebGL ski simulator) are official showcases not guaranteed to reproduce generally.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon)

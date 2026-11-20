@@ -1,0 +1,52 @@
+{
+  "id": "efdbd6c83627cffee94d",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml",
+    "https://blog.google/innovation-and-ai/products/gemini-app/rss/"
+  ],
+  "sitemap_lastmod": "2026-11-19",
+  "title": "Let Gemini tackle repetitive chores on your Mac",
+  "published_at": "2026-11-19",
+  "aliases": [],
+  "feed_published_at": "2026-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-20T00:34:37+00:00",
+  "modified_at": "2026-11-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
+  "description": "Gemini for Mac now automates repetitive tasks by navigating apps and websites for you. Streamline your workflow and get the app to start saving time.",
+  "author": {
+    "@type": "Person",
+    "name": "Michael Friedman"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "page_published_at": "2026-11-19",
+  "content_hash": "eaa962c5eadb72a9cb51f24e6dd2ecdb05304ab7a36d3434739c20c671f7c77d",
+  "word_count": 296,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac",
+  "last_checked_at": "2026-11-20T00:34:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "computer use in the Gemini app for Mac helps you get multi-step tasks done across your local files, desktop apps, and the web",
+    "productivity": "Just describe what you need, and Gemini handles the clicking, typing, menus, and forms for you."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:39+00:00",
+  "content_updated_at": "2026-11-20T00:34:39+00:00",
+  "path": "articles/google/2026/efdbd6c83627cffee94d",
+  "classification_input_hash": "2fb6ba0fcec4a3c46529bed63460db08e613cbf706a0bd7e700f3d8ea8a24387"
+}

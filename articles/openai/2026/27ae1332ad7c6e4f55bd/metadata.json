@@ -1,0 +1,46 @@
+{
+  "id": "27ae1332ad7c6e4f55bd",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:25+00:00",
+  "url": "https://openai.com/ads/customers/portland-leather",
+  "discovered_via": [
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-11-20T00:34:40+00:00",
+  "title": "Portland Leather reaches new website visitors with ChatGPT Ads",
+  "published_at": "2026-11-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/ads/customers/portland-leather",
+  "description": "Portland Leather tested ChatGPT Ads to reach people researching their next bag and found that many who clicked through were visiting its website for the first time.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
+  "word_count": 609,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/ads/customers/portland-leather",
+  "last_checked_at": "2026-11-20T00:34:41+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:41+00:00",
+  "content_updated_at": "2026-11-20T00:34:41+00:00",
+  "path": "articles/openai/2026/27ae1332ad7c6e4f55bd",
+  "classification_input_hash": "8f8949fd62ff5c5afbf2fc6e7f37577cc139b73ac146fbbb18d36ff2fd7c9684"
+}

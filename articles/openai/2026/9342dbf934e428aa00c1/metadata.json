@@ -1,0 +1,57 @@
+{
+  "id": "9342dbf934e428aa00c1",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:25+00:00",
+  "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/engineering/"
+  ],
+  "sitemap_lastmod": "2026-11-19T23:06:47.042Z",
+  "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+  "published_at": "2026-11-19",
+  "aliases": [],
+  "feed_published_at": "2026-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-20T00:34:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+  "description": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-19",
+  "content_hash": "8d004c92cfea886fcedd74b5cefe27342521f00001638f905f96e54b1138599f",
+  "word_count": 3317,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+  "last_checked_at": "2026-11-20T00:34:40+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "The Performance Factory, which runs in the cloud and automates investigating and resolving performance problems",
+    "productivity": "engineers define workflows for recurring jobs and write instructions for the Codex agents that carry them out"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:40+00:00",
+  "content_updated_at": "2026-11-20T00:34:40+00:00",
+  "path": "articles/openai/2026/9342dbf934e428aa00c1",
+  "classification_input_hash": "70fa5e2cee269e02ade2bb2aa22adbeef93c6218dff520558c78da6030218e14"
+}

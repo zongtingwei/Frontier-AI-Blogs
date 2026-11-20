@@ -8,13 +8,13 @@
   "discovered_via": [
     "https://blog.google/en-us/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-18",
+  "sitemap_lastmod": "2026-11-19",
   "aliases": [],
-  "last_attempt_at": "2026-11-19T03:42:04+00:00",
+  "last_attempt_at": "2026-11-20T00:34:40+00:00",
   "title": "Introducing Gemini 4 Neon",
   "published_at": "2026-11-18",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-18",
+  "modified_at": "2026-11-19",
   "canonical_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
   "description": "Google introduces Gemini 4 Neon, delivering frontier-level intelligence for complex coding and analysis at a lower cost. See what's new.",
   "author": {
@@ -36,12 +36,12 @@
     }
   ],
   "language": "en-us",
-  "content_hash": "89e84459dbd153ccc70dded3206607f6c2d3ac35a443f47a434f5054d2621358",
-  "word_count": 2359,
+  "content_hash": "c7588ba5f4b786f98e790347c422facbadeb2f3990785d6b832104f7a03b739f",
+  "word_count": 2358,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-  "last_checked_at": "2026-11-19T03:42:05+00:00",
+  "last_checked_at": "2026-11-20T00:34:43+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -49,11 +49,11 @@
     "llm"
   ],
   "tag_evidence": {
-    "llm": "Neon also excels at multi-step instruction following and builds on our ongoing progress to curb fabrication, recording our lowest fabrication rate yet in internal Google Antigravity testing."
+    "llm": "Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:05+00:00",
-  "content_updated_at": "2026-11-19T03:42:05+00:00",
+  "content_updated_at": "2026-11-20T00:34:43+00:00",
   "path": "articles/google/2026/be0aed2f51056a6d6c6f",
-  "classification_input_hash": "2c2a9c956c0c0c8da524d53ddec37f45d3003310f50a88fce276723ef33e81e2"
+  "classification_input_hash": "45414cd1f81faabf021a391789464e9a5e91cc7f22ac5c848dd3cb452326953c"
 }

@@ -1,0 +1,47 @@
+{
+  "id": "a2da8d25362e3937e6e0",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:33:48+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Seamlessly share presented file links with viewers in Google Meet",
+  "published_at": "2026-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-7056902596913698603",
+  "aliases": [],
+  "feed_published_at": "2026-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-20T00:34:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-19",
+  "content_hash": "d45bdfd224f69d8e5ccfb1671459b8ea8d05712684a8d154ec3e24dbf30edd16",
+  "word_count": 379,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html",
+  "last_checked_at": "2026-11-20T00:34:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Adjust Drive file permissions directly within Meet without the presenter needing to open drive settings in a separate tab"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:37+00:00",
+  "content_updated_at": "2026-11-20T00:34:37+00:00",
+  "path": "articles/google/2026/a2da8d25362e3937e6e0",
+  "classification_input_hash": "16438adac140a58a7089b0775a3e66e649f17085546bba17fb95126b541e46ba"
+}

@@ -57,7 +57,7 @@
 | 2026&#8209;10&#8209;27 | [Claude 加速药物开发的早期合作进展](../../../articles/anthropic/2026/dcad83d827337ce853e7/README.md) | [↗](https://www.anthropic.com/research/early-progress-drug-development) |
 | 2026&#8209;10&#8209;27 | [AI agent 对专家判断的影响：50名分析师的随机对照研究](../../../articles/anthropic/2026/723372c8dc681795e858/README.md) | [↗](https://www.anthropic.com/research/agents-judgment-calls) |
 | 2026&#8209;10&#8209;23 | [英国 AISI 网络测试事件中的 Claude Mythos 5 对齐失效分析](../../../articles/anthropic/2026/e16222d83dd92652e281/README.md) | [↗](https://www.anthropic.com/research/alignment-assessment-ukaisi) |
-| 2026&#8209;10&#8209;22 | [LLM 让大规模形式化软件验证可行：用 Claude 证明 123 个开源库的汇编级安全性质](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
+| 2026&#8209;10&#8209;22 | [Anthropic与Theorem用Claude对123个开源库做汇编级形式化验证](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
 | 2026&#8209;10&#8209;20 | [Claude 设计针对蝎神经毒素的蛋白结合剂](../../../articles/anthropic/2026/ac67a5f12ec971da5378/README.md) | [↗](https://www.anthropic.com/research/claude-scorpion-toxin-binder-design) |
 | 2026&#8209;10&#8209;16 | [AI 预期差距：美国民众与 Anthropic 员工对 AI 经济影响预期的调查对比](../../../articles/anthropic/2026/f67896274fc0d873e39d/README.md) | [↗](https://www.anthropic.com/research/ai-expectations-gap) |
 | 2026&#8209;10&#8209;15 | [Anthropic 介绍独立第三方评估机构合作机制与分级访问安排](../../../articles/anthropic/2026/c3f9aa1e97f35f2465d0/README.md) | [↗](https://www.anthropic.com/news/an-update-on-independent-evaluators) |

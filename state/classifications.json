@@ -1874,12 +1874,13 @@
     }
   },
   "192794312f979cbd50ee": {
-    "input_hash": "e895518373cd17f7a614b428cd089f9748cc7a18d8758383c150a415f822f0f5",
-    "source_content_hash": "a12f29fe1841153b8728c57db7f92e28b56ea2d05e28ac4ab56dd6dbf25f4351",
+    "input_hash": "aa295e4a5d37dcdcddcd056faa472825e80870a54424ae1342aa823ac73ca4ae",
+    "source_content_hash": "5cf906b99f0c186c8b771748f8243302f69e0be87ba1d0ba6bbb2f36fc0ff283",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:31+00:00",
+    "checked_at": "2026-11-20T00:42:05+00:00",
     "result": {
       "article_id": "192794312f979cbd50ee",
       "tags": [
@@ -1888,9 +1889,9 @@
       ],
       "evidence": {
         "llm": "It combines GPT‑6 Astra, our latest and most powerful model, with settings, tools, and context tailored for professional legal work.",
-        "productivity": "Legal research often begins with finding the exact right authority, locating the relevant passages, and understanding how relevant and binding they are to the situation at hand."
+        "productivity": "**Sullivan & Cromwell** built an agreement analyzer that brings the firm’s negotiating playbooks and selected precedents into the review of a new deal."
       },
-      "reason": "Describes a legal-configured frontier model with benchmark evaluations, legal search index, plugins, and concrete law-firm workflows (agreement analysis, deal diligence, IPO drafting); both model technology and legal productivity are central."
+      "reason": "Frontier model configured for legal work with benchmark evaluations on legal research; equally central are concrete legal workflows, firm-built tools, and plugins for drafting, diligence, and research."
     }
   },
   "a019a961c8213b9efeb2": {
@@ -6166,21 +6167,22 @@
     }
   },
   "a20bb63f4b1e2e3c6aaf": {
-    "input_hash": "2579aeb5bf08f86a9dc76396a41c3d50d3ecdd397d518b5bd85d407e7a23c645",
-    "source_content_hash": "404ad6c724f368ddc587f165351cc93ef7116b9d6e78d6f894361ad63408d1af",
+    "input_hash": "c9de284f434971a15812370e3cebf270659eb573d7b250603007b1e07d20b62c",
+    "source_content_hash": "2ac9cf6715f363a86424dc8948ea70890945f99319b86517bb41b9c2a5e49a67",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:40+00:00",
+    "checked_at": "2026-11-20T00:42:05+00:00",
     "result": {
       "article_id": "a20bb63f4b1e2e3c6aaf",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "we’ll work together with organizations to produce public and private datasets for training AI models"
+        "llm": "We’re seeking partners to help us create an open-source dataset for training language models."
       },
-      "reason": "Centrally about training-data sourcing, open-source vs. private datasets for foundation/fine-tuned models, and OCR/ASR processing—technical model development subject, not just a partnership blurb."
+      "reason": "Program for sourcing open-source and private datasets to train language models, including fine-tuned and custom models; substantive model training focus with no productivity workflow or life-sciences content."
     }
   },
   "079bd324a8ff6c36c3a1": {
@@ -27430,24 +27432,22 @@
     }
   },
   "f6a301346a05e615cdbc": {
-    "input_hash": "1b429bae6f824dd1a0801748d60aa0fb87f3cae2262c43dfc932b6965ba46ce0",
-    "source_content_hash": "b78f70e3e1cd8ea7642735faa1e460d414fabb756624ac1aa0173509a7cdcc0e",
+    "input_hash": "0ed854647d415ed33b5471aef34f31d146849b46b379ef9eb5bb9db73f4a9665",
+    "source_content_hash": "db025f31fd4305d7a02c282fe58fa8c085573d0a02bc0bb061ad390a48cfa6dd",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:50:57+00:00",
+    "checked_at": "2026-11-20T00:42:05+00:00",
     "result": {
       "article_id": "f6a301346a05e615cdbc",
       "tags": [
-        "llm",
-        "productivity"
+        "llm"
       ],
       "evidence": {
-        "llm": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees",
-        "productivity": "we asked Claude to prove useful security properties across 123 open-source libraries"
+        "llm": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
       },
-      "reason": "Model capability discussion (autonomous proof generation, token efficiency of newer models) plus a concrete software development/verification workflow with bug fixing and proof reuse."
+      "reason": "Detailed technical account of Claude producing formal verification proofs over compiled machine code across 123 libraries, including bug discovery and model-capability comparisons; model capabilities and technical AI-security research are the core subject, with coding workflows discussed as capability demonstration rather than the qualifying productivity focus."
     }
   },
   "e94fc2f0f03f56919cc9": {
@@ -192547,22 +192547,22 @@
     }
   },
   "be0aed2f51056a6d6c6f": {
-    "input_hash": "2c2a9c956c0c0c8da524d53ddec37f45d3003310f50a88fce276723ef33e81e2",
-    "source_content_hash": "89e84459dbd153ccc70dded3206607f6c2d3ac35a443f47a434f5054d2621358",
+    "input_hash": "45414cd1f81faabf021a391789464e9a5e91cc7f22ac5c848dd3cb452326953c",
+    "source_content_hash": "c7588ba5f4b786f98e790347c422facbadeb2f3990785d6b832104f7a03b739f",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:50:51+00:00",
+    "checked_at": "2026-11-20T00:42:05+00:00",
     "result": {
       "article_id": "be0aed2f51056a6d6c6f",
       "tags": [
         "llm"
       ],
       "evidence": {
-        "llm": "Neon also excels at multi-step instruction following and builds on our ongoing progress to curb fabrication, recording our lowest fabrication rate yet in internal Google Antigravity testing."
+        "llm": "Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level"
       },
-      "reason": "Confirmed: model release with detailed capability benchmarks, alignment/safety testing, and prompt-injection resilience. Coding and enterprise workflows serve as benchmark evidence of model capability, not a standalone productivity-method focus, so productivity stays excluded."
+      "reason": "Model launch covering extensive benchmark evaluations, coding agent performance, safety/alignment evaluations, and pricing; substantive model technology throughout, not adoption workflows."
     }
   },
   "93cf5219423968c027a9": {
@@ -193928,6 +193928,406 @@
         "productivity": "It has also been optimized for data analysis and cross-document collaboration, supporting the full workflow from information processing through to the creation of documents, spreadsheets, and presentations."
       },
       "reason": "Model release with substantial technical detail (parameters, pre/post-training, recursive self-improvement, inference optimization) and a central productivity focus across coding, office, and analytical workflows. Molecular dynamics and physics are research examples, not biomedical content, so life-sciences is excluded."
+    }
+  },
+  "906671e11908f59891dc": {
+    "input_hash": "8d1e16e5f9d100bccffa46e9d9b984faf5404a019bba8b6fa49d5c734149d073",
+    "source_content_hash": "03f14bb98b285c36f3d7a0e9d727d4b60fa2fafd6bbdace1bd241fd123491cda",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:54+00:00",
+    "result": {
+      "article_id": "906671e11908f59891dc",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "This improves the synchronization of guest lists across platforms"
+      },
+      "reason": "Calendar interoperability update improving cross-platform guest syncing, a workplace scheduling/collaboration workflow. No AI or biomedical content, so llm and life-sciences excluded."
+    }
+  },
+  "a2da8d25362e3937e6e0": {
+    "input_hash": "16438adac140a58a7089b0775a3e66e649f17085546bba17fb95126b541e46ba",
+    "source_content_hash": "d45bdfd224f69d8e5ccfb1671459b8ea8d05712684a8d154ec3e24dbf30edd16",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:54+00:00",
+    "result": {
+      "article_id": "a2da8d25362e3937e6e0",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Adjust Drive file permissions directly within Meet without the presenter needing to open drive settings in a separate tab"
+      },
+      "reason": "Google Meet feature for sharing presented file links and managing permissions during meetings, a concrete workplace collaboration workflow. No substantive model technology or life-sciences content."
+    }
+  },
+  "63610b904de29506452a": {
+    "input_hash": "9bba784d6af12f11f3999f5b818314fec799f4aec99c58ab9d0062c4a91ff4d3",
+    "source_content_hash": "c82a3e2d48003cd710c3bf41bcf09a504619802b5a7bb23eab0b516ccba6142c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:59+00:00",
+    "result": {
+      "article_id": "63610b904de29506452a",
+      "tags": [],
+      "evidence": {},
+      "reason": "A general conversation about creativity, curiosity, and human judgment with a historian; no substantive model technology, productivity workflow, or life-sciences content."
+    }
+  },
+  "dc88cc571d8c777142e5": {
+    "input_hash": "5d29070fe3da6ca30638666511648bb15f24882e7b229463fe92f449deaacaa7",
+    "source_content_hash": "3c468fb1e9a371befa313f5edf586e1be6f301de8a17547bf249258e5c4158d5",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:59+00:00",
+    "result": {
+      "article_id": "dc88cc571d8c777142e5",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Starting from a text prompt, a reference image, or both, developers can experiment with generating continuous 720p worlds at 24fps with synchronized native audio"
+      },
+      "reason": "Announces availability of the Genie 4 generative world model via the Gemini API, with technical detail on generation capability, reasoning consistency, and developer access; not a customer productivity story and no biomedical content."
+    }
+  },
+  "056cf0b58a3dbace6833": {
+    "input_hash": "b03157960f321c43a094f5d7b0e6e5d00f0e49db4b837633c5cbbc17f1fd3849",
+    "source_content_hash": "b4ee2a941b7cfd26272ba784a1b03097c28201c6c207f15572dec06bcdb251d5",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:59+00:00",
+    "result": {
+      "article_id": "056cf0b58a3dbace6833",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Tool Retrieval lets your agent keep its full tool library on standby and load parameter schemas only when the current task needs them."
+      },
+      "reason": "Detailed technical feature for the Gemini API covering agent tool-calling mechanics, token/latency tradeoffs, client-side retrieval, and pricing; primarily model/agent API engineering rather than end-user work productivity."
+    }
+  },
+  "9d9675420d9516dbe7fe": {
+    "input_hash": "1244c022deca17d1268e119175e72c1a112062b991110da4cb0987a9bc8bfa82",
+    "source_content_hash": "57d7568ee0318e60bbac083f3d40e8f9e4cf0773001b8f60131d349ed336cf53",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:59+00:00",
+    "result": {
+      "article_id": "9d9675420d9516dbe7fe",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "she uses Gemini in Gmail to help her be more efficient. She gets a daily brief of to-dos, pulls pricing from past files, and replies to inquiries in minutes"
+      },
+      "reason": "Concrete small-business use cases of Workspace with Gemini for email triage, drafting manuals, training resources, and production models; no substantive model technology or life-sciences focus."
+    }
+  },
+  "07567b301e5cfaa39a5e": {
+    "input_hash": "aba610393d8a0cf3591042e4f8dace509ffe4b2eaaf3238e9d991d09549ffa35",
+    "source_content_hash": "598478b54d011ff46147cdb647d9259833bb9dff8d24e245edfbe2b143fc9d6b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:59+00:00",
+    "result": {
+      "article_id": "07567b301e5cfaa39a5e",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Admins can let flows collaborate across the organization, such as sending emails, posting in Chat, and editing shared files."
+      },
+      "reason": "An enterprise administrative setting governing how AI flows share information and modify shared resources; a practical deployment/governance feature for workplace operations, not a technical model article."
+    }
+  },
+  "57620a6fd9354007040a": {
+    "input_hash": "4dd8857066e09fd8a8e5822f61e6396a05834b6ab56632b2a3593853d72f1842",
+    "source_content_hash": "37e8259e17df5d7349fbeb82177d952b2dd47f8a8d956cf2659ed7505139d2c4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:41:59+00:00",
+    "result": {
+      "article_id": "57620a6fd9354007040a",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "we’re updating the **Email guests** flow in Google Calendar on the web to open a native Gmail compose window directly from Calendar."
+      },
+      "reason": "A workspace feature update improving email/meeting workflows with rich formatting and drafting tools; office productivity focus, no model-technology depth or biomedical content."
+    }
+  },
+  "efdbd6c83627cffee94d": {
+    "input_hash": "2fb6ba0fcec4a3c46529bed63460db08e613cbf706a0bd7e700f3d8ea8a24387",
+    "source_content_hash": "eaa962c5eadb72a9cb51f24e6dd2ecdb05304ab7a36d3434739c20c671f7c77d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:01+00:00",
+    "result": {
+      "article_id": "efdbd6c83627cffee94d",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "computer use in the Gemini app for Mac helps you get multi-step tasks done across your local files, desktop apps, and the web",
+        "productivity": "Just describe what you need, and Gemini handles the clicking, typing, menus, and forms for you."
+      },
+      "reason": "Announces a Gemini agent computer-use capability with detail on how it operates apps, files, and web forms, plus concrete workflow examples (shipping quotes, decks, listings)."
+    }
+  },
+  "a89c20fefc5a11322a22": {
+    "input_hash": "98f238556be68938312c4429df829c8e64d654afb532ccb68e8b98b955d932be",
+    "source_content_hash": "b7362c8a70475e05d4bf876124b712aee469ecad3ee63ffb17a33fede90ff56c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:01+00:00",
+    "result": {
+      "article_id": "a89c20fefc5a11322a22",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Paste it into your previous AI tool to generate a summary of your preferences.",
+        "productivity": "Export a ZIP file of your chat history from your previous provider's account settings."
+      },
+      "reason": "Practical how-to for switching AI assistants, covering prompt-based preference summaries and chat-history migration; light but concrete on both tool use and workflow."
+    }
+  },
+  "a2352d09abdc412c3d01": {
+    "input_hash": "fe3f72e441e7e504500b3ad494c4c670f8622f77836a7622682c81abd973afbc",
+    "source_content_hash": "0ed93a91316bb1e4f2b20f60d972ac03ee38b5f9bdd2ffb75ffd2fc42a2263e6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:01+00:00",
+    "result": {
+      "article_id": "a2352d09abdc412c3d01",
+      "tags": [],
+      "evidence": {},
+      "reason": "Data center anniversary and community investment news (taxes, water, grants); no substantive model, workflow, or biomedical subject."
+    }
+  },
+  "e5ce7f7c8c7deb12d1d5": {
+    "input_hash": "82813dd9d413f27c359869a46429d86b35aef33686ef5d9a57e9a5718807012e",
+    "source_content_hash": "5d1838976fc8feb3fad59dc95f652220350bf4eff5834500b371318e10438573",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:01+00:00",
+    "result": {
+      "article_id": "e5ce7f7c8c7deb12d1d5",
+      "tags": [],
+      "evidence": {},
+      "reason": "Brief launch partnership announcement for space-based AI infrastructure; no substantive model technology, workflow, or life-sciences content."
+    }
+  },
+  "5021ba6085ca6193f056": {
+    "input_hash": "c3f4e8d27205327a64ac503ec90d692e8c8a66b73cda9e4c6ff20a48b1aa68ca",
+    "source_content_hash": "aa17a06442be12173457e5a20e506116a4c69b5fefa4951b5d7ed686983ab1fd",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:01+00:00",
+    "result": {
+      "article_id": "5021ba6085ca6193f056",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "artists explored our AI creative studio, Google Flow. They developed visual projects, ranging from a pitch for a television series, animated shorts, and personal narratives"
+      },
+      "reason": "Focuses on creatives' concrete visual and music production workflows and bespoke audio tools built with AI studio features; no substantive technical model discussion, so llm is excluded."
+    }
+  },
+  "2f5da7a01f727a3319a2": {
+    "input_hash": "99c0ee4d6d4f6c611c3c0df65f38d5158ac8c19f165f132b8490ee340c52d57a",
+    "source_content_hash": "6ece85e4fa0df5149c57d641052bc19a925b53c9ebdf6331d027ed01ec78fff8",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:01+00:00",
+    "result": {
+      "article_id": "2f5da7a01f727a3319a2",
+      "tags": [],
+      "evidence": {},
+      "reason": "Quantum computing research on contextuality and qubit processors; not language models, productivity, or life sciences (chemistry mention is only a passing application note)."
+    }
+  },
+  "27ae1332ad7c6e4f55bd": {
+    "input_hash": "8f8949fd62ff5c5afbf2fc6e7f37577cc139b73ac146fbbb18d36ff2fd7c9684",
+    "source_content_hash": "66fed9fa684ea809baadbfc6c999007e79887f2e85d8cde15fa1505e86824b84",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:05+00:00",
+    "result": {
+      "article_id": "27ae1332ad7c6e4f55bd",
+      "tags": [],
+      "evidence": {},
+      "reason": "Advertising customer story about ad testing and new-visitor measurement for a leather goods brand; no substantive model technology, work productivity workflow, or life-sciences content."
+    }
+  },
+  "a8014e408667ce2605c3": {
+    "input_hash": "758eeac27c88be2f326125e504f0dec308ff1da83ef4433e8ddd5cfea7a795c8",
+    "source_content_hash": "e0112bde6a07b770dfedd997da973478e87f189d09603ce83b089b856b510762",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:05+00:00",
+    "result": {
+      "article_id": "a8014e408667ce2605c3",
+      "tags": [],
+      "evidence": {},
+      "reason": "Advertising customer story about membership signups and attribution measurement; weight management is the advertiser's business, not a biomedical subject discussed in the article."
+    }
+  },
+  "82fe289fe466dcc1d4f7": {
+    "input_hash": "46c887d675bd48390005f53b01fa8c4fafde08069acb6162105e7ef6c4cfeeb4",
+    "source_content_hash": "71cbcf9d8f92db5689147b9d772b3e5e755ce6c81b8748dc45a36180c9bb5d36",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:06+00:00",
+    "result": {
+      "article_id": "82fe289fe466dcc1d4f7",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording"
+      },
+      "reason": "Thin product-demo page about a developer security-review plugin workflow; no substantive model or capability discussion."
+    }
+  },
+  "17b7a2b39f098895a220": {
+    "input_hash": "5669e02d392887a890061c7ae6926ec72e82da059bcfa1924703d63fd13cddff",
+    "source_content_hash": "316e55f069683ea5498325bb47c4e259bbaeb564a6963bc2a90d2c1df327a24e",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:06+00:00",
+    "result": {
+      "article_id": "17b7a2b39f098895a220",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow"
+      },
+      "reason": "Brief demo page for a pull-request scanning workflow, a concrete development task; no technical model content."
+    }
+  },
+  "da30645137037f0052cd": {
+    "input_hash": "9e9d254188f35496fbe9c929f8c6f007dc127ed0a1f28d910e1f8c3ae1d55e75",
+    "source_content_hash": "c058179e8ff613bdc3061a6d860798cfdf94a2bcf298d543bac18fecce6e5e32",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:06+00:00",
+    "result": {
+      "article_id": "da30645137037f0052cd",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started"
+      },
+      "reason": "Short onboarding/setup demo page, i.e., practical adoption of an AI tool; nothing else substantive."
+    }
+  },
+  "a890a236270cc5e31862": {
+    "input_hash": "b00630dbc752187b19af8823ee31d5d221c2d5e4dfbdd25f14d8f1fb50a685df",
+    "source_content_hash": "95f90653dc338ece263bd052d42ee6e92e34ebc65f81c9c049cb4a8e74a8faf2",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:06+00:00",
+    "result": {
+      "article_id": "a890a236270cc5e31862",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Learn how to set up an isolated environment for supervised security investigations with Daybreak Red. This guide covers architecture, safety controls, environment configuration, and how to run and monitor an investigation"
+      },
+      "reason": "Corrected omission of llm: the page is a thin deployment/setup guide for running investigations with a product; there is no substantive discussion of model technology, capabilities, or technical AI safety research—only environment setup and operational monitoring steps, which fall under practical deployment."
+    }
+  },
+  "ae9f706a66d5f1b1e44c": {
+    "input_hash": "729236aa544254321fd10eac852994ef2ecd7650a6b779801ffe8197c07dde4e",
+    "source_content_hash": "2efe521964cddc64655509a72907524737d379cf3b3d1b2bca26143764d93eb6",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:06+00:00",
+    "result": {
+      "article_id": "ae9f706a66d5f1b1e44c",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Once you have a voice, you can build a small listening set with fresh sentences, realistic conversations, and the words or values your application handles most often to stress-test your voice"
+      },
+      "reason": "Substantive prompt-engineering and voice-agent guidance for GPT-Live: voice selection, prompt-to-voice design, session instructions, multilingual switching policies, and evaluation testing. This is API/model engineering guidance, not a work-task productivity story; no biomedical content."
+    }
+  },
+  "9342dbf934e428aa00c1": {
+    "input_hash": "70fa5e2cee269e02ade2bb2aa22adbeef93c6218dff520558c78da6030218e14",
+    "source_content_hash": "8d004c92cfea886fcedd74b5cefe27342521f00001638f905f96e54b1138599f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-20T00:42:15+00:00",
+    "result": {
+      "article_id": "9342dbf934e428aa00c1",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "The Performance Factory, which runs in the cloud and automates investigating and resolving performance problems",
+        "productivity": "engineers define workflows for recurring jobs and write instructions for the Codex agents that carry them out"
+      },
+      "reason": "Centrally describes building and operating Codex-based agent workflows (skills, prompts, evals, adversarial review) for automated performance engineering of ChatGPT, covering technical agent development and concrete software engineering workflow automation. No biomedical content."
     }
   }
 }

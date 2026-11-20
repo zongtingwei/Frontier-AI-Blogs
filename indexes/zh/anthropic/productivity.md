@@ -2,13 +2,13 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 710 篇中文摘要。
+共 709 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 283 |
+| [2026](#2026) | 282 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
@@ -17,7 +17,7 @@
 ## 2026
 
 <details>
-<summary>查看 283 篇博客</summary>
+<summary>查看 282 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 21 篇</summary>
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（1–25 / 37）</strong> · 25 篇</summary>
+<summary><strong>2026-10（1–25 / 36）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -64,7 +64,6 @@
 | 2026&#8209;10&#8209;27 | [管理 Google Cloud 上 Claude Code 的成本并衡量投资回报](../../../articles/anthropic/2026/3043e32bee1c77986969/README.md) | [↗](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud) |
 | 2026&#8209;10&#8209;26 | [扩展 Claude 面向非营利组织的支持](../../../articles/anthropic/2026/97442d8e30b73df323fc/README.md) | [↗](https://claude.com/resources/articles/expanding-claude-for-nonprofits) |
 | 2026&#8209;10&#8209;23 | [Claude Enterprise 将 Cowork 与聊天整合为统一体验](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.md) | [↗](https://claude.com/resources/articles/unified-claude-enterprise) |
-| 2026&#8209;10&#8209;22 | [LLM 让大规模形式化软件验证可行：用 Claude 证明 123 个开源库的汇编级安全性质](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
 | 2026&#8209;10&#8209;22 | [完整 Claude Platform 当时登陆 Google Cloud](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.md) | [↗](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed) |
 | 2026&#8209;10&#8209;21 | [介绍 Claude Duet：主动处理工作的智能体应用](../../../articles/anthropic/2026/f5220dab8f55b741ff6e/README.md) | [↗](https://claude.com/resources/articles/claude-duet) |
 | 2026&#8209;10&#8209;21 | [Claude Security 新增持续扫描与修复跟踪](../../../articles/anthropic/2026/9c2e899d121755363e2a/README.md) | [↗](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) |
@@ -78,15 +77,15 @@
 | 2026&#8209;10&#8209;15 | [Code Review正式发布](../../../articles/anthropic/2026/67e0e2ca251faa5910ae/README.md) | [↗](https://claude.com/resources/articles/code-review-is-now-generally-available) |
 | 2026&#8209;10&#8209;14 | [Anthropic开设新加坡办公室并与新加坡政府签署谅解备忘录](../../../articles/anthropic/2026/241a0eb7150b75c2c4dd/README.md) | [↗](https://www.anthropic.com/news/singapore-office-opening) |
 | 2026&#8209;10&#8209;13 | [Anthropic 如何重新设计源代码管理](../../../articles/anthropic/2026/ff44501d216cdf266561/README.md) | [↗](https://www.anthropic.com/research/redesigning-source-control) |
+| 2026&#8209;10&#8209;13 | [Uber 首席信息安全官谈如何为 AI 建立内部威胁管理机制](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) |
 
 </details>
 
 <details>
-<summary><strong>2026-10（26–37 / 37）</strong> · 12 篇</summary>
+<summary><strong>2026-10（26–36 / 36）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;10&#8209;13 | [Uber 首席信息安全官谈如何为 AI 建立内部威胁管理机制](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) |
 | 2026&#8209;10&#8209;08 | [Block 如何用 Claude Fable 编排数千个拉取请求](../../../articles/anthropic/2026/eab494be28572104b531/README.md) | [↗](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests) |
 | 2026&#8209;10&#8209;08 | [补齐天空缺失的地图](../../../articles/anthropic/2026/4d1871c0e2f96e266ba7/README.md) | [↗](https://www.anthropic.com/research/the-missing-map-of-the-sky) |
 | 2026&#8209;10&#8209;08 | [构建有效的智能体自动化流程](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) |

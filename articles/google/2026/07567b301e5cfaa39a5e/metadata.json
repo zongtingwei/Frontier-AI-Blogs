@@ -1,0 +1,47 @@
+{
+  "id": "07567b301e5cfaa39a5e",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:33:48+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "New admin setting to control collaboration steps in Workspace Studio flows",
+  "published_at": "2026-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-4836763424292581548",
+  "aliases": [],
+  "feed_published_at": "2026-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-20T00:34:39+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-19",
+  "content_hash": "598478b54d011ff46147cdb647d9259833bb9dff8d24e245edfbe2b143fc9d6b",
+  "word_count": 365,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html",
+  "last_checked_at": "2026-11-20T00:34:39+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Admins can let flows collaborate across the organization, such as sending emails, posting in Chat, and editing shared files."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:39+00:00",
+  "content_updated_at": "2026-11-20T00:34:39+00:00",
+  "path": "articles/google/2026/07567b301e5cfaa39a5e",
+  "classification_input_hash": "aba610393d8a0cf3591042e4f8dace509ffe4b2eaaf3238e9d991d09549ffa35"
+}

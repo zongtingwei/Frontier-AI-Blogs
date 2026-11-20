@@ -8,6 +8,8 @@ Working together to create open-source and private datasets for AI training.
 
 ![Data Partnerships](https://images.ctfassets.net/kftzwdyauwt9/abb3c0a3-ec87-4cd5-f7379b1c28a4/f3d356c63052f7af3ab905df16a1ee15/OpenAI_Data_Partnerships.png?w=3840&q=90&fm=webp)
 
+*Editor’s note: OpenAI Data Partnerships is not accepting submissions at the moment.*
+
 We are introducing OpenAI Data Partnerships, where we’ll work together with organizations to produce public and private datasets for training AI models.
 
 Modern AI technology learns skills and aspects of our world—of people, our motivations, interactions, and the way we communicate—by making sense of the data on which it’s trained. To ultimately make AGI that is safe and beneficial to all of humanity, we’d like AI models to deeply understand all subject matters, industries, cultures, and languages, which requires as broad a training dataset as possible.

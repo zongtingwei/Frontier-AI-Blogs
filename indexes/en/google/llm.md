@@ -2,13 +2,13 @@
 
 [Google blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/google/llm.md)
 
-**918 blog posts** · English summaries and archived originals
+**922 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 313 |
+| [2026](#2026) | 317 |
 | [2025](#2025) | 298 |
 | [2024](#2024) | 119 |
 | [2023](#2023) | 61 |
@@ -28,13 +28,17 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 313 blog posts</summary>
+<summary>View 317 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 36)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 40)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;19 | [Let Gemini tackle repetitive chores on your Mac](../../../articles/google/2026/efdbd6c83627cffee94d/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac) | [Chinese](../../../articles/google/2026/efdbd6c83627cffee94d/README.md) |
+| 2026&#8209;11&#8209;19 | [Genie 4 is now available on the Gemini API](../../../articles/google/2026/dc88cc571d8c777142e5/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api) | [Chinese](../../../articles/google/2026/dc88cc571d8c777142e5/README.md) |
+| 2026&#8209;11&#8209;19 | [ICYMI: Transfer your history from other AI apps into Gemini.](../../../articles/google/2026/a89c20fefc5a11322a22/README.en.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history) | [Chinese](../../../articles/google/2026/a89c20fefc5a11322a22/README.md) |
+| 2026&#8209;11&#8209;19 | [Introducing Tool Retrieval in the Gemini API](../../../articles/google/2026/056cf0b58a3dbace6833/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval) | [Chinese](../../../articles/google/2026/056cf0b58a3dbace6833/README.md) |
 | 2026&#8209;11&#8209;18 | [Introducing Gemini 4 Neon](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon) | [Chinese](../../../articles/google/2026/be0aed2f51056a6d6c6f/README.md) |
 | 2026&#8209;11&#8209;18 | [Genie 4 is now available](../../../articles/google/2026/a261d2eee241a886eda0/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie) | [Chinese](../../../articles/google/2026/a261d2eee241a886eda0/README.md) |
 | 2026&#8209;11&#8209;18 | [Introducing Stitch Loop: A new way to build and evolve products](../../../articles/google/2026/93cf5219423968c027a9/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop) | [Chinese](../../../articles/google/2026/93cf5219423968c027a9/README.md) |
@@ -56,18 +60,18 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen for Everyday Coding and Agentic Workflows](../../../articles/google/2026/7ed04b33e97e89aa07c0/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen) | [Chinese](../../../articles/google/2026/7ed04b33e97e89aa07c0/README.md) |
 | 2026&#8209;11&#8209;12 | [Privacy protections designed for Gemini-enabled intelligent eyewear](../../../articles/google/2026/5ed48d94baf2eb29cec8/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/safety-security/intelligent-eyewear-privacy-protections) | [Chinese](../../../articles/google/2026/5ed48d94baf2eb29cec8/README.md) |
 | 2026&#8209;11&#8209;12 | [Google Intelligent Eyewear Lineup Opens for Pre-order, Including Gentle Monster, Warby Parker, and Samsung Collaborations](../../../articles/google/2026/0f04357d1e0890d108fa/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order) | [Chinese](../../../articles/google/2026/0f04357d1e0890d108fa/README.md) |
-| 2026&#8209;11&#8209;11 | [Google Cloud Professional Agentic Architect Certification](../../../articles/google/2026/72b4397871537d44e938/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect) | [Chinese](../../../articles/google/2026/72b4397871537d44e938/README.md) |
-| 2026&#8209;11&#8209;11 | [Google Cloud Leaders’ Cybersecurity Outlook for 2027](../../../articles/google/2026/3b68526628cdc83a5fc6/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027) | [Chinese](../../../articles/google/2026/3b68526628cdc83a5fc6/README.md) |
-| 2026&#8209;11&#8209;11 | [Gemini Decisions API: Fast, Calibrated Multimodal Decisions](../../../articles/google/2026/02bfed5e7aa817ea9dcb/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api) | [Chinese](../../../articles/google/2026/02bfed5e7aa817ea9dcb/README.md) |
-| 2026&#8209;11&#8209;10 | [Google Cloud Launches Gemini for Healthcare](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare) | [Chinese](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–36 / 36)</strong> · 11 blog posts</summary>
+<summary><strong>2026-11 (26–40 / 40)</strong> · 15 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;11 | [Google Cloud Professional Agentic Architect Certification](../../../articles/google/2026/72b4397871537d44e938/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/professional-agentic-architect) | [Chinese](../../../articles/google/2026/72b4397871537d44e938/README.md) |
+| 2026&#8209;11&#8209;11 | [Google Cloud Leaders’ Cybersecurity Outlook for 2027](../../../articles/google/2026/3b68526628cdc83a5fc6/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cybersecurity-2027) | [Chinese](../../../articles/google/2026/3b68526628cdc83a5fc6/README.md) |
+| 2026&#8209;11&#8209;11 | [Gemini Decisions API: Fast, Calibrated Multimodal Decisions](../../../articles/google/2026/02bfed5e7aa817ea9dcb/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api) | [Chinese](../../../articles/google/2026/02bfed5e7aa817ea9dcb/README.md) |
+| 2026&#8209;11&#8209;10 | [Google Cloud Launches Gemini for Healthcare](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.en.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare) | [Chinese](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.md) |
 | 2026&#8209;11&#8209;10 | [Gemini 4 Carbon Is Now Available](../../../articles/google/2026/5b4c18faabadfb3802c4/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available) | [Chinese](../../../articles/google/2026/5b4c18faabadfb3802c4/README.md) |
 | 2026&#8209;11&#8209;10 | [Introducing the Multimodal Knowledge Agent Benchmark](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.en.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark) | [Chinese](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.md) |
 | 2026&#8209;11&#8209;10 | [Gemini 4 Carbon Made Available to Developers](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.en.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers) | [Chinese](../../../articles/google/2026/28c6d3cdb92b83f182ea/README.md) |

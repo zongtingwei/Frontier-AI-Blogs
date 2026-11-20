@@ -1,0 +1,47 @@
+{
+  "id": "056cf0b58a3dbace6833",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:59+00:00",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-19",
+  "aliases": [],
+  "last_attempt_at": "2026-11-20T00:34:39+00:00",
+  "title": "Introducing Tool Retrieval in the Gemini API",
+  "published_at": "2026-11-19",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-19",
+  "canonical_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+  "description": "Tool Retrieval in the Gemini API lets agents access hundreds of tools while reducing input tokens. Load schemas on demand. Get the details.",
+  "author": {
+    "@type": "Person",
+    "name": "Lucia Loher"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "b4ee2a941b7cfd26272ba784a1b03097c28201c6c207f15572dec06bcdb251d5",
+  "word_count": 845,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+  "last_checked_at": "2026-11-20T00:34:43+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Tool Retrieval lets your agent keep its full tool library on standby and load parameter schemas only when the current task needs them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:43+00:00",
+  "content_updated_at": "2026-11-20T00:34:43+00:00",
+  "path": "articles/google/2026/056cf0b58a3dbace6833",
+  "classification_input_hash": "b03157960f321c43a094f5d7b0e6e5d00f0e49db4b837633c5cbbc17f1fd3849"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ae9f706a66d5f1b1e44c",
+  "source": "openai-developers",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:32:30+00:00",
+  "url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
+  "discovered_via": [
+    "https://developers.openai.com/blog/",
+    "https://developers.openai.com/sitemap-0.xml"
+  ],
+  "title": "Prompting GPT-Live for languages and regional accents",
+  "aliases": [],
+  "last_attempt_at": "2026-11-20T00:34:39+00:00",
+  "published_at": "2026-11-19",
+  "date_source": "visible_article_header",
+  "modified_at": null,
+  "canonical_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
+  "description": "Design a regional voice, test pronunciation and local conventions, and customize prompts for multilingual voice agents.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai/openai-cookbook"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai/openai-cookbook",
+      "label": "Cookbook on GitHub"
+    }
+  ],
+  "language": "en",
+  "content_hash": "2efe521964cddc64655509a72907524737d379cf3b3d1b2bca26143764d93eb6",
+  "word_count": 1882,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://developers.openai.com/blog/prompting-multilingual-voice-agents",
+  "last_checked_at": "2026-11-20T00:34:41+00:00",
+  "last_error": null,
+  "etag": "W/\"6117b0b4c69763c11ebdbbe1878299bb\"",
+  "http_last_modified": "Fri, 20 Nov 2026 00:32:44 GMT",
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Once you have a voice, you can build a small listening set with fresh sentences, realistic conversations, and the words or values your application handles most often to stress-test your voice"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:41+00:00",
+  "content_updated_at": "2026-11-20T00:34:41+00:00",
+  "path": "articles/openai/2026/ae9f706a66d5f1b1e44c",
+  "classification_input_hash": "729236aa544254321fd10eac852994ef2ecd7650a6b779801ffe8197c07dde4e"
+}

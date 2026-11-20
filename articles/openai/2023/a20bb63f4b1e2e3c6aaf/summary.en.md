@@ -1,29 +1,30 @@
 ---
 article_id: a20bb63f4b1e2e3c6aaf
-source_content_hash: 404ad6c724f368ddc587f165351cc93ef7116b9d6e78d6f894361ad63408d1af
-source_summary_hash: af4b25c4a2d580c8871e211ba7b379ec66cd81d2c1eafd7d601377c73f15b6d6
-generated_at: '2026-11-13T10:56:31+00:00'
+source_content_hash: 2ac9cf6715f363a86424dc8948ea70890945f99319b86517bb41b9c2a5e49a67
+source_summary_hash: 1ffce5974635fd475bd78dd31a1455aca5899e5ce03bae1265b8af5d15656a90
+generated_at: '2026-11-20T00:37:32+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: We’re particularly looking for data that expresses human intention
+source_anchor: we'll work together with organizations to produce public and private
+  datasets
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:57:11+00:00'
-  input_hash: c7e925bc1e321064ddf6c89e6e386efcd396d18c94904986d1acfa31cc013576
+  checked_at: '2026-11-20T00:38:14+00:00'
+  input_hash: af3ece1bb3f1d170e67b94130117543ebb02517048a474aedad174f100edc45b
 ---
 
 # OpenAI Data Partnerships
 
-The article introduces OpenAI's data partnerships program, which aims to build public and private training datasets with organizations to improve models' understanding of different languages, cultures, and industries. OpenAI is especially seeking large-scale multimodal data that expresses human intention and is not yet easily publicly available, and offers help with digitization, structuring, and cleaning. Partnerships are split into public training archives and private datasets used for proprietary models, with a stated exclusion of sensitive, personal, or third-party-owned information.
+The blog introduces OpenAI Data Partnerships, a program to work with organizations to produce public or private datasets for AI model training. At the time, OpenAI reported collaborations with the Icelandic government and Miðeind ehf to improve GPT-4's Icelandic, and with Free Law Project to incorporate legal documents. The program covered open-source and private datasets, supported multiple modalities (text, images, audio, video), and stated it would not accept datasets containing sensitive or personal information or third-party data.
 
 ## Practical use
 
-Helps data-holding organizations understand the data types being solicited, the preprocessing support offered, and the public versus private collaboration paths, providing a checklist of questions for evaluating a data partnership.
+Useful for understanding the program's data collaboration models, existing partnerships, and requirements on data types and formats, as a reference for organizations considering training-data collaborations with AI companies.
 
 ## Evidence and limitations
 
-The article does not disclose specific licensing contracts, access-control implementation, or quantitative evaluation of model benefits. Private data is still used for model training, so this should not be read as a storage option that keeps data out of training.
+An editor's note stated the program was no longer accepting submissions, so the described arrangements reflect only the blog's publication time. The Icelandic and legal-document outcomes are company-reported, with no independent evaluations attached.
 
 [Source](https://openai.com/index/data-partnerships)

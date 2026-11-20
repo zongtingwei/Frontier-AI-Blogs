@@ -4,14 +4,14 @@
 
 Published: 2026-11-18
 
-Google released Gemini 4 Neon, positioned between Carbon and Hydrogen to balance reasoning depth and efficiency. It supports a 1 million token context window and four thinking levels, priced at $3 per million input tokens and $15 per million output tokens. The company reports a score of 61 on the Artificial Analysis Intelligence Index, rank 2 on the Vals Index, top results on benchmarks including Terminal-Bench 4.1 (65.2%) and SEC-bench Pro (90.5%), and demonstrates long-horizon agent orchestration in Antigravity with several demo cases; it also claims resistance to indirect prompt injection and reduced fabrication and out-of-scope behavior.
+Google's blog introduces Gemini 4 Neon, a frontier model positioned to balance intelligence and speed for software engineering, knowledge work, and scientific workflows. The company reports a score of 61 on the Artificial Analysis Intelligence Index (ranked 3rd), 2nd place on the Vals Index, pricing of $3 per million input tokens and $15 per million output tokens, and a 1 million token context window. The model offers four thinking levels and has reported results on cybersecurity benchmarks (e.g., 90.5% on SEC-bench Pro), coding tasks, and safety evaluations (e.g., 0% attack success rate on the Gray Swan IPI benchmark).
 
 ## Practical use
 
-Useful for model selection and cost estimation, covering benchmark scores, pricing, availability (AI Studio, Gemini app, Antigravity, enterprise), and how to apply to the security-focused Fairwind Program.
+Readers can review the model's benchmark scores, pricing, context window, and availability channels (Gemini API, Google AI Studio, Gemini for business, Antigravity, and the Gemini app) for selection comparisons or to assess its fit for long-horizon coding, enterprise analysis, and security defense tasks.
 
 ## Evidence and limitations
 
-All evaluation scores and efficiency comparisons are company-reported or third-party benchmark results, and demos are promotional cases. Security metrics come from internal testing, and real-world performance may vary by scenario.
+All benchmark results and cost comparisons are company-reported or third-party evaluations, and actual performance varies by task and configuration. Cyber capabilities are being rolled out gradually via the Fairwind Program, and demo cases (such as a WebGL ski simulator) are official showcases not guaranteed to reproduce generally.
 
 [Source](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon)

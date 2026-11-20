@@ -2,13 +2,13 @@
 
 [Google 博客索引](README.md) · [全部博客](all.md) · [English](../../en/google/productivity.md)
 
-共 4,646 篇中文摘要。
+共 4,654 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 650 |
+| [2026](#2026) | 658 |
 | [2025](#2025) | 638 |
 | [2024](#2024) | 412 |
 | [2023](#2023) | 355 |
@@ -33,13 +33,21 @@
 ## 2026
 
 <details>
-<summary>查看 650 篇博客</summary>
+<summary>查看 658 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 42）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 50）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;19 | [Gemini Mac 版 computer use 功能介绍](../../../articles/google/2026/efdbd6c83627cffee94d/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac) |
+| 2026&#8209;11&#8209;19 | [Gemini：从其他 AI 应用导入聊天历史的使用说明](../../../articles/google/2026/a89c20fefc5a11322a22/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history) |
+| 2026&#8209;11&#8209;19 | [Google Meet 新增演示文件链接分享控制](../../../articles/google/2026/a2da8d25362e3937e6e0/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/seamlessly-share-presented-file-links-with-viewers-in-Google-Meet.html) |
+| 2026&#8209;11&#8209;19 | [Google Workspace 介绍四家美国小企业用 Gemini 提效的案例](../../../articles/google/2026/9d9675420d9516dbe7fe/README.md) | [↗](https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories) |
+| 2026&#8209;11&#8209;19 | [Google Calendar 改进跨日历服务的受邀人同步](../../../articles/google/2026/906671e11908f59891dc/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/improved-syncing-of-guest-additions-across-calendar-services.html) |
+| 2026&#8209;11&#8209;19 | [Google Calendar 网页版“Email guests”改用 Gmail 原生撰写窗口](../../../articles/google/2026/57620a6fd9354007040a/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html) |
+| 2026&#8209;11&#8209;19 | [Google Flow 与 Flow Music Sessions 创作者作品展示](../../../articles/google/2026/5021ba6085ca6193f056/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists) |
+| 2026&#8209;11&#8209;19 | [Workspace Studio 流程新增管理员设置控制协作步骤](../../../articles/google/2026/07567b301e5cfaa39a5e/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html) |
 | 2026&#8209;11&#8209;18 | [Google Labs 发布 Stitch Loop：面向产品上线后持续优化的长时运行代理](../../../articles/google/2026/93cf5219423968c027a9/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop) |
 | 2026&#8209;11&#8209;18 | [Gemini Notebook 新增根据笔记生成互动网站功能](../../../articles/google/2026/5856d12f6a1875808933/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html) |
 | 2026&#8209;11&#8209;18 | [Google Docs 新增行内题注、交叉引用和题注目录功能](../../../articles/google/2026/3691cfcea0d135948c2d/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/add-inline-captions-cross-references-and-tables-of-captions-in-Google-Docs.html) |
@@ -57,6 +65,14 @@
 | 2026&#8209;11&#8209;13 | [Gemini 应用接入 Google Wallet 提供个人财务分析](../../../articles/google/2026/d2a87e2f3ff3ae0e50e6/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app) |
 | 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen 发布：面向日常编程与代理工作流的高效模型](../../../articles/google/2026/d7c21c501eb23f12ba47/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen) |
 | 2026&#8209;11&#8209;12 | [Gemini in Chrome：在任意网页上快速获取解答的官方介绍](../../../articles/google/2026/948927f31dd46df37176/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（26–50 / 50）</strong> · 25 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;12 | [Gemini 4 Hydrogen面向日常编程与智能体工作流](../../../articles/google/2026/7ed04b33e97e89aa07c0/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen) |
 | 2026&#8209;11&#8209;11 | [Sheets canvas 可发布为独立只读链接](../../../articles/google/2026/d58ce595eaae05b58831/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/publish-sheets-canvas-as-standalone-link.html) |
 | 2026&#8209;11&#8209;11 | [Gemini 接入 Apple CarPlay，支持车载语音对话与记录同步](../../../articles/google/2026/b675b12cfc53ea49f00e/README.md) | [↗](https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay) |
@@ -65,14 +81,6 @@
 | 2026&#8209;11&#8209;11 | [Gemini Decisions API：快速、校准良好的多模态封闭决策](../../../articles/google/2026/02bfed5e7aa817ea9dcb/README.md) | [↗](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api) |
 | 2026&#8209;11&#8209;10 | [Gemini 支持从 Google Chat 对话一键安排会议](../../../articles/google/2026/db0753ae6e65ed2c64ef/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/schedule-meetings-in-single-click-from-conversations-in-Google-Chat.html) |
 | 2026&#8209;11&#8209;10 | [谷歌云发布Gemini for healthcare](../../../articles/google/2026/c979be8e72cc92b8a0fb/README.md) | [↗](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare) |
-
-</details>
-
-<details>
-<summary><strong>2026-11（26–42 / 42）</strong> · 17 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;10 | [Gemini 4 Carbon 正式开放](../../../articles/google/2026/5b4c18faabadfb3802c4/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available) |
 | 2026&#8209;11&#8209;10 | [Gmail 的 Gemini 功能扩展至更多 Google Workspace 用户](../../../articles/google/2026/3c0619d441f7939574c4/README.md) | [↗](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html) |
 | 2026&#8209;11&#8209;10 | [推出多模态知识代理基准MKA](../../../articles/google/2026/2ffd7e8cb1f550c679e6/README.md) | [↗](https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark) |

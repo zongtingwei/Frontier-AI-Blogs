@@ -6,6 +6,10 @@ Source: https://openai.com/index/astra-for-law
 
 Our most powerful model, configured into a new AI foundation for law.
 
+## Astra for Law update
+
+For the latest availability and benchmarks, read the [November Astra for Law update](https://openai.com/index/astra-law-6-2/).
+
 Today, we’re introducing Astra for Law: a new foundation for law firms and legal technology companies to build AI products and workflows around their expertise. It combines GPT‑6 Astra, our latest and most powerful model, with settings, tools, and context tailored for professional legal work.
 
 API customers including Harvey and Legora will be able to build on Astra for Law, bringing this intelligence into their own products and workflows. As our frontier models advance, we’ll bring these legal capabilities to our latest models.

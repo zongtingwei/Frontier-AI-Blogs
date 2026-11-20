@@ -1,21 +1,28 @@
 ---
 article_id: a20bb63f4b1e2e3c6aaf
-source_content_hash: 404ad6c724f368ddc587f165351cc93ef7116b9d6e78d6f894361ad63408d1af
-generated_at: '2026-11-13T08:32:10+00:00'
+source_content_hash: 2ac9cf6715f363a86424dc8948ea70890945f99319b86517bb41b9c2a5e49a67
+generated_at: '2026-11-20T00:37:00+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 7083cbdb0d15ec
-source_anchor: We’re particularly looking for data that expresses human intention
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 2ac9cf6715f363a86424
+source_anchor: we'll work together with organizations to produce public and private
+  datasets
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-20T00:36:59+00:00'
+  source_content_hash: 2ac9cf6715f363a86424dc8948ea70890945f99319b86517bb41b9c2a5e49a67
+  reading_scope: full_text
 ---
 
-# OpenAI数据合作计划
+# OpenAI Data Partnerships 数据合作计划介绍
 
-文章介绍OpenAI数据合作计划，拟与组织共同建设公开及私有训练数据集，扩大模型对不同语言、文化和行业的理解。重点征集尚不易公开获取、能表达人的意图的大规模多模态数据，并提出协助数字化、结构化和清洗。合作分为公开训练档案与用于专有模型的私有数据集，同时明确不寻求敏感、个人或属于第三方的信息。
+博客介绍 OpenAI Data Partnerships 计划，与组织合作构建公开或私有数据集用于 AI 模型训练。当时已与冰岛政府及 Miðeind ehf 合作提升 GPT-4 的冰岛语能力，并与 Free Law Project 合作纳入法律文档。合作分为开源数据集与私有数据集两种方式，可处理文本、图像、音频、视频等多种模态，官方报告不接收含敏感、个人信息或第三方数据的数据集。
 
-**阅读价值：**帮助数据持有机构理解当时征集的数据类型、预处理支持与公开或私有合作路径，为评估数据合作提供问题清单。
+**阅读价值：**了解该计划的数据合作模式、合作案例及对数据类型和形式的要求，可用于参考组织与 AI 公司开展训练数据合作的思路。
 
-**证据与限制：**文章未披露具体授权合同、访问控制实现或模型收益的量化评估；私有数据仍用于模型训练，不能将其理解为不参与训练的存储方案。
+**证据与限制：**编辑注明确说明该计划当时不再接收提交，文中描述的合作方式与能力仅代表博客发布时的情况。冰岛语和法律文档合作成效仅为企业自报，未附独立评测结果。
 
 [原文](https://openai.com/index/data-partnerships)

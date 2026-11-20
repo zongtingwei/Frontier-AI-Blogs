@@ -1,0 +1,47 @@
+{
+  "id": "57620a6fd9354007040a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-20T00:33:48+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Email meeting guests from Google Calendar with the full capabilities of Gmail",
+  "published_at": "2026-11-19",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-3516434968688989380",
+  "aliases": [],
+  "feed_published_at": "2026-11-19",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-20T00:34:37+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-19",
+  "content_hash": "37e8259e17df5d7349fbeb82177d952b2dd47f8a8d956cf2659ed7505139d2c4",
+  "word_count": 634,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/email-meeting-guests-from-google-Calendar-with-the-full-capabilities-of-Gmail.html",
+  "last_checked_at": "2026-11-20T00:34:37+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "we’re updating the **Email guests** flow in Google Calendar on the web to open a native Gmail compose window directly from Calendar."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-20T00:34:37+00:00",
+  "content_updated_at": "2026-11-20T00:34:37+00:00",
+  "path": "articles/google/2026/57620a6fd9354007040a",
+  "classification_input_hash": "4dd8857066e09fd8a8e5822f61e6396a05834b6ab56632b2a3593853d72f1842"
+}

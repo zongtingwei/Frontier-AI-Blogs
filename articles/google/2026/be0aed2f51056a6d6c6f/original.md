@@ -46,9 +46,9 @@ Neon delivers high performance at a lower cost per task across third-party bench
 
 ![a chart showing AA Index v5.01 cost per task](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon__benchmarks__aa-in.width-1200.format-webp.webp) 
 
-## Built for fast, efficient, frontier-level cyber defense
+## Built for fast, low cost, frontier-level cyber defense
 
-As agentic coding scales, generating secure code from the start is critical. Gemini 4 Neon for cyber produces more secure code than Carbon across all easy, medium, and hard challenges on [AutoBaxBench](https://baxbench.com/autobaxbuilder/), achieving state-of-the-art on the hard tier (76%).
+As agentic coding scales, generating secure code from the start is critical. Gemini 4 Neon produces more secure code than Carbon across all easy, medium, and hard challenges on [AutoBaxBench](https://baxbench.com/autobaxbuilder/), achieving state-of-the-art on the hard tier (76%).
 
 Securing systems also means proactively finding flaws before attackers do. Penetration testing has served as a cornerstone of enterprise cybersecurity. On [WebExploitBench v1.2](https://agentcyberrange.io/), Neon is state-of-the-art (51.26%) at half the cost of competing large models.
 
