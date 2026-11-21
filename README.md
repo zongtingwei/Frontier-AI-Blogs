@@ -87,7 +87,6 @@ Google 包含 Gemini、Workspace 与 DeepMind；Qwen、混元和豆包包含各�
 
 [OpenAI](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=openai&kind=report) · [Anthropic](https://frontier-ai-blogs-zongtingwei.confidentgerbil.chatgpt.site/#browse?publisher=anthropic&kind=report)
 
-报告提供独立的中英文摘要和官方原文，PDF 已归档。
 
 ## 搜索与趋势
 
