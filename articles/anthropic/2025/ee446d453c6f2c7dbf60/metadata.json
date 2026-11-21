@@ -14,7 +14,7 @@
     "https://assets.claude.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf",
     "https://www-cdn.anthropic.com/6d8a8055020700718b0c49369f60816ba2a7c285.pdf"
   ],
-  "published_at": "2025-05-01",
+  "published_at": "2025-05-22",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/anthropic/2025/ee446d453c6f2c7dbf60",
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:30+00:00",
-  "last_checked_at": "2026-11-16T15:18:05+00:00",
+  "last_checked_at": "2026-11-21T03:31:44+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2026/psm",

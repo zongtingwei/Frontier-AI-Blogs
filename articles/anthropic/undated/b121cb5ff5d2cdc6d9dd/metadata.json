@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
-  "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
+  "final_url": "https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
   "aliases": [
+    "https://assets.claude.com/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf",
     "https://www-cdn.anthropic.com/files/4zrzovbb/website/dd5feddcb3b7d20aadda6af4093ac1fb0c9d419e.pdf"
   ],
   "published_at": null,
@@ -38,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:52+00:00",
-  "last_checked_at": "2026-11-13T15:06:53+00:00",
+  "last_checked_at": "2026-11-21T03:33:34+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2026/taste"

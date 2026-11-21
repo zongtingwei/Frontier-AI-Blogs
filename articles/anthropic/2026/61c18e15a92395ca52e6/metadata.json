@@ -5,7 +5,7 @@
   "kind": "model_report",
   "report_kind": "technical_report",
   "format": "pdf",
-  "title": "Appendix to 'Measuring AI agent autonomy in practice'",
+  "title": "Appendix to “Measuring AI agent autonomy in practice”",
   "description": null,
   "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/55e4d2de6eb39b3a9259c3f74843f86b1a12e265.pdf",
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:00+00:00",
-  "last_checked_at": "2026-11-16T15:20:05+00:00",
+  "last_checked_at": "2026-11-21T03:33:06+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/measuring-agent-autonomy"
@@ -52,7 +52,7 @@
   "file_updated_at": "2026-11-13T15:00:00+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "We took a random sample of 998,481 tool calls from our public API"
+    "llm": "You are analyzing an action taken by an AI agent -- specifically, a tool call -- to understand how agents are being deployed in the real world."
   },
-  "classification_input_hash": "41d75abee85075abcdf9724db6a48a513bcb88f9666c31f4cda6a063b2be6be8"
+  "classification_input_hash": "a277420a0d1bdcab2f0e436cfe6d4bf5e14d3ac04f89f1f714af24f8264d99f3"
 }

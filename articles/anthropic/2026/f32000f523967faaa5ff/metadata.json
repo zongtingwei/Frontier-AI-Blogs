@@ -1,0 +1,59 @@
+{
+  "id": "f32000f523967faaa5ff",
+  "publisher": "anthropic",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
+  "description": null,
+  "url": "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf",
+  "canonical_url": "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf",
+  "final_url": "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf",
+  "aliases": [
+    "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf"
+  ],
+  "published_at": "2026-10-22",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/anthropic/2026/f32000f523967faaa5ff",
+  "content_hash": "221997b4266b39715509876480bd686bd9c8fb2b338fb92e54c3b05bee953e0f",
+  "file_hash": "96abe7c2eb1e6e5c9243190f2b64636c70e6609d9c07672c420a532c50f36135",
+  "file_path": "files/96abe7c2eb1e6e5c9243190f2b64636c70e6609d9c07672c420a532c50f36135.pdf",
+  "pages": 6,
+  "extraction_quality": {
+    "pages": 6,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "96abe7c2eb1e6e5c9243190f2b64636c70e6609d9c07672c420a532c50f36135",
+      "content_hash": "221997b4266b39715509876480bd686bd9c8fb2b338fb92e54c3b05bee953e0f",
+      "path": "files/96abe7c2eb1e6e5c9243190f2b64636c70e6609d9c07672c420a532c50f36135.pdf",
+      "archived_at": "2026-11-21T03:35:37+00:00"
+    }
+  ],
+  "word_count": 2284,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-21T03:27:54+00:00",
+  "first_archived_at": "2026-11-21T03:35:37+00:00",
+  "last_checked_at": "2026-11-21T03:35:37+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://www.anthropic.com/research/formal-verification"
+  ],
+  "content_updated_at": "2026-11-21T03:35:37+00:00",
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-21T03:35:37+00:00",
+  "tag_evidence": {
+    "llm": "Claude ended up writing around one billion lines of Rocq proofs in this project in its attempt to prove a few hundred OSS Fuzz entry points ASan-crash-free.",
+    "productivity": "We asked Claude to develop an interpreter for a realistic fragment of Python in safe Rust, and to prove it using formal semantics"
+  },
+  "classification_input_hash": "c026cbf8acd8d5c850e386c1d05940c3287debe5846695525e76c9e5ae1d4858"
+}

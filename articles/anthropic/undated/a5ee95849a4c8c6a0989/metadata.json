@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf",
-  "final_url": "https://www-cdn.anthropic.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf",
+  "final_url": "https://assets.claude.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/71876fabef0f0ed4/original/reasoning_models_paper.pdf",
+    "https://assets.claude.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf",
     "https://www-cdn.anthropic.com/b9ca6db27f02a9ddf0d4fdb51b26432c99a27be0.pdf"
   ],
   "published_at": null,
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:19+00:00",
-  "last_checked_at": "2026-11-13T15:06:39+00:00",
+  "last_checked_at": "2026-11-21T03:33:12+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/reasoning-models-dont-say-think"

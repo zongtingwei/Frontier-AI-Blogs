@@ -11,8 +11,8 @@ source_anchor: We took a random sample of 998,481 tool calls from our public API
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:56:46+00:00'
-  input_hash: ccc9f01f6424cee9f7efc151a7c5030ccb93874b6e5f8b438fa729db7831a946
+  checked_at: '2026-11-21T03:37:51+00:00'
+  input_hash: c4971becc348bf9040ee9dfda3ae4a4f4b6fe3fd7ef8427e3aaf6c3fe36f64fc
 ---
 
 # Appendix to Measuring AI Agent Autonomy in Practice: Classification Methods and Human Validation

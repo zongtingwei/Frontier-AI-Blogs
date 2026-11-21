@@ -3,9 +3,9 @@
   "publisher": "anthropic",
   "source": "model-reports",
   "kind": "model_report",
-  "report_kind": "system_card",
+  "report_kind": "model_card",
   "format": "pdf",
-  "title": "Claude 2 System Card",
+  "title": "Model Card and Evaluations for Claude Models",
   "description": null,
   "url": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/bd2a28d2535bfb0494cc8e2a3bf135d2e7523226/Model-Card-Claude-2.pdf",
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:53:08+00:00",
-  "last_checked_at": "2026-11-13T15:06:11+00:00",
+  "last_checked_at": "2026-11-21T03:31:47+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/claude-2",
@@ -48,15 +48,13 @@
   ],
   "content_updated_at": "2026-11-13T14:58:30+00:00",
   "tags": [
-    "llm",
-    "productivity"
+    "llm"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:53:08+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "Both Claude 2 and previous Claude models are general purpose large language models.",
-    "productivity": "Claude is often used to turn long, complex natural language documents into structured data formats."
+    "llm": "This report includes the model card [1] for Claude models, focusing on Claude 2, along with the results of a range of safety, alignment, and capabilities evaluations."
   },
-  "classification_input_hash": "8a61095d252954ef64969898f5e8aab70b078d4ef0bfc53071c51d1e68bb434b"
+  "classification_input_hash": "9f6ae77344f630b99c24446f568777a94e245e1b835634acd8974d9621f0ce63"
 }

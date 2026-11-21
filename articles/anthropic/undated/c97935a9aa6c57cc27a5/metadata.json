@@ -5,7 +5,7 @@
   "kind": "model_report",
   "report_kind": "technical_report",
   "format": "pdf",
-  "title": "Appendix to “Enabling independent research on how people use Claude”",
+  "title": "Appendix to Enabling Independent Research on How People Use Claude",
   "description": null,
   "url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf",
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:43+00:00",
-  "last_checked_at": "2026-11-16T15:19:47+00:00",
+  "last_checked_at": "2026-11-21T03:32:54+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/enabling-independent-research"
@@ -54,5 +54,5 @@
   "tag_evidence": {
     "llm": "Anthropic Insights works by having Claude read a sample of conversations and answer a fixed set of researcher-written questions about each one"
   },
-  "classification_input_hash": "5cf9a05db7c99e01ff4d202077518bc62d16c8dd5075900e42faa4dc933e7bd9"
+  "classification_input_hash": "02d9263fddc9bedf988db7a2718ba8205309e9cdb2b1164bd553c36e37065fe4"
 }

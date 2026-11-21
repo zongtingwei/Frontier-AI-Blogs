@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
-  "final_url": "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
+  "final_url": "https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/ec212e6566a0d47/original/Disrupting-the-first-reported-AI-orchestrated-cyber-espionage-campaign.pdf",
+    "https://assets.claude.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf",
     "https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf"
   ],
   "published_at": "2025-11-17",
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:58:28+00:00",
-  "last_checked_at": "2026-11-13T15:06:10+00:00",
+  "last_checked_at": "2026-11-21T03:31:44+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/news/2028-ai-leadership",

@@ -9,7 +9,7 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf",
-  "final_url": "https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf",
+  "final_url": "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf",
   "aliases": [
     "https://assets.claude.com/af5633c94ed2beb282f6a53c595eb437e8e7b630.pdf",
     "https://www-cdn.anthropic.com/af5633c94ed2beb282f6a53c595eb437e8e7b630/Many_Shot_Jailbreaking__2024_04_02_0936.pdf"
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:10+00:00",
-  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-21T03:33:03+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/many-shot-jailbreaking"

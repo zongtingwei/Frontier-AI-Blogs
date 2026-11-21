@@ -1,4 +1,4 @@
-# Formalizing Fermat's Last Theorem in Lean
+# Formalizing Fermat's Last Theorem in Lean: A timeline and selected excerpts from Claude's reasoning
 
 Source: https://www-cdn.anthropic.com/9e431dff043da6538d99d6c2d231b670aa3da263.pdf
 

@@ -1,0 +1,59 @@
+{
+  "id": "4d349c1fc276c5288cbb",
+  "publisher": "openai",
+  "source": "model-reports",
+  "kind": "model_report",
+  "report_kind": "technical_report",
+  "report_authority": "official_reference",
+  "format": "pdf",
+  "title": "MedChemBench: Evaluating complex multimodal reasoning in medicinal chemistry",
+  "description": null,
+  "url": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+  "canonical_url": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+  "final_url": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+  "aliases": [
+    "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf"
+  ],
+  "published_at": "2026-11-09",
+  "publication_label": null,
+  "date_source": "official_report",
+  "path": "articles/openai/2026/4d349c1fc276c5288cbb",
+  "content_hash": "10471dcf560b2448582fac2e306a4f4e3555406f601fa10ce8a57eae6346ccf1",
+  "file_hash": "2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165",
+  "file_path": "files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf",
+  "pages": 27,
+  "extraction_quality": {
+    "pages": 27,
+    "low_text_pages": []
+  },
+  "revisions": [
+    {
+      "file_hash": "2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165",
+      "content_hash": "10471dcf560b2448582fac2e306a4f4e3555406f601fa10ce8a57eae6346ccf1",
+      "path": "files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf",
+      "archived_at": "2026-11-21T03:35:43+00:00"
+    }
+  ],
+  "word_count": 11660,
+  "status": "archived",
+  "last_error": null,
+  "first_seen_at": "2026-11-21T03:27:56+00:00",
+  "first_archived_at": "2026-11-21T03:35:43+00:00",
+  "last_checked_at": "2026-11-21T03:35:43+00:00",
+  "resources": [],
+  "discovered_via": [
+    "https://openai.com/index/introducing-medchembench"
+  ],
+  "content_updated_at": "2026-11-21T03:35:43+00:00",
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "classification_method": "semantic_topics_v2",
+  "file_updated_at": "2026-11-21T03:35:43+00:00",
+  "tag_evidence": {
+    "life-sciences": "MedChemBench (MCB), a retrospective multimodal benchmark comprising 99 medicinal chemistry problems based on cases reported in recent papers and patents",
+    "llm": "We evaluated eleven GPT models at all reasoning effort settings available at the time of evaluation"
+  },
+  "classification_input_hash": "c5851e65992b44902fcd1eef883958353cdc98c3616246c045cd7ad4be17f873"
+}

@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://assets.anthropic.com/m/6d60bab0580089e2/original/Appendix-to-Measuring-political-bias-in-Claude.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf",
-  "final_url": "https://www-cdn.anthropic.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf",
+  "final_url": "https://assets.claude.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/6d60bab0580089e2/original/Appendix-to-Measuring-political-bias-in-Claude.pdf",
+    "https://assets.claude.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf",
     "https://www-cdn.anthropic.com/bb224ffec0bd87a4f885bd30b187606064a86ea5.pdf"
   ],
   "published_at": null,
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:02+00:00",
-  "last_checked_at": "2026-11-13T15:06:37+00:00",
+  "last_checked_at": "2026-11-21T03:33:06+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/political-even-handedness"

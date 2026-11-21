@@ -8,10 +8,10 @@ method: faithful_translation
 model: authorized logged-in Codex CLI
 source_anchor: Claude 2 was developed by Anthropic and released in July 2023.
 alignment_review:
-  model: authorized logged-in Codex CLI
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T15:58:13+00:00'
-  input_hash: 98e10a81f147bfc0cdd8bbbc1b7dad21e2257da49df267aeab4ba0c89cfc2a5a
+  checked_at: '2026-11-21T03:37:50+00:00'
+  input_hash: da25d13c2afe2e1f3c4ad6779132257b405ecec6c0fe98ca9e43c4c8b14f9330
 ---
 
 # Claude 2 System Card: Safety, Alignment, and Capability Evaluations

@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://assets.anthropic.com/m/1632cded0a125333/original/Contextual-Retrieval-Appendix-2.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf",
-  "final_url": "https://www-cdn.anthropic.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf",
+  "final_url": "https://assets.claude.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/1632cded0a125333/original/Contextual-Retrieval-Appendix-2.pdf",
+    "https://assets.claude.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf",
     "https://www-cdn.anthropic.com/5722e7658c9302d8b97a3238de1bb8e6afdf04b9.pdf"
   ],
   "published_at": null,
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:32+00:00",
-  "last_checked_at": "2026-11-13T15:06:27+00:00",
+  "last_checked_at": "2026-11-21T03:32:48+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/contextual-retrieval"

@@ -9,8 +9,9 @@
   "description": null,
   "url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
-  "final_url": "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf",
+  "final_url": "https://assets.claude.com/b514064af1408018e64b1ad24e7d5e75850b4ffd.pdf",
   "aliases": [
+    "https://assets.claude.com/b514064af1408018e64b1ad24e7d5e75850b4ffd.pdf",
     "https://www-cdn.anthropic.com/b514064af1408018e64b1ad24e7d5e75850b4ffd/Claude%20Opus%205%20System%20Card.pdf"
   ],
   "published_at": "2026-07-24",
@@ -40,7 +41,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:47+00:00",
-  "last_checked_at": "2026-11-13T15:06:46+00:00",
+  "last_checked_at": "2026-11-21T03:33:30+00:00",
   "resources": [],
   "discovered_via": [
     "https://claude.com/resources/articles/claude-in-chrome-generally-available"

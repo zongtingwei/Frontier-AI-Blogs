@@ -10,7 +10,7 @@
   "description": null,
   "url": "https://arxiv.org/pdf/2604.27470v1",
   "canonical_url": "https://arxiv.org/pdf/2604.27470v1",
-  "final_url": "https://arxiv.org/pdf/2604.27470",
+  "final_url": "https://arxiv.org/pdf/2604.27470v1",
   "aliases": [
     "https://arxiv.org/pdf/2604.27470",
     "https://arxiv.org/pdf/2604.27470v1"
@@ -40,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T15:05:15+00:00",
   "first_archived_at": "2026-11-13T15:07:20+00:00",
-  "last_checked_at": "2026-11-13T15:07:28+00:00",
+  "last_checked_at": "2026-11-21T03:34:03+00:00",
   "resources": [],
   "discovered_via": [
     "https://openai.com/index/health-in-chatgpt",

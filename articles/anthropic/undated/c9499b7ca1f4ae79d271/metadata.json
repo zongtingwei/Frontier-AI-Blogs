@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://assets.anthropic.com/m/6d46dac66e1a132a/original/Agentic_Misalignment_Appendix.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/6864c9b2d4a2abf9acce9913d4ec46d1e26b8d0e.pdf",
-  "final_url": "https://www-cdn.anthropic.com/6864c9b2d4a2abf9acce9913d4ec46d1e26b8d0e.pdf",
+  "final_url": "https://assets.claude.com/6864c9b2d4a2abf9acce9913d4ec46d1e26b8d0e.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/6d46dac66e1a132a/original/Agentic_Misalignment_Appendix.pdf",
+    "https://assets.claude.com/6864c9b2d4a2abf9acce9913d4ec46d1e26b8d0e.pdf",
     "https://www-cdn.anthropic.com/6864c9b2d4a2abf9acce9913d4ec46d1e26b8d0e.pdf"
   ],
   "published_at": null,
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:26+00:00",
-  "last_checked_at": "2026-11-13T15:18:24+00:00",
+  "last_checked_at": "2026-11-21T03:32:19+00:00",
   "resources": [],
   "discovered_via": [
     "https://alignment.anthropic.com/2025/openai-findings",

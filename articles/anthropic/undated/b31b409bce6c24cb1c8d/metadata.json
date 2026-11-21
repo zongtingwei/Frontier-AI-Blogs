@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://assets.anthropic.com/m/74342f2c96095771/original/Natural-emergent-misalignment-from-reward-hacking-paper.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/daad4360a8bdc707f8b22e3e745796ba27e57fb3.pdf",
-  "final_url": "https://www-cdn.anthropic.com/daad4360a8bdc707f8b22e3e745796ba27e57fb3.pdf",
+  "final_url": "https://assets.claude.com/daad4360a8bdc707f8b22e3e745796ba27e57fb3.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/74342f2c96095771/original/Natural-emergent-misalignment-from-reward-hacking-paper.pdf",
+    "https://assets.claude.com/daad4360a8bdc707f8b22e3e745796ba27e57fb3.pdf",
     "https://www-cdn.anthropic.com/daad4360a8bdc707f8b22e3e745796ba27e57fb3.pdf"
   ],
   "published_at": null,
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:48+00:00",
-  "last_checked_at": "2026-11-13T15:06:31+00:00",
+  "last_checked_at": "2026-11-21T03:32:56+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/emergent-misalignment-reward-hacking"

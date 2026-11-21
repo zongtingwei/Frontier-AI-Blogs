@@ -2,7 +2,7 @@
 
 [OpenAI reports](../../../../indexes/en/openai/reports.md) · [Archived PDF](files/d40d91ae00d744f6f4d981750c8bd14be1bb217b236afe3b464e77405204b277.pdf?raw=1) · [Extracted text](original.md) · [Chinese summary](README.md)
 
-Report date:  2025-08-13
+Report date:  2025-08-07
 
 Published on August 13, 2025, the report describes GPT-5 as a unified system of fast models, gpt-5-main and gpt-5-main-mini, reasoning models, gpt-5-thinking and its mini, nano and pro versions, and a real-time router, with reinforcement learning for reasoning-model training and safe-completions training that prioritizes safe outputs over binary refusal. Reported results include hallucination rates 65% lower for gpt-5-thinking than OpenAI o3 and 26% lower for gpt-5-main than GPT-4o, an offline sycophancy score falling from GPT-4o's 0.145 to 0.052 and a 69% reduction in sycophancy among free users in early A/B testing, CoT-monitored deception falling from approximately 4.8% for o3 to 2.1%, and HealthBench Hard performance rising from o3's 31.6% to 46.2%. The report precautionarily classifies gpt-5-thinking's biological and chemical capabilities as High under the Preparedness Framework and deploys model training, two-layer system-level monitoring, account enforcement and API safety_identifier protections, while cybersecurity and AI self-improvement remain below High; external evaluators including SecureBio, Pattern Labs, METR, Apollo Research, Microsoft's red team and UK AISI found a small number of jailbreaks, but overall risk was considered sufficiently mitigated.
 

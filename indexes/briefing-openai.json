@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T03:24:05+00:00",
+  "generated_at": "2026-11-21T03:49:34+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-11-21T03:11:55+00:00",
@@ -1175,6 +1175,33 @@
       "summary_en_path": "articles/openai/2026/0998a08dbbc122aacc34/README.en.md"
     },
     {
+      "id": "4d349c1fc276c5288cbb",
+      "source": "model-reports",
+      "title": "MedChemBench: Evaluating complex multimodal reasoning in medicinal chemistry",
+      "description": null,
+      "published_at": "2026-11-09",
+      "first_seen_at": "2026-11-21T03:27:56+00:00",
+      "content_updated_at": "2026-11-21T03:35:43+00:00",
+      "canonical_url": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+      "content_hash": "10471dcf560b2448582fac2e306a4f4e3555406f601fa10ce8a57eae6346ccf1",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "path": "articles/openai/2026/4d349c1fc276c5288cbb",
+      "word_count": 11660,
+      "kind": "model_report",
+      "report_kind": "technical_report",
+      "file_path": "files/2a978f23c7ccd80d4a21267cf8168de171d9eb34a829ca2608a4b9deeb3f4165.pdf",
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/index/introducing-medchembench"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/4d349c1fc276c5288cbb/README.md",
+      "summary_en_path": "articles/openai/2026/4d349c1fc276c5288cbb/README.en.md"
+    },
+    {
       "id": "fcd2fb82d694530d891b",
       "source": "model-reports",
       "title": "LifeVal: Evaluating AI Model Performance on Personalized Agentic Consumer Tasks",
@@ -1343,17 +1370,17 @@
       "description": null,
       "published_at": "2026-10-15",
       "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:54+00:00",
+      "content_updated_at": "2026-11-21T03:28:02+00:00",
       "canonical_url": "https://deploymentsafety.openai.com/gpt-live-1-1/gpt-live-1-1.pdf",
-      "content_hash": "93a5fbf8f818b761a3ccf4aec038e0d9a9136f3249fe6c9c0dbf6938397c1ee6",
+      "content_hash": "f7fa958d6e51a0e8fab49dbd97be44250f5f273c1dc418078729c3f1790e75d3",
       "tags": [
         "llm"
       ],
       "path": "articles/openai/2026/964b2068a9218737f13d",
-      "word_count": 756,
+      "word_count": 2254,
       "kind": "model_report",
       "report_kind": "system_card",
-      "file_path": "files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf",
+      "file_path": "files/0660b7f61b7e87e1efd33b44027cbd7b0d40495f491cd235184332a3792bf9d8.pdf",
       "publication_label": null,
       "related_blogs": [
         "https://deploymentsafety.openai.com/",
@@ -2170,33 +2197,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/9132f50381d1e71efd5a/README.md",
       "summary_en_path": "articles/openai/2026/9132f50381d1e71efd5a/README.en.md"
-    },
-    {
-      "id": "e5553c7f30a92455f670",
-      "source": "model-reports",
-      "title": "GPT-5.3 Instant System Card",
-      "description": null,
-      "published_at": "2026-03-02",
-      "first_seen_at": "2026-11-13T14:51:44+00:00",
-      "content_updated_at": "2026-11-13T14:51:54+00:00",
-      "canonical_url": "https://deploymentsafety.openai.com/gpt-5-3-instant/gpt-5-3-instant.pdf",
-      "content_hash": "cae49ec3d218e62a9db9528a19bfd943ee84567b269ddd98d4aed085cf9b9331",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/e5553c7f30a92455f670",
-      "word_count": 1112,
-      "kind": "model_report",
-      "report_kind": "system_card",
-      "file_path": "files/a20601d492338d06ea98b8f2a075bbcd4d732367edbb5dc776d11069076c4087.pdf",
-      "publication_label": null,
-      "related_blogs": [
-        "https://deploymentsafety.openai.com/",
-        "https://deploymentsafety.openai.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/e5553c7f30a92455f670/README.md",
-      "summary_en_path": "articles/openai/2026/e5553c7f30a92455f670/README.en.md"
     }
   ]
 }

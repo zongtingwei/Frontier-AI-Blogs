@@ -18,15 +18,13 @@
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/openai/2026/964b2068a9218737f13d",
-  "content_hash": "93a5fbf8f818b761a3ccf4aec038e0d9a9136f3249fe6c9c0dbf6938397c1ee6",
-  "file_hash": "c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b",
-  "file_path": "files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf",
-  "pages": 9,
+  "content_hash": "f7fa958d6e51a0e8fab49dbd97be44250f5f273c1dc418078729c3f1790e75d3",
+  "file_hash": "0660b7f61b7e87e1efd33b44027cbd7b0d40495f491cd235184332a3792bf9d8",
+  "file_path": "files/0660b7f61b7e87e1efd33b44027cbd7b0d40495f491cd235184332a3792bf9d8.pdf",
+  "pages": 10,
   "extraction_quality": {
-    "pages": 9,
-    "low_text_pages": [
-      1
-    ]
+    "pages": 10,
+    "low_text_pages": []
   },
   "revisions": [
     {
@@ -34,28 +32,34 @@
       "content_hash": "93a5fbf8f818b761a3ccf4aec038e0d9a9136f3249fe6c9c0dbf6938397c1ee6",
       "path": "files/c17cb053897b4b00409ff52daefbaf79df1ce4806a0db44463bf9c0c52d6356b.pdf",
       "archived_at": "2026-11-13T14:51:54+00:00"
+    },
+    {
+      "file_hash": "0660b7f61b7e87e1efd33b44027cbd7b0d40495f491cd235184332a3792bf9d8",
+      "content_hash": "f7fa958d6e51a0e8fab49dbd97be44250f5f273c1dc418078729c3f1790e75d3",
+      "path": "files/0660b7f61b7e87e1efd33b44027cbd7b0d40495f491cd235184332a3792bf9d8.pdf",
+      "archived_at": "2026-11-21T03:28:02+00:00"
     }
   ],
-  "word_count": 756,
+  "word_count": 2254,
   "status": "archived",
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:44+00:00",
   "first_archived_at": "2026-11-13T14:51:54+00:00",
-  "last_checked_at": "2026-11-13T15:05:16+00:00",
+  "last_checked_at": "2026-11-21T03:28:02+00:00",
   "resources": [],
   "discovered_via": [
     "https://deploymentsafety.openai.com/",
     "https://deploymentsafety.openai.com/sitemap.xml"
   ],
-  "content_updated_at": "2026-11-13T14:51:54+00:00",
+  "content_updated_at": "2026-11-21T03:28:02+00:00",
   "tags": [
     "llm"
   ],
   "classification_method": "semantic_topics_v2",
-  "file_updated_at": "2026-11-13T14:51:54+00:00",
+  "file_updated_at": "2026-11-21T03:28:02+00:00",
   "report_authority": "official_hub",
   "tag_evidence": {
-    "llm": "Ouralignmentevaluationsmeasurethepropensityandcapabilityofour\nmodelstocircumventrestrictionsanddeceiveusers."
+    "llm": "At a high level, we built safeguards in largely the same way for the GPT-Live-1.1 models as for their predecessors, including training the models to respond safely and measuring performance on voice-specific evaluations"
   },
-  "classification_input_hash": "e886c4e582b98cad8a7393aca4769c55e943879352d5496e32b37ad6f255e799"
+  "classification_input_hash": "58e8d1d899ade84e775127d68a738bdbf877485830fb156861cdfcc0e67daea5"
 }

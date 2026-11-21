@@ -1,4 +1,4 @@
-# Appendix to “Enabling independent research on how people use Claude”
+# Appendix to Enabling Independent Research on How People Use Claude
 
 Source: https://www-cdn.anthropic.com/files/4zrzovbb/website/37b4cdc86d875d5bdfa7667782a2a7a4fecf1740.pdf
 

@@ -14,7 +14,7 @@
     "https://arxiv.org/pdf/2601.03267",
     "https://deploymentsafety.openai.com/gpt-5"
   ],
-  "published_at": "2025-08-13",
+  "published_at": "2025-08-07",
   "publication_label": null,
   "date_source": "official_report",
   "path": "articles/openai/2025/6513591129c176d94b53",
@@ -39,7 +39,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:44+00:00",
   "first_archived_at": "2026-11-13T14:52:53+00:00",
-  "last_checked_at": "2026-11-13T15:07:46+00:00",
+  "last_checked_at": "2026-11-21T03:44:04+00:00",
   "resources": [],
   "discovered_via": [
     "https://deploymentsafety.openai.com/",

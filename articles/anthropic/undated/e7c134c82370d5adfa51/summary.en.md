@@ -11,8 +11,8 @@ source_anchor: The proof took about eleven days and proved Fermat’s Last Theor
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-16T15:56:46+00:00'
-  input_hash: fafe4871397b8192d3b16d928b860c356a41350df080687c09936da63fe015a2
+  checked_at: '2026-11-21T03:37:50+00:00'
+  input_hash: da14211b783535a727775ecee49d03ef702945cbc0ec0716e0f4704de8821163
 ---
 
 # Formalizing Fermat's Last Theorem in Lean with Claude: An Anthropic Technical Report

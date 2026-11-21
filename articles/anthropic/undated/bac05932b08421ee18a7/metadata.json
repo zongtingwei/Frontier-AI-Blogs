@@ -9,7 +9,7 @@
   "description": null,
   "url": "https://www.anthropic.com/claude-opus-4-7-system-card",
   "canonical_url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
-  "final_url": "https://www-cdn.anthropic.com/037f06850df7fbe871e206dad004c3db5fd50340/Claude%20Opus%204.7%20System%20Card.pdf",
+  "final_url": "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
   "aliases": [
     "https://assets.claude.com/037f06850df7fbe871e206dad004c3db5fd50340.pdf",
     "https://www-cdn.anthropic.com/037f06850df7fbe871e206dad004c3db5fd50340/Claude%20Opus%204.7%20System%20Card.pdf",
@@ -47,7 +47,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:54:18+00:00",
-  "last_checked_at": "2026-11-13T15:06:27+00:00",
+  "last_checked_at": "2026-11-21T03:32:44+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/institute/recursive-self-improvement",

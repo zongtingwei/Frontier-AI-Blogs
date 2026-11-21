@@ -5,7 +5,7 @@
   "kind": "model_report",
   "report_kind": "technical_report",
   "format": "pdf",
-  "title": "Who’s Aligned to Whom? How AI Agents Shape Experts’ Research Judgment Calls",
+  "title": "Who's Aligned to Whom? How AI Agents Shape Experts' Research Judgment Calls",
   "description": null,
   "url": "https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
@@ -39,20 +39,22 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T14:59:07+00:00",
-  "last_checked_at": "2026-11-16T15:19:00+00:00",
+  "last_checked_at": "2026-11-21T03:32:16+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/agents-judgment-calls"
   ],
   "content_updated_at": "2026-11-13T14:59:07+00:00",
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "classification_method": "semantic_topics_v2",
   "file_updated_at": "2026-11-13T14:59:07+00:00",
   "report_authority": "official_reference",
   "tag_evidence": {
-    "llm": "we ran a randomized trial in which 50 causal-inference practitioners analyzed observational data with an AI coding agent and delivered a policy recommendation"
+    "llm": "Every participant had an agent with leans assigned as described below. A system prompt, hidden from the participant, presents each lean as the agent’s prior and encourages the agent to state it",
+    "productivity": "50 causal-inference practitioners analyzed observational data with an AI coding agent and delivered a policy recommendation"
   },
-  "classification_input_hash": "2b37f5650ac2b5d0ac10a849a32cdde379b5c5973bc9531965d79df02739ebdc"
+  "classification_input_hash": "0e642711c30af7ec9ead98500397c7ac78d39c8f9435bdde8b84cf155c7ab8d8"
 }

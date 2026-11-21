@@ -39,9 +39,10 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:18:23+00:00",
-  "last_checked_at": "2026-11-13T15:18:23+00:00",
+  "last_checked_at": "2026-11-21T03:30:18+00:00",
   "resources": [],
   "discovered_via": [
+    "https://deepmind.google/blog/challenges-in-detoxifying-language-models",
     "https://openai.com/index/better-language-models",
     "https://openai.com/index/clip",
     "https://openai.com/index/gpt-2-6-month-follow-up",

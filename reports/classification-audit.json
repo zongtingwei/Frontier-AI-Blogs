@@ -1,176 +1,49 @@
 {
-  "checked_at": "2026-11-21T03:22:18+00:00",
-  "scope": "blogs",
-  "total": 9760,
-  "reviewed": 9760,
+  "checked_at": "2026-11-21T03:48:00+00:00",
+  "scope": "all",
+  "total": 10449,
+  "reviewed": 10449,
   "pending": 0,
-  "changed": 30,
+  "changed": 5,
   "topics": {
-    "llm": 2724,
-    "productivity": 6060,
-    "life-sciences": 463
+    "llm": 3226,
+    "productivity": 6159,
+    "life-sciences": 519
   },
   "changes": [
     {
-      "article_id": "db9d0913513df69e6eee",
-      "title": "How AI is expanding what people do at work",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f3fc54cd1d78c100d666",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e063daae6225e1569539",
-      "title": "From assistance to execution: How enterprises put AI to work",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5c8d75ef9c12c0596113",
-      "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3d99cf87d464b7af5461",
-      "title": "How agents are transforming work",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5e4fb8bc5ba7d5283e6b",
-      "title": "How countries can end the capability overhang",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "bc32444a81aa8a8c9a85",
-      "title": "How people are using ChatGPT",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "1667df8c425045fb8a67",
-      "title": "AI is becoming a first hire for small businesses",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "247324a6d137edef9b4c",
-      "title": "Mapping Europe’s AI Workforce Opportunity",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "068c9bc43551fee5154c",
-      "title": "How ChatGPT adoption has expanded",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4bdc56229cf5752d46e3",
-      "title": "Scaling social science research",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "48e9458551fc40d272a0",
-      "title": "The state of enterprise AI",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f6a301346a05e615cdbc",
-      "title": "LLMs are making formal software verification feasible at a much larger scale",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "6262633bf72808700d3f",
-      "title": "How ChatGPT adoption broadened in early 2026",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "b2aefc7235edebc9491a",
-      "title": "Introducing Hy4 flash: Ultimate cost-efficiency for everyday productivity",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "d91fd06de7b8771ee8ad",
-      "title": "Science at the frontier",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "58da586369f33999eb92",
-      "title": "Research acceleration: The jagged frontier",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "93cf5219423968c027a9",
-      "title": "Introducing Stitch Loop: A new way to build and evolve products",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "7ad44f990f0c53ef2e2a",
-      "title": "Combatting adversarial distillation",
+      "article_id": "964b2068a9218737f13d",
+      "title": "GPT-Live-1.1 system card",
       "before": [],
       "after": [
         "llm"
       ]
     },
     {
-      "article_id": "8145fefb47ff1ca9fa55",
-      "title": "Hebbia sees improvements in financial research with GPT‑6 Astra",
+      "article_id": "48080cce0db50aec8d61",
+      "title": "Model Card and Evaluations for Claude Models",
+      "before": [
+        "llm",
+        "productivity"
+      ],
+      "after": [
+        "llm"
+      ]
+    },
+    {
+      "article_id": "56281a4fb40d9f880bea",
+      "title": "Who's Aligned to Whom? How AI Agents Shape Experts' Research Judgment Calls",
+      "before": [
+        "llm"
+      ],
+      "after": [
+        "llm",
+        "productivity"
+      ]
+    },
+    {
+      "article_id": "f32000f523967faaa5ff",
+      "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
       "before": [],
       "after": [
         "llm",
@@ -178,89 +51,12 @@
       ]
     },
     {
-      "article_id": "c1a2af93db54bfcf7c21",
-      "title": "Can AI help scientists identify promising drug candidates?",
+      "article_id": "4d349c1fc276c5288cbb",
+      "title": "MedChemBench: Evaluating complex multimodal reasoning in medicinal chemistry",
       "before": [],
       "after": [
         "llm",
         "life-sciences"
-      ]
-    },
-    {
-      "article_id": "a7656926765155cf4a82",
-      "title": "How I stay in the flow with Ultrafast",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "53667231565195567351",
-      "title": "Time awareness and async input for personal agents",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "5210dce3e890715a43c1",
-      "title": "Speeding up new medicine discovery",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity",
-        "life-sciences"
-      ]
-    },
-    {
-      "article_id": "a573e493b1c5864da84d",
-      "title": "Re-engineering how a global enterprise builds itself",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "20a6c91a795bac88eb08",
-      "title": "How Watch Duty is using Gemini to get wildfire alerts out faster",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "3b9ccf30e91cbd984ba9",
-      "title": "Google Workspace Weekly Recap - November 20, 2026",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f181c6548f4fe6207634",
-      "title": "Google Vids now lets you reuse your media in video generation",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "e05ae4267631ddabb3ce",
-      "title": "Now available in beta: Collaborate in real-time on client-side encrypted (CSE) Google Docs",
-      "before": [],
-      "after": [
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "c98d8b161490da4c324a",
-      "title": "Google Workspace Studio support for Data Regions is now generally available",
-      "before": [],
-      "after": [
-        "productivity"
       ]
     }
   ]

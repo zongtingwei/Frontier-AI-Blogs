@@ -9,9 +9,10 @@
   "description": null,
   "url": "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
   "canonical_url": "https://www-cdn.anthropic.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf",
-  "final_url": "https://www-cdn.anthropic.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf",
+  "final_url": "https://assets.claude.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf",
   "aliases": [
     "https://assets.anthropic.com/m/18d20cca3cde3503/original/Values-in-the-Wild-Paper.pdf",
+    "https://assets.claude.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf",
     "https://www-cdn.anthropic.com/c16bed19d9e2653f2086345a88f3844d184e2e82.pdf"
   ],
   "published_at": null,
@@ -39,7 +40,7 @@
   "last_error": null,
   "first_seen_at": "2026-11-13T14:51:48+00:00",
   "first_archived_at": "2026-11-13T15:00:25+00:00",
-  "last_checked_at": "2026-11-13T15:06:43+00:00",
+  "last_checked_at": "2026-11-21T03:33:22+00:00",
   "resources": [],
   "discovered_via": [
     "https://www.anthropic.com/research/values-wild"
