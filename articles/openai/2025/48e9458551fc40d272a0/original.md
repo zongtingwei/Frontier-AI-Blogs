@@ -66,6 +66,19 @@ If you’d like to explore the full findings or learn how to bring AI into your 
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2025enterprise,
+  author = {{OpenAI Economic Research Team}},
+  title = {The State of Enterprise {AI}},
+  date = {2025-12},
+  year = {2025},
+  institution = {OpenAI},
+  type = {Report},
+  url = {https://cdn.openai.com/pdf/7ef17d82-96bf-4dd1-9df2-228f7f377a29/the-state-of-enterprise-ai_2025-report.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

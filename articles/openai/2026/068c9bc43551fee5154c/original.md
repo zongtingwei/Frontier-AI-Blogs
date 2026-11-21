@@ -38,6 +38,21 @@ Limited to languages with at least 1 million users active in June 2026. Each ser
 
 OpenAI Signals is an ongoing effort to ensure that researchers and policymakers have the best data at their fingertips to understand how AI is affecting and will impact the economy.
 
+## Author
+
+## Footnotes
+
+## Citation
+
+```
+@online{openaiecon2026adoption,
+  author = {{OpenAI Economic Research Team}},
+  title = {How {ChatGPT} adoption has expanded},
+  date = {2026-06-30},
+  year = {2026},
+  url = {https://openai.com/index/how-chatgpt-adoption-has-expanded/},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

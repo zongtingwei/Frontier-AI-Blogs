@@ -1,17 +1,17 @@
-# How agents are transforming work: Codex adoption trends
+# How agents are transforming work
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-06-25
 
-The article presents a study of how individuals, organizations, and OpenAI employees are shifting from short-turn chat interactions to delegating longer, cross-functional Codex tasks. OpenAI reports that in May 2026, 70.2% of sampled individual users made at least one request estimated to require more than an hour of human work, and that teams across OpenAI already do most AI use through Codex, with non-developer adoption growing faster. Business roles also use it for adjacent work like coding, data processing, and automation.
+OpenAI published an economic research working paper, "The Shift to Agentic AI: Evidence from Codex," summarizing usage trends over the past year based on internal and user data. Users have shifted toward long tasks corresponding to more than 30 minutes up to 8 hours of human work; OpenAI's internal departments, including non-technical ones like legal and recruiting, adopted Codex as their primary AI tool around April 2026; non-developer users grew 137 to 189 times starting August 2025; and more than a quarter of business function work involves coding or engineering.
 
 ## Practical use
 
-Serves as a reference for enterprises planning agent pilots, highlighting long-task delegation, non-technical role adoption, and cross-functional capability, while distinguishing adoption, token consumption, and actual output.
+Helps enterprises understand the actual adoption paths of agentic AI in workflows and its cross-department expansion patterns, providing reference data for workflow redesign, skills planning, and labor market research.
 
 ## Evidence and limitations
 
-Human work hours are task estimates, not measured time saved; token share and parallel runtime do not equal productivity, and patterns from OpenAI's internal frontier users may not represent typical enterprises.
+The data come mainly from OpenAI internally and Codex users, a frontier sample; task durations are estimates. Self-reported usage by enterprises is not evidence of efficiency or output gains, and applicability to the broader workforce is limited.
 
 [Source](https://openai.com/index/how-agents-are-transforming-work)

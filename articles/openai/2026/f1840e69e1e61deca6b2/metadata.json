@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:41.489Z",
+  "sitemap_lastmod": "2026-11-20T22:48:40.295Z",
   "title": "Modeling an AI jobs transition",
   "published_at": "2026-04-25",
-  "last_attempt_at": "2026-11-13T05:13:21+00:00",
+  "last_attempt_at": "2026-11-21T03:14:31+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/modeling-ai-jobs-transition",
@@ -23,24 +23,33 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "f37768a77e927b61d299acd4e04ae49ddd99f0c3477e46fa007315e4b5814a3f",
-  "word_count": 1021,
-  "tags": [
-    "productivity"
-  ],
-  "tag_evidence": {
-    "productivity": "AI can already draft contracts, summarize evidence, prepare financial analysis, write code, and create lesson materials"
-  },
+  "content_hash": "41a8de0010d7c82db367dc82f8b3250f5436fa9bad2c1e013dc0aecee8d7c8f4",
+  "word_count": 1085,
+  "tags": [],
+  "tag_evidence": {},
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/modeling-ai-jobs-transition",
-  "last_checked_at": "2026-11-13T05:13:23+00:00",
+  "last_checked_at": "2026-11-21T03:14:36+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:23+00:00",
-  "content_updated_at": "2026-11-13T05:13:23+00:00",
+  "content_updated_at": "2026-11-21T03:14:36+00:00",
   "path": "articles/openai/2026/f1840e69e1e61deca6b2",
   "feed_published_at": "2026-04-25",
-  "classification_input_hash": "179e36f25155f55d8f9f4d017c90e04d8c51826fec3bd187e7930cf97331aea3",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/the-ai-jobs-transition-framework_report.pdf",
+      "label": "Read the report (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-04-25",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "8c49f53adf521abaaf37cdfbd59048e8aa6151652a6f04d96432f0e954f831e5"
 }

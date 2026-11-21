@@ -1,0 +1,47 @@
+{
+  "id": "e05ae4267631ddabb3ce",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:13:45+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Now available in beta: Collaborate in real-time on client-side encrypted (CSE) Google Docs",
+  "published_at": "2026-11-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-5606316470010554387",
+  "aliases": [],
+  "feed_published_at": "2026-11-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-20",
+  "content_hash": "9c48ea451e5c728cd7b65452d4f16ea5475f096ce4104d598a4c7a697fffb68b",
+  "word_count": 448,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/now-available-in-beta-collaborate-in-real-time-on-client-side-encrypted-Google-Docs.html",
+  "last_checked_at": "2026-11-21T03:14:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "teams can write, edit, and comment together, live, just as they would in any other Google Doc—while their content stays encrypted with keys only they control"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:14+00:00",
+  "content_updated_at": "2026-11-21T03:14:14+00:00",
+  "path": "articles/google/2026/e05ae4267631ddabb3ce",
+  "classification_input_hash": "554b06046126b1cbb25eb624646f04d41d144c1cac2eec9f0d1c5e1798faa74d"
+}

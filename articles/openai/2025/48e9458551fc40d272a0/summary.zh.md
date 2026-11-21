@@ -1,22 +1,28 @@
 ---
 article_id: 48e9458551fc40d272a0
-source_content_hash: fd07e246e9d1b360a7c8cbb7e8dce264ce4bc94fffcbe138689d92712133232f
-generated_at: '2026-11-13T06:28:42+00:00'
+source_content_hash: 7a30c927bc0ae3f379c282915b1cd92cbf2f53e46571be136c9e28b43239652b
+generated_at: '2026-11-21T03:16:44+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 04cc55a7688e7c
-source_anchor: Workers report saving 40-60 minutes per day, with heavy users reporting
-  more than 10 hours per week.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7a30c927bc0ae3f379c2
+source_anchor: weekly messages in ChatGPT Enterprise increased roughly 8×, and the
+  average worker is sending 30% more messages
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-21T03:16:44+00:00'
+  source_content_hash: 7a30c927bc0ae3f379c282915b1cd92cbf2f53e46571be136c9e28b43239652b
+  reading_scope: full_text
 ---
 
-# 企业AI应用现状
+# OpenAI 企业 AI 现状 2025 报告介绍
 
-文章介绍OpenAI的企业AI报告，依据企业客户使用数据及覆盖近100家企业、9,000名员工的调查，分析采用规模、使用深度和员工感受。官方报告称，过去一年ChatGPT Enterprise周消息量约增至8倍，年内结构化工作流使用量增至19倍；75%的受访员工表示工作速度或质量得到改善，自报每天节省40至60分钟。文章还强调，高使用强度用户与企业更深入地整合AI，并将组织准备与实施能力视为部署重点。
+博客介绍 OpenAI 2025 年 12 月发布的企业 AI 现状报告，基于企业客户真实使用数据和覆盖近 100 家企业、9000 名员工的调查。报告称 ChatGPT Enterprise 周消息量一年增长约 8 倍，结构化工作流用量增长 19 倍，75% 受访员工表示 AI 提升了输出速度或质量，每日节省 40-60 分钟。
 
-**阅读价值：**可用于梳理企业AI采用的衡量维度，区分用户覆盖、使用频率、工作流整合和员工感知收益，为内部部署评估提供参照。
+**阅读价值：**了解企业 AI 采用的规模、增长数据与部门间应用情况，可用于组织部署规划和对标参考。
 
-**证据与限制：**数据来自OpenAI客户与其调查，不能代表所有企业；节省时间和质量改善主要是自报结果，使用强度与收益的关联不能证明因果，也不能直接换算为企业利润。
+**证据与限制：**数据来自 OpenAI 自家客户与自报调查，已经去标识化聚合，属于企业自报结果，非独立审计或对照实验；效率提升为主观报告，因果关系未经验证。
 
 [原文](https://openai.com/index/the-state-of-enterprise-ai-2025-report)

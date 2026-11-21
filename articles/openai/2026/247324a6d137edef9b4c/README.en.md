@@ -4,14 +4,14 @@
 
 Published: 2026-06-29
 
-OpenAI extended its AI jobs transition framework to the EU, combining the ESCO occupational classification with Eurostat employment data to analyze how occupational structures and institutions shape near-term work changes. The framework assigns roughly 12% of employment to possible AI-driven growth, 14% to higher automation potential, 27% to likely restructuring, and the remaining 47% to minimal near-term change. The report stresses differences in occupational structures across countries and recommends monitoring the transition using training, job vacancy, wage, and AI adoption data.
+OpenAI Economic Research released "The AI Jobs Transition Framework for the EU," extending its US framework to the EU using the ESCO occupational classification and Eurostat employment data to analyze likely near-term occupational changes from AI. It divides EU employment into four categories: about 12% likely to grow with AI, about 14% with high near-term automation potential, about 27% likely to be restructured, and 47% with little short-term change. Country patterns differ: Luxembourg, Sweden, and the Netherlands have higher shares in likely-growth occupations, while Germany, Greece, and Italy have larger employment shares in higher-automation-potential occupations.
 
 ## Practical use
 
-A reference for policymakers, employers, and educational institutions planning occupational monitoring and training resources, helping move discussion from aggregate employment figures to specific occupations and institutional contexts.
+Helps policymakers, businesses, and educators understand the four-category occupational framework and cross-country differences in the EU, to identify sources of transition pressure early and plan training or monitoring measures; the report's recommendations on strengthening labor market monitoring and national preparedness plans are also useful references.
 
 ## Evidence and limitations
 
-The four category shares are employment classifications under the framework, not unemployment rates, job-loss proportions, or employment forecasts. The policy recommendations are preliminary ideas, and actual impacts depend on adoption processes and local institutions.
+The report explicitly states the four categories are not employment forecasts but a planning map; the results are classification-based inferences from occupational structures and official data, without predicting specific timing or scale, and country differences reflect occupational structure rather than actual employment changes.
 
 [Source](https://openai.com/index/mapping-ai-jobs-transition-eu)

@@ -84,6 +84,8 @@ For more on this study, [read the complete paper(opens in a new window)](https:/
 
 César de la Fuente
 
+## Author
+
 ## Keep reading
 
 [View all](https://openai.com/news/)

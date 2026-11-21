@@ -46,6 +46,20 @@ These results highlight the importance of rewarding students for producing work 
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2026novices,
+  author = {Hemanth Asirvatham and Chiara Betti and Rachel Brown and Arnaldo Camuffo and Aaron Chatterji and Chiara Fumagalli and Alfonso Gambardella and Myriam Mariani and Abhinav Pandey and Steve Ramos and Giovanni Salvucci and Vladimir Simic},
+  title = {Training novices to think, or giving them {LLMs}? Evidence from an {RCT}},
+  date = {2026-08},
+  year = {2026},
+  institution = {Centre for Economic Policy Research},
+  type = {Working paper},
+  number = {21882},
+  url = {https://cdn.openai.com/pdf/novices-and-llm-august-2026.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

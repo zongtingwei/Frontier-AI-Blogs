@@ -1,30 +1,30 @@
 ---
 article_id: 5c8d75ef9c12c0596113
-source_content_hash: eeddd08a547f852ec9439f513edc49e6afe63257dd1c74ac6fb7cdc91c2a17b4
-source_summary_hash: b0c294b014c88380eb10eaf149834b244d65b4b9f54c342580ec4b8d3e0dd1bd
-generated_at: '2026-11-13T10:46:24+00:00'
+source_content_hash: 207ed32951995970645952d09befb91fed9d6d11ac5de453733614d21cf6295b
+source_summary_hash: c43a8412c5657df4a119dacd0b18c0f11d6496db76c1e3e1be90d3fd77f297ad
+generated_at: '2026-11-21T03:17:13+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Their idea variety matched that of students who completed only the
-  exercise.
+source_anchor: Students who received both ChatGPT access and the training showed both
+  effects.
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:50+00:00'
-  input_hash: e0e12358d44313e88e1f1d81f863405a4624c9982eebeb05d86b2d628ad68526
+  checked_at: '2026-11-21T03:18:06+00:00'
+  input_hash: 2044bdea1998b1945e1817689b6025544c5aca4bbcb510da9c6b909849fd2791
 ---
 
 # Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training
 
-The article describes a randomized experiment with over 1,000 first-year students at Bocconi University, grouped by class to compare GPT-4o access, causal-reasoning training, both combined, and a control condition. Students given ChatGPT access improved by nearly one point on a five-point scale, with more coherent answers and more ideas; training increased within-group idea variety but did not raise that scale score. The combined group gained both benefits, suggesting evaluation should attend to output quality, reasoning, and originality.
+Bocconi University researchers, working with OpenAI Economic Research, ran a randomized controlled experiment with over 1,000 first-year undergraduates writing marketing recommendations for the campus store. Students were randomly assigned to ChatGPT (GPT-4o) access, causal-reasoning training, both, or a control group. ChatGPT users scored nearly one point higher on a five-point scale, with more ideas, clearer logic, and answers closer to expert level; causal-reasoning training did not raise scores but produced more diverse and distinctive ideas and clearer explanations of why plans would succeed or fail. The effects were complementary, and students receiving both improved on the widest range of measures.
 
 ## Practical use
 
-Offers guidance for course design: combine AI use with causal-reasoning training, and supplement rubrics that measure only standard task completion with multidimensional evaluation.
+Provides empirical evidence for educators and education researchers that AI use and critical-thinking training are compatible, and suggests traditional grading rubrics may miss student originality, requiring adjustments to assignment and assessment design.
 
 ## Evidence and limitations
 
-The experiment was limited to one university and a single marketing-advice task; some metrics came from automated text analysis, so it cannot establish long-term learning gains, nor can within-group variety be equated with each student's individual creative ability.
+Results come from a single university and one marketing assignment with first-year undergraduates, and scoring relied on human raters and text analysis. The causal-reasoning training itself is unrelated to AI, and its effect was mainly on idea diversity; generalization to other disciplines or age groups remains unverified.
 
 [Source](https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training)

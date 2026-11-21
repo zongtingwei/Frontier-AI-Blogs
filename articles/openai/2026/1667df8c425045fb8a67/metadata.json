@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:58.767Z",
+  "sitemap_lastmod": "2026-11-20T22:40:22.524Z",
   "title": "AI is becoming a first hire for small businesses",
   "published_at": "2026-05-25",
-  "last_attempt_at": "2026-11-13T05:04:32+00:00",
+  "last_attempt_at": "2026-11-21T03:14:30+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/ai-first-hire-small-business",
@@ -23,24 +23,41 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "b1f7e89a1950cf37d775b2790a0e0a134d9b751946241ddd3db29004904fb073",
-  "word_count": 673,
+  "content_hash": "61cc7848352976ebc5d4bffa5bd722117f7e31facf3329251f79870f31283a47",
+  "word_count": 743,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Marketing and copywriting account for 26 percent of active entrepreneurs’ activity, followed by customer communication at 11 percent and legal and compliance questions at 10 percent"
+    "productivity": "A contractor might use ChatGPT to revise an estimate, explain a permitting requirement, produce website copy"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/ai-first-hire-small-business",
-  "last_checked_at": "2026-11-13T05:04:35+00:00",
+  "last_checked_at": "2026-11-21T03:14:35+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:04:35+00:00",
-  "content_updated_at": "2026-11-13T05:04:35+00:00",
+  "content_updated_at": "2026-11-21T03:14:35+00:00",
   "path": "articles/openai/2026/1667df8c425045fb8a67",
   "feed_published_at": "2026-05-25",
-  "classification_input_hash": "47c3d417bb587b675434fdd777750c1d221443415badee980d4b188eeb1d49b1",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/32153121-f87f-4320-a725-9c94ee8d9b30/empowering-entrepreneurship-in-chatgpt-report.pdf",
+      "label": "Read the report (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/32153121-f87f-4320-a725-9c94ee8d9b30/empowering-entrepreneurship-in-chatgpt-report.pdf",
+      "label": "OpenAI analysis ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-05-25",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "b0de80d410042a45132e193d7814f6c2cd8ce472f4e47faccd9a9955541ab6a3"
 }

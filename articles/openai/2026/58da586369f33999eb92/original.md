@@ -160,8 +160,6 @@ Going forward, we will continue to refine the methods underlying the metrics rep
 2. Leading indicators of research acceleration (i.e., detecting increases in uplift without needing to complete a full cycle of model development and evaluation)
 3. Trends in overall capabilities over time, and the effect of AI acceleration of research on those trends
 
-## Citation
-
 ## Authors
 
 ## Footnotes
@@ -169,6 +167,18 @@ Going forward, we will continue to refine the methods underlying the metrics rep
 1. 1 While the science of empirically measuring AI R&D acceleration is relatively young, it is rapidly growing across the research frontier. So far, Anthropic has independently released [three(opens in a new window)](https://www.anthropic.com/institute/recursive-self-improvement) [separate(opens in a new window)](https://www.anthropic.com/research/employment-at-anthropic) [reports(opens in a new window)](https://www.anthropic.com/institute/measuring-pace-of-ai-development) documenting how internal model deployments have accelerated the AI research process. Section 3.4.2 of the [Gemini 4 Argon Safety and Security Report(opens in a new window)](https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf) outlines empirically the growing share of AI-written code internally at Google DeepMind. In collaboration with Anthropic, METR released an [acceleration report(opens in a new window)](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/#executive-summary) estimating the amount that internal Claude models have accelerated the capabilities frontier.
 2. 2 We note that OpenAI researchers do not currently have agentic coding quotas. On August 21st, OpenAI internally deployed a temporary harness efficiency improvement. We found that this internal deployment coincided with a sharp decrease in input token utilization, which appears to have severely depressed the documented amount of internal token spend. This harness change was gradually reverted across internal deployments for reasons unrelated to spend starting on September 10th, and we find that token spend rapidly increases afterwards.
 
+## Citation
+
+```
+@techreport{openai2026researchacceleration,
+    author      = {{OpenAI}},
+    title       = {Research acceleration: The jagged frontier},
+    institution = {OpenAI},
+    type        = {Research report},
+    year        = {2026},
+    url         = {https://openai.com/index/research-acceleration-jagged-frontier/}
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

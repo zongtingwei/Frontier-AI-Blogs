@@ -4,14 +4,14 @@
 
 Published: 2026-10-22
 
-Anthropic and Theorem converted OSS-Fuzz fuzz testing into specifications and used Claude to prove, at the RISC-V binary level, that 239 entry points across 123 open-source libraries crash on no input under 64MB, producing about 180 million lines of Rocq proofs and fixing hundreds of bugs found along the way, including an out-of-bounds write triggered only by a specific ~20MB input and a reproduction of CVE-2026-56132. Other cases include proving Linux kernel zlib conforms to RFC 1950 using a self-built x86 semantics, and verifying a Rust Python interpreter with Verus, which matched CPython behavior on 99.95% of 1.7 million random programs. The post also reports that a shared workspace cut agent token consumption by 17%, and Opus 5.5 completed half of 36 verification tasks with about 40% fewer tokens than Opus 5.
+An Anthropic–Theorem experiment converted fuzz tests from Google OSS-Fuzz open-source libraries into specifications and used Claude to write Rocq formal proofs at the compiled RISC-V instruction level. Within weeks, Claude patched bugs it found in 239 entry points across 123 libraries and proved no crashes on inputs smaller than 64 MB, producing roughly 180 million lines of Rocq, and uncovered out-of-bounds reads/writes and other bugs fuzzing had missed. The post also reports spec validation for zlib and a Rust Python interpreter matching 99.95% of CPython behavior, and notes proofs are reusable and newer models use fewer tokens, amortizing cost.
 
 ## Practical use
 
-Developers can adopt the fuzz-testing-to-specification verification workflow and reuse the published Rocq proofs, RISC-V and Linux semantics, and Claude skills to verify their own code; security teams can learn a viable path to memory-safety proofs at the binary level and the boundaries of trusted components.
+Readers learn a concrete workflow and its constraints for turning existing test suites into formal specs and verifying real software at the binary level, plus released proofs, RISC-V and Linux semantics, and a Claude skill for evaluating or reproducing LLM-assisted formal verification.
 
 ## Evidence and limitations
 
-The proofs cover only single-threaded static RISC-V binaries, musl libc, inputs under 64MB, and the verified entry points, which does not mean the code is bug-free; trusted components like Rocq, the ISA, and OS semantics may still be wrong, ASan cannot detect all memory-safety issues, caller misuse of libraries is out of scope, and token costs are high. The zlib cases involve only a few libraries, and corner-case bugs found have not all been fixed upstream.
+Proofs cover only single-threaded static RISC-V binaries (musl libc) on Linux for specific safety properties, and rely on trusted components including fixed RISC-V and Linux process formal models, theorem statements, and the Rocq checker; verified-pass does not mean bug-free, specs may mismatch the real machine, not all entry points were verified, and ASan misses some memory safety issues. Token costs are high (hundreds of millions of tokens), and efficiency-improvement figures come from 36 small tasks.
 
 [Source](https://www.anthropic.com/research/formal-verification)

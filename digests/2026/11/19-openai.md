@@ -16,7 +16,7 @@
 | 2026&#8209;11&#8209;18 | [OpenAI介绍前沿AI风险管理：从训练到部署](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.md) | [↗](https://openai.com/index/managing-frontier-ai-risk) |
 | 2026&#8209;11&#8209;18 | [OpenAI 模型在芯片设计中的应用：Jalapeño 与 AMD 合作及 RISC-V 评测](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.md) | [↗](https://openai.com/index/advancing-chip-design-with-our-models) |
 | 2026&#8209;11&#8209;18 | [Codex 沙箱内部机制：基于操作系统层的文件与网络权限隔离](../../../articles/openai/2026/67952d9a918d2536a7bf/README.md) | [↗](https://openai.com/index/inside-the-codex-sandbox) |
-| 2026&#8209;11&#8209;18 | [OpenAI 发布研究加速更新报告：编码智能体在内部 AI 研发中的使用与成效](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
+| 2026&#8209;11&#8209;18 | [OpenAI研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
 | 2026&#8209;11&#8209;18 | [住友生命管理层推动团队采用 ChatGPT Enterprise 的案例](../../../articles/openai/2026/53d809d7420a3923e8ba/README.md) | [↗](https://openai.com/business/customer-stories/sumitomo-life) |
 | 2026&#8209;11&#8209;18 | [沉默共识：论人类优先权的让渡与坚守](../../../articles/openai/2026/184d931227f2504de1a3/README.md) | [↗](https://openai.com/index/the-silent-consensus) |
 

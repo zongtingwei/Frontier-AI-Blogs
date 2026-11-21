@@ -38,3 +38,15 @@ Overall, 2026Q1 data suggests ChatGPT is becoming a more mainstream tool: used b
 During the first quarter, the balance between work-related and non-work use on consumer accounts continued in line with past trends. Users appeared to leverage repeatable use cases.
 
 OpenAI Signals is an ongoing effort to ensure that researchers and policymakers have the best data at their fingertips to understand how AI is and will impact the economy.
+
+## Citation
+
+```
+@online{openaiecon2026q1adoption,
+  author = {{OpenAI Economic Research Team}},
+  title = {How {ChatGPT} adoption broadened in early 2026},
+  date = {2026-05-11},
+  year = {2026},
+  url = {https://openai.com/signals/research/2026q1-update/},
+}
+```

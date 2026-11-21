@@ -4,14 +4,14 @@
 
 Published: 2026-06-30
 
-Based on aggregated consumer-plan data from OpenAI Signals, the article reports changes in ChatGPT usage frequency, task coverage, and user composition: six months after signing up, users send about 50% more messages daily than initially, and the variety of tasks they try has doubled. Since July 2023, weekly active users have grown fastest in relative terms in Africa, Asia, and low-HDI countries; users with a primary non-English language now account for more than half of active users, and messages from users of typically female names also make up the global majority.
+OpenAI's economic research team uses aggregated OpenAI Signals data to describe usage trends for personal ChatGPT plans (Free, Go, Plus, Pro). Six months after registration, users send 50% more messages daily and double the number of task categories they try. Weekly active users have grown rapidly across all continents since July 2023, with the fastest relative growth in Africa and Asia and the highest growth in low human development index (HDI) countries; non-English users now exceed half, mainly Spanish, Portuguese, and Arabic speakers, and users inferred (by name) to typically have female names account for a global majority of usage.
 
 ## Practical use
 
-Useful for understanding regional, linguistic, and usage-depth differences in consumer AI adoption, and for reference on its definitions of active users, task breadth, and growth baselines.
+Gives researchers and policymakers an aggregated-data view of global AI adoption, useful for understanding usage depth, geographic and language distribution, and estimated gender trends.
 
 ## Evidence and limitations
 
-The analysis covers only consumer plans and excludes minors and other groups; the deep analysis uses a 0.1% user sample, name inference is not actual gender, and relative growth does not indicate absolute scale or economic gains.
+Depth and breadth analyses are based on a 0.1% sample of users registered between 2025-10-15 and 2026-05-01; gender estimates rely on a name-to-gender mapping since OpenAI does not collect gender; language growth analysis covers only languages with at least 1 million active users in June 2026; users under 18 and countries where ChatGPT does not operate are excluded.
 
 [Source](https://openai.com/index/how-chatgpt-adoption-has-expanded)

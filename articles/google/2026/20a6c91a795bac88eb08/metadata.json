@@ -1,0 +1,47 @@
+{
+  "id": "20a6c91a795bac88eb08",
+  "source": "google-gemini",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:13:05+00:00",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool",
+  "discovered_via": [
+    "https://blog.google/en-us/sitemap.xml"
+  ],
+  "sitemap_lastmod": "2026-11-20",
+  "aliases": [],
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "title": "How Watch Duty is using Gemini to get wildfire alerts out faster",
+  "published_at": "2026-11-20",
+  "date_source": "structured_metadata",
+  "modified_at": "2026-11-20",
+  "canonical_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool",
+  "description": "Watch Duty uses Google Gemini to transcribe fire radio into text, detecting wildfire dispatches in under 30 seconds. See how the tool saves lives.",
+  "author": {
+    "@type": "Person",
+    "name": "Eve Andersson"
+  },
+  "resources": [],
+  "resource_links": [],
+  "language": "en-us",
+  "content_hash": "45f896ed7c92645d2adad1efef927ea42bcf5c7d959e89e599047cdbddce4a3b",
+  "word_count": 678,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool",
+  "last_checked_at": "2026-11-21T03:14:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "translates specialized firefighting terminology into clean, searchable text"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:14+00:00",
+  "content_updated_at": "2026-11-21T03:14:14+00:00",
+  "path": "articles/google/2026/20a6c91a795bac88eb08",
+  "classification_input_hash": "696ae7689d64b0a905d8caedf8a8fed85782ab109e2b90a3f2a9f18c1b8e062d"
+}

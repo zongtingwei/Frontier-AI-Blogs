@@ -20,6 +20,21 @@ GABRIEL is available now as an [<u>open-source Python library</u>(opens in a new
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2026measurement,
+  author = {Hemanth Asirvatham and Elliott Mokski and Andrei Shleifer},
+  title = {{GPT} as a Measurement Tool},
+  date = {2026-02},
+  year = {2026},
+  institution = {National Bureau of Economic Research},
+  type = {Working paper},
+  number = {34834},
+  doi = {10.3386/w34834},
+  url = {https://cdn.openai.com/pdf/7517a586-5bfa-4b87-bd3d-6ea0e9e844c7/GPT-as-a-measurement-tool.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

@@ -1,0 +1,64 @@
+{
+  "id": "c1a2af93db54bfcf7c21",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:12:31+00:00",
+  "url": "https://openai.com/index/introducing-medchembench",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/release/",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/science/"
+  ],
+  "sitemap_lastmod": "2026-11-21T03:06:31.097Z",
+  "title": "Can AI help scientists identify promising drug candidates?",
+  "published_at": "2026-11-20",
+  "aliases": [],
+  "feed_published_at": "2026-11-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/introducing-medchembench",
+  "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
+  "author": null,
+  "resources": [
+    "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-20",
+  "content_hash": "8a2f027e1247fa541a63f5691fcd679ce5ec637a5c0d4ab9b22d7d543119bd06",
+  "word_count": 1209,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/introducing-medchembench",
+  "last_checked_at": "2026-11-21T03:14:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "life-sciences"
+  ],
+  "tag_evidence": {
+    "llm": "At the xhigh reasoning setting, GPT‑6.2 Astra earned 84.5% of the available credit, compared with 83.3% for GPT‑6 Astra",
+    "life-sciences": "a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:15+00:00",
+  "content_updated_at": "2026-11-21T03:14:15+00:00",
+  "path": "articles/openai/2026/c1a2af93db54bfcf7c21",
+  "classification_input_hash": "d71393f996d441f5adf5ca4e7344d8187f6626016f4cc1c335a704cbc191d684"
+}

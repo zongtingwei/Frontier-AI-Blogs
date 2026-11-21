@@ -71,7 +71,7 @@
 | 2026&#8209;10&#8209;23 | [英国 AISI 网络测试事件中的 Claude Mythos 5 对齐失效分析](../../../articles/anthropic/2026/e16222d83dd92652e281/README.md) | [↗](https://www.anthropic.com/research/alignment-assessment-ukaisi) |
 | 2026&#8209;10&#8209;23 | [Claude Enterprise 将 Cowork 与聊天整合为统一体验](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.md) | [↗](https://claude.com/resources/articles/unified-claude-enterprise) |
 | 2026&#8209;10&#8209;23 | [Claude Duet 的安全、隐私与信息安全保护](../../../articles/anthropic/2026/0c0b4fb70cfc16f629bc/README.md) | [↗](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security) |
-| 2026&#8209;10&#8209;22 | [Anthropic与Theorem用Claude对123个开源库做汇编级形式化验证](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
+| 2026&#8209;10&#8209;22 | [LLM 使大规模形式化软件验证可行：Claude 对 123 个开源库完成汇编级安全证明](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
 | 2026&#8209;10&#8209;22 | [将 Agent Skills 捐赠给 Agentic AI Foundation](../../../articles/anthropic/2026/bdc7b775ab8d2106278d/README.md) | [↗](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) |
 | 2026&#8209;10&#8209;22 | [完整 Claude Platform 当时登陆 Google Cloud](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.md) | [↗](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed) |
 | 2026&#8209;10&#8209;22 | [公开征集生命科学客座研究者](../../../articles/anthropic/2026/6950f6169e819866442d/README.md) | [↗](https://www.anthropic.com/news/open-call-guest-investigators-life-sciences) |

@@ -2,22 +2,22 @@
 
 [Anthropic 博客索引](README.md) · [全部博客](all.md) · [English](../../en/anthropic/productivity.md)
 
-共 709 篇中文摘要。
+共 712 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 282 |
+| [2026](#2026) | 283 |
 | [2025](#2025) | 98 |
 | [2024](#2024) | 14 |
 | [2023](#2023) | 10 |
-| [未标注日期](#未标注日期) | 305 |
+| [未标注日期](#未标注日期) | 307 |
 
 ## 2026
 
 <details>
-<summary>查看 282 篇博客</summary>
+<summary>查看 283 篇博客</summary>
 
 <details>
 <summary><strong>2026-11</strong> · 21 篇</summary>
@@ -49,7 +49,7 @@
 </details>
 
 <details>
-<summary><strong>2026-10（1–25 / 36）</strong> · 25 篇</summary>
+<summary><strong>2026-10（1–25 / 37）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -64,6 +64,7 @@
 | 2026&#8209;10&#8209;27 | [管理 Google Cloud 上 Claude Code 的成本并衡量投资回报](../../../articles/anthropic/2026/3043e32bee1c77986969/README.md) | [↗](https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud) |
 | 2026&#8209;10&#8209;26 | [扩展 Claude 面向非营利组织的支持](../../../articles/anthropic/2026/97442d8e30b73df323fc/README.md) | [↗](https://claude.com/resources/articles/expanding-claude-for-nonprofits) |
 | 2026&#8209;10&#8209;23 | [Claude Enterprise 将 Cowork 与聊天整合为统一体验](../../../articles/anthropic/2026/970f67a75a07d0df0726/README.md) | [↗](https://claude.com/resources/articles/unified-claude-enterprise) |
+| 2026&#8209;10&#8209;22 | [LLM 使大规模形式化软件验证可行：Claude 对 123 个开源库完成汇编级安全证明](../../../articles/anthropic/2026/f6a301346a05e615cdbc/README.md) | [↗](https://www.anthropic.com/research/formal-verification) |
 | 2026&#8209;10&#8209;22 | [完整 Claude Platform 当时登陆 Google Cloud](../../../articles/anthropic/2026/b9843ad88f05a84c240b/README.md) | [↗](https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed) |
 | 2026&#8209;10&#8209;21 | [介绍 Claude Duet：主动处理工作的智能体应用](../../../articles/anthropic/2026/f5220dab8f55b741ff6e/README.md) | [↗](https://claude.com/resources/articles/claude-duet) |
 | 2026&#8209;10&#8209;21 | [Claude Security 新增持续扫描与修复跟踪](../../../articles/anthropic/2026/9c2e899d121755363e2a/README.md) | [↗](https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes) |
@@ -77,15 +78,15 @@
 | 2026&#8209;10&#8209;15 | [Code Review正式发布](../../../articles/anthropic/2026/67e0e2ca251faa5910ae/README.md) | [↗](https://claude.com/resources/articles/code-review-is-now-generally-available) |
 | 2026&#8209;10&#8209;14 | [Anthropic开设新加坡办公室并与新加坡政府签署谅解备忘录](../../../articles/anthropic/2026/241a0eb7150b75c2c4dd/README.md) | [↗](https://www.anthropic.com/news/singapore-office-opening) |
 | 2026&#8209;10&#8209;13 | [Anthropic 如何重新设计源代码管理](../../../articles/anthropic/2026/ff44501d216cdf266561/README.md) | [↗](https://www.anthropic.com/research/redesigning-source-control) |
-| 2026&#8209;10&#8209;13 | [Uber 首席信息安全官谈如何为 AI 建立内部威胁管理机制](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) |
 
 </details>
 
 <details>
-<summary><strong>2026-10（26–36 / 36）</strong> · 11 篇</summary>
+<summary><strong>2026-10（26–37 / 37）</strong> · 12 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;10&#8209;13 | [Uber 首席信息安全官谈如何为 AI 建立内部威胁管理机制](../../../articles/anthropic/2026/c6a20cc9ce8ea68921df/README.md) | [↗](https://claude.com/resources/articles/uber-s-ciso-on-building-an-insider-threat-program-for-ai) |
 | 2026&#8209;10&#8209;08 | [Block 如何用 Claude Fable 编排数千个拉取请求](../../../articles/anthropic/2026/eab494be28572104b531/README.md) | [↗](https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests) |
 | 2026&#8209;10&#8209;08 | [补齐天空缺失的地图](../../../articles/anthropic/2026/4d1871c0e2f96e266ba7/README.md) | [↗](https://www.anthropic.com/research/the-missing-map-of-the-sky) |
 | 2026&#8209;10&#8209;08 | [构建有效的智能体自动化流程](../../../articles/anthropic/2026/3ea4093d2a46b309e99c/README.md) | [↗](https://claude.dev/blog/building-effective-agent-automations) |
@@ -793,10 +794,10 @@
 ## 未标注日期
 
 <details>
-<summary>查看 305 篇博客</summary>
+<summary>查看 307 篇博客</summary>
 
 <details>
-<summary><strong>未标注日期（1–25 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（1–25 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -829,7 +830,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（26–50 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（26–50 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -862,7 +863,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（51–75 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（51–75 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -895,7 +896,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（76–100 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（76–100 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -928,7 +929,7 @@
 </details>
 
 <details>
-<summary><strong>未标注日期（101–125 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（101–125 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -939,6 +940,7 @@
 | — | [Audience Strategies 借助 Claude 扩大电子音乐行业的政策影响力](../../../articles/anthropic/undated/a716a718a11f821c3e1e/README.md) | [↗](https://claude.com/customers/audience-strategies) |
 | — | [Stripe 通过零配置企业部署向1,370名工程师提供 Claude Code](../../../articles/anthropic/undated/a6a8ae1d6a867177052c/README.md) | [↗](https://claude.com/customers/stripe) |
 | — | [Amira 结合阅读科学与 Claude 支持学生阅读理解](../../../articles/anthropic/undated/a62afaaaa047bb54d2c6/README.md) | [↗](https://claude.com/customers/amira) |
+| — | [Salesforce 案例：以 Claude Code 重构企业级软件开发与协作](../../../articles/anthropic/undated/a573e493b1c5864da84d/README.md) | [↗](https://claude.com/customers/salesforce) |
 | — | [代码现代化行动指南](../../../articles/anthropic/undated/a53a2f88abad25a737e0/README.md) | [↗](https://claude.com/resources/guides/the-code-modernization-playbook) |
 | — | [CodeRabbit 借助 Claude 改进代码审查](../../../articles/anthropic/undated/a4394932a7ebcad326b0/README.md) | [↗](https://claude.com/customers/coderabbit) |
 | — | [Grafana 借助 Claude 多智能体助手改进可观测性工作流](../../../articles/anthropic/undated/a3f1e17ee384917a5831/README.md) | [↗](https://claude.com/customers/grafana) |
@@ -956,15 +958,15 @@
 | — | [当 AI 构建自身：Anthropic 关于递归自我改进的证据分析](../../../articles/anthropic/undated/9e5e9682128d06c87f34/README.md) | [↗](https://www.anthropic.com/institute/recursive-self-improvement) |
 | — | [StubHub 用 Claude 改善现场活动票务客服](../../../articles/anthropic/undated/9d22c29e7bf1fa302159/README.md) | [↗](https://claude.com/customers/stubhub) |
 | — | [Prosper Global 谈 AI 为人道主义工作带来的新可能](../../../articles/anthropic/undated/9cfc2a86a467b1702896/README.md) | [↗](https://claude.com/customers/prosper-global-qa) |
-| — | [Carvana 借助 Claude Tag 将 Slack 告警推进为生产修复](../../../articles/anthropic/undated/9a9752c2f8ede874436d/README.md) | [↗](https://claude.com/customers/carvana) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（126–150 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（126–150 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Carvana 借助 Claude Tag 将 Slack 告警推进为生产修复](../../../articles/anthropic/undated/9a9752c2f8ede874436d/README.md) | [↗](https://claude.com/customers/carvana) |
 | — | [OpusClip 用 Claude Code 构建市场拓展与营收工作流](../../../articles/anthropic/undated/9a2e26b44cac66c9d163/README.md) | [↗](https://claude.com/customers/opusclip) |
 | — | [GitLab 借助 Claude 支持稳定、安全的软件开发](../../../articles/anthropic/undated/998ccb28de62a1f50207/README.md) | [↗](https://claude.com/customers/gitlab) |
 | — | [Descript 借助 Claude 将创意判断融入智能体视频剪辑](../../../articles/anthropic/undated/982e9690679f44fcb6ba/README.md) | [↗](https://claude.com/customers/descript) |
@@ -989,15 +991,15 @@
 | — | [Steno 借助 Claude 帮助律师发现证词记录中的关键信息](../../../articles/anthropic/undated/862c6fda9e4b517cefb4/README.md) | [↗](https://claude.com/customers/steno) |
 | — | [Amazon Q in Connect 借助 Claude 支持客服人员与客户自助服务](../../../articles/anthropic/undated/8574a10855dc479a2fcd/README.md) | [↗](https://claude.com/customers/amazon-q-in-connect) |
 | — | [Pacific Community Ventures 借助 Claude 将员工反馈研究规模扩大十倍](../../../articles/anthropic/undated/8507fe265cd93d40c8a1/README.md) | [↗](https://claude.com/customers/pacific-community-ventures) |
-| — | [Lyft 案例：借助 Claude 将客服问题解决时间缩短逾87%](../../../articles/anthropic/undated/84d66f6ddc6252ac22e0/README.md) | [↗](https://claude.com/customers/lyft) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（151–175 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（151–175 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Lyft 案例：借助 Claude 将客服问题解决时间缩短逾87%](../../../articles/anthropic/undated/84d66f6ddc6252ac22e0/README.md) | [↗](https://claude.com/customers/lyft) |
 | — | [Scribd 借助 Claude 改善内容发现与用户参与](../../../articles/anthropic/undated/84bc7acbbfec29d53aa7/README.md) | [↗](https://claude.com/customers/scribd) |
 | — | [Claude Cowork 产品指南](../../../articles/anthropic/undated/84725ccfd93032acc4cf/README.md) | [↗](https://claude.com/resources/guides/claude-cowork-product-guide) |
 | — | [Gradient Labs 借助 Claude 构建金融服务客服自动化平台](../../../articles/anthropic/undated/8438bc6f16999f364ae0/README.md) | [↗](https://claude.com/customers/gradient-labs) |
@@ -1022,15 +1024,15 @@
 | — | [Atlassian 如何借助 Claude 与 Google Cloud 构建可信团队智能体](../../../articles/anthropic/undated/7308324765742141543c/README.md) | [↗](https://claude.com/customers/atlassian) |
 | — | [Zapia 借助 Claude 与 Google Cloud 服务拉美本地商业](../../../articles/anthropic/undated/720241bfd92edced1d40/README.md) | [↗](https://claude.com/customers/zapia) |
 | — | [Crunched 借助 Claude 改进投资与咨询领域的 Excel 建模](../../../articles/anthropic/undated/714fc4c6827bb4c4dcc8/README.md) | [↗](https://claude.com/customers/crunched) |
-| — | [PwC 如何在一场培训中让 400 名顾问上手 Claude Code](../../../articles/anthropic/undated/70fe62d5ac3593f6fb92/README.md) | [↗](https://claude.com/customers/pwc-qa) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（176–200 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（176–200 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [PwC 如何在一场培训中让 400 名顾问上手 Claude Code](../../../articles/anthropic/undated/70fe62d5ac3593f6fb92/README.md) | [↗](https://claude.com/customers/pwc-qa) |
 | — | [IFS Nexus Black 借助 Claude 构建工业 AI](../../../articles/anthropic/undated/702d0b2b6ddbd95cf0a8/README.md) | [↗](https://claude.com/customers/ifs) |
 | — | [Office Hours：与 DoorDash 探讨管理者亲自交付与 AI 转型](../../../articles/anthropic/undated/6e350f72512f739b225f/README.md) | [↗](https://claude.com/customers/doordash-boris-office-hours) |
 | — | [欧莱雅借助 Claude 推进对话式数据分析](../../../articles/anthropic/undated/6d078c6516d84f573a95/README.md) | [↗](https://claude.com/customers/loreal) |
@@ -1055,15 +1057,15 @@
 | — | [对话 IRC：将布基纳法索一线健康数据转化为行动](../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.md) | [↗](https://claude.com/customers/irc-qa) |
 | — | [IG Group 借助 Claude for Work 提升效率并降低运营成本](../../../articles/anthropic/undated/622a00a9c6c2e7e9b17b/README.md) | [↗](https://claude.com/customers/ig-group) |
 | — | [Zendesk 基于 Claude 构建定制智能体，抢先体验七周执行百万次](../../../articles/anthropic/undated/6220070758ccb7e90b4f/README.md) | [↗](https://claude.com/customers/zendesk) |
-| — | [Semgrep 如何通过 Amazon Bedrock 中的 Claude 提供 AI 代码安全功能](../../../articles/anthropic/undated/621a51d04d384ebd1a71/README.md) | [↗](https://claude.com/customers/semgrep) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（201–225 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（201–225 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Semgrep 如何通过 Amazon Bedrock 中的 Claude 提供 AI 代码安全功能](../../../articles/anthropic/undated/621a51d04d384ebd1a71/README.md) | [↗](https://claude.com/customers/semgrep) |
 | — | [Office Hours：为尚未出现的模型构建工程体系](../../../articles/anthropic/undated/6082ca4d94ff35bf8692/README.md) | [↗](https://claude.com/customers/ramp-boris-office-hours) |
 | — | [Grab 借助 Claude 扩展东南亚商户个性化支持](../../../articles/anthropic/undated/5f2b9691078d160bf32c/README.md) | [↗](https://claude.com/customers/grab) |
 | — | [Elation Health 借助 Claude 加快病历信息获取](../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.md) | [↗](https://claude.com/customers/elation-health) |
@@ -1086,17 +1088,18 @@
 | — | [CircleCI 如何借助 Claude 构建代码验证智能体](../../../articles/anthropic/undated/5404a2a01c6725f37668/README.md) | [↗](https://claude.com/customers/circleci) |
 | — | [Inscribe 借助 Claude 将欺诈审查耗时从30分钟降至90秒](../../../articles/anthropic/undated/53c33aff6397da5c4984/README.md) | [↗](https://claude.com/customers/inscribe) |
 | — | [AES 借助 Google Cloud 上的 Claude 自动化安全审计](../../../articles/anthropic/undated/524357cda9301d90aad8/README.md) | [↗](https://claude.com/customers/aes) |
+| — | [BMS 客户案例：用 Claude 加速新药研发](../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) | [↗](https://claude.com/customers/bristol-myers-squibb) |
 | — | [Zingage 如何借助 Claude 为逾400家居家护理机构自动协调服务](../../../articles/anthropic/undated/518636e51810e5fee529/README.md) | [↗](https://claude.com/customers/zingage) |
-| — | [Cyera 借助 Claude Enterprise 向一千五百名员工推广智能体](../../../articles/anthropic/undated/4f39dc66674f7a460b31/README.md) | [↗](https://claude.com/customers/cyera) |
-| — | [Intuit 借助 Claude 为数百万 TurboTax 用户解释联邦税务结果](../../../articles/anthropic/undated/4d3274eacf23fc1fc422/README.md) | [↗](https://claude.com/customers/intuit) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（226–250 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（226–250 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Cyera 借助 Claude Enterprise 向一千五百名员工推广智能体](../../../articles/anthropic/undated/4f39dc66674f7a460b31/README.md) | [↗](https://claude.com/customers/cyera) |
+| — | [Intuit 借助 Claude 为数百万 TurboTax 用户解释联邦税务结果](../../../articles/anthropic/undated/4d3274eacf23fc1fc422/README.md) | [↗](https://claude.com/customers/intuit) |
 | — | [eSentire 如何借助 Claude 大规模开展威胁调查](../../../articles/anthropic/undated/4d0132bae95afedf5c79/README.md) | [↗](https://claude.com/customers/esentire) |
 | — | [Stairwell 借助 Claude 解读复杂网络威胁数据](../../../articles/anthropic/undated/4bd7bf5416969c57110b/README.md) | [↗](https://claude.com/customers/stairwell) |
 | — | [Clay 借助 Claude 批量生成个性化销售沟通内容](../../../articles/anthropic/undated/48942053b159fb220418/README.md) | [↗](https://claude.com/customers/clay) |
@@ -1120,16 +1123,16 @@
 | — | [LG CNS 借助 Claude 改造运行二十年的企业系统](../../../articles/anthropic/undated/336ec66a1e62599a667d/README.md) | [↗](https://claude.com/customers/lg-cns) |
 | — | [Canva 借助 Claude 支持跨团队员工工作](../../../articles/anthropic/undated/3336209289a0fe26d511/README.md) | [↗](https://claude.com/customers/canva) |
 | — | [走进 Delight.ai 的 AI/ML 团队：用 Claude Code 构建内部工具](../../../articles/anthropic/undated/317c602c9ad5d59661ec/README.md) | [↗](https://claude.com/customers/delightai-qa) |
-| — | [League 案例：借助 Claude 将产品开发周期缩短一半](../../../articles/anthropic/undated/30e86d0faf19b05e70d0/README.md) | [↗](https://claude.com/customers/league) |
-| — | [雪城大学如何向全体学生、教师和员工部署 Claude](../../../articles/anthropic/undated/30b7f980daa1314cab44/README.md) | [↗](https://claude.com/customers/syracuse) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（251–275 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（251–275 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [League 案例：借助 Claude 将产品开发周期缩短一半](../../../articles/anthropic/undated/30e86d0faf19b05e70d0/README.md) | [↗](https://claude.com/customers/league) |
+| — | [雪城大学如何向全体学生、教师和员工部署 Claude](../../../articles/anthropic/undated/30b7f980daa1314cab44/README.md) | [↗](https://claude.com/customers/syracuse) |
 | — | [Eve Legal 借助 Claude 帮助原告律所将和解时间最多缩短60天](../../../articles/anthropic/undated/2f4b5add3326d300c698/README.md) | [↗](https://claude.com/customers/eve-legal) |
 | — | [You.com 借助 Claude 增强搜索与生产力](../../../articles/anthropic/undated/2dd60b354003b80e519e/README.md) | [↗](https://claude.com/customers/you-dot-com) |
 | — | [Tidio 借助 Claude 实现规模化客服自动化](../../../articles/anthropic/undated/2b984154b0adb8c89d92/README.md) | [↗](https://claude.com/customers/tidio) |
@@ -1153,16 +1156,16 @@
 | — | [Parcha 如何用 Claude Agent SDK 在两周内构建通用客户尽调智能体](../../../articles/anthropic/undated/1e7731daa375fb73b48b/README.md) | [↗](https://claude.com/customers/parcha) |
 | — | [Apollo 借助 Claude 扩大个性化主动销售触达](../../../articles/anthropic/undated/1c819c7a7ffe6745ece3/README.md) | [↗](https://claude.com/customers/apollo) |
 | — | [BlueFlame AI 借助 Claude 为精简投资团队提供机构级分析](../../../articles/anthropic/undated/1be70c673eb3f17394c2/README.md) | [↗](https://claude.com/customers/blueflame) |
-| — | [Rising Academies 借助 Claude 为撒哈拉以南非洲逾15万学生提供辅导](../../../articles/anthropic/undated/1ac30eb5e51dbe8cb4cf/README.md) | [↗](https://claude.com/customers/rising-academies) |
-| — | [Twilio 产品经理用 Claude Code 构建持续积累经验的开发平台](../../../articles/anthropic/undated/1a32cfd24da2914ac3d0/README.md) | [↗](https://claude.com/customers/twilio-qa) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（276–300 / 305）</strong> · 25 篇</summary>
+<summary><strong>未标注日期（276–300 / 307）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Rising Academies 借助 Claude 为撒哈拉以南非洲逾15万学生提供辅导](../../../articles/anthropic/undated/1ac30eb5e51dbe8cb4cf/README.md) | [↗](https://claude.com/customers/rising-academies) |
+| — | [Twilio 产品经理用 Claude Code 构建持续积累经验的开发平台](../../../articles/anthropic/undated/1a32cfd24da2914ac3d0/README.md) | [↗](https://claude.com/customers/twilio-qa) |
 | — | [Reversia 借助 Claude 为电商店铺提供逾百种语言翻译](../../../articles/anthropic/undated/1a062c1f06a2c908795f/README.md) | [↗](https://claude.com/customers/reversia) |
 | — | [Solvely.ai 借助 Claude 提供个性化学习辅导](../../../articles/anthropic/undated/19f05fcd3d983db6bbb2/README.md) | [↗](https://claude.com/customers/solvely) |
 | — | [Wedia Group 借助 Claude 改进数字资产管理](../../../articles/anthropic/undated/18987f82a415cf4ad867/README.md) | [↗](https://claude.com/customers/wedia-group) |
@@ -1186,16 +1189,16 @@
 | — | [Copy.ai 借助 Claude 加快内容创作并降低成本](../../../articles/anthropic/undated/07e86769b8d77d53b2af/README.md) | [↗](https://claude.com/customers/copy-ai) |
 | — | [Campfire 借助 Claude 加速会计工作](../../../articles/anthropic/undated/06296c12eb4e8785ba15/README.md) | [↗](https://claude.com/customers/campfire) |
 | — | [Greptile 使用 Claude Agent SDK 构建自主调查式代码审查](../../../articles/anthropic/undated/05db8ce19b960411a866/README.md) | [↗](https://claude.com/customers/greptile) |
-| — | [Cove 借助 Claude 构建可视化 AI 协作空间](../../../articles/anthropic/undated/05db6fa465718617e413/README.md) | [↗](https://claude.com/customers/cove) |
-| — | [Anthropic提出三项度量前沿AI研发速度的指标并公布内部数据](../../../articles/anthropic/undated/044e6af5229b55736c8e/README.md) | [↗](https://www.anthropic.com/institute/measuring-pace-of-ai-development) |
 
 </details>
 
 <details>
-<summary><strong>未标注日期（301–305 / 305）</strong> · 5 篇</summary>
+<summary><strong>未标注日期（301–307 / 307）</strong> · 7 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| — | [Cove 借助 Claude 构建可视化 AI 协作空间](../../../articles/anthropic/undated/05db6fa465718617e413/README.md) | [↗](https://claude.com/customers/cove) |
+| — | [Anthropic提出三项度量前沿AI研发速度的指标并公布内部数据](../../../articles/anthropic/undated/044e6af5229b55736c8e/README.md) | [↗](https://www.anthropic.com/institute/measuring-pace-of-ai-development) |
 | — | [Super Teacher 借助 Claude 开发面向小学教育的个性化 AI 辅导平台](../../../articles/anthropic/undated/037a4e1fe7f8db4ebd51/README.md) | [↗](https://claude.com/customers/super-teacher) |
 | — | [ChatAndBuild 借助 Claude 推广多语言无代码 AI 开发](../../../articles/anthropic/undated/03363175290605090f85/README.md) | [↗](https://claude.com/customers/chatandbuild) |
 | — | [Palo Alto Networks 通过 Claude 与 Google Cloud 加速安全软件开发](../../../articles/anthropic/undated/031e7f69b785ecec7030/README.md) | [↗](https://claude.com/customers/palo-alto-networks) |

@@ -17,7 +17,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-18",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-20T00:34:41+00:00",
+  "last_attempt_at": "2026-11-21T03:14:18+00:00",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/research-acceleration-jagged-frontier",
   "description": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
@@ -38,24 +38,26 @@
   ],
   "language": "en-US",
   "page_published_at": "2026-11-18",
-  "content_hash": "adf0631d55526fdd091de6f443bdb17fbc35ebf20dda8dfad50b6d8c5d74fcff",
-  "word_count": 3984,
+  "content_hash": "62bc89f127b7df5a3c27fa3433ba895b1b9dc0fe48461e2a47a170ce66b5a06b",
+  "word_count": 4010,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/research-acceleration-jagged-frontier",
-  "last_checked_at": "2026-11-20T00:34:44+00:00",
+  "last_checked_at": "2026-11-21T03:14:22+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "From March to October, estimated success rose from 23% to 46% for tasks estimated to require two to four hours of human work"
+    "llm": "Agents now complete nearly half of two-to-four-hour research tasks on their own. But humans are still central to AI development.",
+    "productivity": "I've tried saying, ‘Just make this task like this other task,’ and been burned too many times when it's not quite right and I need to make edits."
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-19T03:42:08+00:00",
-  "content_updated_at": "2026-11-19T03:42:08+00:00",
+  "content_updated_at": "2026-11-21T03:14:22+00:00",
   "path": "articles/openai/2026/58da586369f33999eb92",
-  "classification_input_hash": "0245a936800b6ff4e9db45ea3ee8f01e648053c61dc99f3da5d8fbaaf9653c06"
+  "classification_input_hash": "84d8c64ce11d6a89f6b1710c64bdf401159171253309b025351176a89d56a4d6"
 }

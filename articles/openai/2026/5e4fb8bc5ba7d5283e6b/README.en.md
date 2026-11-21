@@ -4,14 +4,14 @@
 
 Published: 2026-01-21
 
-The article calls the gap between AI capability and actual use the "capability overhang," citing official research that typical power users use advanced thinking capabilities about seven times as much as ordinary users, and that per-capita usage differs roughly threefold between leading user countries. To expand deep adoption, OpenAI announced expanded country partnerships for 2026 covering education, health, skills certification, disaster response, and cybersecurity, with the education program combining tool access, teacher-student training, and learning-impact research.
+OpenAI released the report "Ending the Capability Overhang," finding that advanced users employ advanced thinking capabilities roughly 7 times more than ordinary users. Among the 70+ countries with the highest ChatGPT usage, some use advanced capabilities per person 3 times more than others, and the gap is not determined solely by income — countries such as Vietnam and Pakistan exceed 2 times the per-capita use of agentic tools. OpenAI also announced the 2026 expansion of OpenAI for Countries, adding education, health, AI skills certification, disaster preparedness, cybersecurity, and startup acceleration tracks, with Edu for Countries' first partners including Estonia, the UAE, Greece, and Jordan.
 
 ## Practical use
 
-A policy reference for governments and education institutions planning AI adoption, stressing that infrastructure should be paired with depth of actual use, workforce skills, and local needs.
+Helps policy and education decision-makers understand concrete data on cross-country AI adoption gaps, as well as OpenAI's government partnership program directions and the initial list of education partners.
 
 ## Evidence and limitations
 
-The research describes ChatGPT usage patterns only and does not represent all AI adoption, nor does usage difference alone establish a causal link to economic growth. The country partnerships and education research are mostly plans, and the article gives no actual learning or public-service outcomes.
+Data come from OpenAI's own platform usage statistics and company-reported figures, based mainly on ChatGPT user behavior, so they do not directly represent overall national AI adoption. The programs are plans as announced at the time, and their actual implementation results are not verified in the blog.
 
 [Source](https://openai.com/index/how-countries-can-end-the-capability-overhang)

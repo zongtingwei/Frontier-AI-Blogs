@@ -12,7 +12,7 @@
   ],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-20T00:34:47+00:00",
+  "last_attempt_at": "2026-11-21T03:14:23+00:00",
   "modified_at": null,
   "canonical_url": "https://hunyuan.tencent.com/hy4-flash",
   "description": null,
@@ -21,12 +21,12 @@
   "resource_links": [],
   "language": "en",
   "page_published_at": "2026-11-16",
-  "content_hash": "948499534adddcf196dd6c3bb35d16347e7411537cc6fd24be9489379843bd8f",
-  "word_count": 2103,
+  "content_hash": "cadae60d7673d6afa3fe238f75811b3e6b062d489985e25e407d6ca296a6d8d2",
+  "word_count": 2094,
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://hunyuan.tencent.com/hy4-flash",
-  "last_checked_at": "2026-11-20T00:34:47+00:00",
+  "last_checked_at": "2026-11-21T03:14:23+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
@@ -35,15 +35,15 @@
     "productivity"
   ],
   "tag_evidence": {
-    "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture—reducing KV cache size to just 1/24 of Hy3",
+    "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture—reducing KV cache size to just 1/24 of Hy3 and 1/6 of Hy4",
     "productivity": "We recommend Hy4 flash for most everyday productivity tasks—such as deep search, document processing, slide creation, simple frontend demos, and computer use"
   },
   "classification_method": "semantic_topics_v2",
   "first_archived_at": "2026-11-16T07:13:39+00:00",
-  "content_updated_at": "2026-11-19T03:42:10+00:00",
+  "content_updated_at": "2026-11-21T03:14:23+00:00",
   "path": "articles/tencent/2026/b2aefc7235edebc9491a",
   "aliases": [],
   "source_identity": "hunyuan:100145",
   "source_language": "en",
-  "classification_input_hash": "485a1427a943f5366c24b5c9c9ca57055b09e82d37075754ae77e0dc41539b29"
+  "classification_input_hash": "5e4f5c04548256766c69217a14fbef77592589409ca1cded74065f29df786825"
 }

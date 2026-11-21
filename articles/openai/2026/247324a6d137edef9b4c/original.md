@@ -29,10 +29,21 @@ The report also offers preliminary ideas for public and private institutions wor
 
 Over the coming months, we will expand and build out these ideas through engagement with stakeholders at both national and EU levels, with the goal of identifying practical ways to ensure that AI supports prosperity and progress across Europe.
 
-## Citation
-
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2026eujobs,
+  author = {Alex Martin Richmond},
+  title = {The {AI} Jobs Transition Framework for the {EU}},
+  date = {2026-06},
+  year = {2026},
+  institution = {OpenAI Economic Research},
+  type = {Report},
+  url = {https://cdn.openai.com/pdf/the-ai-jobs-transition-framework-for-the-eu.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

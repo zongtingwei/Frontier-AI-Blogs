@@ -1,22 +1,28 @@
 ---
 article_id: bc32444a81aa8a8c9a85
-source_content_hash: 113539069dd699b310de8c15ecce2d6bdc477037a51576fc1b01ab5fbb6770da
-generated_at: '2026-11-13T06:36:18+00:00'
+source_content_hash: 7ccff1e5f68722f68cb35c999553c93ad3c716d5d97b91f9af4baf5b83366006
+generated_at: '2026-11-21T03:16:50+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: d313c30f7c20f2
-source_anchor: a large-scale, privacy-preserving analysis of 1.5 million conversations
-  to track how consumer usage has evolved
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 7ccff1e5f68722f68cb3
+source_anchor: draws on a large-scale, privacy-preserving analysis of 1.5 million
+  conversations
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-21T03:16:50+00:00'
+  source_content_hash: 7ccff1e5f68722f68cb35c999553c93ad3c716d5d97b91f9af4baf5b83366006
+  reading_scope: full_text
 ---
 
-# 人们如何使用 ChatGPT
+# OpenAI 发布 ChatGPT 消费者使用大规模研究
 
-文章介绍 OpenAI 经济研究团队与 Harvard 经济学者合作的 NBER 工作论文，通过自动分类分析150万段消费者对话，研究使用场景和用户结构变化。官方报告称，约四分之三的对话涉及实用指导、信息查询和写作，约30%的使用与工作有关、70%与非工作有关，并观察到按姓名推断的性别差距缩小，以及低收入国家使用增长较快。
+OpenAI 经济研究团队与哈佛经济学家 David Deming 在 NBER 发布工作论文（w34255），基于对 150 万条对话的隐私保护自动化分析，研究 ChatGPT 三年来的消费者使用演变，当时 ChatGPT 周活跃用户约 7 亿。研究发现性别使用差距缩小：可分类姓名用户中典型女性名字占比从 2024 年 1 月的 37% 升至 2025 年 7 月的 52%；低收入国家采用增速超过最高收入国家 4 倍以上。约四分之三对话为实用指导、信息获取和写作，写作是最常见工作任务；使用可归纳为 Asking（49%）、Doing（40%）、Expressing（11%）三类；约 30% 使用与工作相关、70% 为非工作场景。
 
-**阅读价值：**为消费者 AI 产品的场景优先级、用户覆盖和工作内外使用差异提供观察依据，也提供了区分询问、执行与表达的分析框架。
+**阅读价值：**了解 ChatGPT 消费者实际使用模式的分布数据、人口结构变化及日常与工作场景占比，可作为分析 AI 大众化采用的实证参考；完整方法与稳健性检验见 NBER 工作论文。
 
-**证据与限制：**研究仅覆盖消费者套餐，分类由自动工具完成；姓名分类不等于直接测量性别，使用比例和增长趋势也不能单独证明生产率或经济福利的因果提升。
+**证据与限制：**研究仅覆盖消费者套餐，不含企业使用；分析基于自动化分类，未人工阅读消息内容；数据截至 2025 年中，为 OpenAI 自报结论与 NBER 工作论文，尚未经同行评审。
 
 [原文](https://openai.com/index/how-people-are-using-chatgpt)

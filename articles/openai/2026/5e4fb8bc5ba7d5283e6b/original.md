@@ -28,6 +28,19 @@ Read more about our OpenAI for Countries expansion in the Ending the Capability 
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2026capabilityoverhang,
+  author = {{OpenAI Economic Research Team}},
+  title = {Ending the Capability Overhang: {AI} is advancing fast and countries must better use today's capabilities to close the gap},
+  date = {2026-01},
+  year = {2026},
+  institution = {OpenAI},
+  type = {Report},
+  url = {https://cdn.openai.com/pdf/openai-ending-the-capability-overhang.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

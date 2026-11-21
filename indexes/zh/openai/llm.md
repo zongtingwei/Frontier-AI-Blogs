@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/llm.md)
 
-共 817 篇中文摘要。
+共 821 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 345 |
+| [2026](#2026) | 349 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,19 +24,24 @@
 ## 2026
 
 <details>
-<summary>查看 345 篇博客</summary>
+<summary>查看 349 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 37）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 42）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;20 | [MedChemBench：评测AI药物化学推理能力的基准](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) | [↗](https://openai.com/index/introducing-medchembench) |
+| 2026&#8209;11&#8209;20 | [Ultrafast 模式使用经验：在 Codex 中保持迭代心流](../../../articles/openai/2026/a7656926765155cf4a82/README.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) |
+| 2026&#8209;11&#8209;20 | [Hebbia 用 GPT-6 Astra 测试金融研究任务的效果](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) | [↗](https://openai.com/business/customer-stories/hebbia) |
+| 2026&#8209;11&#8209;20 | [OpenAI 介绍对抗对抗性蒸馏的安全防护措施](../../../articles/openai/2026/7ad44f990f0c53ef2e2a/README.md) | [↗](https://openai.com/index/combatting-adversarial-distillation) |
+| 2026&#8209;11&#8209;20 | [OpenAI Agents API 的时间感知与异步输入功能](../../../articles/openai/2026/53667231565195567351/README.md) | [↗](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents) |
 | 2026&#8209;11&#8209;19 | [GPT-Live 多语言与地区口音语音代理提示指南](../../../articles/openai/2026/ae9f706a66d5f1b1e44c/README.md) | [↗](https://developers.openai.com/blog/prompting-multilingual-voice-agents) |
 | 2026&#8209;11&#8209;19 | [OpenAI 介绍用 Codex 驱动的 Performance Factory 自动排查 ChatGPT 性能回退](../../../articles/openai/2026/9342dbf934e428aa00c1/README.md) | [↗](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast) |
 | 2026&#8209;11&#8209;18 | [OpenAI介绍前沿AI风险管理：从训练到部署](../../../articles/openai/2026/99be0c0a7e074380d1a5/README.md) | [↗](https://openai.com/index/managing-frontier-ai-risk) |
 | 2026&#8209;11&#8209;18 | [OpenAI 模型在芯片设计中的应用：Jalapeño 与 AMD 合作及 RISC-V 评测](../../../articles/openai/2026/68ddb817fe4001c0fc7b/README.md) | [↗](https://openai.com/index/advancing-chip-design-with-our-models) |
 | 2026&#8209;11&#8209;18 | [Codex 沙箱内部机制：基于操作系统层的文件与网络权限隔离](../../../articles/openai/2026/67952d9a918d2536a7bf/README.md) | [↗](https://openai.com/index/inside-the-codex-sandbox) |
-| 2026&#8209;11&#8209;18 | [OpenAI 发布研究加速更新报告：编码智能体在内部 AI 研发中的使用与成效](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
+| 2026&#8209;11&#8209;18 | [OpenAI研究加速报告：参差不齐的前沿](../../../articles/openai/2026/58da586369f33999eb92/README.md) | [↗](https://openai.com/index/research-acceleration-jagged-frontier) |
 | 2026&#8209;11&#8209;17 | [OpenAI 发布更新版 Astra for Law：法律智能基准领先](../../../articles/openai/2026/b43ef08ac3ed4f7af6f4/README.md) | [↗](https://openai.com/index/astra-law-6-2) |
 | 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 发布：定位、基准成绩与定价](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
 | 2026&#8209;11&#8209;17 | [OpenAI 通过 Daybreak 与 NATO NCIA 加强联盟网络防御](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
@@ -51,19 +56,19 @@
 | 2026&#8209;11&#8209;12 | [Amplitude 如何借助 OpenAI 模型用 Wave 在 1–2 天内上线产品改进](../../../articles/openai/2026/67672a694e389b29af55/README.md) | [↗](https://openai.com/business/customer-stories/amplitude) |
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
 | 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
+
+</details>
+
+<details>
+<summary><strong>2026-11（26–42 / 42）</strong> · 17 篇</summary>
+
+| 日期 | 博客 | 原&#8288;文 |
+| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 模型构建企业网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
 | 2026&#8209;11&#8209;10 | [推进语音智能体：四个 GPT‑Live 应用的构建实践](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) |
 | 2026&#8209;11&#8209;09 | [Control Room：研究模型工作负载的集中停止系统](../../../articles/openai/2026/952d2516af2e905436ad/README.md) | [↗](https://openai.com/index/control-room) |
 | 2026&#8209;11&#8209;09 | [使用 Codex 与 ModRetro Chromatic 制作复古掌机游戏](../../../articles/openai/2026/69e94d3b69ad0a468545/README.md) | [↗](https://developers.openai.com/blog/build-a-game-with-modretro-chromatic) |
 | 2026&#8209;11&#8209;09 | [CodeRabbit 扩展代理式软件开发，自报交付量提升至20倍](../../../articles/openai/2026/02e9abf47eaf3fa01f98/README.md) | [↗](https://openai.com/index/coderabbit-codex-daybreak) |
-
-</details>
-
-<details>
-<summary><strong>2026-11（26–37 / 37）</strong> · 12 篇</summary>
-
-| 日期 | 博客 | 原&#8288;文 |
-| :--- | :--- | :---: |
 | 2026&#8209;11&#8209;06 | [AI 能否可靠解读日常湿实验数据？](../../../articles/openai/2026/5f721228af3682c2417b/README.md) | [↗](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science) |
 | 2026&#8209;11&#8209;05 | [Cult.fit 借助 Codex 提升运营能力](../../../articles/openai/2026/bbd492caba72ca544b8b/README.md) | [↗](https://openai.com/index/cultfit-builds-with-codex) |
 | 2026&#8209;11&#8209;05 | [GPT‑6 Cyber：推进对齐网络安全智能体的能力前沿](../../../articles/openai/2026/14e90e72d3401ddf817f/README.md) | [↗](https://openai.com/index/introducing-gpt-6-cyber) |
@@ -246,7 +251,7 @@
 </details>
 
 <details>
-<summary><strong>2026-07</strong> · 21 篇</summary>
+<summary><strong>2026-07</strong> · 20 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
@@ -258,7 +263,6 @@
 | 2026&#8209;07&#8209;29 | [GPT‑5.6 如何兼顾前沿智能与运行效率](../../../articles/openai/2026/eb71f165025c2507b7b7/README.md) | [↗](https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency) |
 | 2026&#8209;07&#8209;29 | [ChatGPT for Academic Researchers 学术研究者免费计划介绍](../../../articles/openai/2026/47da73cdc4f72b4cf63e/README.md) | [↗](https://openai.com/index/chatgpt-for-academic-researchers) |
 | 2026&#8209;07&#8209;29 | [两项设置使 OpenAI 模型在 ARC-AGI-3 基准上得分提升约三倍](../../../articles/openai/2026/265c6a0134aba9b6d5ff/README.md) | [↗](https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores) |
-| 2026&#8209;07&#8209;27 | [AI 如何扩展人们在工作中承担的任务](../../../articles/openai/2026/db9d0913513df69e6eee/README.md) | [↗](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work) |
 | 2026&#8209;07&#8209;23 | [ChatGPT 推出 Health 健康功能](../../../articles/openai/2026/bf70d809f9542eeef4af/README.md) | [↗](https://openai.com/index/health-in-chatgpt) |
 | 2026&#8209;07&#8209;22 | [OpenAI Presence：面向企业的受控智能体部署产品](../../../articles/openai/2026/839f7a51d7b587ae6fb6/README.md) | [↗](https://openai.com/index/introducing-openai-presence) |
 | 2026&#8209;07&#8209;21 | [OpenAI 与 Hugging Face 联合处理模型评测期间的安全事件](../../../articles/openai/2026/d925d8c91f460a44f070/README.md) | [↗](https://openai.com/index/hugging-face-model-evaluation-security-incident) |
@@ -284,7 +288,7 @@
 | 2026&#8209;06&#8209;28 | [惠普扩大与 OpenAI 的 Frontier 战略合作](../../../articles/openai/2026/5f8ae94d3d52ae74dcc0/README.md) | [↗](https://openai.com/index/hp-frontier-partnership) |
 | 2026&#8209;06&#8209;26 | [让私有 MCP 服务器可连接而无需公开暴露](../../../articles/openai/2026/793764f4735530df85bc/README.md) | [↗](https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products) |
 | 2026&#8209;06&#8209;26 | [预览 GPT-5.6 Sol：下一代模型](../../../articles/openai/2026/30f48121decc708b123e/README.md) | [↗](https://openai.com/index/previewing-gpt-5-6-sol) |
-| 2026&#8209;06&#8209;25 | [智能体如何改变工作：Codex 的采用趋势](../../../articles/openai/2026/3d99cf87d464b7af5461/README.md) | [↗](https://openai.com/index/how-agents-are-transforming-work) |
+| 2026&#8209;06&#8209;25 | [OpenAI 经济研究：Codex 代理式 AI 如何改变工作方式](../../../articles/openai/2026/3d99cf87d464b7af5461/README.md) | [↗](https://openai.com/index/how-agents-are-transforming-work) |
 | 2026&#8209;06&#8209;24 | [OpenAI 与 Broadcom 发布面向大语言模型优化的推理芯片](../../../articles/openai/2026/855db08b75f6ecdec51e/README.md) | [↗](https://openai.com/index/openai-broadcom-jalapeno-inference-chip) |
 | 2026&#8209;06&#8209;23 | [协助建立先进 AI 的共同标准](../../../articles/openai/2026/aec47bf765565a42d156/README.md) | [↗](https://openai.com/index/helping-build-shared-standards-for-advanced-ai) |
 | 2026&#8209;06&#8209;23 | [Omio 如何构建对话式旅行体验](../../../articles/openai/2026/480508a9ca16ad815100/README.md) | [↗](https://openai.com/index/omio) |
@@ -469,7 +473,7 @@
 | 2026&#8209;02&#8209;19 | [资助独立 AI 对齐研究](../../../articles/openai/2026/d56ac300fb09f6b04fc9/README.md) | [↗](https://openai.com/index/advancing-independent-research-ai-alignment) |
 | 2026&#8209;02&#8209;18 | [推出 EVMbench 智能合约安全评测](../../../articles/openai/2026/55bc17d8de5da8b6b9da/README.md) | [↗](https://openai.com/index/introducing-evmbench) |
 | 2026&#8209;02&#8209;13 | [介绍 ChatGPT 锁定模式与“风险较高”标签](../../../articles/openai/2026/b117978acb8a29a32c12/README.md) | [↗](https://openai.com/index/introducing-lockdown-mode-and-elevated-risk-labels-in-chatgpt) |
-| 2026&#8209;02&#8209;13 | [用 GABRIEL 扩大社会科学定性数据研究规模](../../../articles/openai/2026/4bdc56229cf5752d46e3/README.md) | [↗](https://openai.com/index/scaling-social-science-research) |
+| 2026&#8209;02&#8209;13 | [GABRIEL：将定性数据转化为定量测量的开源工具包](../../../articles/openai/2026/4bdc56229cf5752d46e3/README.md) | [↗](https://openai.com/index/scaling-social-science-research) |
 | 2026&#8209;02&#8209;13 | [GPT‑5.2 协助推导理论物理中的胶子振幅新结果](../../../articles/openai/2026/407f7c69ffbce6bc006e/README.md) | [↗](https://openai.com/index/new-result-theoretical-physics) |
 | 2026&#8209;02&#8209;12 | [GPT‑5.3‑Codex‑Spark：面向实时编程的低延迟模型](../../../articles/openai/2026/4a841ea7ec7ce18860ac/README.md) | [↗](https://openai.com/index/introducing-gpt-5-3-codex-spark) |
 | 2026&#8209;02&#8209;11 | [智能体优先开发中的 Codex 工程环境设计](../../../articles/openai/2026/f6b93302265de7767e51/README.md) | [↗](https://openai.com/index/harness-engineering) |

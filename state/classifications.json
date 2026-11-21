@@ -1822,23 +1822,22 @@
     }
   },
   "db9d0913513df69e6eee": {
-    "input_hash": "48b481e828454e216612273886efe619c063c33b1f61d5fd8d5e478ded0f5efa",
-    "source_content_hash": "7798918bf44cbf70d500210858152bcea8929047e480036684fc0ba1ed8d9d89",
+    "input_hash": "738f58bd5f3bbe3287fb9e6f6c2348ed4f6a92285d2ec16026608c33ca2e550c",
+    "source_content_hash": "3d1685f621e40512778d56afb385b144d7273de147869571c87a343145113fbb",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:31+00:00",
+    "checked_at": "2026-11-21T03:21:49+00:00",
     "result": {
       "article_id": "db9d0913513df69e6eee",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "an analysis of more than 800,000 messages from U.S. ChatGPT users",
-        "productivity": "16.8% of work-related messages and 43.5% of occupation-specific messages are about tasks associated with another occupation."
+        "productivity": "16.8% of work-related messages and 43.5% of occupation-specific messages are about tasks associated with another occupation"
       },
-      "reason": "OpenAI economic research analyzing large-scale ChatGPT usage data to quantify task crossover across occupations; substantive AI usage analysis and workplace productivity findings."
+      "reason": "Economic research on how ChatGPT usage redistributes tasks across occupations; workplace/workflow focus with no technical model discussion."
     }
   },
   "019edb616369c3322f4c": {
@@ -6676,21 +6675,22 @@
     }
   },
   "e063daae6225e1569539": {
-    "input_hash": "82c14a87b53c3d332583df9a6e975f35b1eea805f29f3a0b76c1e51db66a982e",
-    "source_content_hash": "870238d645b9256057256cdf6a18c99afc507d8b570e3a9d6e60c2d8fb367ec3",
+    "input_hash": "978c4bbe704ae685198f36d69843342c93192383b1539da8fdbe5c42874d5655",
+    "source_content_hash": "ea62f4d7576691100947eac04347f05048dcd403c437c14ade039ae17047c101",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:40+00:00",
+    "checked_at": "2026-11-21T03:21:49+00:00",
     "result": {
       "article_id": "e063daae6225e1569539",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Agents are spreading across knowledge work. Since February, weekly active enterprise Codex users grew 108× in legal, 41× in sales, 41× in recruiting, and 26× in marketing"
+        "productivity": "Engineering teams use Codex to refactor legacy code in 30 minutes instead of two weeks."
       },
-      "reason": "The article analyzes concrete enterprise AI adoption: agentic workflows, Plugins, function-level usage growth, and adoption practices across firms. It is usage and adoption research rather than model development or evaluation, so llm is excluded; no biomedical content is present."
+      "reason": "Enterprise adoption and deployment of agents and Plugins for concrete work tasks; discussion of usage patterns rather than model development or capabilities research."
     }
   },
   "2b542b2a14cf6887c840": {
@@ -7616,30 +7616,32 @@
     }
   },
   "5c8d75ef9c12c0596113": {
-    "input_hash": "876067ece63c34b0faa2440a0dbaaa2c8b9e6ede8acf7c966d9527dbc343db26",
-    "source_content_hash": "eeddd08a547f852ec9439f513edc49e6afe63257dd1c74ac6fb7cdc91c2a17b4",
+    "input_hash": "2eb531933d8d283f347bcacd9a0a37fdf6eea21b7f420582bf3ad77f2baed1b7",
+    "source_content_hash": "207ed32951995970645952d09befb91fed9d6d11ac5de453733614d21cf6295b",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:42+00:00",
+    "checked_at": "2026-11-21T03:21:49+00:00",
     "result": {
       "article_id": "5c8d75ef9c12c0596113",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "access to ChatGPT and training in causal reasoning improved student work in complementary ways"
+        "productivity": "Access to ChatGPT improved the quality and coherence of students’ work, while an exercise in causal reasoning—a form of critical thinking—led students to generate more unique ideas."
       },
-      "reason": "A randomized study of how ChatGPT access and critical-thinking training affect student performance on a university assignment. This is about practical use of an AI tool for study/work, not about model technology itself—the article never discusses GPT-4o's training, architecture, or capabilities in technical depth—so the llm tag is excluded. No life-sciences content."
+      "reason": "Randomized study of ChatGPT use on a university assignment and effects on student performance and assessment; educational use, not model technology."
     }
   },
   "3d99cf87d464b7af5461": {
-    "input_hash": "e2f12b82bd5e317dbbca3fa11cb2ff0610e373b8f6fcc87b81f42605d417308e",
-    "source_content_hash": "8fc821c3712819ba210449197d93e5ec62bc6498621db150921825bde1a75bd6",
+    "input_hash": "6586b47e8cfbd5093f91fe10cd4bfc2521ed03aec6deaa0271b82093346897dc",
+    "source_content_hash": "1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:42+00:00",
+    "checked_at": "2026-11-21T03:21:49+00:00",
     "result": {
       "article_id": "3d99cf87d464b7af5461",
       "tags": [
@@ -7647,10 +7649,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Agents can operate independently for minutes or hours while orchestrating tool calls, interacting with environments, and iterating towards solutions.",
-        "productivity": "every department, including non-technical departments such as Legal and Recruiting, uses Codex as their primary AI tool for work"
+        "llm": "Agents can operate independently for minutes or hours while orchestrating tool calls, interacting with environments, and iterating towards solutions",
+        "productivity": "Codex enabled OpenAI workers to do tasks outside their job description"
       },
-      "reason": "Substantive discussion of agentic AI capabilities (long-horizon task execution, tool orchestration, token usage growth) plus detailed measurement of how agents change knowledge work across engineering, legal, finance, and other departments. No life-sciences content."
+      "reason": "Substantive discussion of agentic capability—long-horizon tasks, parallel agents, expanding task capacity—alongside detailed workplace adoption and workflow data."
     }
   },
   "cf4ec1d6c75215f16de6": {
@@ -8612,35 +8614,41 @@
     }
   },
   "1667df8c425045fb8a67": {
-    "input_hash": "47c3d417bb587b675434fdd777750c1d221443415badee980d4b188eeb1d49b1",
-    "source_content_hash": "b1f7e89a1950cf37d775b2790a0e0a134d9b751946241ddd3db29004904fb073",
+    "input_hash": "b0de80d410042a45132e193d7814f6c2cd8ce472f4e47faccd9a9955541ab6a3",
+    "source_content_hash": "61cc7848352976ebc5d4bffa5bd722117f7e31facf3329251f79870f31283a47",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:46+00:00",
+    "checked_at": "2026-11-21T03:21:57+00:00",
     "result": {
       "article_id": "1667df8c425045fb8a67",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Marketing and copywriting account for 26 percent of active entrepreneurs’ activity, followed by customer communication at 11 percent and legal and compliance questions at 10 percent"
+        "productivity": "A contractor might use ChatGPT to revise an estimate, explain a permitting requirement, produce website copy"
       },
-      "reason": "Report on how small-business owners use ChatGPT for concrete work tasks (marketing, customer communication, legal/admin), a substantive productivity focus."
+      "reason": "Confirmed: concrete small-business workflows (marketing, customer communication, legal questions, administration) using ChatGPT; not a technical model article, no biomedical focus despite a health-and-beauty user segment."
     }
   },
   "247324a6d137edef9b4c": {
-    "input_hash": "f258e0df756665a1facb692bcffae5281c3d1746801617561997659b1cf1bbb7",
-    "source_content_hash": "279a1e032c280473152d6fdedb942fc4546c4e12a22efff8c1c6aa6673eae2b6",
+    "input_hash": "9df6385fbd56f5e36a21a44ef453964f238a961f2790d15794158cc4fcbf74c1",
+    "source_content_hash": "b0e0abb5340574f10205a6a9064aaa3650b73ed0f60ef78bd57b893b9db0d943",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:46+00:00",
+    "checked_at": "2026-11-21T03:21:57+00:00",
     "result": {
       "article_id": "247324a6d137edef9b4c",
-      "tags": [],
-      "evidence": {},
-      "reason": "Economic research on EU occupational transition archetypes; no concrete AI workflows, model technology discussion, or biomedical content, so no tag applies."
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "27% is in occupations likely to reorganize, where AI may change workflows and skill needs"
+      },
+      "reason": "Confirmed: labor-market analysis of how AI reshapes occupations and workflows across the EU; no technical model discussion or biomedical subject (healthcare appears only as a generic example of institutional delivery)."
     }
   },
   "83beb5a32b71ab5a0a38": {
@@ -8862,21 +8870,22 @@
     }
   },
   "bc32444a81aa8a8c9a85": {
-    "input_hash": "9ae9b3ff7da26edad7473f8058834dcd7aa6d7ca12df14b96be48d732fc711dc",
-    "source_content_hash": "113539069dd699b310de8c15ecce2d6bdc477037a51576fc1b01ab5fbb6770da",
+    "input_hash": "9ac6c48db3a39e75355582a118c0996a08d0a59d99bf924651b6132ca101728e",
+    "source_content_hash": "7ccff1e5f68722f68cb35c999553c93ad3c716d5d97b91f9af4baf5b83366006",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:47+00:00",
+    "checked_at": "2026-11-21T03:22:06+00:00",
     "result": {
       "article_id": "bc32444a81aa8a8c9a85",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Three-quarters of conversations focus on practical guidance, seeking information, and writing—with writing being the most common work task"
+        "productivity": "creates economic value through both increased productivity at work and personal benefit"
       },
-      "reason": "Large-scale usage study whose central findings concern work-related use and productivity value of ChatGPT. Describes adoption statistics rather than model technology or capability research, so no llm tag."
+      "reason": "A usage study of ChatGPT focused on adoption demographics and economic value at work and home; no technical discussion of model training, capabilities, or architecture, so llm is dropped despite the ChatGPT subject matter. Work-related use and productivity gains are central findings; no life-sciences content."
     }
   },
   "e044fa67f5dc504a7e5c": {
@@ -9366,12 +9375,13 @@
     }
   },
   "48e9458551fc40d272a0": {
-    "input_hash": "17f1ec8462acab63a36f2c09524127be85a5b4abe2ac693d14107969180fd3c9",
-    "source_content_hash": "fd07e246e9d1b360a7c8cbb7e8dce264ce4bc94fffcbe138689d92712133232f",
+    "input_hash": "75a07c4a78f1414a532f7e535b70bd2990e93f1d6f424f118735d964f6f36b72",
+    "source_content_hash": "7a30c927bc0ae3f379c282915b1cd92cbf2f53e46571be136c9e28b43239652b",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:49+00:00",
+    "checked_at": "2026-11-21T03:21:57+00:00",
     "result": {
       "article_id": "48e9458551fc40d272a0",
       "tags": [
@@ -9380,7 +9390,7 @@
       "evidence": {
         "productivity": "75% of workers report that using AI at work has improved either the speed or quality of their output"
       },
-      "reason": "Enterprise adoption report centered on workplace productivity: time savings, department-level outcomes, and deployment patterns. The reasoning-token statistic is a usage metric, not substantive model technology discussion, so llm is excluded."
+      "reason": "Confirmed: enterprise adoption and workplace productivity report with time savings, department-level gains, and deployment guidance. Metrics like reasoning-token growth are usage statistics, not technical model development, so llm does not qualify; healthcare appears only as a sector name."
     }
   },
   "2b843178b595da18c2f6": {
@@ -10420,21 +10430,22 @@
     }
   },
   "5e4fb8bc5ba7d5283e6b": {
-    "input_hash": "8e2722b28cb5f13fe2e8dfc50c001e5930d997f999dc44acaed8db424502f0cc",
-    "source_content_hash": "0cb70f4f08bc84d59f8bd93ab84f27dcb421ef89e067b9a82a31f9b540671c20",
+    "input_hash": "90ec7ad58465e365bd64c013e3a7f2024f7583172f93f2e55123f3c4c1818ea0",
+    "source_content_hash": "5d55cc75447e9500f6beb87d4b7cd7ca034e473037371e4ba1773ad541c0f544",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:51+00:00",
+    "checked_at": "2026-11-21T03:22:00+00:00",
     "result": {
       "article_id": "5e4fb8bc5ba7d5283e6b",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "advanced tasks like data analysis, Connectors, and Codex"
+        "productivity": "These differences already translate into real productivity gains, freeing people to take on harder tasks, build new products and services"
       },
-      "reason": "Report on country-level AI adoption gaps and initiatives (education, workplace skills, enterprise adoption) aimed at capturing productivity gains; adoption data and programs, not model technology or life sciences."
+      "reason": "Report on country-level adoption gaps and initiatives (education programs, AI skills, enterprise adoption) aimed at capturing productivity gains from AI tools. It discusses deployment and usage patterns, not technical model research, so llm does not apply; health appears only as a listed initiative name without substantive content, so life-sciences is excluded."
     }
   },
   "f4e0423d66a14da4798d": {
@@ -11096,21 +11107,18 @@
     }
   },
   "f1840e69e1e61deca6b2": {
-    "input_hash": "179e36f25155f55d8f9f4d017c90e04d8c51826fec3bd187e7930cf97331aea3",
-    "source_content_hash": "f37768a77e927b61d299acd4e04ae49ddd99f0c3477e46fa007315e4b5814a3f",
+    "input_hash": "8c49f53adf521abaaf37cdfbd59048e8aa6151652a6f04d96432f0e954f831e5",
+    "source_content_hash": "41a8de0010d7c82db367dc82f8b3250f5436fa9bad2c1e013dc0aecee8d7c8f4",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:53+00:00",
+    "checked_at": "2026-11-21T03:21:51+00:00",
     "result": {
       "article_id": "f1840e69e1e61deca6b2",
-      "tags": [
-        "productivity"
-      ],
-      "evidence": {
-        "productivity": "AI can already draft contracts, summarize evidence, prepare financial analysis, write code, and create lesson materials"
-      },
-      "reason": "Framework for how AI changes occupational tasks, workflows, and adoption across 921 occupations; healthcare only appears as a growth example, no biomedical substance; no technical model detail."
+      "tags": [],
+      "evidence": {},
+      "reason": "Labor-economics framework mapping automation risk across occupations; no substantive model technology or concrete productivity workflows, and health/education mentions are passing examples."
     }
   },
   "c6dde7320bdf607b3f1b": {
@@ -11523,12 +11531,13 @@
     }
   },
   "068c9bc43551fee5154c": {
-    "input_hash": "df854e22ce93c6d0a77f56dbea6952c387c1ffcd706d1dc5e3c3f9febf6bdb47",
-    "source_content_hash": "4000373a367727e7bfb7774623546343619c2e78d4b596121f98aeed90436ddf",
+    "input_hash": "fe3c08b0b977a03dbb73d1a84b68f67b7baaddda7bcc99f5b9329fda5ac04504",
+    "source_content_hash": "23a064b18b7cd86df2b2e186518978c2a12b0abff3cdbfd0ac7e0cfef9585fb3",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:54+00:00",
+    "checked_at": "2026-11-21T03:21:57+00:00",
     "result": {
       "article_id": "068c9bc43551fee5154c",
       "tags": [
@@ -11537,7 +11546,7 @@
       "evidence": {
         "productivity": "how people around the world are incorporating ChatGPT into work, learning, and daily life"
       },
-      "reason": "Data report on practical adoption of ChatGPT: usage depth, breadth of tasks, regions and languages; no technical model research."
+      "reason": "Confirmed: descriptive adoption metrics (growth by region, language, demographics) of ChatGPT as a tool; no technical model or capability substance, so llm does not qualify."
     }
   },
   "487938567ca08f298d45": {
@@ -12883,12 +12892,13 @@
     }
   },
   "4bdc56229cf5752d46e3": {
-    "input_hash": "1b4996a392d58f72914319ebab15a14a50a797e8d1e6ef1cbdc43d41a6507257",
-    "source_content_hash": "289d45eb00439e7c22f7a8cd7dd703d54962af58290f24c786b96b0048fd1643",
+    "input_hash": "3ab44a0651bfd164e9c4b5c7d16dc4e3cff9b3c48cab81762f7009c5dae7fddc",
+    "source_content_hash": "2a8b14860ab055708a35effe4d0a6e2ef8b015b04b11954a3882577276ba3d07",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:40:57+00:00",
+    "checked_at": "2026-11-21T03:21:57+00:00",
     "result": {
       "article_id": "4bdc56229cf5752d46e3",
       "tags": [
@@ -12897,9 +12907,9 @@
       ],
       "evidence": {
         "llm": "we benchmark GPT at labeling qualitative data across many use cases and find that it is highly accurate",
-        "productivity": "an open-source toolkit that uses GPT to turn unstructured text and images into quantitative measurements. It is designed for economists, social scientists, and data scientists to study qualitative data at scale."
+        "productivity": "It is designed for economists, social scientists, and data scientists to study qualitative data at scale."
       },
-      "reason": "Substantive discussion of applying GPT capabilities to measurement tasks plus concrete research workflows: labeling, dataset merging, deduplication, deidentification. No biomedical content; the social-science examples are not life sciences."
+      "reason": "Confirmed both tags: GABRIEL is a toolkit using GPT models for measurement with benchmarking of labeling accuracy (llm), and its core purpose is a concrete research/data-analysis workflow including deduplication, dataset merging, and deidentification (productivity). No life-sciences content."
     }
   },
   "38d75be717126eb5d1ed": {
@@ -27432,22 +27442,24 @@
     }
   },
   "f6a301346a05e615cdbc": {
-    "input_hash": "0ed854647d415ed33b5471aef34f31d146849b46b379ef9eb5bb9db73f4a9665",
-    "source_content_hash": "db025f31fd4305d7a02c282fe58fa8c085573d0a02bc0bb061ad390a48cfa6dd",
+    "input_hash": "4bccc90e30b25767939051b777917cb95133300d71ff45f42588149993e60353",
+    "source_content_hash": "4fcd83346b16123cba7c3f87cce11eec98c4cb2dc27045928f55e4dd5a6e554a",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-20T00:42:05+00:00",
+    "checked_at": "2026-11-21T03:21:51+00:00",
     "result": {
       "article_id": "f6a301346a05e615cdbc",
       "tags": [
-        "llm"
+        "llm",
+        "productivity"
       ],
       "evidence": {
-        "llm": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
+        "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously.",
+        "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
       },
-      "reason": "Detailed technical account of Claude producing formal verification proofs over compiled machine code across 123 libraries, including bug discovery and model-capability comparisons; model capabilities and technical AI-security research are the core subject, with coding workflows discussed as capability demonstration rather than the qualifying productivity focus."
+      "reason": "Claude's capability to autonomously generate large-scale formal proofs is the central technical subject (llm), and the article describes concrete developer workflows for spec generation, bug fixing, and proof reuse (productivity); no biomedical content."
     }
   },
   "e94fc2f0f03f56919cc9": {
@@ -39755,21 +39767,22 @@
     }
   },
   "6262633bf72808700d3f": {
-    "input_hash": "6f814cb978ec6f1fd23b980cd1a52ea41db23177e2a3ca12ea38d36faf2f5213",
-    "source_content_hash": "f2a6dff83176487bed2c4ab0b1cab4369a52e9f32c8f37e073e3ec91b78549f8",
+    "input_hash": "a738e7e7e5a28d462fdd43b4dab22dcf229ce2f16c22be3e074b81ccfbb9bb7f",
+    "source_content_hash": "cb522d2ea8a69d05e2b9a3c5d6b492fdd4285dc84385b2ab89a838c68215544d",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:42:06+00:00",
+    "checked_at": "2026-11-21T03:21:51+00:00",
     "result": {
       "article_id": "6262633bf72808700d3f",
       "tags": [
         "productivity"
       ],
       "evidence": {
-        "productivity": "Within work-related usage on consumer plans, creating written and visual materials continued to lead"
+        "productivity": "Within work-related usage on consumer plans, creating written and visual materials continued to lead, but decreased over time while more specialized tasks became more popular."
       },
-      "reason": "Adoption analytics covering work-related usage patterns and workplace task growth. The mention of health-related documentation is a passing example, not substantive biomedical content; no model technology discussion."
+      "reason": "Adoption statistics focused on workplace and recurring usage patterns; no model technology discussion, and health-related documentation is one item in a task list, not a life-sciences subject."
     }
   },
   "8b8ed54d911296c1c0a2": {
@@ -42166,12 +42179,13 @@
     }
   },
   "f3fc54cd1d78c100d666": {
-    "input_hash": "b2fe057c0f0b0e4de38868a0bf569b574aa709505e646260004940dc6ca13a87",
-    "source_content_hash": "3f13b9e9813e7d071b56753ce843a9aed11cb1f3c62ff886135786ef5a554e8e",
+    "input_hash": "539fb4895428d1db5146edbe900dd28449f9887f8ffd8ee883f0ee686bae66b1",
+    "source_content_hash": "71535c76ae02a43e56db32c57ffd8f6255b645974724eb196c4a062e873c0132",
     "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-13T11:43:45+00:00",
+    "checked_at": "2026-11-21T03:21:49+00:00",
     "result": {
       "article_id": "f3fc54cd1d78c100d666",
       "tags": [
@@ -42180,7 +42194,7 @@
       "evidence": {
         "productivity": "Clients were seeking freelancers to apply AI in tasks including chatbot development, video production, marketing automation, and application integration."
       },
-      "reason": "Economic research on shifting freelance demand, task composition, budgets, and AI adoption in work—concrete work/market subject. It is not technical model research, so llm does not apply; no life-sciences content."
+      "reason": "Study of shifting freelance demand and AI-related project composition using marketplace and ChatGPT usage data; not technical model work."
     }
   },
   "cc90f3025a86e677fb30": {
@@ -60250,13 +60264,13 @@
     }
   },
   "b2aefc7235edebc9491a": {
-    "input_hash": "485a1427a943f5366c24b5c9c9ca57055b09e82d37075754ae77e0dc41539b29",
-    "source_content_hash": "948499534adddcf196dd6c3bb35d16347e7411537cc6fd24be9489379843bd8f",
+    "input_hash": "5e4f5c04548256766c69217a14fbef77592589409ca1cded74065f29df786825",
+    "source_content_hash": "cadae60d7673d6afa3fe238f75811b3e6b062d489985e25e407d6ca296a6d8d2",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:50:52+00:00",
+    "checked_at": "2026-11-21T03:21:51+00:00",
     "result": {
       "article_id": "b2aefc7235edebc9491a",
       "tags": [
@@ -60264,10 +60278,10 @@
         "productivity"
       ],
       "evidence": {
-        "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture—reducing KV cache size to just 1/24 of Hy3",
+        "llm": "Pre-training: Hy4 flash integrates hybrid attention, LatentMoE, and Engram into its architecture—reducing KV cache size to just 1/24 of Hy3 and 1/6 of Hy4",
         "productivity": "We recommend Hy4 flash for most everyday productivity tasks—such as deep search, document processing, slide creation, simple frontend demos, and computer use"
       },
-      "reason": "Confirmed: model release with training, architecture, and inference details, plus extensive evaluations of everyday office productivity workloads (slides, documents, enterprise assistants, coding workflows); no life-sciences content."
+      "reason": "Model release with architecture, training, and inference details (llm) plus extensive benchmarking on office and enterprise workflows (productivity); no biomedical content."
     }
   },
   "f85b577ab6aee0260a32": {
@@ -192566,24 +192580,22 @@
     }
   },
   "93cf5219423968c027a9": {
-    "input_hash": "08963b6508fd032567bd7d881d7ad38045f60a80ffad37ca92a10d70a90e1262",
-    "source_content_hash": "9b32d3cfb1b0988027f410b9d75de969cc42997691bb26fdfdf13b1f5a422655",
+    "input_hash": "3ada7151f3db6606645bbc0a77db932528f12b79b4fb6be94bfc1cfb2ca8fd5a",
+    "source_content_hash": "7baccbc6fa28c82e6cfa46cb9b65f28c0e14f10958e722578e86035670c76f87",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:50:51+00:00",
+    "checked_at": "2026-11-21T03:21:53+00:00",
     "result": {
       "article_id": "93cf5219423968c027a9",
       "tags": [
-        "llm",
         "productivity"
       ],
       "evidence": {
-        "llm": "a long-running product agent from Google Labs that connects to your codebase and live metrics, finds what needs fixing, and keeps working 24/7",
         "productivity": "Stitch Loop writes the code in an isolated cloud sandbox and opens a GitHub pull request for your approval."
       },
-      "reason": "Confirmed: substantive agent architecture (evergreen loops, MCP/CLI integrations, sandboxed code generation, autonomous monitoring) plus concrete software-development workflows for security patching, latency, and continuous optimization."
+      "reason": "Product-launch article for a coding/product agent that continuously fixes codebases via PRs and integrations; concrete software development workflows are central. No substantive model capability, training, or evaluation discussion, so llm is not warranted."
     }
   },
   "a261d2eee241a886eda0": {
@@ -192809,13 +192821,13 @@
     }
   },
   "d91fd06de7b8771ee8ad": {
-    "input_hash": "d67e003ff49a0fd2e4ac72dd2822d1fc91f865785d85dfe3caf89870bb275da1",
-    "source_content_hash": "c00600420e2088bd060609efdff5326fcea40918c2cb43d7a4ed949d61247e8d",
+    "input_hash": "82b4f6fc1d579f90c8096f2d9b44a470e76ecb5a7c7185c17deaca5610876a30",
+    "source_content_hash": "db174a2311910fc4f1a5aed314e51f1b5e889ca89061faf02d60165e4f97ef71",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:51:02+00:00",
+    "checked_at": "2026-11-21T03:21:51+00:00",
     "result": {
       "article_id": "d91fd06de7b8771ee8ad",
       "tags": [
@@ -192824,7 +192836,7 @@
       "evidence": {
         "productivity": "Scientists used ChatGPT across the research process, from reviewing literature to analyzing evidence and developing ideas."
       },
-      "reason": "The article is a usage study of ChatGPT in research workflows—literature review, coding, data analysis, ideation—and reports time savings, so productivity fits. Science here spans all fields generally; no biomedical subject is substantively covered, so life-sciences is excluded. It reports usage patterns rather than model technology, so llm is excluded."
+      "reason": "Study of concrete research-assistance use and reported time savings across all scientific fields; life sciences are not a substantial standalone subject here."
     }
   },
   "67952d9a918d2536a7bf": {
@@ -192917,22 +192929,24 @@
     }
   },
   "58da586369f33999eb92": {
-    "input_hash": "0245a936800b6ff4e9db45ea3ee8f01e648053c61dc99f3da5d8fbaaf9653c06",
-    "source_content_hash": "adf0631d55526fdd091de6f443bdb17fbc35ebf20dda8dfad50b6d8c5d74fcff",
+    "input_hash": "84d8c64ce11d6a89f6b1710c64bdf401159171253309b025351176a89d56a4d6",
+    "source_content_hash": "62bc89f127b7df5a3c27fa3433ba895b1b9dc0fe48461e2a47a170ce66b5a06b",
     "model": "glm-5.3-flash",
     "reading_scope": "full_text",
     "method": "semantic_topics_v2",
     "reviewed": true,
-    "checked_at": "2026-11-19T03:51:05+00:00",
+    "checked_at": "2026-11-21T03:22:01+00:00",
     "result": {
       "article_id": "58da586369f33999eb92",
       "tags": [
-        "llm"
+        "llm",
+        "productivity"
       ],
       "evidence": {
-        "llm": "From March to October, estimated success rose from 23% to 46% for tasks estimated to require two to four hours of human work"
+        "llm": "Agents now complete nearly half of two-to-four-hour research tasks on their own. But humans are still central to AI development.",
+        "productivity": "I've tried saying, ‘Just make this task like this other task,’ and been burned too many times when it's not quite right and I need to make edits."
       },
-      "reason": "The article centrally measures coding-agent capabilities and their role in AI R&D: task success rates, agent usage intensity, safety/alignment workstreams, and recursive self-improvement indicators. The productivity angle (workflow changes) is embedded within this technical agent-capability analysis, not a standalone enterprise-adoption subject; no life-sciences content."
+      "reason": "Central subject is how coding agents accelerate AI research: detailed agent capability/success-rate measurements, capability index, safety/alignment effort (llm), plus concrete researcher workflow reorganization and task delegation around agents (productivity). No life-sciences content."
     }
   },
   "0998a08dbbc122aacc34": {
@@ -194328,6 +194342,278 @@
         "productivity": "engineers define workflows for recurring jobs and write instructions for the Codex agents that carry them out"
       },
       "reason": "Centrally describes building and operating Codex-based agent workflows (skills, prompts, evals, adversarial review) for automated performance engineering of ChatGPT, covering technical agent development and concrete software engineering workflow automation. No biomedical content."
+    }
+  },
+  "f181c6548f4fe6207634": {
+    "input_hash": "d4e8dbb4171c4c949193225d52a7ea48fe3bfc2b5dda87293924ba30eddd484c",
+    "source_content_hash": "dd46efc5c9e5971ccb70726b37ba328bdf80edd61442b16729631bd3a4d01aa4",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:46+00:00",
+    "result": {
+      "article_id": "f181c6548f4fe6207634",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "your media is now stored in a new “Assets” section, letting you easily reuse media for future video generations within the same project"
+      },
+      "reason": "Feature announcement describing a concrete video-creation workflow (asset reuse) in Google Vids for Workspace users. No model technology discussion, so llm excluded; no biomedical content."
+    }
+  },
+  "e05ae4267631ddabb3ce": {
+    "input_hash": "554b06046126b1cbb25eb624646f04d41d144c1cac2eec9f0d1c5e1798faa74d",
+    "source_content_hash": "9c48ea451e5c728cd7b65452d4f16ea5475f096ce4104d598a4c7a697fffb68b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:46+00:00",
+    "result": {
+      "article_id": "e05ae4267631ddabb3ce",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "teams can write, edit, and comment together, live, just as they would in any other Google Doc—while their content stays encrypted with keys only they control"
+      },
+      "reason": "Announces real-time collaborative document editing for work teams in Google Docs; a concrete workplace collaboration capability, though framed as an admin beta rollout. No AI model substance and no biomedical content, so llm and life-sciences excluded."
+    }
+  },
+  "c98d8b161490da4c324a": {
+    "input_hash": "1769eaf7033ed80fec8cf25d7f317ca0f08a7d444dccef11b592fbf00cdc5543",
+    "source_content_hash": "1ac25f16aaa43c97ea00bc81492487ee7132c528fa45ec0a17dc292aa26a0ecd",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:46+00:00",
+    "result": {
+      "article_id": "c98d8b161490da4c324a",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "Financial services, healthcare, and public sector organizations can automate administrative notifications and cross-app document workflows in Gmail, Drive, Docs, and Sheets"
+      },
+      "reason": "Data-residency governance for Workspace Studio workflow automation; the concrete substance is automating cross-app document and notification workflows. Generative AI is only referenced as features that can be disabled, not discussed technically, so llm excluded; healthcare appears only as an example sector."
+    }
+  },
+  "fd109fdc361c3cd3d582": {
+    "input_hash": "42a8c86ff1cf026774ccc390567faeed70a98527d4465f5c88d6c9b3476b5538",
+    "source_content_hash": "b9dbe4891a92fb4d471e739152237bc40cdb150b9ef0ba8fcaf8c3b7a9af025c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:51+00:00",
+    "result": {
+      "article_id": "fd109fdc361c3cd3d582",
+      "tags": [],
+      "evidence": {},
+      "reason": "Purely a financial announcement about an IPO closing and private placement; no AI technology, productivity workflows, or life-sciences content."
+    }
+  },
+  "5210dce3e890715a43c1": {
+    "input_hash": "be9ed451b24cec4bbe8137676475f520f9fc3dd869a51a05246cb27073594c86",
+    "source_content_hash": "4e7e5e1050888b67de5bbcd9c3fa4bb0a574b1266dc010a9a6e6c8390305d534",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:51+00:00",
+    "result": {
+      "article_id": "5210dce3e890715a43c1",
+      "tags": [
+        "llm",
+        "productivity",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "selecting Anthropic’s models for their large context windows and high-quality reasoning",
+        "productivity": "BMS first rolled out Claude Code to its global developers and data scientists",
+        "life-sciences": "Scientists connect lab notebooks and past studies to find drug discovery opportunities and pursue investigations faster"
+      },
+      "reason": "Pharma-wide Claude deployment with model capability discussion (llm), concrete developer and enterprise workflows (productivity), and substantial drug discovery plus clinical real-world data use (life-sciences); each is a central subject, not a passing mention."
+    }
+  },
+  "a573e493b1c5864da84d": {
+    "input_hash": "a2b6b1e77de56d13895d1613eb35889b4c25cf8b2c4ff1f5078432cee9d1acee",
+    "source_content_hash": "de1aef402805ac9411e0c257de24f9408a7d640412f4ddfabda0e37e1c341572",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:51+00:00",
+    "result": {
+      "article_id": "a573e493b1c5864da84d",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "for its ability to reason reliably over the company’s enormous codebase",
+        "productivity": "pull requests merged per developer rose 79%, lifting effective output per developer 151%"
+      },
+      "reason": "Case study focused on Claude Code coding workflows and enterprise deployment with measurable developer productivity gains; healthcare appears only as a customer-sector list item, so life-sciences is excluded."
+    }
+  },
+  "20a6c91a795bac88eb08": {
+    "input_hash": "696ae7689d64b0a905d8caedf8a8fed85782ab109e2b90a3f2a9f18c1b8e062d",
+    "source_content_hash": "45f896ed7c92645d2adad1efef927ea42bcf5c7d959e89e599047cdbddce4a3b",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:51+00:00",
+    "result": {
+      "article_id": "20a6c91a795bac88eb08",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "translates specialized firefighting terminology into clean, searchable text"
+      },
+      "reason": "Concrete deployment of Gemini transcription for wildfire dispatch alerting operations; it is applied tool use without substantive technical model discussion, so llm is excluded; no biomedical content."
+    }
+  },
+  "3b9ccf30e91cbd984ba9": {
+    "input_hash": "939c95ab75beb4d5df320202444a8f69eee554e8bde7c5a2348f0ac42cc58fb3",
+    "source_content_hash": "95ede1df131d1d1b4352d1a14640f06fdbb2321e9f1b1890858f95a467690f85",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:51+00:00",
+    "result": {
+      "article_id": "3b9ccf30e91cbd984ba9",
+      "tags": [
+        "productivity"
+      ],
+      "evidence": {
+        "productivity": "anyone across your organization can easily create, customize, and troubleshoot scripts using plain language with no coding experience required"
+      },
+      "reason": "Workspace feature roundup centered on office collaboration and productivity tools including Gemini features; announcements are brief releases without deep model technical discussion, so llm is excluded."
+    }
+  },
+  "475ef49780f91318f73c": {
+    "input_hash": "aa7cd2a387164ad807b043db9c924818f15c49f1d5c0c1e2017a1286f8b775d2",
+    "source_content_hash": "af16a25fa10290b517fdf9544c104b01189e2ce4ca4fb346721b39a7bacbbb8f",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:51+00:00",
+    "result": {
+      "article_id": "475ef49780f91318f73c",
+      "tags": [],
+      "evidence": {},
+      "reason": "Enterprise admin/compliance product update about Vault retention in Google Chat; no substantive AI technology, productivity workflow content, or life sciences."
+    }
+  },
+  "7ad44f990f0c53ef2e2a": {
+    "input_hash": "f738e71c510cab27658b347b15fa7ba9e06ff4fb9473677521ef85202ddef530",
+    "source_content_hash": "4ac6d46a15e9fc86b4613b21a96b1769fc1fd13bbfb48dfd2133882f2dd259d0",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:53+00:00",
+    "result": {
+      "article_id": "7ad44f990f0c53ef2e2a",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Our approach to adversarial distillation combines adversarial testing, model training, classifiers, and API-level protections with investigations into coordinated attempts to extract model capabilities."
+      },
+      "reason": "Technical AI safety and evaluation article on distillation, protected reasoning, capability-transfer studies, red-teaming, and enforcement. Biology appears only as a dual-use risk example alongside cybersecurity, not substantive life-sciences content."
+    }
+  },
+  "8145fefb47ff1ca9fa55": {
+    "input_hash": "247647ca53f0b89ecd0e5d1c1609d35044ff5709802706ed404b1402341514da",
+    "source_content_hash": "9d847359d05ab64a3331c10274618b9a4469e920bbcc2dc5c5538e0a209e3f39",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:53+00:00",
+    "result": {
+      "article_id": "8145fefb47ff1ca9fa55",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Hebbia tested a prerelease build in August-September 2026, using the same financial research cases and grading criteria for each model.",
+        "productivity": "Hebbia’s Matrix helps bring that research together, linking answers to the documents behind them."
+      },
+      "reason": "Customer story with substantive model evaluation results (source coverage, citation relevance, presentation metrics) and a concrete financial document-analysis and deck-building workflow; both subjects are central."
+    }
+  },
+  "c1a2af93db54bfcf7c21": {
+    "input_hash": "d71393f996d441f5adf5ca4e7344d8187f6626016f4cc1c335a704cbc191d684",
+    "source_content_hash": "8a2f027e1247fa541a63f5691fcd679ce5ec637a5c0d4ab9b22d7d543119bd06",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:53+00:00",
+    "result": {
+      "article_id": "c1a2af93db54bfcf7c21",
+      "tags": [
+        "llm",
+        "life-sciences"
+      ],
+      "evidence": {
+        "llm": "At the xhigh reasoning setting, GPT‑6.2 Astra earned 84.5% of the available credit, compared with 83.3% for GPT‑6 Astra",
+        "life-sciences": "a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research"
+      },
+      "reason": "Benchmark article evaluating GPT models on medicinal chemistry tasks — molecular reconstruction, property prediction, compound selection — with detailed drug-discovery reasoning examples; both model evaluation and biomedical chemistry are central subjects."
+    }
+  },
+  "a7656926765155cf4a82": {
+    "input_hash": "df67627e3eb628df3521af5fd59cd057e491e36a7af03e2702bc216096713c8e",
+    "source_content_hash": "2f570931fa921b142bbb9ccc714cddd71c00c3e9d52f0777921bc31c7bd4914d",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:53+00:00",
+    "result": {
+      "article_id": "a7656926765155cf4a82",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "we launched GPT-6.2 Astra and Sol with Ultrafast, offering up to 4.5× faster token generation in Codex",
+        "productivity": "For UI work, I’ll usually start with a rough direction and get something on screen as quickly as possible."
+      },
+      "reason": "Developer post on inference speed modes with measured timing data, API configuration guidance, and concrete UI coding/document iteration workflows; both technical model usage and productivity are substantive."
+    }
+  },
+  "53667231565195567351": {
+    "input_hash": "7d7e6e9b43f1a1593a3067e37b0f064fb9cdf4e56609e4dc1d648e4f7d71f930",
+    "source_content_hash": "dad4f5115422866ec28993fbf25c7b4cbd46714bb8fb9e9fc2aa696db2a8310c",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-21T03:21:53+00:00",
+    "result": {
+      "article_id": "53667231565195567351",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "evidence": {
+        "llm": "Time awareness, a recent addition to the Agents API, gives the model periodic reminders of the current time so it can adjust its work to the deadline.",
+        "productivity": "we’ll set up an agent to help users prepare for meetings"
+      },
+      "reason": "Agent-engineering guide covering Agents API features (time awareness, async tools, session handling) plus a concrete meeting-preparation productivity workflow; substantive on both subjects."
     }
   }
 }

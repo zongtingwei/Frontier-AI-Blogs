@@ -1,0 +1,54 @@
+{
+  "id": "7ad44f990f0c53ef2e2a",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:12:31+00:00",
+  "url": "https://openai.com/index/combatting-adversarial-distillation",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-21T03:06:49.331Z",
+  "title": "Combatting adversarial distillation",
+  "published_at": "2026-11-20",
+  "aliases": [],
+  "feed_published_at": "2026-11-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/combatting-adversarial-distillation",
+  "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-20",
+  "content_hash": "4ac6d46a15e9fc86b4613b21a96b1769fc1fd13bbfb48dfd2133882f2dd259d0",
+  "word_count": 2255,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/combatting-adversarial-distillation",
+  "last_checked_at": "2026-11-21T03:14:16+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm"
+  ],
+  "tag_evidence": {
+    "llm": "Our approach to adversarial distillation combines adversarial testing, model training, classifiers, and API-level protections with investigations into coordinated attempts to extract model capabilities."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:16+00:00",
+  "content_updated_at": "2026-11-21T03:14:16+00:00",
+  "path": "articles/openai/2026/7ad44f990f0c53ef2e2a",
+  "classification_input_hash": "f738e71c510cab27658b347b15fa7ba9e06ff4fb9473677521ef85202ddef530"
+}

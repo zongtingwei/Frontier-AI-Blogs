@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:37:48.390Z",
+  "sitemap_lastmod": "2026-11-20T22:51:39.427Z",
   "title": "How ChatGPT adoption has expanded",
   "published_at": "2026-06-30",
-  "last_attempt_at": "2026-11-13T05:03:54+00:00",
+  "last_attempt_at": "2026-11-21T03:14:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
@@ -22,8 +22,8 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "4000373a367727e7bfb7774623546343619c2e78d4b596121f98aeed90436ddf",
-  "word_count": 870,
+  "content_hash": "23a064b18b7cd86df2b2e186518978c2a12b0abff3cdbfd0ac7e0cfef9585fb3",
+  "word_count": 929,
   "tags": [
     "productivity"
   ],
@@ -32,14 +32,23 @@
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-chatgpt-adoption-has-expanded",
-  "last_checked_at": "2026-11-13T05:03:57+00:00",
+  "last_checked_at": "2026-11-21T03:14:34+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:03:57+00:00",
-  "content_updated_at": "2026-11-13T05:03:57+00:00",
+  "content_updated_at": "2026-11-21T03:14:34+00:00",
   "path": "articles/openai/2026/068c9bc43551fee5154c",
   "feed_published_at": "2026-06-30",
-  "classification_input_hash": "df854e22ce93c6d0a77f56dbea6952c387c1ffcd706d1dc5e3c3f9febf6bdb47",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-06-30",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "fe3c08b0b977a03dbb73d1a84b68f67b7baaddda7bcc99f5b9329fda5ac04504"
 }

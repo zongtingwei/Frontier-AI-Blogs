@@ -10,10 +10,10 @@
     "https://openai.com/sitemap.xml/global-affairs-news-listed/",
     "https://openai.com/sitemap.xml/global-affairs/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:52:42.387Z",
+  "sitemap_lastmod": "2026-11-20T22:51:13.165Z",
   "title": "How countries can end the capability overhang",
   "published_at": "2026-01-21",
-  "last_attempt_at": "2026-11-13T05:07:34+00:00",
+  "last_attempt_at": "2026-11-21T03:14:32+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
@@ -24,24 +24,45 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "0cb70f4f08bc84d59f8bd93ab84f27dcb421ef89e067b9a82a31f9b540671c20",
-  "word_count": 749,
+  "content_hash": "5d55cc75447e9500f6beb87d4b7cd7ca034e473037371e4ba1773ad541c0f544",
+  "word_count": 876,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "advanced tasks like data analysis, Connectors, and Codex"
+    "productivity": "These differences already translate into real productivity gains, freeing people to take on harder tasks, build new products and services"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-countries-can-end-the-capability-overhang",
-  "last_checked_at": "2026-11-13T05:07:37+00:00",
+  "last_checked_at": "2026-11-21T03:14:37+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:37+00:00",
-  "content_updated_at": "2026-11-13T05:07:37+00:00",
+  "content_updated_at": "2026-11-21T03:14:37+00:00",
   "path": "articles/openai/2026/5e4fb8bc5ba7d5283e6b",
   "feed_published_at": "2026-01-21",
-  "classification_input_hash": "8e2722b28cb5f13fe2e8dfc50c001e5930d997f999dc44acaed8db424502f0cc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/openai-ending-the-capability-overhang.pdf",
+      "label": "Read the report (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/openai-ending-the-capability-overhang.pdf",
+      "label": "Ending the Capability Overhang ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/openai-ending-the-capability-overhang.pdf",
+      "label": "here⁠ ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-01-21",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "90ec7ad58465e365bd64c013e3a7f2024f7583172f93f2e55123f3c4c1818ea0"
 }

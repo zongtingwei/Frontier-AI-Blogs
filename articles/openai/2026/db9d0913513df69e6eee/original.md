@@ -52,6 +52,19 @@ AI usage data like this is an indicator of where work is shifting. It allows us 
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2026workfrontier,
+  author = {Caroline Chin and Alex Martin Richmond},
+  title = {Work at the Frontier: How {AI} is expanding what people do at work},
+  date = {2026-07},
+  year = {2026},
+  institution = {OpenAI},
+  type = {Report},
+  url = {https://cdn.openai.com/pdf/work-at-the-frontier-report.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

@@ -1,0 +1,47 @@
+{
+  "id": "c98d8b161490da4c324a",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:13:45+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Workspace Studio support for Data Regions is now generally available",
+  "published_at": "2026-11-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-2844336475809741094",
+  "aliases": [],
+  "feed_published_at": "2026-11-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-20",
+  "content_hash": "1ac25f16aaa43c97ea00bc81492487ee7132c528fa45ec0a17dc292aa26a0ecd",
+  "word_count": 760,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/google-workspace-studio-support-for-Data-Regions-is-now-generally-available.html",
+  "last_checked_at": "2026-11-21T03:14:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "Financial services, healthcare, and public sector organizations can automate administrative notifications and cross-app document workflows in Gmail, Drive, Docs, and Sheets"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:14+00:00",
+  "content_updated_at": "2026-11-21T03:14:14+00:00",
+  "path": "articles/google/2026/c98d8b161490da4c324a",
+  "classification_input_hash": "1769eaf7033ed80fec8cf25d7f317ca0f08a7d444dccef11b592fbf00cdc5543"
+}

@@ -1,17 +1,17 @@
-# 腾讯发布 Hy4 flash：面向日常任务的高性价比模型
+# 腾讯 Hy4 flash 发布：主打性价比的日常生产力多模态模型
 
 [腾讯混元 博客索引](../../../../indexes/zh/tencent/README.md) · [按年份浏览](../../../../indexes/zh/tencent/by-year/2026.md) · [原文存档](original.md) · [English summary](README.en.md)
 
 发布日期：2026-11-16
 
-博客介绍 Hy4 flash，总参数 224B（含 64B Engram）、每 token 激活 12B，原生多模态，支持 1M token 上下文，API 定价低于 Hy4。官方通过混合注意力、LatentMoE、自蒸馏、强化学习及 4-bit 量化等优化成本，自建 WorkIndex 基准显示其单任务成本为 Hy4 preview 的 1/13，性能略高于 Hy4 preview。模型已在腾讯云 TokenHub、WorkBuddy、元宝等多平台上线，并在 GitHub、Hugging Face 等开放权重。
+博客介绍 Hy4 flash，总参数 224B（含 64B Engram），每 token 激活 12B，原生多模态、1M 上下文，API 定价显著低于 Hy4（输入 $0.070/百万 token）。架构采用混合注意力、LatentMoE 与 Engram，KV cache 仅为 Hy3 的 1/24；训练用 Hy4 自蒸馏加强化学习，推理结合 megakernels、4-bit 量化与 DFly，解码速度超 150 tokens/s。官方报告在内部基准 WorkIndex 上每任务成本为 Hy4 的 1/20、Hy4 preview 的 1/13，且任务表现略高于 Hy4 preview。
 
 ### 用途
 
-了解 Hy4 flash 的架构参数、定价与官方报告的内部评测数据（WorkBuddy、微信支付、企业微信、王者荣耀、ima、QQ、Marvis 等场景的效率与质量对比），可用于评估日常办公类任务的模型选型；开放权重便于下载部署。
+可用于评估低成本高吞吐模型选型：了解混合注意力、LatentMoE、Engram 等架构优化如何降低 KV cache，以及 4-bit 量化与 megakernels 对解码速度的影响；博客还列出腾讯内部 WorkBuddy、WeCom、微信支付、王者荣耀等多场景的实测数据，可作企业部署参考。
 
 ### 证据与限制
 
-主要性能与成本数据来自腾讯自建的 WorkIndex 基准及内部盲测（85 名内部用户、259 个任务），各业务线收益为官方自报结果，非独立第三方验证；复杂长程编码任务官方仍推荐使用 Hy4。
+成本与性能数据主要来自腾讯自建基准 WorkIndex、内部盲测（85 名内部用户、259 个任务）及各业务团队自报评测，非第三方独立验证；各业务场景结论仅代表当时官方内部评测结果。免费与五折 API 优惠有时限（至 11 月 30 日）。
 
 [原文](https://hunyuan.tencent.com/hy4-flash)

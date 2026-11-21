@@ -11,10 +11,10 @@
     "https://openai.com/sitemap.xml/publication/",
     "https://openai.com/sitemap.xml/research/"
   ],
-  "sitemap_lastmod": "2026-11-10T08:38:06.155Z",
+  "sitemap_lastmod": "2026-11-20T22:39:30.038Z",
   "title": "How people are using ChatGPT",
   "published_at": "2025-09-15",
-  "last_attempt_at": "2026-11-13T05:11:13+00:00",
+  "last_attempt_at": "2026-11-21T03:14:33+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-people-are-using-chatgpt",
@@ -24,24 +24,33 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "113539069dd699b310de8c15ecce2d6bdc477037a51576fc1b01ab5fbb6770da",
-  "word_count": 721,
+  "content_hash": "7ccff1e5f68722f68cb35c999553c93ad3c716d5d97b91f9af4baf5b83366006",
+  "word_count": 848,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Three-quarters of conversations focus on practical guidance, seeking information, and writing—with writing being the most common work task"
+    "productivity": "creates economic value through both increased productivity at work and personal benefit"
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-people-are-using-chatgpt",
-  "last_checked_at": "2026-11-13T05:11:16+00:00",
+  "last_checked_at": "2026-11-21T03:14:38+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:11:16+00:00",
-  "content_updated_at": "2026-11-13T05:11:16+00:00",
+  "content_updated_at": "2026-11-21T03:14:38+00:00",
   "path": "articles/openai/2025/bc32444a81aa8a8c9a85",
   "feed_published_at": "2025-09-15",
-  "classification_input_hash": "9ae9b3ff7da26edad7473f8058834dcd7aa6d7ca12df14b96be48d732fc711dc",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2025-09-15",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "9ac6c48db3a39e75355582a118c0996a08d0a59d99bf924651b6132ca101728e"
 }

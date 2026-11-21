@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-20T04:08:09+00:00",
+  "generated_at": "2026-11-21T03:24:05+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-20T04:04:31+00:00",
-    "finished_at": "2026-11-20T04:06:18+00:00",
+    "started_at": "2026-11-21T03:11:55+00:00",
+    "finished_at": "2026-11-21T03:14:50+00:00",
     "mode": "daily",
-    "status": "partial",
-    "discovered": 10433,
-    "archived": 10433,
-    "pending": 1,
-    "new": 0,
-    "updated": 0,
-    "failures": 1
+    "status": "success",
+    "discovered": 10447,
+    "archived": 10447,
+    "pending": 0,
+    "new": 14,
+    "updated": 19,
+    "failures": 0
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -379,6 +379,31 @@
       "previously_delivered": true,
       "summary_zh_path": "articles/anthropic/2026/001cd33c965241bc7333/README.md",
       "summary_en_path": "articles/anthropic/2026/001cd33c965241bc7333/README.en.md"
+    },
+    {
+      "id": "fd109fdc361c3cd3d582",
+      "source": "anthropic",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement ",
+      "description": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price.",
+      "published_at": "2026-11-20",
+      "first_seen_at": "2026-11-21T03:12:42+00:00",
+      "content_updated_at": "2026-11-21T03:14:15+00:00",
+      "canonical_url": "https://www.anthropic.com/news/ipo-close",
+      "content_hash": "b9dbe4891a92fb4d471e739152237bc40cdb150b9ef0ba8fcaf8c3b7a9af025c",
+      "tags": [],
+      "path": "articles/anthropic/2026/fd109fdc361c3cd3d582",
+      "word_count": 555,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/news",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.md",
+      "summary_en_path": "articles/anthropic/2026/fd109fdc361c3cd3d582/README.en.md"
     },
     {
       "id": "e308a84a77ae00d83193",
@@ -1069,32 +1094,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.md",
       "summary_en_path": "articles/anthropic/2026/bb53142f1c3f54e0bea9/README.en.md"
-    },
-    {
-      "id": "97442d8e30b73df323fc",
-      "source": "claude",
-      "title": "Expanding Claude for Nonprofits",
-      "description": "Anthropic's new Claude for Nonprofits plugin brings new skills to verified nonprofit organizations, taking the operational work that stretches small teams.",
-      "published_at": "2026-10-26",
-      "first_seen_at": "2026-11-13T05:03:17+00:00",
-      "content_updated_at": "2026-11-13T05:09:50+00:00",
-      "canonical_url": "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
-      "content_hash": "463ecf6acaf7d40809fe7578f97bac69f81424c31a564116fecffe99865c3838",
-      "tags": [
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/97442d8e30b73df323fc",
-      "word_count": 2191,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.md",
-      "summary_en_path": "articles/anthropic/2026/97442d8e30b73df323fc/README.en.md"
     }
   ],
   "report_candidates": [

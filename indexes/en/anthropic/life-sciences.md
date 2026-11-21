@@ -2,7 +2,7 @@
 
 [Anthropic blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/anthropic/life-sciences.md)
 
-**70 blog posts** · English summaries and archived originals
+**71 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
@@ -11,7 +11,7 @@ Expand a year, then a month to view blog posts.
 | [2026](#2026) | 35 |
 | [2025](#2025) | 9 |
 | [2023](#2023) | 1 |
-| [Undated](#undated) | 25 |
+| [Undated](#undated) | 26 |
 
 ## 2026
 
@@ -237,10 +237,10 @@ Expand a year, then a month to view blog posts.
 ## Undated
 
 <details>
-<summary>View 25 blog posts</summary>
+<summary>View 26 blog posts</summary>
 
 <details>
-<summary><strong>Undated</strong> · 25 blog posts</summary>
+<summary><strong>Undated (1–25 / 26)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
@@ -257,6 +257,7 @@ Expand a year, then a month to view blog posts.
 | — | [How the Epilepsy Foundation Uses Claude Across the Organization](../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.en.md) | [↗](https://claude.com/customers/epilepsy-foundation-qa) | [Chinese](../../../articles/anthropic/undated/7dce3f6a84da4adbbb4a/README.md) |
 | — | [A conversation with IRC on turning frontline health data into action in Burkina Faso](../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.en.md) | [↗](https://claude.com/customers/irc-qa) | [Chinese](../../../articles/anthropic/undated/623831fbf44eaf2bf8d8/README.md) |
 | — | [Elation Health delivers faster clinical insights with Claude](../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.en.md) | [↗](https://claude.com/customers/elation-health) | [Chinese](../../../articles/anthropic/undated/5e5eae4e6ca4537acb6f/README.md) |
+| — | [Speeding up new medicine discovery](../../../articles/anthropic/undated/5210dce3e890715a43c1/README.en.md) | [↗](https://claude.com/customers/bristol-myers-squibb) | [Chinese](../../../articles/anthropic/undated/5210dce3e890715a43c1/README.md) |
 | — | [Circuits Updates - September 2024](../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.en.md) | [↗](https://transformer-circuits.pub/2024/september-update/index.html) | [Chinese](../../../articles/anthropic/undated/51f2ebd2cc1de9cc21d5/README.md) |
 | — | [How Zingage automates care coordination for 400+ home care agencies with Claude](../../../articles/anthropic/undated/518636e51810e5fee529/README.en.md) | [↗](https://claude.com/customers/zingage) | [Chinese](../../../articles/anthropic/undated/518636e51810e5fee529/README.md) |
 | — | [The Epilepsy Foundation turns years of expert content into a personal epilepsy assistant with Claude](../../../articles/anthropic/undated/462b77b0bcbc2ab50c3d/README.en.md) | [↗](https://claude.com/customers/epilepsy-foundation) | [Chinese](../../../articles/anthropic/undated/462b77b0bcbc2ab50c3d/README.md) |
@@ -268,6 +269,14 @@ Expand a year, then a month to view blog posts.
 | — | [Novo Nordisk accelerates clinical documentation and drug development with Claude](../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.en.md) | [↗](https://claude.com/customers/novo-nordisk) | [Chinese](../../../articles/anthropic/undated/0fb8e92fcf6705afb5d7/README.md) |
 | — | [Carta Healthcare reports cutting clinical data processing time by up to 66% with Claude](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.en.md) | [↗](https://claude.com/customers/carta-healthcare) | [Chinese](../../../articles/anthropic/undated/0f2e374c9d10a36cf931/README.md) |
 | — | [Qualified Health and the University of Texas System use Claude to identify patients needing potentially life-saving care](../../../articles/anthropic/undated/0e7381a83084546478f2/README.en.md) | [↗](https://claude.com/customers/qualified-health) | [Chinese](../../../articles/anthropic/undated/0e7381a83084546478f2/README.md) |
+
+</details>
+
+<details>
+<summary><strong>Undated (26–26 / 26)</strong> · 1 blog post</summary>
+
+| Date | Blog post | Source | Chinese summary |
+| :--- | :--- | :---: | :---: |
 | — | [Circuits Updates - July 2025](../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.en.md) | [↗](https://transformer-circuits.pub/2025/july-update/index.html) | [Chinese](../../../articles/anthropic/undated/0a2ab4f291c4a7735b1b/README.md) |
 
 </details>

@@ -35,7 +35,7 @@ Security is often the hardest gap to cover for lean teams shipping quickly. Stit
 
 You can use Stitch Loop as a service layer for coding agents, like Google Antigravity, or bring it into the places where your team already works, like Slack.
 
-Whatever coding agent you prefer can pull persistent product context from Stitch Loop via the Stitch CLI and MCP to power mixed-model setups and fully autonomous improvements in your existing workflow.
+Your preferred coding agent can pull persistent product context from Stitch Loop via the Stitch CLI and MCP to power mixed-model setups and fully autonomous improvements in your existing workflow.
 
 In Slack, just use @stitch to get daily insight digests and create new loops.
 

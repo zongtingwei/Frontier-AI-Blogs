@@ -1,0 +1,47 @@
+{
+  "id": "3b9ccf30e91cbd984ba9",
+  "source": "google-workspace",
+  "publisher": "google",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:13:45+00:00",
+  "url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-20-2026.html",
+  "discovered_via": [
+    "https://workspaceupdates.googleblog.com/feeds/posts/default?alt=json&max-results=150&start-index=1"
+  ],
+  "title": "Google Workspace Weekly Recap - November 20, 2026",
+  "published_at": "2026-11-20",
+  "source_language": "en",
+  "source_identity": "tag:blogger.com,1999:blog-5245696872621940063.post-6975136214906189696",
+  "aliases": [],
+  "feed_published_at": "2026-11-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-20-2026.html",
+  "description": null,
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "page_published_at": "2026-11-20",
+  "content_hash": "95ede1df131d1d1b4352d1a14640f06fdbb2321e9f1b1890858f95a467690f85",
+  "word_count": 1526,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://workspaceupdates.googleblog.com/2026/11/weekly-recap-11-20-2026.html",
+  "last_checked_at": "2026-11-21T03:14:14+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "productivity"
+  ],
+  "tag_evidence": {
+    "productivity": "anyone across your organization can easily create, customize, and troubleshoot scripts using plain language with no coding experience required"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:14+00:00",
+  "content_updated_at": "2026-11-21T03:14:14+00:00",
+  "path": "articles/google/2026/3b9ccf30e91cbd984ba9",
+  "classification_input_hash": "939c95ab75beb4d5df320202444a8f69eee554e8bde7c5a2348f0ac42cc58fb3"
+}

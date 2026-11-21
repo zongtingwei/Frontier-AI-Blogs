@@ -44,6 +44,19 @@ Across all categories, policymakers need better real-time information. Tradition
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2026jobstransition,
+  author = {Alex Martin Richmond},
+  title = {The {AI} Jobs Transition Framework: Mapping {AI}'s Near-Term Impact on Jobs},
+  date = {2026-04},
+  year = {2026},
+  institution = {OpenAI Economic Research},
+  type = {Report},
+  url = {https://cdn.openai.com/pdf/the-ai-jobs-transition-framework_report.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

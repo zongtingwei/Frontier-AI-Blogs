@@ -41,6 +41,23 @@ Increased use of agentic tools by non-engineer employees expands the frontier of
 
 Our paper shows how frontier users adopt capable agentic tools at the frontier. Our results demonstrate what unfolds when people have broad, low-friction access to capable agentic tools: as the tools improve, people use them for longer, more complex, and more cross-functional work. As time goes on, this is likely to be what the future of work looks like.
 
+## Author
+
+## Footnotes
+
+## Citation
+
+```
+@techreport{openaiecon2026codex,
+  author = {Drew Johnston and David Holtz and Alex Martin Richmond and Christopher Ong and Prasanna Tambe and Aaron Chatterji},
+  title = {The Shift to Agentic {AI}: Evidence from {Codex}},
+  date = {2026-06},
+  year = {2026},
+  institution = {OpenAI},
+  type = {Working paper},
+  url = {https://cdn.openai.com/pdf/5d1e1489-21c0-43e4-9d42-f87efdbf0082/the-shift-to-agentic-ai-evidence-from-codex.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

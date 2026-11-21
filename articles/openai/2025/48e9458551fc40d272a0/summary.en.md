@@ -1,30 +1,30 @@
 ---
 article_id: 48e9458551fc40d272a0
-source_content_hash: fd07e246e9d1b360a7c8cbb7e8dce264ce4bc94fffcbe138689d92712133232f
-source_summary_hash: df27cb443c735545e96c9adee38cea1f8cf65fc1fb727f1f2d206bf5974e3a6b
-generated_at: '2026-11-13T10:45:33+00:00'
+source_content_hash: 7a30c927bc0ae3f379c282915b1cd92cbf2f53e46571be136c9e28b43239652b
+source_summary_hash: 798e27d06e6db24bc18286016e72f5d2b116a298d536116c226358a97e3ac177
+generated_at: '2026-11-21T03:17:19+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Workers report saving 40-60 minutes per day, with heavy users reporting
-  more than 10 hours per week.
+source_anchor: weekly messages in ChatGPT Enterprise increased roughly 8×, and the
+  average worker is sending 30% more messages
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:58+00:00'
-  input_hash: 7e205a0d8b58d222ab58d8203f49e12bf5c779aca5cc261dc473b75f6c782301
+  checked_at: '2026-11-21T03:18:07+00:00'
+  input_hash: 58391f886d407f81a1b16b5be786dee89b7c06e23806ea9e28f990104451cce7
 ---
 
-# The state of enterprise AI
+# The State of Enterprise AI (OpenAI, December 2025)
 
-The article covers OpenAI's enterprise AI report, based on enterprise customer usage data and a survey of nearly 100 companies with 9,000 employees, analyzing adoption scale, usage depth, and employee sentiment. Per the company report, weekly messages on ChatGPT Enterprise grew roughly 8x over the past year and structured workflow usage grew 19x within the year; 75% of surveyed employees said work speed or quality improved, with self-reported savings of 40–60 minutes per day. The article emphasizes that heavy users and deeper AI integration matter most, and treats organizational readiness and implementation capability as deployment priorities.
+OpenAI's December 2025 enterprise AI report is based on real usage data from enterprise customers and a survey covering nearly 100 companies and 9,000 employees. It reports that weekly messages in ChatGPT Enterprise grew roughly 8x year over year, structured workflow usage grew 19x, and 75% of surveyed employees said AI improved output speed or quality, saving 40-60 minutes per day.
 
 ## Practical use
 
-Useful for mapping the dimensions of enterprise AI adoption—user coverage, usage frequency, workflow integration, and perceived employee benefits—as a reference for internal deployment evaluation.
+Provides scale, growth figures, and cross-department adoption patterns of enterprise AI, useful for organizational deployment planning and benchmarking.
 
 ## Evidence and limitations
 
-Data come from OpenAI customers and its survey and do not represent all enterprises; time savings and quality improvements are mostly self-reported, the correlation between usage intensity and benefits is not causal, and neither translates directly into enterprise profit.
+Data comes from OpenAI's own customers and self-reported surveys, de-identified and aggregated; results are company-reported rather than independently audited or from controlled experiments, and efficiency gains are subjective with unverified causality.
 
 [Source](https://openai.com/index/the-state-of-enterprise-ai-2025-report)

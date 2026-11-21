@@ -1,17 +1,17 @@
-# How People Are Using ChatGPT
+# How people are using ChatGPT
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2025.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2025-09-15
 
-This article covers an NBER working paper by OpenAI's economic research team and Harvard economists that uses automated classification to analyze 1.5 million consumer conversations, examining usage scenarios and changes in user composition. According to the official report, roughly three-quarters of conversations involve practical guidance, information seeking, and writing; about 30% of use is work-related and 70% non-work-related. The study also observes a narrowing gender gap based on name-inferred classification, and faster usage growth in lower-income countries.
+OpenAI's economic research team, with Harvard economist David Deming, released an NBER working paper (w34255) based on a privacy-preserving automated analysis of 1.5 million conversations, examining how consumer use of ChatGPT has evolved over three years, when weekly active users were about 700 million. The gender usage gap narrowed: among users with classifiable names, typically female names rose from 37% in January 2024 to 52% in July 2025, and adoption grew more than 4x faster in lower-income countries than in the highest-income countries. About three-quarters of conversations were practical guidance, information seeking, and writing, with writing the most common work task; usage fell into Asking (49%), Doing (40%), and Expressing (11%), and roughly 30% of use was work-related versus 70% non-work.
 
 ## Practical use
 
-Provides observational evidence for consumer AI product use-case priorities, user coverage, and differences between work and non-work use, plus an analytical framework distinguishing asking, doing, and expressing.
+Provides distributional data on how consumers actually use ChatGPT, demographic shifts, and the split between everyday and work contexts, serving as an empirical reference for studying mass AI adoption; full methodology and robustness checks are in the NBER working paper.
 
 ## Evidence and limitations
 
-The study covers only consumer subscriptions, and classification was done by automated tools; name-based classification is not a direct measure of gender, and usage shares and growth trends alone do not establish causal improvements in productivity or economic welfare.
+The study covers consumer plans only and excludes enterprise use; analysis relies on automated classification without human reading of message content. Data are as of mid-2025 and represent OpenAI self-reported findings and an NBER working paper not yet peer-reviewed.
 
 [Source](https://openai.com/index/how-people-are-using-chatgpt)

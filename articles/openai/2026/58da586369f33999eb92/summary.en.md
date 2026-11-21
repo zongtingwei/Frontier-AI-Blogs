@@ -1,30 +1,30 @@
 ---
 article_id: 58da586369f33999eb92
-source_content_hash: adf0631d55526fdd091de6f443bdb17fbc35ebf20dda8dfad50b6d8c5d74fcff
-source_summary_hash: 5d2c52c5fe0f8bee3038cd114c4334f4192d869ab034f9dbfd27a862d75c328d
-generated_at: '2026-11-19T03:46:04+00:00'
+source_content_hash: 62bc89f127b7df5a3c27fa3433ba895b1b9dc0fe48461e2a47a170ce66b5a06b
+source_summary_hash: 8740488dda61f97b6a4b1648bada1dca6e1619544dc98c0a348095dd3b876902
+generated_at: '2026-11-21T03:17:12+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: estimated success rose from 23% to 46% for tasks estimated to require
-  two to four hours
+source_anchor: Agents now complete nearly half of two-to-four-hour research tasks
+  on their own
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-19T03:47:04+00:00'
-  input_hash: 16b1d2306e181b608fa32186d7f3f441bae6679fe78ca9b569fd6651162636ee
+  checked_at: '2026-11-21T03:18:13+00:00'
+  input_hash: a227c8787587b1646fed7c3c2ae743b2758d171fcded6d31e7b0668e38cbc6ec
 ---
 
 # Research acceleration: The jagged frontier
 
-OpenAI published an updated internal-measurement report on research acceleration. From March to October 2026, coding agents' autonomous completion rate on tasks estimated to require 2–4 hours of human work rose from 23% to 46%, but the spread is wide: monitoring training runs at 79% vs. 25% for inference and serving stack code. The median researcher's October daily agent usage at API list prices reached $2,400 (up 62% month-over-month), with the 90th percentile at $23,000; a survey found the median researcher would give up 30% of team compute or 40% of team headcount to keep access to frontier coding agents for three months. Safety & Alignment showed the largest absolute growth in documented hours, up 77% from January to September, with the inflection tied to responses after the July Hugging Face incident.
+OpenAI reports internal measurements of how coding agents accelerate its AI R&D cycle. Autonomous success rates on tasks estimated to take 2-4 hours of human work rose from 23% in March to 46% in October (4-8 hour tasks: 13% to 35%), but results vary sharply by task type: monitoring training reaches 79% while writing inference and serving-stack code is only 25%. In October, researcher agents' median daily usage at API list prices was $2,400 (up 62% month-over-month) with a 90th percentile of $23,000 (up 105%), and Safety and Alignment recorded workweeks grew 77% from January to September.
 
 ## Practical use
 
-Provides concrete, reusable metrics for measuring research acceleration inside an AI lab—inputs, process, outputs—including agent success rates, usage, research time allocation, and the OpenAI ECI capability indicator, useful for tracking and governing recursive self-improvement (RSI) discussions.
+Provides quantitative data and a methods framework (input-process-output) from an AI lab's internal measurement of recursive self-improvement (RSI) indicators, useful for understanding agents' actual capability boundaries in AI R&D, task success-rate distributions, and emerging norms for measuring research acceleration.
 
 ## Evidence and limitations
 
-All data are OpenAI self-reported internal measurements; task durations are estimates, and success rates may reflect both model capability and researchers' changing task selection. Survey values are self-reported with ad hoc sampling; methods are still evolving and research-area categories don't fully map to formal org structure; the blog notes these historical trends don't necessarily predict future AI progress and are not a statement of intent to pursue full RSI.
+Data are OpenAI's self-reported internal measurements; success rates rely on estimated task durations and are affected by changes in which tasks researchers delegate. The survey is self-reported by 101 employees with accuracy issues and arbitrary sampling, and the blog notes these metrics are only a partial picture whose historical trends need not predict future progress.
 
 [Source](https://openai.com/index/research-acceleration-jagged-frontier)

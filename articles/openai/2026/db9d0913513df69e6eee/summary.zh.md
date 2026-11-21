@@ -1,22 +1,28 @@
 ---
 article_id: db9d0913513df69e6eee
-source_content_hash: 7798918bf44cbf70d500210858152bcea8929047e480036684fc0ba1ed8d9d89
-generated_at: '2026-11-13T08:20:37+00:00'
+source_content_hash: 3d1685f621e40512778d56afb385b144d7273de147869571c87a343145113fbb
+generated_at: '2026-11-21T03:16:43+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 1fa6e1f7e78b2c
-source_anchor: Among non-generic messages, 43.5% fall outside of the user’s occupation,
-  offering an early window
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 3d1685f621e40512778d
+source_anchor: 43.5% of occupation-specific messages are about tasks associated with
+  another occupation
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-21T03:16:43+00:00'
+  source_content_hash: 3d1685f621e40512778d56afb385b144d7273de147869571c87a343145113fbb
+  reading_scope: full_text
 ---
 
-# AI 如何扩展人们在工作中承担的任务
+# OpenAI 报告：AI 如何扩大工作中的任务边界（任务跨界现象）
 
-OpenAI 分析逾80万条美国 ChatGPT 用户消息，将传统上属于其他职业的工作称为“任务跨界”：其占工作相关消息的16.8%，在排除写作、总结等通用任务后占职业特定消息的43.5%。研究发现，不同职业吸收和输出任务的方向不同，营销与工程任务较常出现在其他岗位的使用中。小型工作空间的普通用户跨界比例更高，但重度用户未呈现相同的单调趋势。
+OpenAI 经济研究团队基于对 80 余万条美国 ChatGPT 用户工作相关消息的分析，提出“任务跨界（task crossover）”概念，发现 16.8% 的工作相关消息和 43.5% 的职业特定消息涉及用户本职之外的职业任务。剔除通用任务后，跨界比例在客服（77%）、设计（75%）、人力资源（69%）等职业中尤为突出；金融计算和技术排障在所有七个其他职业组中均属最常见的跨界任务。报告还指出小型组织的跨界任务比例更高（18.9% 对 16.3%），并区分了输入型（如设计）与输出型（如工程、营销）跨界方向。
 
-**阅读价值：**为研究岗位重组提供比固定职业任务清单更动态的观察方法，也有助于企业识别员工正在自行承担哪些跨部门工作。
+**阅读价值：**了解 AI 使用数据如何作为职业结构变化的早期信号，可用于企业岗位再设计、政策研究及分析任务分工从“交接”转向“就近处理”的趋势。
 
-**证据与限制：**统计单位是消息，不是劳动者比例、工时或任务完成率。使用模式不能证明 AI 导致岗位变化、提升质量或减少就业，组织规模差异的解释仍属假设。
+**证据与限制：**数据来自 ChatGPT 用户消息，只能反映使用行为而非实际工作产出或岗位变化；分析基于美国用户样本，且职业归属由消息推断，存在分类误差；结论为相关性观察，不构成因果论断。
 
 [原文](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work)

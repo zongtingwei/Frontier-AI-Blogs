@@ -1,0 +1,45 @@
+{
+  "id": "a573e493b1c5864da84d",
+  "source": "claude",
+  "publisher": "anthropic",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:12:47+00:00",
+  "url": "https://claude.com/customers/salesforce",
+  "discovered_via": [
+    "https://claude.com/sitemap.xml"
+  ],
+  "aliases": [],
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "title": "Re-engineering how a global enterprise builds itself",
+  "published_at": null,
+  "date_source": null,
+  "modified_at": null,
+  "canonical_url": "https://claude.com/customers/salesforce",
+  "description": "Salesforce is re-engineering how a global enterprise builds itself. Read the case study to learn more.",
+  "author": null,
+  "resources": [],
+  "resource_links": [],
+  "language": "en",
+  "content_hash": "de1aef402805ac9411e0c257de24f9408a7d640412f4ddfabda0e37e1c341572",
+  "word_count": 475,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://claude.com/customers/salesforce",
+  "last_checked_at": "2026-11-21T03:14:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "for its ability to reason reliably over the company’s enormous codebase",
+    "productivity": "pull requests merged per developer rose 79%, lifting effective output per developer 151%"
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:15+00:00",
+  "content_updated_at": "2026-11-21T03:14:15+00:00",
+  "path": "articles/anthropic/undated/a573e493b1c5864da84d",
+  "classification_input_hash": "a2b6b1e77de56d13895d1613eb35889b4c25cf8b2c4ff1f5078432cee9d1acee"
+}

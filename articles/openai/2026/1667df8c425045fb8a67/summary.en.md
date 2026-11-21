@@ -1,29 +1,30 @@
 ---
 article_id: 1667df8c425045fb8a67
-source_content_hash: b1f7e89a1950cf37d775b2790a0e0a134d9b751946241ddd3db29004904fb073
-source_summary_hash: 25972add6a208c404807da3fe7f96b4a76897a9927d5c5d43700adbf8803db97
-generated_at: '2026-11-13T10:52:28+00:00'
+source_content_hash: 61cc7848352976ebc5d4bffa5bd722117f7e31facf3329251f79870f31283a47
+source_summary_hash: 2f039682a56eeb40e39300829f93577fffdd2e7233077e5932909bf668d8e1a6
+generated_at: '2026-11-21T03:17:14+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: The report examines ChatGPT usage by both prospective and active entrepreneurs.
+source_anchor: at least four million people in the United States used ChatGPT during
+  March 2026
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:56+00:00'
-  input_hash: 95f969a128ad574a0a9c00eef57d5d5dbbddd67ff4326b121fb87a827f92bbb3
+  checked_at: '2026-11-21T03:18:08+00:00'
+  input_hash: e7e4dd11f8be27aacca10bf2b825c8376b963d5ddd4a6892d9c9f8411de37b4c
 ---
 
-# AI is becoming a first hire for small businesses
+# OpenAI report: AI is becoming a 'first hire' for small businesses
 
-Citing an OpenAI analysis, the article reports that in March 2026 at least 4 million people in the US used ChatGPT to help prepare, launch, or run businesses, mainly in consulting, retail, and home services. Among entrepreneurship-related users, 29% were still preparing and 71% already operating; the former focused on branding, products, and business validation, while the latter mainly used it for marketing copy, customer communication, and compliance questions. The article suggests general AI may lower small businesses' cost of accessing many capabilities, while acknowledging it cannot eliminate entrepreneurial risk.
+An OpenAI analysis found that in March 2026 at least four million people in the United States used ChatGPT for entrepreneurship-related help, most running non-tech businesses such as consulting, retail/e-commerce, home services, beauty, and food service. Among active entrepreneurs, marketing copy accounted for 26% of usage, customer communication 11%, and legal compliance 10%; active entrepreneurs made up 78% of Plus subscribers and 81% of Pro subscribers who are entrepreneurs, versus 67% for Free users.
 
 ## Practical use
 
-Helps small businesses identify tasks to try at the preparation versus operating stages, and offers a categorization for studying entrepreneurs' AI usage needs.
+Shows how small business owners apply general-purpose AI to everyday tasks like quote revisions, website copy, product descriptions, and promotion planning, and how usage emphasis and paid-tier distribution differ by business stage.
 
 ## Evidence and limitations
 
-Usage volume and task shares do not prove revenue growth, higher survival rates, or replacement of hiring; the input does not describe the methodology, and claims about faster business starts or improved survival are framed as possibilities.
+The data come from OpenAI's own platform usage analytics and reflect only ChatGPT users; the report describes usage behavior rather than business outcomes and does not show that AI improves business survival or profits.
 
 [Source](https://openai.com/index/ai-first-hire-small-business)

@@ -1,0 +1,56 @@
+{
+  "id": "8145fefb47ff1ca9fa55",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-21T03:12:31+00:00",
+  "url": "https://openai.com/business/customer-stories/hebbia",
+  "discovered_via": [
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/page/"
+  ],
+  "sitemap_lastmod": "2026-11-20T20:30:10.612Z",
+  "title": "Hebbia sees improvements in financial research with GPT‑6 Astra",
+  "published_at": "2026-11-20",
+  "aliases": [],
+  "feed_published_at": "2026-11-20",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-21T03:14:14+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/business/customer-stories/hebbia",
+  "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-20",
+  "content_hash": "9d847359d05ab64a3331c10274618b9a4469e920bbcc2dc5c5538e0a209e3f39",
+  "word_count": 990,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/business/customer-stories/hebbia",
+  "last_checked_at": "2026-11-21T03:14:15+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [
+    "llm",
+    "productivity"
+  ],
+  "tag_evidence": {
+    "llm": "Hebbia tested a prerelease build in August-September 2026, using the same financial research cases and grading criteria for each model.",
+    "productivity": "Hebbia’s Matrix helps bring that research together, linking answers to the documents behind them."
+  },
+  "classification_method": "semantic_topics_v2",
+  "first_archived_at": "2026-11-21T03:14:15+00:00",
+  "content_updated_at": "2026-11-21T03:14:15+00:00",
+  "path": "articles/openai/2026/8145fefb47ff1ca9fa55",
+  "classification_input_hash": "247647ca53f0b89ecd0e5d1c1609d35044ff5709802706ed404b1402341514da"
+}

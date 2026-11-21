@@ -36,6 +36,21 @@ Together, these findings from the largest study of ChatGPT consumer usage to dat
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2025chatgptusage,
+  author = {Aaron Chatterji and Tom Cunningham and David Deming and Zo{\"e} Hitzig and Christopher Ong and Carl Shan and Kevin Wadman},
+  title = {How People Use {ChatGPT}},
+  date = {2025-09-15},
+  year = {2025},
+  institution = {National Bureau of Economic Research},
+  type = {Working paper},
+  number = {34255},
+  doi = {10.3386/w34255},
+  url = {https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

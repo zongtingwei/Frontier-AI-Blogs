@@ -4,14 +4,14 @@
 
 Published: 2026-07-27
 
-Analyzing over 800,000 US ChatGPT user messages, OpenAI calls work traditionally belonging to other occupations 'task spillover': it accounts for 16.8% of work-related messages and 43.5% of occupation-specific messages after excluding generic tasks like writing and summarization. Different occupations absorb and export tasks in different directions, with marketing and engineering tasks more often appearing in other roles' usage. Ordinary users in smaller workplaces show higher spillover rates, but heavy users do not show the same monotonic trend.
+OpenAI's economic research team analyzed over 800,000 work-related messages from US ChatGPT users and introduced the concept of "task crossover": 16.8% of work-related messages and 43.5% of occupation-specific messages involved tasks outside the user's own job. Excluding generic tasks, crossover rates were highest in customer service (77%), design (75%), and HR (69%); financial calculations and technical troubleshooting were the most common crossover tasks across all seven other occupational groups. Crossover was higher in smaller organizations (18.9% vs 16.3%), and the report distinguishes input-side (e.g., design) from output-side (e.g., engineering, marketing) crossover directions.
 
 ## Practical use
 
-Provides a more dynamic way than fixed occupational task lists to study job restructuring, and helps companies identify cross-departmental work employees are taking on themselves.
+Shows how AI usage data can serve as an early signal of changing occupational structures, useful for job redesign, policy research, and analyzing the shift of task division from hand-offs to handling nearby.
 
 ## Evidence and limitations
 
-The unit of analysis is messages, not shares of workers, hours, or task completion rates. Usage patterns do not prove AI causes job changes, improves quality, or reduces employment, and the explanations for workplace-size differences remain hypotheses.
+Data comes from ChatGPT messages and reflects usage behavior, not actual work output or job changes; the analysis uses a US-only sample with occupations inferred from messages, introducing classification error; findings are correlational observations, not causal claims.
 
 [Source](https://openai.com/index/how-ai-is-expanding-what-people-do-at-work)

@@ -82,7 +82,7 @@
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
-| 2026&#8209;11&#8209;16 | [腾讯发布 Hy4 flash：面向日常任务的高性价比模型](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
+| 2026&#8209;11&#8209;16 | [腾讯 Hy4 flash 发布：主打性价比的日常生产力多模态模型](../../../articles/tencent/2026/b2aefc7235edebc9491a/README.md) | [↗](https://hunyuan.tencent.com/hy4-flash) |
 
 </details>
 

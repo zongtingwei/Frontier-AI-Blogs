@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:52:31.331Z",
+  "sitemap_lastmod": "2026-11-20T22:50:52.442Z",
   "title": "From assistance to execution: How enterprises put AI to work",
   "published_at": "2026-08-12",
-  "last_attempt_at": "2026-11-13T05:12:37+00:00",
+  "last_attempt_at": "2026-11-21T03:14:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
@@ -23,24 +23,49 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "870238d645b9256057256cdf6a18c99afc507d8b570e3a9d6e60c2d8fb367ec3",
-  "word_count": 1161,
+  "content_hash": "ea62f4d7576691100947eac04347f05048dcd403c437c14ade039ae17047c101",
+  "word_count": 1348,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "Agents are spreading across knowledge work. Since February, weekly active enterprise Codex users grew 108× in legal, 41× in sales, 41× in recruiting, and 26× in marketing"
+    "productivity": "Engineering teams use Codex to refactor legacy code in 30 minutes instead of two weeks."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
-  "last_checked_at": "2026-11-13T05:12:40+00:00",
+  "last_checked_at": "2026-11-21T03:14:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:12:40+00:00",
-  "content_updated_at": "2026-11-13T05:12:40+00:00",
+  "content_updated_at": "2026-11-21T03:14:32+00:00",
   "path": "articles/openai/2026/e063daae6225e1569539",
   "feed_published_at": "2026-08-12",
-  "classification_input_hash": "82c14a87b53c3d332583df9a6e975f35b1eea805f29f3a0b76c1e51db66a982e",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf",
+      "label": "Read working paper (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf",
+      "label": "How Organizations Use AI: Evidence from ChatGPT ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf",
+      "label": "How Organizations Use AI: Evidence from ChatGPT ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf",
+      "label": "How Organizations Use AI: Evidence from ChatGPT ⁠ (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-12",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "978c4bbe704ae685198f36d69843342c93192383b1539da8fdbe5c42874d5655"
 }

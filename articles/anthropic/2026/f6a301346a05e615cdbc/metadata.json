@@ -9,12 +9,12 @@
     "https://www.anthropic.com/institute",
     "https://www.anthropic.com/sitemap.xml"
   ],
-  "sitemap_lastmod": "2026-11-19T13:21:45.531Z",
+  "sitemap_lastmod": "2026-11-20T18:45:25.849Z",
   "title": "LLMs are making formal software verification feasible at a much larger scale",
-  "last_attempt_at": "2026-11-20T00:34:52+00:00",
+  "last_attempt_at": "2026-11-21T03:14:27+00:00",
   "published_at": "2026-10-22",
   "date_source": "structured_metadata",
-  "modified_at": "2026-11-19",
+  "modified_at": "2026-11-20",
   "canonical_url": "https://www.anthropic.com/research/formal-verification",
   "description": "Claude formally proved security properties in the compiled code of 123 open-source libraries. Along the way, it found bugs that had eluded detection for years.",
   "author": {
@@ -23,6 +23,7 @@
     "url": "https://www.anthropic.com"
   },
   "resources": [
+    "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf",
     "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
     "https://github.com/AFLplusplus/AFLplusplus/blob/stable/include/config.h#L314",
     "https://github.com/google/oss-fuzz",
@@ -33,22 +34,24 @@
     "https://www.astree.ens.fr/papers/astree_airbus_sas2007.pdf"
   ],
   "language": "en",
-  "content_hash": "db025f31fd4305d7a02c282fe58fa8c085573d0a02bc0bb061ad390a48cfa6dd",
+  "content_hash": "4fcd83346b16123cba7c3f87cce11eec98c4cb2dc27045928f55e4dd5a6e554a",
   "word_count": 4294,
   "tags": [
-    "llm"
+    "llm",
+    "productivity"
   ],
   "tag_evidence": {
-    "llm": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
+    "llm": "Frontier models can now produce correctness proofs for real-world software fully autonomously.",
+    "productivity": "LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://www.anthropic.com/research/formal-verification",
-  "last_checked_at": "2026-11-20T00:34:54+00:00",
+  "last_checked_at": "2026-11-21T03:14:28+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:13:33+00:00",
-  "content_updated_at": "2026-11-20T00:34:54+00:00",
+  "content_updated_at": "2026-11-21T03:14:28+00:00",
   "path": "articles/anthropic/2026/f6a301346a05e615cdbc",
   "resource_links": [
     {
@@ -84,7 +87,7 @@
       "label": "typically capped at 1 MB"
     },
     {
-      "url": "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+      "url": "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf",
       "label": "the Appendix"
     },
     {
@@ -92,12 +95,12 @@
       "label": "from real OSS-Fuzz code"
     },
     {
-      "url": "https://assets.claude.com/6867eadf760258fa8b42a504600cd3c036d16358.pdf",
+      "url": "https://assets.claude.com/044c0e76168185e89a7d069ac71a55db70e2dc10.pdf",
       "label": "Read the full appendix."
     }
   ],
   "extractor_version": 2,
   "content_quality": "extracted",
   "aliases": [],
-  "classification_input_hash": "0ed854647d415ed33b5471aef34f31d146849b46b379ef9eb5bb9db73f4a9665"
+  "classification_input_hash": "4bccc90e30b25767939051b777917cb95133300d71ff45f42588149993e60353"
 }

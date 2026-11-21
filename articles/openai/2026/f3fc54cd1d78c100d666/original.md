@@ -60,6 +60,20 @@ The OpenAI Economic Research Team explores how AI is changing work in real time 
 
 ## Authors
 
+## Citation
+
+```
+@techreport{chin2026rebundling,
+  author      = {Chin, Caroline and Kala, Shagun and Kunievsky, Nadav and
+                 Liu, Teng and Richmond, Alex Martin and Shan, Carl},
+  title       = {The Rebundling of Freelance Work in the {AI} Age},
+  institution = {OpenAI and Upwork},
+  type        = {Research report},
+  year        = {2026},
+  month       = nov,
+  url         = {https://cdn.openai.com/pdf/openai-upwork-full-report.pdf}
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

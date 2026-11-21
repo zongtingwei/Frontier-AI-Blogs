@@ -50,6 +50,24 @@ Read [Enterprise Signals](https://openai.com/signals/enterprise-data/) for deepe
 
 Read [How Organizations Use AI: Evidence from ChatGPT(opens in a new window)](https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf) to understand how adoption spreads across firms and workers.
 
+## Citation
+
+```
+@techreport{openaiecon2026organizations,
+  author = {Aaron Chatterji and David Holtz and Neel Rakholia and Prasanna Tambe and Gawesha Weeratunga},
+  title = {How Organizations Use {AI}: Evidence from {ChatGPT}},
+  date = {2026-08-11},
+  year = {2026},
+  institution = {OpenAI},
+  type = {Working paper},
+  eprint = {2608.12236},
+  archivePrefix = {arXiv},
+  primaryClass = {econ.GN},
+  doi = {10.48550/arXiv.2608.12236},
+  note = {PDF version last updated August 11, 2026},
+  url = {https://cdn.openai.com/pdf/how-organizations-use-chatgpt.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

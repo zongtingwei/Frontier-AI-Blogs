@@ -1,29 +1,29 @@
 ---
 article_id: 5e4fb8bc5ba7d5283e6b
-source_content_hash: 0cb70f4f08bc84d59f8bd93ab84f27dcb421ef89e067b9a82a31f9b540671c20
-source_summary_hash: aef38ec4f0d19a456fa8e9905ac0bca1ecea793caf302f2833eeb5a2043c7f7a
-generated_at: '2026-11-13T10:46:45+00:00'
+source_content_hash: 5d55cc75447e9500f6beb87d4b7cd7ca034e473037371e4ba1773ad541c0f544
+source_summary_hash: 72309bc81b4c24319c37b315fbe520d51b7bf35a89eb55851de726116ce85e74
+generated_at: '2026-11-21T03:17:18+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: some countries use 3× more thinking capabilities per person than others.
+source_anchor: some countries use 3× more thinking capabilities per person than others
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:57+00:00'
-  input_hash: e43dc3e99ec5c507992c1c46c8e99be56c0e9e9e6b715174f884640c0f984331
+  checked_at: '2026-11-21T03:18:07+00:00'
+  input_hash: 08b313ef590a5627cdbe865a275523fd699fabbba11847e0cc93ef86d589ae6f
 ---
 
 # How countries can end the capability overhang
 
-The article calls the gap between AI capability and actual use the "capability overhang," citing official research that typical power users use advanced thinking capabilities about seven times as much as ordinary users, and that per-capita usage differs roughly threefold between leading user countries. To expand deep adoption, OpenAI announced expanded country partnerships for 2026 covering education, health, skills certification, disaster response, and cybersecurity, with the education program combining tool access, teacher-student training, and learning-impact research.
+OpenAI released the report "Ending the Capability Overhang," finding that advanced users employ advanced thinking capabilities roughly 7 times more than ordinary users. Among the 70+ countries with the highest ChatGPT usage, some use advanced capabilities per person 3 times more than others, and the gap is not determined solely by income — countries such as Vietnam and Pakistan exceed 2 times the per-capita use of agentic tools. OpenAI also announced the 2026 expansion of OpenAI for Countries, adding education, health, AI skills certification, disaster preparedness, cybersecurity, and startup acceleration tracks, with Edu for Countries' first partners including Estonia, the UAE, Greece, and Jordan.
 
 ## Practical use
 
-A policy reference for governments and education institutions planning AI adoption, stressing that infrastructure should be paired with depth of actual use, workforce skills, and local needs.
+Helps policy and education decision-makers understand concrete data on cross-country AI adoption gaps, as well as OpenAI's government partnership program directions and the initial list of education partners.
 
 ## Evidence and limitations
 
-The research describes ChatGPT usage patterns only and does not represent all AI adoption, nor does usage difference alone establish a causal link to economic growth. The country partnerships and education research are mostly plans, and the article gives no actual learning or public-service outcomes.
+Data come from OpenAI's own platform usage statistics and company-reported figures, based mainly on ChatGPT user behavior, so they do not directly represent overall national AI adoption. The programs are plans as announced at the time, and their actual implementation results are not verified in the blog.
 
 [Source](https://openai.com/index/how-countries-can-end-the-capability-overhang)

@@ -9,10 +9,10 @@
     "https://openai.com/news/rss.xml",
     "https://openai.com/sitemap.xml/company/"
   ],
-  "sitemap_lastmod": "2026-11-10T09:52:30.579Z",
+  "sitemap_lastmod": "2026-11-20T22:51:28.951Z",
   "title": "Better answers, broader thinking: What students gain from ChatGPT and critical-thinking training",
   "published_at": "2026-08-27",
-  "last_attempt_at": "2026-11-13T05:07:30+00:00",
+  "last_attempt_at": "2026-11-21T03:14:28+00:00",
   "date_source": "official_feed",
   "modified_at": null,
   "canonical_url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
@@ -23,24 +23,37 @@
     "https://github.com/openai"
   ],
   "language": "en-US",
-  "content_hash": "eeddd08a547f852ec9439f513edc49e6afe63257dd1c74ac6fb7cdc91c2a17b4",
-  "word_count": 858,
+  "content_hash": "207ed32951995970645952d09befb91fed9d6d11ac5de453733614d21cf6295b",
+  "word_count": 965,
   "tags": [
     "productivity"
   ],
   "tag_evidence": {
-    "productivity": "access to ChatGPT and training in causal reasoning improved student work in complementary ways"
+    "productivity": "Access to ChatGPT improved the quality and coherence of students’ work, while an exercise in causal reasoning—a form of critical thinking—led students to generate more unique ideas."
   },
   "classification_method": "semantic_topics_v2",
   "final_url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training",
-  "last_checked_at": "2026-11-13T05:07:33+00:00",
+  "last_checked_at": "2026-11-21T03:14:32+00:00",
   "last_error": null,
   "etag": null,
   "http_last_modified": null,
   "first_archived_at": "2026-11-13T05:07:33+00:00",
-  "content_updated_at": "2026-11-13T05:07:33+00:00",
+  "content_updated_at": "2026-11-21T03:14:32+00:00",
   "path": "articles/openai/2026/5c8d75ef9c12c0596113",
   "feed_published_at": "2026-08-27",
-  "classification_input_hash": "876067ece63c34b0faa2440a0dbaaa2c8b9e6ede8acf7c966d9527dbc343db26",
-  "aliases": []
+  "aliases": [],
+  "resource_links": [
+    {
+      "url": "https://cdn.openai.com/pdf/novices-and-llm-august-2026.pdf",
+      "label": "Read the paper (opens in a new window)"
+    },
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "page_published_at": "2026-08-27",
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "classification_input_hash": "2eb531933d8d283f347bcacd9a0a37fdf6eea21b7f420582bf3ad77f2baed1b7"
 }

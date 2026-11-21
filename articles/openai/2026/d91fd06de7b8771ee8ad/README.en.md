@@ -1,17 +1,17 @@
-# Science at the frontier: Survey report on 1,819 scientists using ChatGPT
+# Science at the Frontier
 
 [OpenAI blogs](../../../../indexes/en/openai/README.md) · [Browse by year](../../../../indexes/en/openai/by-year/2026.md) · [Chinese summary](README.md) · [Archived original](original.md)
 
 Published: 2026-11-16
 
-OpenAI's economic research team analyzed over 580,000 messages from 1,819 scientists in the ChatGPT for Academic Researchers summer pilot, plus a survey of 251 participants. Scientists used ChatGPT for literature review, data analysis, code writing, and ideation; survey respondents estimated that equally high-quality work without AI would take 1.9 times as long, and 98% expected AI to accelerate discovery in their fields, citing faster research (52%) and finding more promising questions (23%).
+OpenAI's economic research team analyzed over 580,000 messages from 1,819 scientists in the ChatGPT for Academic Researchers summer pilot, and surveyed 251 participants. Scientists used ChatGPT for literature review, coding, data analysis, and brainstorming research questions; survey respondents estimated equivalent-quality work would take 1.9x longer without AI, and 98% expected AI to accelerate discovery in their field, citing faster research (52%) and finding more promising questions (23%). To protect privacy, the study used an automated classifier to categorize messages by activity type without reading raw content.
 
 ## Practical use
 
-Provides distribution data on how scientists actually use AI across research stages, including ideation interaction patterns (35% scientist-led questions, 36% jointly refined, 23% ChatGPT-suggested questions), useful as a reference for evaluating AI-assisted research behavior.
+Shows how scientists actually distribute AI use across research tasks and the dominant interaction patterns (35% scientist-led questions, 36% jointly refined, 23% ChatGPT-suggested questions), useful as a reference for introducing AI assistance in research and for similar studies.
 
 ## Evidence and limitations
 
-Time figures are estimates based on self-reports from 251 respondents rather than actual measurements; the discovery-time expectations are subjective judgments needing further validation; the report was self-published by OpenAI and classified messages with automated classifiers rather than human reading of the original text.
+Time savings and accelerated discovery are participant self-reported estimates, not yet validated as translating into actual faster scientific discoveries; OpenAI also notes progress still depends on funding, personnel, and experimental capacity. Data come only from this pilot's sample.
 
 [Source](https://openai.com/index/science-at-the-frontier)

@@ -1,22 +1,28 @@
 ---
 article_id: 3d99cf87d464b7af5461
-source_content_hash: 8fc821c3712819ba210449197d93e5ec62bc6498621db150921825bde1a75bd6
-generated_at: '2026-11-13T06:51:44+00:00'
+source_content_hash: 1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26
+generated_at: '2026-11-21T03:16:39+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 7baa97935510f2
-source_anchor: Our paper shows how frontier users adopt capable agentic tools at the
-  frontier.
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 1f43da2b6a4e3bae0412
+source_anchor: 80.6% of sampled individual users made at least one Codex request estimated
+  to exceed 30 minutes of human work
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-21T03:16:39+00:00'
+  source_content_hash: 1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26
+  reading_scope: full_text
 ---
 
-# 智能体如何改变工作：Codex 的采用趋势
+# OpenAI 经济研究：Codex 代理式 AI 如何改变工作方式
 
-文章介绍一项研究，分析个人、组织与 OpenAI 员工如何从短轮次聊天转向委派较长、跨职能的 Codex 任务。官方报告，2026 年 5 月有 70.2% 的抽样个人用户至少提出过一项估计需人类工作超过一小时的请求；OpenAI 内部各部门也已主要通过 Codex 使用 AI，非开发者采用增长更快。业务岗位还借助它开展编码、数据处理及自动化等相邻工作。
+OpenAI 发布经济研究工作论文《The Shift to Agentic AI: Evidence from Codex》，基于内部及用户数据总结 Codex 过去一年的使用趋势：用户转向超过30分钟至8小时人力时长的长任务，OpenAI 内部各部门（含法务、招聘等非技术部门）自2026年4月前后将 Codex 作为主要 AI 工具，非开发者用户自2025年8月起增长137至189倍，且超四分之一业务职能工作涉及编码或工程。
 
-**阅读价值：**可作为企业规划智能体试点的参考，关注长任务委派、非技术岗位采用和跨职能能力，并区分用户采用、token 消耗与实际产出。
+**阅读价值：**帮助企业了解代理式 AI 在工作流中的实际采用路径与跨部门扩展模式，为工作流重设计、技能规划和劳动市场研究提供参考数据。
 
-**证据与限制：**人类工时是任务估计，并非实测节省时间；token 份额及并行运行时长不等于生产率，OpenAI 内部前沿用户的模式也未必代表一般企业。
+**证据与限制：**数据主要来自 OpenAI 内部及 Codex 用户这一前沿样本，任务时长为估算值，企业自报使用数据不等于效率或产出提升证据，对更广泛劳动群体的适用性有限。
 
 [原文](https://openai.com/index/how-agents-are-transforming-work)

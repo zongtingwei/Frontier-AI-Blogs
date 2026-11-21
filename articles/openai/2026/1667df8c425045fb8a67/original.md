@@ -30,6 +30,19 @@ The result may not be a wave of high-growth startups, but an uptick in modest bu
 
 ## Author
 
+## Citation
+
+```
+@techreport{openaiecon2026entrepreneurship,
+  author = {Kevin Wadman},
+  title = {Main Street Entrepreneurship, Powered by {ChatGPT}},
+  date = {2026-05},
+  year = {2026},
+  institution = {OpenAI},
+  type = {Report},
+  url = {https://cdn.openai.com/pdf/32153121-f87f-4320-a725-9c94ee8d9b30/empowering-entrepreneurship-in-chatgpt-report.pdf},
+}
+```
 ## Keep reading
 
 [View all](https://openai.com/news/)

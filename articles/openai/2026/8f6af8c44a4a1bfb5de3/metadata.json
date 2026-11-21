@@ -16,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-17",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-20T00:34:44+00:00",
+  "last_attempt_at": "2026-11-21T03:14:20+00:00",
   "last_error": null,
   "path": "articles/openai/2026/8f6af8c44a4a1bfb5de3",
   "modified_at": null,
@@ -39,7 +39,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-  "last_checked_at": "2026-11-20T00:34:46+00:00",
+  "last_checked_at": "2026-11-21T03:14:23+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [

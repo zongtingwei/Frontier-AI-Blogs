@@ -1,8 +1,8 @@
 ---
 article_id: f6a301346a05e615cdbc
-source_content_hash: db025f31fd4305d7a02c282fe58fa8c085573d0a02bc0bb061ad390a48cfa6dd
-source_summary_hash: ba7bb75a4850a79c27e4508d0443ef4ba4b8ec9ddcbb9e7ad4d18dce78236dcd
-generated_at: '2026-11-20T00:37:33+00:00'
+source_content_hash: 4fcd83346b16123cba7c3f87cce11eec98c4cb2dc27045928f55e4dd5a6e554a
+source_summary_hash: b784528557255d040a3270f849627d8825067517b61090d5e8f0c7aa9e980312
+generated_at: '2026-11-21T03:17:14+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
@@ -11,20 +11,20 @@ source_anchor: Claude successfully patched the bugs it found and then proved tha
 alignment_review:
   model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-20T00:38:14+00:00'
-  input_hash: 5763b9f6c23fb2a2d04f162443c683adf9ff2026fb84ddf66d32c3edaf43f6ff
+  checked_at: '2026-11-21T03:18:08+00:00'
+  input_hash: c0fdbf5f02caf4555b7f3a1b47482f25b80c0507735d6796ed94aa905bffd68d
 ---
 
 # LLMs are making formal software verification feasible at a much larger scale
 
-Anthropic and Theorem converted OSS-Fuzz fuzz testing into specifications and used Claude to prove, at the RISC-V binary level, that 239 entry points across 123 open-source libraries crash on no input under 64MB, producing about 180 million lines of Rocq proofs and fixing hundreds of bugs found along the way, including an out-of-bounds write triggered only by a specific ~20MB input and a reproduction of CVE-2026-56132. Other cases include proving Linux kernel zlib conforms to RFC 1950 using a self-built x86 semantics, and verifying a Rust Python interpreter with Verus, which matched CPython behavior on 99.95% of 1.7 million random programs. The post also reports that a shared workspace cut agent token consumption by 17%, and Opus 5.5 completed half of 36 verification tasks with about 40% fewer tokens than Opus 5.
+An Anthropic–Theorem experiment converted fuzz tests from Google OSS-Fuzz open-source libraries into specifications and used Claude to write Rocq formal proofs at the compiled RISC-V instruction level. Within weeks, Claude patched bugs it found in 239 entry points across 123 libraries and proved no crashes on inputs smaller than 64 MB, producing roughly 180 million lines of Rocq, and uncovered out-of-bounds reads/writes and other bugs fuzzing had missed. The post also reports spec validation for zlib and a Rust Python interpreter matching 99.95% of CPython behavior, and notes proofs are reusable and newer models use fewer tokens, amortizing cost.
 
 ## Practical use
 
-Developers can adopt the fuzz-testing-to-specification verification workflow and reuse the published Rocq proofs, RISC-V and Linux semantics, and Claude skills to verify their own code; security teams can learn a viable path to memory-safety proofs at the binary level and the boundaries of trusted components.
+Readers learn a concrete workflow and its constraints for turning existing test suites into formal specs and verifying real software at the binary level, plus released proofs, RISC-V and Linux semantics, and a Claude skill for evaluating or reproducing LLM-assisted formal verification.
 
 ## Evidence and limitations
 
-The proofs cover only single-threaded static RISC-V binaries, musl libc, inputs under 64MB, and the verified entry points, which does not mean the code is bug-free; trusted components like Rocq, the ISA, and OS semantics may still be wrong, ASan cannot detect all memory-safety issues, caller misuse of libraries is out of scope, and token costs are high. The zlib cases involve only a few libraries, and corner-case bugs found have not all been fixed upstream.
+Proofs cover only single-threaded static RISC-V binaries (musl libc) on Linux for specific safety properties, and rely on trusted components including fixed RISC-V and Linux process formal models, theorem statements, and the Rocq checker; verified-pass does not mean bug-free, specs may mismatch the real machine, not all entry points were verified, and ASan misses some memory safety issues. Token costs are high (hundreds of millions of tokens), and efficiency-improvement figures come from 36 small tasks.
 
 [Source](https://www.anthropic.com/research/formal-verification)

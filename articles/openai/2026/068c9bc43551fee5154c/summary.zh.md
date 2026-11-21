@@ -1,22 +1,28 @@
 ---
 article_id: 068c9bc43551fee5154c
-source_content_hash: 4000373a367727e7bfb7774623546343619c2e78d4b596121f98aeed90436ddf
-generated_at: '2026-11-13T08:21:16+00:00'
+source_content_hash: 23a064b18b7cd86df2b2e186518978c2a12b0abff3cdbfd0ac7e0cfef9585fb3
+generated_at: '2026-11-21T03:16:37+00:00'
 language: zh-CN
-method: codex_cli_batch
-generator: configured Codex CLI model
-batch_id: 6a16e073e9ebe9
-source_anchor: Six months after signing up, users sent 50% more messages per day than
-  they did
+method: api_reading
+generator: glm-5.3-flash
+batch_id: 23a064b18b7cd86df2b2
+source_anchor: people use ChatGPT more often and for a broader range of tasks over
+  time
 validation: schema, Chinese text, exact source anchor, source version
+source_review:
+  model: glm-5.3-flash
+  verdict: pass
+  checked_at: '2026-11-21T03:16:36+00:00'
+  source_content_hash: 23a064b18b7cd86df2b2e186518978c2a12b0abff3cdbfd0ac7e0cfef9585fb3
+  reading_scope: full_text
 ---
 
-# ChatGPT 的使用如何向全球扩展并持续深化
+# OpenAI Signals 数据揭示 ChatGPT 全球普及的扩展趋势
 
-文章依据 OpenAI Signals 的个人套餐汇总数据，报告 ChatGPT 使用频率、任务覆盖和用户构成的变化：注册六个月后，用户每日消息量较初期增加约 50%，尝试过的任务种类翻倍。自 2023 年 7 月以来，非洲、亚洲及低人类发展指数国家的周活跃用户相对增长最快；以非英语为主要语言的用户已占活跃用户半数以上，使用典型女性姓名者的消息使用量也占全球多数。
+OpenAI 经济研究团队基于 OpenAI Signals 聚合数据介绍 ChatGPT 个人版（Free、Go、Plus、Pro）使用趋势：注册六个月后用户每日消息数增加 50%，尝试的任务类别翻倍。2023 年 7 月以来各洲周活跃用户均快速增长，非洲与亚洲相对增速最快，低人类发展指数（HDI）国家增速最高。以非英语为主的用户已超过半数，主要为西班牙语、葡萄牙语和阿拉伯语；按姓名推断，通常为女性名字的用户使用量在全球已占多数。
 
-**阅读价值：**可用于了解个人 AI 使用的地区、语言及使用深度差异，并参考其活跃用户、任务广度和增长基线的定义。
+**阅读价值：**为研究人员和政策制定者提供全球 AI 采纳的聚合数据视角，可用于了解使用深度、地域与语言分布及性别估计趋势。
 
-**证据与限制：**分析仅覆盖个人套餐且排除未成年人等群体；深度分析采用 0.1% 用户样本，姓名推断不等于实际性别，相对增长也不代表绝对规模或经济收益。
+**证据与限制：**深度与广度分析基于 2025-10-15 至 2026-05-01 注册用户的 0.1% 抽样；性别估计依赖姓名-性别对照表，OpenAI 不收集用户性别信息；语言增长分析仅限 2026 年 6 月活跃用户至少 100 万的语言；未满 18 岁用户及 ChatGPT 未运营的国家被排除。
 
 [原文](https://openai.com/index/how-chatgpt-adoption-has-expanded)

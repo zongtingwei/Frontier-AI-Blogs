@@ -1,30 +1,30 @@
 ---
 article_id: 3d99cf87d464b7af5461
-source_content_hash: 8fc821c3712819ba210449197d93e5ec62bc6498621db150921825bde1a75bd6
-source_summary_hash: e02c86c8ccfce9c2db7ddbe3c8d86510cd2051ab868a5373225c0f6d9fb34576
-generated_at: '2026-11-13T10:47:35+00:00'
+source_content_hash: 1f43da2b6a4e3bae0412cc23b44486419dc59ed8cfbc6df4fe2b372e2cf75a26
+source_summary_hash: b82b30f2a7f53b1dcfaee6c6e33a9d2d56f44cd6a9b73dbc5fa104abccab5402
+generated_at: '2026-11-21T03:17:15+00:00'
 language: en
 method: faithful_translation
 model: glm-5.3-flash
-source_anchor: Our paper shows how frontier users adopt capable agentic tools at the
-  frontier.
+source_anchor: 80.6% of sampled individual users made at least one Codex request estimated
+  to exceed 30 minutes of human work
 alignment_review:
-  model: k3.1-pro-highspeed
+  model: glm-5.3-flash
   verdict: pass
-  checked_at: '2026-11-13T10:52:50+00:00'
-  input_hash: 272e414208679b5323ecb9d7cf236cd89f1245cb8b06f8813754d0f2d8704dd5
+  checked_at: '2026-11-21T03:18:08+00:00'
+  input_hash: 16002bf504e214884b0f57ee23c3e8fb8a465f4f7cc9e2b40c7baa47cf894c06
 ---
 
-# How agents are transforming work: Codex adoption trends
+# How agents are transforming work
 
-The article presents a study of how individuals, organizations, and OpenAI employees are shifting from short-turn chat interactions to delegating longer, cross-functional Codex tasks. OpenAI reports that in May 2026, 70.2% of sampled individual users made at least one request estimated to require more than an hour of human work, and that teams across OpenAI already do most AI use through Codex, with non-developer adoption growing faster. Business roles also use it for adjacent work like coding, data processing, and automation.
+OpenAI published an economic research working paper, "The Shift to Agentic AI: Evidence from Codex," summarizing usage trends over the past year based on internal and user data. Users have shifted toward long tasks corresponding to more than 30 minutes up to 8 hours of human work; OpenAI's internal departments, including non-technical ones like legal and recruiting, adopted Codex as their primary AI tool around April 2026; non-developer users grew 137 to 189 times starting August 2025; and more than a quarter of business function work involves coding or engineering.
 
 ## Practical use
 
-Serves as a reference for enterprises planning agent pilots, highlighting long-task delegation, non-technical role adoption, and cross-functional capability, while distinguishing adoption, token consumption, and actual output.
+Helps enterprises understand the actual adoption paths of agentic AI in workflows and its cross-department expansion patterns, providing reference data for workflow redesign, skills planning, and labor market research.
 
 ## Evidence and limitations
 
-Human work hours are task estimates, not measured time saved; token share and parallel runtime do not equal productivity, and patterns from OpenAI's internal frontier users may not represent typical enterprises.
+The data come mainly from OpenAI internally and Codex users, a frontier sample; task durations are estimates. Self-reported usage by enterprises is not evidence of efficiency or output gains, and applicability to the broader workforce is limited.
 
 [Source](https://openai.com/index/how-agents-are-transforming-work)
