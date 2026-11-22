@@ -1,63 +1,14 @@
 {
-  "checked_at": "2026-11-21T03:48:00+00:00",
-  "scope": "all",
-  "total": 10449,
-  "reviewed": 10449,
+  "checked_at": "2026-11-22T06:01:35+00:00",
+  "scope": "blogs",
+  "total": 9760,
+  "reviewed": 9760,
   "pending": 0,
-  "changed": 5,
+  "changed": 0,
   "topics": {
-    "llm": 3226,
-    "productivity": 6159,
-    "life-sciences": 519
+    "llm": 2724,
+    "productivity": 6060,
+    "life-sciences": 463
   },
-  "changes": [
-    {
-      "article_id": "964b2068a9218737f13d",
-      "title": "GPT-Live-1.1 system card",
-      "before": [],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "48080cce0db50aec8d61",
-      "title": "Model Card and Evaluations for Claude Models",
-      "before": [
-        "llm",
-        "productivity"
-      ],
-      "after": [
-        "llm"
-      ]
-    },
-    {
-      "article_id": "56281a4fb40d9f880bea",
-      "title": "Who's Aligned to Whom? How AI Agents Shape Experts' Research Judgment Calls",
-      "before": [
-        "llm"
-      ],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "f32000f523967faaa5ff",
-      "title": "Appendix: LLMs are making formal software verification feasible at a much larger scale",
-      "before": [],
-      "after": [
-        "llm",
-        "productivity"
-      ]
-    },
-    {
-      "article_id": "4d349c1fc276c5288cbb",
-      "title": "MedChemBench: Evaluating complex multimodal reasoning in medicinal chemistry",
-      "before": [],
-      "after": [
-        "llm",
-        "life-sciences"
-      ]
-    }
-  ]
+  "changes": []
 }
