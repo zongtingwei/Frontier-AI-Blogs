@@ -16,7 +16,7 @@
   "aliases": [],
   "feed_published_at": "2026-11-16",
   "date_source": "official_feed",
-  "last_attempt_at": "2026-11-21T03:14:22+00:00",
+  "last_attempt_at": "2026-11-22T03:19:53+00:00",
   "last_error": null,
   "path": "articles/openai/2026/ff7833693fa2a06713dc",
   "modified_at": null,
@@ -39,7 +39,7 @@
   "extractor_version": 2,
   "content_quality": "extracted",
   "final_url": "https://openai.com/index/lvmh-media-division-partnership",
-  "last_checked_at": "2026-11-21T03:14:25+00:00",
+  "last_checked_at": "2026-11-22T03:19:54+00:00",
   "etag": null,
   "http_last_modified": null,
   "tags": [

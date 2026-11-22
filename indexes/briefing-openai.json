@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-21T04:07:06+00:00",
+  "generated_at": "2026-11-22T03:22:30+00:00",
   "publisher": "openai",
   "archive_status": {
-    "started_at": "2026-11-21T04:04:12+00:00",
-    "finished_at": "2026-11-21T04:05:53+00:00",
+    "started_at": "2026-11-22T03:18:16+00:00",
+    "finished_at": "2026-11-22T03:20:19+00:00",
     "mode": "daily",
     "status": "success",
     "discovered": 10449,
@@ -915,34 +915,6 @@
       "summary_en_path": "articles/openai/2026/0998a08dbbc122aacc34/README.en.md"
     },
     {
-      "id": "2e8f421d2ee2a3dfd36b",
-      "source": "openai",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "published_at": "2026-11-15",
-      "first_seen_at": "2026-11-16T00:05:59+00:00",
-      "content_updated_at": "2026-11-16T06:28:48+00:00",
-      "canonical_url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "content_hash": "d9520ddd485bd69b9f5e51860535c1412dacecd138b3faa72cc686e3e7c671e1",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b",
-      "word_count": 2874,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/science/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md",
-      "summary_en_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md"
-    },
-    {
       "id": "a8014e408667ce2605c3",
       "source": "openai",
       "title": "WeightWatchers grows membership signups with ChatGPT Ads",
@@ -1093,18 +1065,20 @@
       "summary_en_path": "articles/openai/2026/60f3c7381bc61eae5e3d/README.en.md"
     },
     {
-      "id": "33b95c2112c46efd0955",
+      "id": "2e8f421d2ee2a3dfd36b",
       "source": "openai",
-      "title": "Our new blog for science",
-      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
+      "title": "A step toward defining the Standard Model on a lattice",
+      "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
       "published_at": "2026-11-15",
       "first_seen_at": "2026-11-16T00:05:59+00:00",
-      "content_updated_at": "2026-11-16T06:28:49+00:00",
-      "canonical_url": "https://openai.com/index/our-new-blog-for-science",
-      "content_hash": "86337a82c873388c92483be2ab1ff74df1b071f4efcba459367ddb42447abb14",
-      "tags": [],
-      "path": "articles/openai/2026/33b95c2112c46efd0955",
-      "word_count": 622,
+      "content_updated_at": "2026-11-16T06:28:48+00:00",
+      "canonical_url": "https://openai.com/index/step-toward-defining-the-standard-model",
+      "content_hash": "d9520ddd485bd69b9f5e51860535c1412dacecd138b3faa72cc686e3e7c671e1",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/2e8f421d2ee2a3dfd36b",
+      "word_count": 2874,
       "kind": "blog",
       "report_kind": null,
       "file_path": null,
@@ -1115,8 +1089,36 @@
         "https://openai.com/sitemap.xml/science/"
       ],
       "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/33b95c2112c46efd0955/README.md",
-      "summary_en_path": "articles/openai/2026/33b95c2112c46efd0955/README.en.md"
+      "summary_zh_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.md",
+      "summary_en_path": "articles/openai/2026/2e8f421d2ee2a3dfd36b/README.en.md"
+    },
+    {
+      "id": "a99dfdd20d85acbbb850",
+      "source": "openai",
+      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
+      "published_at": "2026-11-13",
+      "first_seen_at": "2026-11-14T03:25:09+00:00",
+      "content_updated_at": "2026-11-16T06:28:47+00:00",
+      "canonical_url": "https://openai.com/business/customer-stories/shield",
+      "content_hash": "f9f712e5e271d3d66f381379d5620b1e999c4460dae460a6f1e8cee040135630",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/openai/2026/a99dfdd20d85acbbb850",
+      "word_count": 646,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/page/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.md",
+      "summary_en_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.en.md"
     }
   ],
   "report_candidates": [
