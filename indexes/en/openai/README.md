@@ -2,7 +2,7 @@
 
 [Home](../../../README.en.md) · [Chinese index](../../zh/openai/README.md)
 
-**1,527 blog posts** · **1,526 English summaries**
+**1,527 blog posts** · **1,527 English summaries**
 
 **[All blog posts](all.md)** · [Browse by year](by-year/README.md)
 
@@ -12,7 +12,7 @@
 
 | Topic | Blog posts |
 | :--- | ---: |
-| [🧠 LLM research & capabilities](llm.md) | 821 |
+| [🧠 LLM research & capabilities](llm.md) | 822 |
 | [💼 Work & productivity](productivity.md) | 642 |
 | [🧬 Biomedicine & life sciences](life-sciences.md) | 72 |
 
@@ -24,7 +24,7 @@
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
-| 2026&#8209;11&#8209;22 | [Perplexity and Intelligence](../../../articles/openai/2026/1a10f1676d46fc01a909/original.md) | [↗](https://openai.com/index/perplexity-and-intelligence) | — |
+| 2026&#8209;11&#8209;22 | [Perplexity and Intelligence](../../../articles/openai/2026/1a10f1676d46fc01a909/README.en.md) | [↗](https://openai.com/index/perplexity-and-intelligence) | [Chinese](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) |
 | 2026&#8209;11&#8209;20 | [MedChemBench: A Benchmark for Evaluating AI Medicinal Chemistry Reasoning](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md) | [↗](https://openai.com/index/introducing-medchembench) | [Chinese](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) |
 | 2026&#8209;11&#8209;20 | [How I stay in the flow with Ultrafast](../../../articles/openai/2026/a7656926765155cf4a82/README.en.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) | [Chinese](../../../articles/openai/2026/a7656926765155cf4a82/README.md) |
 | 2026&#8209;11&#8209;20 | [Hebbia sees improvements in financial research with GPT-6 Astra](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md) | [↗](https://openai.com/business/customer-stories/hebbia) | [Chinese](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) |

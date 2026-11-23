@@ -2,13 +2,13 @@
 
 [OpenAI 博客索引](README.md) · [全部博客](all.md) · [English](../../en/openai/all.md)
 
-共 1,526 篇中文摘要。
+共 1,527 篇中文摘要。
 
 展开年份后，点击月份查看博客。
 
 | 年份 | 博客数 |
 | :--- | ---: |
-| [2026](#2026) | 648 |
+| [2026](#2026) | 649 |
 | [2025](#2025) | 367 |
 | [2024](#2024) | 176 |
 | [2023](#2023) | 70 |
@@ -25,13 +25,14 @@
 ## 2026
 
 <details>
-<summary>查看 648 篇博客</summary>
+<summary>查看 649 篇博客</summary>
 
 <details>
-<summary><strong>2026-11（1–25 / 85）</strong> · 25 篇</summary>
+<summary><strong>2026-11（1–25 / 86）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;22 | [OpenAI提出以困惑度作为AI进展与安全标准的共享指标](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) | [↗](https://openai.com/index/perplexity-and-intelligence) |
 | 2026&#8209;11&#8209;20 | [MedChemBench：评测AI药物化学推理能力的基准](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) | [↗](https://openai.com/index/introducing-medchembench) |
 | 2026&#8209;11&#8209;20 | [Ultrafast 模式使用经验：在 Codex 中保持迭代心流](../../../articles/openai/2026/a7656926765155cf4a82/README.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) |
 | 2026&#8209;11&#8209;20 | [Hebbia 用 GPT-6 Astra 测试金融研究任务的效果](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) | [↗](https://openai.com/business/customer-stories/hebbia) |
@@ -56,15 +57,15 @@
 | 2026&#8209;11&#8209;17 | [GPT-6.2 Astra 与 GPT-6.2 Sol 发布：定位、基准成绩与定价](../../../articles/openai/2026/8f6af8c44a4a1bfb5de3/README.md) | [↗](https://openai.com/index/introducing-gpt-6-2-astra-sol) |
 | 2026&#8209;11&#8209;17 | [OpenAI for Chile：与智利政府的AI合作计划介绍](../../../articles/openai/2026/3b3be741a87f5e2153e6/README.md) | [↗](https://openai.com/index/introducing-openai-for-chile) |
 | 2026&#8209;11&#8209;17 | [OpenAI 介绍 ChatGPT for Sales：Sales 插件与 30 多个合作伙伴插件](../../../articles/openai/2026/3047d7657748ea760feb/README.md) | [↗](https://openai.com/index/introducing-chatgpt-for-sales) |
-| 2026&#8209;11&#8209;17 | [OpenAI 通过 Daybreak 与 NATO NCIA 加强联盟网络防御](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（26–50 / 85）</strong> · 25 篇</summary>
+<summary><strong>2026-11（26–50 / 86）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;17 | [OpenAI 通过 Daybreak 与 NATO NCIA 加强联盟网络防御](../../../articles/openai/2026/0e7f690aa4ff229bd2e8/README.md) | [↗](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai) |
 | 2026&#8209;11&#8209;16 | [LVMH媒体部门与OpenAI达成战略合作：ChatGPT进入新闻编辑室](../../../articles/openai/2026/ff7833693fa2a06713dc/README.md) | [↗](https://openai.com/index/lvmh-media-division-partnership) |
 | 2026&#8209;11&#8209;16 | [OpenAI 发布 CSAM 检测分类器与儿童安全新举措](../../../articles/openai/2026/dd659f011024f04f24b0/README.md) | [↗](https://openai.com/index/strengthening-online-child-safety) |
 | 2026&#8209;11&#8209;16 | [OpenAI 报告：1819 名科学家如何使用 ChatGPT 辅助科研](../../../articles/openai/2026/d91fd06de7b8771ee8ad/README.md) | [↗](https://openai.com/index/science-at-the-frontier) |
@@ -89,15 +90,15 @@
 | 2026&#8209;11&#8209;11 | [JioStar 首席架构师谈五亿用户规模下的 AI 内容发现](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) |
 | 2026&#8209;11&#8209;10 | [OpenAI与Upwork研究：AI对自由职业需求的影响](../../../articles/openai/2026/f3fc54cd1d78c100d666/README.md) | [↗](https://openai.com/index/ai-effect-on-freelance-work) |
 | 2026&#8209;11&#8209;10 | [推出 Businesses in ChatGPT 商家功能](../../../articles/openai/2026/991ad48e8559b2fefa9f/README.md) | [↗](https://openai.com/index/introducing-businesses-chatgpt) |
-| 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（51–75 / 85）</strong> · 25 篇</summary>
+<summary><strong>2026-11（51–75 / 86）</strong> · 25 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;10 | [新加坡航空借助 OpenAI 技术改善旅行体验与员工工作](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) |
 | 2026&#8209;11&#8209;10 | [弥合教育中的 AI 使用指导缺口](../../../articles/openai/2026/69d4d9d74efa01629a6c/README.md) | [↗](https://openai.com/index/closing-ai-guidance-gap-education) |
 | 2026&#8209;11&#8209;10 | [Cogent 与 OpenAI 模型构建企业网络防御工厂](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) | [↗](https://openai.com/index/cogent-security) |
 | 2026&#8209;11&#8209;10 | [帮助照护者在日常生活中使用 AI](../../../articles/openai/2026/0f0020abcf733229d29f/README.md) | [↗](https://openai.com/index/helping-caregivers-use-ai-in-everyday-life) |
@@ -122,15 +123,15 @@
 | 2026&#8209;11&#8209;04 | [DevRev 借助 GPT‑6.1 Sol 推进自主自助服务](../../../articles/openai/2026/981785a01550309d0739/README.md) | [↗](https://openai.com/index/devrev-enterprise-self-service) |
 | 2026&#8209;11&#8209;04 | [推出 Images 2.6](../../../articles/openai/2026/295354ff422b0d4db922/README.md) | [↗](https://openai.com/index/introducing-images-2-6) |
 | 2026&#8209;11&#8209;04 | [OpenAI 拟收购 Pierre Computer Company](../../../articles/openai/2026/1be4fdd8e6ca80f0ec01/README.md) | [↗](https://openai.com/index/openai-to-acquire-pierre) |
-| 2026&#8209;11&#8209;03 | [Heimstaden 用 AI 改造住宅物业管理](../../../articles/openai/2026/fc87a45dcfbf03d41725/README.md) | [↗](https://openai.com/index/heimstaden) |
 
 </details>
 
 <details>
-<summary><strong>2026-11（76–85 / 85）</strong> · 10 篇</summary>
+<summary><strong>2026-11（76–86 / 86）</strong> · 11 篇</summary>
 
 | 日期 | 博客 | 原&#8288;文 |
 | :--- | :--- | :---: |
+| 2026&#8209;11&#8209;03 | [Heimstaden 用 AI 改造住宅物业管理](../../../articles/openai/2026/fc87a45dcfbf03d41725/README.md) | [↗](https://openai.com/index/heimstaden) |
 | 2026&#8209;11&#8209;03 | [Cisco 如何借助 OpenAI 实现机器速度的网络防御](../../../articles/openai/2026/34e7d62615202d0de65f/README.md) | [↗](https://openai.com/index/cisco-cyber) |
 | 2026&#8209;11&#8209;03 | [加速面向物理世界的工程研发](../../../articles/openai/2026/25493a43cba550c7fe81/README.md) | [↗](https://openai.com/index/accelerating-engineering-for-the-physical-world) |
 | 2026&#8209;11&#8209;03 | [OpenAI 宣布任命 Jill Hazelbaker 为首席企业事务官](../../../articles/openai/2026/019edb616369c3322f4c/README.md) | [↗](https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer) |

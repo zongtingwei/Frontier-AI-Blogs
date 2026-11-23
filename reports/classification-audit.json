@@ -1,14 +1,23 @@
 {
-  "checked_at": "2026-11-22T06:09:14+00:00",
-  "scope": "all",
-  "total": 10449,
-  "reviewed": 10449,
+  "checked_at": "2026-11-23T05:46:13+00:00",
+  "scope": "blogs",
+  "total": 9761,
+  "reviewed": 9761,
   "pending": 0,
-  "changed": 0,
+  "changed": 1,
   "topics": {
-    "llm": 3226,
-    "productivity": 6159,
-    "life-sciences": 519
+    "llm": 2725,
+    "productivity": 6060,
+    "life-sciences": 463
   },
-  "changes": []
+  "changes": [
+    {
+      "article_id": "1a10f1676d46fc01a909",
+      "title": "Perplexity and Intelligence",
+      "before": [],
+      "after": [
+        "llm"
+      ]
+    }
+  ]
 }

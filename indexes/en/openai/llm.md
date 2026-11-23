@@ -2,13 +2,13 @@
 
 [OpenAI blogs](README.md) · [Home](../../../README.en.md) · [Chinese index](../../zh/openai/llm.md)
 
-**821 blog posts** · English summaries and archived originals
+**822 blog posts** · English summaries and archived originals
 
 Expand a year, then a month to view blog posts.
 
 | Year | Blog posts |
 | :--- | ---: |
-| [2026](#2026) | 349 |
+| [2026](#2026) | 350 |
 | [2025](#2025) | 189 |
 | [2024](#2024) | 113 |
 | [2023](#2023) | 47 |
@@ -24,13 +24,14 @@ Expand a year, then a month to view blog posts.
 ## 2026
 
 <details>
-<summary>View 349 blog posts</summary>
+<summary>View 350 blog posts</summary>
 
 <details>
-<summary><strong>2026-11 (1–25 / 42)</strong> · 25 blog posts</summary>
+<summary><strong>2026-11 (1–25 / 43)</strong> · 25 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;22 | [Perplexity and Intelligence](../../../articles/openai/2026/1a10f1676d46fc01a909/README.en.md) | [↗](https://openai.com/index/perplexity-and-intelligence) | [Chinese](../../../articles/openai/2026/1a10f1676d46fc01a909/README.md) |
 | 2026&#8209;11&#8209;20 | [MedChemBench: A Benchmark for Evaluating AI Medicinal Chemistry Reasoning](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.en.md) | [↗](https://openai.com/index/introducing-medchembench) | [Chinese](../../../articles/openai/2026/c1a2af93db54bfcf7c21/README.md) |
 | 2026&#8209;11&#8209;20 | [How I stay in the flow with Ultrafast](../../../articles/openai/2026/a7656926765155cf4a82/README.en.md) | [↗](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast) | [Chinese](../../../articles/openai/2026/a7656926765155cf4a82/README.md) |
 | 2026&#8209;11&#8209;20 | [Hebbia sees improvements in financial research with GPT-6 Astra](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.en.md) | [↗](https://openai.com/business/customer-stories/hebbia) | [Chinese](../../../articles/openai/2026/8145fefb47ff1ca9fa55/README.md) |
@@ -55,15 +56,15 @@ Expand a year, then a month to view blog posts.
 | 2026&#8209;11&#8209;12 | [Securing persistent agents like OpenClaw at OpenAI](../../../articles/openai/2026/d7726fc963b246408ee1/README.en.md) | [↗](https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai) | [Chinese](../../../articles/openai/2026/d7726fc963b246408ee1/README.md) |
 | 2026&#8209;11&#8209;12 | [How Amplitude ships product improvements in 1–2 days with OpenAI](../../../articles/openai/2026/67672a694e389b29af55/README.en.md) | [↗](https://openai.com/business/customer-stories/amplitude) | [Chinese](../../../articles/openai/2026/67672a694e389b29af55/README.md) |
 | 2026&#8209;11&#8209;11 | [JioStar&#x27;s chief architect on AI discovery at 500M-user scale](../../../articles/openai/2026/55ff14dc4213127df72a/README.en.md) | [↗](https://openai.com/index/jiostar-vijay-seshadri) | [Chinese](../../../articles/openai/2026/55ff14dc4213127df72a/README.md) |
-| 2026&#8209;11&#8209;10 | [Singapore Airlines elevates travel &amp; work with OpenAI technology](../../../articles/openai/2026/9092d5eb66f29547408d/README.en.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) | [Chinese](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) |
 
 </details>
 
 <details>
-<summary><strong>2026-11 (26–42 / 42)</strong> · 17 blog posts</summary>
+<summary><strong>2026-11 (26–43 / 43)</strong> · 18 blog posts</summary>
 
 | Date | Blog post | Source | Chinese summary |
 | :--- | :--- | :---: | :---: |
+| 2026&#8209;11&#8209;10 | [Singapore Airlines elevates travel &amp; work with OpenAI technology](../../../articles/openai/2026/9092d5eb66f29547408d/README.en.md) | [↗](https://openai.com/index/singapore-airlines-travel-work) | [Chinese](../../../articles/openai/2026/9092d5eb66f29547408d/README.md) |
 | 2026&#8209;11&#8209;10 | [Cogent and OpenAI models build cyber defense factories for enterprises](../../../articles/openai/2026/37e4452e64c861cffe83/README.en.md) | [↗](https://openai.com/index/cogent-security) | [Chinese](../../../articles/openai/2026/37e4452e64c861cffe83/README.md) |
 | 2026&#8209;11&#8209;10 | [Pushing voice agents further: inside four GPT-Live builds](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.en.md) | [↗](https://developers.openai.com/blog/pushing-voice-agents-further) | [Chinese](../../../articles/openai/2026/0d3aedc15fd9cfcfdd01/README.md) |
 | 2026&#8209;11&#8209;09 | [Control Room: a centralized stop system for research model workloads](../../../articles/openai/2026/952d2516af2e905436ad/README.en.md) | [↗](https://openai.com/index/control-room) | [Chinese](../../../articles/openai/2026/952d2516af2e905436ad/README.md) |

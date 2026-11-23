@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T03:52:49+00:00",
+  "generated_at": "2026-11-23T05:48:00+00:00",
   "publisher": "openai",
   "archive_status": {
     "started_at": "2026-11-23T03:49:01+00:00",
@@ -15,6 +15,35 @@
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
+    {
+      "id": "1a10f1676d46fc01a909",
+      "source": "openai",
+      "title": "Perplexity and Intelligence",
+      "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+      "published_at": "2026-11-22",
+      "first_seen_at": "2026-11-23T01:01:45+00:00",
+      "content_updated_at": "2026-11-23T01:02:54+00:00",
+      "canonical_url": "https://openai.com/index/perplexity-and-intelligence",
+      "content_hash": "e72fdba738145031985f629b94e5c5de5cca515c2abbe307461fad94f48d95b3",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/openai/2026/1a10f1676d46fc01a909",
+      "word_count": 1620,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://openai.com/news/",
+        "https://openai.com/news/rss.xml",
+        "https://openai.com/sitemap.xml/research/",
+        "https://openai.com/sitemap.xml/safety/"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/openai/2026/1a10f1676d46fc01a909/README.md",
+      "summary_en_path": "articles/openai/2026/1a10f1676d46fc01a909/README.en.md"
+    },
     {
       "id": "f3fc54cd1d78c100d666",
       "source": "openai",
@@ -1094,34 +1123,6 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.md",
       "summary_en_path": "articles/openai/2026/a99dfdd20d85acbbb850/README.en.md"
-    },
-    {
-      "id": "7d4d71d056da02862d0b",
-      "source": "openai",
-      "title": "Introducing ChatGPT Wallet",
-      "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-      "published_at": "2026-11-13",
-      "first_seen_at": "2026-11-14T03:25:09+00:00",
-      "content_updated_at": "2026-11-18T04:34:17+00:00",
-      "canonical_url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "content_hash": "567265cab4ace01f8bc47743e67b042fff56ff3f3e5933b3ace44a9ed161240e",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/openai/2026/7d4d71d056da02862d0b",
-      "word_count": 848,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://openai.com/news/",
-        "https://openai.com/news/rss.xml",
-        "https://openai.com/sitemap.xml/product/"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/openai/2026/7d4d71d056da02862d0b/README.md",
-      "summary_en_path": "articles/openai/2026/7d4d71d056da02862d0b/README.en.md"
     }
   ],
   "report_candidates": [

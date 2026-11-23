@@ -194634,5 +194634,24 @@
       },
       "reason": "Technical report on how LLM agents (Claude) generate machine-checked formal proofs for software, including model capability evaluation across LLMs on verification tasks, so llm is central. It also documents a concrete software-engineering workflow (proving OSS-Fuzz binaries, building a verified Rust interpreter), supporting productivity. No biomedical content; evidence quotes verified verbatim in the source."
     }
+  },
+  "1a10f1676d46fc01a909": {
+    "input_hash": "47794b83207c9d8fc11419dabaced2435f848736c76cb67ac08c789ef5725b6b",
+    "source_content_hash": "e72fdba738145031985f629b94e5c5de5cca515c2abbe307461fad94f48d95b3",
+    "model": "glm-5.3-flash",
+    "reading_scope": "full_text",
+    "method": "semantic_topics_v2",
+    "reviewed": true,
+    "checked_at": "2026-11-23T05:46:04+00:00",
+    "result": {
+      "article_id": "1a10f1676d46fc01a909",
+      "tags": [
+        "llm"
+      ],
+      "evidence": {
+        "llm": "Perplexity measures how well a model predicts the next token on average; lower perplexity means better predictions."
+      },
+      "reason": "Technical essay on pretraining, cross-entropy loss, and emergent capabilities of language models, proposing perplexity as a shared evaluation and safety-pacing metric. No productivity workflows or life-sciences content."
+    }
   }
 }
