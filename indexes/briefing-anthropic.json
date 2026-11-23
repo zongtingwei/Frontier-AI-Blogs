@@ -1,17 +1,18 @@
 {
-  "generated_at": "2026-11-22T06:10:59+00:00",
+  "generated_at": "2026-11-23T01:05:17+00:00",
   "publisher": "anthropic",
   "archive_status": {
-    "started_at": "2026-11-22T03:18:16+00:00",
-    "finished_at": "2026-11-22T03:20:19+00:00",
-    "mode": "daily",
+    "started_at": "2026-11-23T01:01:22+00:00",
+    "finished_at": "2026-11-23T01:03:16+00:00",
+    "mode": "reconcile",
     "status": "success",
-    "discovered": 10449,
-    "archived": 10449,
+    "discovered": 10450,
+    "archived": 10450,
     "pending": 0,
-    "new": 0,
+    "new": 1,
     "updated": 0,
-    "failures": 0
+    "failures": 0,
+    "full_scan": false
   },
   "instructions": "Read original.md before summarizing. Include new or revised technical reports and system/model cards as well as blogs. For reports link both bilingual summaries and the archived PDF; group a report with its release blog rather than repeat the same announcement. Distinguish publication from backfill and file revisions; unknown dates must not be invented. Mark historical selections. Record article_id and content_hash only after a successful briefing.",
   "candidates": [
@@ -154,62 +155,6 @@
       "summary_en_path": "articles/anthropic/2026/5fe21d2b4ecab0b0d155/README.en.md"
     },
     {
-      "id": "9a0aa0e71b450c03e243",
-      "source": "claude-developers",
-      "title": "How the Claude Code team thinks about verification",
-      "description": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:57+00:00",
-      "content_updated_at": "2026-11-17T05:10:53+00:00",
-      "canonical_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-      "content_hash": "46df13025d4329ee1ddfa85a3351d966faf9d6b84d5918bd9b723299e4569546",
-      "tags": [
-        "llm",
-        "productivity"
-      ],
-      "path": "articles/anthropic/2026/9a0aa0e71b450c03e243",
-      "word_count": 2370,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://claude.dev/",
-        "https://claude.dev/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/9a0aa0e71b450c03e243/README.md",
-      "summary_en_path": "articles/anthropic/2026/9a0aa0e71b450c03e243/README.en.md"
-    },
-    {
-      "id": "4e6009943a7de781fd19",
-      "source": "anthropic",
-      "title": "Updating our coordinated vulnerability disclosure policy timelines",
-      "description": "We’re shortening our vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
-      "published_at": "2026-11-16",
-      "first_seen_at": "2026-11-17T05:09:54+00:00",
-      "content_updated_at": "2026-11-17T05:10:52+00:00",
-      "canonical_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-      "content_hash": "3f23861a3401ac5f1673992ffa08c6e49fdbb7a7d66b43e45d966af6fad34de6",
-      "tags": [
-        "llm"
-      ],
-      "path": "articles/anthropic/2026/4e6009943a7de781fd19",
-      "word_count": 685,
-      "kind": "blog",
-      "report_kind": null,
-      "file_path": null,
-      "publication_label": null,
-      "related_blogs": [
-        "https://www.anthropic.com/institute",
-        "https://www.anthropic.com/research",
-        "https://www.anthropic.com/sitemap.xml"
-      ],
-      "previously_delivered": false,
-      "summary_zh_path": "articles/anthropic/2026/4e6009943a7de781fd19/README.md",
-      "summary_en_path": "articles/anthropic/2026/4e6009943a7de781fd19/README.en.md"
-    },
-    {
       "id": "fd109fdc361c3cd3d582",
       "source": "anthropic",
       "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement ",
@@ -283,6 +228,62 @@
       "previously_delivered": false,
       "summary_zh_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.md",
       "summary_en_path": "articles/anthropic/2026/9434292048106a1c3b9a/README.en.md"
+    },
+    {
+      "id": "9a0aa0e71b450c03e243",
+      "source": "claude-developers",
+      "title": "How the Claude Code team thinks about verification",
+      "description": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:57+00:00",
+      "content_updated_at": "2026-11-17T05:10:53+00:00",
+      "canonical_url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
+      "content_hash": "46df13025d4329ee1ddfa85a3351d966faf9d6b84d5918bd9b723299e4569546",
+      "tags": [
+        "llm",
+        "productivity"
+      ],
+      "path": "articles/anthropic/2026/9a0aa0e71b450c03e243",
+      "word_count": 2370,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://claude.dev/",
+        "https://claude.dev/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/9a0aa0e71b450c03e243/README.md",
+      "summary_en_path": "articles/anthropic/2026/9a0aa0e71b450c03e243/README.en.md"
+    },
+    {
+      "id": "4e6009943a7de781fd19",
+      "source": "anthropic",
+      "title": "Updating our coordinated vulnerability disclosure policy timelines",
+      "description": "We’re shortening our vulnerability disclosure window from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
+      "published_at": "2026-11-16",
+      "first_seen_at": "2026-11-17T05:09:54+00:00",
+      "content_updated_at": "2026-11-17T05:10:52+00:00",
+      "canonical_url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+      "content_hash": "3f23861a3401ac5f1673992ffa08c6e49fdbb7a7d66b43e45d966af6fad34de6",
+      "tags": [
+        "llm"
+      ],
+      "path": "articles/anthropic/2026/4e6009943a7de781fd19",
+      "word_count": 685,
+      "kind": "blog",
+      "report_kind": null,
+      "file_path": null,
+      "publication_label": null,
+      "related_blogs": [
+        "https://www.anthropic.com/institute",
+        "https://www.anthropic.com/research",
+        "https://www.anthropic.com/sitemap.xml"
+      ],
+      "previously_delivered": false,
+      "summary_zh_path": "articles/anthropic/2026/4e6009943a7de781fd19/README.md",
+      "summary_en_path": "articles/anthropic/2026/4e6009943a7de781fd19/README.en.md"
     },
     {
       "id": "9e5e9682128d06c87f34",

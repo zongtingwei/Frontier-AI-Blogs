@@ -1,0 +1,51 @@
+{
+  "id": "1a10f1676d46fc01a909",
+  "source": "openai",
+  "publisher": "openai",
+  "status": "archived",
+  "first_seen_at": "2026-11-23T01:01:45+00:00",
+  "url": "https://openai.com/index/perplexity-and-intelligence",
+  "discovered_via": [
+    "https://openai.com/news/",
+    "https://openai.com/news/rss.xml",
+    "https://openai.com/sitemap.xml/research/",
+    "https://openai.com/sitemap.xml/safety/"
+  ],
+  "sitemap_lastmod": "2026-11-22T17:01:28.688Z",
+  "title": "Perplexity and Intelligence",
+  "published_at": "2026-11-22",
+  "aliases": [],
+  "feed_published_at": "2026-11-22",
+  "date_source": "official_feed",
+  "last_attempt_at": "2026-11-23T01:02:54+00:00",
+  "modified_at": null,
+  "canonical_url": "https://openai.com/index/perplexity-and-intelligence",
+  "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+  "author": null,
+  "resources": [
+    "https://github.com/openai"
+  ],
+  "resource_links": [
+    {
+      "url": "https://github.com/openai",
+      "label": "(opens in a new window)"
+    }
+  ],
+  "language": "en-US",
+  "page_published_at": "2026-11-22",
+  "content_hash": "e72fdba738145031985f629b94e5c5de5cca515c2abbe307461fad94f48d95b3",
+  "word_count": 1620,
+  "extractor_version": 2,
+  "content_quality": "extracted",
+  "final_url": "https://openai.com/index/perplexity-and-intelligence",
+  "last_checked_at": "2026-11-23T01:02:54+00:00",
+  "last_error": null,
+  "etag": null,
+  "http_last_modified": null,
+  "tags": [],
+  "tag_evidence": {},
+  "classification_method": "pending_semantic_review",
+  "first_archived_at": "2026-11-23T01:02:54+00:00",
+  "content_updated_at": "2026-11-23T01:02:54+00:00",
+  "path": "articles/openai/2026/1a10f1676d46fc01a909"
+}

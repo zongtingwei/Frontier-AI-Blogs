@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-22T06:09:38+00:00",
-  "catalog_total": 9760,
-  "originals_available": 9760,
+  "updated_at": "2026-11-23T01:05:52+00:00",
+  "catalog_total": 9761,
+  "originals_available": 9761,
   "current_summaries": 9760,
-  "pending_summaries": 0,
+  "pending_summaries": 1,
   "missing_originals": 0,
   "priority_pending": 0,
   "publishers": {
     "openai": {
-      "total": 1526,
+      "total": 1527,
       "summarized": 1526
     },
     "anthropic": {

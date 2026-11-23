@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-23",
+  "new": [
+    "1a10f1676d46fc01a909"
+  ],
+  "updated": [],
+  "runs": [
+    {
+      "started_at": "2026-11-23T01:01:22+00:00",
+      "finished_at": "2026-11-23T01:03:16+00:00",
+      "mode": "reconcile",
+      "status": "success",
+      "discovered": 10450,
+      "archived": 10450,
+      "pending": 0,
+      "new": 1,
+      "updated": 0,
+      "failures": 0,
+      "full_scan": false
+    }
+  ]
+}
