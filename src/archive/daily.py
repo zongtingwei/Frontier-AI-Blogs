@@ -148,7 +148,9 @@ def publish(work, message):
     git(work, 'add', 'articles', 'indexes', 'reports', 'state', 'digests', 'README.md', 'README.en.md')
     if git(work, 'diff', '--cached', '--quiet', check=False).returncode == 0:
         return True
-    git(work, '-c', 'user.name=Blog archive automation', '-c', 'user.email=blog-archive@users.noreply.github.com',
+    name = git(CODE_ROOT, 'config', '--get', 'user.name').stdout.strip()
+    email = git(CODE_ROOT, 'config', '--get', 'user.email').stdout.strip()
+    git(work, '-c', f'user.name={name}', '-c', f'user.email={email}',
         'commit', '--quiet', '-m', message)
     result = git(work, 'push', 'origin', 'HEAD:refs/heads/main', check=False)
     if result.returncode == 0:

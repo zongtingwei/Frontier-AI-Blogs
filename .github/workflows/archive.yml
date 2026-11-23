@@ -56,9 +56,11 @@ jobs:
           python -m archive.summaries report
           python -m archive.validate
       - name: Commit archive
+        env:
+          ARCHIVE_GITHUB_OWNER_ID: ${{ github.repository_owner_id }}
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git config user.name "$GITHUB_REPOSITORY_OWNER"
+          git config user.email "$ARCHIVE_GITHUB_OWNER_ID+$GITHUB_REPOSITORY_OWNER@users.noreply.github.com"
           git add articles indexes state reports digests README.md README.en.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "archive: refresh official blogs $(date -u +%F)"

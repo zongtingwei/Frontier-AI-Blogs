@@ -266,12 +266,22 @@ def test_report_runs_through_bilingual_classification_and_briefing_pipeline(tmp_
     assert inputs['report_candidates'][0]['kind']=='model_report'
 
 
-def test_fast_forward_race_never_overwrites_other_writer(tmp_path):
+@pytest.fixture
+def configure_archive_identity(monkeypatch):
+    def configure(root):
+        monkeypatch.setattr(daily, 'CODE_ROOT', root)
+        daily.git(root, 'config', 'user.name', 'Archive Owner')
+        daily.git(root, 'config', 'user.email', '1234+archive-owner@users.noreply.github.com')
+    return configure
+
+
+def test_fast_forward_race_never_overwrites_other_writer(tmp_path, configure_archive_identity):
     remote = tmp_path / 'remote.git'
     subprocess.run(['git', 'init', '--bare', '-q', str(remote)], check=True)
     first = tmp_path / 'first'
     subprocess.run(['git', 'clone', '-q', str(remote), str(first)], check=True, capture_output=True)
     daily.git(first, 'checkout', '-b', 'main')
+    configure_archive_identity(first)
     for name in ('articles', 'indexes', 'reports', 'state', 'digests'):
         folder = first / name; folder.mkdir(); (folder / '.keep').write_text('')
     for name in ('README.md', 'README.en.md'): (first / name).write_text('Archive\n')
@@ -282,6 +292,9 @@ def test_fast_forward_race_never_overwrites_other_writer(tmp_path):
     (second / 'state/second.json').write_text('{}')
     assert daily.publish(first, 'first writer')
     assert not daily.publish(second, 'second writer')
+    identity = 'Archive Owner <1234+archive-owner@users.noreply.github.com>'
+    signature = daily.git(second, 'log', '-1', '--format=%an <%ae>%n%cn <%ce>', 'origin/main')
+    assert signature.stdout.splitlines() == [identity, identity]
     assert daily.git(second, 'show', 'origin/main:state/first.json').stdout == '{}'
     assert (second / 'state/second.json').exists()  # Losing writer keeps work for retry.
 
@@ -301,13 +314,15 @@ def test_completed_work_resumes_only_against_matching_sources(tmp_path, monkeypa
     assert not (fresh / changed['path'] / 'summary.zh.md').exists()
 
 
-def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tmp_path, monkeypatch):
+def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tmp_path, monkeypatch,
+                                                                     configure_archive_identity):
     from types import SimpleNamespace
     remote = tmp_path / 'remote.git'
     subprocess.run(['git', 'init', '--bare', '-q', str(remote)], check=True)
     repo = tmp_path / 'repo'
     subprocess.run(['git', 'clone', '-q', str(remote), str(repo)], check=True, capture_output=True)
     daily.git(repo, 'checkout', '-b', 'main')
+    configure_archive_identity(repo)
     for name in ('articles', 'indexes', 'reports', 'state', 'digests'):
         (repo / name).mkdir(); (repo / name / '.keep').write_text('')
     (repo / 'README.md').write_text('Committed\n'); (repo / 'README.en.md').write_text('English\n')
@@ -315,7 +330,7 @@ def test_isolated_sync_retries_concurrent_update_and_preserves_dirty_worktree(tm
     write_json(repo / 'state/catalog.json', {})
     assert daily.publish(repo, 'initial')
     (repo / 'README.md').write_text('Unrelated user edit\n')
-    monkeypatch.setattr(daily, 'ROOT', repo); monkeypatch.setattr(daily, 'CODE_ROOT', repo)
+    monkeypatch.setattr(daily, 'ROOT', repo)
     runs = []
     def run_module(work, module, *args):
         if module == 'site_export':
